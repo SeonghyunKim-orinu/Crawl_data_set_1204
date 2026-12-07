@@ -41,6 +41,14 @@ uv run pytest -q        # 99개 통과해야 한다(네트워크 없음)
 ```
 
 - [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지를 새로 추가하지 않습니다.
+- **uv를 쓸 수 없으면** pip로 같은 버전을 설치합니다. Python 3.11.5 이상이 필요합니다(3.11~3.13에서 테스트 통과).
+  ```bash
+  python3 -m venv .venv && source .venv/bin/activate
+  pip install -r requirements.txt
+  export PYTHONPATH=src          # scraper 패키지를 찾게 한다
+  python -m pytest -q            # 99개 통과 확인
+  ```
+  이후 이 문서의 `uv run python …` 명령은 `python …`으로 바꿔 실행합니다(예: `python -m scraper.analyze --course C --unit N`). `.claude/settings.json`의 명령 허용 목록은 `uv run` 기준이라 Claude Code가 실행 허가를 물을 수 있습니다.
 - 멀티 에이전트로 실행하려면 [Claude Code](https://claude.com/claude-code)가 필요합니다.
 
 ## 실행 방법
