@@ -1,0 +1,100 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "3",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit3a",
+      "type": "lesson",
+      "section": "Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",
+      "expected_count": 17,
+      "word_tables": [
+        3
+      ],
+      "sentence_tables": [
+        1,
+        2
+      ],
+      "tables": [
+        {
+          "index": 0,
+          "text": "and for of the with",
+          "cells": 5,
+          "auto_sentence": false
+        },
+        {
+          "index": 1,
+          "text": "the dogs go for rides with people and have lots of fun",
+          "cells": 12,
+          "auto_sentence": false
+        },
+        {
+          "index": 2,
+          "text": "randy foregoes therapy and withdraws to the sofa",
+          "cells": 8,
+          "auto_sentence": false
+        },
+        {
+          "index": 3,
+          "text": "hand form off then withdrew grandma effort proof other withhold demand afford soft theme withal",
+          "cells": 15,
+          "auto_sentence": false
+        }
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/unit3b",
+      "type": "lesson",
+      "section": "Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",
+      "expected_count": 5,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=5",
+      "notes": "단어 수가 맞지 않아 제외 2건: 표(이름표로 판단): Capital Letter, Capital Word, Period, Question Mark / 표(이름표로 판단): cap. word, hey, excl. pt., cap."
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/practice/3",
+      "type": "practice",
+      "section": "Unit 3 Practice",
+      "expected_count": 5,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=24, label.braille=11, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/unit3reading",
+      "type": "reading",
+      "section": "Unit 3 Reading Workout",
+      "expected_count": 11,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=11, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 5,
+      "url": "/uebliterary/unit3writing",
+      "type": "skip",
+      "section": "Unit 3 Writing Workout",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "사용자 지시로 제외; h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 2과 다름: {'lesson': 1, 'practice': 1, 'reading': 1} -> {'lesson': 2, 'practice': 1, 'reading': 1, 'skip': 1}",
+  "issues": []
+}

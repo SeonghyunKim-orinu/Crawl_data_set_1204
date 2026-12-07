@@ -1,0 +1,124 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "6",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit6a",
+      "type": "lesson",
+      "section": "Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",
+      "expected_count": 8,
+      "word_tables": [
+        1
+      ],
+      "sentence_tables": [
+        4,
+        5
+      ],
+      "tables": [
+        {
+          "index": 0,
+          "text": "ch sh th wh ou st",
+          "cells": 6,
+          "auto_sentence": false
+        },
+        {
+          "index": 1,
+          "text": "cheese hush teeth whale pour waste",
+          "cells": 6,
+          "auto_sentence": false
+        },
+        {
+          "index": 2,
+          "text": "(ch)ur(ch) (sh)(ou)t (th)ra(sh) (wh)ite (ou)(ch) (wh)i(st)le",
+          "cells": 6,
+          "auto_sentence": false
+        },
+        {
+          "index": 3,
+          "text": "child shall this which out still",
+          "cells": 6,
+          "auto_sentence": false
+        },
+        {
+          "index": 4,
+          "text": "This child still wants to go out .",
+          "cells": 8,
+          "auto_sentence": true
+        },
+        {
+          "index": 5,
+          "text": "Which color shall I pick ?",
+          "cells": 6,
+          "auto_sentence": true
+        }
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/6a",
+      "type": "practice",
+      "section": "Unit 6 Strong Groupsigns Practice",
+      "expected_count": 6,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=30, label.braille=6, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit6b",
+      "type": "lesson",
+      "section": "Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",
+      "expected_count": 6,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=7",
+      "notes": "단어 수가 맞지 않아 제외 1건: 약자 설명 줄로 보이나 확정 불가: 'The puppy wags xs tail so m(ch).' (앞 문장 'The puppy wags its tail so much.')"
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/practice/6b",
+      "type": "practice",
+      "section": "Unit 6 Shortform Words Practice",
+      "expected_count": 4,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=32, label.braille=16, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 5,
+      "url": "/uebliterary/unit6reading",
+      "type": "reading",
+      "section": "Unit 6 Unit 6 Reading Workout ATOS 5.3",
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "url": "/uebliterary/unit6writing",
+      "type": "skip",
+      "section": "Unit 6 Writing Workout",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "사용자 지시로 제외; h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

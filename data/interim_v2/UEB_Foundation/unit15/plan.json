@@ -1,0 +1,109 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "15",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit15a",
+      "type": "lesson",
+      "section": "Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",
+      "expected_count": 29,
+      "word_tables": [
+        3
+      ],
+      "sentence_tables": [],
+      "tables": [
+        {
+          "index": 0,
+          "text": "in en",
+          "cells": 2,
+          "auto_sentence": false
+        },
+        {
+          "index": 1,
+          "text": "be con dis",
+          "cells": 3,
+          "auto_sentence": false
+        },
+        {
+          "index": 2,
+          "text": "ea bb cc ff gg",
+          "cells": 5,
+          "auto_sentence": false
+        },
+        {
+          "index": 3,
+          "text": "taffy staffing eggs piggy read steady accent cubby hobby yucca coin winter went enter behave belief discuss disobey convict connect",
+          "cells": 20,
+          "auto_sentence": false
+        }
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=9",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/15a",
+      "type": "practice",
+      "section": "Unit 15 Lower Groupsigns Practice",
+      "expected_count": 4,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=26, label.braille=16, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit15b",
+      "type": "lesson",
+      "section": "Unit 15 Shortform Words (Add G) [UEB § 10.9]",
+      "expected_count": 12,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=12",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/practice/15b",
+      "type": "practice",
+      "section": "Unit 15 Shortform Words Practice",
+      "expected_count": 5,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=18, label.braille=14, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 5,
+      "url": "/uebliterary/unit15reading",
+      "type": "reading",
+      "section": "Unit 15 Reading Workout ATOS 6.9",
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "url": "/uebliterary/unit15writing",
+      "type": "skip",
+      "section": "Unit 15 Writing Workout",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "사용자 지시로 제외; h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

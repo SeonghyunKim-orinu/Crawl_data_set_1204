@@ -1,0 +1,39 @@
+﻿Section	Print	Braille
+Mia (ATOS 0.4)	Mia	⠠⠍⠊⠁
+Mia (ATOS 0.4)	Mia likes to play.\nShe plays with her friends.\nShe likes to run.\nShe kicks a ball.\nShe climbs a tree.	⠠⠍⠊⠁⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠏⠇⠁⠽⠲\n⠠⠩⠑⠀⠏⠇⠁⠽⠎⠀⠾⠀⠓⠻⠀⠋⠗⠎⠲\n⠠⠩⠑⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠗⠥⠝⠲\n⠠⠩⠑⠀⠅⠊⠉⠅⠎⠀⠁⠀⠃⠁⠇⠇⠲\n⠠⠩⠑⠀⠉⠇⠊⠍⠃⠎⠀⠁⠀⠞⠗⠑⠑⠲
+Mud Play (ATOS 0.6)	Mud Play	⠠⠍⠥⠙⠀⠠⠏⠇⠁⠽
+Mud Play (ATOS 0.6)	Sam likes to play in the dirt.\nHe sits in the brown mud.\nSam went inside.\nHis mom said, "Sam!\nYou are so very dirty!"\nSam laughed.	⠠⠎⠁⠍⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠏⠇⠁⠽⠀⠔⠀⠮⠀⠙⠊⠗⠞⠲\n⠠⠓⠑⠀⠎⠊⠞⠎⠀⠔⠀⠮⠀⠃⠗⠪⠝⠀⠍⠥⠙⠲\n⠠⠎⠁⠍⠀⠺⠢⠞⠀⠔⠎⠊⠙⠑⠲\n⠠⠦⠀⠍⠕⠍⠀⠎⠙⠂⠀⠦⠠⠎⠁⠍⠖\n⠠⠽⠀⠜⠑⠀⠎⠀⠧⠀⠙⠊⠗⠞⠽⠖⠴\n⠠⠎⠁⠍⠀⠇⠁⠥⠣⠫⠲
+Kit (ATOS 0.7)	Kit	⠠⠅⠊⠞
+Kit (ATOS 0.7)	Who is Kit?\nKit is a small fox.\nKit is white.\nKit is not a pet.\nKit is a fox at the zoo.	⠠⠱⠕⠀⠊⠎⠀⠠⠅⠊⠞⠦\n⠠⠅⠊⠞⠀⠊⠎⠀⠁⠀⠎⠍⠁⠇⠇⠀⠋⠕⠭⠲\n⠠⠅⠊⠞⠀⠊⠎⠀⠱⠊⠞⠑⠲\n⠠⠅⠊⠞⠀⠊⠎⠀⠝⠀⠁⠀⠏⠑⠞⠲\n⠠⠅⠊⠞⠀⠊⠎⠀⠁⠀⠋⠕⠭⠀⠁⠞⠀⠮⠀⠵⠕⠕⠲
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	Cats, Dogs, Fish, and Elephants	⠠⠉⠁⠞⠎⠂⠀⠠⠙⠕⠛⠎⠂⠀⠠⠋⠊⠩⠂⠀⠯⠀⠠⠑⠇⠑⠏⠓⠁⠝⠞⠎
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	Terry likes to draw.\nHe draws white cats.\nHe draws brown dogs.\nHe draws green fish.\nHe even draws gray elephants!	⠠⠞⠻⠗⠽⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠙⠗⠁⠺⠲\n⠠⠓⠑⠀⠙⠗⠁⠺⠎⠀⠱⠊⠞⠑⠀⠉⠁⠞⠎⠲\n⠠⠓⠑⠀⠙⠗⠁⠺⠎⠀⠃⠗⠪⠝⠀⠙⠕⠛⠎⠲\n⠠⠓⠑⠀⠙⠗⠁⠺⠎⠀⠛⠗⠑⠢⠀⠋⠊⠩⠲\n⠠⠓⠑⠀⠑⠧⠢⠀⠙⠗⠁⠺⠎⠀⠛⠗⠁⠽⠀⠑⠇⠑⠏⠓⠁⠝⠞⠎⠖
+The Fox (ATOS 0.7)	The Fox	⠠⠮⠀⠠⠋⠕⠭
+The Fox (ATOS 0.7)	John saw a red fox in the park.\nHe said, "Please can I pet it, Mom?"\nMom said, "No, John.\nIt could hurt you."\nJohn looked at the fox.	⠠⠚⠕⠓⠝⠀⠎⠁⠺⠀⠁⠀⠗⠫⠀⠋⠕⠭⠀⠔⠀⠮⠀⠏⠜⠅⠲\n⠠⠓⠑⠀⠎⠙⠂⠀⠦⠠⠏⠇⠂⠎⠑⠀⠉⠀⠠⠊⠀⠏⠑⠞⠀⠭⠂⠀⠠⠍⠕⠍⠦⠴\n⠠⠍⠕⠍⠀⠎⠙⠂⠀⠦⠠⠝⠕⠂⠀⠠⠚⠕⠓⠝⠲\n⠠⠭⠀⠉⠙⠀⠓⠥⠗⠞⠀⠽⠲⠴\n⠠⠚⠕⠓⠝⠀⠇⠕⠕⠅⠫⠀⠁⠞⠀⠮⠀⠋⠕⠭⠲
+Pat and Dad (ATOS 0.9)	Pat and Dad	⠠⠏⠁⠞⠀⠯⠀⠠⠙⠁⠙
+Pat and Dad (ATOS 0.9)	Pat and Dad have fun.\nThey like to go to the park.\nThey play at the park.\nThey will go to the park today.	⠠⠏⠁⠞⠀⠯⠀⠠⠙⠁⠙⠀⠓⠀⠋⠥⠝⠲\n⠠⠮⠽⠀⠇⠀⠞⠕⠀⠛⠀⠞⠕⠀⠮⠀⠏⠜⠅⠲\n⠠⠮⠽⠀⠏⠇⠁⠽⠀⠁⠞⠀⠮⠀⠏⠜⠅⠲\n⠠⠮⠽⠀⠺⠀⠛⠀⠞⠕⠀⠮⠀⠏⠜⠅⠀⠞⠙⠲
+LIST KA	sock	⠎⠕⠉⠅
+LIST KA	use	⠥⠎⠑
+LIST KA	an	⠁⠝
+LIST KA	doll	⠙⠕⠇⠇
+LIST KA	run	⠗⠥⠝
+LIST KA	if	⠊⠋
+LIST KA	ticks	⠞⠊⠉⠅⠎
+LIST KA	lift	⠇⠊⠋⠞
+LIST KA	then	⠮⠝
+LIST KA	each	⠑⠁⠡
+LIST KA	she	⠩⠑
+LIST KA	how	⠓⠪
+LIST KA	their	⠸⠮
+List KB	up	⠥⠏
+List KB	other	⠕⠮⠗
+List KB	fuss	⠋⠥⠎⠎
+List KB	there	⠐⠮
+List KB	bells	⠃⠑⠇⠇⠎
+List KB	them	⠮⠍
+List KB	these	⠘⠮
+List KB	many	⠸⠍
+List KB	quick	⠟⠅
+List KB	frog	⠋⠗⠕⠛
+List KB	about	⠁⠃
+List KB	six	⠎⠊⠭
+List KB	pots	⠏⠕⠞⠎

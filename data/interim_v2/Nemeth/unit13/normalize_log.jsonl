@@ -1,0 +1,6 @@
+{"line": 1, "field": "print", "before": "$\\sqrt{49}=7$", "after": "\\sqrt{49}=7", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$\\sqrt{3}+\\sqrt{5}=$", "after": "\\sqrt{3}+\\sqrt{5}=", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "${\\sqrt{x}}^{2}$", "after": "{\\sqrt{x}}²", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$\\sqrt{{x}^{2}+{y}^{2}}$", "after": "\\sqrt{x²+y²}", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$\\sqrt{\\frac{x}{y}}$", "after": "\\sqrt{\\frac{x}{y}}", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$\\sqrt{a+\\sqrt{b}}$", "after": "\\sqrt{a+\\sqrt{b}}", "reason": "math_marks_removed"}

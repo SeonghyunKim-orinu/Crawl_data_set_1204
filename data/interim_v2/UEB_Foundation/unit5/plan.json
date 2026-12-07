@@ -1,0 +1,82 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "5",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit5a",
+      "type": "lesson",
+      "section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]",
+      "expected_count": 12,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=12",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/5a",
+      "type": "practice",
+      "section": "Unit 5 More Single Cell Punctuation Practice",
+      "expected_count": 3,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=28, label.braille=18, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit5b",
+      "type": "lesson",
+      "section": "Unit 5 Shortform Words (First Two Letters) [UEB § 10.9]",
+      "expected_count": 4,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=4",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/practice/5b",
+      "type": "practice",
+      "section": "Unit 5 Shortform Words Practice",
+      "expected_count": 5,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=22, label.braille=17, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 5,
+      "url": "/uebliterary/unit5reading",
+      "type": "reading",
+      "section": "Unit 5 Reading Workout ATOS 6.5",
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "url": "/uebliterary/unit5writing",
+      "type": "skip",
+      "section": "Unit 5 Writing Workout",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "사용자 지시로 제외; h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 4과 다름: {'lesson': 1, 'practice': 1} -> {'lesson': 2, 'practice': 2, 'reading': 1, 'skip': 1}",
+  "issues": []
+}

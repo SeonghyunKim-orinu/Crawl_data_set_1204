@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="MsvNDzU90JeQbOF6uVZVZPd6FUJ6cA5FBTFb4xn7">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"MsvNDzU90JeQbOF6uVZVZPd6FUJ6cA5FBTFb4xn7"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="ae1b9b0e-0a19-4886-beec-2aa0008af534">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="ae1b9b0e-0a19-4886-beec-2aa0008af534";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+    <script src="/js/timer.js"></script>
+
+    
+
+        <script>
+        var key="uebliterary/answers/16b";
+        var resetURL="/uebliterary/practice/16b";
+            </script>
+        
+    <h1>Unit 16 Other Geometric Symbols Practice</h1>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+        
+    <p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p>Which sentence is brailled correctly for:</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend >Vitamin B<sub>12</sub> is a supplement.</legend>
+<div><span><input name="Question1" id="Question1_choice0" type="radio" value="0" disabled ><label for="Question1_choice0" class="braille"> &#x2820;&#x2827;&#x280A;&#x281E;&#x2801;&#x280d;&#x2814;&#x2800;&#x2820;&#x2803;&#x2830;&#x2822;&#x283C;&#x2801;&#x2803;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x280e;&#x2825;&#x280f;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x2832;</label><br /></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1" disabled  checked><label for="Question1_choice1" class="braille"> &#x2820;&#x2827;&#x280A;&#x281E;&#x2801;&#x280d;&#x2814;&#x2800;&#x2820;&#x2803;&#x2822;&#x283C;&#x2801;&#x2803;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x280e;&#x2825;&#x280f;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x2832;</label><br /></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2" disabled ><label for="Question1_choice2" class="braille"> &#x2820;&#x2827;&#x280A;&#x281E;&#x2801;&#x280d;&#x2814;&#x2800;&#x2820;&#x2803;&#x283C;&#x2801;&#x2803;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x280e;&#x2825;&#x280f;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x2832;</label><br /></span></div></fieldset></div><p style="color: red;">Incorrect</p><br /><br />
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p>Which phrase is brailled correctly for:</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend >3' 5"</legend>
+<div><span><input name="Question2" id="Question2_choice0" type="radio" value="0" disabled ><label for="Question2_choice0" class="braille"> &#x283C;&#x2809;&#x2836;&#x2811;&#x2836;&#x2836;</label><br /></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1" disabled  checked><label for="Question2_choice1" class="braille"> &#x283C;&#x2809;&#x2836;&#x2800;&#x283C;&#x2811;&#x2836;&#x2836;</label><br /></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2" disabled ><label for="Question2_choice2" class="braille"> &#x283C;&#x2809;&#x2836;&#x2836;&#x2800;&#x283C;&#x2822;&#x2836;</label><br /></span></div></fieldset></div><p style="color: green;">Correct</p><br /><br />
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p>What does the following braille phrase say?</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x283C;&#x2803;&#x2814;&#x283C;&#x2803;</legend>
+<div><span><input name="Question3" id="Question3_choice0" type="radio" value="0" disabled ><label for="Question3_choice0"> 2 in 2</label><br /></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1" disabled  checked><label for="Question3_choice1"> <math xmlns = "http://www.w3.org/1998/Math/MathML"> <msup><mn>2</mn><mi>b</mi></msup></math></label><br /></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2" disabled ><label for="Question3_choice2"> <math xmlns = "http://www.w3.org/1998/Math/MathML"> <msup><mn>2</mn><mn>2</mn></msup></math></label><br /></span></div></fieldset></div><p style="color: red;">Incorrect</p><br /><br />
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p>What does the following braille phrase say?</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2801;&#x2830;&#x2814;&#x283C;&#x2803;&#x2810;&#x2816;&#x2803;&#x2814;&#x283C;&#x2803;</legend>
+<div><span><input name="Question4" id="Question4_choice0" type="radio" value="0" disabled ><label for="Question4_choice0"> <math xmlns = "http://www.w3.org/1998/Math/MathML"> <msup><mn>1</mn><mn>2</mn></msup><mo>+</mo><msup><mn>2</mn><mn>2</mn></msup></math></label><br /></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1" disabled  checked><label for="Question4_choice1"> <math xmlns = "http://www.w3.org/1998/Math/MathML"> <msup><mi>a</mi><mn>2</mn></msup><mo>=</mo><msup><mi>b</mi><mn>2</mn></msup></math></label><br /></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2" disabled ><label for="Question4_choice2"> <math xmlns = "http://www.w3.org/1998/Math/MathML"> <msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup></math></label><br /></span></div></fieldset></div><p style="color: red;">Incorrect</p><br /><br />
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p>Which phrase is brailled correctly for:</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend >measure ∠EFG</legend>
+<div><span><input name="Question5" id="Question5_choice0" type="radio" value="0" disabled ><label for="Question5_choice0" class="braille"> &#x280d;&#x2802;&#x280e;&#x2825;&#x2817;&#x2811;&#x2800;&#x282A&#x2820;&#x2820;&#x2811;&#x280B;&#x281B;</label><br /></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1" disabled  checked><label for="Question5_choice1" class="braille"> &#x280d;&#x2802;&#x280e;&#x2825;&#x2817;&#x2811;&#x2800;&#x282A&#x2838;&#x2820;&#x2820;&#x2811;&#x280B;&#x281B;</label><br /></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2" disabled ><label for="Question5_choice2" class="braille"> &#x280d;&#x2802;&#x280e;&#x2825;&#x2817;&#x2811;&#x2800;&#x2838;&#x282A&#x2820;&#x2820;&#x2811;&#x280B;&#x281B;</label><br /></span></div></fieldset></div><p style="color: red;">Incorrect</p><br /><br />
+<p><span style="font-weight: bold">Question 6 </span>(10 points)</p><p>Choose the correct answer to fill in the blank.</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2820;&#x2831;&#x2801;&#x281E;&#x2800;&#x2819;&#x2800;&#x283A;&#x2811;&#x2800;&#x2810;&#x2805;&#x2800;&#x2801;&#x2803;&#x2800;&#x2828;&#x2824;&#x2800;&#x2807;&#x2811;&#x2827;&#x2811;&#x2807;&#x280e;&#x2826;</legend>
+<div><span><input name="Question6" id="Question6_choice0" type="radio" value="0" disabled ><label for="Question6_choice0" class="braille"> &#x2820;&#x2809;&#x2815;&#x2822;&#x283C;&#x2803;</label><br /></span></div><div><span><input name="Question6" id="Question6_choice1" type="radio" value="1" disabled  checked><label for="Question6_choice1" class="braille"> &#x2820;&#x2809;&#x2820;&#x2815;&#x2830;&#x2814;&#x283C;&#x2803;</label><br /></span></div><div><span><input name="Question6" id="Question6_choice2" type="radio" value="2" disabled ><label for="Question6_choice2" class="braille"> &#x2820;&#x2809;&#x2820;&#x2815;&#x2830;&#x2822;&#x283C;&#x2803;</label><br /></span></div></fieldset></div><p style="color: red;">Incorrect</p><br /><br />
+<p><span style="font-weight: bold">Question 7 </span>(10 points)</p><p>Is this sentence brailled correctly for π= 3.14?</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2828;&#x280f;&#x2810;&#x2836;&#x283C;&#x2809;&#x2832;&#x2801;&#x2819;</legend>
+<div><span><input name="Question7" id="Question7_choice0" type="radio" value="0" disabled ><label for="Question7_choice0"> Yes</label><br /></span></div><div><span><input name="Question7" id="Question7_choice1" type="radio" value="1" disabled  checked><label for="Question7_choice1"> No</label><br /></span></div></fieldset></div><p style="color: green;">Correct</p><br /><br />
+<p><span style="font-weight: bold">Question 8 </span>(10 points)</p><p>What does the following braille phrase say?</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2830;&#x2820;&#x2809;&#x2800;&#x2810;&#x2836;&#x2800;&#x283C;&#x2803;&#x2828;&#x280f;&#x2817;</legend>
+<div><span><input name="Question8" id="Question8_choice0" type="radio" value="0" disabled ><label for="Question8_choice0"> C = 2πr</label><br /></span></div><div><span><input name="Question8" id="Question8_choice1" type="radio" value="1" disabled  checked><label for="Question8_choice1"> C = 2pir</label><br /></span></div><div><span><input name="Question8" id="Question8_choice2" type="radio" value="2" disabled ><label for="Question8_choice2"> c = 2π</label><br /></span></div></fieldset></div><p style="color: red;">Incorrect</p><br /><br />
+<p><span style="font-weight: bold">Question 9 </span>(10 points)</p><p>What does the following braille phrase say?</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2810;&#x2823;&#x2801;&#x2810;&#x2816;&#x2803;&#x2810;&#x281C;&#x2830;&#x2814;&#x283C;&#x2803;</legend>
+<div><span><input name="Question9" id="Question9_choice0" type="radio" value="0" disabled ><label for="Question9_choice0"> <math xmlns = "http://www.w3.org/1998/Math/MathML"> <mrow><mo>(</mo><mrow><mn>1</mn><mo>+</mo><mn>2</mn></mrow><msup><mo>)</mo><mn>2</mn></msup></mrow></math></label><br /></span></div><div><span><input name="Question9" id="Question9_choice1" type="radio" value="1" disabled  checked><label for="Question9_choice1"> (a+b)2</label><br /></span></div><div><span><input name="Question9" id="Question9_choice2" type="radio" value="2" disabled ><label for="Question9_choice2"> <math xmlns = "http://www.w3.org/1998/Math/MathML"><mrow><mo>(</mo><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><msup><mo>)</mo><mn>2</mn></msup></mrow></math></label><br /></span></div></fieldset></div><p style="color: red;">Incorrect</p><br /><br />
+<p><span style="font-weight: bold">Question 10 </span>(10 points)</p><p>What does the following braille phrase say?</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2838;&#x282A&#x2820;&#x2801;</legend>
+<div><span><input name="Question10" id="Question10_choice0" type="radio" value="0" disabled ><label for="Question10_choice0"> low A</label><br /></span></div><div><span><input name="Question10" id="Question10_choice1" type="radio" value="1" disabled  checked><label for="Question10_choice1"> ∠A</label><br /></span></div><div><span><input name="Question10" id="Question10_choice2" type="radio" value="2" disabled ><label for="Question10_choice2"> ∠bA</label><br /></span></div></fieldset></div><p style="color: green;">Correct</p><br /><br />
+
+        <script>
+        var Sdate = new Date().toLocaleDateString();
+        var SScore = 30;
+        var CScore = SScore;
+        var numAttempts = 1;
+        const attempts = document.getElementById("practice_score");
+        if (localStorage.getItem(key) != null)
+        {
+            var sd = localStorage.getItem(key);
+            var values = sd.split(',');
+            var highscore = parseInt(values[0]);
+            if (highscore > SScore)
+            {
+                SScore = highscore;
+                Sdate = values[1];
+            }
+            numAttempts = Math.abs(parseInt(values[2]))+1;
+            attempts.innerHTML = "<div>Your score is <b>"+CScore+"%</b>.<br/>Your high score is <b>"+SScore+"%</b> with <b>"+numAttempts+"</b> attempts.<br />It was recorded on <b>"+Sdate+"</b>.</div><input type=\"button\" value=\"Retry Lesson\" onclick=\"resetScores();\" /><br /><br />";
+        }
+        else
+        {
+            attempts.innerHTML = "<div>Your score is <b>"+CScore+"%</b>.<br/></div><input type=\"button\" value=\"Retry Lesson\" onclick=\"resetScores();\" /><br /><br />";
+        }
+        var storeVal = SScore.toString()+","+Sdate+","+numAttempts.toString();
+    var key="uebliterary/answers/16b";localStorage.setItem(key, storeVal);    </script>
+
+    </div>
+    <br /><br /><div><a href="/uebliterary/unit16b">Previous</a> - <a href="/uebliterary/unit17a">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+﻿Section	Print	Braille
+Unit 13 Common Formulas and Equations	A = lw	⠠⠁⠀⠐⠶⠀⠇⠺
+Unit 13 Common Formulas and Equations	A\ = \ \ \frac{1}{2}bh	⠠⠁⠀⠐⠶⠀⠼⠁⠌⠃⠰⠃⠓
+Unit 13 Common Formulas and Equations	A = π r²	⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃
+Unit 13 Common Formulas and Equations	C = 2πr	⠰⠠⠉⠀⠐⠶⠀⠼⠃⠨⠏⠗
+Unit 13 Common Formulas and Equations	a(b + c)\ = \ ab + ac	⠁⠐⠣⠃⠐⠖⠉⠐⠜⠀⠐⠶⠀⠁⠃⠐⠖⠁⠉
+Unit 13 Common Formulas and Equations	a² + b²\ = {\ c}²	⠁⠰⠔⠼⠃⠐⠖⠃⠔⠼⠃⠀⠐⠶⠀⠉⠰⠔⠼⠃
+Unit 13 Common Formulas and Equations	(x - y)(x + y)\ = {\ x}² - y²	⠐⠣⠭⠐⠤⠽⠐⠜⠐⠣⠭⠐⠖⠽⠐⠜⠀⠐⠶⠀⠭⠰⠔⠼⠃⠐⠤⠽⠔⠼⠃
+Unit 13 Common Formulas and Equations	aⁿa^{m}\ = {\ a}^{n + m}	⠰⠰⠁⠔⠝⠁⠔⠍⠀⠐⠶⠀⠁⠰⠔⠣⠝⠐⠖⠍⠜
+Unit 13 Common Formulas and Equations	(ab)ⁿ\ = {\ a}ⁿbⁿ	⠐⠣⠁⠃⠐⠜⠰⠔⠝⠀⠐⠶⠀⠰⠰⠁⠔⠝⠃⠔⠝
+Unit 13 Common Formulas and Equations	\frac{a}{b} + \frac{c}{d}\ = \ \frac{ad + bc}{bd}	⠰⠰⠷⠁⠨⠌⠃⠾⠐⠖⠷⠉⠨⠌⠙⠾⠀⠐⠶⠀⠰⠰⠷⠁⠙⠐⠖⠃⠉⠨⠌⠃⠙⠾
+Unit 13 Common Formulas and Equations	\frac{a}{b} × \frac{c}{d}\ \ = \ \ \frac{ac}{bd}	⠰⠰⠷⠁⠨⠌⠃⠾⠐⠦⠷⠉⠨⠌⠙⠾⠀⠐⠶⠀⠰⠰⠷⠁⠉⠨⠌⠃⠙⠾
+Unit 13 Common Formulas and Equations	a^{\frac{1}{n}}\ = \ \sqrt[n]{a}	⠁⠰⠔⠷⠼⠁⠨⠌⠝⠾⠀⠐⠶⠀⠰⠰⠩⠔⠣⠝⠜⠁⠬
+Unit 13 Common Formulas and Equations	a⁻ⁿ\ = \ \frac{1}{aⁿ}	⠰⠰⠁⠔⠣⠐⠤⠝⠜⠀⠐⠶⠀⠰⠷⠼⠁⠨⠌⠁⠔⠝⠾
+Unit 13 Common Formulas and Equations	\left( aⁿ \right)^{m}\ = \ a^{nm}	⠰⠰⠐⠣⠁⠔⠝⠐⠜⠔⠍⠀⠐⠶⠀⠰⠰⠁⠔⠣⠝⠍⠜
+Unit 13 Common Formulas and Equations	\left( \frac{a}{b} \right)ⁿ\ = \ \frac{aⁿ}{bⁿ}	⠰⠰⠐⠣⠷⠁⠨⠌⠃⠾⠐⠜⠔⠝⠀⠐⠶⠀⠰⠰⠷⠁⠔⠝⠨⠌⠃⠔⠝⠾
+Unit 13 Common Formulas and Equations	m\ = \ \ \ \frac{y₂ - y₁}{x₂ - x₁}	⠰⠍⠀⠐⠶⠀⠰⠰⠷⠽⠢⠼⠃⠐⠤⠽⠢⠼⠁⠨⠌⠭⠢⠼⠃⠐⠤⠭⠢⠼⠁⠾
+Unit 13 Common Formulas and Equations	m\ = \ \ \frac{\mathrm{Δ}y}{\mathrm{Δ}x}	⠰⠍⠀⠐⠶⠀⠰⠰⠷⠠⠨⠙⠽⠨⠌⠠⠨⠙⠭⠾
+Unit 13 Common Formulas and Equations	y\ = \ \ mx + b	⠰⠽⠀⠐⠶⠀⠍⠭⠐⠖⠃
+Unit 13 Common Formulas and Equations	x\ = \ \ \frac{- b ± \sqrt{b² - 4ac}}{2a}	⠰⠭⠀⠐⠶⠀⠰⠰⠷⠐⠤⠃⠸⠖⠩⠃⠔⠼⠃⠐⠤⠼⠙⠰⠁⠉⠬⠨⠌⠼⠃⠰⠁⠾
+Unit 13 Common Formulas and Equations	\tanθ\ = \ \ \frac{\sinθ}{\cosθ}	⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠰⠷⠎⠊⠝⠨⠹⠨⠌⠉⠕⠎⠨⠹⠾

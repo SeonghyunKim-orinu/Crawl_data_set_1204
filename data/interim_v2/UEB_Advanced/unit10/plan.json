@@ -1,0 +1,34 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "10",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit10",
+      "type": "lesson",
+      "section": "Unit 10 Set Notation",
+      "expected_count": 13,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=29",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/10a",
+      "type": "skip",
+      "section": "Unit 10 Practice: Set Notation",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=30, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

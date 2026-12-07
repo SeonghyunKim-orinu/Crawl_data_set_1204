@@ -102,7 +102,7 @@ def plain_math(print_text: str) -> str:
     r"""수식 표지 $…$를 없앤다(사용자 결정 2026-12-07). 평문 수식은 사이트 글자 그대로 두고(1¼, 9÷3, 2πr),
     MathML·HTML 첨자에서 온 수식(pages.text가 $…$로 표시)은 기호를 문자로 바꾼 TeX 본문만 남긴다(\frac{1}{2}, 9^{2}).
     원문의 달러 기호(pages.text가 \$로 표시)는 $로 되돌린다."""
-    s = tex_symbols_to_chars(print_text)
+    s = tex_symbols_to_chars(print_text.replace("︎", "").replace("️", ""))  # 보이지 않는 표시 선택 문자(M10)
     s = re.sub(r"(?<!\\)\$(.+?)(?<!\\)\$", lambda m: scripts_to_chars(m.group(1)), s)
     return s.replace(r"\$", "$")
 

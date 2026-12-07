@@ -1,0 +1,20 @@
+﻿Section	Print	Braille
+Unit 18 Set Notation	Set A = {1, 2, 3, 4}	⠠⠎⠑⠞⠀⠠⠁⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠨⠾
+Unit 18 Set Notation	Set B = {3, 4, 5}	⠠⠎⠑⠞⠀⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠠⠀⠢⠨⠾
+Unit 18 Set Notation	A ∩ B = {3, 4}	⠠⠁⠨⠩⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠨⠾
+Unit 18 Set Notation	A ∪ B = {1, 2, 3, 4, 5}	⠠⠁⠨⠬⠠⠃⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠠⠀⠢⠨⠾
+Unit 18 Set Notation	5 ∈ B	⠼⠢⠀⠈⠑⠀⠠⠃
+Unit 18 Set Notation	C ⊂ B	⠠⠉⠀⠸⠐⠅⠀⠠⠃
+Unit 18 Set Notation	A ⊃ C	⠠⠁⠀⠸⠨⠂⠀⠠⠉
+Unit 18 Set Notation	{x | x<5}	⠨⠷⠭⠀⠳⠀⠭⠀⠐⠅⠀⠢⠨⠾
+Unit 18 Set Notation	a = b ∴ b = a	⠁⠀⠨⠅⠀⠃⠀⠠⠡⠀⠃⠀⠨⠅⠀⠁
+Unit 18 Set Notation	Find x if; x = {red, blue, pink}	⠠⠋⠔⠙⠀⠰⠭⠀⠊⠋⠆⠀⠸⠩⠀⠭⠀⠨⠅⠀⠨⠷⠗⠑⠙⠠⠀⠃⠇⠥⠑⠠⠀⠏⠊⠝⠅⠨⠾⠀⠸⠱
+Unit 18 Set Notation	4 ∉ A	⠼⠲⠀⠌⠈⠑⠀⠠⠁
+Unit 18 Set Notation	X ⊄ Y	⠠⠭⠀⠌⠸⠐⠅⠀⠠⠽
+Unit 18 Set Notation	A = {2, 4, 6, …, 10}	⠠⠁⠀⠨⠅⠀⠨⠷⠆⠠⠀⠲⠠⠀⠖⠠⠀⠄⠄⠄⠠⠀⠂⠴⠨⠾
+Unit 18 Set Notation	{2+2, 2+3, 2+4}	⠨⠷⠆⠬⠆⠠⠀⠆⠬⠒⠠⠀⠆⠬⠲⠨⠾
+Unit 18 Set Notation	{1, a, 2, b, 3, c}	⠨⠷⠂⠠⠀⠁⠠⠀⠆⠠⠀⠃⠠⠀⠒⠠⠀⠉⠨⠾
+Unit 18 Set Notation	X = (-1, 0, 1, 2)	⠠⠭⠀⠨⠅⠀⠷⠤⠂⠠⠀⠴⠠⠀⠂⠠⠀⠆⠾
+Unit 18 Set Notation	[.011, .11, 1.1, 11]	⠈⠷⠨⠴⠂⠂⠠⠀⠨⠂⠂⠠⠀⠂⠨⠂⠠⠀⠂⠂⠈⠾
+Unit 18 Set Notation	{i, ii, iii, iv, v}	⠨⠷⠊⠠⠀⠊⠊⠠⠀⠊⠊⠊⠠⠀⠊⠧⠠⠀⠧⠨⠾
+Unit 18 Set Notation	{∠ d, ∠ e, ∠ f}	⠨⠷⠫⠪⠀⠙⠠⠀⠫⠪⠀⠑⠠⠀⠫⠪⠀⠋⠨⠾

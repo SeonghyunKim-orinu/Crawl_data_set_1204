@@ -1,0 +1,22 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "13",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit13",
+      "type": "lesson",
+      "section": "Unit 13 Common Formulas and Equations",
+      "expected_count": 20,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=28",
+      "notes": ""
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 12과 다름: {'skip': 2} -> {'lesson': 1}",
+  "issues": []
+}
