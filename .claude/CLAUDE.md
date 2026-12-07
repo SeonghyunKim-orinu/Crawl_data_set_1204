@@ -126,7 +126,7 @@ Unit 5 More Single-Cell Punctuation [UEB § 7.4]	"Hey, that is not fair!" he yel
 ### 실행 순서
 - 하위 에이전트는 **한 번에 하나씩** 호출하고, 앞 단계의 보고를 받은 뒤에 다음 단계를 호출한다. 병렬 호출과 백그라운드 실행은 하지 않는다.
 - 여러 Unit을 처리할 때도 **한 Unit을 ③ PASS까지 끝낸 뒤** 다음 Unit을 시작한다.
-- 수집 대상 목록은 프로젝트 루트의 `targets.csv`(`course,unit,url,title`)다. 사용자가 관리하며, 에이전트는 읽기만 한다.
+- 수집 대상 목록은 `docs/targets.csv`(`course,unit,url,title`)다. 사용자가 관리하며, 에이전트는 읽기만 한다.
 - 처리 범위는 사용자가 정한다. 정하지 않았으면 먼저 묻는다.
 - 새 버전을 시작할 때는 이전 버전의 중간 파일(`plan.json`의 옵션과 `decisions.md`)을 새 폴더로 복사해 두고, 이전 버전 폴더는 읽기만 한다. 사용자 결정은 반드시 `decisions.md`와 analyst 옵션(`plan.json`)에 남긴다(기록만 하고 옵션에 넣지 않아 데이터에 반영되지 않은 일이 있었다, 수정사항 M37).
 
@@ -178,7 +178,7 @@ analyst가 `needs_review`를 내면 사용자에게 아래 선택지를 제시�
 
 ## 3. 페이지 유형 카탈로그
 
-대상 사이트는 `https://braillebrain.aphtech.org`이고, robots.txt는 전체 허용이다. 과정별 페이지 목록은 `targets.csv`를 따른다.
+대상 사이트는 `https://braillebrain.aphtech.org`이고, robots.txt는 전체 허용이다. 과정별 페이지 목록은 `docs/targets.csv`를 따른다.
 
 | course | 목차 | Unit 이름 | 페이지 수 | 산출물 예 |
 |---|---|---|---|---|

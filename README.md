@@ -4,7 +4,7 @@
 
 - 수집 원칙: 사이트에서 1:1로 확인되는 쌍만 모읍니다. 점자를 만들거나 번역하지 않습니다.
 - 규칙 전체: [`.claude/CLAUDE.md`](.claude/CLAUDE.md)
-- 수집 중 찾은 문제, 사용자 결정, 남은 개선 사항: [`수정사항.md`](수정사항.md)
+- 수집 중 찾은 문제, 사용자 결정, 남은 개선 사항: [`docs/수정사항.md`](docs/수정사항.md)
 
 ## 현재 데이터
 
@@ -30,7 +30,7 @@ Unit별 파일은 `outputs/3_rd/{course}/Unit_{N}/Chapter{N}.tsv`입니다. Foun
 - Nemeth 서체를 태그로 표시했습니다(`1<b>7</b>8` ↔ `⠼⠂⠸⠼⠶⠼⠦`). 태그로 다 나타낼 수 없는 쌍은 뺐습니다.
 - 뜻이 달라지던 행을 고치거나 뺐습니다: Nemeth 15 `589`×3·`xyz`(밑줄 위치) 제외, Nemeth 20 `Carbon-14: \frac{14}{6}C` → `Carbon-14: ¹⁴₆C`, `(code switch)` 표시 제거.
 
-**쓸 때 확인할 것**: 사이트 자체 불일치가 의심되는 행이 있습니다. Assessments 7 `The Yak…` 등 3행과 11 `The thralls…`는 `validate_merged.py`의 `NOTE`로 나오고, Nemeth 20 `Fe²⁺+e¹⁻`(점자에 1이 없음)·`NaHCO³`(점자에 위첨자 기호 없음)는 [`수정사항.md`](수정사항.md) 끝에 있습니다. 같은 영문·점자 쌍이 반복되는 것이 25개 있습니다(사이트가 같은 예시를 다시 보여 줌).
+**쓸 때 확인할 것**: 사이트 자체 불일치가 의심되는 행이 있습니다. Assessments 7 `The Yak…` 등 3행과 11 `The thralls…`는 `validate_merged.py`의 `NOTE`로 나오고, Nemeth 20 `Fe²⁺+e¹⁻`(점자에 1이 없음)·`NaHCO³`(점자에 위첨자 기호 없음)는 [`docs/수정사항.md`](docs/수정사항.md) 끝에 있습니다. 같은 영문·점자 쌍이 반복되는 것이 25개 있습니다(사이트가 같은 예시를 다시 보여 줌).
 
 ## 폴더 구조
 
@@ -52,7 +52,12 @@ scripts/
   validate_csv.py     # ③ Unit별 검증
   validate_merged.py  # 병합본 검증(형식, 병합 정합성, 원본 대조, 규칙 준수)
 tests/                   # 네트워크 없이 캐시로 확인하는 테스트
-targets.csv              # 수집 대상 페이지 목록 (course, unit, url, title)
+docs/
+  targets.csv            # 수집 대상 페이지 목록 (course, unit, url, title)
+  수정사항.md            # 수집 중 찾은 문제, 사용자 결정, 버전별 반영 상태
+  requirements.txt       # uv 없이 pip로 설치할 때
+  COLLECTION_REPORT_20261207.md  # 2차 수집 결과 보고서(리눅스 세션)
+pyproject.toml, uv.lock, .python-version  # uv 프로젝트 설정(루트에 있어야 uv가 찾는다)
 sample/                  # 정답 예시 (읽기 전용)
 data/raw/                # 원본 HTML 캐시 (객관식 보기별 채점 결과 포함)
 data/interim/, outputs/1_st/   # v1: 1차 수집 중간 파일과 결과 (보존용)
@@ -73,7 +78,7 @@ uv run pytest -q        # 107개 통과해야 한다(네트워크 없음)
 - **uv를 쓸 수 없으면** pip로 같은 버전을 설치합니다. Python 3.11.5 이상이 필요합니다(3.11~3.13에서 테스트 통과).
   ```bash
   python3 -m venv .venv && source .venv/bin/activate
-  pip install -r requirements.txt
+  pip install -r docs/requirements.txt
   export PYTHONPATH=src          # scraper 패키지를 찾게 한다
   python -m pytest -q            # 107개 통과 확인
   ```
