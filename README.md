@@ -21,6 +21,7 @@ src/scraper/
   parse.py      # ① 추출 parsed.jsonl
   write.py      # ② 정제·TSV 기록
   paths.py      # 경로 규칙
+  merge.py      # Unit별 산출물을 하나의 CSV로 병합
 scripts/validate_csv.py  # ③ 검증
 tests/                   # 네트워크 없이 캐시로 확인하는 테스트
 targets.csv              # 수집 대상 페이지 목록 (course, unit, url, title)
@@ -119,6 +120,13 @@ header, data = rows[0], rows[1:]
 ```
 
 엑셀에서는 '데이터 → 텍스트/CSV에서 가져오기'로 엽니다.
+
+### 하나의 CSV로 병합
+Unit별 파일을 `targets.csv`의 과정·Unit 순서대로 이어 붙여 CSV 하나로 만듭니다(열 `Section,Print,Braille`, `utf-8-sig`, 셀 안 줄바꿈은 실제 줄바꿈).
+```bash
+uv run python -m scraper.merge                                    # 1차 결과 outputs/ → outputs/merged.csv
+uv run python -m scraper.merge --src outputs_v2 --out outputs_v2/merged.csv   # 재수집 결과(TSV)
+```
 
 ## 주의 사항
 

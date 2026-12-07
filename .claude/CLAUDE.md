@@ -97,7 +97,7 @@ Unit 5 More Single-Cell Punctuation [UEB § 7.4]	"Hey, that is not fair!" he yel
 - 열, 메타데이터, 인덱스, 출처 URL 열을 추가하지 않는다. 열은 `Section`, `Print`, `Braille` 세 개뿐이다.
 - `outputs_v2/{course}/Unit_{N}/`에는 `Chapter{N}.tsv` **하나만** 둔다. 요약 파일, README, JSON, 엑셀 같은 다른 형식은 만들지 않는다.
 - 행을 정렬, 중복 제거, 필터링, 병합하지 않는다.
-- 여러 Unit을 하나로 합치는 파일이나 도구는 사용자가 요청할 때까지 만들지 않는다.
+- 여러 Unit을 하나로 합칠 때는 `scraper.merge`만 쓴다(사용자 요청 2026-12-07). 병합 파일은 `outputs/merged.csv`(1차) 또는 지정한 경로 하나뿐이다.
 - 2장에 정의된 파일과 4장의 실행 도구 외에 새 파일, 폴더, 설정, 라이브러리를 만들지 않는다(예: 진행 기록 `run_log.md`를 만들지 않는다). 필요해 보이면 먼저 사용자에게 제안한다.
 - 코드는 지금 필요한 기능만큼만 작성한다.
 
@@ -276,6 +276,7 @@ analyst는 **페이지의 모든 표를 하나씩 이어 읽고** 판단해 plan
 | `src/scraper/analyze.py` | `uv run python -m scraper.analyze --course C --unit N [--skip URL ...] [--sentence-table URL#i ...] [--word-table URL#i ...] [--exclude URL BRAILLE ...]` | analyst | 페이지 순회, `plan.json` 생성. 0=ready, 2=needs_review, 1=네트워크 오류·잘못된 인자, 3=차단 |
 | `src/scraper/parse.py` | `uv run python -m scraper.parse --course C --unit N` | parser | `plan.json`대로 추출, `parsed.jsonl` 생성. 0=성공, 1=실패, 3=차단 |
 | `src/scraper/write.py` | `uv run python -m scraper.write --course C --unit N` | writer | 정제, 문장 분리, 수식 표기, `normalize_log.jsonl`과 TSV 생성. 0=성공, 1=입력 없음·TSV로 쓸 수 없는 셀, 2=사용자 확인 필요 |
+| `src/scraper/merge.py` | `uv run python -m scraper.merge [--src outputs] [--out outputs/merged.csv]` | 메인(사용자 요청 시) | Unit별 CSV·TSV를 `targets.csv` 순서로 하나의 CSV(1장 규격)로 합친다. 행을 고치거나 빼지 않는다 |
 | `scripts/validate_csv.py` | `uv run python scripts/validate_csv.py --course C --unit N` | validator | 검사 A·B와 의심 줄 `NOTE`. 0=PASS, 1=FAIL, 2=검사 불가 |
 | `tests/` | `uv run pytest -q` | 메인(코드 수정 후) | 네트워크 없이 확인한다(캐시 사용) |
 
@@ -287,4 +288,3 @@ analyst는 **페이지의 모든 표를 하나씩 이어 읽고** 판단해 plan
 ### 보류된 작업 (사용자가 요청할 때까지 만들지 않는다)
 - 웹으로 영문 ↔ 점자 대응을 교차 확인하는 테스트 시뮬레이터
 - 남은 TeX 구조(`\frac` 등)가 KaTeX로 렌더링되는지 검사하는 도구
-- 여러 Unit의 TSV를 하나로 합치는 도구
