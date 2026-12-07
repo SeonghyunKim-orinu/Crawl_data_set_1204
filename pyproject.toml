@@ -10,6 +10,7 @@ dependencies = [
     "requests>=2.34.2",
     "scrapy>=2.20.0",
     "scrapy-playwright>=0.0.48",
+    "ueb-braille",
 ]
 
 [build-system]
@@ -20,3 +21,6 @@ build-backend = "uv_build"
 dev = [
     "pytest>=9.2.0",
 ]
+
+[tool.uv.sources]
+ueb-braille = { path = "../ueb_nameth_rbmt", editable = true }
