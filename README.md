@@ -4,7 +4,33 @@
 
 - 수집 원칙: 사이트에서 1:1로 확인되는 쌍만 모읍니다. 점자를 만들거나 번역하지 않습니다.
 - 규칙 전체: [`.claude/CLAUDE.md`](.claude/CLAUDE.md)
-- 1차 수집에서 찾은 문제와 사용자 결정: [`수정사항.md`](수정사항.md)
+- 수집 중 찾은 문제, 사용자 결정, 남은 개선 사항: [`수정사항.md`](수정사항.md)
+
+## 현재 데이터
+
+| 버전 | 파일 | 행 | 내용 |
+|---|---|---|---|
+| v1 (1차 수집) | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV 67개를 합친 것. 수정 전 규칙(`$…$` LaTeX, 점자 1칸 단어·축약어 표 포함) |
+| v2 (재수집) | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | Unit별 TSV 67개. 수정사항 U1~U14, M1~M34 반영 |
+| **v3 (최신)** | **`outputs/3_rd/데이터 병합_v3.csv`** | **2,426** | v2에서 문제가 된 9개 Unit만 고친 것(M33~M36). 나머지 58개 Unit은 v2와 같다. 병합본 검증 PASS |
+
+Unit별 파일은 `outputs/3_rd/{course}/Unit_{N}/Chapter{N}.tsv`입니다. Foundation 20, Advanced 12, Nemeth 16은 영문·점자 쌍이 없는 Unit이라 파일이 없습니다.
+
+| 과정 | v1 | v2 | v3 |
+|---|---|---|---|
+| UEB_Foundation | 683 | 559 | 561 |
+| UEB_Foundation_Assessments | 1,397 | 1,361 | 1,361 |
+| UEB_Advanced | 193 | 181 | 194 |
+| Nemeth | 306 | 311 | 310 |
+
+**v1 → v2**: `$…$`와 LaTeX 명령을 없애고 평문 수식은 사이트 글자 그대로, 그림 수식은 기호·첨자를 문자로(`$5 + 1$ $\frac{1}{2} =$` → `5 + 1 ½ =`, `$2_{3}$` → `2₃`). 점자 1칸 단어·축약어 표·오쌍을 빼고, 단어별 칸의 문장 표, 객관식 정답, 줄이 나뉜 점자, 도형 기호 쌍을 더했습니다.
+
+**v2 → v3** (9개 Unit, 빠진 행 20·새 행 34):
+- 대문자 검사 오탐으로 빠졌던 정상 쌍 21개를 되살렸습니다(`Set A = \{1, 2, 3, 4\}`, `H₂O = water.`, `R → P` 등).
+- Nemeth 서체를 태그로 표시했습니다(`1<b>7</b>8` ↔ `⠼⠂⠸⠼⠶⠼⠦`). 태그로 다 나타낼 수 없는 쌍은 뺐습니다.
+- 뜻이 달라지던 행을 고치거나 뺐습니다: Nemeth 15 `589`×3·`xyz`(밑줄 위치) 제외, Nemeth 20 `Carbon-14: \frac{14}{6}C` → `Carbon-14: ¹⁴₆C`, `(code switch)` 표시 제거.
+
+**쓸 때 확인할 것**: 사이트 자체 불일치가 의심되는 행이 있습니다. Assessments 7 `The Yak…` 등 3행과 11 `The thralls…`는 `validate_merged.py`의 `NOTE`로 나오고, Nemeth 20 `Fe²⁺+e¹⁻`(점자에 1이 없음)·`NaHCO³`(점자에 위첨자 기호 없음)는 [`수정사항.md`](수정사항.md) 끝에 있습니다. 같은 영문·점자 쌍이 반복되는 것이 25개 있습니다(사이트가 같은 예시를 다시 보여 줌).
 
 ## 폴더 구조
 
@@ -22,14 +48,16 @@ src/scraper/
   write.py      # ② 정제·TSV 기록
   paths.py      # 경로 규칙
   merge.py      # Unit별 산출물을 하나의 CSV로 병합
-scripts/validate_csv.py  # ③ 검증
+scripts/
+  validate_csv.py     # ③ Unit별 검증
+  validate_merged.py  # 병합본 검증(형식, 병합 정합성, 원본 대조, 규칙 준수)
 tests/                   # 네트워크 없이 캐시로 확인하는 테스트
 targets.csv              # 수집 대상 페이지 목록 (course, unit, url, title)
 sample/                  # 정답 예시 (읽기 전용)
-data/raw/                # 원본 HTML 캐시 (사이트에 다시 요청하지 않게 해 준다)
-data/interim/, outputs/  # 1차 수집 결과 (CSV, 보존용)
-data/interim_v2/         # 재수집 중간 파일. 지금은 사용자 결정 기록(decisions.md)만 있다
-outputs_v2/              # 재수집 산출물 (TSV, 실행하면 생긴다)
+data/raw/                # 원본 HTML 캐시 (객관식 보기별 채점 결과 포함)
+data/interim/, outputs/1_st/   # v1: 1차 수집 중간 파일과 결과 (보존용)
+data/interim_v2/, outputs/2_nd/  # v2: 재수집 중간 파일(plan·parsed·log·decisions)과 결과 (보존용)
+data/interim_v3/, outputs/3_rd/  # v3(최신): 지금 코드가 읽고 쓰는 폴더(src/scraper/paths.py)
 ```
 
 ## 준비
@@ -38,7 +66,7 @@ outputs_v2/              # 재수집 산출물 (TSV, 실행하면 생긴다)
 git clone https://github.com/SeonghyunKim-orinu/Crawl_data_set_1204.git
 cd Crawl_data_set_1204
 uv sync                 # Python 3.14와 의존 패키지 설치
-uv run pytest -q        # 99개 통과해야 한다(네트워크 없음)
+uv run pytest -q        # 107개 통과해야 한다(네트워크 없음)
 ```
 
 - [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지를 새로 추가하지 않습니다.
@@ -47,9 +75,9 @@ uv run pytest -q        # 99개 통과해야 한다(네트워크 없음)
   python3 -m venv .venv && source .venv/bin/activate
   pip install -r requirements.txt
   export PYTHONPATH=src          # scraper 패키지를 찾게 한다
-  python -m pytest -q            # 99개 통과 확인
+  python -m pytest -q            # 107개 통과 확인
   ```
-  이후 이 문서의 `uv run python …` 명령은 `python …`으로 바꿔 실행합니다(예: `python -m scraper.analyze --course C --unit N`). `.claude/settings.json`의 명령 허용 목록은 `uv run` 기준이라 Claude Code가 실행 허가를 물을 수 있습니다.
+  이후 이 문서의 `uv run python …` 명령은 `python …`으로 바꿔 실행합니다. `.claude/settings.json`의 명령 허용 목록은 `uv run` 기준이라 Claude Code가 실행 허가를 물을 수 있습니다.
 - 멀티 에이전트로 실행하려면 [Claude Code](https://claude.com/claude-code)가 필요합니다.
 
 ## 실행 방법
@@ -59,13 +87,14 @@ uv run pytest -q        # 99개 통과해야 한다(네트워크 없음)
 
 ```
 .claude/CLAUDE.md에 따라 UEB_Foundation Unit 1~21을 재수집해 줘.
-각 Unit의 data/interim_v2/{course}/unit{N}/decisions.md에 있는 결정을 analyst 옵션으로 넣고,
+각 Unit의 data/interim_v3/{course}/unit{N}/decisions.md에 있는 결정을 analyst 옵션으로 넣고,
 예외가 생기면 나에게 물어봐.
 ```
 
 - 한 Unit을 검증 PASS까지 끝낸 뒤 다음 Unit으로 넘어갑니다.
 - analyst가 `needs_review`를 내면 선택지가 나옵니다: 새 유형 추가 / 페이지 제외(`--skip`) / **항목 하나만 제외(`--exclude`)** / 중단. 결정은 `decisions.md`에 기록됩니다.
 - 과정은 `UEB_Foundation` → `UEB_Foundation_Assessments` → `UEB_Advanced` → `Nemeth` 순서를 권합니다.
+- 지금 코드는 `outputs/3_rd/`·`data/interim_v3/`에 씁니다. 다시 수집하면 v3 파일을 덮어쓰므로, 보존하려면 `paths.py`의 `OUTPUTS`·`INTERIM`을 새 버전 폴더로 바꾸고 이전 폴더를 복사해 시작하세요.
 
 ### B. 명령으로 직접 실행 (Unit 하나)
 
@@ -92,45 +121,38 @@ analyze 옵션:
 
 어떤 표가 문장 표·예시 단어 표인지는 `.claude/CLAUDE.md` 3장 "표"에 정리되어 있습니다.
 
-## 재수집 체크리스트
+## 병합과 병합본 검증
 
-1. `outputs_v2/`가 비어 있는지 확인합니다. 1차 결과 `outputs/`는 덮어쓰지 않습니다.
-2. 사용자 결정 기록은 이미 `data/interim_v2/**/decisions.md`(26개)에 복사되어 있습니다.
-3. **네트워크 요청이 필요한 곳**: 원본 HTML은 `data/raw/`에 모두 있지만, 영문↔점자 객관식·Yes/No 문항이 있는 연습 페이지(약 39쪽)는 보기별 채점 제출이 새로 필요합니다. analyze 단계에서 자동으로 요청하고 `data/raw/answers_*_choice{k}.html`로 캐시합니다. 한 번 실행에 요청은 최대 60회입니다.
-4. 재수집 중 사용자 결정이 필요한 항목은 [`수정사항.md`](수정사항.md) 끝 "반영 상태"에 있습니다(Nemeth 10a 문장 분리, Assessments 7 `short07F`, 12 `the_scarlet_letter`, 12 `Dict_12_A`).
-5. Unit마다 validator의 `NOTE`(점자 단어가 영문보다 적은 줄, 사이트 불일치 의심)를 모아 눈으로 확인합니다.
+```bash
+# Unit별 파일을 targets.csv의 과정·Unit 순서대로 이어 CSV 하나로 (열 Section,Print,Braille, utf-8-sig, 셀 안 줄바꿈은 실제 줄바꿈)
+uv run python -m scraper.merge --src outputs/3_rd --out "outputs/3_rd/데이터 병합_v3.csv"
+
+# 병합본 검증: 형식, Unit별 파일과 같은지, 모든 행이 원본 HTML(data/raw)에 있는지, 규칙 준수
+uv run python scripts/validate_merged.py --merged "outputs/3_rd/데이터 병합_v3.csv" --src outputs/3_rd
+```
+이전 버전도 같은 명령에 `--src outputs/2_nd`(또는 `outputs/1_st`)와 해당 파일 이름을 주면 됩니다. `validate_merged.py`는 0=PASS, 1=FAIL, 2=검사 불가로 끝나고, 참고 사항(중복 쌍, 사이트 불일치 의심 줄)은 `NOTE`로 출력합니다. 병합본은 엑셀에서 바로 열립니다.
 
 ## 산출물 형식
 
-`outputs_v2/{course}/Unit_{N}/Chapter{N}.tsv`
-
-- 탭 구분, 따옴표 처리 없음(영문의 `"`가 원문 그대로), `utf-8-sig`, 행 끝 CRLF
-- 헤더 `Section	Print	Braille`
+Unit별 파일: `outputs/3_rd/{course}/Unit_{N}/Chapter{N}.tsv`
+- 탭 구분, 따옴표 처리 없음(영문의 `"`가 원문 그대로), `utf-8-sig`, 행 끝 CRLF, 헤더 `Section	Print	Braille`
 - 한 항목에 문장이 여럿이면 셀 안에 두 글자 `\n`으로 줄을 나눕니다. Print와 Braille의 줄 수는 같습니다.
-- 수식: 평문 수식은 사이트 글자 그대로(`9÷3 = 3`, `C = 2πr`), 그림 수식은 기호·첨자를 문자로 쓴 TeX(`9²`, `H₂O`, `\frac{1}{2}`), 서체는 `<b>` `<i>` `<u>` 태그
+- 수식: 평문 수식은 사이트 글자 그대로(`9÷3 = 3`, `C = 2πr`), 그림 수식은 기호·첨자를 문자로 쓴 TeX(`9²`, `H₂O`, `\frac{1}{2}`), 서체는 `<b>` `<i>` `<u>` 태그(UEB·Nemeth)
+- `.tsv`가 다른 앱(예: ChatGPT)으로 열리면 연결 프로그램 설정 문제입니다. 편집기로 열거나 병합본 CSV를 보세요.
 
 읽는 예:
 ```python
 import csv
 
-with open("outputs_v2/UEB_Foundation/Unit_2/Chapter2.tsv", encoding="utf-8-sig", newline="") as f:
+with open("outputs/3_rd/UEB_Foundation/Unit_2/Chapter2.tsv", encoding="utf-8-sig", newline="") as f:
     rows = [[cell.replace("\\n", "\n") for cell in row]
             for row in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE)]
 header, data = rows[0], rows[1:]
-```
-
-엑셀에서는 '데이터 → 텍스트/CSV에서 가져오기'로 엽니다.
-
-### 하나의 CSV로 병합
-Unit별 파일을 `targets.csv`의 과정·Unit 순서대로 이어 붙여 CSV 하나로 만듭니다(열 `Section,Print,Braille`, `utf-8-sig`, 셀 안 줄바꿈은 실제 줄바꿈).
-```bash
-uv run python -m scraper.merge                                    # 1차 결과 outputs/ → outputs/merged.csv
-uv run python -m scraper.merge --src outputs_v2 --out outputs_v2/merged.csv   # 재수집 결과(TSV)
 ```
 
 ## 주의 사항
 
 - **사이트 요청 규칙**: 요청은 한 번에 하나, 2~3.5초 간격입니다. 429·403이나 챌린지 페이지가 오면 즉시 멈춥니다(종료 코드 3). 간격을 줄이거나 헤더·IP를 바꿔 우회하지 않습니다. 캐시가 있으면 요청하지 않습니다.
 - **줄바꿈 보존**: `.gitattributes`가 데이터 파일(`*.csv`, `*.tsv`, `*.json(l)`, `data/`, `sample/`)의 줄바꿈 변환을 막습니다. CSV는 행 끝 CRLF와 셀 안 LF를 구분해야 하므로 이 설정을 지우지 말고, 다른 도구로 줄바꿈을 바꾸지 않습니다.
-- **Windows(Git Bash)**: 사이트 경로를 인자로 넘길 때 `MSYS_NO_PATHCONV=1`을 앞에 붙입니다(`/uebliterary/...`가 Windows 경로로 바뀌는 것을 막음). 점자를 콘솔에 출력할 때는 `PYTHONIOENCODING=utf-8`을 붙입니다. Linux·macOS에서는 필요 없습니다.
+- **Windows(Git Bash)**: 사이트 경로를 인자로 넘길 때 `MSYS_NO_PATHCONV=1`을 앞에 붙입니다. 점자를 콘솔에 출력할 때는 `PYTHONIOENCODING=utf-8`을 붙입니다. Linux·macOS에서는 필요 없습니다.
 - `sample/`은 수정하지 않습니다. 코드를 고친 뒤에는 `uv run pytest -q`가 통과해야 합니다.
