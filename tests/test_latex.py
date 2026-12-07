@@ -210,3 +210,46 @@ def test_typeform_tags_kept_when_braille_has_indicator():
             "<p><span class='braille'>⠠⠍⠕⠍⠄⠎⠀⠉⠕⠕⠅⠊⠑⠎⠀⠜⠑⠀⠮⠀⠸⠂⠃⠑⠌⠖</span></p>"
             "<p>A = <strong>π</strong>r</p><p><span class='braille'>⠠⠁⠀⠐⠶⠀⠨⠏⠗</span></p>")
     assert [p for p, _ in pairs(html)] == ["<b>W</b>ee <b>W</b>illy", "Mom's cookies are the <u>best!</u>", "A = πr"]
+
+
+# ---- v3 수정(수정사항.md M33·M34·M35·M36, 사이트의 실제 HTML 배치) ----
+
+def test_capital_inside_math_is_not_extra_word():
+    # 수식 안 대문자(H, Set)도 영문 대문자로 센다. 빼고 보면 정상 쌍을 버린다(M35, Nemeth 11·Advanced 10)
+    html = ("<p><math><annotation encoding='application/x-tex'>H_{2}O</annotation></math> = water.</p>"
+            "<p><span class='braille'>⠸⠩⠀⠠⠓⠆⠠⠕⠀⠨⠅⠀⠸⠱⠀⠺⠁⠞⠻⠲</span></p>")
+    assert len(pairs(html)) == 1
+
+
+def test_underline_without_braille_indicator_is_dropped():
+    # 밑줄 위치가 뜻인데 점자에 UEB 밑줄 기호가 없으면 영문에 나타낼 수 없어 버린다(M33, Nemeth 15)
+    html = "<p>5<u>89</u></p><p><span class='braille'>⠼⠢⠐⠦⠔⠩⠱⠻</span></p>"
+    assert pairs(html) == []
+
+
+def test_stacked_numbers_before_element_are_prescripts():
+    # 선 없이 쌓은 수 + 원소 기호는 분수가 아니라 질량수·원자번호다(M34, Nemeth 20)
+    from scraper.pages import mathml_to_tex
+    m = BeautifulSoup("<math><mstyle><mfrac linethickness='0'><mn>14</mn><mn>6</mn></mfrac></mstyle>"
+                      "<mi>C</mi></math>", "lxml").find("math")
+    assert mathml_to_tex(m) == "$^{14}_{6}C$" and plain_math(mathml_to_tex(m)) == "¹⁴₆C"
+    bare = BeautifulSoup("<math><mfrac linethickness='0'><mn>1</mn><mn>2</mn></mfrac></math>", "lxml").find("math")
+    with pytest.raises(ValueError):
+        mathml_to_tex(bare)
+
+
+def test_nemeth_typeform_tags():
+    # Nemeth 굵게 ⠸⠼·⠸⠰, 기울임 ⠨⠼·⠨⠰를 <b>·<i>로 남기고, 태그로 다 나타낼 수 없으면 버린다(M36, Nemeth 10)
+    html = ("<p>1<strong>7</strong>8</p><p><span class='braille'>⠼⠂⠸⠼⠶⠼⠦</span></p>"
+            "<p>5<strong>6</strong><span class='brlemphasis'>78</span></p><p><span class='braille'>⠼⠢⠸⠼⠖⠨⠼⠶⠦</span></p>"
+            "<p>x#y</p><p><span class='braille'>⠭⠨⠼⠽</span></p>")
+    assert [p for p, _ in pairs(html)] == ["1<b>7</b>8", "x#y"]
+
+
+def test_code_switch_note_removed():
+    # 점자 전환 기호를 설명한 (code switch)는 영문에 쓰지 않는다(M33, Nemeth 20)
+    from scraper.write import normalize
+    item = {"print": "Two hydrogens make (code switch) $H_{2}O$ (code switch).",
+            "braille": "⠠⠞⠺⠕⠀⠓⠽⠙⠗⠕⠛⠢⠎⠀⠍⠁⠅⠑⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱⠲", "section": "s", "source_url": "/nemeth/unit20a"}
+    p, _, reasons = normalize(item, nemeth=True)
+    assert p == "Two hydrogens make H₂O." and "code_switch_note_removed" in reasons

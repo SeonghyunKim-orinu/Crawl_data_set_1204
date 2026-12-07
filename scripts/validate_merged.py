@@ -1,6 +1,6 @@
 """병합 CSV 검증: 형식, 병합 정합성(Unit별 파일과 같은지), 출처 대조(data/raw에 있는지), 규칙 준수.
 
-uv run python scripts/validate_merged.py [--merged outputs_v2/merged.csv] [--src outputs_v2]
+uv run python scripts/validate_merged.py [--merged "outputs/3_rd/데이터 병합_v3.csv"] [--src outputs/3_rd]
 종료 코드: 0=PASS, 1=FAIL, 2=검사 불가. FAIL 아닌 참고 사항은 NOTE로 출력한다.
 """
 
@@ -17,6 +17,7 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from scraper import paths  # noqa: E402
+from scraper.pages import TYPEFORM_TAGS  # noqa: E402
 
 HEADER = ["Section", "Print", "Braille"]
 BRAILLE_SPACE = "⠀"
@@ -174,8 +175,9 @@ def check(merged: Path, src: Path) -> tuple[list[tuple[str, bool, str]], list[st
         if tags and opens != closes:
             bad.append(i)
         for t in opens:
-            cell = {"b": "⠘", "i": "⠨", "u": "⠸"}[t]
-            if not re.search(re.escape(cell) + "[⠆⠂⠶]", r[2]):
+            # 서체 기호는 추출 코드와 같은 표를 쓴다(UEB ⠘⠨⠸ + ⠆⠂⠶, Nemeth ⠸⠰ ⠸⠼ ⠨⠰ ⠨⠼)
+            cells = {"b": TYPEFORM_TAGS["b"][1], "i": TYPEFORM_TAGS["i"][1], "u": TYPEFORM_TAGS["u"][1]}[t]
+            if not re.search(cells, r[2]):
                 bad.append(i)
     add("D8 서체 태그 짝이 맞고 점자에 서체 기호가 있음", bad, f"행={sorted(set(bad))[:5]}")
 
@@ -201,8 +203,8 @@ def check(merged: Path, src: Path) -> tuple[list[tuple[str, bool, str]], list[st
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("--merged", default="outputs_v2/merged.csv")
-    ap.add_argument("--src", default="outputs_v2")
+    ap.add_argument("--merged", default="outputs/3_rd/데이터 병합_v3.csv")
+    ap.add_argument("--src", default="outputs/3_rd")
     args = ap.parse_args()
     try:
         results, notes = check(ROOT / args.merged, ROOT / args.src)

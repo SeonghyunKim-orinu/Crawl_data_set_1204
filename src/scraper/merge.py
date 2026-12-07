@@ -1,6 +1,6 @@
 """Unit별 산출물을 하나의 CSV로 합친다(사용자 요청 2026-12-07).
 
-uv run python -m scraper.merge [--src outputs] [--out outputs/merged.csv]
+uv run python -m scraper.merge [--src outputs/3_rd] [--out "outputs/3_rd/데이터 병합_v3.csv"]
 
 - 입력: {src}/{course}/Unit_{N}/Chapter{N}.csv(1차 수집) 또는 .tsv(재수집, 셀 안 \\n 두 글자 = 줄바꿈)
 - 순서: targets.csv의 과정 순서, 과정 안에서는 Unit 순서. 행 순서는 파일 그대로 둔다
@@ -57,8 +57,8 @@ def merge(src: Path) -> tuple[list[list[str]], list[str]]:
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("--src", default="outputs", help="Unit별 산출물 폴더(프로젝트 루트 기준, 예: outputs, outputs_v2)")
-    ap.add_argument("--out", default="outputs/merged.csv", help="합친 CSV 경로(프로젝트 루트 기준)")
+    ap.add_argument("--src", default="outputs/3_rd", help="Unit별 산출물 폴더(프로젝트 루트 기준, 예: outputs/1_st, outputs/2_nd, outputs/3_rd)")
+    ap.add_argument("--out", default="outputs/3_rd/데이터 병합_v3.csv", help="합친 CSV 경로(프로젝트 루트 기준)")
     args = ap.parse_args()
     try:
         rows, report = merge(ROOT / args.src)

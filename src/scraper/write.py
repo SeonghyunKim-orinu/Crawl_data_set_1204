@@ -1,4 +1,4 @@
-"""parsed.jsonl을 정제해 outputs_v2/{course}/Unit_{N}/Chapter{N}.tsv로 쓴다 (CLAUDE.md 1장).
+"""parsed.jsonl을 정제해 outputs/2_nd/{course}/Unit_{N}/Chapter{N}.tsv로 쓴다 (CLAUDE.md 1장).
 
 uv run python -m scraper.write --course C --unit N
 """
@@ -168,6 +168,10 @@ def normalize(item: dict, nemeth: bool = False) -> tuple[str, str, list[str]] | 
             reasons.append("dictation_cue_removed")
         elif p.count("(") != b.count("⠐⠣"):
             return None  # 실제 괄호와 낭독 표시가 섞였는지 알 수 없다 → 사용자 확인
+    if "(code switch)" in p and "⠸⠩" in b:
+        # 점자의 Nemeth 전환 기호를 설명한 학습용 표시는 영문에 쓰지 않는다(M33, Nemeth 20)
+        p = re.sub(r" ?\(code switch\)", "", p)
+        reasons.append("code_switch_note_removed")
     unmarked = p if (nemeth or has_braille_paren) else strip_contraction_marks(p)
     if unmarked != p:  # 영문은 실제 영단어만 남긴다(사용자 결정 2026-12-04)
         p = unmarked

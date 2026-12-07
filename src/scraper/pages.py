@@ -123,6 +123,13 @@ def _mml(node) -> str:
         return r"\text{" + t + "}"
     if name == "mspace":
         return r"\ "
+    if name == "mfrac" and len(kids) == 2 and node.get("linethickness", "").strip() in ("0", "0pt", "0px"):
+        # 선 없이 쌓은 수(M34): 원소 기호 앞이면 동위원소 질량수·원자번호(¹⁴₆C)이고, 그 밖은 분수가 아니므로 쓰지 않는다
+        holder = node.parent if node.parent is not None and node.parent.name == "mstyle" else node
+        nxt = holder.find_next_sibling()
+        if nxt is not None and nxt.name == "mi" and re.fullmatch(r"[A-Z][a-z]?", nxt.get_text().strip()):
+            return "^{" + _mml(kids[0]) + "}_{" + _mml(kids[1]) + "}"
+        raise ValueError("선 없이 쌓은 수(linethickness=0)는 분수가 아님")
     if name == "mfrac" and len(kids) == 2:
         return r"\frac{" + _mml(kids[0]) + "}{" + _mml(kids[1]) + "}"
     if name == "msqrt":
@@ -389,6 +396,8 @@ def _paragraph_pairs(content: Tag) -> dict[int, tuple[str, str]]:
                 continue  # 수식 앞의 태그 없는 글(Carbon-14: <math>, Plus/minus<br><math>)은 점자에 있는지 알 수 없다
             if prev is not None and prev.find("del"):
                 continue  # 취소선(tally mark의 다섯째 막대)은 영문 글자로 나타낼 수 없다(M31)
+            if prev is not None and _lost_underline(prev, braille):
+                continue  # 밑줄 위치가 뜻인데 점자에 UEB 밑줄 기호가 없어 <u> 태그로 남길 수 없다(M33, Nemeth 15 5<u>89</u>)
             if prev is not None and (prev.name == "math" or (prev.name == "div" and _only_math(prev))):
                 print_text = text(prev)  # annotation의 TeX, 없으면 MathML 구조를 고정 규칙으로 LaTeX로
             elif prev is not None and prev.name == "p" and not prev.select(".braille") and text(prev):
@@ -415,6 +424,11 @@ def _paragraph_pairs(content: Tag) -> dict[int, tuple[str, str]]:
             continue  # 두 점자 예시 사이의 접속어(or), 점자에만 있는 글(x̄ is the mean of x, Solve … for z)
         if TYPEFORM.search(braille) and prev is not None and prev.name == "p":
             print_text = text_with_typeform(prev, braille) or print_text  # 서체 기호가 있으면 영문에 <b>·<i>·<u>(U13)
+            # Nemeth 서체가 영문 태그로 다 나타나지 않으면(사이트 강조 span 등, M36) 골든 원칙상 버린다.
+            # ⠨⠼는 # 기호이기도 하므로 영문의 # 수만큼 빼고 센다(x#y ↔ ⠭⠨⠼⠽)
+            nemeth_marks = len(NEMETH_TYPEFORM.findall(braille)) - print_text.count("#")
+            if nemeth_marks > 0 and nemeth_marks != len(re.findall(r"<[bi]>", print_text)):
+                continue
         pairs[id(p)] = (print_text, braille)
     return pairs
 
@@ -438,7 +452,7 @@ def _block_pairs(first: Tag) -> dict[int, tuple[str, str]] | None:
     pairs = {}
     for e, b in zip(eng, run):
         pt, bt = text(e), text(b)
-        if not same_word_count(pt, bt) or e.find("del") or _untagged_before_math(e):
+        if not same_word_count(pt, bt) or e.find("del") or _lost_underline(e, bt) or _untagged_before_math(e):
             return None
         pairs[id(b)] = (pt, bt)
     return pairs
@@ -457,7 +471,8 @@ def _braille_has_extra_words(print_text: str, braille: str) -> bool:
     """단어 수 검사를 건너뛰는 쌍(수식·숫자 영문)에서 점자에 영문에 없는 대문자 단어가 있으면 True(M27 보강).
     예: `\frac{1}{x} = …` ↔ `⠠⠎⠕⠇⠧⠑ …`(Solve). 영문에 대문자가 없을 때만 본다(검사용, 데이터는 만들지 않는다)."""
     skipped = "$" in print_text or (re.search(r"\d", print_text) and re.search(r"[=+×÷<>≤≥≠∙·−]", print_text))
-    if not skipped or re.search(r"[A-Z]", re.sub(r"(?<!\\)\$.*?(?<!\\)\$", "", print_text)):
+    # 수식 안의 대문자도 영문 대문자로 센다(TeX 명령 이름만 뺀다). 빼고 보면 Set A, H₂O의 대문자를 놓친다(M35)
+    if not skipped or re.search(r"[A-Z]", re.sub(r"\\[A-Za-z]+", "", print_text)):
         return False
     return any(re.fullmatch(r"⠠[⠁-⠿]{2,}[⠲⠂⠆⠒⠖⠦]?", w) and not w.startswith("⠠⠠") for w in words(braille))
 
@@ -489,16 +504,24 @@ def _untagged_before_math(el: Tag) -> bool:
 
 
 # 서체 기호(UEB 굵게 ⠘, 기울임 ⠨, 밑줄 ⠸ + 글자 ⠆/단어 ⠂/구절 ⠶). 영문 표시 <b> <i> <u>(U13)
-TYPEFORM = re.compile("[⠘⠨⠸][⠆⠂⠶]")
-TYPEFORM_TAGS = {"strong": ("b", "⠘"), "b": ("b", "⠘"), "em": ("i", "⠨"), "i": ("i", "⠨"), "u": ("u", "⠸")}
+# Nemeth 서체 기호: 굵게 ⠸⠰(글자)·⠸⠼(숫자), 기울임 ⠨⠰·⠨⠼(M36)
+TYPEFORM = re.compile("[⠘⠨⠸][⠆⠂⠶]|[⠸⠨][⠰⠼]")
+NEMETH_TYPEFORM = re.compile("[⠸⠨][⠰⠼]")
+TYPEFORM_TAGS = {"strong": ("b", "⠘[⠆⠂⠶]|⠸[⠰⠼]"), "b": ("b", "⠘[⠆⠂⠶]|⠸[⠰⠼]"),
+                 "em": ("i", "⠨[⠆⠂⠶⠰⠼]"), "i": ("i", "⠨[⠆⠂⠶⠰⠼]"), "u": ("u", "⠸[⠆⠂⠶]")}
+
+
+def _lost_underline(el: Tag, braille: str) -> bool:
+    """영문에 밑줄 <u>가 있는데 점자에 UEB 밑줄 기호가 없으면 True(M33). 밑줄을 영문에 나타낼 수 없다."""
+    return bool(el.find("u")) and not re.search(TYPEFORM_TAGS["u"][1], braille)
 
 
 def text_with_typeform(el: Tag, braille: str) -> str:
-    """서체 태그를 <b>·<i>·<u>로 남긴 영문. 같은 행 점자에 그 서체 기호가 있는 종류만 남긴다(U13)."""
+    """서체 태그를 <b>·<i>·<u>로 남긴 영문. 같은 행 점자에 그 서체 기호가 있는 종류만 남긴다(U13, Nemeth는 M36)."""
     el = copy.copy(el)
     for tag in el.find_all(list(TYPEFORM_TAGS)):
-        short, cell = TYPEFORM_TAGS[tag.name]
-        if re.search(re.escape(cell) + "[⠆⠂⠶]", braille) and tag.get_text().strip():
+        short, cells = TYPEFORM_TAGS[tag.name]
+        if re.search(cells, braille) and tag.get_text().strip():
             tag.insert_before(f"\x10{short}\x11")
             tag.insert_after(f"\x10/{short}\x11")
         tag.unwrap()

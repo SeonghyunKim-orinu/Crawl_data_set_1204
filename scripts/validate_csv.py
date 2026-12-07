@@ -12,13 +12,16 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+from scraper import paths  # noqa: E402  경로는 paths.py 한곳에서 정한다(현재 v3)
+
 HEADER = ["Section", "Print", "Braille"]
 
 
 def check(course: str, unit: str) -> list[tuple[str, bool, str]]:
-    out_dir = ROOT / "outputs_v2" / course / f"Unit_{unit}"
-    csv_path = out_dir / f"Chapter{unit}.tsv"
-    unit_dir = ROOT / "data" / "interim_v2" / course / f"unit{unit}"
+    csv_path = paths.output_csv(course, unit)
+    out_dir = csv_path.parent
+    unit_dir = paths.unit_dir(course, unit)
     results = []
 
     def add(name, ok, detail=""):
@@ -89,7 +92,7 @@ def check(course: str, unit: str) -> list[tuple[str, bool, str]]:
 def suspects(course: str, unit: str) -> list[str]:
     """사이트 불일치 의심 줄(FAIL 아님, 사용자가 눈으로 확인): 점자 단어 수가 영문 단어 수보다 적은 줄(M22).
     UEB는 축약이 있어도 단어 수가 영문과 거의 같다. 숫자·기호가 든 줄과 문장부호만 있는 영문 토큰(. . . —)은 세지 않는다."""
-    path = ROOT / "outputs_v2" / course / f"Unit_{unit}" / f"Chapter{unit}.tsv"
+    path = paths.output_csv(course, unit)
     if not path.exists():
         return []
     out = []
