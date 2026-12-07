@@ -1,0 +1,9 @@
+{"line": 1, "field": "print", "before": "$\\phi =\\frac{1+\\sqrt{5}}{2}$", "after": "φ=\\frac{1+\\sqrt{5}}{2}", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$i=\\sqrt{-1}$", "after": "i=\\sqrt{-1}", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$a\\circ b$", "after": "a∘b", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$ab\\parallel cd$", "after": "ab∥cd", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$BD\\perp EG$", "after": "BD⊥EG", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$\\angle Q\\neq \\angle R$", "after": "∠Q≠∠R", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$6+i\\sqrt{5}$", "after": "6+i\\sqrt{5}", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "${\\log }_{e}10=0.434$", "after": "{\\log }_{e}10=0.434", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$S=(n-2)\\pi$", "after": "S=(n-2)π", "reason": "math_marks_removed"}

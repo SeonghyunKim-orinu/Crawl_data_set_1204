@@ -1,0 +1,106 @@
+{
+  "course": "UEB_Foundation_Assessments",
+  "unit": "K",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebfa/shortkA",
+      "type": "reading",
+      "section": "Mia (ATOS 0.4)",
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebfa/shortkB",
+      "type": "reading",
+      "section": "Mud Play (ATOS 0.6)",
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 3,
+      "url": "/uebfa/shortkC",
+      "type": "reading",
+      "section": "Kit (ATOS 0.7)",
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "url": "/uebfa/shortkD",
+      "type": "reading",
+      "section": "Cats, Dogs, Fish, and Elephants (ATOS 0.7)",
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 5,
+      "url": "/uebfa/shortkE",
+      "type": "reading",
+      "section": "The Fox (ATOS 0.7)",
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=5, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "url": "/uebfa/shortkF",
+      "type": "reading",
+      "section": "Pat and Dad (ATOS 0.9)",
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 7,
+      "url": "/uebfa/wordlistkA",
+      "type": "reading",
+      "section": "LIST KA",
+      "expected_count": 15,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 8,
+      "url": "/uebfa/wordlistkB",
+      "type": "reading",
+      "section": "List KB",
+      "expected_count": 15,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

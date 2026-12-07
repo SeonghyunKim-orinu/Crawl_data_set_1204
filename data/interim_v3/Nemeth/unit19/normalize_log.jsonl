@@ -1,0 +1,5 @@
+{"line": 2, "field": "print", "before": "$y = 3\\cos 2x$", "after": "y = 3\\cos 2x", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$\\theta\\, = \\, 30{^\\circ}\\,\\therefore\\,\\sin\\theta\\, = \\,\\frac{1}{2}$", "after": "θ\\, = \\, 30{°\\,∴\\,\\sinθ\\, = \\,\\frac{1}{2}", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$\\frac{1}{cos}$", "after": "\\frac{1}{cos}", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$Log_{2}$ 16 = 4", "after": "Log₂ 16 = 4", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$i\\, = \\sqrt{- 1}$", "after": "i\\, = \\sqrt{- 1}", "reason": "math_marks_removed"}

@@ -1,0 +1,11 @@
+{"line": 1, "field": "print", "before": "$\\triangle$ $XYZ$", "after": "△ XYZ", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$4+4=\\square$", "after": "4+4=□", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$\\triangle XYZ$", "after": "△XYZ", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$4\\bigcirc 4=8$", "after": "4◯4=8", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$\\blacktriangle XYZ$", "after": "▲XYZ", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$2_{3}$", "after": "2₃", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$9^{2}$", "after": "9²", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "niacin is vitamin $B_{3}$", "after": "niacin is vitamin B₃", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$H_{2}O$", "after": "H₂O", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "A = $\\pi r^{2}$", "after": "A = πr²", "reason": "math_marks_removed"}
+{"line": 21, "field": "print", "before": "Vitamin $B_{12}$ is a supplement.", "after": "Vitamin B₁₂ is a supplement.", "reason": "math_marks_removed"}

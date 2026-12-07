@@ -1,0 +1,9 @@
+{"line": 10, "field": "print", "before": "Water: $H_{2}O$", "after": "Water: H₂O", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "Sugar: $C_{6}H_{12}O_{6}$", "after": "Sugar: C₆H₁₂O₆", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$Fe^{2+}+e^{1-}$", "after": "Fe²⁺+e¹⁻", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$Fe^{2+}$ = iron(II)", "after": "Fe²⁺ = iron(II)", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$_{1}^{1}H$", "after": "₁¹H", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "$_{13}^{27}{Al}^{3 +}$", "after": "₁₃²⁷Al³⁺", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$R \\rightarrow P$", "after": "R → P", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$R \\nrightarrow P$", "after": "R ↛ P", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$A + B\\ \\leftrightarrow C$", "after": "A + B\\ ↔ C", "reason": "math_marks_removed"}

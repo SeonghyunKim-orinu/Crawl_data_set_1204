@@ -1,0 +1,41 @@
+{
+  "course": "Nemeth",
+  "unit": "15",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit15a",
+      "type": "lesson",
+      "section": "Unit 15 Lines, Arrows, and Modifiers",
+      "expected_count": 8,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [
+        {
+          "index": 3,
+          "text": "1 2 3 4 5",
+          "cells": 5,
+          "auto_sentence": false
+        }
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=24",
+      "notes": "단어 수가 맞지 않아 제외 2건: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'Ṉ\\x012\\x02' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'Ṉ\\x012\\x02'"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/15",
+      "type": "skip",
+      "section": "Unit 15 – Lines, Arrows, and Modifiers Practice",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=28, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "사용자 지시로 제외"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

@@ -1,0 +1,20 @@
+{"line": 1, "field": "print", "before": "$Set\\ A = \\{ 1,\\ 2,\\ 3,\\ 4\\}$", "after": "Set\\ A = \\{ 1,\\ 2,\\ 3,\\ 4\\}", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$Set\\ B = \\{ 3,\\ 4,\\ 5\\}$", "after": "Set\\ B = \\{ 3,\\ 4,\\ 5\\}", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$A\\cap B=\\{3,4\\}$", "after": "A∩B=\\{3,4\\}", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$A\\cup B=\\{1,2,3,4,5\\}$", "after": "A∪B=\\{1,2,3,4,5\\}", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$B \\cup D = \\{\\ \\}$", "after": "B ∪ D = \\{\\ \\}", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$B \\cup D = \\ \\varnothing$", "after": "B ∪ D = \\ ∅", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$C\\subset B$", "after": "C⊂B", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$A\\supset C$", "after": "A⊃C", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$5\\in B$", "after": "5∈B", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$4\\in {A}^{'}\\cap {B}^{'}$", "after": "4∈{A}^{'}∩{B}^{'}", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$\\{x|x<5\\}$", "after": "\\{x|x<5\\}", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$4\\notin A$", "after": "4∉A", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$C\\neq 4$", "after": "C≠4", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "$Q=$ $\\text{rational numbers}$", "after": "Q= \\text{rational numbers}", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$\\text{Set of integers}$ $Z$", "after": "\\text{Set of integers} Z", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "$\\frac{2}{5}\\mathbb{\\ \\notin \\ Z}$", "after": "\\frac{2}{5}\\mathbb{\\ ∉ \\ Z}", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$(a,\\ b)$", "after": "(a,\\ b)", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$\\lbrack 5,\\ \\infty)$", "after": "[5,\\ ∞)", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$( - \\infty,\\ a\\rbrack$", "after": "( - ∞,\\ a]", "reason": "math_marks_removed"}
+{"line": 20, "field": "print", "before": "$F = \\{ y^{2}:1\\ \\leq y\\ \\geq 10\\}$", "after": "F = \\{ y²:1\\ ≤ y\\ ≥ 10\\}", "reason": "math_marks_removed"}

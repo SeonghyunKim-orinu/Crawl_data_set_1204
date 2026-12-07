@@ -1,0 +1,21 @@
+﻿Section	Print	Braille
+Unit 10 Set Notation	Set\ A = \{ 1,\ 2,\ 3,\ 4\}	⠠⠎⠑⠞⠀⠠⠁⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠸⠜
+Unit 10 Set Notation	Set\ B = \{ 3,\ 4,\ 5\}	⠠⠎⠑⠞⠀⠰⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜
+Unit 10 Set Notation	A∩B=\{3,4\}	⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜
+Unit 10 Set Notation	A∪B=\{1,2,3,4,5\}	⠠⠁⠨⠖⠠⠃⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜
+Unit 10 Set Notation	B ∪ D = \{\ \}	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸⠜
+Unit 10 Set Notation	B ∪ D = \ ∅	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚
+Unit 10 Set Notation	C⊂B	⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃
+Unit 10 Set Notation	A⊃C	⠠⠁⠀⠘⠜⠀⠰⠠⠉
+Unit 10 Set Notation	5∈B	⠼⠑⠀⠘⠑⠀⠰⠠⠃
+Unit 10 Set Notation	4∈{A}^{'}∩{B}^{'}	⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶
+Unit 10 Set Notation	\{x|x<5\}	⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜
+Unit 10 Set Notation	4∉A	⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁
+Unit 10 Set Notation	C≠4	⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙
+Unit 10 Set Notation	Q= \text{rational numbers}	⠈⠆⠰⠠⠟⠀⠐⠶⠀⠗⠁⠰⠝⠁⠇⠀⠝⠥⠍⠃⠻⠎
+Unit 10 Set Notation	\text{Set of integers} Z	⠠⠎⠑⠞⠀⠷⠀⠔⠞⠑⠛⠻⠎⠀⠈⠆⠰⠠⠵
+Unit 10 Set Notation	\frac{2}{5}\mathbb{\ ∉ \ Z}	⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵
+Unit 10 Set Notation	(a,\ b)	⠐⠣⠁⠂⠀⠰⠃⠐⠜
+Unit 10 Set Notation	[5,\ ∞)	⠨⠣⠼⠑⠂⠀⠼⠿⠐⠜
+Unit 10 Set Notation	( - ∞,\ a]	⠐⠣⠐⠤⠼⠿⠂⠀⠁⠨⠜
+Unit 10 Set Notation	F = \{ y²:1\ ≤ y\ ≥ 10\}	⠰⠰⠰⠠⠋⠀⠐⠶⠀⠸⠣⠽⠔⠼⠃⠒⠼⠁⠀⠸⠈⠣⠀⠽⠀⠸⠈⠜⠀⠼⠁⠚⠸⠜⠰⠄

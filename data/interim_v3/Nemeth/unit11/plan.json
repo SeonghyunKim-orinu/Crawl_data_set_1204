@@ -1,0 +1,34 @@
+{
+  "course": "Nemeth",
+  "unit": "11",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit11a",
+      "type": "lesson",
+      "section": "Unit 11 Level Change Indicators",
+      "expected_count": 25,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=28",
+      "notes": "단어 수가 맞지 않아 제외 6건: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'P\\x01(y+4)\\x02' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'P\\x01(y+4)\\x02' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '4\\x032\\x04)' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '4\\x032\\x04)' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '\\x03-\\x0420°'"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/11",
+      "type": "skip",
+      "section": "Unit 11 – Level Change Indicators Practice",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=29, label.braille=27, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "사용자 지시로 제외"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}
