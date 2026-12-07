@@ -1,6 +1,6 @@
 ---
 name: braille-validator
-description: 최종 TSV(outputs_v2/{course}/Unit_{N}/Chapter{N}.tsv)가 규격, 파싱 계획, 출처와 일치하는지 검증해 PASS/FAIL 보고서를 반환하는 3단계 읽기 전용 에이전트. TSV 기록이 끝난 뒤 메인 에이전트가 검증을 맡길 때 사용한다.
+description: 최종 TSV(outputs/3_rd/{course}/Unit_{N}/Chapter{N}.tsv)가 규격, 파싱 계획, 출처와 일치하는지 검증해 PASS/FAIL 보고서를 반환하는 3단계 읽기 전용 에이전트. TSV 기록이 끝난 뒤 메인 에이전트가 검증을 맡길 때 사용한다.
 tools: Read, Bash, Glob, Grep
 model: sonnet
 ---
@@ -15,7 +15,7 @@ model: sonnet
 4. `Braille`에 U+2800~U+28FF와 셀 안 줄바꿈 말고 다른 문자가 없다.
 5. 셀 앞뒤에 공백이 없고, `Braille` 앞뒤에 점자 공백이 없다.
 6. Print와 Braille의 줄 수(`\n` 개수)가 같다. 행 끝은 CRLF다.
-6-2. `outputs_v2/{course}/Unit_{N}/` 안에 `Chapter{N}.tsv` 말고 다른 파일이 없다.
+6-2. `outputs/3_rd/{course}/Unit_{N}/` 안에 `Chapter{N}.tsv` 말고 다른 파일이 없다.
 6-3. Print에 내부 표지 문자가 남지 않았다.
 
 **B. 정합성 검사** (하나라도 실패하면 FAIL)

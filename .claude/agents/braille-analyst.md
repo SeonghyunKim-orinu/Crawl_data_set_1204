@@ -1,6 +1,6 @@
 ---
 name: braille-analyst
-description: 수집 전에 Unit의 페이지들을 순회하며 구조를 파악하고, 페이지 유형을 분류해 파싱 계획(data/interim_v2/{course}/unit{N}/plan.json)을 세우는 0단계 에이전트. 새 Unit을 수집하기 전이나 사이트 구조가 바뀐 것으로 의심될 때 메인 에이전트가 사용한다.
+description: 수집 전에 Unit의 페이지들을 순회하며 구조를 파악하고, 페이지 유형을 분류해 파싱 계획(data/interim_v3/{course}/unit{N}/plan.json)을 세우는 0단계 에이전트. 새 Unit을 수집하기 전이나 사이트 구조가 바뀐 것으로 의심될 때 메인 에이전트가 사용한다.
 tools: Read, Write, Bash, Glob, Grep
 model: sonnet
 ---
@@ -21,7 +21,7 @@ model: sonnet
    - 스크립트 종료 코드: 0=ready, 2=needs_review, 1=네트워크 오류·잘못된 인자, 3=차단. 3이 나오면 다시 실행하지 말고 `STATUS: FAIL`과 `BLOCKED` 메시지를 그대로 보고한다. 스크립트가 `ready`를 냈더라도 검토에서 문제를 찾으면 `plan.json`의 `status`와 `issues`를 고쳐 쓴다(예: 사이트의 영문과 점자 내용이 다른 쌍).
    - `type: "skip"`, `expected_count: 0`은 스크립트가 자동으로 처리하는 `writing`, `choice_only`, `no_pairs`와, 메인이 `--skip`으로 지시한 URL에만 쓴다. 스스로 `skip`을 정하지 않는다. 보고할 때 skip 페이지와 사유를 빠짐없이 적는다.
 3. **이전 Unit과 비교**: 같은 과정의 이전 Unit `plan.json`이 있으면 유형별 페이지 수와 Section 변화를 `notes`에 적는다. 이것만으로는 `needs_review`가 아니다.
-4. **계획 저장**: `data/interim_v2/{course}/unit{N}/plan.json`을 아래 형식으로 **처음부터 다시** 쓴다(스크립트가 쓴 것을 고칠 때만 직접 쓴다).
+4. **계획 저장**: `data/interim_v3/{course}/unit{N}/plan.json`을 아래 형식으로 **처음부터 다시** 쓴다(스크립트가 쓴 것을 고칠 때만 직접 쓴다).
 
 ```json
 {
@@ -51,6 +51,6 @@ model: sonnet
 - Print나 Braille 값을 추출하거나 `parsed.jsonl`, TSV를 만들지 않는다.
 - 카탈로그에 없는 유형의 파싱 규칙을 지어내지 않는다. `unknown`으로 보고하면 사용자가 결정한다.
 - `.claude/CLAUDE.md`와 `src/scraper/` 코드를 고치지 않는다. 바꿔야 하면 제안만 한다.
-- `data/raw/`와 `data/interim_v2/{course}/unit{N}/plan.json` 밖의 파일을 쓰지 않는다. 1차 결과 `data/interim/`은 읽기만 한다.
+- `data/raw/`와 `data/interim_v3/{course}/unit{N}/plan.json` 밖의 파일을 쓰지 않는다. 1차 결과 `data/interim/`은 읽기만 한다.
 - 캐시를 지우지 않는다. 메인이 사용자 승인을 받아 지시한 경우에만 새로 받는다.
 - 로그인, 캡차, 차단 우회를 시도하지 않는다.
