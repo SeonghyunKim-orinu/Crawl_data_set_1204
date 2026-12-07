@@ -1,0 +1,8 @@
+# 데이터 파일은 줄바꿈을 바꾸지 않는다: CSV는 행 끝 CRLF와 셀 안 줄바꿈 LF를 구분해야 하고,
+# 원본 HTML 캐시와 중간 파일은 사이트·도구가 쓴 그대로 보존한다
+*.csv   -text
+*.tsv   -text
+*.jsonl -text
+*.json  -text
+data/** -text
+sample/** -text
