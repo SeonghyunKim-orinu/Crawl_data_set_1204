@@ -55,9 +55,9 @@ tests/                   # 네트워크 없이 캐시로 확인하는 테스트
 docs/
   targets.csv            # 수집 대상 페이지 목록 (course, unit, url, title)
   수정사항.md            # 수집 중 찾은 문제, 사용자 결정, 버전별 반영 상태
-  requirements.txt       # uv 없이 pip로 설치할 때
   COLLECTION_REPORT_20261207.md  # 2차 수집 결과 보고서(리눅스 세션)
-pyproject.toml, uv.lock, .python-version  # uv 프로젝트 설정(루트에 있어야 uv가 찾는다)
+pyproject.toml, uv.lock, .python-version  # uv 프로젝트 설정·패키지 목록(루트에 있어야 uv가 찾는다)
+requirements.txt         # uv 없이 pip로 설치할 때(uv.lock과 같은 버전, uv export로 만든다)
 sample/                  # 정답 예시 (읽기 전용)
 data/raw/                # 원본 HTML 캐시 (객관식 보기별 채점 결과 포함)
 data/interim/, outputs/1_st/   # v1: 1차 수집 중간 파일과 결과 (보존용)
@@ -74,16 +74,35 @@ uv sync                 # Python 3.14와 의존 패키지 설치
 uv run pytest -q        # 107개 통과해야 한다(네트워크 없음)
 ```
 
-- [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지를 새로 추가하지 않습니다.
+- [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지는 사용자 승인 후 `uv add`로만 추가하고, `requirements.txt`를 `uv export`로 다시 만듭니다.
 - **uv를 쓸 수 없으면** pip로 같은 버전을 설치합니다. Python 3.11.5 이상이 필요합니다(3.11~3.13에서 테스트 통과).
   ```bash
   python3 -m venv .venv && source .venv/bin/activate
-  pip install -r docs/requirements.txt
+  pip install -r requirements.txt
   export PYTHONPATH=src          # scraper 패키지를 찾게 한다
   python -m pytest -q            # 107개 통과 확인
   ```
   이후 이 문서의 `uv run python …` 명령은 `python …`으로 바꿔 실행합니다. `.claude/settings.json`의 명령 허용 목록은 `uv run` 기준이라 Claude Code가 실행 허가를 물을 수 있습니다.
 - 멀티 에이전트로 실행하려면 [Claude Code](https://claude.com/claude-code)가 필요합니다.
+
+### 패키지
+
+| 패키지 | 용도 | 지금 코드에서 |
+|---|---|---|
+| `requests` | HTTP 요청(GET, 채점 제출 POST). 세션 하나로 요청 간격·재시도·차단 감지를 지킨다 | 사용(`fetch.py`) |
+| `beautifulsoup4` + `lxml` | 받아 둔 HTML을 파싱해 영문·점자·수식(MathML)을 찾는다 | 사용(`pages.py`) |
+| `pytest` (dev) | 캐시만으로 도는 테스트 | 사용(`tests/`) |
+| **`playwright`** | 실제 브라우저(Chromium·Firefox·WebKit)를 코드로 띄워 조작하는 **동적 크롤링** 도구. 자바스크립트로 그려지는 내용, 버튼 클릭 뒤에 나타나는 내용(Answers, 채점 결과), 로그인 없이 볼 수 있는 상호작용 페이지를 브라우저가 본 그대로 가져온다. requests는 서버가 보낸 HTML만 받으므로 이런 내용은 못 본다 | 추가만 함(동적 수집 준비) |
+| **`scrapy`** | 대량 크롤링 **프레임워크**. 요청 대기열, 동시성·요청 간격(`DOWNLOAD_DELAY`, AutoThrottle), 재시도, robots.txt 준수, 결과 파이프라인을 한데 묶는다. 페이지를 "Spider" 클래스로 정의해 링크를 따라가며 수집한다. 기본은 정적 HTML만 받는다 | 추가만 함 |
+| **`scrapy-playwright`** | scrapy의 다운로드 처리기를 Playwright로 바꿔 주는 **연결 플러그인**. 요청에 `meta={"playwright": True}`를 붙이면 그 페이지만 브라우저로 열어 자바스크립트를 실행한 결과를 scrapy가 받는다. scrapy의 대기열·간격·파이프라인과 Playwright의 동적 렌더링을 함께 쓸 수 있다 | 추가만 함 |
+
+Playwright는 패키지와 별개로 **브라우저 실행 파일**이 필요합니다(사용자 폴더에 내려받음, 크롬 기준 약 150MB).
+```bash
+uv run playwright install chromium          # 브라우저 내려받기
+uv run playwright install-deps chromium     # Linux만: 브라우저가 쓰는 시스템 라이브러리 설치(관리자 권한)
+```
+
+동적 수집에도 **사이트 요청 규칙(아래 "주의 사항")이 그대로 적용됩니다**: 한 번에 페이지 하나, 2~3.5초 간격, 429·403·챌린지 페이지면 즉시 중단, 차단 우회 금지. scrapy를 쓸 때는 `CONCURRENT_REQUESTS = 1`, `DOWNLOAD_DELAY`(무작위 2~3.5초), `ROBOTSTXT_OBEY = True`로 맞춥니다. 수집 원칙(사이트에서 1:1로 확인되는 쌍만, 점자를 만들거나 번역하지 않음)도 같습니다.
 
 ## 실행 방법
 
