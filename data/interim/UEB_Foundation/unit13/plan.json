@@ -1,0 +1,37 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "13",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit13a",
+      "type": "lesson",
+      "section": "Unit 13 Typeform Modes [UEB § 9.1.2]",
+      "expected_count": 12,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=12",
+      "notes": "제외(점자 <p>가 둘로 나뉜 예문, 쌍 불확정): 'Love the life you live. Live the life you love. Bob Marley'(점자 2문단), 'I prefer Time to Wall Street Journal.'(점자 2문단). 기호 설명표 3개(Type, Extent/Action, 2셀 표시자 표)와 공식표는 이름표/설명으로 제외, 'Typeform Mode + Extent...' 공식 줄 제외"
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/unit13b",
+      "type": "lesson",
+      "section": "Unit 13 More Modes: Capital and Grade 1 Passages [UEB §§ 5.4, 8.4-8.6]",
+      "expected_count": 1,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=10",
+      "notes": "제외(점자 <p>가 2~3문단으로 나뉜 예문 4개): 'He drove by the sign...'(2), 'For your spelling test...'(3), 'Some kids say the letters l m n o p...'(2), 'The sign said, BIG PARTY...'(2). 모드 공식표 2개 제외. 수집은 'You say hoTEL not HOtel.' 1개"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/practice/13",
+      "type": "practice",
+      "section": "Unit 13 Mode Practice",
+      "expected_count": 1,
+      "signals": "form=True, Question입력=28, label.braille=18, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출; 옮겨 쓰기 Question11만(Question1,3,5,7,8,9는 객관식)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 12과 다름: {'lesson': 2, 'practice': 1, 'reading': 1, 'skip': 1} -> {'lesson': 2, 'practice': 1} | 이전 Unit 12 대비: reading(unit12reading), writing(skip) 페이지 없음. 주제: 서체 모드(typeform) 표시자와 대문자/grade 1 passage 모드. 영문에 축약 괄호, 약자 설명 줄, 수식, 통화 $ 없음. 점자 구성요소 일부(예: ⠨⠶)는 설명 표 안이라 제외",
+  "issues": []
+}

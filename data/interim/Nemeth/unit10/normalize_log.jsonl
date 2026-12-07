@@ -1,0 +1,2 @@
+{"line": 8, "field": "print", "before": "5 < 5.1 therefore 500 < 510", "after": "$5 < 5.1$ therefore $500 < 510$", "reason": "math_to_latex"}
+{"line": 15, "field": "braille", "before": "⠠⠉⠕⠍⠏⠜⠑⠀⠸⠩⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠋⠀⠠⠄⠞⠕⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠛ ⠸⠱⠲", "after": "⠠⠉⠕⠍⠏⠜⠑⠀⠸⠩⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠋⠀⠠⠄⠞⠕⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠛⠀⠸⠱⠲", "reason": "ascii_space_to_braille_space"}

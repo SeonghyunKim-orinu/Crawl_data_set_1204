@@ -1,0 +1,36 @@
+{
+  "course": "Nemeth",
+  "unit": "20",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit20a",
+      "type": "lesson",
+      "section": "Unit 20 Chemistry",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=26",
+      "notes": "단어 수가 맞지 않아 제외 9건: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'Al(OH)\\x013\\x02' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'Ni(NO\\x013\\x02)\\x012\\x02' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'Ni(NO\\x013\\x02)\\x012\\x02' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'Li(g)+energy→Li\\x03+\\x04(g)+e\\x03-\\x04' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'Li(g)+energy→Li\\x03+\\x04(g)+e\\x03-\\x04'; 사용자 결정으로 제외: ⠠⠝⠁⠠⠓⠠⠉⠠⠕⠒ / ⠠⠞⠺⠕⠀⠓⠽⠙⠗⠕⠛⠢⠎⠀⠯⠀⠐⠕⠀⠕⠭⠽⠛⠢⠀⠍⠁⠅⠑⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱⠲ / ⠸⠩⠀⠠⠓⠬⠠⠓⠬⠠⠕⠀⠨⠅⠀⠠⠓⠆⠠⠕⠀⠸⠱ / ⠠⠺⠁⠞⠻⠒⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱ / ⠠⠉⠜⠃⠕⠝⠤⠼⠁⠙⠒⠀⠸⠩⠀⠰⠖⠘⠂⠲⠐⠠⠉⠀⠸⠱ / ⠠⠎⠽⠝⠮⠞⠊⠉⠀⠠⠥⠗⠁⠝⠊⠥⠍⠒⠀⠸⠩⠀⠰⠔⠆⠘⠆⠒⠆⠐⠠⠥⠀⠸⠱",
+      "exclude": [
+        "⠠⠝⠁⠠⠓⠠⠉⠠⠕⠒",
+        "⠠⠞⠺⠕⠀⠓⠽⠙⠗⠕⠛⠢⠎⠀⠯⠀⠐⠕⠀⠕⠭⠽⠛⠢⠀⠍⠁⠅⠑⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱⠲",
+        "⠸⠩⠀⠠⠓⠬⠠⠓⠬⠠⠕⠀⠨⠅⠀⠠⠓⠆⠠⠕⠀⠸⠱",
+        "⠠⠺⠁⠞⠻⠒⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱",
+        "⠠⠉⠜⠃⠕⠝⠤⠼⠁⠙⠒⠀⠸⠩⠀⠰⠖⠘⠂⠲⠐⠠⠉⠀⠸⠱",
+        "⠠⠎⠽⠝⠮⠞⠊⠉⠀⠠⠥⠗⠁⠝⠊⠥⠍⠒⠀⠸⠩⠀⠰⠔⠆⠘⠆⠒⠆⠐⠠⠥⠀⠸⠱"
+      ]
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/20",
+      "type": "skip",
+      "section": "Unit 20 – Chemistry Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=30, label.braille=21, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "검토 내용: (1) 사용자 결정 제외 4건(NaHCO:, two hydrogens and an oxygen make H2O, H-H-O = H2O, Water:) 유지. (2) M12 규칙 밖 수식 자동 제외 5쌍(Al(OH)3 1쌍, Ni(NO3)2 2쌍, Li(g)+energy 2쌍: 첨자 단어에 다른 문자가 있음). (3) practice/20은 객관식만 있어 skip(수집 원칙). (4) M34로 동위원소 2쌍 추가 제외(Carbon-14, Synthetic Uranium): 원본 MathML이 mfrac linethickness=0(선 없이 쌓은 질량수·원자번호)인데 mathml_to_tex가 \frac{14}{6}C, \frac{232}{92}U로 바꿔 분수선이 생겨 영문 뜻이 달라짐. 메인 결정으로 이번 수집에서 제외.",
+  "issues": []
+}

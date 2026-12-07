@@ -1,0 +1,28 @@
+{
+  "course": "Nemeth",
+  "unit": "8",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit8a",
+      "type": "lesson",
+      "section": "Abbreviations",
+      "expected_count": 19,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=21",
+      "notes": "h1이 비어 있어 목차 제목을 Section으로 사용; 제외(M17, 수정사항.md 기존 유형): '3 teaspoons (tsp) = 1 tablespoon (tbsp)' 영문 7토큰 <-> 점자 두 줄 <p> '⠸⠩⠀⠼⠒⠀⠞⠑⠁⠎⠏⠕⠕⠝⠎⠀⠷⠞⠎⠏⠾⠀⠨⠅' + '⠼⠂⠀⠞⠁⠃⠇⠑⠎⠏⠕⠕⠝⠀⠷⠞⠃⠎⠏⠾⠀⠸⠱' (줄을 ⠀로 이으면 전환 기호 2개 빼고 7단어로 맞는 정상 쌍이나 현재 도구는 인접 점자 <p>를 세로 배치로 보고 버림. 재수집에서 M17 반영 시 되살아남); 설명 문단·'* Notice' 줄·UEB/Nemeth 예시 제목은 쌍 아님; 표 없음; <del>·<sup>·<sub> 없음; 수식 쌍 없음 (평문 전부)"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/8",
+      "type": "practice",
+      "section": "Unit 8 – Letters in Math (Abbreviations) Practice",
+      "expected_count": 2,
+      "signals": "form=True, Question입력=24, label.braille=20, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출; 옮겨 쓰기 Q2(⠼⠂⠀⠠⠠⠛⠃⠏⠀⠐⠅⠀⠼⠂⠀⠠⠠⠥⠎⠙), Q4(⠼⠂⠀⠠⠓⠵⠀⠨⠅⠀⠼⠂⠀⠠⠠⠉⠏⠎) 2개; 객관식 Q1,3,5,6,7,9(보기 3개)와 Yes/No Q8,Q10은 제외(U10·U12는 재수집 때 적용)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit 7과 구성 동일(lesson 1 + practice 1, Section 구성 같음). Unit 7: lesson 32, practice 2 / Unit 8: lesson 19, practice 2",
+  "issues": []
+}

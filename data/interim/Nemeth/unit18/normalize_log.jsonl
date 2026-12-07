@@ -1,0 +1,3 @@
+{"line": 8, "field": "print", "before": "{x | x<5}", "after": "{x | $x<5$}", "reason": "math_to_latex"}
+{"line": 9, "field": "print", "before": "a = b ∴ b = a", "after": "$a = b$ ∴ $b = a$", "reason": "math_to_latex"}
+{"line": 14, "field": "print", "before": "{2+2, 2+3, 2+4}", "after": "{$2+2$, $2+3$, $2+4$}", "reason": "math_to_latex"}

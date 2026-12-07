@@ -1,0 +1,64 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "15",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit15a",
+      "type": "lesson",
+      "section": "Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",
+      "expected_count": 39,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=9",
+      "notes": "점자 <p> 9개 모두 쌍으로 수집 + 표 30칸(in/en↔⠔/⠢, be/con/dis↔⠆/⠒/⠲, ea/bb/cc/ff/gg↔⠂⠆⠒⠖⠶ 10칸은 글자묶음 이름↔낱말부호 쌍; 예시 단어 20칸). 제외: 설명 문단 속 점자 예시 'distort (⠲⠞⠕⠗⠞) and distrust (⠲⠞⠗⠥⠌), but not dish (⠙⠊⠩) ...'(영문 문장에 점자가 섞인 설명 문단). 영문 속 괄호 (in) (ing) 등은 설명 문단에만 있어 수집 영문에는 없음"
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/15a",
+      "type": "practice",
+      "section": "Unit 15 Lower Groupsigns Practice",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=26, label.braille=16, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit15b",
+      "type": "lesson",
+      "section": "Unit 15 Shortform Words (Add G) [UEB § 10.9]",
+      "expected_count": 12,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=12",
+      "notes": "점자 <p> 12개 모두 쌍으로 수집. 제외: 6열 표(Word/Shortform/Braille, declare↔dcl↔⠙⠉⠇ 등)는 가로 배치 설명표라 수집하지 않음"
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/practice/15b",
+      "type": "practice",
+      "section": "Unit 15 Shortform Words Practice",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=18, label.braille=14, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 5,
+      "url": "/uebliterary/unit15reading",
+      "type": "reading",
+      "section": "Unit 15 Reading Workout ATOS 6.9",
+      "expected_count": 1,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0",
+      "notes": "영문에 통화 $500 포함(점자 ⠈⠎⠼⠑⠚⠚); 지문 1개(문단 하나)로 수집"
+    },
+    {
+      "order": 6,
+      "url": "/uebliterary/unit15writing",
+      "type": "skip",
+      "section": "Unit 15 Writing Workout",
+      "expected_count": 0,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04); h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit 14 대비: 유형별 페이지 수 동일(lesson 2, practice 2, reading 1, skip 1), Section 변동 없음. 주제: 낮은 낱말부호(be, con, dis, ea, bb, cc, ff, gg, in, en)와 shortform(add g: declare 등). 영문에 수식, 약자 설명 줄 없음. reading 영문에 통화 $500이 있고 점자는 ⠈⠎⠼⠑⠚⠚(달러 기호)이며 수식 아님(Print의 $…$ 구분자와 혼동 주의).",
+  "issues": []
+}

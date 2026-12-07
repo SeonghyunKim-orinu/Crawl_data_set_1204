@@ -1,0 +1,190 @@
+{
+  "course": "UEB_Foundation_Assessments",
+  "unit": "4",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebfa/practice/04_lp_assessment_a_musicaltheatercamp",
+      "type": "assessment",
+      "section": "Musical Theater Camp ATOS 4.0",
+      "expected_count": 3,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=21, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 2,
+      "url": "/uebfa/practice/04_lp_assessment_b_scarecrow",
+      "type": "assessment",
+      "section": "The Scarecrow ATOS 4.1",
+      "expected_count": 2,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=19, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 3,
+      "url": "/uebfa/practice/04_lp_assessment_c_collection",
+      "type": "assessment",
+      "section": "The Collection ATOS 4.1",
+      "expected_count": 3,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=28, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 4,
+      "url": "/uebfa/practice/04_lp_assessment_d_mold",
+      "type": "assessment",
+      "section": "Growing Mold ATOS 4.3",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=25, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 5,
+      "url": "/uebfa/practice/04_lp_assessment_e_playground",
+      "type": "assessment",
+      "section": "The Playground ATOS 4.7",
+      "expected_count": 3,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=28, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 6,
+      "url": "/uebfa/practice/04_lp_assessment_f_rainforest",
+      "type": "assessment",
+      "section": "The Rainforest ATOS 4.7",
+      "expected_count": 2,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=25, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 7,
+      "url": "/uebfa/practice/04_lp_assessment_g_macleansclass",
+      "type": "assessment",
+      "section": "Mr. Maclean's Class ATOS 4.7",
+      "expected_count": 3,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=21, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 8,
+      "url": "/uebfa/practice/04_lp_assessment_h_lighthouse",
+      "type": "assessment",
+      "section": "The Lighthouse ATOS 4.8",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=22, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 9,
+      "url": "/uebfa/short04A",
+      "type": "reading",
+      "section": "Marine Biologist (ATOS 4.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 10,
+      "url": "/uebfa/short04B",
+      "type": "reading",
+      "section": "Kangaroos (ATOS 4.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 11,
+      "url": "/uebfa/short04C",
+      "type": "reading",
+      "section": "Cotton (ATOS 4.5)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 12,
+      "url": "/uebfa/short04D",
+      "type": "reading",
+      "section": "Sewing (ATOS 4.7)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 13,
+      "url": "/uebfa/short04E",
+      "type": "reading",
+      "section": "Scrapbooking (ATOS 4.7)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=9, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 14,
+      "url": "/uebfa/short04F",
+      "type": "reading",
+      "section": "Bowling (ATOS 4.8)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 15,
+      "url": "/uebfa/wordlist04A",
+      "type": "reading",
+      "section": "LIST 4A",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 16,
+      "url": "/uebfa/wordlist04B",
+      "type": "reading",
+      "section": "List 4B",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 17,
+      "url": "/uebfa/audio/Dict_04_A",
+      "type": "dictation",
+      "section": "4th Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "낭독 표시 (comma)는 writer가 점자 확인 후 dictation_cue_removed로 지움. 3번 항목 끝에 마침표 없음(참고)"
+    },
+    {
+      "order": 18,
+      "url": "/uebfa/audio/Dict_04_B",
+      "type": "dictation",
+      "section": "4th Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 19,
+      "url": "/uebfa/practice/MC_04_A",
+      "type": "skip",
+      "section": "4th Grade A Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    },
+    {
+      "order": 20,
+      "url": "/uebfa/practice/MC_04_B",
+      "type": "skip",
+      "section": "4th Grade B Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

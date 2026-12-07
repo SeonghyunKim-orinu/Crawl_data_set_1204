@@ -1,0 +1,39 @@
+{
+  "course": "Nemeth",
+  "unit": "15",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit15a",
+      "type": "lesson",
+      "section": "Unit 15 Lines, Arrows, and Modifiers",
+      "expected_count": 8,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=24",
+      "notes": "단어 수가 맞지 않아 제외 2건: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'Ṉ\\x012\\x02' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'Ṉ\\x012\\x02'; 사용자 결정으로 제외: ⠐ / ⠠⠑⠠⠋ / ⠣ / ⠫⠕ / ⠻ / ⠼⠢⠐⠦⠔⠩⠱⠻ / ⠐⠢⠦⠩⠱⠻⠔ / ⠼⠢⠦⠩⠱⠔ / ⠭⠽⠵⠩⠱\n[analyst 사유] 제외 5건(⠐ ⠠⠑⠠⠋ ⠣ ⠫⠕ ⠻): 표의 번호 머리글 1~5 ↔ 구성요소 점자 칸, 인쇄 대응 없는 설명용 라벨. 제외 4건(⠼⠢⠐⠦⠔⠩⠱⠻ ⠐⠢⠦⠩⠱⠻⠔ ⠼⠢⠦⠩⠱⠔ ⠭⠽⠵⠩⠱): 영문의 밑줄 <u>(5<u>89</u>, <u>58</u>9, 5<u>8</u>9, xy<u>z</u>)이 추출에서 빠져 영문 589·xyz가 같아지고 점자 뜻이 달라짐(M31과 같은 서식 소실). 자동 제외 Ṉ₂(<sub> 첨자, 규칙 밖). 점자만 있는 문단(영문 없음, 수식 변경 표시·가로 막대 예시 등)은 쌍이 아니라 미수집. 연습 페이지는 객관식(label for=QuestionN_choiceM)과 칸 채우기(Question3_0~3)뿐이라 skip. <del> 없음.",
+      "exclude": [
+        "⠐",
+        "⠠⠑⠠⠋",
+        "⠣",
+        "⠫⠕",
+        "⠻",
+        "⠼⠢⠐⠦⠔⠩⠱⠻",
+        "⠐⠢⠦⠩⠱⠻⠔",
+        "⠼⠢⠦⠩⠱⠔",
+        "⠭⠽⠵⠩⠱"
+      ]
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/15",
+      "type": "skip",
+      "section": "Unit 15 – Lines, Arrows, and Modifiers Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=28, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit14: lesson 6 + skip. Unit15: lesson 8 + skip(practice). Section 구성 동일.",
+  "issues": []
+}

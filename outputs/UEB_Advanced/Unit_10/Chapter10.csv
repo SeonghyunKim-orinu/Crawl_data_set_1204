@@ -1,0 +1,21 @@
+﻿Section,Print,Braille
+Unit 10 Set Notation,"$Set\ A = \{ 1,\ 2,\ 3,\ 4\}$",⠠⠎⠑⠞⠀⠠⠁⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠸⠜
+Unit 10 Set Notation,"$Set\ B = \{ 3,\ 4,\ 5\}$",⠠⠎⠑⠞⠀⠰⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜
+Unit 10 Set Notation,"$A\cap B=\{3,4\}$",⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜
+Unit 10 Set Notation,"$A\cup B=\{1,2,3,4,5\}$",⠠⠁⠨⠖⠠⠃⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜
+Unit 10 Set Notation,$B \cup D = \{\ \}$,⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸⠜
+Unit 10 Set Notation,$B \cup D = \ \varnothing$,⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚
+Unit 10 Set Notation,$C\subset B$,⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃
+Unit 10 Set Notation,$A\supset C$,⠠⠁⠀⠘⠜⠀⠰⠠⠉
+Unit 10 Set Notation,$5\in B$,⠼⠑⠀⠘⠑⠀⠰⠠⠃
+Unit 10 Set Notation,$4\in {A}^{'}\cap {B}^{'}$,⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶
+Unit 10 Set Notation,$\{x|x<5\}$,⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜
+Unit 10 Set Notation,$4\notin A$,⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁
+Unit 10 Set Notation,$C\neq 4$,⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙
+Unit 10 Set Notation,$Q=$ $\text{rational numbers}$,⠈⠆⠰⠠⠟⠀⠐⠶⠀⠗⠁⠰⠝⠁⠇⠀⠝⠥⠍⠃⠻⠎
+Unit 10 Set Notation,$\text{Set of integers}$ $Z$,⠠⠎⠑⠞⠀⠷⠀⠔⠞⠑⠛⠻⠎⠀⠈⠆⠰⠠⠵
+Unit 10 Set Notation,$\frac{2}{5}\mathbb{\ \notin \ Z}$,⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵
+Unit 10 Set Notation,"$(a,\ b)$",⠐⠣⠁⠂⠀⠰⠃⠐⠜
+Unit 10 Set Notation,"$\lbrack 5,\ \infty)$",⠨⠣⠼⠑⠂⠀⠼⠿⠐⠜
+Unit 10 Set Notation,"$( - \infty,\ a\rbrack$",⠐⠣⠐⠤⠼⠿⠂⠀⠁⠨⠜
+Unit 10 Set Notation,$F = \{ y^{2}:1\ \leq y\ \geq 10\}$,⠰⠰⠰⠠⠋⠀⠐⠶⠀⠸⠣⠽⠔⠼⠃⠒⠼⠁⠀⠸⠈⠣⠀⠽⠀⠸⠈⠜⠀⠼⠁⠚⠸⠜⠰⠄

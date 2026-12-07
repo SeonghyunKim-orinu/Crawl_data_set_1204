@@ -1,0 +1,19 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "13",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit13",
+      "type": "lesson",
+      "section": "Unit 13 Common Formulas and Equations",
+      "expected_count": 22,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=28",
+      "notes": "수집 22쌍(수식 TeX 쌍, 단어 수 검사 없음). 제외 2건(M17 유형, 화면 폭으로 점자가 여러 <p>로 나뉜 수식): Distance Formula(math d = sqrt(...) 점자 3줄), Binomial Expansion Formula of Rational Powers(math (1+x)^n = 1+... 점자 3줄). 이름표 p(Area of a Rectangle 등 21개)는 점자 예시의 제목이라 영문 쌍으로 쓰지 않음(수식 TeX가 영문). 점자만 있는 글 없음. 공간 배치 블록 없음. ce 명령 없음, 사용한 수식 명령은 모두 KaTeX 지원 목록에 있음(frac, sqrt, left, overrightarrow, mathrm, pm, tan, theta, ldots 등)."
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit(12)은 skip 2, 이번 Unit 13은 lesson 1(22쌍)뿐(Practice 페이지 없음, targets.csv에 1행). 합계 expected 22. 22쌍 전부 자동 비교(영문 TeX와 점자 구조) 및 앞 15개 눈으로 확인: 수식과 바로 뒤 점자가 같은 공식. 오쌍 없음.",
+  "issues": []
+}

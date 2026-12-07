@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "7",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit7",
+      "type": "lesson",
+      "section": "Unit 7 Constants and Other Common Math Symbols",
+      "expected_count": 9,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=23",
+      "notes": "9쌍 모두 TeX 원문 수식 + 점자 문단(φ, i=√-1, a∘b, ab∥cd, BD⊥EG, ∠Q≠∠R, 6+i√5, log_e 10=0.434, S=(n-2)π)로 영문·점자 의미 일치 확인. 제외 내역: 이전 Unit 7 검토와 동일. 주석(TeX) 없는 MathML 쌍 13개는 구조 변환 불가 또는 점자 불일치로 미수집, 기호 이름표/설명표 3개 제외(칸 단어 수 불일치), Note 문단(설명 속 점자) 제외, `Plus/minus minus/plus` 이름 쌍은 M13 '수식 앞의 태그 없는 글' 규칙(빈 span·<br> 건너뛰기 보완)으로 제외됨."
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/7a",
+      "type": "skip",
+      "section": "Unit 7 Practice: Constants and Less Common Math Symbols",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=32, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 plan의 Plus/minus 오쌍 issue 해결(M13 구현 보완). lesson 1 + skip 1(practice/7a choice_only).",
+  "issues": []
+}

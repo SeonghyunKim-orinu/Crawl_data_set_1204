@@ -1,0 +1,2 @@
+{"line": 1, "field": "print", "before": "¼", "after": "$\\frac{1}{4}$", "reason": "math_to_latex"}
+{"line": 2, "field": "print", "before": "1¼", "after": "$1\\frac{1}{4}$", "reason": "math_to_latex"}

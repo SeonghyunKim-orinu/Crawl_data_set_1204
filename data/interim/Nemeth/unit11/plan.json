@@ -1,0 +1,28 @@
+{
+  "course": "Nemeth",
+  "unit": "11",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit11a",
+      "type": "lesson",
+      "section": "Unit 11 Level Change Indicators",
+      "expected_count": 23,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=28",
+      "notes": "단어 수가 맞지 않아 제외 10건: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'P\\x01(y+4)\\x02' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'P\\x01(y+4)\\x02' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'log\\x0110' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'log\\x0110' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'X\\x032' || 검토: 23쌍 모두 영문·점자 의미 확인함(#1~23). 제외 5쌍은 HTML 첨자 단어에 괄호·문장부호 등 다른 문자가 있어 규칙상 제외(수정사항 M12와 같은 유형): `P<sub>(y+4)</sub>`, `Solve for x; log<sub>10 </sub>x`, `X<sub>…</sub>`계열(`X3 2`), `4<sup>2</sup>)`, `<sup>-</sup>20° F`. 정상 쌍이지만 규칙으로 빠진 것이라 재수집 때 규칙 보완 검토. 기타 제외: `* Without the MI…`, `(log is an abbreviated function name…)` 설명 문단은 점자 쌍 없음. #21 `a1`, #22 `B52`는 첨자가 아닌 기준선 표시자 예시라 평문이 맞음."
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/11",
+      "type": "skip",
+      "section": "Unit 11 – Level Change Indicators Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=29, label.braille=27, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04) (Question1~10 객관식 보기 라벨만, Question8은 True/False; 옮겨 쓰기 문항 없음)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit 10과 구성 동일: lesson 1 + practice(skip) 1. Section 새로 생김/빠짐 없음. --exclude 대상 없음(점자에만·영문에만 있는 쌍 없음).",
+  "issues": []
+}

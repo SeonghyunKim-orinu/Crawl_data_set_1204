@@ -1,0 +1,46 @@
+{
+  "course": "Nemeth",
+  "unit": "3",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit3a",
+      "type": "lesson",
+      "section": "Unit 3 Punctuation Indicator (PI)",
+      "expected_count": 8,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=8",
+      "notes": "쌍 8개 전수 확인(영문=점자 의미 일치, 점자 PI ⠸ 포함). 제외: 표 2개(PI 기호 이름표 `Punctuation Indicator`↔`⠸`, 문장부호 이름표 `Semicolon (;)`↔`⠆` 등: 기호 이름표/가로 설명표), 설명 문단 속 `* Notice… #1(period)`(설명문이라 쌍 아님, `(period)` 소괄호는 설명문 안에만 있고 점자 쌍에는 없음). 쌍 #4 `$2!`, #5 `$25?`의 `$`는 달러 기호(M6, 점자 ⠈⠎)."
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/3a",
+      "type": "skip",
+      "section": "Unit 3 – Punctuation Indicator Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=32, label.braille=15, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04); 보기 선택·짝짓기(Question1·5 text 입력 `Question1_0` 등, 점자 기호 짝 맞추기)만 있고 옮겨 쓰기(`for=QuestionN`) 문항 없음"
+    },
+    {
+      "order": 3,
+      "url": "/nemeth/unit3b",
+      "type": "lesson",
+      "section": "Unit 3 Grouping Symbols in Nemeth Code",
+      "expected_count": 16,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=21",
+      "notes": "쌍 16개 전수 확인. 영문 소괄호/대괄호/중괄호는 모두 점자 ⠷⠾ ⠈⠷⠈⠾ ⠨⠷⠨⠾에 대응하므로 내용(학습용 표시 아님): `(1)`, `Is three times(x) four equal(=) to 12?` 등 그대로 둠. 제외(점자 5줄 블록): `10 + {15 ÷ [3 + (6-4)]}`…`13` 영문 5줄 뒤 점자 5줄이 이어진 풀이 단계 블록(공간 배치, 줄별 1:1 근거 없음, 앞 15개 쌍과 달리 문단 쌍 구조 아님). 제외: 문법표(Grouping Sign↔⠷ ⠾ 등 기호 이름표), 소제목·설명 문단(`Numbering`, `Parentheses first.` 등)."
+    },
+    {
+      "order": 4,
+      "url": "/nemeth/practice/3b",
+      "type": "practice",
+      "section": "Unit 3 – Grouping Symbols Practice",
+      "expected_count": 3,
+      "signals": "form=True, Question입력=24, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출; 옮겨 쓰기 Question8·9·10 점자 3개(⠈⠷⠦⠔⠆⠈⠾, ⠼⠲⠷⠒⠦⠾, ⠨⠷⠂⠴⠠⠀⠆⠴⠠⠀⠒⠴⠨⠾) 확인. 짝짓기 Question4(3칸)와 객관식은 제외. 채점 POST 캐시가 아직 없어 정답 영문은 parser 단계에서 확인"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 2과 다름: {'lesson': 1, 'practice': 2, 'skip': 1} -> {'lesson': 2, 'practice': 1, 'skip': 1} | 이전 Unit(unit2: lesson 13+practice 3, practice 2+... skip unit2b)과 구성 다름: Section 새로 생김 없음, 연습 3a는 짝짓기·객관식만이라 skip.",
+  "issues": []
+}

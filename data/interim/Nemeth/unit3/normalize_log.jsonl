@@ -1,0 +1,7 @@
+{"line": 1, "field": "print", "before": "4x4 = x; x =", "after": "$4\\times 4 = x$; $x =$", "reason": "math_to_latex"}
+{"line": 3, "field": "print", "before": "1. 5+5 =", "after": "1. $5+5 =$", "reason": "math_to_latex"}
+{"line": 14, "field": "print", "before": "(3+4)(5-2)", "after": "($3+4$)($5-2$)", "reason": "math_to_latex"}
+{"line": 15, "field": "print", "before": "5(2+5) = 35", "after": "5($2+5$) = 35", "reason": "math_to_latex"}
+{"line": 22, "field": "print", "before": "2 + (6-4)", "after": "2 + ($6-4$)", "reason": "math_to_latex"}
+{"line": 23, "field": "print", "before": "12 ÷ [2 + (6-4)]", "after": "12 ÷ [2 + ($6-4$)]", "reason": "math_to_latex"}
+{"line": 24, "field": "print", "before": "25 + {12 ÷ [2 + (6-4)]}", "after": "25 + {12 ÷ [2 + ($6-4$)]}", "reason": "math_to_latex"}

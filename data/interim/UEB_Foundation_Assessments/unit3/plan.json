@@ -1,0 +1,190 @@
+{
+  "course": "UEB_Foundation_Assessments",
+  "unit": "3",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebfa/practice/03_lp_assessment_a_gardenfriend",
+      "type": "assessment",
+      "section": "A Garden Friend ATOS 3.0",
+      "expected_count": 2,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=22, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 2,
+      "url": "/uebfa/practice/03_lp_assessment_b_seedtravels",
+      "type": "assessment",
+      "section": "A Seed Travels ATOS 3.0",
+      "expected_count": 2,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=20, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 3,
+      "url": "/uebfa/practice/03_lp_assessment_c_peanuts",
+      "type": "assessment",
+      "section": "The Peanuts ATOS 3.1",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=22, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 4,
+      "url": "/uebfa/practice/03_lp_assessment_d_applesauce",
+      "type": "assessment",
+      "section": "Applesauce ATOS 3.2",
+      "expected_count": 12,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=21, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 5,
+      "url": "/uebfa/practice/03_lp_assessment_e_packedbeach",
+      "type": "assessment",
+      "section": "The Packed Beach ATOS 3.4",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=17, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 6,
+      "url": "/uebfa/practice/03_lp_assessment_f_thor",
+      "type": "assessment",
+      "section": "Thor ATOS 3.7",
+      "expected_count": 3,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=18, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 7,
+      "url": "/uebfa/practice/03_lp_assessment_g_maze",
+      "type": "assessment",
+      "section": "The Maze ATOS 3.5",
+      "expected_count": 3,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=20, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 8,
+      "url": "/uebfa/practice/03_lp_assessment_h_wildflowers",
+      "type": "assessment",
+      "section": "Wildflowers ATOS 3.8",
+      "expected_count": 2,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=22, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 9,
+      "url": "/uebfa/short03A",
+      "type": "reading",
+      "section": "The Baseball Game (ATOS 3.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 10,
+      "url": "/uebfa/short03B",
+      "type": "reading",
+      "section": "Hail (ATOS 3.2)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 11,
+      "url": "/uebfa/short03C",
+      "type": "reading",
+      "section": "The Clown (ATOS 3.3)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 12,
+      "url": "/uebfa/short03D",
+      "type": "reading",
+      "section": "The Parade (ATOS 3.4)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=6, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 13,
+      "url": "/uebfa/short03E",
+      "type": "reading",
+      "section": "The Fabulous Flamingo (ATOS 3.8)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 14,
+      "url": "/uebfa/short03F",
+      "type": "reading",
+      "section": "Orca Whales (ATOS 3.8)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=8, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 15,
+      "url": "/uebfa/wordlist03A",
+      "type": "reading",
+      "section": "LIST 3A",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 16,
+      "url": "/uebfa/wordlist03B",
+      "type": "reading",
+      "section": "List 3B",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 17,
+      "url": "/uebfa/audio/Dict_03_A",
+      "type": "dictation",
+      "section": "3rd Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 18,
+      "url": "/uebfa/audio/Dict_03_B",
+      "type": "dictation",
+      "section": "3rd Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 19,
+      "url": "/uebfa/practice/MC_03_A",
+      "type": "skip",
+      "section": "3rd Grade A Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    },
+    {
+      "order": 20,
+      "url": "/uebfa/practice/MC_03_B",
+      "type": "skip",
+      "section": "3rd Grade B Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

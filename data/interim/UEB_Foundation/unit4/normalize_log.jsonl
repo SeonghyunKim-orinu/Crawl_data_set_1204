@@ -1,0 +1,14 @@
+{"line": 1, "field": "print", "before": "5+6", "after": "$5+6$", "reason": "math_to_latex"}
+{"line": 2, "field": "print", "before": "10-2", "after": "$10-2$", "reason": "math_to_latex"}
+{"line": 3, "field": "print", "before": "100x52", "after": "$100\\times 52$", "reason": "math_to_latex"}
+{"line": 4, "field": "print", "before": "7∙8", "after": "$7\\cdot 8$", "reason": "edge_braille_space,math_to_latex"}
+{"line": 4, "field": "braille", "before": "⠀⠼⠛⠐⠲⠼⠓", "after": "⠼⠛⠐⠲⠼⠓", "reason": "edge_braille_space,math_to_latex"}
+{"line": 5, "field": "print", "before": "25÷5", "after": "$25\\div 5$", "reason": "math_to_latex"}
+{"line": 6, "field": "print", "before": "9=5+4", "after": "$9=5+4$", "reason": "math_to_latex"}
+{"line": 7, "field": "print", "before": "24∙8=", "after": "$24\\cdot 8=$", "reason": "math_to_latex"}
+{"line": 8, "field": "print", "before": "33÷3=11", "after": "$33\\div 3=11$", "reason": "math_to_latex"}
+{"line": 9, "field": "print", "before": "true or false 6x6<38", "after": "true or false $6\\times 6<38$", "reason": "math_to_latex"}
+{"line": 10, "field": "print", "before": "a+3>7", "after": "$a+3>7$", "reason": "math_to_latex"}
+{"line": 12, "field": "print", "before": "59+72 = 131", "after": "$59+72 = 131$", "reason": "math_to_latex"}
+{"line": 13, "field": "print", "before": "27-15 > 10", "after": "$27-15 > 10$", "reason": "math_to_latex"}
+{"line": 14, "field": "print", "before": "8x4 = 32", "after": "$8\\times 4 = 32$", "reason": "math_to_latex"}

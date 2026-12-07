@@ -1,0 +1,13 @@
+{"section": "Unit 21 Common Formulas and Equations", "print": "$A=lw$", "braille": "⠠⠁⠀⠨⠅⠀⠇⠺", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "$A=\\frac{1}{2}bh$", "braille": "⠠⠁⠀⠨⠅⠀⠹⠂⠌⠆⠼⠃⠓", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "$A=\\pi {r}^{2}$", "braille": "⠠⠁⠀⠨⠅⠀⠨⠏⠗⠘⠆", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "$C=2\\pi r$", "braille": "⠠⠉⠀⠨⠅⠀⠼⠆⠨⠏⠗", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "${a}^{2}+{b}^{2}={c}^{2}$", "braille": "⠁⠘⠆⠐⠬⠃⠘⠆⠀⠨⠅⠀⠉⠘⠆", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "${a}^{n}{a}^{m}={a}^{n+m}$", "braille": "⠁⠘⠝⠐⠁⠘⠍⠀⠨⠅⠀⠁⠘⠝⠬⠍", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "$\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}$", "braille": "⠹⠁⠌⠃⠼⠬⠹⠉⠌⠙⠼⠀⠨⠅⠀⠹⠁⠙⠬⠃⠉⠌⠃⠙⠼", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "$\\frac{a}{b}\\times \\frac{c}{d}=\\frac{ac}{bd}$", "braille": "⠹⠁⠌⠃⠼⠈⠡⠹⠉⠌⠙⠼⠀⠨⠅⠀⠹⠁⠉⠌⠃⠙⠼", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "${a}^{-n}=\\frac{1}{{a}^{n}}$", "braille": "⠁⠘⠤⠝⠀⠨⠅⠀⠹⠂⠌⠁⠘⠝⠼", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "$m=\\frac{{y}_{2}-{y}_{1}}{{x}_{2}-{x}_{1}}$", "braille": "⠍⠀⠨⠅⠀⠹⠽⠆⠤⠽⠂⠌⠭⠆⠤⠭⠂⠼", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "$m=\\frac{\\Delta y}{\\Delta x}$", "braille": "⠍⠀⠨⠅⠀⠹⠨⠠⠙⠽⠌⠨⠠⠙⠭⠼", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "$x=\\frac{-b\\pm \\sqrt{{b}^{2}-4ac}}{2a}$", "braille": "⠭⠀⠨⠅⠀⠹⠤⠃⠬⠤⠜⠃⠘⠆⠐⠤⠲⠁⠉⠻⠌⠆⠁⠼", "source_url": "/nemeth/unit21b"}
+{"section": "Unit 21 Common Formulas and Equations", "print": "$\\tan \\theta =\\frac{\\sin \\theta }{\\cos \\theta }$", "braille": "⠞⠁⠝⠀⠨⠹⠀⠨⠅⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼", "source_url": "/nemeth/unit21b"}

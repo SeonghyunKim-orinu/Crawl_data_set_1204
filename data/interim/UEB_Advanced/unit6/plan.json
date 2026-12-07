@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "6",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit6",
+      "type": "lesson",
+      "section": "Unit 6 Angles and Arrows and Greek Letters",
+      "expected_count": 18,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=21",
+      "notes": "수집 18쌍(눈 확인: 영문/TeX와 점자 의미 일치, 이름표·접속어·대안 전사 쌍 없음). 제외: ①TeX 주석 없는 MathML 중 변환표에 없는 기호(∡ 측정각, ⦝ 직각, ⇀) 3쌍: `∡A=60°`, `∡A+∡B=⦝C`, `⇀x`(M18① 알려진 유형). ②태그 없는 글+점자 쌍 4개(`Letter a: ⠁`, `alpha: ⠨⠁`, `Capital letter B: ⠠⠃`, `capital beta: ⠠⠨⠃`): 설명문+점자 예시라 단어 수 불일치로 제외(M18②). ③기호 이름표 표 4개(Angle∠↔⠸⠪ 등, Arrow Indicator, 화살표 이름표, Shafts, Greek letter indicator) 및 그리스 문자 표(α↔⠨⠁ alpha …): 기호·글자 이름표(U2/M11). 설명 문단·Note 문단은 점자 없음."
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/6a",
+      "type": "skip",
+      "section": "Unit 6 Practice: Angles and Arrows and Greek Letters",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=23, label.braille=9, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "옮겨 쓰기 문항(for=QuestionN인 label.braille) 없음. 문항은 객관식(QuestionN_choiceM)과 Yes/No뿐이라 choice_only로 skip(U10·U12는 재수집 때 별도 적용)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit 5와 구성 동일(lesson 1 + practice 1[skip]), Section 변동 없음.",
+  "issues": []
+}

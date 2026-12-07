@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "3",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit3",
+      "type": "lesson",
+      "section": "Unit 3 Complex Fractions",
+      "expected_count": 11,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=17",
+      "notes": "수집 11쌍(¼, 1¼, 수식 TeX 쌍 9개)을 영문·점자 의미 대조로 모두 확인함. 제외: ① 표(이름표) opening indicator/numerator/fraction line/denominator 1건(단어 수 불일치), ② 기호 설명표 General Fraction Open/Close indicator/line/Continuation indicator(가로 설명표), ③ 점자 단독 문단 ⠰⠷⠁⠨⠌⠃⠰⠾(표 아래 예시, 앞 영문 없음), ④ Run-overs 예시 2건(점자 2줄 배치, 세로 블록으로 제외), ⑤ 접속어 한 단어 문단 `or`↔⠰⠰⠷⠁⠐⠖⠃⠨⠌⠉⠾(사용자 결정 2026-12-07). 수식 앞 태그 없는 글 없음, HTML 첨자 없음, 통화 $ 없음. TeX의 `\\ ` 공백 명령은 원문 그대로. 단원 주제: 복합 분수(general fraction ⠷ ⠨⠌ ⠾) 점자 표기"
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/3a",
+      "type": "skip",
+      "section": "Unit 3 Practice: Complex Fractions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=29, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit 2는 lesson 13 + practice skip 0; Unit 3은 lesson 1쪽 + choice_only skip 1쪽(practice/3a, 객관식 29입력). Section 변동 없음.",
+  "issues": []
+}

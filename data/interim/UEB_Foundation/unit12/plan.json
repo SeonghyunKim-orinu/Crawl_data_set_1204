@@ -1,0 +1,55 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "12",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit12a",
+      "type": "lesson",
+      "section": "Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",
+      "expected_count": 19,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=3",
+      "notes": "제외: 첫 표(기호 이름표: upon ⠘⠥ (dots 4-5) u 등 계약 설명표, 칸 수 불일치); 설명 문단(점자 섞인 영문 설명 3개). 포함: 단어 전사 표 3개 16칸 + 문단 쌍 3개"
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/unit12b",
+      "type": "lesson",
+      "section": "Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",
+      "expected_count": 22,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=3",
+      "notes": "제외: 첫 표(기호 이름표: cannot ⠸⠉ (dots 4-5-6) c 등); 설명 문단 3개(Exception 예문 포함). 포함: 단어 전사 표 3개 19칸 + 문단 쌍 3개"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/practice/12",
+      "type": "practice",
+      "section": "Unit 12 More Initial Letter Contractions Practice",
+      "expected_count": 2,
+      "signals": "form=True, Question입력=29, label.braille=14, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/unit12reading",
+      "type": "reading",
+      "section": "Unit 12 Reading Workout ATOS 5.9",
+      "expected_count": 1,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0",
+      "notes": "영문 문단 1개와 점자 1덩어리(<div.braille> 줄 나뉨) 단어 수 맞춤 1쌍"
+    },
+    {
+      "order": 5,
+      "url": "/uebliterary/unit12writing",
+      "type": "skip",
+      "section": "Unit 12 Writing Workout",
+      "expected_count": 0,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04); h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 11과 다름: {'lesson': 2, 'practice': 2, 'reading': 1, 'skip': 1} -> {'lesson': 2, 'practice': 1, 'reading': 1, 'skip': 1} | 단원 주제: 초성 약자(dots 4-5 / 4-5-6 표시자). 영문에 축약 괄호·약자 설명 줄·수식·통화 $ 없음. Unit 11 대비 practice 페이지 1개(practice/12, 옮겨 쓰기 2문항: Question1, Question6; 객관식·일치·예/아니오 문항 제외). 점자 문단 제외 없음(점자 <p> 여러 개 예문·목록·공간 배치·수식 없음).",
+  "issues": []
+}

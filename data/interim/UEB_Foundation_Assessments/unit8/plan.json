@@ -1,0 +1,190 @@
+{
+  "course": "UEB_Foundation_Assessments",
+  "unit": "8",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebfa/practice/08_lp_assessment_a_the_hero_of_the_plague",
+      "type": "assessment",
+      "section": "The Hero of the Plague (excerpt) ATOS 8.01",
+      "expected_count": 48,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=142, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 2,
+      "url": "/uebfa/practice/08_lp_assessment_b_how_to_tell_a_story",
+      "type": "assessment",
+      "section": "How to Tell a Story ATOS 8.07",
+      "expected_count": 10,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=55, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 3,
+      "url": "/uebfa/practice/08_lp_assessment_c_the_laborious_ant",
+      "type": "assessment",
+      "section": "The Laborious Ant ATOS 8.13",
+      "expected_count": 6,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=153, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 4,
+      "url": "/uebfa/practice/08_lp_assessment_d_excerpt_from_walden",
+      "type": "assessment",
+      "section": "Excerpt from WALDEN ATOS 8.26",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=22, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 5,
+      "url": "/uebfa/practice/08_lp_assessment_e_fallacy_of_success",
+      "type": "assessment",
+      "section": "The Fallacy of Success ATOS 8.45",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=55, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 3번(Publisher 줄 1개 건너뜀)"
+    },
+    {
+      "order": 6,
+      "url": "/uebfa/practice/08_lp_assessment_f_ten_years_in_india",
+      "type": "assessment",
+      "section": "Ten Years in India ATOS 8.01",
+      "expected_count": 3,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=3, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 3번(Publisher 줄 1개 건너뜀)"
+    },
+    {
+      "order": 7,
+      "url": "/uebfa/practice/08_lp_assessment_g_lines_written_from_home",
+      "type": "assessment",
+      "section": "Lines Written from Home ATOS 8.82",
+      "expected_count": 34,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=34, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 3번(Publisher 줄 1개 건너뜀)"
+    },
+    {
+      "order": 8,
+      "url": "/uebfa/practice/08_lp_assessment_h_stories_can_help_people_see",
+      "type": "assessment",
+      "section": "Stories Can Help People See ATOS 8.95",
+      "expected_count": 11,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=59, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 9,
+      "url": "/uebfa/short08A",
+      "type": "reading",
+      "section": "The Asteroid Belt (ATOS 8.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=12, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 10,
+      "url": "/uebfa/short08B",
+      "type": "reading",
+      "section": "The Cheerleading Uniform (ATOS 8.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=12, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 11,
+      "url": "/uebfa/short08C",
+      "type": "reading",
+      "section": "Casablanca (ATOS 8.2)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=14, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 12,
+      "url": "/uebfa/short08D",
+      "type": "reading",
+      "section": "Why Do Cats Purr (ATOS 8.4)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=13, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 13,
+      "url": "/uebfa/short08E",
+      "type": "reading",
+      "section": "Music without sound (ATOS 8.4)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=14, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 14,
+      "url": "/uebfa/short08F",
+      "type": "reading",
+      "section": "Thomas Edison (ATOS 8.9)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=12, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 1번(건너뜀 없음)"
+    },
+    {
+      "order": 15,
+      "url": "/uebfa/wordlist08A",
+      "type": "reading",
+      "section": "LIST 8A",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 2번(제목 LIST 8A 줄 제외)"
+    },
+    {
+      "order": 16,
+      "url": "/uebfa/wordlist08B",
+      "type": "skip",
+      "section": "LIST 8B",
+      "expected_count": 0,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=13, .colcontent=1, 점자전용<p>=0",
+      "notes": "사용자 결정(2026-12-04, decisions.md)으로 제외: 영문·점자 단어 목록이 달라 1:1 쌍을 확인할 수 없음"
+    },
+    {
+      "order": 17,
+      "url": "/uebfa/audio/Dict_08_A",
+      "type": "dictation",
+      "section": "8th Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 18,
+      "url": "/uebfa/audio/Dict_08_B",
+      "type": "dictation",
+      "section": "8th Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 19,
+      "url": "/uebfa/practice/MC_08_A",
+      "type": "skip",
+      "section": "8th Grade A Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    },
+    {
+      "order": 20,
+      "url": "/uebfa/practice/MC_08_B",
+      "type": "skip",
+      "section": "8th Grade B Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 7과 다름: {'assessment': 6, 'dictation': 2, 'reading': 7, 'skip': 5} -> {'assessment': 8, 'dictation': 2, 'reading': 7, 'skip': 3} | 맞춤 방법은 페이지 notes 참고. 4·5번 사용 페이지 없음.",
+  "issues": []
+}

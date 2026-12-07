@@ -1,0 +1,7 @@
+# Unit 9 사용자 결정
+
+## 2026-12-07 (analyst needs_review)
+- ① `/nemeth/unit9b` 6번째 쌍 Print `$\frac{a}{b} = \varphi$` ↔ Braille `⠠⠮⠀⠠⠛⠕⠇⠙⠢⠀⠠⠗⠁⠞⠊⠕⠀⠊⠎⠀⠸⠩⠀⠹⠁⠌⠃⠼⠀⠨⠅⠀⠨⠋⠀⠸⠱⠲`(점자에만 "The Golden Ratio is").
+  - 결정: **이 쌍만 --exclude**(Recommended). analyst를 `--exclude /nemeth/unit9b 점자`로 다시 실행.
+- ② `/nemeth/unit9a` 로마 숫자 표 3개(점자 행이 영문 행 위, 24쌍)는 추출 규칙 밖.
+  - 결정: **수집하지 않음**(Recommended). notes에만 남긴다.

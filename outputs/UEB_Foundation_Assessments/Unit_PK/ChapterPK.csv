@@ -1,0 +1,89 @@
+﻿Section,Print,Braille
+Hop up (ATOS 0.2),Hop up,⠠⠓⠕⠏⠀⠥⠏
+Hop up (ATOS 0.2),"Hop! Hop! Hop! Hop goes the frog.
+The frog jumps up.
+The frog jumps and hops.
+Up, up up!
+Up goes the frog.","⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠀⠛⠕⠑⠎⠀⠮⠀⠋⠗⠕⠛⠲
+⠠⠮⠀⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠥⠏⠲
+⠠⠮⠀⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠯⠀⠓⠕⠏⠎⠲
+⠠⠥⠏⠂⠀⠥⠏⠀⠥⠏⠖
+⠠⠥⠏⠀⠛⠕⠑⠎⠀⠮⠀⠋⠗⠕⠛⠲"
+Play (ATOS 0.3),Play,⠠⠏⠇⠁⠽
+Play (ATOS 0.3),"Do you like to play?
+I like to run.
+I like to run for fun.
+I like to run and play for fun.","⠠⠙⠀⠽⠀⠇⠀⠞⠕⠀⠏⠇⠁⠽⠦
+⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠲
+⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠀⠿⠀⠋⠥⠝⠲
+⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠀⠯⠀⠏⠇⠁⠽⠀⠿⠀⠋⠥⠝⠲"
+Who is that? (ATOS 0.3),Who is that?,⠠⠱⠕⠀⠊⠎⠀⠞⠦
+Who is that? (ATOS 0.3),"Who is that?
+That is dad.
+What is dad up to?
+Dad likes to play.
+Will dad play with me?
+Dad will play ball with me.","⠠⠱⠕⠀⠊⠎⠀⠞⠦
+⠠⠞⠀⠊⠎⠀⠙⠁⠙⠲
+⠠⠱⠁⠞⠀⠊⠎⠀⠙⠁⠙⠀⠥⠏⠀⠞⠕⠦
+⠠⠙⠁⠙⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠏⠇⠁⠽⠲
+⠠⠺⠀⠙⠁⠙⠀⠏⠇⠁⠽⠀⠾⠀⠍⠑⠦
+⠠⠙⠁⠙⠀⠺⠀⠏⠇⠁⠽⠀⠃⠁⠇⠇⠀⠾⠀⠍⠑⠲"
+Sad (ATOS 0.3),Sad,⠠⠎⠁⠙
+Sad (ATOS 0.3),"Jim is sad.
+He lost his big ball.
+The ball was fun.
+He has no ball to play with.
+What will Jim do?","⠠⠚⠊⠍⠀⠊⠎⠀⠎⠁⠙⠲
+⠠⠓⠑⠀⠇⠕⠌⠀⠦⠀⠃⠊⠛⠀⠃⠁⠇⠇⠲
+⠠⠮⠀⠃⠁⠇⠇⠀⠴⠀⠋⠥⠝⠲
+⠠⠓⠑⠀⠓⠁⠎⠀⠝⠕⠀⠃⠁⠇⠇⠀⠞⠕⠀⠏⠇⠁⠽⠀⠾⠲
+⠠⠱⠁⠞⠀⠺⠀⠠⠚⠊⠍⠀⠙⠦"
+What Pet will You Get? (ATOS 0.3),What Pet will You Get?,⠠⠱⠁⠞⠀⠠⠏⠑⠞⠀⠺⠀⠠⠽⠀⠠⠛⠑⠞⠦
+What Pet will You Get? (ATOS 0.3),"Do you like fish?
+Do you like dogs?
+Do you like cats?
+Do you like frogs?
+What pet will you get?","⠠⠙⠀⠽⠀⠇⠀⠋⠊⠩⠦
+⠠⠙⠀⠽⠀⠇⠀⠙⠕⠛⠎⠦
+⠠⠙⠀⠽⠀⠇⠀⠉⠁⠞⠎⠦
+⠠⠙⠀⠽⠀⠇⠀⠋⠗⠕⠛⠎⠦
+⠠⠱⠁⠞⠀⠏⠑⠞⠀⠺⠀⠽⠀⠛⠑⠞⠦"
+The fox in the box (ATOS 0.3),The fox in the box,⠠⠮⠀⠋⠕⠭⠀⠔⠀⠮⠀⠃⠕⠭
+The fox in the box (ATOS 0.3),"Look! A fox.
+The fox is in a box.
+The fox is asleep.
+He likes to sleep in the box.","⠠⠇⠕⠕⠅⠖⠀⠠⠁⠀⠋⠕⠭⠲
+⠠⠮⠀⠋⠕⠭⠀⠊⠎⠀⠔⠀⠁⠀⠃⠕⠭⠲
+⠠⠮⠀⠋⠕⠭⠀⠊⠎⠀⠁⠎⠇⠑⠑⠏⠲
+⠠⠓⠑⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠎⠇⠑⠑⠏⠀⠔⠀⠮⠀⠃⠕⠭⠲"
+LIST PKA,at,⠁⠞
+LIST PKA,leg,⠇⠑⠛
+LIST PKA,wax,⠺⠁⠭
+LIST PKA,zap,⠵⠁⠏
+LIST PKA,nut,⠝⠥⠞
+LIST PKA,or,⠕⠗
+LIST PKA,job,⠚⠕⠃
+LIST PKA,sits,⠎⠊⠞⠎
+LIST PKA,had,⠸⠓
+LIST PKA,by,⠃⠽
+LIST PKA,words,⠘⠺⠎
+LIST PKA,be,⠆
+LIST PKA,this,⠹
+LIST PKA,have,⠓
+LIST PKA,from,⠋
+List PKB,we,⠺⠑
+List PKB,but,⠃
+List PKB,not,⠝
+List PKB,what,⠱⠁⠞
+List PKB,all,⠁⠇⠇
+List PKB,were,⠶
+List PKB,when,⠱⠢
+List PKB,vet,⠧⠑⠞
+List PKB,one,⠐⠕
+List PKB,cup,⠉⠥⠏
+List PKB,nap,⠝⠁⠏
+List PKB,sip,⠎⠊⠏
+List PKB,your,⠽⠗
+List PKB,can,⠉
+List PKB,rub,⠗⠥⠃

@@ -1,0 +1,30 @@
+﻿Section,Print,Braille
+Unit 9 Functions,$\sin 39$,⠎⠔⠼⠉⠊
+Unit 9 Functions,$\sin x + 2$,⠎⠔⠀⠭⠐⠖⠼⠃
+Unit 9 Functions,$3\sin x$,⠼⠉⠎⠊⠝⠀⠰⠭
+Unit 9 Functions,$\sin(x + 2)$,⠎⠔⠐⠣⠭⠐⠖⠼⠃⠜
+Unit 9 Functions,$\sin X$,⠎⠔⠠⠭
+Unit 9 Functions,$\frac{1}{\cos\theta}$,⠰⠷⠼⠁⠨⠌⠉⠕⠎⠨⠹⠾
+Unit 9 Functions,$\sin\frac{\pi}{15}$,⠎⠔⠰⠷⠨⠏⠨⠌⠼⠁⠑⠾
+Unit 9 Functions,$\alpha = b\frac{\sin\alpha}{\sin\beta}$,⠨⠁⠀⠐⠶⠀⠃⠰⠷⠎⠔⠨⠁⠨⠌⠎⠔⠨⠃⠰⠾
+Unit 9 Functions,$\tan\theta = \ \frac{\sin\theta}{\cos\theta}$,⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠷⠎⠔⠨⠹⠨⠌⠉⠕⠎⠨⠹⠰⠾
+Unit 9 Functions,$\lim_{\theta\ \rightarrow 0}{\cos\theta}$,⠰⠰⠇⠊⠍⠨⠢⠣⠨⠹⠳⠕⠼⠚⠜⠉⠕⠎⠨⠹
+Unit 9 Functions,$\log_{2}(50)$,⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜
+Unit 9 Functions,$\log_{7}36$,⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋
+Unit 9 Functions,$\log x$,⠇⠕⠛⠀⠰⠭
+Unit 9 Functions,${5\log}_{x}$,⠼⠑⠇⠕⠛⠢⠭
+Unit 9 Functions,$x\ \log$,⠰⠭⠀⠇⠕⠛
+Unit 9 Functions,$\log_{e}$,⠇⠕⠛⠰⠢⠑
+Unit 9 Functions,$\log_{e}16 = \ln 16$,⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋
+Unit 9 Functions,$3! = 1*2*3 = 6$,⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋
+Unit 9 Functions,$n! = n(n - 1)$,⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜
+Unit 9 Functions,$|25|$,⠸⠳⠼⠃⠑⠸⠳
+Unit 9 Functions,$|x| = | - x|$,⠸⠳⠭⠸⠳⠀⠐⠶⠀⠸⠳⠐⠤⠭⠸⠳
+Unit 9 Functions,$|\overrightarrow{xy}|$,⠰⠰⠸⠳⠣⠭⠽⠜⠘⠱⠸⠳
+Unit 9 Functions,$\sqrt{x^{2}}\ = \ |x|$,⠰⠩⠭⠰⠔⠼⠃⠬⠀⠐⠶⠀⠸⠳⠭⠸⠳
+Unit 9 Functions,$d(y)$,⠙⠐⠣⠽⠐⠜
+Unit 9 Functions,$d\lbrack f(x)\rbrack$,⠙⠨⠣⠋⠐⠣⠭⠐⠜⠨⠜
+Unit 9 Functions,$\frac{dy}{dx}$,⠰⠷⠙⠽⠨⠌⠙⠭⠰⠾
+Unit 9 Functions,$fʺ(x) = 3x - 4$,⠰⠰⠋⠶⠶⠐⠣⠭⠐⠜⠀⠐⠶⠀⠼⠉⠭⠐⠤⠼⠙
+Unit 9 Functions,$\int_{}^{}{2(x)dx}$,⠰⠮⠼⠃⠐⠣⠭⠐⠜⠙⠭
+Unit 9 Functions,$\int_{a}^{b}{f(x)dx}$,⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙⠭

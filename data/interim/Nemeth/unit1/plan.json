@@ -1,0 +1,28 @@
+{
+  "course": "Nemeth",
+  "unit": "1",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit1a",
+      "type": "lesson",
+      "section": "Unit 1 Intro to Nemeth Code",
+      "expected_count": 17,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=17",
+      "notes": "전사 표 17칸(예시 17쌍 전부 수집: 107, 56, 2890, 1,000, 5,000,000, 1.5, Room 5-b, Pages 12-15, 5'10'', 75¢, 5¢-10¢, 85%, $5, $12.50, Size 2X-L, ABC to 1 2 3, angle FG). 제외: 숫자 기호표(⠼⠂…↔1~0)와 기호 이름표(Mathematical Comma, Hyphen, Prime, Percent, Cents, Dollar, Capital Letter), 설명 문단. 코드 전환 기호 없음. 단위 주제: Nemeth 숫자·구두점·대문자 기호"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/1",
+      "type": "practice",
+      "section": "Unit 1 – Intro to Nemeth Code Practice",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=24, label.braille=16, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "옮겨 쓰기 Q1,2,3,5(점자→영문, Answers는 parser가 채점으로 확인). 제외: 객관식 Q4,Q6,Q9,Q10(수정사항 U10 대상), 짝짓기 Q7,Q8(점자 기호↔기호 이름, 쌍 아님)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "Nemeth 첫 Unit이라 이전 Unit 비교 없음. 페이지 순서는 targets.csv와 일치. lesson 17쌍을 pages.extract_lesson 결과로 영문·점자 의미 전수 확인(오쌍·이름표·대안 전사·공간 배치 없음). 예: Nemeth 숫자 문항 영문은 숫자 그대로(수식 아님, $ 없음). `$5`,`$12.50`은 통화 원문 `$`.",
+  "issues": []
+}

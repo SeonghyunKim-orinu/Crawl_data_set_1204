@@ -1,0 +1,41 @@
+﻿Section,Print,Braille
+PPK1,It is a dog.,⠠⠭⠀⠊⠎⠀⠁⠀⠙⠕⠛⠲
+PPK1,It is a big dog.,⠠⠭⠀⠊⠎⠀⠁⠀⠃⠊⠛⠀⠙⠕⠛⠲
+PPK1,Look! Big dog!,⠠⠇⠕⠕⠅⠖⠀⠠⠃⠊⠛⠀⠙⠕⠛⠖
+PPK2,I like that cat.,⠠⠊⠀⠇⠀⠞⠀⠉⠁⠞⠲
+PPK2,The cat is big.,⠠⠮⠀⠉⠁⠞⠀⠊⠎⠀⠃⠊⠛⠲
+PPK2,It is a big cat!,⠠⠭⠀⠊⠎⠀⠁⠀⠃⠊⠛⠀⠉⠁⠞⠖
+PPK3,Do you see it?,⠠⠙⠀⠽⠀⠎⠑⠑⠀⠭⠦
+PPK3,I see it.,⠠⠊⠀⠎⠑⠑⠀⠭⠲
+PPK3,It is big!,⠠⠭⠀⠊⠎⠀⠃⠊⠛⠖
+PPK3,I like it.,⠠⠊⠀⠇⠀⠭⠲
+PPKA,bat,⠃⠁⠞
+PPKA,dad,⠙⠁⠙
+PPKA,ham,⠓⠁⠍
+PPKA,fat,⠋⠁⠞
+PPKA,bet,⠃⠑⠞
+PPKA,a,⠁
+PPKA,is,⠊⠎
+PPKA,I,⠠⠊
+PPKA,the,⠮
+PPKA,of,⠷
+PPKA,and,⠯
+PPKA,you,⠽
+PPKA,that,⠞
+PPKA,it,⠭
+PPKA,in,⠔
+PPKB,he,⠓⠑
+PPKB,mad,⠍⠁⠙
+PPKB,for,⠿
+PPKB,on,⠕⠝
+PPKB,are,⠜⠑
+PPKB,as,⠵
+PPKB,bid,⠃⠊⠙
+PPKB,his,⠦
+PPKB,they,⠮⠽
+PPKB,hop,⠓⠕⠏
+PPKB,was,⠴
+PPKB,to,⠞⠕
+PPKB,met,⠍⠑⠞
+PPKB,with,⠾
+PPKB,bag,⠃⠁⠛

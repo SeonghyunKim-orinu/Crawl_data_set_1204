@@ -1,0 +1,190 @@
+{
+  "course": "UEB_Foundation_Assessments",
+  "unit": "12",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebfa/practice/12_lp_assessment_a_daffodils_poem",
+      "type": "assessment",
+      "section": "Daffodils ATOS 12.10",
+      "expected_count": 26,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=26, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 2,
+      "url": "/uebfa/practice/12_lp_assessment_b_the_declaration_of_independence",
+      "type": "assessment",
+      "section": "The Declaration of Independence ATOS 12.11",
+      "expected_count": 34,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=182, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 3,
+      "url": "/uebfa/practice/12_lp_assessment_c_mitosis",
+      "type": "assessment",
+      "section": "Mitosis ATOS 12.12",
+      "expected_count": 7,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=60, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 4,
+      "url": "/uebfa/practice/12_lp_assessment_d_robert_frost_and_the_critics",
+      "type": "assessment",
+      "section": "Robert Frost and the Critics ATOS 12.18",
+      "expected_count": 9,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=129, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 5,
+      "url": "/uebfa/practice/12_lp_assessment_e_the_scarlet_letter",
+      "type": "skip",
+      "section": "The Scarlet Letter ATOS 12.21",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=79, .colcontent=1, 점자전용<p>=5",
+      "notes": "사용자 결정 2026-12-07: 제목·저자·장 제목 3문단이 점자 첫 덩어리에 붙어 맞춤 불가(M16), 수정은 끝난 뒤"
+    },
+    {
+      "order": 6,
+      "url": "/uebfa/practice/12_lp_assessment_f_black_death",
+      "type": "assessment",
+      "section": "Black Death ATOS 12.22",
+      "expected_count": 10,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=130, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 7,
+      "url": "/uebfa/practice/12_lp_assessment_g_knighthood",
+      "type": "assessment",
+      "section": "Knighthood ATOS 12.58",
+      "expected_count": 21,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=97, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 8,
+      "url": "/uebfa/practice/12_lp_assessment_h_wound_healing",
+      "type": "assessment",
+      "section": "Wound Healing ATOS 12.88",
+      "expected_count": 8,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=44, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 9,
+      "url": "/uebfa/short12A",
+      "type": "reading",
+      "section": "Meme (ATOS 12.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=11, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 10,
+      "url": "/uebfa/short12B",
+      "type": "reading",
+      "section": "How do Coral Reefs Form (ATOS 12.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=12, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 11,
+      "url": "/uebfa/short12C",
+      "type": "reading",
+      "section": "The Press, the Public, and My Publishers (ATOS 12.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=14, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 12,
+      "url": "/uebfa/short12D",
+      "type": "reading",
+      "section": "Steve Jobs (ATOS 12.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=11, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 13,
+      "url": "/uebfa/short12E",
+      "type": "reading",
+      "section": "Yo-yo-yoga (ATOS 12.4)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 14,
+      "url": "/uebfa/short12F",
+      "type": "reading",
+      "section": "Weird Places: Socotra (ATOS 12.4)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=14, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 15,
+      "url": "/uebfa/wordlist12A",
+      "type": "reading",
+      "section": "LIST 12A",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 16,
+      "url": "/uebfa/wordlist12B",
+      "type": "reading",
+      "section": "LIST 12B",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 17,
+      "url": "/uebfa/audio/Dict_12_A",
+      "type": "skip",
+      "section": "12th Grade Writing Dictation Assessment",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "사용자 결정 2026-12-07: 5번 사이트 정답 점자가 문장 중간에서 끊겨 영문과 1:1이 아님(M19)"
+    },
+    {
+      "order": 18,
+      "url": "/uebfa/audio/Dict_12_B",
+      "type": "skip",
+      "section": "12th Grade Writing Dictation Assessment",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "사용자 결정 2026-12-07: 5번 점자에 문장 사이 공백이 없어 문장 줄바꿈을 점자와 맞출 수 없음(M18)"
+    },
+    {
+      "order": 19,
+      "url": "/uebfa/practice/MC_12_A",
+      "type": "skip",
+      "section": "12th Grade A Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    },
+    {
+      "order": 20,
+      "url": "/uebfa/practice/MC_12_B",
+      "type": "skip",
+      "section": "12th Grade B Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 11과 다름: {'assessment': 3, 'dictation': 2, 'reading': 8, 'skip': 7} -> {'assessment': 7, 'reading': 8, 'skip': 5}",
+  "issues": []
+}

@@ -1,0 +1,7 @@
+{"line": 1, "field": "print", "before": "q ≥ 25", "after": "$q \\geq 25$", "reason": "math_to_latex"}
+{"line": 2, "field": "print", "before": "π ≈ 3.14", "after": "$\\pi$ ≈ 3.14", "reason": "math_to_latex"}
+{"line": 4, "field": "print", "before": "E = F ∴ F = E", "after": "$E = F$ ∴ $F = E$", "reason": "math_to_latex"}
+{"line": 9, "field": "print", "before": "Evaluate; p = q, but q ≠ r.", "after": "Evaluate; $p = q$, but $q \\neq r$.", "reason": "math_to_latex"}
+{"line": 10, "field": "print", "before": "x±5", "after": "$x\\pm 5$", "reason": "math_to_latex"}
+{"line": 11, "field": "print", "before": "5∓4 = y", "after": "5∓$4 = y$", "reason": "math_to_latex"}
+{"line": 25, "field": "print", "before": "Calculate 2*2*2 = ?", "after": "Calculate 2*2*$2 = ?$", "reason": "math_to_latex"}

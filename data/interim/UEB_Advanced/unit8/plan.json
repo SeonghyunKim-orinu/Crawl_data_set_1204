@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "8",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit8",
+      "type": "lesson",
+      "section": "Unit 8 Directly Under/Directly Over",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=18",
+      "notes": "제외 내역: (1) 단일 수식 쌍 점자 단어 수 검사로 제외 1건 '$\\overline{x}$'↔'⠭⠰⠱⠀⠊⠎⠀⠮⠀⠍⠂⠝⠀⠷⠀⠰⠭'(점자에만 'is the mean of x'; 설명 쌍), (2) munder 수식 쌍 1개와 munderover 수식 쌍 1개는 TeX 주석 없는 MathML이라 변환 대응표 밖이어서 제외(이전 검토 내역). 검토: 15쌍 영문·점자 의미 확인함, `\\$`나 `\\ $`로 끝나는 Print 없음. 참고: 쌍 3 '$ṃ$', 쌍 10 '⧋'(구분자 없음), 쌍 14의 결합 화살표 문자는 사이트 TeX 원문 그대로."
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/8a",
+      "type": "skip",
+      "section": "Unit 8 Practice: Directly Over Directly Under",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=31, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

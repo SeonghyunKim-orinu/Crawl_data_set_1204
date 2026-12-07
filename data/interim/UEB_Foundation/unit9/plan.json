@@ -1,0 +1,46 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "9",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit9a",
+      "type": "lesson",
+      "section": "Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1]",
+      "expected_count": 30,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=5",
+      "notes": "표 4개 중 첫 표(기호 설명표: day↔⠐⠙ | (dot 5) d 형식, 3칸 구성, 약 23개)는 수집하지 않음(영문 칸에 설명 칸이 섞인 기호 설명표). 표 3개(Whole word/Whole and part word 예시)는 단어 칸↔점자 칸 25쌍(마침표·물음표 칸 3쌍 포함, 'brought'의 점자 앞 ⠀는 writer가 제거). 표 밖 점자 문단 5개는 문장 쌍 5건(단어 수 검사 통과, 제외 0건). 공간 배치 블록 없음"
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/9",
+      "type": "practice",
+      "section": "Unit 9 Initial Letter Contractions Practice",
+      "expected_count": 6,
+      "signals": "form=True, Question입력=26, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit9reading",
+      "type": "reading",
+      "section": "Unit 9 Reading Workout ATOS 5.6",
+      "expected_count": 1,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/unit9writing",
+      "type": "skip",
+      "section": "Unit 9 Writing Workout",
+      "expected_count": 0,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04); h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 8과 다름: {'lesson': 2, 'practice': 1} -> {'lesson': 1, 'practice': 1, 'reading': 1, 'skip': 1} / 단원 주제: 첫글자 약자(dot 5 indicator). 영문에 축약 괄호·약자 설명 줄 없음(괄호 '(the)(ch)'는 제외된 첫 표에만 있음). 수식 없음. Unit 8과 달리 lesson이 1페이지이고 reading과 writing(skip) 페이지가 있음",
+  "issues": []
+}

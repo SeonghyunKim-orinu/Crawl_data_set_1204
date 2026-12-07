@@ -1,0 +1,48 @@
+﻿Section,Print,Braille
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",ar,⠜
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",ed,⠫
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",er,⠻
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",gh,⠣
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",ow,⠪
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",ing,⠬
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",care,⠉⠜⠑
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",edit,⠫⠊⠞
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",tiger,⠞⠊⠛⠻
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",night,⠝⠊⠣⠞
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",now,⠝⠪
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",sing,⠎⠬
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",parked,⠏⠜⠅⠫
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",mowed,⠍⠪⠫
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",carver,⠉⠜⠧⠻
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",higher,⠓⠊⠣⠻
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",snowing,⠎⠝⠪⠬
+Unit 7 Strong Groupsigns Practice,We gathered flowers.,⠠⠺⠑⠀⠛⠁⠮⠗⠫⠀⠋⠇⠪⠻⠎⠲
+Unit 7 Strong Groupsigns Practice,Did my alarm ring?,⠠⠙⠊⠙⠀⠍⠽⠀⠁⠇⠜⠍⠀⠗⠬⠦
+Unit 7 Strong Groupsigns Practice,The band played last night.,⠠⠮⠀⠃⠯⠀⠏⠇⠁⠽⠫⠀⠇⠁⠌⠀⠝⠊⠣⠞⠲
+Unit 7 Strong Groupsigns Practice,I have a ring on my finger.,⠠⠊⠀⠓⠀⠁⠀⠗⠬⠀⠕⠝⠀⠍⠽⠀⠋⠬⠻⠲
+Shortform Words (Three Letter),They play together every afternoon.,⠠⠮⠽⠀⠏⠇⠁⠽⠀⠞⠛⠗⠀⠑⠀⠁⠋⠝⠲
+Shortform Words (Three Letter),"Above all, stand against evil.",⠠⠁⠃⠧⠀⠁⠇⠇⠂⠀⠌⠯⠀⠁⠛⠌⠀⠑⠧⠊⠇⠲
+Shortform Words (Three Letter),That is altogether impossible.,⠠⠞⠀⠊⠎⠀⠁⠇⠞⠀⠊⠍⠏⠕⠎⠎⠊⠃⠇⠑⠲
+Shortform Words (Three Letter),It is almost dark already!,⠠⠭⠀⠊⠎⠀⠁⠇⠍⠀⠙⠜⠅⠀⠁⠇⠗⠖
+Shortform Words (Three Letter),It is necessary to braille this immediately.,⠠⠭⠀⠊⠎⠀⠝⠑⠉⠀⠞⠕⠀⠃⠗⠇⠀⠹⠀⠊⠍⠍⠇⠽⠲
+Shortform Words (Three Letter),Love is always greater than riches.,⠠⠇⠕⠧⠑⠀⠊⠎⠀⠁⠇⠺⠀⠛⠗⠞⠻⠀⠹⠁⠝⠀⠗⠊⠡⠑⠎⠲
+Unit 7 Shortform Words Practice,It is altogether too hot!,⠠⠭⠀⠊⠎⠀⠁⠇⠞⠀⠞⠕⠕⠀⠓⠕⠞⠖
+Unit 7 Shortform Words Practice,"We are good friends, although she lives across town.",⠠⠺⠑⠀⠜⠑⠀⠛⠙⠀⠋⠗⠎⠂⠀⠁⠇⠹⠀⠩⠑⠀⠇⠊⠧⠑⠎⠀⠁⠉⠗⠀⠞⠪⠝⠲
+Unit 7 Shortform Words Practice,That is perhaps the greatest story!,⠠⠞⠀⠊⠎⠀⠏⠻⠓⠀⠮⠀⠛⠗⠞⠑⠌⠀⠌⠕⠗⠽⠖
+Unit 7 Shortform Words Practice,This page is already brailled.,⠠⠹⠀⠏⠁⠛⠑⠀⠊⠎⠀⠁⠇⠗⠀⠃⠗⠇⠙⠲
+Unit 7 Shortform Words Practice,He already spoke up against the plan.,⠠⠓⠑⠀⠁⠇⠗⠀⠎⠏⠕⠅⠑⠀⠥⠏⠀⠁⠛⠌⠀⠮⠀⠏⠇⠁⠝⠲
+Unit 7 Reading Workout ATOS 6.8,"Prehistory is the period of human life prior to writing.
+Although it seems like humans have always lived on this planet, the span is quite short compared to the age of the earth.
+Uncovered rocks might date back to almost 4 billion years.
+Fossils show us the first living things on earth.
+Our planet formed and afterward, more types of animals appeared.
+The next era gave rise to great shelled animals together with amphibians.
+Still other periods passed until humans arrived.
+We are called bipedal primates, or ""they walk on two legs,"" which allowed us the use of our hands.","⠠⠏⠗⠑⠓⠊⠌⠕⠗⠽⠀⠊⠎⠀⠮⠀⠏⠻⠊⠕⠙⠀⠷⠀⠓⠥⠍⠁⠝⠀⠇⠊⠋⠑⠀⠏⠗⠊⠕⠗⠀⠞⠕⠀⠺⠗⠊⠞⠬⠲
+⠠⠁⠇⠹⠀⠭⠀⠎⠑⠑⠍⠎⠀⠇⠀⠓⠥⠍⠁⠝⠎⠀⠓⠀⠁⠇⠺⠀⠇⠊⠧⠫⠀⠕⠝⠀⠹⠀⠏⠇⠁⠝⠑⠞⠂⠀⠮⠀⠎⠏⠁⠝⠀⠊⠎⠀⠟⠀⠩⠕⠗⠞⠀⠉⠕⠍⠏⠜⠫⠀⠞⠕⠀⠮⠀⠁⠛⠑⠀⠷⠀⠮⠀⠑⠜⠹⠲
+⠠⠥⠝⠉⠕⠧⠻⠫⠀⠗⠕⠉⠅⠎⠀⠍⠊⠣⠞⠀⠙⠁⠞⠑⠀⠃⠁⠉⠅⠀⠞⠕⠀⠁⠇⠍⠀⠼⠙⠀⠃⠊⠇⠇⠊⠕⠝⠀⠽⠑⠜⠎⠲
+⠠⠋⠕⠎⠎⠊⠇⠎⠀⠩⠪⠀⠥⠀⠮⠀⠋⠌⠀⠇⠊⠧⠬⠀⠹⠬⠎⠀⠕⠝⠀⠑⠜⠹⠲
+⠠⠳⠗⠀⠏⠇⠁⠝⠑⠞⠀⠿⠍⠫⠀⠯⠀⠁⠋⠺⠂⠀⠍⠀⠞⠽⠏⠑⠎⠀⠷⠀⠁⠝⠊⠍⠁⠇⠎⠀⠁⠏⠏⠑⠜⠫⠲
+⠠⠮⠀⠝⠑⠭⠞⠀⠻⠁⠀⠛⠁⠧⠑⠀⠗⠊⠎⠑⠀⠞⠕⠀⠛⠗⠞⠀⠩⠑⠇⠇⠫⠀⠁⠝⠊⠍⠁⠇⠎⠀⠞⠛⠗⠀⠾⠀⠁⠍⠏⠓⠊⠃⠊⠁⠝⠎⠲
+⠠⠌⠀⠕⠮⠗⠀⠏⠻⠊⠕⠙⠎⠀⠏⠁⠎⠎⠫⠀⠥⠝⠞⠊⠇⠀⠓⠥⠍⠁⠝⠎⠀⠜⠗⠊⠧⠫⠲
+⠠⠺⠑⠀⠜⠑⠀⠉⠁⠇⠇⠫⠀⠃⠊⠏⠫⠁⠇⠀⠏⠗⠊⠍⠁⠞⠑⠎⠂⠀⠕⠗⠀⠦⠮⠽⠀⠺⠁⠇⠅⠀⠕⠝⠀⠞⠺⠕⠀⠇⠑⠛⠎⠂⠴⠀⠱⠀⠁⠇⠇⠪⠫⠀⠥⠀⠮⠀⠥⠎⠑⠀⠷⠀⠳⠗⠀⠓⠯⠎⠲"

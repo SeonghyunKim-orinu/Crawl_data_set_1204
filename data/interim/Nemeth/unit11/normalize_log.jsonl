@@ -1,0 +1,3 @@
+{"line": 5, "field": "print", "before": "The correct answer is 2 x 2 = $2^{2}$.", "after": "The correct answer is $2 \\times 2 =$ $2^{2}$.", "reason": "math_to_latex"}
+{"line": 16, "field": "print", "before": "Boiling water is 212° F (100° C).", "after": "Boiling water is $212^\\circ$ F ($100^\\circ$ C).", "reason": "math_to_latex"}
+{"line": 17, "field": "print", "before": "90°-60° = 30°", "after": "$90^\\circ-60^\\circ = 30^\\circ$", "reason": "math_to_latex"}

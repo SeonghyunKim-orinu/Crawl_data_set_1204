@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "11",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit11",
+      "type": "lesson",
+      "section": "Unit 11 Chemistry",
+      "expected_count": 19,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=29",
+      "notes": "단어 수가 맞지 않아 제외 1건: 'Na + O + H = NaOH'↔⠠⠝⠁⠐⠖⠠⠕⠐⠖⠠⠓⠀⠐⠶⠀⠠⠝⠁⠠⠕ | 제외: 'Sulfate S O 4 2 −'(수식 앞 태그 없는 글 M13 유형, 점자에 Sulfate 없음); 'Na + O + H = NaOH' 단어 수 불일치; 화학 결합 선 그림 예시(점자만, 공간 배치)"
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/11a",
+      "type": "skip",
+      "section": "Unit 11 Practice: Chemistry",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=27, label.braille=15, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit(10): lesson 1(20)+skip 1, 구성 동일. 11a는 객관식만(label for=QuestionN_choiceM 15개)이라 choice_only skip(수정사항 U10 제안 대상). \\ce{} 없음(수식은 TeX 주석 또는 MathML 변환; \nrightarrow, \\leftrightarrow는 KaTeX 지원). 19쌍 전부 영문·점자 의미 일치 확인.",
+  "issues": []
+}

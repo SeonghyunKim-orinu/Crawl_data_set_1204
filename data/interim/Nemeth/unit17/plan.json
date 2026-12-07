@@ -1,0 +1,28 @@
+{
+  "course": "Nemeth",
+  "unit": "17",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit17a",
+      "type": "lesson",
+      "section": "More Signs of Comparison",
+      "expected_count": 27,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=37",
+      "notes": "단어 수가 맞지 않아 제외 9건: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '3\\x033' / 'x∼y'↔⠭⠀⠈⠱⠀⠽ / '∠GHI ≅ ∠PQR'↔⠫⠪⠀⠠⠛⠠⠓⠠⠊⠀⠈⠱⠨⠅⠀⠫⠪⠀⠠⠏ / 'Ratio 5:4'↔⠠⠗⠁⠞⠊⠕⠀⠼⠢⠀⠐⠂⠀⠼⠲ / 'Ratio of dogs/cats is 3:2'↔⠠⠗⠁⠞⠊⠕⠀⠷⠀⠙⠕⠛⠎⠸⠌⠉⠁⠞⠎⠀; h1이 비어 있어 목차 제목을 Section으로 사용"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/17",
+      "type": "skip",
+      "section": "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=31, label.braille=18, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 16과 다름: {'skip': 3} -> {'lesson': 1, 'skip': 1} | 검토: 수집 27쌍 전부 영문-점자 의미 일치 확인(자동 비교+눈 검토), --exclude 없음. 단어 수 다름으로 빠진 9건은 M18②/M32 유형(띄어쓰기 차이): 35 __ 3³, x∼y, ∠GHI≅∠PQR, Ratio 5:4, Ratio of dogs/cats is 3:2, a:b :: c:d, Mixture: 0.5:4 :: 3:?, a=b ∴ a²=b²(HTML sup), 3 - -4. <del>·<u> 없음. practice/17은 객관식 보기만(label.braille 18개 모두 _choice) 있어 skip",
+  "issues": []
+}

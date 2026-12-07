@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "2",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit2",
+      "type": "lesson",
+      "section": "Unit 2 Subscript and Superscript: Level Change Indicators",
+      "expected_count": 13,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=14",
+      "notes": "Carbon-14 제외: 수식 앞 태그 없는 글('Carbon-14:')이 영문에서 빠져 오쌍이 되므로 버림(사용자 결정 2026-12-07). 13쌍 영문-점자 의미 검토 완료(새 쌍 $x^{2+y}z$, $^{-}5+^{-}3$ 포함)."
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/2a",
+      "type": "skip",
+      "section": "Unit 2 Practice: Level Change Indicators",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=19, label.braille=9, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

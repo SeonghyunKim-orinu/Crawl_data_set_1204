@@ -1,0 +1,23 @@
+﻿Section,Print,Braille
+Unit 13 Common Formulas and Equations,$A = lw$,⠠⠁⠀⠐⠶⠀⠇⠺
+Unit 13 Common Formulas and Equations,$A\ = \ \ \frac{1}{2}bh$,⠠⠁⠀⠐⠶⠀⠼⠁⠌⠃⠰⠃⠓
+Unit 13 Common Formulas and Equations,$A = \pi r^{2}$,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃
+Unit 13 Common Formulas and Equations,$C = 2\pi r$,⠰⠠⠉⠀⠐⠶⠀⠼⠃⠨⠏⠗
+Unit 13 Common Formulas and Equations,$a(b + c)\ = \ ab + ac$,⠁⠐⠣⠃⠐⠖⠉⠐⠜⠀⠐⠶⠀⠁⠃⠐⠖⠁⠉
+Unit 13 Common Formulas and Equations,$a^{2} + b^{2}\ = {\ c}^{2}$,⠁⠰⠔⠼⠃⠐⠖⠃⠔⠼⠃⠀⠐⠶⠀⠉⠰⠔⠼⠃
+Unit 13 Common Formulas and Equations,$(x - y)(x + y)\ = {\ x}^{2} - y^{2}$,⠐⠣⠭⠐⠤⠽⠐⠜⠐⠣⠭⠐⠖⠽⠐⠜⠀⠐⠶⠀⠭⠰⠔⠼⠃⠐⠤⠽⠔⠼⠃
+Unit 13 Common Formulas and Equations,$a^{n}a^{m}\ = {\ a}^{n + m}$,⠰⠰⠁⠔⠝⠁⠔⠍⠀⠐⠶⠀⠁⠰⠔⠣⠝⠐⠖⠍⠜
+Unit 13 Common Formulas and Equations,$(ab)^{n}\ = {\ a}^{n}b^{n}$,⠐⠣⠁⠃⠐⠜⠰⠔⠝⠀⠐⠶⠀⠰⠰⠁⠔⠝⠃⠔⠝
+Unit 13 Common Formulas and Equations,$\frac{a}{b} + \frac{c}{d}\ = \ \frac{ad + bc}{bd}$,⠰⠰⠷⠁⠨⠌⠃⠾⠐⠖⠷⠉⠨⠌⠙⠾⠀⠐⠶⠀⠰⠰⠷⠁⠙⠐⠖⠃⠉⠨⠌⠃⠙⠾
+Unit 13 Common Formulas and Equations,$\frac{a}{b} \times \frac{c}{d}\ \ = \ \ \frac{ac}{bd}$,⠰⠰⠷⠁⠨⠌⠃⠾⠐⠦⠷⠉⠨⠌⠙⠾⠀⠐⠶⠀⠰⠰⠷⠁⠉⠨⠌⠃⠙⠾
+Unit 13 Common Formulas and Equations,$a^{\frac{1}{n}}\ = \ \sqrt[n]{a}$,⠁⠰⠔⠷⠼⠁⠨⠌⠝⠾⠀⠐⠶⠀⠰⠰⠩⠔⠣⠝⠜⠁⠬
+Unit 13 Common Formulas and Equations,$a^{- n}\ = \ \frac{1}{a^{n}}$,⠰⠰⠁⠔⠣⠐⠤⠝⠜⠀⠐⠶⠀⠰⠷⠼⠁⠨⠌⠁⠔⠝⠾
+Unit 13 Common Formulas and Equations,$\left( a^{n} \right)^{m}\ = \ a^{nm}$,⠰⠰⠐⠣⠁⠔⠝⠐⠜⠔⠍⠀⠐⠶⠀⠰⠰⠁⠔⠣⠝⠍⠜
+Unit 13 Common Formulas and Equations,$\left( \frac{a}{b} \right)^{n}\ = \ \frac{a^{n}}{b^{n}}$,⠰⠰⠐⠣⠷⠁⠨⠌⠃⠾⠐⠜⠔⠝⠀⠐⠶⠀⠰⠰⠷⠁⠔⠝⠨⠌⠃⠔⠝⠾
+Unit 13 Common Formulas and Equations,$m\ = \ \ \ \frac{y_{2} - y_{1}}{x_{2} - x_{1}}$,⠰⠍⠀⠐⠶⠀⠰⠰⠷⠽⠢⠼⠃⠐⠤⠽⠢⠼⠁⠨⠌⠭⠢⠼⠃⠐⠤⠭⠢⠼⠁⠾
+Unit 13 Common Formulas and Equations,$m\ = \ \ \frac{\mathrm{\Delta}y}{\mathrm{\Delta}x}$,⠰⠍⠀⠐⠶⠀⠰⠰⠷⠠⠨⠙⠽⠨⠌⠠⠨⠙⠭⠾
+Unit 13 Common Formulas and Equations,$y\ = \ \ mx + b$,⠰⠽⠀⠐⠶⠀⠍⠭⠐⠖⠃
+Unit 13 Common Formulas and Equations,$\overrightarrow{F}\ = \ m\overrightarrow{a}$,⠠⠋⠰⠘⠱⠀⠐⠶⠀⠰⠰⠣⠍⠁⠜⠘⠱
+Unit 13 Common Formulas and Equations,$A\ \ = \ \ \ P\left. \ \left( 1 + \ \frac{r}{n} \right.\ \right)^{nt}$,⠠⠁⠀⠐⠶⠀⠠⠏⠐⠣⠼⠁⠐⠖⠷⠗⠨⠌⠝⠾⠐⠜⠔⠣⠝⠞⠜
+Unit 13 Common Formulas and Equations,$x\ = \ \ \frac{- b \pm \sqrt{b^{2} - 4ac}}{2a}$,⠰⠭⠀⠐⠶⠀⠰⠰⠷⠐⠤⠃⠸⠖⠩⠃⠔⠼⠃⠐⠤⠼⠙⠰⠁⠉⠬⠨⠌⠼⠃⠰⠁⠾
+Unit 13 Common Formulas and Equations,$\tan\theta\ = \ \ \frac{\sin\theta}{\cos\theta}$,⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠰⠷⠎⠊⠝⠨⠹⠨⠌⠉⠕⠎⠨⠹⠾

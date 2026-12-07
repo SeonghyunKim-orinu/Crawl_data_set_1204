@@ -1,0 +1,4 @@
+{"line": 5, "field": "print", "before": "2+2 = ?", "after": "$2+2 = ?$", "reason": "math_to_latex"}
+{"line": 15, "field": "print", "before": "A = $\\pi r^{2}$", "after": "$A =$ $\\pi r^{2}$", "reason": "math_to_latex"}
+{"line": 16, "field": "print", "before": "π = 3.14…", "after": "$\\pi = 3.14$…", "reason": "math_to_latex"}
+{"line": 17, "field": "print", "before": "C = 2πr", "after": "$C = 2\\pi r$", "reason": "math_to_latex"}

@@ -1,0 +1,3 @@
+{"line": 3, "field": "print", "before": "X < C", "after": "$X < C$", "reason": "math_to_latex"}
+{"line": 4, "field": "print", "before": "m = 1,000", "after": "$m = 1,000$", "reason": "math_to_latex"}
+{"line": 14, "field": "print", "before": "If i = 1, and ii = 2, then iii = ?", "after": "If $i = 1$, and ii = 2, then iii = ?", "reason": "math_to_latex"}

@@ -1,0 +1,3 @@
+{"line": 4, "field": "print", "before": "a ≠ b", "after": "$a \\neq b$", "reason": "math_to_latex"}
+{"line": 5, "field": "print", "before": "x ≤ 10", "after": "$x \\leq 10$", "reason": "math_to_latex"}
+{"line": 6, "field": "print", "before": "x ≥ 2", "after": "$x \\geq 2$", "reason": "math_to_latex"}

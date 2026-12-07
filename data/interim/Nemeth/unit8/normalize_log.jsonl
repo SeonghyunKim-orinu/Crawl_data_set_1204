@@ -1,0 +1,2 @@
+{"line": 10, "field": "print", "before": "1 L = 1,000 g", "after": "1 $L = 1,000$ g", "reason": "math_to_latex"}
+{"line": 15, "field": "print", "before": "P = 10 DCL", "after": "$P = 10$ DCL", "reason": "math_to_latex"}

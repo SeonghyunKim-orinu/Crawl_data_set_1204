@@ -1,0 +1,82 @@
+{
+  "course": "UEB_Foundation_Assessments",
+  "unit": "K",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebfa/shortkA",
+      "type": "reading",
+      "section": "Mia (ATOS 0.4)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebfa/shortkB",
+      "type": "reading",
+      "section": "Mud Play (ATOS 0.6)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 3,
+      "url": "/uebfa/shortkC",
+      "type": "reading",
+      "section": "Kit (ATOS 0.7)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "url": "/uebfa/shortkD",
+      "type": "reading",
+      "section": "Cats, Dogs, Fish, and Elephants (ATOS 0.7)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 5,
+      "url": "/uebfa/shortkE",
+      "type": "reading",
+      "section": "The Fox (ATOS 0.7)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=5, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "url": "/uebfa/shortkF",
+      "type": "reading",
+      "section": "Pat and Dad (ATOS 0.9)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 7,
+      "url": "/uebfa/wordlistkA",
+      "type": "reading",
+      "section": "LIST KA",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 8,
+      "url": "/uebfa/wordlistkB",
+      "type": "reading",
+      "section": "List KB",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit PK와 비교: 구성 reading 8페이지(short 6 + wordlist 2), choice_only/dictation/assessment/skip 없음. 이전 PK plan과 유형 동일(reading만). 지문 맞춤: shortkA~F는 방법 1(건너뛰기 없이 단어 수 맞춤: 제목 1쌍 + 본문 1쌍 = 2). wordlistkA/kB는 방법 2(h1과 같은 첫 문단 'LIST KA'/'List KB'만 빼고 단어 수 맞춤, 1단어씩 15쌍). 제외 내역: 위 제목 건너뛰기(wordlist 2건) 외 없음. Section 제목의 'ATOS' 표기는 사이트 표시 그대로.",
+  "issues": []
+}

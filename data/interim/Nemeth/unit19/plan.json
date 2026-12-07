@@ -1,0 +1,28 @@
+{
+  "course": "Nemeth",
+  "unit": "19",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit19a",
+      "type": "lesson",
+      "section": "Unit 19 More Functions",
+      "expected_count": 16,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=22",
+      "notes": "단어 수가 맞지 않아 제외 6건: 'sin 30° cos 45°'↔⠎⠊⠝⠀⠼⠒⠴⠘⠨⠡⠉⠕⠎⠀⠼⠲⠢⠘⠨⠡ / 'sin(𝛼 + 𝛽) + sin(𝛼 − 𝛽)'↔⠎⠊⠝⠀⠷⠨⠁⠬⠨⠃⠾⠬⠎⠊⠝⠀⠷⠨⠁⠤ / 'Find the value of cos(60°).'↔⠠⠋⠔⠙⠀⠮⠀⠧⠁⠇⠥⠑⠀⠷⠀⠸⠩⠀⠉⠕ / 단일 수식 쌍 제외(점자가 여러 단어): '$\\\\frac{\\\\sin\\\\theta}{\\\\cos\\\\theta}$'↔⠠⠉⠁⠇⠉⠥⠇⠁⠞⠑⠀⠸⠩⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼⠀ / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '2\\x034' / 검토(2026-12-07): 제외 6건 중 단어 수 3건(sin 30° cos 45° 등, Nemeth 함수 뒤 공백 때문, M18/M30 유형), 점자에만 'Calculate'가 있는 1건(점자에만 글), 첨자 1건(`2<sup>4 </sup>= 16` ↔ ⠼⠆⠘⠲⠀⠨⠅⠀⠼⠂⠖: sup 안 끝 공백 때문에 규칙 밖으로 판정되나 정상 쌍. 도구 개선 제안), MathML 주석 없는 `|x|=|-x|`(점자에 전환 기호 ⠸⠩, 변환 불가) 1건. 취소선·밑줄·세로셈·번호 목록 없음. 수집 16쌍은 영문 바로 뒤 점자, 의미 일치 확인. --exclude 없음"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/19",
+      "type": "skip",
+      "section": "Unit 19 – More Functions Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=29, label.braille=18, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

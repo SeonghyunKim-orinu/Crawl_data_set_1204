@@ -1,0 +1,31 @@
+{
+  "course": "Nemeth",
+  "unit": "10",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit10a",
+      "type": "lesson",
+      "section": "Unit 10 Typeform Indicators",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=21",
+      "notes": "단어 수가 맞지 않아 제외 2건: 단일 수식 쌍 제외(점자가 여러 단어): '$\\\\frac{9}{10}$'↔⠸⠩⠀⠸⠰⠠⠛⠗⠑⠁⠞⠑⠎⠞⠀⠸⠰⠠⠉⠕⠍⠍⠕⠝⠀⠸⠰⠠⠙⠑ / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: \"x\\x032\\x04's\"; 사용자 결정으로 제외: ⠠⠋⠔⠙⠀⠮⠀⠏⠇⠁⠉⠑⠀⠧⠁⠇⠥⠑⠀⠷⠀⠮⠀⠝⠥⠍⠃⠻⠎⠲ ⠸⠩⠀⠨⠼⠒⠠⠸⠼⠲⠼⠢⠶⠸⠆⠀⠼⠒⠀⠨⠅⠀⠿⠠⠀⠼⠲⠀⠨⠅⠀⠿⠀⠸⠱",
+      "exclude": [
+        "⠠⠋⠔⠙⠀⠮⠀⠏⠇⠁⠉⠑⠀⠧⠁⠇⠥⠑⠀⠷⠀⠮⠀⠝⠥⠍⠃⠻⠎⠲ ⠸⠩⠀⠨⠼⠒⠠⠸⠼⠲⠼⠢⠶⠸⠆⠀⠼⠒⠀⠨⠅⠀⠿⠠⠀⠼⠲⠀⠨⠅⠀⠿⠀⠸⠱"
+      ]
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/10",
+      "type": "skip",
+      "section": "Unit 10 – Typeform Indicators Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=28, label.braille=18, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 9과 다름: {'lesson': 2, 'practice': 1} -> {'lesson': 1, 'skip': 1} | 제외·참고(이전 검토): (1) unit10a #9 `3,457; 3 = ?, 4 = ?`: 점자에만 `Find the place value of the numbers.` 있음 -> 사용자 결정(2026-12-07)으로 --exclude, expected 16->15. (2) Greatest Common Denominator: 점자만 있고 영문 없음 -> 제외. (3) h1 안의 `4x²+5x²…` 영문: 쌍 아님, 제외. (4) `How many hours…` 2줄 블록: 줄 배치 블록이라 제외. (5) 서체 표·지시자 표: 기호 이름표라 제외. (6) practice/10: 객관식만 있어 skip. (7) 참고: Unit 13에 서체 표시 누락 가능성(Unit 13 검토 시 확인). (8) 참고: #16 `Compare line EF to line EG.`의 점자에 ASCII 공백 1개(`⠠⠑⠸⠰⠠⠛ ⠸⠱⠲`)가 있음 -> writer/validator에서 점자 공백 확인 필요(parser는 고치지 않음). 나머지 15쌍(#1~8, #10~16)은 의미 확인함.",
+  "issues": []
+}

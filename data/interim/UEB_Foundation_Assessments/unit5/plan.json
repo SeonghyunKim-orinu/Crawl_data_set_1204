@@ -1,0 +1,190 @@
+{
+  "course": "UEB_Foundation_Assessments",
+  "unit": "5",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebfa/practice/05_lp_assessment_a_hauntedhouse",
+      "type": "assessment",
+      "section": "The Haunted House ATOS 5.0",
+      "expected_count": 6,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=24, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 2,
+      "url": "/uebfa/practice/05_lp_assessment_b_ships",
+      "type": "assessment",
+      "section": "Ships on the Prairies ATOS 5.3",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=6, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 3,
+      "url": "/uebfa/practice/05_lp_assessment_c_unluckyday",
+      "type": "assessment",
+      "section": "The Unlucky Day ATOS 5.0",
+      "expected_count": 7,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=7, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 4,
+      "url": "/uebfa/practice/05_lp_assessment_d_robertoclemente",
+      "type": "assessment",
+      "section": "Roberto Clemente ATOS 5.2",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=4, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 5,
+      "url": "/uebfa/practice/05_lp_assessment_e_creepyhouse",
+      "type": "assessment",
+      "section": "The Creepy House ATOS 5.5",
+      "expected_count": 6,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=43, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 6,
+      "url": "/uebfa/practice/05_lp_assessment_f_great_reef",
+      "type": "assessment",
+      "section": "A Great Reef ATOS 5.4",
+      "expected_count": 6,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=23, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 7,
+      "url": "/uebfa/practice/05_lp_assessment_g_speechcontest",
+      "type": "assessment",
+      "section": "The Speech Contest ATOS 5.6",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=36, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 8,
+      "url": "/uebfa/practice/05_lp_assessment_h_accidentalinventions",
+      "type": "assessment",
+      "section": "Accidental Inventions ATOS 5.6",
+      "expected_count": 4,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=39, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
+    },
+    {
+      "order": 9,
+      "url": "/uebfa/short05A",
+      "type": "reading",
+      "section": "African and Asian Elephants (ATOS 5.1)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=8, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 10,
+      "url": "/uebfa/short05B",
+      "type": "reading",
+      "section": "Beep Baseball (ATOS 5.3)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=10, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 11,
+      "url": "/uebfa/short05C",
+      "type": "reading",
+      "section": "Indecisive (ATOS 5.2)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=12, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 12,
+      "url": "/uebfa/short05D",
+      "type": "reading",
+      "section": "Car Trips (ATOS 5.3)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=8, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 13,
+      "url": "/uebfa/short05E",
+      "type": "reading",
+      "section": "Spelunking (ATOS 5.4)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 14,
+      "url": "/uebfa/short05F",
+      "type": "reading",
+      "section": "The Audition (ATOS 5.4)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=9, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 15,
+      "url": "/uebfa/wordlist05A",
+      "type": "reading",
+      "section": "LIST 5A",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 16,
+      "url": "/uebfa/wordlist05B",
+      "type": "reading",
+      "section": "List 5B",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 17,
+      "url": "/uebfa/audio/Dict_05_A",
+      "type": "dictation",
+      "section": "5th Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 18,
+      "url": "/uebfa/audio/Dict_05_B",
+      "type": "dictation",
+      "section": "5th Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 19,
+      "url": "/uebfa/practice/MC_05_A",
+      "type": "skip",
+      "section": "5th Grade A Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    },
+    {
+      "order": 20,
+      "url": "/uebfa/practice/MC_05_B",
+      "type": "skip",
+      "section": "5th Grade B Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit(4)과 구성 동일: assessment 8, reading 8(short 6 + wordlist 2), dictation 2, skip 2(choice_only), 새/빠진 Section 없음. 지문 맞춤: assessment 8쪽과 short05A~F는 방법1(건너뛰기 없이 단어 수 맞춤, 제목 줄 포함 쌍), wordlist05A/B는 방법2(제목 LIST 5A 문단만 제외, 15쌍). assessment는 지문만 집계, 객관식 20문항(label.braille)은 정답 미공개로 제외. dictation 2쪽: Text Version 번호 1~5 차례 일치, <audio> 5개 일치, 소괄호 낭독 표시 없음. MC_05_A/B는 choice_only(자동 skip, 객관식 60칸).",
+  "issues": []
+}

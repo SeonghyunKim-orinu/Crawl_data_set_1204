@@ -1,0 +1,28 @@
+{
+  "course": "Nemeth",
+  "unit": "13",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit13a",
+      "type": "lesson",
+      "section": "Unit 13 Radicals",
+      "expected_count": 8,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=16",
+      "notes": "단어 수가 맞지 않아 제외 3건: '√(a-b) + √(a+b)'↔⠜⠷⠁⠤⠃⠾⠬⠜⠷⠁⠬⠃⠾ / 표(이름표로 판단): Radical Sign, Term, Termination Ind. / 표(이름표로 판단): Index Indicator, Index of Radical, Radical sign, Term / 검토(analyst): 수집 8쌍 모두 영문·점자 의미 일치 확인, --exclude 없음, <del> 없음. 정상 쌍이지만 빠진 것 6건: (M18②/M30형) '√(a-b) + √(a+b)'↔⠜⠷⠁⠤⠃⠾⠬⠜⠷⠁⠬⠃⠾ 단어 수 차이로 제외; (M18①형) TeX 주석 없는 MathML <mroot>(n제곱근)이라 변환 규칙 밖인 5쌍: ⠣⠢⠜⠭⠻, ⠣⠒⠜⠂⠢⠻⠽, ⠹⠣⠒⠜⠂⠆⠢⠻⠌⠢⠼, ⠜⠣⠒⠨⠜⠂⠶⠆⠦⠨⠻⠻, ⠣⠲⠜⠂⠆⠬⠨⠜⠭⠘⠆⠐⠨⠻⠻. 표 뒤 영문 없는 점자(⠜⠢⠻, ⠣⠒⠜⠖⠲⠻)는 쌍 아님으로 정상 제외. 영문 '$8^{2}$ = 64'는 점자 쌍 없음."
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/13",
+      "type": "skip",
+      "section": "Unit 13 – Radicals Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=30, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 12과 다름: {'lesson': 1, 'skip': 2} -> {'lesson': 1, 'skip': 1} | 검토: --exclude 해당 없음. 수정사항.md M18 유형(mroot 미변환 5건, 단어 수 1건)은 재수집 때 반영 대상.",
+  "issues": []
+}

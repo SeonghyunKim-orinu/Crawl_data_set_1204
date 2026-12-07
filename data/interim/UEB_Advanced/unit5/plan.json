@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "5",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit5",
+      "type": "lesson",
+      "section": "Unit 5 Shapes",
+      "expected_count": 9,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "제외 6건(점자 문단 15개 중 9쌍 수집). ①단어 수 불일치 1건: 'Note: The grade 1 indicator is needed be…'↔⠼⠙⠐⠖⠼⠙⠀⠐⠶⠀⠰⠫⠼⠙(설명문+예시 점자). ②앞 영문이 TeX 주석 없는 MathML이라 변환 규칙 밖(M18①, ◯·⬡ 미지원) 2건: `4◯4=8`↔⠼⠙⠫⠿⠱⠼⠙⠀⠐⠶⠀⠼⠓, `⬡=6`↔⠰⠫⠼⠋⠀⠐⠶⠀⠼⠋. ③영문 없는 점자만(b) 3건: ⠈⠫⠉⠥⠃⠑(앞 빈 <p>), ⠰⠫⠼⠑⠪⠈⠫⠌⠜(앞 빈 <p>), ⠠⠥⠎⠑⠀⠮⠀⠈⠫⠏⠑⠝⠉⠊⠇…(영문 '◯.'만 TeX로 따로 있고 앞이 img). ④`4+4=◻`(MathML)과 `▢`는 점자(⠼⠙⠐⠖⠼⠙…)와 인접하지 않아 쌍 아님. 기호 이름표 표 6개(Shape Indicator, 도형 번호, Solid/Shaded prefix, Transcriber defined, Visible Space, Physical enclosure)는 이름표라 제외. 수집 9쌍 중 KaTeX 명령 없는 도형 기호가 든 쌍(M10, 그대로 둠) 5건: `■ and ▩`, `⯃ or ◍`, `Follow the ☼`, `⊜`, `$52\\ ◯\\ 7 \times 8$`(TeX 안의 ◯ 문자). `Follow the ☼`↔⠠⠋⠕⠇⠇⠪⠀⠮⠀⠈⠫⠎⠥⠝은 점자에 도형 이름 `sun`이 들어 있으나 단어 수 3=3이고 같은 예시의 전사라 수집. M25: `$4 + \\ \\ \\ \\ \\ \\ = \\ \\square$` 원문 연속 공백 접힘. 접속어 `and`/`or`는 같은 줄 두 예시 사이의 말이라 해당 점자도 둘 다 들어 있어 쌍으로 맞음(M24 아님)"
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/5a",
+      "type": "skip",
+      "section": "Unit 5 Practice: Shapes",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=30, label.braille=15, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04) 문항에 영문이 있는 객관식(Choose the correct braille transcription for…)·Yes/No가 섞여 있어 U10·U12 대상 후보"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "이전 Unit 4와 구성 동일: lesson 1 + 객관식 practice(skip) 1. Section 추가/삭제 없음(h1 Unit 5 Shapes). 수집 9쌍.",
+  "issues": []
+}

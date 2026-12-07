@@ -1,0 +1,11 @@
+{"line": 9, "field": "print", "before": "b + 5", "after": "$b + 5$", "reason": "math_to_latex"}
+{"line": 10, "field": "print", "before": "t + x – 5", "after": "$t + x$ – 5", "reason": "math_to_latex"}
+{"line": 12, "field": "print", "before": "q = r", "after": "$q = r$", "reason": "math_to_latex"}
+{"line": 13, "field": "print", "before": "D = 10", "after": "$D = 10$", "reason": "math_to_latex"}
+{"line": 14, "field": "print", "before": "x+y = z", "after": "$x+y = z$", "reason": "math_to_latex"}
+{"line": 15, "field": "print", "before": "a+b = b+a", "after": "$a+b = b+a$", "reason": "math_to_latex"}
+{"line": 19, "field": "print", "before": "12 > g", "after": "$12 > g$", "reason": "math_to_latex"}
+{"line": 20, "field": "print", "before": "2a+2b+2c", "after": "$2a+2b+2c$", "reason": "math_to_latex"}
+{"line": 23, "field": "print", "before": "p(1+m)(4-n)", "after": "p($1+m$)(4-n)", "reason": "math_to_latex"}
+{"line": 29, "field": "print", "before": "Solve \"b\" if 2(b+12) = 72", "after": "Solve \"b\" if 2($b+12$) = 72", "reason": "math_to_latex"}
+{"line": 33, "field": "print", "before": "h < 2.75", "after": "$h < 2.75$", "reason": "math_to_latex"}

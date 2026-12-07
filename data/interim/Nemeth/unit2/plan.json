@@ -1,0 +1,46 @@
+{
+  "course": "Nemeth",
+  "unit": "2",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit2a",
+      "type": "lesson",
+      "section": "Unit 2 Signs of Operation and Comparison",
+      "expected_count": 13,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=13",
+      "notes": "예시 13쌍 전부 수집(연산·비교 기호 식 <-> Nemeth 점자). 제외: 기호 이름표 2개(Plus/Minus/Multiplication dot/Multiplication/Division, Equals/Less than/Greater than), 설명 문단·각주 문단. 코드 전환 기호 없음. 주제: 연산·비교 기호, 음수"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/2a",
+      "type": "practice",
+      "section": "Unit 2 – Signs of Operations and Comparisons Practice",
+      "expected_count": 3,
+      "signals": "form=True, Question입력=26, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "옮겨 쓰기 Q2,4,10(점자->영문). 제외: 객관식 Q1,3,7,8,9(정답 비공개, 수정사항 U10 대상), 짝짓기 Q5,Q6(기호<->기호, 쌍 아님)"
+    },
+    {
+      "order": 3,
+      "url": "/nemeth/unit2b",
+      "type": "skip",
+      "section": "Unit 2 Signs of Omission",
+      "expected_count": 0,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=12",
+      "notes": "사용자 결정 2026-12-07로 페이지 제외: 예시 #12 `1′ = ____″`의 점자 끝 `⠻⠃⠗`에 대응 영문이 없음(사이트 오류, HTML 문자 참조 `&#x283B`의 `;` 누락). 항목 단위 제외는 수정사항.md M18로 재수집 때 반영. 이전 검토: 예시 12쌍, 기호 이름표 1개(General sign of omission/Blank line/Ellipsis) 제외"
+    },
+    {
+      "order": 4,
+      "url": "/nemeth/practice/2b",
+      "type": "practice",
+      "section": "Unit 2 – Signs of Omission Practice",
+      "expected_count": 2,
+      "signals": "form=True, Question입력=25, label.braille=8, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "옮겨 쓰기 Q2,Q6(점자->영문). 제외: 객관식 Q1,3,4,5(U10 대상), 짝짓기 Q7, True/False Q8,9,10. unit2b 제외와 무관한 독립 연습 페이지라 유지"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 1과 다름: {'lesson': 1, 'practice': 1} -> {'lesson': 1, 'practice': 2, 'skip': 1} | 이전 검토(1회차)와 expected_count 동일(13, 3, 2). unit2b만 사용자 결정으로 skip. 페이지 순서는 targets.csv와 일치.",
+  "issues": []
+}

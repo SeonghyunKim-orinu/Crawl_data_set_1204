@@ -1,0 +1,4 @@
+{"line": 1, "field": "print", "before": "tan 61° = 1.804", "after": "tan $61^\\circ = 1.804$", "reason": "math_to_latex"}
+{"line": 7, "field": "print", "before": "$Log_{2}$ 16 = 4", "after": "$Log_{2}$ $16 = 4$", "reason": "math_to_latex"}
+{"line": 8, "field": "print", "before": "4! = 1*2*3*4 = 24", "after": "4! = 1*2*3*$4 = 24$", "reason": "math_to_latex"}
+{"line": 13, "field": "print", "before": "π = 3.14159265 …", "after": "$\\pi = 3.14159265$ …", "reason": "math_to_latex"}

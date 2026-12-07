@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "1",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit1",
+      "type": "lesson",
+      "section": "Unit 1 UEB Mode Review",
+      "expected_count": 13,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=14",
+      "notes": "수집 13쌍(문단 쌍 13, 표 0). 제외: (1) 문단 1건 '¼ ̵ ½'(U+0335 취소선 기호)↔⠼⠁⠌⠙⠤⠼⠁⠌⠃, 영문 3토큰 대 점자 1단어로 단어 수 다름(M18②류). (2) 표 3개 전부 기호 이름표/설명표라 제외: Grade 1 symbol/word/passage indicator·terminator 표, 'Numeric digits 0-9'·Comma·Period·Simple fraction line 등 가로 설명표, 'Empty space/hyphen/dash/Grade 1 terminator' 표. (3) 설명 문단 속 점자(⠰, ⠼ 등 단독 지시자)는 쌍이 아니라 수집 안 함. 참고: 수식 5쌍은 MathML TeX 주석 원문 사용(`\times`, `\\ ` 포함, U6 이후 `×`로 바뀔 예정; TeX 중간의 `\\ `는 M8 대상 아님). '1room4you' 2쌍은 Print가 같고 Braille가 다름(둘째는 ⠼⠁⠗⠕⠕⠍⠼⠙⠰⠄⠽, 문법1 종료 기호 예시). 첫째 영문은 'you'가 span.brlemphasis로 표시돼 있으나 텍스트는 1room4you. 중복 행이 아니라 보고만 함. Room 24m/24a/24b-d/c-24, 2,243.56, Y2K는 기호 없는 숫자·방 번호 표기라 평문 수식 아님. 첨자·통화 $·축약 괄호·약자 줄 없음."
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/1a",
+      "type": "skip",
+      "section": "Unit 1 Practice: Mode Review",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=19, label.braille=6, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04); 참고: Q4·Q5는 영문(수식 MathML)+점자 보기, Q6은 점자 문항+영문 보기이며 Q1·2·7은 True/False. 채점 정답 미공개라 현재 규칙으로 skip(U10 객관식 수집 도입 시 후보)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "단원 주제: UEB 모드 복습(Contracted/Uncontracted, Grade 1 지시자, 숫자 모드). 새 과정 첫 Unit이라 이전 Unit 비교 없음. 구성: lesson 1(13쌍) + choice_only skip 1.",
+  "issues": []
+}

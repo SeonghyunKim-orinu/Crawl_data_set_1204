@@ -1,0 +1,2 @@
+{"line": 13, "field": "print", "before": "E = $mc^{2}$", "after": "$E =$ $mc^{2}$", "reason": "math_to_latex"}
+{"line": 14, "field": "print", "before": "Energy: 4.184 J = 1 cal", "after": "Energy: 4.184 $J = 1$ cal", "reason": "math_to_latex"}

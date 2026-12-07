@@ -1,0 +1,46 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "10",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit10a",
+      "type": "lesson",
+      "section": "Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",
+      "expected_count": 11,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=12",
+      "notes": "점자 문단 12개 중 11쌍. 제외 1건: 수식 '2 <InvisibleTimes> √25'(TeX 주석 없는 MathML의 <mo>&InvisibleTimes; 는 변환표에 없어 쌍을 쓰지 않음) ↔ ⠼⠃⠩⠼⠃⠑… (페이지 끝 근호 예시, 2√25). 영문 수식 쌍 4건($..$)은 TeX 원문 사용"
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/10a",
+      "type": "skip",
+      "section": "Unit 10 Fractions Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=28, label.braille=21, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit10b",
+      "type": "lesson",
+      "section": "Unit 10 Grouping Signs",
+      "expected_count": 7,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=10",
+      "notes": "단어 수가 맞지 않아 제외 3건: '<[email protected]>'↔⠈⠣⠉⠥⠌⠕⠍⠻⠈⠁⠍⠑⠍⠁⠊⠇⠲⠉⠕⠝ / 표(이름표로 판단): Parenthesis, Square bracket, Curly bracket, Angle bracket / 표(이름표로 판단): Left or Open, Right or Close / 첫 제외 건의 영문 '<frown>'이 아닌 '<[email protected]>'은 Cloudflare 이메일 난독화(영문 원문 손상)이므로 쌍으로 쓰면 안 됨(제외가 맞음). 점자 문단 10개 중 7쌍, 제외 3건. 괄호류 [sic], (5) 등은 점자에도 괄호 기호가 있어 내용임"
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/practice/10b",
+      "type": "practice",
+      "section": "Unit 10 Grouping Signs Practice",
+      "expected_count": 2,
+      "signals": "form=True, Question입력=23, label.braille=17, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 9과 다름: {'lesson': 1, 'practice': 1, 'reading': 1, 'skip': 1} -> {'lesson': 2, 'practice': 1, 'skip': 1} | 주제: 분수·대분수·사선, 묶음 기호(괄호류). 축약 위치 괄호·약자 설명 줄 없음. 공간 배치 블록 없음. practice/10a는 객관식만(skip).",
+  "issues": []
+}

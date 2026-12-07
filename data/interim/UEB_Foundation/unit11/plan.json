@@ -1,0 +1,64 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "11",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit11a",
+      "type": "lesson",
+      "section": "Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3]",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=18",
+      "notes": "점자 <p> 18개 중 15쌍, 제외 3건: 글머리표 목록 '• first' '• second' '• third'(영문 <p> 3개가 연속, 점자 <p> 3개 ⠸⠲⠀⠋⠌ / ⠸⠲⠀⠎⠑⠉⠕⠝⠙ / ⠸⠲⠀⠹⠊⠗⠙가 뒤따르는 목록 배치라 바로 앞 형제 규칙으로 쌍이 정해지지 않음; 스크립트 초안은 'third' 1건만 적었으나 실제로는 3건 모두 쌍에서 제외됨). 기호 이름표(Dollar ⠈⠎ Cent ⠈⠉ Ampersand … Bullet …)는 이름표로 보고 통째로 제외. 공간 배치 블록·수식(MathML) 없음. Print에 통화 기호 $ 가 있음($0.57, $6.39, 4 apples @ $.35): 수식 구분자가 아니라 달러 기호이며 점자 ⠈⠎로 확인됨, writer는 latexify 대상으로 보지 말 것."
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/11a",
+      "type": "practice",
+      "section": "Unit 11 Two-cell Punctuation Practice",
+      "expected_count": 1,
+      "signals": "form=True, Question입력=33, label.braille=19, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출 | 문항 19개 중 옮겨 쓰기는 Question3 하나(Craft & Bars)뿐, 나머지는 객관식"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit11b",
+      "type": "lesson",
+      "section": "Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",
+      "expected_count": 7,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=7",
+      "notes": "점자 <p> 7개 모두 쌍. 약자(shortform) 단원: 영문은 실제 문장이고 약자 설명 줄 없음(himself/yourself/oneself/itself/ourselves/themselves의 점자 약자는 점자 쪽에만 있음)"
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/practice/11b",
+      "type": "practice",
+      "section": "Unit 11 Shortform Words Practice",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=21, label.braille=17, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 5,
+      "url": "/uebliterary/unit11reading",
+      "type": "reading",
+      "section": "Unit 11 Reading Workout ATOS 4.9",
+      "expected_count": 1,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0",
+      "notes": "Print 한 덩어리 100단어 ↔ 점자 한 덩어리 쌍 1개. Print에 $5.00 (달러 기호, 수식 아님; 점자 ⠈⠎⠼⠑⠲⠚⠚)"
+    },
+    {
+      "order": 6,
+      "url": "/uebliterary/unit11writing",
+      "type": "skip",
+      "section": "Unit 11 Writing Workout",
+      "expected_count": 0,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04); h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 10과 다름: {'lesson': 2, 'practice': 1, 'skip': 1} -> {'lesson': 2, 'practice': 2, 'reading': 1, 'skip': 1} | 주제: 이중 셀 문장부호($ ¢ @ & * # • – 등)와 재귀대명사 약자(shortform). 축약 위치 괄호·약자 설명 줄·공간 배치 블록 없음. Unit 10과 비교해 practice 1→2쪽(11a·11b 모두 옮겨 쓰기 문항 있음), reading 페이지 신설, Section 구성 변화: 문장부호/약자 단원",
+  "issues": []
+}

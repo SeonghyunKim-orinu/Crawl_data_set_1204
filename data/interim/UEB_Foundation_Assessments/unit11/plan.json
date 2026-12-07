@@ -1,0 +1,190 @@
+{
+  "course": "UEB_Foundation_Assessments",
+  "unit": "11",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebfa/practice/11_lp_assessment_a_the_significance_of_plessy_v_ferguson",
+      "type": "skip",
+      "section": "The Significance of Plessy v. Ferguson ATOS 11.38",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=70, .colcontent=1, 점자전용<p>=5",
+      "notes": "사용자 결정(2026-12-04, decisions.md): 영문·점자 내용이 달라 제외"
+    },
+    {
+      "order": 2,
+      "url": "/uebfa/practice/11_lp_assessment_b_mythbusting_the_common_cold",
+      "type": "assessment",
+      "section": "Mythbusting The Common Cold ATOS 11.48",
+      "expected_count": 8,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=82, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 방법 1(건너뛰기 없이 단어 수 맞춤, 제목·Source 줄 포함 쌍)"
+    },
+    {
+      "order": 3,
+      "url": "/uebfa/practice/11_lp_assessment_c_freedom_of_religion",
+      "type": "assessment",
+      "section": "Freedom of Religion ATOS 11.63",
+      "expected_count": 13,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=13, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 방법 1(건너뛰기 없이 단어 수 맞춤, 제목·Source 줄 포함 쌍)"
+    },
+    {
+      "order": 4,
+      "url": "/uebfa/practice/11_lp_assessment_d_from_the_federalist_papers",
+      "type": "skip",
+      "section": "FEDERALIST No. 15. The Insufficiency of the Present Confederation to Preserve the Union ATOS 11.76",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=155, .colcontent=1, 점자전용<p>=5",
+      "notes": "사용자 결정(2026-12-04, decisions.md): 영문·점자 내용이 달라 제외"
+    },
+    {
+      "order": 5,
+      "url": "/uebfa/practice/11_lp_assessment_e_tinker_v_des_moines",
+      "type": "skip",
+      "section": "Tinker v. Des Moines ATOS 11.90",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=170, .colcontent=1, 점자전용<p>=5",
+      "notes": "사용자 결정(2026-12-04, decisions.md): 영문·점자 내용이 달라 제외"
+    },
+    {
+      "order": 6,
+      "url": "/uebfa/practice/11_lp_assessment_f_the_vikings",
+      "type": "assessment",
+      "section": "The Vikings ATOS 11.89",
+      "expected_count": 10,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=107, .colcontent=1, 점자전용<p>=5",
+      "notes": "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외; 지문 맞춤 방법 4(문장 끝 맞춤; 제목·Source는 점자 덩어리와 단어 수 일치로 쌍, 나머지 8문단은 문장 끝으로 나눔)"
+    },
+    {
+      "order": 7,
+      "url": "/uebfa/practice/11_lp_assessment_g_new_york_times_v_the_united_states",
+      "type": "skip",
+      "section": "New York Times v. United States (1973) ATOS 11.99",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=98, .colcontent=1, 점자전용<p>=5",
+      "notes": "사용자 결정(2026-12-04, decisions.md): 영문·점자 내용이 달라 제외"
+    },
+    {
+      "order": 8,
+      "url": "/uebfa/practice/11_lp_assessment_h_i_wandered_lonely_as_a_cloud",
+      "type": "skip",
+      "section": "I Wandered Lonely as A Cloud, 1804 ATOS 11.99",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=28, .colcontent=1, 점자전용<p>=5",
+      "notes": "사용자 결정(2026-12-04, decisions.md): 영문·점자 내용이 달라 제외"
+    },
+    {
+      "order": 9,
+      "url": "/uebfa/short11A",
+      "type": "reading",
+      "section": "Franklin Roosevelt (ATOS 11.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=8, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 방법 1(제목+본문 단어 수 일치)"
+    },
+    {
+      "order": 10,
+      "url": "/uebfa/short11B",
+      "type": "reading",
+      "section": "Polo at the Olympics (ATOS 11.0)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=13, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 방법 1(제목+본문 단어 수 일치)"
+    },
+    {
+      "order": 11,
+      "url": "/uebfa/short11C",
+      "type": "reading",
+      "section": "The small intestine (ATOS 11.1)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=11, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 방법 1(제목+본문 단어 수 일치)"
+    },
+    {
+      "order": 12,
+      "url": "/uebfa/short11D",
+      "type": "reading",
+      "section": "Music Piracy (ATOS 11.1)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=14, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 방법 1(제목+본문 단어 수 일치)"
+    },
+    {
+      "order": 13,
+      "url": "/uebfa/short11E",
+      "type": "reading",
+      "section": "A Sport that is Giving Back (ATOS 11.3)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=14, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 방법 1(제목+본문 단어 수 일치)"
+    },
+    {
+      "order": 14,
+      "url": "/uebfa/short11F",
+      "type": "reading",
+      "section": "Appalachian Spring (ATOS 11.5)",
+      "expected_count": 2,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=12, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 방법 1(제목+본문 단어 수 일치)"
+    },
+    {
+      "order": 15,
+      "url": "/uebfa/wordlist11A",
+      "type": "reading",
+      "section": "LIST 11A",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 방법 2(제목 LIST 줄만 제외하고 단어 15개 맞춤)"
+    },
+    {
+      "order": 16,
+      "url": "/uebfa/wordlist11B",
+      "type": "reading",
+      "section": "LIST 11B",
+      "expected_count": 15,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0",
+      "notes": "지문 맞춤 방법 2(제목 LIST 줄만 제외하고 단어 15개 맞춤)"
+    },
+    {
+      "order": 17,
+      "url": "/uebfa/audio/Dict_11_A",
+      "type": "dictation",
+      "section": "11th Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "<audio> 5개, 번호 1~5 순서 확인, 소괄호 낭독 표시 없음((APH), (1809-1865)는 실제 내용)"
+    },
+    {
+      "order": 18,
+      "url": "/uebfa/audio/Dict_11_B",
+      "type": "dictation",
+      "section": "11th Grade Writing Dictation Assessment",
+      "expected_count": 5,
+      "signals": "form=True, Question입력=5, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "<audio> 5개, 번호 1~5 순서 확인, 소괄호 낭독 표시 없음((APH), (1809-1865)는 실제 내용)"
+    },
+    {
+      "order": 19,
+      "url": "/uebfa/practice/MC_11_A",
+      "type": "skip",
+      "section": "11th Grade A Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    },
+    {
+      "order": 20,
+      "url": "/uebfa/practice/MC_11_B",
+      "type": "skip",
+      "section": "11th Grade B Multiple Choice Questions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=60, label.braille=60, div.braille=0, .colcontent=0, 점자전용<p>=15",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 10과 다름: {'assessment': 7, 'dictation': 2, 'reading': 8, 'skip': 3} -> {'assessment': 3, 'dictation': 2, 'reading': 8, 'skip': 7}; 이전 Unit 대비 차이는 사용자 결정으로 제외된 assessment 5개(skip 3→7)와 MC skip 2개. 새 Section 없음.",
+  "issues": []
+}

@@ -1,0 +1,46 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "1",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit1",
+      "type": "lesson",
+      "section": "Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]",
+      "expected_count": 43,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=7",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/1a",
+      "type": "practice",
+      "section": "Unit 1 Braille Alphabet Practice",
+      "expected_count": 10,
+      "signals": "form=True, Question입력=10, label.braille=10, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/practice/1b",
+      "type": "practice",
+      "section": "Unit 1 Braille Number Practice",
+      "expected_count": 10,
+      "signals": "form=True, Question입력=10, label.braille=10, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/unit1reading",
+      "type": "reading",
+      "section": "Unit 1 Reading Workout",
+      "expected_count": 7,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "9",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit9",
+      "type": "lesson",
+      "section": "Unit 9 Functions",
+      "expected_count": 29,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=31",
+      "notes": "단어 수가 맞지 않아 제외 1건: 단일 수식 쌍 제외(점자가 여러 단어): '$x\\\\cos{}$'↔⠰⠭⠀⠉⠕⠎ | 추가 제외 1건: `tan 61° = 1.804` ↔ ⠞⠁⠝⠼⠋⠁⠘⠚⠀⠐⠶⠀⠼⠁⠲⠓⠚⠙ (TeX 주석 없는 MathML, 점자 <p>가 brlemphasis span 구조라 점자 전용 <p>로 인식되지 않음. 점자 31개 중 29쌍 수집+단일수식 단어 수 제외 1+이 1건) | 쌍 검토: 29쌍 모두 수식만(영문 설명·접속어·점자 없는 글 없음), 대안 전사 없음. 15번 `$x\\ \\log$`(수집)과 제외된 `$x\\cos{}$`는 TeX의 `\\ ` 유무 차이 | 27번 `fʺ(x)`의 ʺ(U+02BA)가 KaTeX 지원 문자인지 불확실 | 28번 `\\int_{}^{}{2(x)dx}`는 사이트 TeX 원문 그대로(점자 ⠼⠃ 로 2 일치) | 표(함수 이름표 4개, 기호 이름표)와 설명 문단은 수집하지 않음"
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/9a",
+      "type": "skip",
+      "section": "Unit 9 Practice: Functions",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=28, label.braille=15, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

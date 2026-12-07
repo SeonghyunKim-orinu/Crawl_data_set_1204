@@ -1,0 +1,28 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "20",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit20a",
+      "type": "skip",
+      "section": "Unit 20 Braille Specific Symbols and Formatting [UEB §§ 3.13, 3.27.1, 8.5.7]",
+      "expected_count": 0,
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=8",
+      "notes": "점자는 있지만 1:1 쌍이 없는 페이지(공간 배치·점자 서식 등)라 수집하지 않음(수집 원칙). 제외 내역: 'Etc.'↔⠠⠝⠑⠺⠀⠠⠽⠕⠗⠅ ⠠⠉⠁⠇⠊⠿⠝⠊⠁ / '[picture here]'↔⠦⠠⠗⠑⠛⠜⠙⠨⠎⠀⠷⠀⠱⠁⠞⠀⠕⠮⠗⠎ / 'This animal can change very quickly. It is little, ...'↔점자 2줄 블록(⠀⠀⠠⠹…⠭ / ⠊⠎…⠲⠲⠲, 들여쓰기·줄 나눔 서식 예시, 점자 문단 2개에 영문 1개, 줄임표 불일치) / 나머지 점자 전용 <p>(쪽 번호 ⠼⠁, 쪽 구분선 ⠤…⠼⠁⠃, ⠨⠿ 목록 3줄)는 앞 형제가 영문 아님(h2 Example: 또는 점자)이라 쌍 없음"
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/20",
+      "type": "skip",
+      "section": "Unit 20 Braille Specific Symbols Practice",
+      "expected_count": 0,
+      "signals": "form=True, Question입력=30, label.braille=2, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04) (Q1 빈칸 숫자 입력, Q2 짝짓기, Q3~10 객관식; label.braille 2개는 Question9_choice0/1 보기)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 19과 다름: {'lesson': 2, 'practice': 1} -> {'skip': 2} | 이 Unit은 모든 페이지가 skip이라 수집 항목 합계 0 (CSV 행 없음).",
+  "issues": []
+}
