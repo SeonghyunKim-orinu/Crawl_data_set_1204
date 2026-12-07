@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="7eaB8ADJLnn3IsDJEuBoTuikMpC9tEBJYGKio0xC">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"7eaB8ADJLnn3IsDJEuBoTuikMpC9tEBJYGKio0xC"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="8c87ab67-b3aa-4fb2-86fc-72f18877d7b4">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="8c87ab67-b3aa-4fb2-86fc-72f18877d7b4";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1>Unit 5 Spatial Arrangement:  Addition and Subtraction</h1>
+</header>
+
+<p>As you already know, addition and subtraction problems can be presented horizontally.</p>
+
+<p>1. 12+2 = 14 </p>
+<p><span class="braille">&#x283C;&#x2802;&#x2838;&#x2832;&#x2800;&#x283C;&#x2802;&#x2806;&#x282C;&#x2806;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2802;&#x2832;</span></p>
+
+<p>When they appear vertically in print, Nemeth Code formatting for spatial representation is used.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 70%"/>
+<col style="width: 29%"/>
+</colgroup>
+
+<tr>
+<td>Separation Line for spatial math</td>
+<td><span class="braille">&#x2812;&#x2812;&#x2812;&#x2812;</span></td>
+</tr>
+
+
+
+</table>
+
+<br/>
+<p>The equals sign is replaced by the separation line that extends one cell on either side of the expression, and the numeric indicator is generally not used</p>
+
+<h1 id="example">Example:</h1>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mn>12</mn>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">+</mo>
+<mn>2</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>14</mn>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">&#x283C;&#x2802;&#x2838;&#x2832;&#x2800;&#x2800;&#x2800;&#x2802;&#x2806;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x282C;&#x2800;&#x2806;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2802;&#x2832;</span></p>
+
+<p>The addition and subtraction problems are aligned by place value, commas, and decimals just as they are in print, and the sign of operation is placed one cell left of the widest number regardless of where it appears in print.</p>
+
+<h1 id="example-1">Example:</h1>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mn>1,034</mn>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mstyle color="red">
+<mo form="infix">+</mo>
+</mstyle>
+<mn>7</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>1,041</mn>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">&#x283C;&#x2806;&#x2838;&#x2832;&#x2800;&#x2800;&#x2800;&#x2802;</span><span class="brlemphasis"><span class="braille">&#x2820;</span></span><span class="braille">&#x2834;&#x2812;&#x2832;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282C;</span></span><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2836;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2810;</span><span class="brlemphasis"><span class="braille">&#x2820;</span></span><span class="braille">&#x2834;&#x2832;&#x2802;</span></p>
+
+<p> A dollar sign is placed one cell left of the widest number and the sign of operation is placed one cell left of the dollar sign.</p>
+
+<h1 id="example-2">Example: </h1>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mrow>
+<mi class="MathML-Unit" mathvariant="normal">$</mi>
+<mn>3.52</mn>
+</mrow>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">&#x2212;</mo>
+<mi class="MathML-Unit" mathvariant="normal">$</mi>
+<mn>2.96</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mrow>
+<mi class="MathML-Unit" mathvariant="normal">$</mi>
+<mn>0.56</mn>
+</mrow>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">&#x283C;&#x2812;&#x2838;&#x2832;&#x2800;&#x2800;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2808;&#x280e;</span></span><span class="braille">&#x2812;&#x2828;&#x2822;&#x2806;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2824;</span><span class="brlemphasis"><span class="braille">&#x2808;&#x280e;</span></span><span class="braille">&#x2806;&#x2828;&#x2814;&#x2816;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2808;&#x280e;</span></span><span class="braille">&#x2834;&#x2828;&#x2822;&#x2816;</span></p>
+
+<p>Like symbols are lined up.</p>
+
+<h1 id="examples">Examples:</h1>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign='right'>
+<mtr>
+<mtd>
+<msup>
+<mn>5</mn>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">&#x2032;</mi>
+</mstyle>
+</msup>
+<msup>
+<mn>6</mn>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">&#x2033;</mi>
+</mstyle>
+</msup>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">&#x2212;</mo>
+<msup>
+<mn>2</mn>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">&#x2032;</mi>
+</mstyle>
+</msup>
+<msup>
+<mn>3</mn>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">&#x2033;</mi>
+</mstyle>
+</msup>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<msup>
+<mn>3</mn>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">&#x2032;</mi>
+</mstyle>
+</msup>
+<msup>
+<mn>3</mn>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">&#x2033;</mi>
+</mstyle>
+</msup>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">&#x283C;&#x2832;&#x2838;&#x2832;&#x2800;&#x2800;&#x2800;&#x2822;</span><span class="brlemphasis"><span class="braille">&#x2804;</span></span><span class="braille">&#x2816;</span><span class="brlemphasis"><span class="braille">&#x2804;&#x2804;</span></span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2824;&#x2806;</span><span class="brlemphasis"><span class="braille">&#x2804;</span></span><span class="braille">&#x2812;</span><span class="brlemphasis"><span class="braille">&#x2804;&#x2804;</span></span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2812;</span><span class="brlemphasis"><span class="braille">&#x2804;</span></span><span class="braille">&#x2812;</span><span class="brlemphasis"><span class="braille">&#x2804;&#x2804;</span></span></p>
+
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mn>50</mn>
+<mo>&#x2062;</mo>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">&#xa2;</mi>
+</mstyle>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">+</mo>
+<mn>7</mn>
+<mo>&#x2062;</mo>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">&#xa2;</mi>
+</mstyle>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>57</mn>
+<mo>&#x2062;</mo>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">&#xa2;</mi>
+</mstyle>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p><span class="braille">&#x283C;&#x2822;&#x2838;&#x2832;&#x2800;&#x2800;&#x2800;&#x2822;&#x2834;</span><span class="brlemphasis"><span class="braille">&#x2808;&#x2809;</span></span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x282C;&#x2800;&#x2836;</span><span class="brlemphasis"><span class="braille">&#x2808;&#x2809;</span></span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2822;&#x2836;</span><span class="brlemphasis"><span class="braille">&#x2808;&#x2809;</span></span></p>
+<h1 id="nemeth-code-indicators-with-spatial-formatting">Nemeth Code Indicators with Spatial Formatting</h1>
+<p>If a spatial math problem appears along with literary text, an opening Nemeth Code indicator is placed, one space from the text, on the same line (or the following line if there is not enough room). One line is skipped before the spatial formatting to set the Nemeth Code apart from the non-Nemeth text and one line is skipped after the spatial math formatting. A Nemeth Code terminator is then placed on the next line in cell one. One empty cell is left between separation lines horizontally when expressions appear on the same horizontal line.</p>
+
+
+<h1 id="example-3">Example:</h1>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right" columnspacing="2em">
+<mtr>
+<mtd>
+<mn>3</mn>
+</mtd>
+<mtd>
+<mn>5.51</mn>
+</mtd>
+<mtd>
+<mn>1,999</mn>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">+</mo>
+<mn>4</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">&#x2212;</mo>
+<mn>1.43</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">+</mo>
+<mn>202</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p><span class="braille">&#x2820;&#x280B;&#x2814;&#x2819;&#x2800;&#x282E;&#x2800;&#x280B;&#x2815;&#x2807;&#x2807;&#x282A;&#x282C;&#x2800;&#x2801;&#x281D;&#x280e;&#x283A;&#x283B;&#x280e;&#x2832;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2812;&#x2800;&#x2800;&#x2800;&#x2800;&#x2822;&#x2828;&#x2822;&#x2802;&#x2800;&#x2800;&#x2800;&#x2800;&#x2802;&#x2820;&#x2814;&#x2814;&#x2814;</span></p>
+<p><span class="braille">&#x2800;&#x282C;&#x2832;&#x2800;&#x2800;&#x2800;&#x2824;&#x2802;&#x2828;&#x2832;&#x2812;&#x2800;&#x2800;&#x2800;&#x282C;&#x2800;&#x2800;&#x2806;&#x2834;&#x2806;</span></p>
+<p><span class="braille">&#x2812;&#x2812;&#x2812;&#x2812;&#x2800;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2800;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span></p>
+<p> * Notice: There is one skipped cell between the separation lines of each problem.</p>
+
+
+<h1 id="brain-boost">Brain Boost</h1>
+<h2 id="regrouping-symbols"> Regrouping Symbols</h2>
+<p>Spatial math formation often shows cancellations made in subtraction and carried numbers in addition. Nemeth uses specific braille symbols not found in print to represent and track changes. The opening cancellation symbol and closing cancellation symbol encloses the number or character to be cancelled. The new number or character is written directly above the cancelled number.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 74%"/>
+<col style="width: 25%"/>
+</colgroup>
+
+<tr>
+<td>Opening Cancellation Indicator</td>
+<td><span class="braille">&#x282A</span></td>
+</tr>
+
+
+<tr>
+<td>Closing Cancellation Indicator</td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h2 id="examples-1">Examples:</h2>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign='right'>
+<mtr>
+<mtd>
+<mpadded width='1.5em' lspace='0.25em'>
+<mn>2</mn>
+</mpadded>
+<mpadded width='1.5em' lspace='0.25em'>
+<mn>11</mn>
+</mpadded>
+<mpadded width='1.5em' lspace='0.25em'>
+<mn>13</mn>
+</mpadded>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mpadded width='1.5em' lspace='0.25em'>
+<menclose notation="updiagonalstrike" mathcolor="red">
+<mstyle color="black">
+<mn>3</mn>
+</mstyle>
+</menclose>
+</mpadded>
+<mpadded width='1.5em' lspace='0.25em'>
+<menclose notation="updiagonalstrike" mathcolor="red">
+<mstyle color="black">
+<mn>2</mn>
+</mstyle>
+</menclose>
+</mpadded>
+<mpadded width='1.5em' lspace='0.25em'>
+<menclose notation="updiagonalstrike" mathcolor="red">
+<mstyle color="black">
+<mn>3</mn>
+</mstyle>
+</menclose>
+</mpadded>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">&#x2212;</mo>
+<mrow>
+<mphantom>
+<mpadded width='1.5em' lspace="0.25em">
+<mn>0</mn>
+</mpadded>
+</mphantom>
+<mpadded width='1.5em' lspace="0.25em">
+<mn>4</mn>
+</mpadded>
+<mpadded width='1.5em' lspace="0.25em">
+<mn>8</mn>
+</mpadded>
+</mrow>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mpadded width='1.5em' lspace="0.25em">
+<mn>2</mn>
+</mpadded>
+<mpadded width='1.5em' lspace="0.25em">
+<mn>7</mn>
+</mpadded>
+<mpadded width='1.5em' lspace="0.25em">
+<mn>5</mn>
+</mpadded>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2806;&#x2800;&#x2800;&#x2802;&#x2802;&#x2800;&#x2800;&#x2802;&#x2812;</span></p>
+<p><span class="braille">&#x2800;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282A;</span></span><span class="braille">&#x2812;</span><span class="brlemphasis"><span class="braille">&#x283B;&#x282A;</span></span><span class="braille">&#x2800;&#x2806;</span><span class="brlemphasis"><span class="braille">&#x283B;&#x282A;</span></span><span class="braille">&#x2800;&#x2812;</span><span class="brlemphasis"><span class="braille">&#x283B;</span></span></p>
+<p><span class="braille">&#x2800;&#x2812;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2832;&#x2800;&#x2800;&#x2800;&#x2826;</span></p>
+<p><span class="braille">&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2806;&#x2800;&#x2800;&#x2800;&#x2836;&#x2800;&#x2800;&#x2800;&#x2822;</span></p>
+<p>In the following example, notice how the original number is regrouped and then how the 100's place is regrouped again. The already regrouped number is cancelled and the new number written directly above it.</p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign='right'>
+<mtr>
+<mtd>
+<mpadded width='1.5em' lspace='0em'>
+<mphantom>
+<mn>0</mn>
+</mphantom>
+<mn>9</mn>
+</mpadded>
+<mpadded width='1.5em' lspace='0em'>
+<mn>10</mn>
+</mpadded>
+<mpadded width='1.5em' lspace='0.5em'>
+<mphantom>
+<mn>0</mn>
+</mphantom>
+</mpadded>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mpadded width='1.5em' lspace='0.5em'>
+<mn>1</mn>
+</mpadded>
+<mpadded width='1.5em' lspace='0em'>
+<menclose notation="updiagonalstrike" mathcolor="red">
+<mstyle color="black">
+<mn>10</mn>
+</mstyle>
+</menclose>
+</mpadded>
+<mpadded width='1.5em' lspace='0.25em'>
+<mphantom>
+<mn>0</mn>
+</mphantom>
+</mpadded>
+<mpadded width='1.5em' lspace='0.5em'>
+<mphantom>
+<mn>0</mn>
+</mphantom>
+</mpadded>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mpadded width='1.5em' lspace='0.25em'>
+<menclose notation="updiagonalstrike" mathcolor="red">
+<mstyle color="black">
+<mn>2</mn>
+</mstyle>
+</menclose>
+</mpadded>
+<mpadded width='1.5em' lspace='0.25em'>
+<menclose notation="updiagonalstrike" mathcolor="red">
+<mstyle color="black">
+<mn>0</mn>
+</mstyle>
+</menclose>
+</mpadded>
+<mpadded width='1.5em' lspace='0.25em'>
+<menclose notation="updiagonalstrike" mathcolor="red">
+<mstyle color="black">
+<mn>0</mn>
+</mstyle>
+</menclose>
+</mpadded>
+<mpadded width='1.5em' lspace='0.5em'>
+<mn>9</mn>
+</mpadded>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">&#x2212;</mo>
+<mrow>
+<mpadded width='1.5em' lspace="0.5em">
+<mphantom>
+<mn>0</mn>
+</mphantom>
+</mpadded>
+<mpadded width='1.5em' lspace="0.5em">
+<mn>9</mn>
+</mpadded>
+<mpadded width='1.5em' lspace="0.5em">
+<mn>9</mn>
+</mpadded>
+<mpadded width='1.5em' lspace="0.5em">
+<mn>9</mn>
+</mpadded>
+</mrow>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mpadded width='1.5em' lspace="0.5em">
+<mn>1</mn>
+</mpadded>
+<mpadded width='1.5em' lspace="0.5em">
+<mn>0</mn>
+</mpadded>
+<mpadded width='1.5em' lspace="0.5em">
+<mn>1</mn>
+</mpadded>
+<mpadded width='1.5em' lspace="0.5em">
+<mn>0</mn>
+</mpadded>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2814;&#x2800;&#x2800;&#x2802;&#x2834;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2802;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282A;</span></span><span class="braille">&#x2802;&#x2834;</span><span class="brlemphasis"><span class="braille">&#x283B;</span></span></p>
+<p><span class="braille">&#x2800;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282A;</span></span><span class="braille">&#x2806;</span><span class="brlemphasis"><span class="braille">&#x283B;&#x282A;</span></span><span class="braille">&#x2800;&#x2834;</span><span class="brlemphasis"><span class="braille">&#x283B;&#x282A;</span></span><span class="braille">&#x2800;&#x2834;</span><span class="brlemphasis"><span class="braille">&#x283B;</span></span><span class="braille">&#x2814;</span></p>
+<p><span class="braille">&#x2800;&#x2824;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2812;&#x2800;&#x2800;&#x2800;&#x2814;&#x2800;&#x2814;</span></p>
+<p><span class="braille">&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2802;&#x2800;&#x2800;&#x2800;&#x2834;&#x2800;&#x2800;&#x2800;&#x2802;&#x2800;&#x2834;</span></p>
+<p> Addition is regrouped using carried numbers. The carried number is regrouped to the next place value column. The carried number is written directly above it. It is the same with carried numbers in Nemeth. A carried number indicator must be placed on the line above the original math problem. The carried numbers are written above the carried number indicator to separate them from the original problem. The carried number line should be the same length as the horizontal separation line.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 70%"/>
+<col style="width: 29%"/>
+</colgroup>
+
+<tr>
+<td>Carried Number Indicator</td>
+<td><span class="braille">&#x2836;&#x2836;&#x2836;&#x2836;</span></td>
+</tr>
+
+
+
+</table>
+
+<br/>
+<h1 id="examples-2">Examples:</h1>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mover>
+<mn>245</mn>
+<mrow>
+<mpadded width='1em' lspace='0.05em'>
+<mn>1</mn>
+</mpadded>
+<mpadded width='1.25em'>
+<mn>2</mn>
+</mpadded>
+</mrow>
+</mover>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mo form="infix">&#x2064;</mo>
+<mn>29</mn>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">+</mo>
+<mn>57</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>331</mn>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2802;&#x2806;</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2836;&#x2836;&#x2836;&#x2836;&#x2836;&#x2836;</span></span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2806;&#x2832;&#x2822;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2806;&#x2814;</span></p>
+<p><span class="braille">&#x2800;&#x282C;&#x2800;&#x2822;&#x2836;</span></p>
+<p><span class="braille">&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2812;&#x2812;&#x2802;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mover>
+<mn>2,394</mn>
+<mrow>
+<mphantom>
+<mn>00</mn>
+</mphantom>
+<mpadded width='1em' lspace='0.05em'>
+<mn>1</mn>
+</mpadded>
+<mpadded width='1.25em'>
+<mn>1</mn>
+</mpadded>
+</mrow>
+</mover>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">+</mo>
+<mn>1,189</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>3,583</mn>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2802;&#x2802;</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2836;&#x2836;&#x2836;&#x2836;&#x2836;&#x2836;&#x2836;&#x2836;</span></span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2806;&#x2820;&#x2812;&#x2814;&#x2832;</span></p>
+<p><span class="braille">&#x2800;&#x282C;&#x2802;&#x2820;&#x2802;&#x2826;&#x2814;</span></p>
+<p><span class="braille">&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;&#x2812;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2812;&#x2820;&#x2822;&#x2826;&#x2812;</span></p>
+
+    <br /><br /><div><a href="/nemeth/practice/4">Previous</a> - <a href="/nemeth/unit5b">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

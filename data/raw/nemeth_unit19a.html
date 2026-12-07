@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="3iVxE0fainQKb861oUjyMO0DI3TL6of1A0PysItQ">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"3iVxE0fainQKb861oUjyMO0DI3TL6of1A0PysItQ"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="9f892074-ec04-459f-b2f5-f27b71f8f931">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="9f892074-ec04-459f-b2f5-f27b71f8f931";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1>Unit 19 More Functions</h1>
+</header>
+
+<p>Function names and their abbreviations are considered math operations. They are transcribed in Nemeth Code, and their abbreviated letters are considered one math symbol.<strong> </strong></p>
+
+<h1 id="sine-cosine-tangent">Sine, Cosine, Tangent</h1>
+<p>Sine, cosine, and tangent (sin, cos, tan) are functions used in trigonometry to measure angles of a right triangle. In Nemeth Code, sine, cosine, and tangent are transcribed in their abbreviated form (sin, cos, tan).<strong> </strong></p>
+<p>Exception: An unabbreviated function name used in literary context, unconnected to a math expression, can be transcribed in UEB (<em>Example: Today we will learn about tangent</em>).</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 67%"/>
+<col style="width: 32%"/>
+</colgroup>
+
+<tr>
+<td>Sine, sin</td>
+<td><span class="braille">&#x280e;&#x280A;&#x281D;</span></td>
+</tr>
+
+
+<tr>
+<td>Cosine, cos</td>
+<td><span class="braille">&#x2809;&#x2815;&#x280e;</span></td>
+</tr>
+<tr>
+<td>Tangent, tan</td>
+<td><span class="braille">&#x281E;&#x2801;&#x281D;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<p><em>Note: Examples that are not embedded in UEB have omitted the Nemeth Code switch indicators.</em></p>
+<h1 id="example">Example:</h1>
+<p>tan 61° = 1.804</p>
+<p><span class="brlemphasis"><span class="braille">&#x281E;&#x2801;&#x281D;</span></span><span class="braille">&#x2800;&#x283C;&#x2816;&#x2802;&#x2818;&#x2828;&#x2821;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2802;&#x2828;&#x2826;&#x2834;&#x2832;</span></p>
+
+<p>No space precedes these function names, but a space is required after the function name regardless of the print spacing.</p>
+<h1 id="examples">Examples:</h1>
+<p>sin 30° cos 45°</p>
+<p><span class="brlemphasis"><span class="braille">&#x280e;&#x280A;&#x281D;</span></span><span class="braille">&#x2800;&#x283C;&#x2812;&#x2834;&#x2818;&#x2828;&#x2821;</span><span class="brlemphasis"><span class="braille">&#x2809;&#x2815;&#x280e;</span></span><span class="braille">&#x2800;&#x283C;&#x2832;&#x2822;&#x2818;&#x2828;&#x2821;</span></p>
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>y</mi><mo>=</mo><mn>3</mn><mo>cos</mo><mn>2</mn><mi>x</mi></mrow><annotation encoding="application/x-tex">y = 3\cos 2x</annotation></semantics></math>
+<p><span class="braille">&#x283D;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2812;</span><span class="brlemphasis"><span class="braille">&#x2809;&#x2815;&#x280e;</span></span><span class="braille">&#x2800;&#x283C;&#x2806;&#x282D;</span></p>
+
+<p>sin(𝛼 + 𝛽) + sin(𝛼 − 𝛽)</p>
+<p><span class="brlemphasis"><span class="braille">&#x280e;&#x280A;&#x281D;</span></span><span class="braille">&#x2800;&#x2837;&#x2828;&#x2801;&#x282C;&#x2828;&#x2803;&#x283E;&#x282C;</span><span class="brlemphasis"><span class="braille">&#x280e;&#x280A;&#x281D;</span></span><span class="braille">&#x2800;&#x2837;&#x2828;&#x2801;&#x2824;&#x2828;&#x2803;&#x283E;</span></p>
+
+<p>An English letter indicator (ELI) is not used with a single letter or short form letter combination that follows a function name, it is considered part of the expression.</p>
+<h1 id="examples-1">Examples:</h1>
+<p>sin x</p>
+<p><span class="brlemphasis"><span class="braille">&#x280e;&#x280A;&#x281D;</span></span><span class="braille">&#x2800;&#x282D;</span></p>
+<p>sin C</p>
+<p><span class="brlemphasis"><span class="braille">&#x280e;&#x280A;&#x281D;</span></span><span class="braille">&#x2800;&#x2820;&#x2809;</span></p>
+
+<h1 id="examples-of-functions-written-between-nemeth-code-switch-indicators">Examples of functions written between Nemeth Code switch indicators:</h1>
+<p>Find the value of cos(60°).</p>
+<p><span class="braille">&#x2820;&#x280B;&#x2814;&#x2819;&#x2800;&#x282E;&#x2800;&#x2827;&#x2801;&#x2807;&#x2825;&#x2811;&#x2800;&#x2837;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x2809;&#x2815;&#x280e;&#x2800;&#x2837;&#x2816;&#x2834;&#x2818;&#x2828;&#x2821;&#x2810;&#x283E;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2832;</span></p>
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mrow><mo>sin</mo><mi>θ</mi></mrow><mrow><mo>cos</mo><mi>θ</mi></mrow></mfrac><annotation encoding="application/x-tex">\frac{\sin\theta}{\cos\theta}</annotation></semantics></math>
+<p><span class="braille">&#x2820;&#x2809;&#x2801;&#x2807;&#x2809;&#x2825;&#x2807;&#x2801;&#x281E;&#x2811;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x2839;&#x280e;&#x280A;&#x281D;&#x2800;&#x2828;&#x2839;&#x280C;&#x2809;&#x2815;&#x280e;&#x2800;&#x2828;&#x2839;&#x283C;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span></p>
+
+<p>Other spacing rules take precedence over the spacing rules for functions such as Nemeth Code switch indicators, or signs of comparison.</p>
+<h1 id="examples-2">Examples:</h1>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mspace width="0.167em"></mspace><mo>=</mo><mspace width="0.167em"></mspace><mn>30</mn><msup><mi></mi><mo>∘</mo></msup><mspace width="0.167em"></mspace><mo>∴</mo><mspace width="0.167em"></mspace><mo>sin</mo><mi>θ</mi><mspace width="0.167em"></mspace><mo>=</mo><mspace width="0.167em"></mspace><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">\theta\, = \, 30{^\circ}\,\therefore\,\sin\theta\, = \,\frac{1}{2}</annotation></semantics></math>
+<p><span class="braille">&#x2828;&#x2839;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2812;&#x2834;&#x2818;&#x2828;&#x2821;&#x2800;&#x2820;&#x2821;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x280e;&#x280A;&#x281D;</span></span><span class="braille">&#x2800;&#x2828;&#x2839;&#x2800;&#x2828;&#x2805;&#x2800;&#x2839;&#x2802;&#x280C;&#x2806;&#x283C;</span></p>
+<p>* Note: The spacing for symbols of comparison take precedence over the "no space before a function" rule.</p>
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>1</mn><mrow><mi>c</mi><mi>o</mi><mi>s</mi></mrow></mfrac><annotation encoding="application/x-tex">\frac{1}{cos}</annotation></semantics></math>
+<p><span class="braille">&#x2839;&#x2802;&#x280C;</span><span class="brlemphasis"><span class="braille">&#x2809;&#x2815;&#x280e;</span></span><span class="braille">&#x283C;</span></p>
+<p>* Note: There is no space between "cos" and the closing fraction indicator.</p>
+
+<h1 id="and-more-functions">And More Functions</h1>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 74%"/>
+<col style="width: 25%"/>
+</colgroup>
+
+<tr>
+<td>Logarithm, log</td>
+<td><span class="braille">&#x2807;&#x2815;&#x281B;</span></td>
+</tr>
+
+
+<tr>
+<td>Factorial ! (product of integers)</td>
+<td><span class="braille">&#x282F;</span></td>
+</tr>
+<tr>
+<td>Absolute Value |<span class="brlemphasis">x</span>|</td>
+<td><span class="braille">&#x2833&#x282D;&#x2833</span></td>
+</tr>
+
+</table>
+
+<br/>
+<p>A logarithm is the inverse function of an exponent. An exponent uses a superscript number called a power or exponent. A log uses a subscript number called a base.</p>
+<p>For example, a number 2, raised to the power of 4, gets you 16.</p>
+<p>2<sup>4 </sup>= 16</p>
+<p><span class="braille">&#x283C;&#x2806;&#x2818;&#x2832;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2802;&#x2816;</span></p>
+<p>A logarithm with a base of 2, to get you 16, is multiplied 4 times.</p>
+<p>Log<sub>2</sub> 16 = 4</p>
+<p><span class="braille">&#x2807;&#x2815;&#x281B;&#x2806;&#x2800;&#x283C;&#x2802;&#x2816;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2832;</span> </p>
+<p>* Remember that the subscript indicator is not used when a baseline character is a letter or abbreviated function name and the subscript is numeric. </p>
+
+<h1 id="factorial">Factorial</h1>
+<p>A factorial is the product of a number and all the numbers that come before it. A factorial symbol is unspaced from its related term.</p>
+<p>4! = 1*2*3*4 = 24</p>
+<p><span class="braille">&#x283C;&#x2832;</span><span class="brlemphasis"><span class="braille">&#x282F;</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2802;&#x2808&#x283C;&#x283C;&#x2806;&#x2808&#x283C;&#x283C;&#x2812;&#x2808&#x283C;&#x283C;&#x2832;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2806;&#x2832;</span></p>
+
+<p>6! = 720</p>
+<p><span class="braille">&#x283C;&#x2816;</span><span class="brlemphasis"><span class="braille">&#x282F;</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2836;&#x2806;&#x2834;</span></p>
+
+<h1 id="absolute-value">Absolute Value</h1>
+<p>Vertical bars are used to show absolute value, or how far a number is from zero on a number line either to the left or to the right. Absolute value shows the magnitude of a number.</p>
+<h1 id="examples-3">Examples:</h1>
+<p>|27|</p>
+<p><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille">&#x2806;&#x2836;</span><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille"></span></p>
+<p>|-3| = 3</p>
+<p><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille">&#x2824;&#x2812;</span><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2812;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mfenced open='|' close='|'>
+<mi>x</mi>
+</mfenced>
+<mo>=</mo>
+<mfenced open='|' close='|'>
+<mrow>
+<mo>&#x2212;</mo>
+<mi>x</mi>
+</mrow>
+</mfenced>
+</math>
+<p><span class="braille">&#x2838;&#x2829;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille">&#x282D;</span><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille">&#x2824;&#x282D;</span><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille">&#x2800;&#x2838;&#x2831;</span></p>
+
+<p>Is it true that:<strong> </strong>-|-5| = -(5) = -5?</p>
+<p><span class="braille">&#x2820;&#x280A;&#x280e;&#x2800;&#x282D;&#x2800;&#x281E;&#x2817;&#x2825;&#x2811;&#x2800;&#x281E;&#x2812;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x2824;</span><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille">&#x2824;&#x2822;</span><span class="brlemphasis"><span class="braille">&#x2833</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x2824;&#x2837;&#x2822;&#x283E;&#x2800;&#x2828;&#x2805;&#x2800;&#x2824;&#x283C;&#x2822;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2826;</span></p>
+
+<h1 id="brain-boost">Brain Boost</h1>
+<h1 id="common-constants-and-concepts">Common Constants and Concepts</h1>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 73%"/>
+<col style="width: 26%"/>
+</colgroup>
+
+<tr>
+<td>Pi π</td>
+<td><span class="braille">&#x2828;&#x280f;</span></td>
+</tr>
+
+
+<tr>
+<td>Euler's Number 𝑒</td>
+<td><span class="braille">&#x2808&#x2811;</span></td>
+</tr>
+<tr>
+<td>Imaginary Number 𝒾</td>
+<td><span class="braille">&#x280A;</span></td>
+</tr>
+<tr>
+<td>Infinity ∞</td>
+<td><span class="braille">&#x2820;&#x283F;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<p>A mathematical constant is a fixed value for a mathematical definition used in expressions, equations and formulas. The following are some common constants and the concept for infinity.</p>
+
+<h1 id="pi">Pi</h1>
+<p>The ration between the circumference and the diameter of a circle.</p>
+<p>π = 3.14159265 …</p>
+<p><span class="brlemphasis"><span class="braille">&#x2828;&#x280f;</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2812;&#x2828;&#x2802;&#x2832;&#x2802;&#x2822;&#x2814;&#x2806;&#x2816;&#x2822;&#x2800;&#x2804;&#x2804;&#x2804;</span><strong> </strong></p>
+<h1 id="eulers-number">Euler's Number</h1>
+<p>Also known as the exponential growth constant.</p>
+<p>𝑒 = 2.7182 …</p>
+<p><span class="brlemphasis"><span class="braille">&#x2808&#x2811;</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2806;&#x2828;&#x2836;&#x2802;&#x2826;&#x2806;&#x2800;&#x2804;&#x2804;&#x2804;</span></p>
+
+<h1 id="imaginary-number">Imaginary Number</h1>
+<p>It is called an imaginary number because in reality there is no such thing as a negative square root.</p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mspace width="0.167em"></mspace><mo>=</mo><msqrt><mrow><mo>−</mo><mn>1</mn></mrow></msqrt></mrow><annotation encoding="application/x-tex">i\, = \sqrt{- 1}</annotation></semantics></math>
+<p><span class="brlemphasis"><span class="braille">&#x280A;</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x281C;&#x2824;&#x2802;&#x283B</span></p>
+
+<h1 id="infinity">Infinity</h1>
+<p>Infinity is the concept of endlessness. It is often used as if it is a real number, but it does not behave as a real number.</p>
+<p>∞+∞ = ∞</p>
+<p><span class="brlemphasis"><span class="braille">&#x2820;&#x283F;</span></span><span class="braille">&#x282C;</span><span class="brlemphasis"><span class="braille">&#x2820;&#x283F;</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2820;&#x283F;</span></span></p>
+
+    <br /><br /><div><a href="/nemeth/practice/18">Previous</a> - <a href="/nemeth/practice/19">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

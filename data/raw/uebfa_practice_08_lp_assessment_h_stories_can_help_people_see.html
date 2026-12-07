@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="snlALBt5yoEgsqcjpKovV6PmThVqpyAHWpJJFT09">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"snlALBt5yoEgsqcjpKovV6PmThVqpyAHWpJJFT09"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="b813e58b-ec52-47aa-a1b6-a8d907e92e17">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="b813e58b-ec52-47aa-a1b6-a8d907e92e17";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Stories Can Help People See
+
+ATOS 8.95</h1>
+
+<p>Word count: 559</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p><div class="braille">&#x2820;&#x280C;&#x2815;&#x2817;&#x280A;&#x2811;&#x280e;&#x2800;&#x2820;&#x2809;&#x2800;&#x2820;&#x2813;&#x2811;&#x2807;&#x280f;&#x2800;&#x2820;&#x280f;&#x2800;&#x2820;&#x280e;&#x2811;&#x2811;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2820;&#x2803;&#x283D;&#x2800;&#x2820;&#x2817;&#x2825;&#x280C;&#x283D;&#x2800;&#x2820;&#x280f;&#x283B;&#x2811;&#x2835;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2800;&#x2820;&#x2835;&#x2800;&#x2801;&#x2800;&#x2803;&#x2807;&#x2800;&#x280f;&#x283B;&#x280e;&#x2815;&#x281D;&#x2802;&#x2800;&#x2820;&#x280A;&#x2800;&#x2801;&#x280e;&#x280e;&#x2815;&#x2809;&#x280A;&#x2801;&#x281E;&#x2811;&#x2800;&#x2837;&#x281E;&#x2822;&#x2800;&#x283E;&#x2800;&#x280f;<br />
+&#x2831;&#x2815;&#x2800;&#x2839;&#x2814;&#x2805;&#x2800;&#x282E;&#x283D;&#x2800;&#x2810;&#x2805;&#x2800;&#x2801;&#x2807;&#x2807;&#x2800;&#x2801;&#x2803;&#x2800;&#x280d;&#x2811;&#x2800;&#x2806;&#x2809;&#x2800;&#x282E;&#x283D;&#x2800;&#x2810;&#x2805;&#x2800;&#x2810;&#x2815;&#x2800;&#x2839;&#x282C;&#x2800;&#x2801;&#x2803;<br />
+&#x280d;&#x2811;&#x2802;&#x2800;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;&#x281E;&#x2800;&#x2820;&#x280A;&#x2800;&#x2801;&#x280d;&#x2800;&#x2803;&#x2807;&#x2832;&#x2800;&#x2820;&#x282D;&#x2800;&#x2809;&#x2819;&#x2800;&#x2806;&#x2800;&#x2814;&#x2800;&#x2801;&#x281D;&#x283D;<br />
+&#x2812;&#x281E;&#x2811;&#x282D;&#x281E;&#x2802;&#x2800;&#x2837;&#x281E;&#x2822;&#x2802;&#x2800;&#x2814;&#x2800;&#x280d;&#x283D;&#x2800;&#x2809;&#x2801;&#x280e;&#x2811;&#x2802;&#x2800;&#x282D;&#x2800;&#x280A;&#x280e;&#x2800;&#x2814;&#x2800;&#x282E;&#x2800;&#x2812;&#x281E;&#x2811;&#x282D;&#x281E;&#x2800;&#x2837;<br />
+&#x280d;&#x283D;&#x2800;&#x2817;&#x2815;&#x2807;&#x2811;&#x2800;&#x2835;&#x2800;&#x2801;&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x280A;&#x2801;&#x281D;&#x2832;&#x2800;&#x2820;&#x283E;&#x2833;&#x281E;&#x2800;&#x280B;&#x2801;&#x280A;&#x2807;&#x2802;&#x2800;&#x2801;&#x280B;&#x2800;&#x2820;&#x280A;<br />
+&#x2801;&#x280d;&#x2800;&#x280B;&#x2814;&#x280A;&#x2829;&#x282B;&#x2800;&#x280f;&#x283B;&#x283F;&#x280d;&#x282C;&#x2802;&#x2800;&#x2810;&#x280e;&#x2810;&#x2815;&#x2802;&#x2800;&#x2825;&#x280e;&#x2825;&#x2801;&#x2807;&#x2807;&#x283D;&#x2800;&#x280d;&#x2800;&#x2839;&#x2801;&#x281D;&#x2800;&#x2810;&#x2815;<br />
+&#x280f;&#x283B;&#x280e;&#x2815;&#x281D;&#x2802;&#x2800;&#x283A;&#x2800;&#x2801;&#x280f;&#x280f;&#x2817;&#x2815;&#x2801;&#x2821;&#x2800;&#x280d;&#x2811;&#x2800;&#x283E;&#x2800;&#x2801;&#x2800;&#x2809;&#x2815;&#x280d;&#x2830;&#x281E;&#x2800;&#x280e;&#x2821;&#x2800;&#x2835;&#x2832;&#x2800;&#x2826;&#x2820;&#x283D;<br />
+&#x281C;&#x2811;&#x2800;&#x280e;&#x2800;&#x2801;&#x280d;&#x2801;&#x2835;&#x282C;&#x2832;&#x2800;&#x2820;&#x280A;&#x2800;&#x2809;&#x2804;&#x281E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x2800;&#x2801;&#x281D;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x2802;&#x2800;&#x282F;&#x2800;&#x2820;&#x280A;<br />
+&#x2809;&#x2800;&#x280e;&#x2811;&#x2811;&#x2832;&#x2834;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2800;&#x2820;&#x280A;&#x2800;&#x2813;&#x2800;&#x2817;&#x281C;&#x2811;&#x2807;&#x283D;&#x2800;&#x2810;&#x2805;&#x281D;&#x2800;&#x2813;&#x282A;&#x2800;&#x2820;&#x280A;&#x2800;&#x2829;&#x2819;&#x2800;&#x2817;&#x2811;&#x280e;&#x280f;&#x2815;&#x281D;&#x2819;&#x2802;&#x2800;&#x282F;<br />
+</div></p>
+<p><div class="braille">&#x280B;&#x2817;&#x2811;&#x281F;&#x2825;&#x2822;&#x281E;&#x2807;&#x283D;&#x2802;&#x2800;&#x2820;&#x280A;&#x2800;&#x2813;&#x2800;&#x280B;&#x2811;&#x2807;&#x281E;&#x2800;&#x2807;&#x2800;&#x2817;&#x2811;&#x280e;&#x280f;&#x2815;&#x281D;&#x2819;&#x282C;&#x2800;&#x283E;&#x2800;&#x2801;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x281D;&#x280A;&#x2819;&#x2811;&#x2800;&#x2809;&#x2815;&#x280d;&#x2830;&#x281E;&#x2802;&#x2800;&#x2803;&#x2800;&#x2820;&#x280A;&#x2800;&#x2819;&#x2800;&#x281D;&#x2800;&#x2825;&#x280e;&#x2825;&#x2801;&#x2807;&#x2807;&#x283D;&#x2800;&#x2819;&#x2800;&#x280e;&#x2800;&#x2825;&#x281D;&#x2828;&#x280e;<br />
+</div></p>
+<p><div class="braille">&#x2820;&#x280A;&#x2800;&#x2801;&#x280d;&#x2800;&#x2810;&#x280f;&#x280A;&#x2809;&#x2825;&#x2807;&#x281C;&#x2807;&#x283D;&#x2800;&#x280f;&#x283B;&#x281E;&#x2825;&#x2817;&#x2803;&#x282B;&#x2832;&#x2800;&#x2820;&#x2803;&#x2800;&#x2839;&#x2800;&#x280A;&#x280e;&#x2800;&#x281D;<br />
+</div></p>
+<p><div class="braille">&#x2817;&#x2811;&#x280C;&#x2817;&#x280A;&#x2809;&#x281E;&#x282B;&#x2800;&#x281E;&#x2815;&#x2800;&#x280C;&#x2817;&#x2801;&#x281D;&#x281B;&#x283B;&#x280e;&#x2806;&#x2800;&#x2820;&#x280A;&#x2800;&#x2813;&#x2800;&#x2810;&#x280e;&#x2800;&#x2807;&#x2830;&#x281B;&#x2800;&#x2810;&#x281E;<br />
+</div></p>
+<p><div class="braille">&#x2801;&#x2809;&#x281F;&#x2825;&#x2801;&#x2814;&#x281E;&#x2828;&#x2811;&#x280e;&#x2800;&#x2831;&#x2815;&#x2800;&#x2814;&#x280e;&#x280A;&#x280C;&#x2800;&#x2815;&#x281D;&#x2800;&#x280d;&#x2801;&#x2805;&#x282C;&#x2800;&#x280d;&#x283D;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x282E;<br />
+</div></p>
+<p><div class="braille">&#x280B;&#x2815;&#x2809;&#x2825;&#x280e;&#x2800;&#x2837;&#x2800;&#x2833;&#x2817;&#x2800;&#x2814;&#x281E;&#x283B;&#x2801;&#x2809;&#x2830;&#x281D;&#x280e;&#x2800;&#x283E;&#x2800;&#x281A;&#x2815;&#x2805;&#x2811;&#x280e;&#x2802;&#x2800;&#x2815;&#x2803;&#x280e;&#x283B;&#x2827;&#x2801;&#x2830;&#x281D;&#x280e;&#x2800;&#x282F;<br />
+</div></p>
+<p><div class="braille">&#x2815;&#x282E;&#x2817;&#x2800;&#x2809;&#x2815;&#x280d;&#x2830;&#x281E;&#x281C;&#x283D;&#x2800;&#x2815;&#x281D;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2832;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2800;&#x2820;&#x280A;&#x2800;&#x2813;&#x2800;&#x281E;&#x2817;&#x280A;&#x282B;&#x2800;&#x281E;&#x2815;&#x2800;&#x2810;&#x2825;&#x280C;&#x282F;&#x2800;&#x2810;&#x2831;&#x2800;&#x2839;&#x2800;&#x2809;&#x2815;&#x280d;&#x2811;&#x280e;&#x2800;&#x280B;&#x2806;&#x2800;&#x2820;&#x280A;&#x2800;&#x2801;&#x280d;<br />
+</div></p>
+<p><div class="braille">&#x2812;&#x2827;&#x2814;&#x2809;&#x282B;&#x2800;&#x281E;&#x2800;&#x282E;&#x283D;&#x2800;&#x2819;&#x2800;&#x281D;&#x2800;&#x280d;&#x2802;&#x281D;&#x2800;&#x281E;&#x2815;&#x2800;&#x2806;&#x2800;&#x2813;&#x2825;&#x2817;&#x281E;&#x2830;&#x2807;&#x2802;&#x2800;&#x2803;&#x2800;<br />
+</div></p>
+<p><div class="braille">&#x282E;&#x283D;&#x2800;&#x281C;&#x2811;&#x2800;&#x2819;&#x2811;&#x280B;&#x2814;&#x280A;&#x281E;&#x2811;&#x2807;&#x283D;&#x2800;&#x280e;&#x2825;&#x2836;&#x2811;&#x280C;&#x282C;&#x2800;&#x281E;&#x2800;&#x2806;&#x282C;&#x2800;&#x2803;&#x2807;&#x2800;&#x280A;&#x280e;&#x2800;&#x2814;&#x280B;&#x283B;&#x280A;&#x2815;&#x2817;<br />
+</div></p>
+<p><div class="braille">&#x281E;&#x2815;&#x2800;&#x2806;&#x282C;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x282B;&#x2802;&#x2800;&#x2835;&#x2800;&#x280A;&#x280B;&#x2800;&#x2810;&#x280e;&#x2813;&#x282A;&#x2800;&#x2806;&#x282C;&#x2800;&#x2803;&#x2807;&#x2800;&#x2829;&#x2819;&#x2800;&#x280d;&#x2801;&#x2805;&#x2811;&#x2800;&#x280d;&#x2811;<br />
+</div></p>
+<p><div class="braille">&#x2814;&#x2809;&#x2801;&#x280f;&#x2801;&#x2803;&#x2807;&#x2811;&#x2800;&#x2837;&#x2800;&#x2819;&#x2815;&#x282C;&#x2800;&#x2839;&#x282C;&#x280e;&#x2802;&#x2800;&#x2811;&#x2827;&#x2822;&#x2800;&#x2839;&#x282C;&#x280e;&#x2800;&#x2831;&#x2800;&#x2819;&#x2800;&#x281D;<br />
+</div></p>
+<p><div class="braille">&#x2817;&#x2811;&#x281F;&#x2825;&#x280A;&#x2817;&#x2811;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x2832;&#x2800;&#x2820;&#x2839;&#x2802;&#x2800;&#x2820;&#x280A;&#x2800;&#x2806;&#x2807;&#x280A;&#x2811;&#x2827;&#x2811;&#x2802;&#x2800;&#x280A;&#x280e;&#x2800;&#x2811;&#x282D;&#x2801;&#x2809;&#x281E;&#x2807;&#x283D;<br />
+</div></p>
+<p><div class="braille">&#x2831;&#x2801;&#x281E;&#x2800;&#x2818;&#x282E;&#x2800;&#x283A;&#x2811;&#x2807;&#x2807;&#x2824;&#x280d;&#x2802;&#x281D;&#x282C;&#x2800;&#x2809;&#x2815;&#x280d;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x281C;&#x280A;&#x2801;&#x281D;&#x280e;&#x2800;&#x2839;&#x2814;&#x2805;&#x2832;&#x2800;&#x2820;&#x280A;<br />
+</div></p>
+<p><div class="braille">&#x2801;&#x280e;&#x2805;&#x2800;&#x282E;&#x280d;&#x2832;&#x2800;&#x2820;&#x2831;&#x2815;&#x2800;&#x280A;&#x280e;&#x2800;&#x280d;&#x2800;&#x2809;&#x2801;&#x280f;&#x2801;&#x2803;&#x2807;&#x2811;&#x2800;&#x2814;&#x2800;&#x2801;&#x2800;&#x2819;&#x281C;&#x2805;&#x2800;&#x2817;&#x2815;&#x2815;&#x280d;&#x2802;&#x2800;&#x283D;<br />
+</div></p>
+<p><div class="braille">&#x2815;&#x2817;&#x2800;&#x280d;&#x2811;&#x2826;&#x2800;&#x2820;&#x280A;&#x2800;&#x280f;&#x2815;&#x2814;&#x281E;&#x2800;&#x2833;&#x2800;&#x281E;&#x2800;&#x2801;&#x281D;&#x283D;&#x2810;&#x2815;&#x2800;&#x2809;&#x2800;&#x2813;&#x2800;&#x2801;&#x2800;&#x2832;&#x2801;&#x2803;&#x280A;&#x2807;&#x2830;&#x283D;&#x2802;<br />
+</div></p>
+<p><div class="braille">&#x2819;&#x2817;&#x2825;&#x281B;&#x2800;&#x2801;&#x2803;&#x2825;&#x280e;&#x2811;&#x2802;&#x2800;&#x2815;&#x2817;&#x2800;&#x280B;&#x2811;&#x281C;&#x2832;&#x2800;&#x2820;&#x2839;&#x2800;&#x2811;&#x2807;&#x280A;&#x2809;&#x280A;&#x281E;&#x280e;&#x2800;&#x2801;&#x2800;&#x2807;&#x2801;&#x2825;&#x2823;&#x2802;&#x2800;&#x2803;<br />
+</div></p>
+<p><div class="braille">&#x281D;&#x2815;&#x2800;&#x2821;&#x2801;&#x281D;&#x281B;&#x2811;&#x2800;&#x2814;&#x2800;&#x2806;&#x2813;&#x2801;&#x2827;&#x280A;&#x2815;&#x2817;&#x2832;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2800;&#x2820;&#x282E;&#x283D;&#x2800;&#x2806;&#x2807;&#x280A;&#x2811;&#x2827;&#x2811;&#x2800;&#x281E;&#x2800;&#x2838;&#x282E;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x2800;&#x2813;&#x2801;&#x280e;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x282B;&#x2800;&#x2801;&#x281D;<br />
+</div></p>
+<p><div class="braille">&#x2814;&#x2819;&#x280A;&#x280e;&#x280f;&#x2822;&#x280e;&#x2801;&#x2803;&#x2807;&#x2811;&#x2800;&#x2817;&#x2815;&#x2807;&#x2811;&#x2800;&#x2814;&#x2800;&#x2838;&#x282E;&#x2800;&#x2819;&#x2811;&#x2827;&#x2811;&#x2807;&#x2815;&#x280f;&#x2830;&#x281E;&#x2802;&#x2800;&#x282F;&#x2800;&#x280e;&#x2800;&#x282E;&#x283D;<br />
+</div></p>
+<p><div class="braille">&#x2838;&#x2809;&#x2800;&#x2812;&#x2809;&#x2827;&#x2800;&#x2837;&#x2800;&#x2801;&#x2800;&#x2807;&#x280A;&#x280B;&#x2811;&#x2800;&#x280C;&#x2815;&#x2817;&#x283D;&#x2802;&#x2800;&#x2801;&#x281E;&#x2800;&#x2807;&#x2802;&#x280C;&#x2800;&#x2810;&#x2815;&#x2800;&#x283E;&#x2833;&#x281E;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x280A;&#x281B;&#x281D;&#x280A;&#x280B;&#x280A;&#x2809;&#x2801;&#x281D;&#x281E;&#x2800;&#x281E;&#x2817;&#x2801;&#x2825;&#x280d;&#x2801;&#x2800;&#x282F;&#x2800;&#x2813;&#x281C;&#x2819;&#x2829;&#x280A;&#x280f;&#x2800;&#x282F;&#x2800;&#x280e;&#x2801;&#x2819;&#x2830;&#x280e;&#x2802;&#x2800;&#x2814;&#x2800;&#x282E;<br />
+</div></p>
+<p><div class="braille">&#x2801;&#x2803;&#x280e;&#x2830;&#x2811;&#x2800;&#x2837;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x2832;&#x2800;&#x2820;&#x282E;&#x283D;&#x2800;&#x2815;&#x2827;&#x283B;&#x2800;&#x2811;&#x280d;&#x280f;&#x2813;&#x2801;&#x280e;&#x280A;&#x2835;&#x2811;&#x2800;&#x282E;<br />
+</div></p>
+<p><div class="braille">&#x281D;&#x2811;&#x281B;&#x2801;&#x281E;&#x280A;&#x2827;&#x2811;&#x2800;&#x280A;&#x280d;&#x280f;&#x2801;&#x2809;&#x281E;&#x2800;&#x281E;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x280d;&#x280C;&#x2800;&#x2813;&#x2800;&#x2838;&#x2813;&#x2800;&#x2815;&#x281D;&#x2800;&#x280d;&#x283D;<br />
+</div></p>
+<p><div class="braille">&#x2807;&#x280A;&#x280B;&#x2811;&#x2802;&#x2800;&#x2806;&#x2809;&#x2800;&#x282E;&#x283D;&#x2800;&#x280A;&#x280d;&#x2801;&#x281B;&#x2814;&#x2811;&#x2800;&#x282E;&#x280d;&#x2827;&#x280e;&#x2800;&#x2814;&#x2800;&#x282E;&#x2800;&#x280e;&#x2801;&#x280d;&#x2811;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x280A;&#x281E;&#x2825;&#x2801;&#x2830;&#x281D;&#x2802;&#x2800;&#x282F;&#x2800;&#x282E;&#x283D;&#x2800;&#x280B;&#x2811;&#x281C;&#x2800;&#x281E;&#x2800;&#x282E;&#x283D;&#x2800;&#x2809;&#x2819;&#x2800;&#x281D;&#x2800;&#x2813;&#x2800;&#x280e;&#x2825;&#x2812;&#x2811;&#x282B;&#x282B;&#x2832;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2800;&#x2820;&#x282E;&#x283D;&#x2800;&#x2807;&#x282C;&#x283B;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;&#x2800;&#x280B;&#x2801;&#x2809;&#x281E;&#x2800;&#x281E;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;&#x2803;&#x2811;&#x281E;&#x281E;&#x283B;&#x2800;&#x2839;&#x2801;&#x281D;<br />
+</div></p>
+<p><div class="braille">&#x2803;&#x2807;&#x2830;&#x280e;&#x2802;&#x2800;&#x2814;&#x280C;&#x2802;&#x2819;&#x2800;&#x2837;&#x2800;&#x2809;&#x2811;&#x2807;&#x2811;&#x2803;&#x2817;&#x2801;&#x281E;&#x282C;&#x2800;&#x2813;&#x282A;&#x2800;&#x2820;&#x280A;&#x2800;&#x2809;&#x2819;&#x2800;&#x280e;&#x2815;&#x2807;&#x2827;&#x2811;&#x2800;&#x282E;<br />
+</div></p>
+<p><div class="braille">&#x280f;&#x2817;&#x2815;&#x2803;&#x2807;&#x2811;&#x280d;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x2809;&#x2817;&#x2802;&#x281E;&#x2811;&#x280e;&#x2800;&#x2814;&#x2800;&#x2809;&#x283B;&#x281E;&#x2801;&#x2814;&#x2800;&#x281C;&#x2802;&#x280e;&#x2802;&#x2800;&#x281E;&#x2815;&#x2800;&#x281B;&#x2811;&#x281E;<br />
+</div></p>
+<p><div class="braille">&#x2815;&#x281D;&#x2800;&#x281E;&#x2815;&#x2800;&#x282E;&#x2800;&#x280d;&#x2800;&#x280A;&#x280d;&#x280f;&#x2815;&#x2817;&#x281E;&#x2801;&#x281D;&#x281E;&#x2800;&#x281A;&#x2815;&#x2803;&#x2800;&#x2837;&#x2800;&#x2807;&#x280A;&#x2827;&#x282C;&#x2816;&#x2800;&#x2820;&#x280d;&#x2815;&#x280C;&#x2800;&#x2837;<br />
+</div></p>
+<p><div class="braille">&#x2801;&#x2807;&#x2807;&#x2802;&#x2800;&#x282E;&#x283D;&#x2800;&#x2809;&#x2800;&#x281D;&#x2810;&#x2811;&#x2800;&#x283F;&#x281B;&#x2811;&#x281E;&#x2800;&#x2801;&#x2803;&#x2800;&#x280d;&#x283D;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x2835;&#x2800;&#x2820;&#x280A;&#x2800;&#x2819;&#x2800;&#x2801;&#x281E;<br />
+</div></p>
+<p><div class="braille">&#x2810;&#x281E;&#x280e;&#x2832;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2800;&#x2820;&#x280e;&#x2802;&#x2800;&#x2831;&#x2801;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;&#x282E;&#x2800;&#x280e;&#x2815;&#x2807;&#x2825;&#x2830;&#x281D;&#x2826;&#x2800;&#x2820;&#x280A;&#x2800;&#x2813;&#x2800;&#x2837;&#x281E;&#x2822;&#x2800;&#x2839;&#x2810;&#x2833;&#x2800;&#x281E;&#x2802;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x2814;&#x2809;&#x2811;&#x2800;&#x2820;&#x280A;&#x2800;&#x2813;&#x2800;&#x2803;&#x2811;&#x2822;&#x2800;&#x2803;&#x2828;&#x280e;&#x282B;&#x2800;&#x2803;&#x283D;&#x2800;&#x282E;&#x2800;&#x281B;&#x2822;&#x283B;&#x2815;&#x280e;&#x2830;&#x283D;&#x2800;&#x282F;&#x2800;<br />
+</div></p>
+<p><div class="braille">&#x2805;&#x2814;&#x2819;&#x2830;&#x280e;&#x2800;&#x2837;&#x2800;&#x2838;&#x280d;&#x2800;&#x280f;&#x2802;&#x2800;&#x282D;&#x2800;&#x280A;&#x280e;&#x2800;&#x280d;&#x283D;&#x2800;&#x281A;&#x2815;&#x2803;&#x2800;&#x281E;&#x2815;&#x2800;&#x282B;&#x2825;&#x2809;&#x2801;&#x281E;&#x2811;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x280A;&#x2823;&#x281E;&#x282B;&#x2800;&#x280f;&#x2832;&#x2800;&#x2820;&#x2838;&#x280d;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x282B;&#x2800;&#x280B;&#x2815;&#x2807;&#x2805;&#x280e;&#x2800;&#x2813;&#x2800;&#x2811;&#x280A;&#x2800;&#x280f;&#x2817;&#x2815;&#x2827;&#x280A;&#x2819;&#x282B;<br />
+</div></p>
+<p><div class="braille">&#x2815;&#x280f;&#x280f;&#x2815;&#x2817;&#x281E;&#x2825;&#x281D;&#x280A;&#x281E;&#x280A;&#x2811;&#x280e;&#x2800;&#x283F;&#x2800;&#x280d;&#x2811;&#x2800;&#x281E;&#x2815;&#x2800;&#x2813;&#x2800;&#x2811;&#x282D;&#x280f;&#x283B;&#x280A;&#x2830;&#x2811;&#x280e;&#x2802;&#x2800;&#x2815;&#x2817;&#x2800;&#x282E;&#x283D;<br />
+</div></p>
+<p><div class="braille">&#x2813;&#x2800;&#x2801;&#x2809;&#x281E;&#x2825;&#x2801;&#x2807;&#x2807;&#x283D;&#x2800;&#x281E;&#x2801;&#x2825;&#x2823;&#x281E;&#x2800;&#x280d;&#x2811;&#x2800;&#x2839;&#x282C;&#x280e;&#x2802;&#x2800;&#x2810;&#x282E;&#x283F;&#x2811;&#x2802;&#x2800;&#x2820;&#x280A;&#x2800;&#x2813;<br />
+</div></p>
+<p><div class="braille">&#x2819;&#x2811;&#x281E;&#x283B;&#x280d;&#x2814;&#x282B;&#x2800;&#x281E;&#x2800;&#x282E;&#x2800;&#x283A;&#x2801;&#x283D;&#x2800;&#x2820;&#x280A;&#x2800;&#x2809;&#x2800;&#x280f;&#x2801;&#x280e;&#x280e;&#x2800;&#x281E;&#x2800;&#x2801;&#x2807;&#x2830;&#x281B;&#x2800;&#x280A;&#x280e;&#x2800;&#x281E;&#x2815;<br />
+</div></p>
+<p><div class="braille">&#x282B;&#x2825;&#x2809;&#x2801;&#x281E;&#x2811;&#x2800;&#x2815;&#x282E;&#x2817;&#x280e;&#x2832;&#x2800;&#x2820;&#x2803;&#x2800;&#x2831;&#x2801;&#x281E;&#x2800;&#x2819;&#x2800;&#x283A;&#x2811;&#x2802;&#x2800;&#x2835;&#x2800;&#x2803;&#x2807;&#x2800;&#x280f;&#x2802;&#x2800;&#x2813;&#x2800;&#x281E;&#x2815;<br />
+</div></p>
+<p><div class="braille">&#x281E;&#x2802;&#x2821;&#x2826;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2800;&#x2820;&#x283A;&#x2811;&#x2800;&#x2809;&#x2800;&#x280f;&#x283B;&#x280f;&#x2811;&#x281E;&#x2825;&#x2801;&#x281E;&#x2811;&#x2800;&#x282E;&#x2800;&#x280C;&#x2815;&#x2817;&#x283D;&#x2800;&#x2837;&#x2800;&#x280e;&#x2825;&#x2812;&#x2811;&#x280e;&#x280e;&#x2832;&#x2800;&#x2820;&#x283F;&#x2800;&#x2811;<br />
+</div></p>
+<p><div class="braille">&#x280C;&#x2815;&#x2817;&#x283D;&#x2800;&#x2837;&#x2800;&#x2814;&#x281A;&#x2825;&#x2817;&#x283D;&#x2800;&#x282F;&#x2800;&#x2814;&#x2809;&#x2801;&#x280f;&#x2801;&#x2809;&#x2830;&#x283D;&#x2802;&#x2800;&#x283A;&#x2811;&#x2800;&#x280d;&#x280C;&#x2800;&#x281E;&#x2811;&#x2807;&#x2807;&#x2800;&#x2801;<br />
+</div></p>
+<p><div class="braille">&#x280C;&#x2815;&#x2817;&#x283D;&#x2800;&#x2837;&#x2800;&#x2801;&#x2812;&#x2815;&#x280d;&#x280f;&#x2807;&#x280A;&#x2829;&#x2830;&#x281E;&#x2800;&#x2815;&#x2817;&#x2800;&#x281A;&#x2815;&#x283D;&#x2800;&#x2815;&#x2817;&#x2800;&#x281B;&#x2817;&#x282A;&#x2839;&#x2832;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2800;&#x2820;&#x2810;&#x282E;&#x2800;&#x281C;&#x2811;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x282B;&#x2800;&#x280f;&#x2800;&#x2818;&#x2831;&#x2800;&#x280B;&#x2811;&#x281C;&#x2800;&#x2837;&#x2800;&#x2806;&#x282C;&#x2800;&#x2803;&#x2807;&#x2800;&#x280d;&#x2801;&#x2805;&#x2811;&#x280e;&#x2800;&#x282D;<br />
+</div></p>
+<p><div class="braille">&#x2819;&#x280A;&#x2816;&#x280A;&#x2809;&#x2825;&#x2807;&#x281E;&#x2800;&#x283F;&#x2800;&#x282E;&#x280d;&#x2800;&#x281E;&#x2815;&#x2800;&#x280e;&#x2811;&#x2811;&#x2800;&#x2801;&#x281D;&#x283D;&#x2800;&#x2815;&#x282E;&#x2817;&#x2800;&#x283A;&#x2801;&#x283D;&#x2800;&#x2837;&#x2800;&#x2807;&#x280A;&#x2827;&#x282C;<br />
+</div></p>
+<p><div class="braille">&#x2807;&#x280A;&#x280B;&#x2811;&#x2802;&#x2800;&#x2803;&#x2802;&#x2800;&#x283F;&#x2800;&#x280d;&#x2815;&#x280C;&#x2800;&#x280f;&#x2802;&#x2800;&#x282D;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x2807;&#x2801;&#x2809;&#x2805;&#x2800;&#x2837;<br />
+</div></p>
+<p><div class="braille">&#x2811;&#x282D;&#x280f;&#x283B;&#x280A;&#x2830;&#x2811;&#x2832;&#x2800;&#x2820;&#x282F;&#x2802;&#x2800;&#x2831;&#x2822;&#x2800;&#x282E;&#x283D;&#x2800;&#x2813;&#x2811;&#x281C;&#x2800;&#x2833;&#x2817;&#x2800;&#x280C;&#x2815;&#x2817;&#x280A;&#x2811;&#x280e;&#x2800;&#x2837;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x2825;&#x2812;&#x2811;&#x280e;&#x280e;&#x2802;&#x2800;&#x2837;&#x2800;&#x2801;&#x2812;&#x2815;&#x280d;&#x280f;&#x2807;&#x280A;&#x2829;&#x2830;&#x281E;&#x2802;&#x2800;&#x2837;&#x2800;&#x2801;&#x2803;&#x280A;&#x2807;&#x2830;&#x283D;&#x2802;&#x2800;&#x282E;&#x283D;&#x2800;&#x283A;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x2807;&#x282A;&#x2807;&#x283D;&#x2800;&#x2809;&#x2815;&#x280d;&#x2811;&#x2800;&#x281C;&#x2828;&#x2819;&#x2832;&#x2800;&#x2820;&#x283A;&#x2811;&#x2800;&#x280d;&#x280C;&#x2800;&#x281D;&#x2800;&#x2801;&#x2807;&#x2807;&#x282A;&#x2800;&#x282E;&#x280d;&#x2800;&#x281E;&#x2815;&#x2800;&#x2813;&#x2811;&#x281C;<br />
+</div></p>
+<p><div class="braille">&#x2815;&#x281D;&#x2807;&#x283D;&#x2800;&#x2810;&#x2815;&#x2800;&#x280C;&#x2815;&#x2817;&#x283D;&#x2802;&#x2800;&#x282E;&#x2800;&#x280C;&#x2815;&#x2817;&#x283D;&#x2800;&#x2810;&#x2831;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x2813;&#x2801;&#x280e;&#x2800;&#x280d;&#x2801;&#x2819;&#x2811;<br />
+</div></p>
+<p><div class="braille">&#x2807;&#x280A;&#x280B;&#x2811;&#x2800;&#x2821;&#x2801;&#x2807;&#x2807;&#x2822;&#x281B;&#x282C;&#x2806;&#x2800;&#x282E;&#x283D;&#x2800;&#x280d;&#x280C;&#x2800;&#x2813;&#x2811;&#x281C;&#x2800;&#x282E;&#x2800;&#x280C;&#x2815;&#x2817;&#x283D;&#x2800;&#x2837;&#x2800;&#x2807;&#x280A;&#x2827;&#x282C;<br />
+</div></p>
+<p><div class="braille">&#x2807;&#x280A;&#x280B;&#x2811;&#x2800;&#x2801;&#x280e;&#x280A;&#x2819;&#x2811;&#x2800;&#x280B;&#x2802;&#x2800;&#x2815;&#x2817;&#x2800;&#x2814;&#x2800;&#x280e;&#x280f;&#x280A;&#x281E;&#x2811;&#x2800;&#x2837;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2832;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2800;&#x2820;&#x282E;&#x2800;&#x2819;&#x2801;&#x281D;&#x281B;&#x283B;&#x2800;&#x2814;&#x2800;&#x2801;&#x281D;&#x283D;&#x2839;&#x282C;&#x2800;&#x280A;&#x280e;&#x2800;&#x280e;&#x2811;&#x2811;&#x282C;&#x2800;&#x2815;&#x281D;&#x2807;&#x283D;&#x2800;&#x2810;&#x2815;&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;<br />
+</div></p>
+<p><div class="braille">	&#x2837;&#x2800;&#x282E;&#x2800;&#x280C;&#x2815;&#x2817;&#x283D;&#x2832;<br />
+</div></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(559)">Reading Complete</buttton></div><br/>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4" />
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled>Submit</button>
+<br/>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br />Accuracy: --%</div>
+    <br />
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('08_lp_assessment_h_stories_can_help_people_see.brl', ',/ories ,c ,help ,p ,see~  ,by ,ru/y ,p]ez~   ,z a bl p]son1 ,i associate (t5 ) p :o ?9k !y &quot;k all ab me 2c !y &quot;k &quot;o ?+ ab me1 t is t ,i am bl4 ,x cd 2 9 any 3text1 (t51 9 my case1 x is 9 ! 3text ( my role z a musician4 ,)\\t fail1 af ,i am f9i%$ p]=m+1 &quot;s&quot;o1 usually m ?an &quot;o p]son1 w approa* me ) a com;t s* z4 8,y >e s amaz+4 ,i c\'t play an 9/ru;t1 & ,i c see40~   ,i h r>ely &quot;kn h[ ,i %d respond1 &~frequ5tly1 ,i h felt l respond+ ) a~snide com;t1 b ,i d n usually d s un.s~,i am &quot;picul>ly p]turb$4 ,b ? is n~re/rict$ to /rang]s2 ,i h &quot;s l;g &quot;t~acqua9t.es :o 9si/ on mak+ my bl;s !~focus ( \\r 9t]ac;ns ) jokes1 obs]va;ns &~o!r com;t>y on bl;s4~   ,i h tri$ to &quot;u/& &quot;: ? comes f2 ,i am~3v9c$ t !y d n m1n to 2 hurt;l1 b ~!y >e def9itely su7e/+ t 2+ bl is 9f]ior~to 2+ si<t$1 z if &quot;sh[ 2+ bl %d make me~9capable ( do+ ?+s1 ev5 ?+s : d n~require si<t4 ,?1 ,i 2lieve1 is exactly~:at ^! well-m1n+ comple;t>ians ?9k4 ,i~ask !m4 ,:o is m capable 9 a d>k room1 y~or me8 ,i po9t \\ t any&quot;o c h a 4abil;y1~drug abuse1 or fe>4 ,? elicits a lau<1 b~no *ange 9 2havior4~   ,!y 2lieve t _! si<t has play$ an~9disp5sable role 9 _! develop;t1 & s !y~_c 3cv ( a life /ory1 at l1/ &quot;o )\\t~significant trauma & h>d%ip & sad;s1 9 !~abs;e ( si<t4 ,!y ov] emphasize !~negative impact t bl;s m/ h _h on my~life1 2c !y imag9e !mvs 9 ! same~situa;n1 & !y fe> t !y cd n h su3e$$4~   ,!y l+] on ! fact t si<t is bett] ?an~bl;s1 9/1d ( celebrat+ h[ ,i cd solve !~problem bl;s cr1tes 9 c]ta9 >1s1 to get~on to ! m important job ( liv+6 ,mo/ (~all1 !y c n&quot;e =get ab my bl;s z ,i d at~&quot;ts4~   ,s1 :at is ! solu;n8 ,i h (t5 ?&quot;\\ t1~s9ce ,i h be5 b.s$ by ! g5]os;y & ~k9d;s ( _m p1 x is my job to $ucate~si<t$ p4 ,_m si<t$ folks h ei provid$~opportunities = me to h exp]i;es1 or !y~h actually tau<t me ?+s1 &quot;!=e1 ,i h~det]m9$ t ! way ,i c pass t al;g is to~$ucate o!rs4 ,b :at d we1 z bl p1 h to~t1*8~   ,we c p]petuate ! /ory ( su3ess4 ,= e~/ory ( 9jury & 9capac;y1 we m/ tell a~/ory ( a3ompli%;t or joy or gr[?4~   ,&quot;! >e si<t$ p ^: fe> ( 2+ bl makes x~di6icult = !m to see any o!r way ( liv+~life1 b1 = mo/ p1 x is a lack (~exp]i;e4 ,&1 :5 !y he> \\r /ories (~su3ess1 ( a3ompli%;t1 ( abil;y1 !y w~sl[ly come >.d4 ,we m/ n all[ !m to he>~only &quot;o /ory1 ! /ory &quot;: bl;s has made~life *all5g+2 !y m/ he> ! /ory ( liv+~life aside f1 or 9 spite ( bl;s4~   ,! dang] 9 any?+ is see+ only &quot;o side~	( ! /ory4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('08_lp_assessment_h_stories_can_help_people_see.txt', 'Stories Can Help People See~  By Rusty Perez~	  As a blind person, I associate often with people who think they know all about me because they know one thing about me, that is that I am blind. It could be in any context, often, in my case, it is in the context of my role as a musician. Without fail, after I am finished performing, someone, usually more than one person, will approach me with a comment such as. &quot;You are so amazing. I can\'t play an instrument, and I can see.&quot;~  I have rarely known how I should respond, and frequently, I have felt like responding with a snide comment, but I do not usually do so unless I am particularly perturbed. But this is not restricted to strangers; I have some long time acquaintances who insist on making my blindness the focus of our interactions with jokes, observations and other commentary on blindness.~I have tried to understand where this comes from; I am convinced that they do not mean to be hurtful, but they are definitely suggesting that being blind is inferior to being sighted, as if somehow being blind should make me incapable of doing things, even things which do not require sight. This, I believe, is exactly what these well-meaning complementarians think. I ask them. Who is more capable in a dark room, you or me? I point out that anyone can have a disability, drug abuse, or fear. This elicits a laugh, but no change in behavior.  ~  They believe that their sight has played an indispensable role in their development, and so they cannot conceive of a life story, at least one without significant trauma and hardship and sadness, in the absence of sight. They over emphasize the negative impact that blindness must have had on my life, because they imagine themselves in the same situation, and they fear that they could not have succeeded. ~  They linger on the fact that sight is better than blindness, instead of celebrating how I could solve the problem blindness creates in certain areas, to get on to the more important job of living! Most of all, they can never forget about my blindness as I do at times. ~So, what is the solution? I have often thought that, since I have been blessed by the generosity and kindness of many people, it is my job to educate sighted people. Many sighted folks have either provided opportunities for me to have experiences, or they have actually taught me things, therefore, I have determined that the way I can pass that along is to educate others. But what do we, as blind people, have to teach? ~  We can perpetuate the story of success. For every story of injury and incapacity, we must tell a story of accomplishment or joy or growth. ~  There are sighted people whose fear of being blind makes it difficult for them to see any other way of living life, but, for most people, it is a lack of experience. And, when they hear our stories of success, of accomplishment, of ability, they will slowly come around. We must not allow them to hear only one story, the story where blindness has made life challenging; they must hear the story of living life aside from, or in spite of blindness. ~  The danger in anything is seeing only one side of the story.')">Download Answer</button>
+    </div>
+    <br/>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>Stories Can Help People See</p><p style="text-indent: 1.5em;">  By Rusty Perez</p><p style="text-indent: 1.5em;">	  As a blind person, I associate often with people who think they know all about me because they know one thing about me, that is that I am blind. It could be in any context, often, in my case, it is in the context of my role as a musician. Without fail, after I am finished performing, someone, usually more than one person, will approach me with a comment such as. "You are so amazing. I can't play an instrument, and I can see."</p><p style="text-indent: 1.5em;">  I have rarely known how I should respond, and frequently, I have felt like responding with a snide comment, but I do not usually do so unless I am particularly perturbed. But this is not restricted to strangers; I have some long time acquaintances who insist on making my blindness the focus of our interactions with jokes, observations and other commentary on blindness.</p><p style="text-indent: 1.5em;">I have tried to understand where this comes from; I am convinced that they do not mean to be hurtful, but they are definitely suggesting that being blind is inferior to being sighted, as if somehow being blind should make me incapable of doing things, even things which do not require sight. This, I believe, is exactly what these well-meaning complementarians think. I ask them. Who is more capable in a dark room, you or me? I point out that anyone can have a disability, drug abuse, or fear. This elicits a laugh, but no change in behavior.  </p><p style="text-indent: 1.5em;">  They believe that their sight has played an indispensable role in their development, and so they cannot conceive of a life story, at least one without significant trauma and hardship and sadness, in the absence of sight. They over emphasize the negative impact that blindness must have had on my life, because they imagine themselves in the same situation, and they fear that they could not have succeeded. </p><p style="text-indent: 1.5em;">  They linger on the fact that sight is better than blindness, instead of celebrating how I could solve the problem blindness creates in certain areas, to get on to the more important job of living! Most of all, they can never forget about my blindness as I do at times. </p><p style="text-indent: 1.5em;">So, what is the solution? I have often thought that, since I have been blessed by the generosity and kindness of many people, it is my job to educate sighted people. Many sighted folks have either provided opportunities for me to have experiences, or they have actually taught me things, therefore, I have determined that the way I can pass that along is to educate others. But what do we, as blind people, have to teach? </p><p style="text-indent: 1.5em;">  We can perpetuate the story of success. For every story of injury and incapacity, we must tell a story of accomplishment or joy or growth. </p><p style="text-indent: 1.5em;">  There are sighted people whose fear of being blind makes it difficult for them to see any other way of living life, but, for most people, it is a lack of experience. And, when they hear our stories of success, of accomplishment, of ability, they will slowly come around. We must not allow them to hear only one story, the story where blindness has made life challenging; they must hear the story of living life aside from, or in spite of blindness. </p><p style="text-indent: 1.5em;">  The danger in anything is seeing only one side of the story.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/08_lp_assessment_h_stories_can_help_people_see">
+    <input type="hidden" name="_token" value="snlALBt5yoEgsqcjpKovV6PmThVqpyAHWpJJFT09" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/08_lp_assessment_h_stories_can_help_people_see";
+    var resetURL="/uebfa/practice/08_lp_assessment_h_stories_can_help_people_see";
+    window.onload = userScore;</script>
+
+
+<h2>Stories Can Help People See
+
+ATOS 8.95 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">&#x2820;&#x2831;&#x2801;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;&#x282E;&#x2800;&#x280d;&#x2815;&#x280C;&#x2800;&#x280A;&#x280d;&#x280f;&#x2815;&#x2817;&#x281E;&#x2801;&#x281D;&#x281E;&#x2800;&#x280A;&#x2819;&#x2811;&#x2801;&#x2800;&#x2814;&#x2800;&#x2839;&#x2800;&#x2811;&#x280e;&#x280e;&#x2801;&#x283D;&#x2826;<br />&#x2800;&#x2820;&#x2813;&#x282A;&#x2800;&#x2819;&#x2815;&#x2811;&#x280e;&#x2800;&#x282D;&#x2800;&#x2817;&#x2811;&#x2807;&#x2801;&#x281E;&#x2811;&#x2800;&#x281E;&#x2815;&#x2800;&#x2815;&#x282E;&#x2817;&#x2800;&#x280A;&#x2819;&#x2802;&#x280e;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> &#x2820;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x280A;&#x280e;&#x2800;&#x281D;&#x2800;&#x2807;&#x280A;&#x280d;&#x280A;&#x281E;&#x282C;&#x2832;</label><br /></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> &#x2820;&#x280e;&#x280A;&#x2823;&#x281E;&#x282B;&#x2800;&#x280f;&#x2800;&#x2819;&#x2815;&#x281D;&#x2804;&#x281E;&#x2800;&#x2810;&#x2825;&#x280C;&#x282F;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2802;&#x2800;&#x2839;&#x2800;&#x280A;&#x280e;<br />&#x2800;&#x2831;&#x283D;&#x2800;&#x282D;&#x2800;&#x280A;&#x280e;&#x2800;&#x280A;&#x280d;&#x280f;&#x2815;&#x2817;&#x281E;&#x2801;&#x281D;&#x281E;&#x2800;&#x281E;&#x2815;&#x2800;&#x2813;&#x2811;&#x2807;&#x280f;&#x2800;&#x280f;<br />&#x2800;&#x2810;&#x2825;&#x280C;&#x282F;&#x2832;</label><br /><br /></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> &#x2820;&#x280e;&#x280f;&#x2817;&#x2802;&#x2819;&#x282C;&#x2800;&#x280C;&#x2815;&#x2817;&#x280A;&#x2811;&#x280e;&#x2800;&#x2837;&#x2800;&#x280e;&#x2825;&#x2812;&#x2811;&#x280e;&#x280e;&#x2830;&#x2807;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x2809;<br />&#x2800;&#x2813;&#x2811;&#x2807;&#x280f;&#x2800;&#x280f;&#x2800;&#x281B;&#x2811;&#x281E;&#x2800;&#x280f;&#x2801;&#x280C;&#x2800;&#x282E;&#x2800;&#x280A;&#x2819;&#x2811;&#x2801;&#x2800;&#x281E;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x280A;&#x280e;<br />&#x2800;&#x2807;&#x280A;&#x280d;&#x280A;&#x281E;&#x282C;&#x2832;</label><br /><br /></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> &#x2803;&#x2807;&#x2800;&#x280f;&#x2800;&#x2813;&#x2800;&#x2803;&#x2811;&#x2822;&#x2800;&#x281B;&#x280A;&#x2827;&#x2822;&#x2800;&#x280d;&#x2821;&#x2800;&#x280e;&#x2800;&#x282E;&#x283D;&#x2800;&#x280d;&#x280C;&#x2800;&#x281B;&#x280A;&#x2827;&#x2811;<br />&#x2800;&#x2814;&#x2800;&#x2817;&#x2811;&#x281E;&#x2825;&#x2817;&#x281D;&#x2832;&#x2800;&#x2820;&#x2839;&#x2800;&#x283A;&#x2800;&#x2813;&#x2811;&#x2807;&#x280f;&#x2800;&#x280f;&#x2800;&#x280e;&#x2811;&#x2811;&#x2832;</label><br /><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">&#x2820;&#x2813;&#x282A;&#x2800;&#x2819;&#x2815;&#x2811;&#x280e;&#x2800;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x2837;&#x2800;&#x2839;&#x2800;&#x2811;&#x280e;&#x280e;&#x2801;&#x283D;&#x2800;&#x2817;&#x2811;&#x2807;&#x2801;&#x281E;&#x2811;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;<br />&#x2800;&#x281E;&#x2815;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x282B;&#x2800;&#x280f;&#x2804;&#x280e;&#x2800;&#x2807;&#x280A;&#x2827;&#x2811;&#x280e;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> &#x2820;&#x2813;&#x2811;&#x2800;&#x2809;&#x2815;&#x280d;&#x280f;&#x281C;&#x2811;&#x280e;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x281E;&#x2815;&#x2800;&#x2801;&#x2800;&#x2809;&#x2817;&#x280A;&#x280f;&#x280f;&#x2807;&#x282C;<br />&#x2800;&#x280B;&#x2811;&#x281C;&#x2800;&#x2815;&#x2817;&#x2800;&#x2801;&#x2819;&#x2819;&#x280A;&#x2809;&#x2830;&#x281D;&#x2800;&#x281E;&#x2815;&#x2800;&#x2819;&#x2817;&#x2825;&#x281B;&#x280e;&#x2802;&#x2800;&#x2803;&#x2815;&#x2839;&#x2800;&#x2839;&#x282C;&#x280e;<br />&#x2800;&#x2831;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x282B;&#x2800;&#x280f;&#x2800;&#x2809;&#x2800;&#x2810;&#x2825;&#x280C;&#x282F;&#x2832;</label><br /><br /></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> &#x2820;&#x2813;&#x2811;&#x2800;&#x280d;&#x2801;&#x2805;&#x2811;&#x280e;&#x2800;&#x280e;&#x281D;&#x280A;&#x2819;&#x2811;&#x2800;&#x2809;&#x2815;&#x280d;&#x2830;&#x281E;&#x280e;&#x2800;&#x281E;&#x2815;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x282B;<br />&#x2800;&#x280f;&#x2832;</label><br /><br /></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> &#x2820;&#x2813;&#x2811;&#x2800;&#x281B;&#x2825;&#x280A;&#x2819;&#x2811;&#x280e;&#x2800;&#x280e;&#x280A;&#x2823;&#x281E;&#x282B;&#x2800;&#x280f;&#x2800;&#x2833;&#x2800;&#x2837;&#x2800;&#x2819;&#x281C;&#x2805;<br />&#x2800;&#x2817;&#x2815;&#x2815;&#x280d;&#x280e;&#x2832;</label><br /><br /></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> &#x2820;&#x2813;&#x2811;&#x2800;&#x2811;&#x282D;&#x280f;&#x2807;&#x2801;&#x2814;&#x280e;&#x2800;&#x281E;&#x2800;&#x2813;&#x2811;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x281D;<br />&#x2800;&#x2801;&#x2812;&#x2815;&#x280d;&#x280f;&#x2807;&#x280A;&#x2829;&#x282B;&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x280A;&#x2801;&#x281D;&#x2832;</label><br /><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">&#x2820;&#x2813;&#x282A;&#x2800;&#x2819;&#x2815;&#x2811;&#x280e;&#x2800;&#x2839;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x2817;&#x2811;&#x2801;&#x2809;&#x281E;&#x2800;&#x281E;&#x2815;&#x2800;&#x2812;&#x280B;&#x2807;&#x280A;&#x2809;&#x281E;&#x282C;<br />&#x2800;&#x2827;&#x280A;&#x2811;&#x283A;&#x280f;&#x2815;&#x2814;&#x281E;&#x280e;&#x2800;&#x2801;&#x2803;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> &#x2820;&#x2813;&#x2811;&#x2800;&#x280A;&#x281B;&#x281D;&#x2815;&#x2817;&#x2811;&#x280e;&#x2800;&#x282E;&#x2800;&#x2813;&#x2801;&#x281E;&#x283B;&#x280e;&#x2832;</label><br /></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> &#x2820;&#x2813;&#x2811;&#x2800;&#x281C;&#x281B;&#x2825;&#x2811;&#x280e;&#x2800;&#x2801;&#x281B;&#x280C;&#x2800;&#x282E;&#x280d;&#x2832;</label><br /></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> &#x2820;&#x2813;&#x2811;&#x2800;&#x281E;&#x2811;&#x2807;&#x2807;&#x280e;&#x2800;&#x280C;&#x2815;&#x2817;&#x280A;&#x2811;&#x280e;&#x2800;&#x282F;&#x2800;&#x2829;&#x282A;&#x280e;&#x2800;&#x280f;&#x2800;&#x2837;&#x2800;&#x2826;<br />&#x2800;&#x280e;&#x2825;&#x2812;&#x2811;&#x280e;&#x280e;&#x2811;&#x280e;&#x2832;</label><br /><br /></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> &#x2820;&#x2813;&#x2811;&#x2800;&#x281E;&#x2811;&#x2807;&#x2807;&#x280e;&#x2800;&#x282E;&#x280d;&#x2800;&#x282E;&#x283D;&#x2800;&#x281C;&#x2811;&#x2800;&#x2819;&#x2825;&#x280d;&#x2803;&#x2832;</label><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">&#x2820;&#x2831;&#x2801;&#x281E;&#x2800;&#x281C;&#x2811;&#x2800;&#x281E;&#x283A;&#x2815;&#x2800;&#x280f;&#x2815;&#x280e;&#x280e;&#x280A;&#x2803;&#x2807;&#x2811;&#x2800;&#x2814;&#x281E;&#x283B;&#x280f;&#x2817;&#x2811;&#x281E;&#x2801;&#x2830;&#x281D;&#x280e;&#x2800;&#x2837;&#x2800;&#x2807;&#x280A;&#x2827;&#x282C;<br />&#x2800;&#x2831;&#x280A;&#x2807;&#x2811;&#x2800;&#x2803;&#x2807;&#x2800;&#x281E;&#x2800;&#x2839;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x280f;&#x2817;&#x2811;&#x280e;&#x2822;&#x281E;&#x280e;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> &#x2820;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x280A;&#x280e;&#x2800;&#x280e;&#x2801;&#x2819;&#x2832;</label><br /></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> &#x2820;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x280A;&#x280e;&#x2800;&#x2819;&#x280A;&#x2816;&#x280A;&#x2809;&#x2825;&#x2807;&#x281E;&#x2802;&#x2800;&#x2803;&#x2800;&#x280f;&#x2815;&#x280e;&#x280e;&#x280A;&#x2803;&#x2807;&#x2811;&#x2832;</label><br /></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> &#x2820;&#x2838;&#x280d;&#x2800;&#x280f;&#x2800;&#x2815;&#x281D;&#x2807;&#x283D;&#x2800;&#x2814;&#x281E;&#x283B;&#x280f;&#x2817;&#x2811;&#x281E;&#x2800;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x2835;&#x2800;&#x2801;<br />&#x2800;&#x281D;&#x2811;&#x281B;&#x2801;&#x281E;&#x280A;&#x2827;&#x2811;&#x2800;&#x2811;&#x282D;&#x280f;&#x283B;&#x280A;&#x2830;&#x2811;&#x2832;</label><br /><br /></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> &#x2820;&#x2803;&#x2807;&#x2830;&#x280e;&#x2800;&#x2809;&#x2800;&#x2806;&#x2800;&#x280e;&#x2811;&#x2822;&#x2800;&#x2835;&#x2800;&#x2801;&#x2800;&#x281D;&#x2811;&#x281B;&#x2801;&#x281E;&#x280A;&#x2827;&#x2811;<br />&#x2800;&#x2811;&#x282D;&#x280f;&#x283B;&#x280A;&#x2830;&#x2811;&#x2802;&#x2800;&#x2815;&#x2817;&#x2800;&#x2835;&#x2800;&#x2801;&#x2800;&#x280e;&#x283B;&#x280A;&#x2811;&#x280e;&#x2800;&#x2837;&#x2800;&#x280e;&#x2825;&#x2812;&#x2811;&#x280e;&#x280e;&#x2830;&#x2807;<br />&#x2800;&#x280e;&#x2815;&#x2807;&#x2825;&#x2830;&#x281D;&#x280e;&#x2800;&#x281E;&#x2815;&#x2800;&#x280f;&#x2817;&#x2815;&#x2803;&#x2807;&#x2811;&#x280d;&#x280e;&#x2832;</label><br /><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">&#x2820;&#x2839;&#x2814;&#x2805;&#x2800;&#x2837;&#x2800;&#x283D;&#x2817;&#x2800;&#x2810;&#x2825;&#x280C;&#x282F;&#x282C;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x2818;&#x283A;&#x280e;&#x2800;&#x2826;&#x2827;&#x2811;&#x281B;&#x2811;&#x281E;&#x281C;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;<br />&#x2800;&#x2826;&#x2803;&#x281C;&#x2803;&#x281C;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;&#x2800;&#x2815;&#x2817;&#x2800;&#x2826;&#x280d;&#x2801;&#x282E;&#x280d;&#x2801;&#x281E;&#x280A;&#x2809;&#x280A;&#x2801;&#x281D;&#x280e;&#x2832;&#x2834;&#x2800;&#x2820;&#x2831;&#x2801;&#x281E;&#x2800;&#x2819;&#x2800;&#x2818;&#x282E;<br />&#x2800;&#x2818;&#x283A;&#x280e;&#x2800;&#x2813;&#x2800;&#x2814;&#x2800;&#x2809;&#x2815;&#x280d;&#x280d;&#x2815;&#x281D;&#x2800;&#x283E;&#x2800;&#x282E;&#x2800;&#x2818;&#x283A;&#x2800;&#x2826;&#x2809;&#x2815;&#x280d;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x281C;&#x280A;&#x2801;&#x281D;&#x280e;&#x2826;&#x2834;<br />&#x2800;&#x2820;&#x2831;&#x2801;&#x281E;&#x2800;&#x2809;&#x2819;&#x2800;&#x282E;&#x2800;&#x2818;&#x283A;&#x2800;&#x2810;&#x280f;&#x2800;&#x2826;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;&#x2800;&#x280d;&#x2802;&#x281D;&#x2800;&#x282F;&#x2800;&#x2831;&#x2801;&#x281E;&#x2800;&#x2819;&#x2815;&#x2811;&#x280e;<br />&#x2800;&#x2826;&#x2809;&#x2815;&#x280d;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x281C;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;&#x2800;&#x280d;&#x2802;&#x281D;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> &#x2826;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;&#x2800;&#x280d;&#x2802;&#x281D;&#x280e;&#x2800;&#x280f;&#x2800;&#x2831;&#x2815;&#x2800;&#x281C;&#x2811;&#x2800;&#x2815;&#x2817;&#x2800;&#x2819;&#x2832;&#x2800;&#x2820;&#x280e;<br />&#x2800;&#x2826;&#x2809;&#x2815;&#x280d;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x281C;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;&#x2800;&#x281C;&#x2811;&#x2800;&#x280f;&#x2800;&#x2831;&#x2815;<br />&#x2800;&#x2809;&#x2815;&#x280d;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x2832;</label><br /><br /></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> &#x2826;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;&#x2800;&#x280d;&#x2802;&#x281D;&#x280e;&#x2800;&#x2801;&#x2800;&#x281B;&#x2817;&#x2833;&#x280f;&#x2832;<br />&#x2800;&#x2826;&#x2809;&#x2815;&#x280d;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x281C;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x281B;&#x2817;&#x2833;&#x280f;<br />&#x2800;&#x2819;&#x282B;&#x280A;&#x2809;&#x2801;&#x281E;&#x282B;&#x2800;&#x281E;&#x2815;&#x2800;&#x2809;&#x2815;&#x280d;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x282C;&#x2832;</label><br /><br /></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> &#x2826;&#x2809;&#x2815;&#x280d;&#x280f;&#x2807;&#x2811;&#x2830;&#x281E;&#x281C;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x280d;&#x2801;&#x2819;&#x2811;&#x2800;&#x2825;&#x280f;&#x2800;&#x2818;&#x283A;&#x2832;</label><br /></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> &#x2826;&#x280A;&#x2801;&#x281D;&#x280e;&#x2834;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x2818;&#x283A;&#x2800;&#x280e;&#x2825;&#x2816;&#x280A;&#x282D;&#x2832;</label><br /></span></div></fieldset></div><br /><br />
+
+    <input type="submit" value="Check Answers" />
+    </form>
+
+</div>
+    
+    <br /><br /><div></div>    
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

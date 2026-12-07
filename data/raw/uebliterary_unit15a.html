@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="JpjBsWls8DL8cEJ1aWNPcG5AZocCnNBtHPCbl0BQ">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"JpjBsWls8DL8cEJ1aWNPcG5AZocCnNBtHPCbl0BQ"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="0f97c306-b93c-4195-a283-4d083d642410">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="0f97c306-b93c-4195-a283-4d083d642410";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1><strong>Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]</strong></h1>
+</header>
+
+<h2 id="lower-groupsigns">Lower Groupsigns</h2>
+<p>When the lower wordsigns (in), (enough), and (be) appear within other words, they are no longer considered wordsigns because they do not follow the stand-alone rule. The contractions become lower groupsigns and represent the letters (in), (en), and (be) respectively.</p>
+
+
+<p>These two lower groupsigns are used anywhere their letters appear in a word.</p>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+
+<tr>
+<td>in</td>
+<td>en</td>
+</tr>
+
+
+<tr>
+<td><span class="braille">&#x2814;</span></td>
+<td><span class="braille">&#x2822;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<p>It was ra<span class="brlemphasis"><strong>in</strong></span>ing so they w<span class="brlemphasis"><strong>en</strong></span>t to <span class="brlemphasis"><strong>En</strong></span>gland <span class="brlemphasis"><strong>in</strong></span>stead.</p>
+<p><span class="braille">&#x2820;&#x282D;&#x2800;&#x2834;&#x2800;&#x2817;&#x2801;</span><span class="brlemphasis"><strong><span class="braille">&#x2814;</span></strong></span><span class="braille">&#x282C;&#x2800;&#x280e;&#x2800;&#x282E;&#x283D;&#x2800;&#x283A;</span><span class="brlemphasis"><strong><span class="braille">&#x2822;</span></strong></span><span class="braille">&#x281E;&#x2800;&#x281E;&#x2815;&#x2800;&#x2820;</span><span class="brlemphasis"><strong><span class="braille">&#x2822;</span></strong></span><span class="braille">&#x281B;&#x2807;&#x282F;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2814;</span></strong></span><span class="braille">&#x280C;&#x2802;&#x2819;&#x2832;</span></p>
+
+<p>Preference: These signs do not have preference over strong groupsigns. Exception: (ing) may not appear at the beginning of a word. Use (in)g instead.</p>
+
+<h2 id="examples">Examples:</h2>
+<p><span class="brlemphasis"><strong>In</strong></span>grid grows gre<span class="brlemphasis"><strong>en</strong></span> ginger.</p>
+<p><span class="braille">&#x2820;</span><span class="brlemphasis"><strong><span class="braille">&#x2814;</span></strong></span><span class="braille">&#x281B;&#x2817;&#x280A;&#x2819;&#x2800;&#x281B;&#x2817;&#x282A;&#x280e;&#x2800;&#x281B;&#x2817;&#x2811;</span><span class="brlemphasis"><strong><span class="braille">&#x2822;</span></strong></span><span class="braille">&#x2800;&#x281B;&#x282C;&#x283B;&#x2832;</span></p>
+
+<ul>
+<li><p>Notice that the (in) contraction is used in Ingrid instead of the (ing) because the (ing) cannot be used at the beginning of a word.</p></li>
+<li><p>Notice that the (ing) in ginger takes preference over the (in) contraction.</p></li>
+</ul>
+
+
+<h2 id="beginning-signs">Beginning Signs</h2>
+<p>These three lower groupsigns may ONLY be used at the BEGINNING of a word.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+
+<tr>
+<td>be</td>
+<td>con</td>
+<td>dis</td>
+</tr>
+
+
+<tr>
+<td><span class="braille">&#x2806;</span></td>
+<td><span class="braille">&#x2812;</span></td>
+<td><span class="braille">&#x2832;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<p>Note: If (dis) were used at the end, it would look like a period and (con) would look like a colon.</p>
+
+<h2 id="examples-1">Examples:</h2>
+<p>I <span class="brlemphasis"><strong>be</strong></span>lieve we will <span class="brlemphasis"><strong>dis</strong></span>cuss the <span class="brlemphasis"><strong>con</strong></span>test.</p>
+<p><span class="braille">&#x2820;&#x280A;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2806;</span></strong></span><span class="braille">&#x2807;&#x280A;&#x2811;&#x2827;&#x2811;&#x2800;&#x283A;&#x2811;&#x2800;&#x283A;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2832;</span></strong></span><span class="braille">&#x2809;&#x2825;&#x280e;&#x280e;&#x2800;&#x282E;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2812;</span></strong></span><span class="braille">&#x281E;&#x2811;&#x280C;&#x2832;</span></p>
+
+<p>That is quite <span class="brlemphasis"><strong>dis</strong></span>concerting.</p>
+<p><span class="braille">&#x2820;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;&#x281F;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2832;</span></strong></span><span class="braille">&#x2809;&#x2815;&#x281D;&#x2809;&#x283B&#x281E;&#x282C;&#x2832;</span></p>
+
+
+<ul>
+<li><p>Notice that the groupsign (con) in dis<u>con</u>certing could not be used because it was no longer at the beginning of the word. It would have looked like a colon.</p></li>
+</ul>
+
+<p>Preference: These signs HAVE preference over strong groupsigns and may be used as the first syllable after a hyphen or dash.</p>
+
+
+<p><span class="brlemphasis"><strong>dis</strong></span>tort (<span class="brlemphasis"><strong><span class="braille">&#x2832;</span></strong></span><span class="braille">&#x281E;&#x2815;&#x2817;&#x281E;</span>) and <span class="brlemphasis"><strong>dis</strong></span>trust (<span class="brlemphasis"><strong><span class="braille">&#x2832;</span></strong></span><span class="braille">&#x281E;&#x2817;&#x2825;&#x280C;</span>), but not dish (<span class="braille">&#x2819;&#x280A;&#x2829;</span>) because it would interfere with pronunciation.</p>
+
+<h2 id="middle-signs">Middle Signs</h2>
+<p>These five lower groupsigns may ONLY be used in the MIDDLE of a word. When they appear at the beginning, or end of word or as stand-alone contractions, they have a different meaning.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+
+<tr>
+<td>ea</td>
+<td>bb</td>
+<td>cc</td>
+<td>ff</td>
+<td>gg</td>
+</tr>
+
+
+<tr>
+<td><span class="braille">&#x2802;</span></td>
+<td><span class="braille">&#x2806;</span></td>
+<td><span class="braille">&#x2812;</span></td>
+<td><span class="braille">&#x2816;</span></td>
+<td><span class="braille">&#x2836;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h2 id="examples-2">Examples:</h2>
+<p>Use cl<span class="brlemphasis"><strong>ea</strong></span>n bu<span class="brlemphasis"><strong>bb</strong></span>les to wash the ru<span class="brlemphasis"><strong>ff</strong></span>les.</p>
+<p><span class="braille">&#x2820;&#x2825;&#x280e;&#x2811;&#x2800;&#x2809;&#x2807;</span><span class="brlemphasis"><strong><span class="braille">&#x2802;</span></strong></span><span class="braille">&#x281D;&#x2800;&#x2803;&#x2825;</span><span class="brlemphasis"><strong><span class="braille">&#x2806;</span></strong></span><span class="braille">&#x2807;&#x2811;&#x280e;&#x2800;&#x281E;&#x2815;&#x2800;&#x283A;&#x2801;&#x2829;&#x2800;&#x282E;&#x2800;&#x2817;&#x2825;</span><span class="brlemphasis"><strong><span class="braille">&#x2816;</span></strong></span><span class="braille">&#x2807;&#x2811;&#x280e;&#x2832;</span></p>
+
+<p>Eat your e<span class="brlemphasis"><strong>gg</strong></span>s and sou<span class="brlemphasis"><strong>ff</strong></span>le.</p>
+<p><span class="braille">&#x2820;&#x2811;&#x2801;&#x281E;&#x2800;&#x283D;&#x2817;&#x2800;&#x2811;</span><span class="brlemphasis"><strong><span class="braille">&#x2836;</span></strong></span><span class="braille">&#x280e;&#x2800;&#x282F;&#x2800;&#x280e;&#x2833;</span><span class="brlemphasis"><strong><span class="braille">&#x2816;</span></strong></span><span class="braille">&#x2807;&#x2811;&#x2832;</span></p>
+
+<ul>
+<li><p>Notice that the groupsign (ea) could not be used in the word Eat because the groupsign was not in the middle of the word.</p></li>
+</ul>
+
+<p>I r<span class="brlemphasis"><strong>ea</strong></span>d that everyone has an a<span class="brlemphasis"><strong>cc</strong></span>ent.</p>
+<p><span class="braille">&#x2820;&#x280A;&#x2800;&#x2817;</span><span class="brlemphasis"><strong><span class="braille">&#x2802;</span></strong></span><span class="braille">&#x2819;&#x2800;&#x281E;&#x2800;&#x2810;&#x2811;&#x283D;&#x2810;&#x2815;&#x2800;&#x2813;&#x2801;&#x280e;&#x2800;&#x2801;&#x281D;&#x2800;&#x2801;</span><span class="brlemphasis"><strong><span class="braille">&#x2812;</span></strong></span><span class="braille">&#x2822;&#x281E;&#x2832;</span></p>
+
+<p>Preference: These signs do NOT have preference over strong groupsigns. They may not be used before or after a hyphen or apostrophe.</p>
+
+<p>The ship appe<span class="brlemphasis"><strong>ar</strong></span>s ready for take-<span class="brlemphasis"><strong>of</strong></span>f. </p>
+<p><span class="braille">&#x2820;&#x282E;&#x2800;&#x2829;&#x280A;&#x280f;&#x2800;&#x2801;&#x280f;&#x280f;&#x2811;</span><span class="brlemphasis"><strong><span class="braille">&#x281C;</span></strong></span><span class="braille">&#x280e;&#x2800;&#x2817;&#x2802;&#x2819;&#x283D;&#x2800;&#x283F;&#x2800;&#x281E;&#x2801;&#x2805;&#x2811;&#x2824;</span><span class="brlemphasis"><strong><span class="braille">&#x2837;</span></strong></span><span class="braille">&#x280B;&#x2832;</span></p>
+
+<p>C<span class="brlemphasis"><strong>of</strong></span>fee warms my he<span class="brlemphasis"><strong>ar</strong></span>t.</p>
+<p><span class="braille">&#x2820;&#x2809;</span><span class="brlemphasis"><strong><span class="braille">&#x2837;</span></strong></span><span class="braille">&#x280B;&#x2811;&#x2811;&#x2800;&#x283A;&#x281C;&#x280d;&#x280e;&#x2800;&#x280d;&#x283D;&#x2800;&#x2813;&#x2811;</span><span class="brlemphasis"><strong><span class="braille">&#x281C;</span></strong></span><span class="braille">&#x281E;&#x2832;</span></p>
+<ul>
+<li><p>Notice that the lower groupsigns (ff) and (ea) could not be used because the preferred strong signs (of) and (ar) were used instead.</p></li>
+</ul>
+
+<h1 id="other-word-examples">Other word examples:</h1>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+</colgroup>
+
+<tr>
+<td>taffy</td>
+<td>staffing</td>
+<td>eggs</td>
+<td>piggy</td>
+<td>read</td>
+</tr>
+
+
+<tr>
+<td><span class="braille">&#x281E;&#x2801;&#x2816;&#x283D;</span></td>
+<td><span class="braille">&#x280C;&#x2801;&#x2816;&#x282C;</span></td>
+<td><span class="braille">&#x2811;&#x2836;&#x280e;</span></td>
+<td><span class="braille">&#x280f;&#x280A;&#x2836;&#x283D;</span></td>
+<td><span class="braille">&#x2817;&#x2802;&#x2819;</span></td>
+</tr>
+<tr>
+<td>steady</td>
+<td>accent</td>
+<td>cubby</td>
+<td>hobby</td>
+<td>yucca</td>
+</tr>
+<tr>
+<td><span class="braille">&#x280C;&#x2802;&#x2819;&#x283D;</span></td>
+<td><span class="braille">&#x2801;&#x2812;&#x2822;&#x281E;</span></td>
+<td><span class="braille">&#x2809;&#x2825;&#x2806;&#x283D;</span></td>
+<td><span class="braille">&#x2813;&#x2815;&#x2806;&#x283D;</span></td>
+<td><span class="braille">&#x283D;&#x2825;&#x2812;&#x2801;</span></td>
+</tr>
+<tr>
+<td>coin</td>
+<td>winter</td>
+<td>went</td>
+<td>enter</td>
+<td>behave</td>
+</tr>
+<tr>
+<td><span class="braille">&#x2809;&#x2815;&#x2814;</span></td>
+<td><span class="braille">&#x283A;&#x2814;&#x281E;&#x283B</span></td>
+<td><span class="braille">&#x283A;&#x2822;&#x281E;</span></td>
+<td><span class="braille">&#x2822;&#x281E;&#x283B</span></td>
+<td><span class="braille">&#x2806;&#x2813;&#x2801;&#x2827;&#x2811;</span></td>
+</tr>
+<tr>
+<td>belief</td>
+<td>discuss</td>
+<td>disobey</td>
+<td>convict</td>
+<td>connect</td>
+</tr>
+<tr>
+<td><span class="braille">&#x2806;&#x2807;&#x280A;&#x2811;&#x280B;</span></td>
+<td><span class="braille">&#x2832;&#x2809;&#x2825;&#x280e;&#x280e;</span></td>
+<td><span class="braille">&#x2832;&#x2815;&#x2803;&#x2811;&#x283D;</span></td>
+<td><span class="braille">&#x2812;&#x2827;&#x280A;&#x2809;&#x281E;</span></td>
+<td><span class="braille">&#x2812;&#x281D;&#x2811;&#x2809;&#x281E;</span></td>
+</tr>
+
+</table>
+
+<br/>
+
+    <br /><br /><div><a href="/uebliterary/unit14writing">Previous</a> - <a href="/uebliterary/practice/15a">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

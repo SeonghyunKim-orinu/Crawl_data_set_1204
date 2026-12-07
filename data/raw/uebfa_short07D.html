@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="qFfEUMZz6raxBKvAIvNUBLBVEuPlHp4Q0LKSbK1s">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"qFfEUMZz6raxBKvAIvNUBLBVEuPlHp4Q0LKSbK1s"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="ffbd320f-a4c4-430a-82ef-66ebc271a97a">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="ffbd320f-a4c4-430a-82ef-66ebc271a97a";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+          
+<script src="/js/timer.js"></script>
+    
+
+<h1 id="learned-and-instinct-behaviors-atos-7.3">Learned and Instinct Behaviors (ATOS 7.3)</h1>
+
+                    <p>Word Count: 96</p><div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div>
+<div>
+<p><div class="braille">&#x2820;&#x2807;&#x2811;&#x281C;&#x281D;&#x282B;&#x2800;&#x282F;&#x2800;&#x2820;&#x2814;&#x280C;&#x2814;&#x2809;&#x281E;&#x2800;&#x2820;&#x2806;&#x2813;&#x2801;&#x2827;&#x280A;&#x2815;&#x2817;&#x280e;<br />
+</div></p><p><div class="braille">&#x2820;&#x2810;&#x280e;&#x2800;&#x2806;&#x2813;&#x2801;&#x2827;&#x280A;&#x2815;&#x2817;&#x280e;&#x2800;&#x281C;&#x2811;&#x2800;&#x2807;&#x2811;&#x281C;&#x281D;&#x282B;&#x2802;&#x2800;&#x2803;&#x2800;&#x2806;&#x2813;&#x2801;&#x2827;&#x280A;&#x2815;&#x2817;&#x280e;&#x2800;&#x280e;&#x2811;&#x2811;&#x280d;<br />
+</div></p><p><div class="braille">&#x281E;&#x2815;&#x2800;&#x2806;&#x2800;&#x2810;&#x2805;&#x281D;&#x2800;&#x280B;&#x2800;&#x2803;&#x280A;&#x2817;&#x2839;&#x2832;&#x2800;&#x2820;&#x2806;&#x2813;&#x2801;&#x2827;&#x280A;&#x2815;&#x2817;&#x280e;&#x2800;&#x281E;&#x2800;&#x281C;&#x2811;&#x2800;&#x281D;&#x2800;&#x2807;&#x2811;&#x281C;&#x281D;&#x282B;<br />
+</div></p><p><div class="braille">&#x281C;&#x2811;&#x2800;&#x2801;&#x2807;&#x2800;&#x2809;&#x2801;&#x2807;&#x2807;&#x282B;&#x2800;&#x2814;&#x280C;&#x2814;&#x2809;&#x281E;&#x280e;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2801;&#x281D;&#x280A;&#x280d;&#x2801;&#x2807;&#x2800;&#x2838;&#x283A;&#x2800;&#x280A;&#x280e;&#x2800;&#x280B;&#x2825;&#x2807;&#x2807;<br />
+</div></p><p><div class="braille">&#x2837;&#x2800;&#x2801;&#x2800;&#x2827;&#x281C;&#x280A;&#x2811;&#x281E;&#x283D;&#x2800;&#x2837;&#x2800;&#x2825;&#x281D;&#x280A;&#x281F;&#x2825;&#x2811;&#x2800;&#x282F;&#x2800;&#x2814;&#x281E;&#x283B;&#x2811;&#x280C;&#x282C;&#x2800;&#x2814;&#x280C;&#x2814;&#x2809;&#x281E;&#x280e;&#x2832;&#x2800;&#x2820;&#x283F;<br />
+</div></p><p><div class="braille">&#x2811;&#x282D;&#x2801;&#x280d;&#x280f;&#x2807;&#x2811;&#x2802;&#x2800;&#x2838;&#x280d;&#x2800;&#x281E;&#x283D;&#x280f;&#x2811;&#x280e;&#x2800;&#x2837;&#x2800;&#x2801;&#x281D;&#x280A;&#x280d;&#x2801;&#x2807;&#x2800;&#x280e;&#x280f;&#x2811;&#x2809;&#x280A;&#x2811;&#x280e;<br />
+</div></p><p><div class="braille">&#x280d;&#x280A;&#x281B;&#x2817;&#x2801;&#x281E;&#x2811;&#x2802;&#x2800;&#x2815;&#x2817;&#x2800;&#x281E;&#x2817;&#x2801;&#x2827;&#x2811;&#x2807;&#x2802;&#x2800;&#x2807;&#x281C;&#x281B;&#x2811;&#x2800;&#x2832;&#x281E;&#x2828;&#x2811;&#x280e;&#x2800;&#x283F;&#x2800;&#x280B;&#x2815;&#x2815;&#x2819;&#x2802;<br />
+</div></p><p><div class="braille">&#x2817;&#x2811;&#x280f;&#x2817;&#x2815;&#x2819;&#x2825;&#x2809;&#x2830;&#x281D;&#x2802;&#x2800;&#x2815;&#x2817;&#x2800;&#x280e;&#x2801;&#x280B;&#x2811;&#x281E;&#x283D;&#x2832;&#x2800;&#x2820;&#x2819;&#x2815;&#x2807;&#x280f;&#x2813;&#x2814;&#x280e;<br />
+</div></p><p><div class="braille">&#x2814;&#x280C;&#x2814;&#x2809;&#x281E;&#x280A;&#x2827;&#x2811;&#x2807;&#x283D;&#x2800;&#x2810;&#x2805;&#x2800;&#x2813;&#x282A;&#x2800;&#x281E;&#x2815;&#x2800;&#x280e;&#x283A;&#x280A;&#x280d;&#x2800;&#x280B;&#x2800;&#x282E;&#x2800;&#x280d;&#x2815;&#x2830;&#x281E;&#x2800;&#x282E;&#x283D;&#x2800;&#x281C;&#x2811;<br />
+</div></p><p><div class="braille">&#x2803;&#x2815;&#x2817;&#x281D;&#x2832;&#x2800;&#x2820;&#x2803;&#x2801;&#x2803;&#x283D;&#x2800;&#x280e;&#x2811;&#x2801;&#x2800;&#x281E;&#x2825;&#x2817;&#x281E;&#x2807;&#x2811;&#x280e;&#x2802;&#x2800;&#x281D;&#x2811;&#x283A;&#x2807;&#x283D;&#x2800;&#x2813;&#x2801;&#x281E;&#x2821;&#x282B;&#x2800;&#x2815;&#x281D;<br />
+</div></p><p><div class="braille">&#x282E;&#x2800;&#x2803;&#x2802;&#x2821;&#x2802;&#x2800;&#x2814;&#x280C;&#x2814;&#x2809;&#x281E;&#x280A;&#x2827;&#x2811;&#x2807;&#x283D;&#x2800;&#x2810;&#x2805;&#x2800;&#x281E;&#x2815;&#x2800;&#x280d;&#x2815;&#x2827;&#x2811;&#x2800;&#x281E;&#x2815;&#x2800;&#x282E;&#x2800;&#x2815;&#x2809;&#x2802;&#x281D;&#x2832;<br />
+</div></p><p><div class="braille">&#x2820;&#x2811;&#x2827;&#x2822;&#x2800;&#x2803;&#x2801;&#x2803;&#x283D;&#x2800;&#x2813;&#x2825;&#x280d;&#x2801;&#x281D;&#x280e;&#x2800;&#x2813;&#x2800;&#x2814;&#x280C;&#x2814;&#x2809;&#x281E;&#x280e;&#x2816;&#x2800;&#x2820;&#x2803;&#x2801;&#x2803;&#x280A;&#x2811;&#x280e;<br />
+</div></p><p><div class="braille">&#x2814;&#x280C;&#x2814;&#x2809;&#x281E;&#x280A;&#x2827;&#x2811;&#x2807;&#x283D;&#x2800;&#x2825;&#x280e;&#x2811;&#x2800;&#x2838;&#x282E;&#x2800;&#x2827;&#x2815;&#x280A;&#x2809;&#x2811;&#x280e;&#x2800;&#x281E;&#x2815;&#x2800;&#x2809;&#x2815;&#x280d;&#x280d;&#x2825;&#x281D;&#x280A;&#x2809;&#x2801;&#x281E;&#x2811;&#x2802;<br />
+</div></p><p><div class="braille">&#x2801;&#x2807;&#x2839;&#x2800;&#x283A;&#x2811;&#x2800;&#x280d;&#x2801;&#x283D;&#x2800;&#x2809;&#x2801;&#x2807;&#x2807;&#x2800;&#x282D;&#x2800;&#x2809;&#x2817;&#x283D;&#x282C;&#x2816;<br />
+</div></p>
+</div> 
+<div><button id="stopTimer" type="button" onclick="getStopTime(96)">Reading Complete</buttton></div><br/>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4" />
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled>Submit</button>
+<br/>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br />Accuracy: --%</div>
+    <br />
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('unit_22_07_sp_d_learned.brl', ',le>n$ & ,9/9ct ,2haviors~,&quot;s 2haviors >e le>n$1 b 2haviors seem~to 2 &quot;kn f bir?4 ,2haviors t >e n le>n$~>e al call$ 9/9cts4 ,! animal _w is full~( a v>iety ( unique & 9t]e/+ 9/9cts4 ,=~example1 _m types ( animal species~migrate1 or travel1 l>ge 4t.es = food1~reproduc;n1 or safety4 ,dolph9s~9/9ctively &quot;k h[ to swim f ! mo;t !y >e~born4 ,baby sea turtles1 newly hat*$ on~! b1*1 9/9ctively &quot;k to move to ! oc1n4~,ev5 baby humans h 9/9cts6 ,babies~9/9ctively use _! voices to communicate1~al? we may call x cry+6')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('unit_22_07_sp_d_learned.txt', 'Learned and Instinct Behaviors~~Some behaviors are learned, but behaviors seem to be known from birth. Behaviors that are not learned are also called instincts. The animal world is full of a variety of unique and interesting instincts. For example, many types of animal species migrate, or travel, large distances for food, reproduction, or safety. Dolphins instinctively know how to swim from the moment they are born. Baby sea turtles, newly hatched on the beach, instinctively know to move to the ocean. Even baby humans have instincts! Babies instinctively use their voices to communicate, although we may call it crying!')">Download Answer</button>
+    </div>
+    <br/>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>Learned and Instinct Behaviors</p>
+<p style="text-indent: 1.5em;">Some behaviors are learned, but behaviors seem to be known from birth. Behaviors that are not learned are also called instincts. The animal world is full of a variety of unique and interesting instincts. For example, many types of animal species migrate, or travel, large distances for food, reproduction, or safety. Dolphins instinctively know how to swim from the moment they are born. Baby sea turtles, newly hatched on the beach, instinctively know to move to the ocean. Even baby humans have instincts! Babies instinctively use their voices to communicate, although we may call it crying!</p>
+
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+
+
+    <br /><br /><div></div>
+    <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

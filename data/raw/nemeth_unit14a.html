@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="jYPB1d1lvuqYpjC7w8NQBYorvGl0dvCZoaw8ZHjy">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"jYPB1d1lvuqYpjC7w8NQBYorvGl0dvCZoaw8ZHjy"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="8e03f8ef-72fa-4371-bb79-5c91b8426c6e">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="8e03f8ef-72fa-4371-bb79-5c91b8426c6e";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1>Unit 14 Shapes and Angles</h1>
+</header>
+<p>Raised dots can be used to draw shapes on a page like this:</p>
+<p>                 <img alt="circle. raised dots in the shape of a circle." src="/img/14abraillecircle.png" style="width:1.22in;height:1.14in"/> <img alt="triangle. raised dots in the shape of a triangle." src="/img/14abrailletriangle.png" style="width:1.34in;height:0.99in"/> <img alt="square. raised dots in the shape of a square" src="/img/14abraillesquare.png" style="width:0.93in;height:0.89in"/></p>
+<p> As you can see, these shapes use many lines and spaces and would be ineffective on an electronic braille display.</p>
+<p>When shapes are used in a mathematical context, a shape indicator followed by a letter, number or other character represents the shape. Nemeth rules are followed for code switching, spacing and punctuation.</p>
+
+<p><em>Note: Examples in this lesson that are not embedded in UEB have omitted the Nemeth Code switch indicators.</em></p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 68%"/>
+<col style="width: 31%"/>
+</colgroup>
+
+<tr>
+<td>Shape Indicator</td>
+<td><span class="braille">&#x282B;</span></td>
+</tr>
+
+
+
+</table>
+
+<br/>
+<p>These common shapes are represented by a shape indicator followed by the first letter of the shape name. </p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 68%"/>
+<col style="width: 31%"/>
+</colgroup>
+
+<tr>
+<td>Rectangle</td>
+<td><span class="braille">&#x282B;&#x2817;</span></td>
+</tr>
+
+
+<tr>
+<td>Circle</td>
+<td><span class="braille">&#x282B;&#x2809;</span></td>
+</tr>
+<tr>
+<td>Triangle</td>
+<td><span class="braille">&#x282B;&#x281E;</span></td>
+</tr>
+<tr>
+<td>Star</td>
+<td><span class="braille">&#x282B;&#x280e;</span></td>
+</tr>
+<tr>
+<td>Diamond</td>
+<td><span class="braille">&#x282B;&#x2819;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h1 id="examples">Examples:</h1>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal"> &#9734;</mi>
+<mo>+</mo>
+<mi mathvariant="normal"> &#9734;</mi>
+</math>
+<p> <span class="braille"></span><span class="brlemphasis"><span class="braille">&#x282B;&#x280e;</span></span><span class="braille">&#x282C;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x280e;</span></span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal"> &bigcirc;</mi>
+<mo rspace="thickmathspace">&#x2062;</mo>
+<mi mathvariant="normal"> &bigcirc;</mi>
+<mo>=</mo>
+<mi mathvariant="normal"> &rect;</mi>
+</math>
+<p><span class="brlemphasis"><span class="braille">&#x282B;&#x2809;</span></span><span class="braille">&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x2809;</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x2817;</span></span></p>
+
+<p>These common shapes are represented by a shape indicator followed by the number of sides on the shape. </p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 67%"/>
+<col style="width: 32%"/>
+</colgroup>
+
+<tr>
+<td>Square</td>
+<td><span class="braille">&#x282B;&#x2832;</span></td>
+</tr>
+
+
+<tr>
+<td>Pentagon</td>
+<td><span class="braille">&#x282B;&#x2822;</span></td>
+</tr>
+<tr>
+<td>Hexagon</td>
+<td><span class="braille">&#x282B;&#x2816;</span></td>
+</tr>
+<tr>
+<td>Octagon</td>
+<td><span class="braille">&#x282B;&#x2826;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h1 id="examples-1">Examples:</h1>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal"> &#11040;</mi>
+<mo>=</mo>
+<mn>5</mn>
+<mspace width='thickmathspace'/>
+<mtext>sides</mtext>
+</math>
+<p> <span class="braille"></span><span class="brlemphasis"><span class="braille">&#x282B;&#x2822;</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2822;&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;&#x280e;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal"> &#128306;</mi>
+<mo rspace="thickmathspace">&#x2062;</mo>
+<mi mathvariant="normal"> &#128306;</mi>
+<mo>=</mo>
+<mi mathvariant="normal"> &#11041;</mi>
+</math>
+<p>  <span class="braille"></span><span class="brlemphasis"><span class="braille">&#x282B;&#x2832;</span></span><span class="braille">&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x2832;</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x2816;</span></span></p>
+
+<h1 id="spacing">Spacing</h1>
+
+<p>A space is left between a shape and its identifier (related number or letter/s), and a shape and its related identifier are never separated between two lines.</p>
+
+<p>◯ B</p>
+<p> <span class="braille"></span><span class="brlemphasis"><span class="braille">&#x282B;&#x2809;&#x2800;</span></span><span class="braille">&#x2820;&#x2803;</span></p>
+
+<p>△  ABC</p>
+<p> <span class="braille"></span><span class="brlemphasis"><span class="braille">&#x282B;&#x281E;</span></span><span class="braille">&#x2800;&#x2820;&#x2801;&#x2820;&#x2803;&#x2820;&#x2809;</span></p>
+
+<h1 id="shapes-as-signs-of-omission">Shapes as Signs of Omission</h1>
+
+<p>When a shape is used to represent an omission, such as a sign of operation or comparison, numeral, etc.,<span class="brlemphasis"> </span>spacing follows the rules of the item it replaces.</p>
+
+<h1 id="examples-2">Examples:</h1>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mn>3</mn>
+<mo rspace="thickmathspace">&#x2062;</mo>
+<mi mathvariant="normal"> &bigcirc;</mi>
+<mo rspace="thickmathspace">&#x2062;</mo>
+<mn>5</mn>
+<mo>=</mo>
+</math>
+<p> <span class="braille">&#x283C;&#x2812;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x2809;</span></span><span class="braille">&#x2822;&#x2800;&#x2828;&#x2805;</span></p>
+
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mn>27</mn>
+<mo>&times;</mo>
+<mn>3</mn>
+<mo>=</mo>
+<mi mathvariant="normal">&#11036;</mi>
+</math>
+<p> <span class="braille">&#x283C;&#x2806;&#x2836;&#x2808&#x2821;&#x2812;&#x2800;&#x2828;&#x2805;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x2832;</span></span></p>
+
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<msup>
+<mi>a</mi>
+<mi mathvariant="normal"> &#11036;</mi>
+</msup>
+</math>
+<p><span class="braille">&#x2801;</span><span class="brlemphasis"><span class="braille">&#x2818;&#x282B;&#x2832;</span></span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<msqrt>
+<mi mathvariant="normal"> &#11036;</mi>
+</msqrt>
+<mo>=</mo>
+<mn>7</mn>
+</math>
+<p><span class="braille">&#x281C;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x2832;</span></span><span class="braille">&#x283B</span><span class="brlemphasis"><span class="braille">&#x2800;</span></span><span class="braille">&#x2828;&#x2805;&#x2800;&#x283C;&#x2836;</span></p>
+
+<h1 id="filled-or-shaded-indicator">Filled or Shaded Indicator</h1>
+<p>Any shape that is filled or shaded requires an additional indicator to show the modification. The filled (dots 4-5-6) or shaded (dots 4-6) indicator is placed after the shape indicator and before the shape symbol to represent the additional modification.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 73%"/>
+<col style="width: 26%"/>
+</colgroup>
+
+<tr>
+<td>Filled Shape Indicator</td>
+<td><span class="braille">&#x2838;</span></td>
+</tr>
+
+
+<tr>
+<td>Shaded Shape Indicator</td>
+<td><span class="braille">&#x2828;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h1 id="examples-3">Examples:</h1>
+<p>  <img alt="diamond. diamond shape." src="/img/14abluediamond.png" style="width:0.33in;height:0.51in"/>   <span class="braille">&#x282B;&#x2828;&#x2819;</span>  </p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal">&#9650;</mi>
+</math>
+<p><span class="braille">&#x282B;&#x2838;&#x281E;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal">&#128998;</mi>
+</math>
+<p><span class="braille">&#x282B;&#x2838;&#x2832;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mn>3</mn>
+<mo>&#x2064;</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mi mathvariant="normal">&#9650;</mi>
+<mn>4</mn>
+</mfrac>
+</mstyle>
+</math>
+<p><span class="braille">&#x283C;&#x2812;&#x2838;&#x2839;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x2838;&#x281E;</span></span><span class="braille">&#x280C;&#x2832;&#x283C;</span></p>
+
+<p>  <img alt="X diamond Y" src="/img/14axbluediamondy.png" style="width:0.8in;height:0.34in"/>  </p>
+<p><span class="braille">&#x2820;&#x282D;</span><span class="brlemphasis"><span class="braille">&#x2800;&#x282B;&#x2828;&#x2819;&#x2800;</span></span><span class="braille">&#x2820;&#x283D;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<msup>
+<mn>6</mn>
+<mn>5</mn>
+</msup>
+<mo>=</mo>
+<mi mathvariant="normal">&#128998;</mi>
+</math>
+<p><span class="braille">&#x283C;&#x2816;&#x2818;&#x2822;</span><span class="brlemphasis"><span class="braille">&#x2800;</span></span><span class="braille">&#x2828;&#x2805;</span><span class="brlemphasis"><span class="braille">&#x2800;&#x282B;&#x2838;&#x2832;</span></span></p>
+
+<h1 id="nemeth-code-switch-indicators">Nemeth Code Switch Indicators</h1>
+<p>Because a shape is considered a math symbol, Nemeth Code switch indicators are required and punctuation following a shape requires a punctuation indicator.</p>
+
+<h1 id="examples-4">Examples:</h1>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtext>Count the</mtext>
+<mspace width='thickmathspace'/>
+<mi mathvariant="normal">&xutri;</mi>
+<mtext>'s</mtext>
+</math>
+<p> <span class="braille">&#x2820;&#x2809;&#x2828;&#x281E;&#x2800;&#x282E;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x282B;&#x281E;</span><span class="brlemphasis"><span class="braille">&#x2838;</span></span><span class="braille">&#x2804;&#x280e;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2832;</span></p>
+
+<p><img alt="shape indicator. shape images to represent the equation. Let trapezoid = 5; 2x trapezoid = ?" src="/img/14atrapezoid.png" style="width:2.17in;height:0.32in"/></p>
+<p> <span class="braille">&#x2820;&#x2807;&#x2811;&#x281E;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x282B;&#x2822;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2822;&#x2838;&#x2806;&#x2800;&#x283C;&#x2806;&#x2808&#x2821;&#x282B;&#x2822;&#x2800;&#x2828;&#x2805;&#x2800;&#x283F;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span></p>
+
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtext>The perimeter of a </mtext>
+<mspace width='thickmathspace'/>
+<mi mathvariant="normal">&#128306;</mi>
+<mo>=</mo>
+<mn>4</mn>
+<mi mathvariant="normal">s</mi>
+</math>
+<p> <span class="braille">&#x2820;&#x282E;&#x2800;&#x280f;&#x283B&#x280A;&#x280d;&#x2811;&#x281E;&#x283B&#x2800;&#x2837;&#x2800;&#x2801;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x282B;&#x2832;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2832;&#x280e;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span></p>
+
+<h1 id="angles">Angles</h1>
+<p>An angle is also considered a shape. The shape indicator followed by dots 2-4-6 represent the angle sign and all rules for shapes apply.</p>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 67%"/>
+<col style="width: 32%"/>
+</colgroup>
+
+<tr>
+<td>Angle</td>
+<td><span class="braille">&#x282B;&#x282A</span></td>
+</tr>
+
+
+
+</table>
+
+<br/>
+<h1 id="example">Example:</h1>
+<p><span class="brlemphasis">∠</span> d = <span class="brlemphasis">∠</span> e</p>
+<p><span class="brlemphasis"><span class="braille">&#x282B;&#x282A</span></span><span class="braille">&#x2800;&#x2819;&#x2800;&#x2828;&#x2805;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x282A</span></span><span class="braille">&#x2800;&#x2811;</span></p>
+
+<p><span class="brlemphasis">∠ </span>30°-<span class="brlemphasis">∠ </span>15°</p>
+<p><span class="brlemphasis"><span class="braille">&#x282B;&#x282A&#x2800;</span></span><span class="braille">&#x283C;&#x2812;&#x2834;&#x2818;&#x2828;&#x2821;&#x2810;&#x2824;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x282A&#x2800;</span></span><span class="braille">&#x283C;&#x2802;&#x2822;&#x2818;&#x2828;&#x2821;</span></p>
+
+<p>Because an angle is considered a math symbol, Nemeth Code switch indicators are required.</p>
+
+<h1 id="examples-5">Examples:</h1>
+<p>Measure ∠ q</p>
+<p><span class="braille">&#x2820;&#x280d;&#x2802;&#x280e;&#x2825;&#x2817;&#x2811;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x282B;&#x282A&#x2800;&#x281F;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span></p>
+
+<p>Are ∠ M and ∠ N congruent?</p>
+<p><span class="braille">&#x2820;&#x281C;&#x2811;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x282B;&#x282A&#x2800;&#x2820;&#x280d;&#x2800;&#x2820;&#x2804;&#x282F;&#x2800;&#x282B;&#x282A&#x2800;&#x2820;&#x281D;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2800;&#x2824;&#x281B;&#x2817;&#x2825;&#x2822;&#x281E;&#x2826;</span></p>
+
+<h1 id="brain-boost">Brain Boost</h1>
+<h1 id="modified-triangles">Modified Triangles</h1>
+
+<p>When a triangle is defined by its type, an additional modification is needed to identify the triangle by its structure. </p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 80%"/>
+<col style="width: 19%"/>
+</colgroup>
+
+<tr>
+<td>Structural Shape Modification Indicator</td>
+<td><span class="braille">&#x2828;</span></td>
+</tr>
+
+
+<tr>
+<td>Termination Indicator</td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+
+</table>
+
+<br/>
+<p>A structural shape modification indicator plus the first letter of the triangle type is used for this modification. The modification is placed after the triangle symbol and the termination indicator signals an end to the modification.</p>
+
+<h1 id="triangle-modification-indicator-and-letter-termination-indicator">Triangle + Modification Indicator and letter + Termination Indicator</h1>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 41%"/>
+<col style="width: 20%"/>
+<col style="width: 20%"/>
+<col style="width: 17%"/>
+</colgroup>
+
+<tr>
+<td>Acute Triangle</td>
+<td><span class="braille">&#x282B;&#x281E;</span></td>
+<td><span class="braille">&#x2828;&#x2801;</span></td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+
+
+<tr>
+<td>Isosceles Triangle</td>
+<td><span class="braille">&#x282B;&#x281E;</span></td>
+<td><span class="braille">&#x2828;&#x280A;</span></td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+<tr>
+<td>Obtuse Triangle</td>
+<td><span class="braille">&#x282B;&#x281E;</span></td>
+<td><span class="braille">&#x2828;&#x2815;</span></td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+<tr>
+<td>Right Triangle</td>
+<td><span class="braille">&#x282B;&#x281E;</span></td>
+<td><span class="braille">&#x2828;&#x2817;</span></td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+<tr>
+<td>Scalene Triangle</td>
+<td><span class="braille">&#x282B;&#x281E;</span></td>
+<td><span class="braille">&#x2828;&#x280e;</span></td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h1 id="examples-6">Examples:</h1>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal">&lltri;</mi>
+<mo>=</mo>
+<mspace width='thickmathspace'/>
+<mtext>one</mtext>
+<mspace width='thickmathspace'/>
+<msup>
+<mn>90</mn>
+<mi class="MathML-Unit">&#x00B0;</mi>
+</msup>
+<mtext>angle</mtext>
+</math>
+<p> <span class="braille">&#x2838;&#x2829;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x281E;&#x2828;&#x2817;&#x283B</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x2820;&#x2804;&#x2810;&#x2815;&#x2800;&#x283C;&#x2814;&#x2834;&#x2818;&#x2828;&#x2821;&#x2800;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x2838;&#x2831;</span></p>
+<p>  <img alt="triangle within a sentence. shape image to represent the sentence. triangle is an obtuse triangle." src="/img/14aobtusetriangle.png" style="width:3.2in;height:0.43in"/></p>
+<p><span class="braille">&#x2838;&#x2829;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282B;&#x281E;&#x2828;&#x2815;&#x283B</span></span><span class="braille">&#x2800;&#x2838;&#x2831;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x281D;&#x2800;&#x2815;&#x2803;&#x281E;&#x2825;&#x280e;&#x2811;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2832;</span></p>
+
+<h1 id="modified-angles">Modified Angles:</h1>
+<p>Like triangles, angles are often identified by their structure, such as right or acute, or obtuse. </p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 81%"/>
+<col style="width: 18%"/>
+</colgroup>
+
+<tr>
+<td>Structural Shape Modification Indicator</td>
+<td><span class="braille">&#x2828;</span></td>
+</tr>
+
+
+<tr>
+<td>Termination Indicator</td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+
+</table>
+
+<br/>
+<p>A structural shape modification indicator plus the first letter of the angle type is used for this modification. The modification is placed after the angle symbol and the termination indicator signals an end to the modification.</p>
+
+<h1 id="angle-modification-indicator-and-letter-termination-indicator"> Angle + Modification Indicator and letter + Termination Indicator</h1>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 45%"/>
+<col style="width: 19%"/>
+<col style="width: 19%"/>
+<col style="width: 16%"/>
+</colgroup>
+
+<tr>
+<td>Angle (non-descript)</td>
+<td><span class="braille">&#x282B;&#x282A</span></td>
+<td> </td>
+<td> </td>
+</tr>
+
+
+<tr>
+<td>Obtuse Angle</td>
+<td><span class="braille">&#x282B;&#x282A</span></td>
+<td><span class="braille">&#x2828;&#x2815;</span></td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+<tr>
+<td>Right Angle</td>
+<td><span class="braille">&#x282B;&#x282A</span></td>
+<td><span class="braille">&#x2828;&#x2817;</span></td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+<tr>
+<td>Straight Angle</td>
+<td><span class="braille">&#x282B;&#x282A</span></td>
+<td><span class="braille">&#x2828;&#x280e;</span></td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h1 id="examples-7">Examples:</h1>
+<p><img alt="line with a closed dot. shape image of a closed dot to represent a point on the line equal to one hundred eighty degrees" src="/img/14aangle180.png" style="width:1.73in;height:0.26in"/></p>
+<p><span class="brlemphasis"><span class="braille">&#x282B;&#x282A&#x2828;&#x280e;&#x283B</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2802;&#x2826;&#x2834;&#x2818;&#x2828;&#x2821;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal">&dwangle;</mi>
+<mo>></mo>
+<msup>
+<mn>90</mn>
+<mi class="MathML-Unit">&#x00B0;</mi>
+</msup>
+</math>
+<p><span class="brlemphasis"><span class="braille">&#x282B;&#x282A&#x2828;&#x2815;&#x283B</span></span><span class="braille">&#x2800;&#x2828;&#x2802;&#x2800;&#x283C;&#x2814;&#x2834;&#x2818;&#x2828;&#x2821;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal">&vangrt;</mi>
+<mo>=</mo>
+<msup>
+<mn>90</mn>
+<mi class="MathML-Unit">&#x00B0;</mi>
+</msup>
+</math>
+<p><span class="brlemphasis"><span class="braille">&#x282B;&#x282A&#x2828;&#x2817;&#x283B</span></span><span class="braille">&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2814;&#x2834;&#x2818;&#x2828;&#x2821;</span></p>
+
+    <br /><br /><div><a href="/nemeth/practice/13">Previous</a> - <a href="/nemeth/practice/14">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

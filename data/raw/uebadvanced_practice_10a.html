@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="ecE1ziIEcTxxsafkCqBvfIkU5e5LlcrG2omxnevN">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Advanced  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"ecE1ziIEcTxxsafkCqBvfIkU5e5LlcrG2omxnevN"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="e5db2af7-a406-481a-872b-c766f439ced0">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="e5db2af7-a406-481a-872b-c766f439ced0";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center; background-color: #4169E1;">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebadvanced" style="margin-left: 0px;">
+      <img src="/img/UEB_Math.png" id="header-img" alt="Braille Brain Logo and UEB Advanced" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+    <script src="/js/timer.js"></script>
+
+    
+
+        <form method="POST" action="/uebadvanced/answers/10a">
+    <input type="hidden" name="_token" value="ecE1ziIEcTxxsafkCqBvfIkU5e5LlcrG2omxnevN" autocomplete="off">    <input type="hidden" name="_method" value="PUT">        <script>
+        var key="uebadvanced/answers/10a";
+        var resetURL="/uebadvanced/practice/10a";
+        window.onload = userScore;    </script>
+        
+    <h1>Unit 10 Practice: Set Notation</h1>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+        
+    <p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p>Match the print symbol to the braille symbol.</p><table class="matchingtable"><tr><td style="padding-right: 15px;">1. <input type="text" autocomplete="off" name="Question1_0" size="1" /> Intersection ∩ </td><td>a. <span class="braille">&#x2808&#x281A;</span></td></tr><tr><td style="padding-right: 15px;">2. <input type="text" autocomplete="off" name="Question1_1" size="1" /> Union ∪ </td><td>b. <span class="braille">&#x2828;&#x2826;</span></td></tr><tr><td style="padding-right: 15px;">3. <input type="text" autocomplete="off" name="Question1_2" size="1" /> Empty Set ∅ </td><td>c. <span class="braille">&#x2818;&#x2823;</span></td></tr><tr><td style="padding-right: 15px;">4. <input type="text" autocomplete="off" name="Question1_3" size="1" /> Subset  ⊂ </td><td>d. <span class="braille">&#x2818;&#x2811;</span></td></tr><tr><td style="padding-right: 15px;">5. <input type="text" autocomplete="off" name="Question1_4" size="1" /> Superset ⊃ </td><td>e. <span class="braille">&#x2818;&#x281C;</span></td></tr><tr><td style="padding-right: 15px;">6. <input type="text" autocomplete="off" name="Question1_5" size="1" /> Element  ∈ </td><td>f. <span class="braille">&#x2828;&#x2816;</span></td></tr></table><br /><br />
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p>Is this math expression transcribed correctly? <br/> <math xmlns = "http://www.w3.org/1998/Math/MathML"><mi mathvariant="double-struck">Z</mi><mo>=</mo><mspace width='thickmathspace'/><mtext>integers</mtext></math></p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2808&#x2806;&#x2830;&#x2820;&#x2835;&#x2800;&#x2810;&#x2836;&#x2800;&#x2814;&#x281E;&#x2811;&#x281B;&#x283B;&#x280e;</legend>
+<div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0"> Yes</label><br /></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1"> No</label><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p>Choose the correct braille transcription for:</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend ><math xmlns = "http://www.w3.org/1998/Math/MathML"><mn>7</mn><mo>∈</mo><mi>D</mi></math></legend>
+<div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> &#x283C;&#x281B;&#x2800;&#x2818;&#x2811;&#x2800;&#x2830;&#x2820;&#x2819;</label><br /></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> &#x283C;&#x281B;&#x2818;&#x2811;&#x2820;&#x2819;</label><br /></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> &#x283C;&#x281B;&#x2800;&#x2811;&#x2800;&#x2820;&#x2819;</label><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p>Choose the correct print transcription for:</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2838;&#x2823;&#x2830;&#x282D;&#x2800;&#x2838;&#x2833;&#x2800;&#x2830;&#x282D;&#x2800;&#x2808;&#x281C;&#x2800;&#x283C;&#x2803;&#x2838;&#x281C;</legend>
+<div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0"> <math xmlns = "http://www.w3.org/1998/Math/MathML"><mo>{</mo><mrow><mi>x</mi><mo>|</mo><mi>x</mi></mrow><mo>&gt;</mo><mn>2</mn><mo>}</mo></math></label><br /></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1"> <math xmlns = "http://www.w3.org/1998/Math/MathML"><mo>(</mo><mrow><mi>x</mi><mo>&#x2212;</mo><mi>x</mi></mrow><mo>)</mo><mn>2</mn></math></label><br /></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2"> <math xmlns = "http://www.w3.org/1998/Math/MathML"><mstyle displaystyle="true"><mfrac><mi>x</mi><mi>x</mi></mfrac></mstyle><mo>&gt;</mo><mn>2</mn></math></label><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p>Choose the correct braille transcription for:</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend ><math xmlns = "http://www.w3.org/1998/Math/MathML"><mn>12</mn><mo>&notin;</mo><mi>A</mi></math></legend>
+<div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> &#x283C;&#x2801;&#x2803;&#x2800;&#x2818;&#x2811;&#x2808;&#x2831;&#x2800;&#x2820;&#x2801;</label><br /></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> &#x283C;&#x2801;&#x2803;&#x2800;&#x2818;&#x2811;&#x2818;&#x2831;&#x2800;&#x2820;&#x2801;</label><br /></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> &#x283C;&#x2801;&#x2803;&#x2800;&#x2818;&#x2811;&#x2838;&#x2831;&#x2800;&#x2820;&#x2801;</label><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 6 </span>(10 points)</p><p>Is this math expression transcribed correctly? <br/> <math xmlns = "http://www.w3.org/1998/Math/MathML"><msup><mi>A</mi><mo>&#x2032;</mo></msup><mo>&cup;</mo><msup><mi>B</mi><mo>&#x2032;</mo></msup></math></p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2820;&#x2801;&#x2836;&#x2828;&#x2816;&#x2820;&#x2803;&#x2836;</legend>
+<div><span><input name="Question6" id="Question6_choice0" type="radio" value="0"><label for="Question6_choice0"> Yes</label><br /></span></div><div><span><input name="Question6" id="Question6_choice1" type="radio" value="1"><label for="Question6_choice1"> No</label><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 7 </span>(10 points)</p><p>Choose the correct print transcription for:</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2820;&#x282D;&#x2828;&#x2826;&#x2820;&#x283D;&#x2800;&#x2810;&#x2836;&#x2800;&#x2808;&#x281A;</legend>
+<div><span><input name="Question7" id="Question7_choice0" type="radio" value="0"><label for="Question7_choice0"> <math xmlns = "http://www.w3.org/1998/Math/MathML"><mrow><mi>X</mi><mo>&cap;</mo><mi>Y</mi></mrow><mo>=</mo><mo>&empty;</mo></math></label><br /></span></div><div><span><input name="Question7" id="Question7_choice1" type="radio" value="1"><label for="Question7_choice1"> <math xmlns = "http://www.w3.org/1998/Math/MathML"><mrow><mi>X</mi><mo>&cup;</mo><mi>Y</mi></mrow><mo>=</mo><mo>&empty;</mo></math></label><br /></span></div><div><span><input name="Question7" id="Question7_choice2" type="radio" value="2"><label for="Question7_choice2"> <math xmlns = "http://www.w3.org/1998/Math/MathML"><mrow><mi>X</mi><mo>&cap;</mo><mi>Y</mi></mrow><mo>=</mo><mn>0</mn></math></label><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 8 </span>(10 points)</p><p>Choose the correct braille transcription for:</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend ><math xmlns = "http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mo>=</mo><mi>y</mi></mrow><mo>&there4;</mo><mrow><mi>y</mi><mo>=</mo><mi>x</mi></mrow></math></legend>
+<div><span><input name="Question8" id="Question8_choice0" type="radio" value="0"><label for="Question8_choice0" class="braille"> &#x2830;&#x2830;&#x2830;&#x282D;&#x2800;&#x2810;&#x2836;&#x2800;&#x283D;&#x2800;&#x2820;&#x2821;&#x2800;&#x283D;&#x2800;&#x2810;&#x2836;&#x2800;&#x282D;&#x2830;&#x2804;</label><br /></span></div><div><span><input name="Question8" id="Question8_choice1" type="radio" value="1"><label for="Question8_choice1" class="braille"> &#x282D;&#x2800;&#x2810;&#x2836;&#x2800;&#x283D;&#x2800;&#x2820;&#x2821;&#x2800;&#x283D;&#x2800;&#x2810;&#x2836;&#x2800;&#x282D;</label><br /></span></div><div><span><input name="Question8" id="Question8_choice2" type="radio" value="2"><label for="Question8_choice2" class="braille"> &#x282D;&#x2810;&#x2836;&#x283D;&#x2800;&#x2820;&#x2821;&#x2800;&#x283D;&#x2810;&#x2836;&#x282D;</label><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 9 </span>(10 points)</p><p>Choose the correct braille transcription for:</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend ><em>P</em>\<em>Q</em></legend>
+<div><span><input name="Question9" id="Question9_choice0" type="radio" value="0"><label for="Question9_choice0" class="braille"> &#x2820;&#x280f;&#x2838;&#x2821;&#x2820;&#x281F;</label><br /></span></div><div><span><input name="Question9" id="Question9_choice1" type="radio" value="1"><label for="Question9_choice1" class="braille"> &#x2820;&#x280f;&#x2808&#x2831;&#x2820;&#x281F;</label><br /></span></div><div><span><input name="Question9" id="Question9_choice2" type="radio" value="2"><label for="Question9_choice2" class="braille"> &#x2820;&#x280f;&#x2838;&#x2833&#x2820;&#x281F;</label><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 10 </span>(10 points)</p><p>Is this math expression transcribed correctly?  <br/> <math xmlns = "http://www.w3.org/1998/Math/MathML"><mtext>Set</mtext><mspace width='thickmathspace'/><mi>A</mi><mo>=</mo><mo>{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>}</mo></math></p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><legend class="braille">&#x2820;&#x280e;&#x2811;&#x281E;&#x2800;&#x2820;&#x2801;&#x2800;&#x2810;&#x2836;&#x2800;&#x2810;&#x2823;&#x283C;&#x2801;&#x2802;&#x2800;&#x283C;&#x2803;&#x2802;&#x2800;&#x283C;&#x2809;&#x2810;&#x281C;</legend>
+<div><span><input name="Question10" id="Question10_choice0" type="radio" value="0"><label for="Question10_choice0"> Yes</label><br /></span></div><div><span><input name="Question10" id="Question10_choice1" type="radio" value="1"><label for="Question10_choice1"> No</label><br /></span></div></fieldset></div><br /><br />
+
+    <input type="submit" value="Check Answers" />
+    </form>
+
+    </div>
+    <br /><br /><div><a href="/uebadvanced/unit10">Previous</a> - <a href="/uebadvanced/unit11">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

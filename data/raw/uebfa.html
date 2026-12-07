@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation Assessments </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="4138627f-4653-4db5-94a1-558db0f02d38">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="4138627f-4653-4db5-94a1-558db0f02d38";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebfa" style="margin-left: 0px;">
+      <img src="/img/UEB_FA.png" id="header-img" alt="Braille Brain Logo and UEB Foundation Assessments" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+<script>
+function collapseSection() {
+  var moreText = document.getElementById("more");
+  var link = document.getElementById("readmorelink");
+
+  if (moreText.style.display === "inline") {
+    moreText.style.display = "none";
+    link.innerHTML="Read more"
+  } else {
+    moreText.style.display = "inline";
+    link.innerHTML="Read less"
+  }
+}
+</script>
+
+<h1>Braille Brain: UEB Foundation Assessments</h1>
+<!-- <p>(Additional graded assessments coming soon.)</p> -->
+<div class="content" >
+  <h2>About the Braille Brain Foundations Assessment</h2>
+  <p>The Braille Brain Foundations Assessment may be used by teachers to inform them of students’ skills using some informal processes. The reading levels used to describe skill sets are based on a developmental grade-level scope and sequence. Based on research and created using a systematic process, read more here to learn about the science behind these tools.</p>
+<span id="more" style="display: none;">
+<p>Each individual who embarks upon a tactile literacy journey has many contributing skills leading to reading comprehension. Identifying the strengths and assets (e.g. cultural and linguistic experiences and background) of an individual can lead to better instruction and an understanding of the skills needed to become proficient readers. The Braille Brain Foundations Assessment was developed as an informal approach that may be used to inform teachers about contributing factors related to the student’s reading. However, the assessment is currently not standardized or validated. Therefore, it is intended only to provide teachers with graded level material and an informal practice to be used to gather pertinent information about how a student engages in the reading process.</p>
+<p>Learning to read in braille is a process requiring foundational literacy skills, language comprehension, sensory efficiency, and access. Authors of Braille Brain highly recommend that formal assessment techniques and other evaluative and diagnostic language and literacy assessment methods are used to create a detailed literacy profile of each individual. Moreover, factors related to sensory efficiency and access must also be evaluated when considering literacy instruction for a student with visual impairment. Each student should undergo a comprehensive evaluation by a qualified and licensed teacher of students with visual impairments, to ensure that language, literacy, sensory efficiency, learning media, and access needs are all considered in a holistic and integrated manner. Such an evaluation will provide the IEP team with a thorough understanding of the strengths, assets, and areas of improvement for each individual with regard to literacy. Comprehensive evaluation is needed to develop the best and most appropriate literacy program suitable for each individual.</p>
+<p>Content found in the Braille Brain Foundations Assessment are organized by developmental reading level. They are designed to become increasingly more difficult beginning with a graded reading level of 1st grade and continuing through 12th grade. Methods used to identify the developmental levels for each component are described below:</p>
+<p><b>Word lists:</b> Several sources were used to generate the content represented in the word lists. For the pre-k through sixth grade lists, Fry’s word list of high frequency words (Fry, et al., 2006), the New Jersey Tiered System of Support sample Phonics/Word Analysis Scope and Sequence (NJTSS, 2019), the Wilson Reading System® (WLS, 2024) were used as the primary sources. Graded lists 6th-12th were developed using the Middle School Vocabulary List (MSVL; Greene &amp; Coxhead, 2015), and Secondary Vocabulary List (SVL; Greene &amp; Lambert, 2018) were the basis of generating these lists.</p>
+<p><b>Short and Long passages:</b> Short and long passages were developed and leveled using the ATOS readability scale (Citation needed). The short passages were written by a team of Teachers of Students with Visual Impairments as part of the previous iBraille Challenge Mobile App. Each passage was developed to include two reading comprehension questions. Long passages were written by a team of educational consultants. Five comprehension questions were written for each passage and aligned with common core state standards.</p>
+<p><b>Dictation:</b> The writing dictation exercises were written by a team of Teachers of Students with Visual Impairments as part of the previous iBraille Challenge Mobile App. Each set of prompts tests spelling and progressively increases in difficulty. Prompts at the upper grade levels include sentences and short paragraphs, allowing for a broader examination of the students’ use of grammar and punctuation. Items in writing dictation were leveled according to the common core standards and controlled for contractions appropriate to the corresponding developmental grade level.</p>
+<p><b>Multiple Choice:</b> The multiple choice questions were written by a team of Teachers of Students with Visual Impairments as part of the previous iBraille Challenge Mobile App. Common Core standards for writing content knowledge were used. The braille contractions were controlled for aligned with grade level expectations for vocabulary and sight words. Additional questions were developed to test students’ knowledge about the rules governing specific braille contractions.</p>
+<p>Coxhead, A. (2016). Reflecting on Coxhead (2000), “A New Academic Word List.” TESOL Quarterly, 50(1), 181–185. <a href="https://doi-org.mimas.calstatela.edu/10.1002/tesq.287">https://doi-org.mimas.calstatela.edu/10.1002/tesq.287</a></p>
+<p>Coxhead, A. (2000). A New Academic Word List. TESOL Quarterly, 34(2), 213–238.</p>
+<p>Fry, E.B., Ph.D. & Kress, J.E., Ed.D. (2006). The Reading Teacher’s Book of Lists 5th Edition. San Francisco, CA: Jossey Bass.</p>
+<p>Gardner, D., & Davies, M. (2014). A New Academic Vocabulary List. Applied Linguistics, 35(3), 305–327.<a href="https://doi-org.mimas.calstatela.edu/10.1093/applin/amt015">https://doi-org.mimas.calstatela.edu/10.1093/applin/amt015</a></p>
+<p>Green, C., & Lambert, J. (2018). Advancing disciplinary literacy through English for academic purposes: Discipline-specific wordlists, collocations and word families for eight secondary subjects. Journal of English for Academic Purposes, 35, 105–115. <a href="https://doi-org.mimas.calstatela.edu/10.1016/j.jeap.2018.07.004">https://doi-org.mimas.calstatela.edu/10.1016/j.jeap.2018.07.004</a></p>
+<p>Institute of Education Sciences, 2010. What Works Clearinghouse: Wilson Reading System®.<a href="https://ies.ed.gov/ncee/wwc/Docs/InterventionReports/wwc_wilson_070110.pdf">https://ies.ed.gov/ncee/wwc/Docs/InterventionReports/wwc_wilson_070110.pdf</a></p>
+<p>New Jersey Tired System of Supports (NJTSS, 2019). Sample phonics scope and sequence.<a href="https://www.nj.gov/education/specialed/programs/additionalsupports/dyslexia/docs/NJTSS%20Sample%20Phonics%20Scope%20and%20Sequence.pdf">https://www.nj.gov/education/specialed/programs/additionalsupports/dyslexia/docs/NJTSS%20Sample%20Phonics%20Scope%20and%20Sequence.pdf</a></p>
+<p>Wilson Language System (WLS, 2024). Experts in structured literacy and the Science of Reading.<a href="https://www.wilsonlanguage.com/why-wilson/experts-in-structured-literacy/">https://www.wilsonlanguage.com/why-wilson/experts-in-structured-literacy/</a></p>
+</span>
+<a id="readmorelink" href="javascript:collapseSection()" id="link">Read more</a>
+</div>
+
+<h2>Pre-Pre-Kindergarten</h2>
+<ul>
+   <li>Short Passages (<a href="/uebfa/shortppkA">A</a>, <a href="/uebfa/shortppkB">B</a>, <a href="/uebfa/shortppkC">C</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlistppkA">A</a>, <a href="/uebfa/wordlistppkB">B</a>)</li>
+</ul>
+<h2>Pre-Kindergarten</h2>
+<ul>
+   <li>Short Passages (<a href="/uebfa/shortpkA">A</a>, <a href="/uebfa/shortpkB">B</a>, <a href="/uebfa/shortpkC">C</a>, <a href="/uebfa/shortpkD">D</a>, <a href="/uebfa/shortpkE">E</a>, <a href="/uebfa/shortpkF">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlistpkA">A</a>, <a href="/uebfa/wordlistpkB">B</a>)</li>
+</ul>
+<h2>Kindergarten</h2>
+<ul>
+   <li>Short Passages (<a href="/uebfa/shortkA">A</a>, <a href="/uebfa/shortkB">B</a>, <a href="/uebfa/shortkC">C</a>, <a href="/uebfa/shortkD">D</a>, <a href="/uebfa/shortkE">E</a>, <a href="/uebfa/shortkF">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlistkA">A</a>, <a href="/uebfa/wordlistkB">B</a>)</li>
+</ul>
+<h2>Grade 1</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/01_lp_assessment_a_fieldtrip">A</a>, <a href="/uebfa/practice/01_lp_assessment_b_the_parking_lot">B</a>, <a href="/uebfa/practice/01_lp_assessment_c_animalhomes">C</a>, <a href="/uebfa/practice/01_lp_assessment_d_mouse">D</a>, <a href="/uebfa/practice/01_lp_assessment_e_yourturn">E</a>, <a href="/uebfa/practice/01_lp_assessment_f_breakfast">F</a>, <a href="/uebfa/practice/01_lp_assessment_g_leaf">G</a>, <a href="/uebfa/practice/01_lp_assessment_h_fall_art">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short01A">A</a>, <a href="/uebfa/short01B">B</a>, <a href="/uebfa/short01C">C</a>, <a href="/uebfa/short01D">D</a>, <a href="/uebfa/short01E">E</a>, <a href="/uebfa/short01F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist01A">A</a>, <a href="/uebfa/wordlist01B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_01_A">A</a>, <a href="/uebfa/audio/Dict_01_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_01_A">A</a>, <a href="/uebfa/practice/MC_01_B">B</a>)</li>
+</ul>
+<h2>Grade 2</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/02_lp_assessment_a_bridge">A</a>, <a href="/uebfa/practice/02_lp_assessment_b_energy_from_the_sun">B</a>, <a href="/uebfa/practice/02_lp_assessment_c_back_to_school">C</a>, <a href="/uebfa/practice/02_lp_assessment_d_city">D</a>, <a href="/uebfa/practice/02_lp_assessment_e_mariosfort">E</a>, <a href="/uebfa/practice/02_lp_assessment_f_foodgroups">F</a>, <a href="/uebfa/practice/02_lp_assessment_g_growing_pumpkins">G</a>, <a href="/uebfa/practice/02_lp_assessment_h_the_right_thing_to_do">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short02A">A</a>, <a href="/uebfa/short02B">B</a>, <a href="/uebfa/short02C">C</a>, <a href="/uebfa/short02D">D</a>, <a href="/uebfa/short02E">E</a>, <a href="/uebfa/short02F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist02A">A</a>, <a href="/uebfa/wordlist02B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_02_A">A</a>, <a href="/uebfa/audio/Dict_02_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_02_A">A</a>, <a href="/uebfa/practice/MC_02_B">B</a>)</li>
+</ul>
+<h2>Grade 3</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/03_lp_assessment_a_gardenfriend">A</a>, <a href="/uebfa/practice/03_lp_assessment_b_seedtravels">B</a>, <a href="/uebfa/practice/03_lp_assessment_c_peanuts">C</a>, <a href="/uebfa/practice/03_lp_assessment_d_applesauce">D</a>, <a href="/uebfa/practice/03_lp_assessment_e_packedbeach">E</a>, <a href="/uebfa/practice/03_lp_assessment_f_thor">F</a>, <a href="/uebfa/practice/03_lp_assessment_g_maze">G</a>, <a href="/uebfa/practice/03_lp_assessment_h_wildflowers">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short03A">A</a>, <a href="/uebfa/short03B">B</a>, <a href="/uebfa/short03C">C</a>, <a href="/uebfa/short03D">D</a>, <a href="/uebfa/short03E">E</a>, <a href="/uebfa/short03F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist03A">A</a>, <a href="/uebfa/wordlist03B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_03_A">A</a>, <a href="/uebfa/audio/Dict_03_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_03_A">A</a>, <a href="/uebfa/practice/MC_03_B">B</a>)</li>
+</ul>
+<h2>Grade 4</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/04_lp_assessment_a_musicaltheatercamp">A</a>, <a href="/uebfa/practice/04_lp_assessment_b_scarecrow">B</a>, <a href="/uebfa/practice/04_lp_assessment_c_collection">C</a>, <a href="/uebfa/practice/04_lp_assessment_d_mold">D</a>, <a href="/uebfa/practice/04_lp_assessment_e_playground">E</a>, <a href="/uebfa/practice/04_lp_assessment_f_rainforest">F</a>, <a href="/uebfa/practice/04_lp_assessment_g_macleansclass">G</a>, <a href="/uebfa/practice/04_lp_assessment_h_lighthouse">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short04A">A</a>, <a href="/uebfa/short04B">B</a>, <a href="/uebfa/short04C">C</a>, <a href="/uebfa/short04D">D</a>, <a href="/uebfa/short04E">E</a>, <a href="/uebfa/short04F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist04A">A</a>, <a href="/uebfa/wordlist04B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_04_A">A</a>, <a href="/uebfa/audio/Dict_04_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_04_A">A</a>, <a href="/uebfa/practice/MC_04_B">B</a>)</li>
+</ul>
+<h2>Grade 5</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/05_lp_assessment_a_hauntedhouse">A</a>, <a href="/uebfa/practice/05_lp_assessment_b_ships">B</a>, <a href="/uebfa/practice/05_lp_assessment_c_unluckyday">C</a>, <a href="/uebfa/practice/05_lp_assessment_d_robertoclemente">D</a>, <a href="/uebfa/practice/05_lp_assessment_e_creepyhouse">E</a>, <a href="/uebfa/practice/05_lp_assessment_f_great_reef">F</a>, <a href="/uebfa/practice/05_lp_assessment_g_speechcontest">G</a>, <a href="/uebfa/practice/05_lp_assessment_h_accidentalinventions">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short05A">A</a>, <a href="/uebfa/short05B">B</a>, <a href="/uebfa/short05C">C</a>, <a href="/uebfa/short05D">D</a>, <a href="/uebfa/short05E">E</a>, <a href="/uebfa/short05F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist05A">A</a>, <a href="/uebfa/wordlist05B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_05_A">A</a>, <a href="/uebfa/audio/Dict_05_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_05_A">A</a>, <a href="/uebfa/practice/MC_05_B">B</a>)</li>
+</ul>
+<h2>Grade 6</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/06_lp_assessment_a_springfestival">A</a>, <a href="/uebfa/practice/06_lp_assessment_b_cherrytrees">B</a>, <a href="/uebfa/practice/06_lp_assessment_c_wizkids">C</a>, <a href="/uebfa/practice/06_lp_assessment_d_alert">D</a>, <a href="/uebfa/practice/06_lp_assessment_e_captainlongbeard">E</a>, <a href="/uebfa/practice/06_lp_assessment_f_firstbattle">F</a>, <a href="/uebfa/practice/06_lp_assessment_g_schoolplay">G</a>, <a href="/uebfa/practice/06_lp_assessment_h_flyinghigh">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short06A">A</a>, <a href="/uebfa/short06B">B</a>, <a href="/uebfa/short06C">C</a>, <a href="/uebfa/short06D">D</a>, <a href="/uebfa/short06E">E</a>, <a href="/uebfa/short06F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist06A">A</a>, <a href="/uebfa/wordlist06B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_06_A">A</a>, <a href="/uebfa/audio/Dict_06_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_06_A">A</a>, <a href="/uebfa/practice/MC_06_B">B</a>)</li>
+</ul>
+<h2>Grade 7</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/07_lp_assessment_a_the_water_cycle">A</a>, <a href="/uebfa/practice/07_lp_assessment_b_the_nose">B</a>, <a href="/uebfa/practice/07_lp_assessment_c_to_build_a_fire">C</a>, <a href="/uebfa/practice/07_lp_assessment_d_so_many_strings">D</a>, <a href="/uebfa/practice/07_lp_assessment_e_there_will_come_soft_rain">E</a>, <a href="/uebfa/practice/07_lp_assessment_f_inaugural_speech_january_1961_jfk">F</a>, <a href="/uebfa/practice/07_lp_assessment_g_on_the_valley_of_the_moon">G</a>, <a href="/uebfa/practice/07_lp_assessment_h_the_yak">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short07A">A</a>, <a href="/uebfa/short07B">B</a>, <a href="/uebfa/short07C">C</a>, <a href="/uebfa/short07D">D</a>, <a href="/uebfa/short07E">E</a>, <a href="/uebfa/short07F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist07A">A</a>, <a href="/uebfa/wordlist07B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_07_A">A</a>, <a href="/uebfa/audio/Dict_07_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_07_A">A</a>, <a href="/uebfa/practice/MC_07_B">B</a>)</li>
+</ul>
+<h2>Grade 8</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/08_lp_assessment_a_the_hero_of_the_plague">A</a>, <a href="/uebfa/practice/08_lp_assessment_b_how_to_tell_a_story">B</a>, <a href="/uebfa/practice/08_lp_assessment_c_the_laborious_ant">C</a>, <a href="/uebfa/practice/08_lp_assessment_d_excerpt_from_walden">D</a>, <a href="/uebfa/practice/08_lp_assessment_e_fallacy_of_success">E</a>, <a href="/uebfa/practice/08_lp_assessment_f_ten_years_in_india">F</a>, <a href="/uebfa/practice/08_lp_assessment_g_lines_written_from_home">G</a>, <a href="/uebfa/practice/08_lp_assessment_h_stories_can_help_people_see">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short08A">A</a>, <a href="/uebfa/short08B">B</a>, <a href="/uebfa/short08C">C</a>, <a href="/uebfa/short08D">D</a>, <a href="/uebfa/short08E">E</a>, <a href="/uebfa/short08F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist08A">A</a>, <a href="/uebfa/wordlist08B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_08_A">A</a>, <a href="/uebfa/audio/Dict_08_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_08_A">A</a>, <a href="/uebfa/practice/MC_08_B">B</a>)</li>
+</ul>
+<h2>Grade 9</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/09_lp_assessment_a_from_self_reliance">A</a>, <a href="/uebfa/practice/09_lp_assessment_b_turlough_o_carolan">B</a>, <a href="/uebfa/practice/09_lp_assessment_c_jfks_inaugural_speech">C</a>, <a href="/uebfa/practice/09_lp_assessment_d_german_shepherds">D</a>, <a href="/uebfa/practice/09_lp_assessment_e_the_black_cat">E</a>, <a href="/uebfa/practice/09_lp_assessment_f_harper_lee">F</a>, <a href="/uebfa/practice/09_lp_assessment_g_prevention_of_hiv_and_aids_in_newborn_babies">G</a>, <a href="/uebfa/practice/09_lp_assessment_h_echo_and_narcissus">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short09A">A</a>, <a href="/uebfa/short09B">B</a>, <a href="/uebfa/short09C">C</a>, <a href="/uebfa/short09D">D</a>, <a href="/uebfa/short09E">E</a>, <a href="/uebfa/short09F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist09A">A</a>, <a href="/uebfa/wordlist09B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_09_A">A</a>, <a href="/uebfa/audio/Dict_09_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_09_A">A</a>, <a href="/uebfa/practice/MC_09_B">B</a>)</li>
+</ul>
+<h2>Grade 10</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/10_lp_assessment_a_daphne_and_phoebus">A</a>, <a href="/uebfa/practice/10_lp_assessment_b_the_spectator_no_4">B</a>, <a href="/uebfa/practice/10_lp_assessment_c_lincolns_second_inaugural_address">C</a>, <a href="/uebfa/practice/10_lp_assessment_d_the_united_states_declares_war_on_japan">D</a>, <a href="/uebfa/practice/10_lp_assessment_e_the_seven_ages_of_man">E</a>, <a href="/uebfa/practice/10_lp_assessment_f_story_papers">F</a>, <a href="/uebfa/practice/10_lp_assessment_g_the_fall_of_the_house_of_usher">G</a>, <a href="/uebfa/practice/10_lp_assessment_h_full_faith_and_credit_clause_multiple_lines">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short10A">A</a>, <a href="/uebfa/short10B">B</a>, <a href="/uebfa/short10C">C</a>, <a href="/uebfa/short10D">D</a>, <a href="/uebfa/short10E">E</a>, <a href="/uebfa/short10F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist10A">A</a>, <a href="/uebfa/wordlist10B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_10_A">A</a>, <a href="/uebfa/audio/Dict_10_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_10_A">A</a>, <a href="/uebfa/practice/MC_10_B">B</a>)</li>
+</ul>
+<h2>Grade 11</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/11_lp_assessment_a_the_significance_of_plessy_v_ferguson">A</a>, <a href="/uebfa/practice/11_lp_assessment_b_mythbusting_the_common_cold">B</a>, <a href="/uebfa/practice/11_lp_assessment_c_freedom_of_religion">C</a>, <a href="/uebfa/practice/11_lp_assessment_d_from_the_federalist_papers">D</a>, <a href="/uebfa/practice/11_lp_assessment_e_tinker_v_des_moines">E</a>, <a href="/uebfa/practice/11_lp_assessment_f_the_vikings">F</a>, <a href="/uebfa/practice/11_lp_assessment_g_new_york_times_v_the_united_states">G</a>, <a href="/uebfa/practice/11_lp_assessment_h_i_wandered_lonely_as_a_cloud">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short11A">A</a>, <a href="/uebfa/short11B">B</a>, <a href="/uebfa/short11C">C</a>, <a href="/uebfa/short11D">D</a>, <a href="/uebfa/short11E">E</a>, <a href="/uebfa/short11F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist11A">A</a>, <a href="/uebfa/wordlist11B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_11_A">A</a>, <a href="/uebfa/audio/Dict_11_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_11_A">A</a>, <a href="/uebfa/practice/MC_11_B">B</a>)</li>
+</ul>
+<h2>Grade 12</h2>
+<ul>
+   <li>Long Passages (<a href="/uebfa/practice/12_lp_assessment_a_daffodils_poem">A</a>, <a href="/uebfa/practice/12_lp_assessment_b_the_declaration_of_independence">B</a>, <a href="/uebfa/practice/12_lp_assessment_c_mitosis">C</a>, <a href="/uebfa/practice/12_lp_assessment_d_robert_frost_and_the_critics">D</a>, <a href="/uebfa/practice/12_lp_assessment_e_the_scarlet_letter">E</a>, <a href="/uebfa/practice/12_lp_assessment_f_black_death">F</a>, <a href="/uebfa/practice/12_lp_assessment_g_knighthood">G</a>, <a href="/uebfa/practice/12_lp_assessment_h_wound_healing">H</a>)</li>
+   <li>Short Passages (<a href="/uebfa/short12A">A</a>, <a href="/uebfa/short12B">B</a>, <a href="/uebfa/short12C">C</a>, <a href="/uebfa/short12D">D</a>, <a href="/uebfa/short12E">E</a>, <a href="/uebfa/short12F">F</a>)</li>
+   <li>Word Lists (<a href="/uebfa/wordlist12A">A</a>, <a href="/uebfa/wordlist12B">B</a>)</li>
+   <li>Dictation (<a href="/uebfa/audio/Dict_12_A">A</a>, <a href="/uebfa/audio/Dict_12_B">B</a>)</li>
+   <li>Multiple Choice (<a href="/uebfa/practice/MC_12_A">A</a>, <a href="/uebfa/practice/MC_12_B">B</a>)</li>
+</ul> 
+    <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

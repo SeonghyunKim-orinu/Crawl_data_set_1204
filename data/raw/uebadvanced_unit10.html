@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="ecE1ziIEcTxxsafkCqBvfIkU5e5LlcrG2omxnevN">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Advanced </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"ecE1ziIEcTxxsafkCqBvfIkU5e5LlcrG2omxnevN"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="1f2a9356-3e0a-4b15-bce6-cff16e2edb04">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="1f2a9356-3e0a-4b15-bce6-cff16e2edb04";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center; background-color: #4169E1;">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebadvanced" style="margin-left: 0px;">
+      <img src="/img/UEB_Math.png" id="header-img" alt="Braille Brain Logo and UEB Advanced" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<h1 id="unit-10-set-notation">Unit 10 Set Notation</h1>
+
+<p>A Venn diagram is a visual representation of how sets of items (called members or elements) relate to each other. </p>
+<p><img alt="a Venn diagram with the text set a over the left circle and set b above the right circle. the inside of the left circle has the numbers 1 and 2. The right number has 5 inside it. The portions that the two circles share have the numbers 3 and 4 inside it." src="/img/ueb_adv_10_set.png"/></p>
+
+<p>In set notation, each element of a set is listed inside brackets and special symbols are used to evaluate the sets. </p>
+
+<h2 id="examples">Examples:</h2>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>e</mi><mi>t</mi><mspace width="0.222em"></mspace><mi>A</mi><mo>=</mo><mo form="prefix" stretchy="false">{</mo><mn>1</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>2</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>3</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">Set\ A = \{ 1,\ 2,\ 3,\ 4\}</annotation></semantics></math>
+<p><span class="braille">&#x2820;&#x280e;&#x2811;&#x281E;&#x2800;&#x2820;&#x2801;&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x283C;&#x2801;&#x2802;&#x2800;&#x283C;&#x2803;&#x2802;&#x2800;&#x283C;&#x2809;&#x2802;&#x2800;&#x283C;&#x2819;&#x2838;&#x281C;</span></p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mi>e</mi><mi>t</mi><mspace width="0.222em"></mspace><mi>B</mi><mo>=</mo><mo form="prefix" stretchy="false">{</mo><mn>3</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>4</mn><mo>,</mo><mspace width="0.222em"></mspace><mn>5</mn><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">Set\ B = \{ 3,\ 4,\ 5\}</annotation></semantics></math>
+<p><span class="braille">&#x2820;&#x280e;&#x2811;&#x281E;&#x2800;&#x2830;&#x2820;&#x2803;&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x283C;&#x2809;&#x2802;&#x2800;&#x283C;&#x2819;&#x2802;&#x2800;&#x283C;&#x2811;&#x2838;&#x281C;</span></p>
+<h2 id="signs-of-operation-for-set-notation">Signs of Operation for Set Notation </h2>
+<p>The intersection of two sets means the elements they have in common. The union of two sets means the elements of both sets combined. These symbols are signs of operation and do not require a space on either side of the symbol.  <strong> </strong></p>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 75%"/>
+<col style="width: 24%"/>
+</colgroup>
+
+<tr>
+<td>Intersection ∩</td>
+<td><span class="braille">&#x2828;&#x2826;</span></td>
+</tr>
+
+
+<tr>
+<td>Union ∪</td>
+<td><span class="braille">&#x2828;&#x2816;</span></td>
+</tr>
+
+</table>
+
+<br/><h2 id="examples-1"> Examples:</h2>
+<p><strong><br/>
+</strong><math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>A</mi>
+<mstyle mathcolor="red">
+<mo>&#x2229;</mo>
+</mstyle>
+<mi>B</mi>
+</mrow>
+<mo>=</mo>
+<mrow>
+<mo>{</mo>
+<mn>3</mn>
+<mo>,</mo>
+<mn>4</mn>
+<mo>}</mo>
+</mrow>
+</math>
+<p><span class="braille">&#x2820;&#x2801;</span><span class="brlemphasis"><span class="braille">&#x2828;&#x2826;</span></span><span class="braille">&#x2820;&#x2803;&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x283C;&#x2809;&#x2802;&#x2800;&#x283C;&#x2819;&#x2838;&#x281C;</span></p>
+ <math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>A</mi>
+<mstyle mathcolor="red">
+<mo>&#x222a;</mo>
+</mstyle>
+<mi>B</mi>
+</mrow>
+<mo>=</mo>
+<mrow>
+<mo>{</mo>
+<mn>1</mn>
+<mo>,</mo>
+<mn>2</mn>
+<mo>,</mo>
+<mn>3</mn>
+<mo>,</mo>
+<mn>4</mn>
+<mo>,</mo>
+<mn>5</mn>
+<mo>}</mo>
+</mrow>
+</math>
+<p><span class="braille">&#x2820;&#x2801;</span><span class="brlemphasis"><span class="braille">&#x2828;&#x2816;</span></span><span class="braille">&#x2820;&#x2803;&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x283C;&#x2801;&#x2802;&#x2800;&#x283C;&#x2803;&#x2802;&#x2800;&#x283C;&#x2809;&#x2802;&#x2800;&#x283C;&#x2819;&#x2802;&#x2800;&#x283C;&#x2811;&#x2838;&#x281C;</span></p>
+<h2 id="empty-set">Empty Set</h2>
+<p>When there are no elements in a set, it is called an empty set. This can be written as a set of opening and closing curly brackets with one visible empty space in between, or the symbol for null.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 74%"/>
+<col style="width: 25%"/>
+</colgroup>
+
+<tr>
+<td>No elements - Empty Set { }</td>
+<td><span class="braille">&#x2838;&#x2823;&#x282C;&#x2838;&#x281C;</span></td>
+</tr>
+
+
+<tr>
+<td>Null - Empty Set ∅</td>
+<td><span class="braille">&#x2808&#x281A;</span></td>
+</tr>
+
+</table>
+
+<br/><h2 id="section"></h2>
+<h2 id="examples-2">Examples:</h2>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>∪</mo><mi>D</mi><mo>=</mo><mo form="prefix" stretchy="false">{</mo><mspace width="0.222em"></mspace><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">B \cup D = \{\ \}</annotation></semantics></math>
+<p><span class="braille">&#x2820;&#x2803;</span><span class="brlemphasis"><span class="braille">&#x2828;&#x2816;</span></span><span class="braille">&#x2820;&#x2819;&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x282C;&#x2838;&#x281C;</span></p>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>∪</mo><mi>D</mi><mo>=</mo><mspace width="0.222em"></mspace><mi>⌀</mi><mspace width="0.222em"></mspace></mrow><annotation encoding="application/x-tex">B \cup D = \ \varnothing\ </annotation></semantics></math>
+<p><span class="braille">&#x2820;&#x2803;</span><span class="brlemphasis"><span class="braille">&#x2828;&#x2816;</span></span><span class="braille">&#x2820;&#x2819;&#x2800;&#x2810;&#x2836;&#x2800;&#x2808;&#x281A;</span></p>
+<h2 id="signs-of-comparison-for-set-notation">Signs of Comparison for Set Notation </h2>
+<p>These symbols are signs of comparison and require a space on either side of the symbol.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 74%"/>
+<col style="width: 25%"/>
+</colgroup>
+
+<tr>
+<td>Subset of/Includes ⊂</td>
+<td><span class="braille">&#x2818;&#x2823;</span></td>
+</tr>
+
+
+<tr>
+<td>Superset/Contains ⊃</td>
+<td><span class="braille">&#x2818;&#x281C;</span></td>
+</tr>
+<tr>
+<td>Element of, belongs to ∈</td>
+<td><span class="braille">&#x2818;&#x2811;</span></td>
+</tr>
+<tr>
+<td>Such that (vertical bar) |</td>
+<td><span class="braille">&#x2838;&#x2833</span></td>
+</tr>
+<tr>
+<td>Therefore ∴</td>
+<td><span class="braille">&#x2820;&#x2821;</span></td>
+</tr>
+<tr>
+<td>Since <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>∵</mi><annotation encoding="application/x-tex">\because</annotation></semantics></math></td>
+<td><span class="braille">&#x2808&#x280C;</span></td>
+</tr>
+<tr>
+<td>For every ∀</td>
+<td><span class="braille">&#x2818;&#x2801;</span></td>
+</tr>
+<tr>
+<td>There exists ∃</td>
+<td><span class="braille">&#x2818;&#x2822;</span></td>
+</tr>
+<tr>
+<td>Drop (backslash) \</td>
+<td><span class="braille">&#x2838;&#x2821;</span></td>
+</tr>
+<tr>
+<td>Cancellation/not</td>
+<td><span class="braille">&#x2808&#x2831;</span></td>
+</tr>
+
+</table>
+
+<br/><h2 id="examples-3">Examples:</h2>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>C</mi>
+<mstyle mathcolor="red">
+<mo>&#x2282;</mo>
+</mstyle>
+<mi>B</mi>
+</mrow>
+</math>
+<p><span class="braille">&#x2830;&#x2820;&#x2809;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2818;&#x2823;</span></span><span class="braille">&#x2800;&#x2800;&#x2830;&#x2820;&#x2803;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>A</mi>
+<mstyle mathcolor="red">
+<mo>&#x2283;</mo>
+</mstyle>
+<mi>C</mi>
+</mrow>
+</math>
+<p><span class="braille">&#x2820;&#x2801;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2818;&#x281C;</span></span><span class="braille">&#x2800;&#x2830;&#x2820;&#x2809;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mn>5</mn>
+<mstyle mathcolor="red">
+<mo>&#x2208;</mo>
+</mstyle>
+<mi>B</mi>
+</mrow>
+</math>
+<p><span class="braille">&#x283C;&#x2811;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2818;&#x2811;</span></span><span class="braille">&#x2800;&#x2830;&#x2820;&#x2803;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mn>4</mn>
+<mstyle mathcolor="red">
+<mo>&#x2208;</mo>
+</mstyle>
+<mrow>
+<msup>
+<mi>A</mi>
+<mo>&#x2032;</mo>
+</msup>
+<mo>&#x2229;</mo>
+<msup>
+<mi>B</mi>
+<mo>&#x2032;</mo>
+</msup>
+</mrow>
+</math>
+<p><span class="braille">&#x283C;&#x2819;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2818;&#x2811;</span></span><span class="braille">&#x2800;&#x2830;&#x2830;&#x2820;&#x2801;&#x2836;&#x2828;&#x2826;&#x2820;&#x2803;&#x2836;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mo>{</mo>
+<mi>x</mi>
+<mstyle mathcolor="red">
+<mo>|</mo>
+</mstyle>
+<mi>x</mi>
+<mo>&#x003c;</mo>
+<mn>5</mn>
+<mo>}</mo>
+</mrow>
+</math>
+<p><span class="braille">&#x2838;&#x2823;&#x2830;&#x282D;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2833;</span></span><span class="braille">&#x2800;&#x2830;&#x282D;&#x2800;&#x2808;&#x2823;&#x2800;&#x283C;&#x2811;&#x2838;&#x281C;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi>a</mi>
+<mo>=</mo>
+<mi>b</mi>
+<mstyle mathcolor="red">
+<mo>&#x2234;</mo>
+</mstyle>
+<mi>b</mi>
+<mo>=</mo>
+<mi>a</mi>
+</math>
+<p><span class="braille">&#x2830;&#x2830;&#x2830;&#x2801;&#x2800;&#x2810;&#x2836;&#x2800;&#x2803;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2820;&#x2821;</span></span><span class="braille">&#x2800;&#x2803;&#x2800;&#x2810;&#x2836;&#x2800;&#x2801;&#x2830;&#x2804;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mo>&#x21d2;</mo>
+<mi>a</mi>
+<mo>=</mo>
+<mi>c</mi>
+<mspace width='thickmathspace'/>
+<mrow>
+<mo>(</mo>
+<mstyle mathcolor="red">
+<mo>&#8757;</mo>
+</mstyle>
+<mi>a</mi>
+<mo>=</mo>
+<mi>b</mi>
+<mo>)</mo>
+</mrow>
+</math>
+<p><span class="braille">&#x2830;&#x2830;&#x2830;&#x2833;&#x2836;&#x2836;&#x2815;&#x2800;&#x2801;&#x2800;&#x2810;&#x2836;&#x2800;&#x2809;&#x2800;&#x2810;&#x2823;</span><span class="brlemphasis"><span class="braille">&#x2808;&#x280C;</span></span><span class="braille">&#x2800;&#x2801;&#x2800;&#x2810;&#x2836;&#x2800;&#x2803;&#x2810;&#x281C;&#x2830;&#x2804;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mstyle mathcolor="red">
+<mo>&#x2200;</mo>
+</mstyle>
+<mi>y</mi>
+<mstyle mathcolor="red">
+<mo>&#x2208;</mo>
+</mstyle>
+<mi>Y</mi>
+</mrow>
+</math>
+<p><span class="brlemphasis"><span class="braille">&#x2818;&#x2801;</span></span><span class="braille">&#x283D;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2818;&#x2811;</span></span><span class="braille">&#x2800;&#x2830;&#x2820;&#x283D;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle mathcolor="red">
+<mo>&#x2203;</mo>
+</mstyle>
+<mi>x</mi>
+<mo>:</mo>
+<mi>P</mi>
+<mrow>
+<mo>(</mo>
+<mi>x</mi>
+<mo>)</mo>
+</mrow>
+</math>
+<p><span class="brlemphasis"><span class="braille">&#x2818;&#x2822;</span></span><span class="braille">&#x282D;&#x2830;&#x2812;&#x2820;&#x280f;&#x2810;&#x2823;&#x282D;&#x2810;&#x281C;</span></p>
+<h2 id="negation">Negation</h2>
+<p>The symbol for negation can be used to express "not" with these signs of comparison. The line through previous item symbol can be used.</p>
+<h2 id="examples-4">Examples:</h2>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mn>4</mn>
+<mstyle mathcolor="red">
+<mo>&#x2209;</mo>
+</mstyle>
+<mi>A</mi>
+</mrow>
+</math>
+<p><span class="braille">&#x283C;&#x2819;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2818;&#x2811;&#x2808;&#x2831;</span></span><span class="braille">&#x2800;&#x2820;&#x2801;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>X</mi>
+<mstyle mathcolor="red">
+<mo>&#x2284;</mo>
+</mstyle>
+<mi>Y</mi>
+</mrow>
+</math>
+<p><span class="braille">&#x2830;&#x2820;&#x282D;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2818;&#x2823;&#x2808;&#x2831;</span></span><span class="braille">&#x2800;&#x2830;&#x2820;&#x283D;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mi>C</mi>
+<mstyle mathcolor="red">
+<mo>&#8800;</mo>
+</mstyle>
+<mn>4</mn>
+</mrow>
+</math>
+<p><span class="braille">&#x2830;&#x2820;&#x2809;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2810;&#x2836;&#x2808&#x2831;</span></span><span class="braille">&#x2800;&#x283C;&#x2819;</span></p>
+<h2 id="dropped-set-or-set-minus">Dropped Set or "Set Minus"</h2>
+<p>The backslash is used to show a dropped set, for example "belongs to C but not D."</p>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 79%"/>
+<col style="width: 20%"/>
+</colgroup>
+
+<tr>
+<td>Backslash</td>
+<td><span class="braille">&#x2838;&#x2821;</span></td>
+</tr>
+
+
+
+</table>
+
+<br/><h2 id="examples-5">Examples:</h2>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mi>A</mi>
+<mstyle mathcolor="red">
+<mo>\</mo>
+</mstyle>
+<mi>B</mi>
+<mo>=</mo>
+<mrow>
+<mo>{</mo>
+<mi>a</mi>
+<mo>&#x2208;</mo>
+<mi>A</mi>
+<mo>|</mo>
+<mi>a</mi>
+<mo>&#x2209;</mo>
+<mi>B</mi>
+<mo>}</mo>
+</mrow>
+</math>
+<p><span class="braille">&#x2820;&#x2801;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2821;</span></span><span class="braille">&#x2820;&#x2803;&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x2801;&#x2800;&#x2818;&#x2811;&#x2800;&#x2820;&#x2801;&#x2800;&#x2838;&#x2833;&#x2800;&#x2801;&#x2800;&#x2818;&#x2811;&#x2808;&#x2831;&#x2800;&#x2830;&#x2820;&#x2803;&#x2838;&#x281C;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle mathvariant="italic">
+<mtext>if</mtext>
+</mstyle>
+<mspace width='thickmathspace'/>
+<mrow>
+<mi>c</mi>
+<mo>=</mo>
+<mrow>
+<mo>{</mo>
+<mn>3</mn>
+<mo>,</mo>
+<mn>4</mn>
+<mo>}</mo>
+</mrow>
+</mrow>
+<mo>,</mo>
+<mspace width='thickmathspace'/>
+<mstyle mathvariant="italic">
+<mtext>and</mtext>
+</mstyle>
+<mspace width='thickmathspace'/>
+<mrow>
+<mi>d</mi>
+<mo>=</mo>
+<mrow>
+<mo>{</mo>
+<mn>4</mn>
+<mo>,</mo>
+<mn>5</mn>
+<mo>}</mo>
+</mrow>
+</mrow>
+<mo>,</mo>
+<mspace width='thickmathspace'/>
+<mstyle mathvariant="italic">
+<mtext>then</mtext>
+</mstyle>
+<mspace width='thickmathspace'/>
+<mrow>
+<mi>c</mi>
+<mstyle mathcolor="red">
+<mo>\</mo>
+</mstyle>
+<mi>d</mi>
+<mo>=</mo>
+<mn>3</mn>
+</mrow>
+</math>
+<p><span class="braille">&#x280A;&#x280B;&#x2800;&#x2830;&#x2809;&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x283C;&#x2809;&#x2802;&#x2800;&#x283C;&#x2819;&#x2838;&#x281C;&#x2800;&#x282F;&#x2800;&#x2830;&#x2819;&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x283C;&#x2819;&#x2802;&#x2800;&#x283C;&#x2811;&#x2838;&#x281C;&#x2802;&#x2800;&#x282E;&#x281D;</span></p>
+<p><span class="braille">&#x2809;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2821;</span></span><span class="braille">&#x2819;&#x2800;&#x2810;&#x2836;&#x2800;&#x283C;&#x2809;</span></p>
+<h2 id="embellished-letters">Embellished Letters</h2>
+<p>Various types of embellished letters are used in print to represent commons sets of numbers such as real numbers, integers, natural numbers, or universal set.</p>
+<h2 id="examples-mathbbr-mathfrakr-mathcalr">Examples: <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi>ℝ</mi><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace></mrow><mrow><mi>ℜ</mi><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace></mrow><mi>ℛ</mi></mrow><annotation encoding="application/x-tex">\mathbb{R\ \ }\mathfrak{R\ \ }\mathcal{R}</annotation></semantics></math></h2>
+<p>These embellishments are represented in braille by using the script typeform indicator.</p>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 81%"/>
+<col style="width: 18%"/>
+</colgroup>
+
+<tr>
+<td>Typeform indicator for script</td>
+<td><span class="braille">&#x2808</span></td>
+</tr>
+
+
+<tr>
+<td>Extent of indicator: next symbol</td>
+<td><span class="braille">&#x2806;</span></td>
+</tr>
+
+</table>
+
+<br/><p>As you will remember, the typeform indicator is a two-cell indicator. The first cell indicates which type, the second cell tells what the typeform will apply to.</p>
+<h2 id="examples-6">Examples: </h2>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle mathcolor="red">
+<mi mathvariant="double-struck">Q</mi>
+</mstyle>
+<mo>=</mo>
+<mspace width='thickmathspace'/>
+<mstyle mathvariant="italic">
+<mtext>rational numbers</mtext>
+</mstyle>
+</math>
+<p><span class="brlemphasis"><span class="braille">&#x2808&#x2806;&#x2830;&#x2820;&#x281F;</span></span><span class="braille">&#x2800;&#x2810;&#x2836;&#x2800;&#x2817;&#x2801;&#x2830;&#x281D;&#x2801;&#x2807;&#x2800;&#x281D;&#x2825;&#x280d;&#x2803;&#x283B;&#x280e;</span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle mathvariant="italic">
+<mtext>Set of integers</mtext>
+</mstyle>
+<mspace width='thickmathspace'/>
+<mstyle mathcolor="red">
+<mi mathvariant="double-struck">Z</mi>
+</mstyle>
+</math>
+<p><span class="braille">&#x2820;&#x280e;&#x2811;&#x281E;&#x2800;&#x2837;&#x2800;&#x2814;&#x281E;&#x2811;&#x281B;&#x283B;&#x280e;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2808&#x2806;&#x2830;&#x2820;&#x2835;</span></span></p>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle mathcolor="red">
+<mi mathvariant="double-struck">N</mi>
+</mstyle>
+<mo>=</mo>
+<mrow>
+<mo>{</mo>
+<mn>1</mn>
+<mo>,</mo>
+<mn>2</mn>
+<mo>,</mo>
+<mn>3</mn>
+<mo>,</mo>
+<mo>&#x2026;</mo>
+<mo>}</mo>
+</mrow>
+</math>
+<p><span class="brlemphasis"><span class="braille">&#x2808&#x2806;&#x2830;&#x2820;&#x281D;</span></span><span class="braille">&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x283C;&#x2801;&#x2802;&#x2800;&#x283C;&#x2803;&#x2802;&#x2800;&#x283C;&#x2809;&#x2802;&#x2800;&#x2832;&#x2832;&#x2832;&#x2838;&#x281C;</span></p>
+<h2 id="more-examples"><br/>
+More Examples:</h2>
+<p>All of the following examples are set notation that follow all previous learned braille rules.</p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>2</mn><mn>5</mn></mfrac><mrow><mspace width="0.222em"></mspace><mo mathvariant="double-struck">∉</mo><mspace width="0.222em"></mspace><mi>ℤ</mi></mrow></mrow><annotation encoding="application/x-tex">\frac{2}{5}\mathbb{\  \notin \ Z}</annotation></semantics></math>
+<p><span class="braille">&#x283C;&#x2803;&#x280C;&#x2811;&#x2800;&#x2818;&#x2811;&#x2808;&#x2831;&#x2800;&#x2808&#x2806;&#x2830;&#x2820;&#x2835;</span></p>
+<h3 id="ordered-pair">Ordered pair</h3>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mi>a</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>b</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(a,\ b)</annotation></semantics></math>
+<p><span class="braille">&#x2810;&#x2823;&#x2801;&#x2802;&#x2800;&#x2830;&#x2803;&#x2810;&#x281C;</span></p>
+<h3 id="interval-notation">Interval notation</h3>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">[</mo><mn>5</mn><mo>,</mo><mspace width="0.222em"></mspace><mi>∞</mi><mo form="postfix" stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\lbrack 5,\ \infty)</annotation></semantics></math>
+<p><span class="braille">&#x2828;&#x2823;&#x283C;&#x2811;&#x2802;&#x2800;&#x283C;&#x283F;&#x2810;&#x281C;</span></p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo form="prefix" stretchy="false">(</mo><mi>−</mi><mi>∞</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>a</mi><mo form="postfix" stretchy="false">]</mo><mspace width="0.222em"></mspace></mrow><annotation encoding="application/x-tex">( - \infty,\ a\rbrack\ </annotation></semantics></math>
+<p><span class="braille">&#x2810;&#x2823;&#x2810;&#x2824;&#x283C;&#x283F;&#x2802;&#x2800;&#x2801;&#x2828;&#x281C;</span></p>
+<h3 id="set-builder-notation">Set Builder notation</h3>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>=</mo><mo form="prefix" stretchy="false">{</mo><msup><mi>y</mi><mn>2</mn></msup><mo>:</mo><mn>1</mn><mspace width="0.222em"></mspace><mo>≤</mo><mi>y</mi><mspace width="0.222em"></mspace><mo>≥</mo><mn>10</mn><mo form="postfix" stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">F = \{ y^{2}:1\  \leq y\  \geq 10\}</annotation></semantics></math>
+<p><span class="braille">&#x2830;&#x2830;&#x2830;&#x2820;&#x280B;&#x2800;&#x2810;&#x2836;&#x2800;&#x2838;&#x2823;&#x283D;&#x2814;&#x283C;&#x2803;&#x2812;&#x283C;&#x2801;&#x2800;&#x2838;&#x2808;&#x2823;&#x2800;&#x283D;&#x2800;&#x2838;&#x2808;&#x281C;&#x2800;&#x283C;&#x2801;&#x281A;&#x2838;&#x281C;&#x2830;&#x2804;</span></p>
+
+    <br /><br /><div><a href="/uebadvanced/practice/9a">Previous</a> - <a href="/uebadvanced/practice/10a">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

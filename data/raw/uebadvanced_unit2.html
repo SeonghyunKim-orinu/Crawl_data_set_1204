@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="WfVQVy5QU310K33SVax3fiUu8SnLPGaVaijZnoQR">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Advanced </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"WfVQVy5QU310K33SVax3fiUu8SnLPGaVaijZnoQR"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="e048ecea-6c44-43b9-ac73-201a75d3f17c">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="e048ecea-6c44-43b9-ac73-201a75d3f17c";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center; background-color: #4169E1;">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebadvanced" style="margin-left: 0px;">
+      <img src="/img/UEB_Math.png" id="header-img" alt="Braille Brain Logo and UEB Advanced" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<h1 id="unit-2-subscript-and-superscript-level-change-indicators">Unit 2 Subscript and Superscript: Level Change Indicators</h1>
+<p>You will remember that level-down and level-up indicators are used to indicate subscript or superscript, and that unless the current mode is uncontracted or numeric, the grade 1 indicator must be used.</p>
+<h2 id="example">Example:</h2>
+<p>9<sup>2</sup></p>
+<p><span class="braille">&#x283C;&#x280A;</span><span class="brlemphasis"><span class="braille">&#x2814;</span></span><span class="braille">&#x283C;&#x2803;</span></p>
+<p>Vitamin B<sub>3</sub></p>
+<p><span class="braille">&#x2820;&#x2827;&#x280A;&#x281E;&#x2801;&#x280d;&#x2814;&#x2800;&#x2820;&#x2803;</span><span class="brlemphasis"><span class="braille">&#x2830;&#x2822;</span></span><span class="braille">&#x283C;&#x2809;</span></p>
+<p>Note: a grade 1 indicator is required so that the phrase is not read as Vitamin Ben3.</p>
+<p>As math expressions become more complicated, grade 1 indicators become more widely used.</p>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 76%"/>
+<col style="width: 23%"/>
+</colgroup>
+
+<tr>
+<td>Superscript (level up)</td>
+<td><span class="braille">&#x2814;</span></td>
+</tr>
+
+
+<tr>
+<td>Subscript (level down)</td>
+<td><span class="braille">&#x2822;</span></td>
+</tr>
+<tr>
+<td>Opening braille grouping symbol</td>
+<td><span class="braille">&#x2823;</span></td>
+</tr>
+<tr>
+<td>Closing braille grouping symbol</td>
+<td><span class="braille">&#x281C;</span></td>
+</tr>
+
+</table>
+
+<br/><p>You will remember that a level change indicator only applies to the one symbol that it precedes.</p>
+<h2 id="example-1">Example<strong>:</strong></h2>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>y</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">x^{2} + yz</annotation></semantics></math>
+<p><span class="braille">&#x282D;</span><span class="brlemphasis"><span class="braille">&#x2830;&#x2814;</span></span><span class="braille">&#x283C;&#x2803;&#x2810;&#x2816;&#x283D;&#x2835;</span></p>
+<p>When a subscript or superscript contains more than one symbol, braille grouping indicators must be used to identify where the level change begins and where it ends. These symbols do not occur in print. The grade 1 indicator is only used if the expression is not already in uncontracted mode.</p>
+<h2 id="examples">Examples<strong>:</strong></h2>
+ <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>x</mi><mrow><mn>2</mn><mo>+</mo><mi>y</mi></mrow></msup><mi>z</mi></mrow><annotation encoding="application/x-tex">x^{2 + y}z</annotation></semantics></math>
+<p><span class="braille">&#x282D;&#x2830;&#x2814;</span><span class="brlemphasis"><span class="braille">&#x2830;&#x2823;</span></span><span class="braille">&#x283C;&#x2803;&#x2810;&#x2816;&#x283D;</span><span class="brlemphasis"><span class="braille">&#x281C;</span></span><span class="braille">&#x2835;</span></p>
+<p>If we analyze this, the "x" is not a stand-alone letter, so no grade 1 indicator is needed. The level change indicator reads as "in" until we change it to uncontracted. The change only applies to one symbol, so another grade 1 indicator is needed for the grouping symbol so that it isn't read as "gh". The numeric indicator sets numeric mode and uncontracted mode until it is broken by the space at the end of the expression, so no indicator is needed before the second grouping indicator.</p>
+<p>Option: The grade 1 word indicator can also be used at the beginning of the expression.</p>
+<p>x<sup>2+y</sup>z</p>
+<p><span class="brlemphasis"><span class="braille">&#x2830;&#x2830;</span></span><span class="braille">&#x282D;&#x2814;&#x2823;&#x283C;&#x2803;&#x2810;&#x2816;&#x283D;&#x281C;&#x2835;</span></p>
+<h2 id="more-examples">More Examples:</h2>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>+</mo><msup><mi>n</mi><mrow><mn>2</mn><mo>+</mo><mi>m</mi></mrow></msup></mrow><annotation encoding="application/x-tex">2 + n^{2 + m}</annotation></semantics></math>
+<p><span class="brlemphasis"><span class="braille">&#x283C;</span></span><span class="braille">&#x2803;&#x2810;&#x2816;&#x281D;</span><span class="brlemphasis"><span class="braille">&#x2814;&#x2823;</span></span><span class="braille">&#x283C;&#x2803;&#x2810;&#x2816;&#x280d;</span><span class="brlemphasis"><span class="braille">&#x281C;</span></span></p>
+<p>Note: The number indicator sets uncontracted mode for the entire expression. The subscript expression is enclosed in braille grouping symbols.</p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>n</mi><mi>m</mi></msup><annotation encoding="application/x-tex">n^{m}</annotation></semantics></math>
+<p><span class="braille">&#x281D;</span><span class="brlemphasis"><span class="braille">&#x2830;&#x2814;</span></span><span class="braille">&#x280d;</span></p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>n</mi><mrow><mo>−</mo><mi>m</mi></mrow></msup><annotation encoding="application/x-tex">n^{- m}</annotation></semantics></math>
+<p><span class="brlemphasis"><span class="braille">&#x2830;&#x2830;</span></span><span class="braille">&#x281D;</span><span class="brlemphasis"><span class="braille">&#x2814;&#x2823;</span></span><span class="braille">&#x2810;&#x2824;&#x280d;</span><span class="brlemphasis"><span class="braille">&#x281C;</span></span></p>
+<p>Note: It is not a superscript negative sign, it is a superscript negative "m," so braille grouping symbols are required.</p>
+<p><sup>-</sup>5+<sup>-</sup>3</p>
+<p><span class="brlemphasis"><span class="braille">&#x2830;&#x2814;</span></span><span class="braille">&#x2810;&#x2824;&#x283C;&#x2811;&#x2810;&#x2816;</span><span class="brlemphasis"><span class="braille">&#x2814;</span></span><span class="braille">&#x2810;&#x2824;&#x283C;&#x2809;</span></p>
+<p>Note: The above example contains two superscript negative symbols. The grade 1 indicator is needed before the first level change indicator because the default mode is contracted. The numeric indicator sets numeric and uncontracted modes, so the grade 1 indicator is not needed with the second level change indicator.</p>
+<h2 id="multiple-levels">Multiple Levels</h2>
+<p>A level change on a level change uses grouping symbols to clarify where each grouping symbol begins and ends.</p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>x</mi><msub><mi>y</mi><mi>z</mi></msub></msub><annotation encoding="application/x-tex">x_{y_{z}}</annotation></semantics></math>
+<p><span class="braille">&#x2830;&#x2830;&#x282D;</span><span class="brlemphasis"><span class="braille">&#x2822;&#x2823;</span></span><span class="braille">&#x283D;</span><span class="brlemphasis"><span class="braille">&#x2822;</span></span><span class="braille">&#x2835;</span><span class="brlemphasis"><span class="braille">&#x281C;</span></span></p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>5</mn><msup><mi>y</mi><mi>z</mi></msup></msup><annotation encoding="application/x-tex">5^{y^{z}}</annotation></semantics></math>
+<p><span class="braille">&#x283C;&#x2811;</span><span class="brlemphasis"><span class="braille">&#x2814;&#x2823;</span></span><span class="braille">&#x283D;</span><span class="brlemphasis"><span class="braille">&#x2814;</span></span><span class="braille">&#x2835;</span><span class="brlemphasis"><span class="braille">&#x281C;</span></span></p>
+<p>Note: The number 5 sets uncontracted mode throughout the remaining expression, so no grade 1 indicators are needed.</p>
+<p>Although print uses superscript in ordinal numbers, braille does not. The numeric indicator sets uncontracted mode, so contractions are not used for "st" or "th.".</p>
+<h2 id="example-2">Example<strong>:</strong></h2>
+<p>1<sup>st</sup> 2<sup>nd</sup> 3<sup>rd</sup> 4<sup>th</sup></p>
+<p><span class="braille">&#x283C;&#x2801;&#x280e;&#x281E;&#x2800;&#x283C;&#x2803;&#x281D;&#x2819;&#x2800;&#x283C;&#x2809;&#x2817;&#x2819;&#x2800;&#x283C;&#x2819;&#x281E;&#x2813;</span></p>
+<p>When an expression contains both subscript and superscript, subscript is listed first, followed by superscript.</p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msubsup><mi>x</mi><mi>z</mi><mi>y</mi></msubsup><annotation encoding="application/x-tex">x_{z}^{y}</annotation></semantics></math>
+<p><span class="braille">&#x282D;&#x2830;</span><span class="brlemphasis"><span class="braille">&#x2822;</span></span><span class="braille">&#x2835;&#x2830;</span><span class="brlemphasis"><span class="braille">&#x2814;</span></span><span class="braille">&#x283D;</span></p>
+<p>When a subscript or superscript is written on the left side of an expression, the level change indicators precede the expression and subscript is listed first, followed by superscript.</p>
+Carbon-14:  <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>6</mn><mn>14</mn></msubsup><mi>C</mi></mrow><annotation encoding="application/x-tex">_{6}^{14}C</annotation></semantics></math>
+<p><span class="braille">&#x2820;&#x2809;&#x281C;&#x2803;&#x2815;&#x281D;&#x2824;&#x283C;&#x2801;&#x2819;&#x2812;&#x2800;&#x2830;</span><span class="brlemphasis"><span class="braille">&#x2822;</span></span><span class="braille">&#x283C;&#x280B;</span><span class="brlemphasis"><span class="braille">&#x2814;</span></span><span class="braille">&#x283C;&#x2801;&#x2819;&#x2820;&#x2809;</span></p>
+<p>Note: The grade 1 indicator is needed for the first level change. The numeric indicator then sets number and uncontracted mode, so the second level change indicator does not need a grade 1 indicator. The capital letter "C" is separated from the number by the capital indicator, so the grade 1 indicator is not needed in front of letter C.</p>
+<p>Future FYI</p>
+<p>In future units we will cover how level change indicators are used in complex fractions, radials, and other mathematical expressions. In the same way that braille grouping indicators identify an expression that appears in either subscript or superscript, other grouping indicators also identify the extent of the subscript or superscript expression. These are called an "item."</p>
+<p>Definition on an "item" in UEB math</p>
+<p>The following symbols are considered an "item" or a "group" and the level change indicator applies to the entire group or item:</p>
+<ul>
+<li><p>An entire number</p></li>
+<li><p>An expression enclosed in grouping symbols (fractions indicators, radical indicators, parenthesis, square brackets, curly braces, or braille grouping indicators)</p></li>
+<li><p>An arrow or arbitrary shape</p></li>
+</ul>
+
+    <br /><br /><div><a href="/uebadvanced/practice/1a">Previous</a> - <a href="/uebadvanced/practice/2a">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

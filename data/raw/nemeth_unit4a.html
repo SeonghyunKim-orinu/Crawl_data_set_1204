@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="gZDInVcbX1z9QzAil8qg64L0mEgSPVqOGv7G7Vrw">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"gZDInVcbX1z9QzAil8qg64L0mEgSPVqOGv7G7Vrw"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="09a988b0-bc38-4abd-b346-333d130da800">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="09a988b0-bc38-4abd-b346-333d130da800";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1>Unit 4 Nemeth Code Switch Indicators</h1>
+</header>
+<p>When a text is transcribed into braille, it is read as Unified English Braille (UEB). When mathematical material occurs within the UEB code, the non-technical material follows the UEB rules while the mathematical or technical material follows the Nemeth Code. Code switch indicators are used to indicate when text is to be read in UEB and when it is to be read in Nemeth Code.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 79%"/>
+<col style="width: 20%"/>
+</colgroup>
+
+<tr>
+<td>Opening Nemeth Code Indicator</td>
+<td><span class="braille">&#x2838;&#x2829;</span></td>
+</tr>
+
+
+<tr>
+<td>Nemeth Code Terminator</td>
+<td><span class="braille">&#x2838;&#x2831;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h1 id="rules-for-nemeth-code-switch-indicators">Rules for Nemeth Code Switch indicators</h1>
+<p>* Switch to Nemeth Code for mathematical or technical material.</p>
+<p>* There must be one space between the indicator and the Nemeth Code that it is enclosing.</p>
+<p>* No UEB symbols are used within the Nemeth Code switch indicators.</p>
+<p>* No grade 2 contractions are used within the Nemeth Code switch indicators.</p>
+
+<h1 id="examples">Examples:</h1>
+<p>Find the sum of 56+32.</p>
+<p><span class="braille">&#x2820;&#x280B;&#x2814;&#x2819;&#x2800;&#x282E;&#x2800;&#x280e;&#x2825;&#x280d;&#x2800;&#x2837;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x283C;&#x2822;&#x2816;&#x282C;&#x2812;&#x2806;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2832;</span></p>
+
+<p>To find the volume of the box, multiply 5x5x5.</p>
+<p><span class="braille">&#x2820;&#x281E;&#x2815;&#x2800;&#x280B;&#x2814;&#x2819;&#x2800;&#x282E;&#x2800;&#x2827;&#x2815;&#x2807;&#x2825;&#x280d;&#x2811;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x2803;&#x2815;&#x282D;&#x2804;&#x280d;&#x2825;&#x2807;&#x281E;&#x280A;&#x280f;&#x2807;&#x283D;</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x283C;&#x2822;&#x2808&#x2821;&#x2822;&#x2808&#x2821;&#x2822;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2832;</span></p>
+
+<p>Is twenty-five times five the same as 125÷25?</p>
+<p><span class="braille">&#x2820;&#x280A;&#x280e;&#x2800;&#x281E;&#x283A;&#x2822;&#x281E;&#x283D;&#x2824;&#x280B;&#x280A;&#x2827;&#x2811;&#x2800;&#x2810;&#x281E;&#x280e;</span><span class="brlemphasis"><span class="braille">&#x2800;</span></span><span class="braille">&#x280B;&#x280A;&#x2827;&#x2811;</span><span class="brlemphasis"><span class="braille">&#x2800;</span></span><span class="braille">&#x282E;&#x2800;&#x280e;&#x2801;&#x280d;&#x2811;&#x2800;&#x2835;</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x283C;&#x2802;&#x2806;&#x2822;&#x2828;&#x280C;&#x2806;&#x2822;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2826;</span></p>
+<p>* Avoid splitting up a math problem by bringing the whole math problem to the following line.</p>
+
+<h1 id="the-single-word-switch-indicator">The Single Word Switch Indicator:</h1>
+<p>A single word switch indicator is used within the opening and terminating Nemeth Code switch indicators to signal a single word switch to UEB.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 76%"/>
+<col style="width: 23%"/>
+</colgroup>
+
+<tr>
+<td>Single Word Switch Indicator</td>
+<td><span class="braille">&#x2820;&#x2804;</span></td>
+</tr>
+
+
+
+</table>
+
+<br/>
+<p>When a single word occurs between two math expressions, the single word indicator is placed in front of the word to signal a switch to UEB. The single word switch to UEB is terminated by the next empty space and the phrase returns to Nemeth Code. This is to avoid too many code switch indicators from being used.</p>
+
+<h1 id="examples-1">Examples:</h1>
+<p>Are 3+3 and 2+2+2 the same?</p>
+<p><span class="braille">&#x2820;&#x281C;&#x2811;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x283C;&#x2812;&#x282C;&#x2812;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2820;&#x2804;</span></span><span class="braille">&#x282F;&#x2800;&#x283C;&#x2806;&#x282C;&#x2806;&#x282C;&#x2806;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2800;&#x282E;&#x2800;&#x280e;&#x2801;&#x280d;&#x2811;&#x2826;</span></p>
+
+<p>What is 75% of 30?</p>
+<p><span class="braille">&#x2820;&#x2831;&#x2801;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x283C;&#x2836;&#x2822;&#x2808&#x2834;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2820;&#x2804;</span></span><span class="braille">&#x2837;&#x2800;&#x283C;&#x2812;&#x2834;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2826;</span></p>
+
+<p>Exception: When a single word is used as a mathematical operation (such as "and" for plus or "of" for multiply) within a mathematical expression, the single switch indicator is not used because the word is part of the expression rather than part of the narrative.</p>
+
+<h1 id="example"> Example:</h1>
+<p><strong> </strong>Calculate 75%<span class="brlemphasis"> of </span>30 = ____</p>
+<p> <span class="braille">&#x2820;&#x2809;&#x2801;&#x2807;&#x2809;&#x2825;&#x2807;&#x2801;&#x281E;&#x2811;&#x2800;&#x2838;&#x2829;&#x2800;&#x283C;&#x2836;&#x2822;&#x2808&#x2834;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2815;&#x280B;</span></span><span class="braille">&#x2800;&#x283C;&#x2812;&#x2834;&#x2800;&#x2828;&#x2805;&#x2800;&#x2824;&#x2824;&#x2824;&#x2824;&#x2800;&#x2838;&#x2831;</span></p>
+
+<p>When two words appear between two mathematical expressions, A single word switch indicator is not used. The Nemeth Code mode is terminated and reopened before the second mathematical expression.</p>
+
+<h1 id="example-1">Example:</h1>
+<p>2x2x2x2 is not 2x4.</p>
+<p><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x283C;&#x2806;&#x2808&#x2821;&#x2806;&#x2808&#x2821;&#x2806;&#x2808&#x2821;&#x2806;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2800;&#x280A;&#x280e;&#x2800;&#x281D;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span><span class="braille">&#x2800;&#x283C;&#x2806;&#x2808&#x2821;&#x2832;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span><span class="braille">&#x2832;</span></p>
+<p>* Notice that a single word switch indicator cannot be used. Nemeth mode is terminated and reopened.</p>
+
+<h1 id="numbered-lists">Numbered Lists</h1>
+<p>When a series of math expressions or equations are listed with numbers or letters for identifiers, the entire series including the identifiers is transcribed in Nemeth to avoid switching in and out of Nemeth mode too often.</p>
+<p>The opening Nemeth Code indicator can either be placed at the end of a previous line of text, or alone on a line immediately above the Nemeth series. The closing Nemeth Code indicator should be placed by itself on the line immediately after the series of problems.</p>
+
+<h1 id="example-2">Example:</h1>
+<p>Find the product.</p>
+<p>1. 5x5 =</p>
+<p>2. 5x6 =</p>
+<p>3. 5x7 =</p>
+<p>4. 5x8 =</p>
+<p><span class="braille">&#x2820;&#x280B;&#x2814;&#x2819;&#x2800;&#x282E;&#x2800;&#x280f;&#x2817;&#x2815;&#x2819;&#x2825;&#x2809;&#x281E;&#x2832;</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2838;&#x2829;</span></span></p>
+<p><span class="braille">&#x283C;&#x2802;&#x2838;&#x2832;&#x2800;&#x283C;&#x2822;&#x2808&#x2821;&#x2822;&#x2800;&#x2828;&#x2805;</span></p>
+<p><span class="braille">&#x283C;&#x2806;&#x2838;&#x2832;&#x2800;&#x283C;&#x2822;&#x2808&#x2821;&#x2816;&#x2800;&#x2828;&#x2805;</span></p>
+<p><span class="braille">&#x283C;&#x2812;&#x2838;&#x2832;&#x2800;&#x283C;&#x2822;&#x2808&#x2821;&#x2836;&#x2800;&#x2828;&#x2805;</span></p>
+<p><span class="braille">&#x283C;&#x2832;&#x2838;&#x2832;&#x2800;&#x283C;&#x2822;&#x2808&#x2821;&#x2826;&#x2800;&#x2828;&#x2805;</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2838;&#x2831;</span></span></p>
+
+<h1 id="brain-boost">Brain Boost</h1>
+<h2 id="when-to-switch">When to Switch?</h2>
+
+<p>In 2014, the Braille Authority of North America (BANA) made the decision that when Nemeth Code is to be used for math and technical notation, the math and technical notation would be transcribed in Nemeth Code and surrounding text would be presented in UEB. Although this is the standard today, braille readers must consider that technical material written before this time was transcribed purely in Nemeth Code.<span class="brlemphasis"><strong> </strong></span></p>
+
+<p>Also, careful consideration must be given to the extent that Nemeth Code switch indicators are used. Although the above is the prescribed method for embedding Nemeth Code into literary UEB code, the extent to which the code switches back and forth is at the discretion of the transcriber based on each individual situation.</p>
+
+<p>There are three acceptable ways that technical material is transcribed into Nemeth Code:</p>
+
+
+<p>1) Any math expression, equation, or symbol is transcribed in Nemeth Code. Any literary text surrounding the math expression, equation, or symbol is transcribed in UEB literary braille. Code switch indicators signal when to move in and out of Nemeth Code.</p>
+
+<p>2) Math expressions, equations, and symbols are transcribed in Nemeth Code and surrounding literary text is transcribed in literary UEB braille, <strong>but</strong> single word switch indicators are not used. Words that appear between math expressions are transcribed according to Nemeth rules using uncontracted braille.</p>
+
+<p>3) An entire block of text is set apart as Nemeth Code. As with the numbered list above, the opening Nemeth Code indicator can either be placed at the end of a previous line of text, or alone on the following line, and the closing Nemeth Code indicator is placed by itself on the line immediately following the block of Nemeth text. All Nemeth Code rules apply, including the use of uncontracted braille.</p>
+
+<p><strong>Important: </strong>Consider the nature of the problems and maintain consistency throughout the text.</p>
+
+    <br /><br /><div><a href="/nemeth/practice/3b">Previous</a> - <a href="/nemeth/practice/4">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

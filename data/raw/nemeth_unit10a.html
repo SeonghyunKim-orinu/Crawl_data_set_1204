@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="DHjrkCva5pa5811TXmawg6gtuobgCR2HgQfAfq96">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"DHjrkCva5pa5811TXmawg6gtuobgCR2HgQfAfq96"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="e6ecc622-abac-44aa-a0e3-67681640a7c5">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="e6ecc622-abac-44aa-a0e3-67681640a7c5";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1>Unit 10 Typeform Indicators</h1>
+</header>
+
+<h1 id="typeface">Typeface</h1>
+<p>Mathematics and other technical material often contain modified fonts for numbers, letters, or other symbols, such as bold, italics, script, or sanserif. </p>
+<p>If the font modification is used simply as a visual device (such as variables that are written in italics) the typeface is disregarded because the modified font has no mathematical significance. However, when the modified font has mathematical significance, the typeface must be identified. </p>
+<p>In Nemeth Code, the typeface is identified by placing a typeform indicator directly in front of the number, letter, or symbol that has been modified.</p>
+<p>* Note: There is no underline typeform in Nemeth Code.</p>
+
+<h1 id="typeform-indicators">Typeform Indicators</h1>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 67%"/>
+<col style="width: 32%"/>
+</colgroup>
+
+<tr>
+<td>Bold</td>
+<td><span class="braille">&#x2838;</span></td>
+</tr>
+
+
+<tr>
+<td>Italic</td>
+<td><span class="braille">&#x2828;</span></td>
+</tr>
+<tr>
+<td>Script</td>
+<td><span class="braille">&#x2808</span></td>
+</tr>
+<tr>
+<td>Sanserif</td>
+<td><span class="braille">&#x2820;&#x2828;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h1 id="typeforms-with-numbers">Typeforms with Numbers</h1>
+<p>When a number is modified by a typeform, the numeric indicator must be used. The typeform indicator is placed in front of the numeric indicator before a number or decimal.</p>
+<h1 id="examples">Examples:</h1>
+<p><strong>5</strong></p>
+<p><span class="brlemphasis"><span class="braille">&#x2838;&#x283C;</span></span><span class="braille">&#x2822;</span></p>
+<p><em>.67</em></p>
+<p><span class="brlemphasis"><span class="braille">&#x2828;&#x283C;</span></span><span class="braille">&#x2828;&#x2816;&#x2836;</span></p>
+<p><span style="font-family:brush script mt, cursive;"> 7</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2808&#x283C;</span></span><span class="braille">&#x2836;</span></p>
+<p>8</p>
+<p><span class="brlemphasis"><span class="braille">&#x2820;&#x2828;&#x283C;</span></span><span class="braille">&#x2826;</span></p>
+<h1 id="extent-with-numbers">Extent with Numbers</h1>
+<p>The typeform modification extends through each digit of the number until it reaches the next empty space or until its effect is terminated by:</p>
+<p> 1) a second numeric indicator</p>
+<h1 id="examples-1">     Examples:</h1>
+<p>    <em>31</em>50</p>
+<p>  <span class="braille">&#x2828;&#x283C;&#x2812;&#x2802;</span><span class="brlemphasis"><span class="braille">&#x283C;</span></span><span class="braille">&#x2822;&#x2834;</span></p>
+<p>     1<strong>7</strong>8</p>
+<p>  <span class="braille">&#x283C;&#x2802;&#x2838;&#x283C;&#x2836;</span><span class="brlemphasis"><span class="braille">&#x283C;</span></span><span class="braille">&#x2826;</span></p>
+
+<p>2) a different typeform indicator</p>
+<h1 id="examples-2">     Examples:</h1>
+<p>    5<strong>6</strong><span class="brlemphasis">78</span> </p>
+<p>  <span class="braille">&#x283C;&#x2822;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x283C;</span></span><span class="braille">&#x2816;</span><span class="brlemphasis"><span class="braille">&#x2828;&#x283C;</span></span><span class="braille">&#x2836;&#x2826;</span></p>
+<p>* Notice that the bold typeform is terminated by the italic typeform.</p>
+
+<p><em>The next two examples are presented between code switch indicators.</em></p>
+
+<p>    5 < 5.1 therefore <strong>50</strong>0 < <strong>51</strong>0</p>
+<p>  <span class="braille">&#x2838;&#x2829;&#x2800;&#x283C;&#x2822;&#x2800;&#x2810;&#x2805;&#x2800;&#x283C;&#x2822;&#x2828;&#x2802;&#x2800;&#x2820;&#x2804;&#x2802;&#x282E;&#x283F;&#x2811;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x283C;</span></span><span class="braille">&#x2822;&#x2834;</span><span class="brlemphasis"><span class="braille">&#x283C;</span></span><span class="braille">&#x2834;&#x2800;&#x2810;&#x2805;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x283C;</span></span><span class="braille">&#x2822;&#x2802;</span><span class="brlemphasis"><span class="braille">&#x283C;</span></span><span class="braille">&#x2834;&#x2800;&#x2838;&#x2831;</span></p>
+<p>* Notice that the numeric indicator was used to terminate the effect of the bold indicator.</p>
+
+<p>    Find the place value of the numbers.</p>
+<p><span class="brlemphasis">    3</span>,<strong>4</strong>57; 3 = ?, 4 = ?</p>
+<p>  <span class="braille">&#x2820;&#x280B;&#x2814;&#x2819;&#x2800;&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x2809;&#x2811;&#x2800;&#x2827;&#x2801;&#x2807;&#x2825;&#x2811;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x281D;&#x2825;&#x280d;&#x2803;&#x283B;&#x280e;&#x2832;</span><br/>
+  <span class="braille">&#x2838;&#x2829;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2828;&#x283C;</span></span><span class="braille">&#x2812;&#x2820;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x283C;</span></span><span class="braille">&#x2832;</span><span class="brlemphasis"><span class="braille">&#x283C;</span></span><span class="braille">&#x2822;&#x2836;&#x2838;&#x2806;&#x2800;&#x283C;&#x2812;&#x2800;&#x2828;&#x2805;&#x2800;&#x283F;&#x2820;&#x2800;&#x283C;&#x2832;&#x2800;&#x2828;&#x2805;&#x2800;&#x283F;&#x2800;&#x2838;&#x2831;</span></p>
+<p>* Notice that the effect of the italics was terminated by the bold indicator, which was then terminated by a regular numeric indicator.</p>
+
+<h1 id="typeforms-with-letters">Typeforms with Letters</h1>
+<p>When a letter is modified by a typeform, the ELI must be used. The typeform indicator is placed in front of the ELI, before a letter.</p>
+
+<h1 id="examples-3">Examples:</h1>
+<p><strong>A</strong></p>
+<p><span class="brlemphasis"><span class="braille">&#x2838;&#x2830;</span></span><span class="braille">&#x2820;&#x2801;</span></p>
+<p><em>a</em></p>
+<p><span class="brlemphasis"><span class="braille">&#x2828;&#x2830;</span></span><span class="braille">&#x2801;</span></p>
+<p><span style="font-family:brush script mt, cursive;">A</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2808;&#x2830;</span></span><span class="braille">&#x2820;&#x2801;</span></p>
+<p>a</p>
+<p><span class="brlemphasis"><span class="braille">&#x2820;&#x2828;&#x2830;</span></span><span class="braille">&#x2801;</span></p>
+<h1 id="extent-with-letters">Extent with Letters</h1>
+<p>The typeform modification extends only to the letter that immediately follows it. In a sequence of modified letters, each individual letter must be preceded by its own typeform indicator.</p>
+<h1 id="examples-4"> Examples:</h1>
+<p><em>The next four examples are presented between code switch indicators.</em></p>
+
+<p>angle <span style="font-family:brush script mt, cursive;"> def </span></p>
+<p><span class="braille">&#x2838;&#x2829;&#x2800;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2808&#x2830;</span></span><span class="braille">&#x2819;</span><span class="brlemphasis"><span class="braille">&#x2808&#x2830;</span></span><span class="braille">&#x2811;</span><span class="brlemphasis"><span class="braille">&#x2808&#x2830;</span></span><span class="braille">&#x280B;&#x2800;&#x2838;&#x2831;</span></p>
+<strong>G</strong>reatest <strong>C</strong>ommon <strong>D</strong>enominator of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>7</mn><mn>8</mn></mfrac><annotation encoding="application/x-tex">\frac{7}{8}</annotation></semantics></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mfrac><mn>9</mn><mn>10</mn></mfrac><annotation encoding="application/x-tex">\frac{9}{10}</annotation></semantics></math> = 2
+<p><span class="braille">&#x2838;&#x2829;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2830;</span></span><span class="braille">&#x2820;&#x281B;&#x2817;&#x2811;&#x2801;&#x281E;&#x2811;&#x280e;&#x281E;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2830;</span></span><span class="braille">&#x2820;&#x2809;&#x2815;&#x280d;&#x280d;&#x2815;&#x281D;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2830;</span></span><span class="braille">&#x2820;&#x2819;&#x2811;&#x281D;&#x2815;&#x280d;&#x280A;&#x281D;&#x2801;&#x281E;&#x2815;&#x2817;</span><br/>
+<span class="braille">&#x2820;&#x2804;&#x2837;&#x2800;&#x2839;&#x2836;&#x280C;&#x2826;&#x283C;&#x2820;&#x2800;&#x2839;&#x2814;&#x280C;&#x2802;&#x2834;&#x283C;&#x2800;&#x2828;&#x2805;&#x2800;&#x283C;&#x2806;&#x2800;&#x2838;&#x2831;</span></p>
+
+<p>triangle abc = triangle <em>abc</em></p>
+<p><span class="braille">&#x2838;&#x2829;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x2801;&#x2803;&#x2809;&#x2800;&#x2828;&#x2805;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2828;&#x2830;</span></span><span class="braille">&#x2801;</span><span class="brlemphasis"><span class="braille">&#x2828;&#x2830;</span></span><span class="braille">&#x2803;</span><span class="brlemphasis"><span class="braille">&#x2828;&#x2830;</span></span><span class="braille">&#x2809;&#x2800;&#x2838;&#x2831;</span></p>
+
+<p>Compare line E<strong>F</strong> to line E<strong>G</strong>.</p>
+<p><span class="braille">&#x2820;&#x2809;&#x2815;&#x280d;&#x280f;&#x281C;&#x2811;&#x2800;&#x2838;&#x2829;&#x2800;&#x2807;&#x280A;&#x281D;&#x2811;&#x2800;&#x2820;&#x2811;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2830;</span></span><span class="braille">&#x2820;&#x280B;&#x2800;&#x2820;&#x2804;&#x281E;&#x2815;&#x2800;&#x2807;&#x280A;&#x281D;&#x2811;&#x2800;&#x2820;&#x2811;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2830;</span></span><span class="braille">&#x2820;&#x281B;</span><br/>
+<span class="braille">&#x2838;&#x2831;&#x2832;</span> </p>
+
+<h1 id="brain-boost">Brain Boost</h1>
+<p>Although most modified words or phrases requiring a typeform modification will be transcribed in UEB, if an entire page is transcribed in Nemeth Code, the Nemeth Code indicators for modifying a word or phrase may be used.</p>
+
+<h1 id="typeform-for-words-or-phrases">Typeform for Words or Phrases</h1>
+<p>When it is mathematically significant to modify a word or phrase, the word or phrase is enclosed in a pair of opening and closing typeform indicators. This applies only to bold and italic. The word or phrase indicator for typeforms is dot 6, dot 3, and it is placed directly in front of the opening indicator and directly after the closing indicator. A space is left between the indicators and the word or phrase.</p>
+
+<h1 id="word-or-phrase-typeform-indicators">Word or Phrase Typeform Indicators</h1>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 53%"/>
+<col style="width: 24%"/>
+<col style="width: 22%"/>
+</colgroup>
+
+<tr>
+<td>Opening/closing Boldface Indicator</td>
+<td><span class="braille">&#x2820;&#x2804;&#x2838;</span></td>
+<td><span class="braille">&#x2838;&#x2820;&#x2804;</span></td>
+</tr>
+
+
+<tr>
+<td>Opening/Closing Italic Indicator</td>
+<td><span class="braille">&#x2820;&#x2804;&#x2828;</span></td>
+<td><span class="braille">&#x2828;&#x2820;&#x2804;</span></td>
+</tr>
+
+</table>
+
+<br/>
+
+<h1 id="examples-5">Examples:</h1>
+
+<p>4x<sup>2</sup>+5x<sup>2</sup> are combined because the x<sup>2</sup>'s = <strong>like terms</strong></p>
+<p> <span class="braille">&#x2838;&#x2829;&#x2800;&#x283C;&#x2832;&#x282D;&#x2818;&#x2806;&#x2810;&#x282C;&#x2822;&#x282D;&#x2818;&#x2806;&#x2800;&#x2838;&#x2831;&#x2800;&#x281C;&#x2811;&#x2800;&#x2809;&#x2815;&#x280d;&#x2803;&#x2814;&#x282B;&#x2800;&#x2806;&#x2809;&#x2800;&#x282E;&#x2800;&#x2838;&#x2829;</span></p>
+<p><span class="braille">&#x282D;&#x2818;&#x2806;&#x2838;&#x2804;&#x280e;&#x2800;&#x2828;&#x2805;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2820;&#x2804;&#x2838;</span></span><span class="braille">&#x2800;&#x2807;&#x280A;&#x2805;&#x2811;&#x2800;&#x281E;&#x2811;&#x2817;&#x280d;&#x280e;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2820;&#x2804;</span></span><span class="braille">&#x2800;&#x2838;&#x2831;</span></p>
+
+<p>How many hours in one week? <em>1 d. = 24 hrs. 7x24 = ?</em></p>
+<p><span class="braille">&#x2820;&#x2813;&#x282A&#x2800;&#x2838;&#x280d;&#x2800;&#x2813;&#x2833&#x2817;&#x280e;&#x2800;&#x2814;&#x2800;&#x2810;&#x2815;&#x2800;&#x283A;&#x2811;&#x2811;&#x2805;&#x2826;&#x2800;&#x2838;&#x2829;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x2820;&#x2804;&#x2828;</span></span><span class="braille">&#x2800;&#x283C;&#x2802;&#x2800;&#x2819;&#x2832;&#x2800;&#x2828;&#x2805;</span></p>
+<p><span class="braille">&#x283C;&#x2806;&#x2832;&#x2800;&#x2813;&#x2817;&#x280e;&#x2832;&#x2800;&#x283C;&#x2836;&#x2808;&#x2821;&#x2806;&#x2832;&#x2800;&#x2828;&#x2805;&#x2800;&#x283F;</span><span class="brlemphasis"><span class="braille">&#x2800;&#x2828;&#x2820;&#x2804;</span></span><span class="braille">&#x2800;&#x2838;&#x2831;</span></p>
+
+    <br /><br /><div><a href="/nemeth/practice/9">Previous</a> - <a href="/nemeth/practice/10">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

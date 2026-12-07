@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="qFfEUMZz6raxBKvAIvNUBLBVEuPlHp4Q0LKSbK1s">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"qFfEUMZz6raxBKvAIvNUBLBVEuPlHp4Q0LKSbK1s"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="72250251-ad21-4fcb-b8f2-59e3da11df6b">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="72250251-ad21-4fcb-b8f2-59e3da11df6b";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>So Many Strings
+
+ATOS 7.46</h1>
+
+<p>Word Count: 594</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p><div class="braille">&#x2820;&#x280e;&#x2800;&#x2820;&#x2838;&#x280d;&#x2800;&#x2820;&#x280C;&#x2817;&#x282C;&#x280e;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2820;&#x2803;&#x283D;&#x2800;&#x2820;&#x2817;&#x2825;&#x280C;&#x283D;&#x2800;&#x2820;&#x280f;&#x283B;&#x2811;&#x2835;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2820;&#x2810;&#x2815;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x280d;&#x2815;&#x280C;&#x2800;&#x2801;&#x281D;&#x2809;&#x280A;&#x2822;&#x281E;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x280e;&#x2800;&#x2810;&#x2805;&#x281D;&#x2800;&#x281E;&#x2815;&#x2800;&#x280d;&#x2801;&#x281D;<br />
+</div></p>
+<p><div class="braille">&#x280A;&#x280e;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2832;&#x2800;&#x2820;&#x280B;&#x2800;&#x282D;&#x280e;&#x2800;&#x280d;&#x2815;&#x280C;&#x2800;&#x2803;&#x2801;&#x280e;&#x280A;&#x2809;&#x2800;&#x283F;&#x280d;&#x2802;&#x2800;&#x2801;&#x2800;&#x280C;&#x2817;&#x282C;<br />
+</div></p>
+<p><div class="braille">&#x280C;&#x2817;&#x2811;&#x281E;&#x2821;&#x282B;&#x2800;&#x2815;&#x281D;&#x2800;&#x2801;&#x2800;&#x2813;&#x2825;&#x281D;&#x281E;&#x282C;&#x2800;&#x2803;&#x282A;&#x2800;&#x282F;&#x2800;&#x280f;&#x2807;&#x2825;&#x2809;&#x2805;&#x282B;&#x2802;&#x2800;&#x281E;&#x2815;&#x2800;&#x282D;&#x280e;&#x2800;&#x280d;&#x2815;&#x280C;<br />
+</div></p>
+<p><div class="braille">&#x2801;&#x2819;&#x2827;&#x2828;&#x2811;&#x2819;&#x2800;&#x283F;&#x280d;&#x2802;&#x2800;&#x2835;&#x2800;&#x2838;&#x280d;&#x2800;&#x2835;&#x2800;&#x283C;&#x2819;&#x281B;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x283E;&#x2800;&#x280f;&#x282B;&#x2801;&#x2807;&#x280e;&#x2800;&#x281E;&#x2815;<br />
+</div></p>
+<p><div class="braille">&#x2801;&#x2819;&#x281A;&#x2825;&#x280C;&#x2800;&#x280f;&#x280A;&#x281E;&#x2821;&#x2811;&#x280e;&#x2800;&#x2815;&#x281D;&#x2800;&#x2801;&#x2800;&#x2812;&#x2809;&#x283B;&#x281E;&#x2800;&#x2815;&#x2817;&#x2800;&#x280e;&#x283D;&#x280d;&#x280f;&#x2813;&#x2815;&#x281D;&#x280A;&#x2809;&#x2800;&#x2813;&#x281C;&#x280f;&#x2802;<br />
+</div></p>
+<p><div class="braille">&#x282E;&#x2800;&#x2812;&#x2809;&#x2811;&#x280f;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;&#x282E;&#x2800;&#x280e;&#x2801;&#x280d;&#x2811;&#x2832;&#x2800;&#x2820;&#x280e;&#x2810;&#x2811;&#x2801;&#x2807;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x281C;&#x2811;&#x2800;&#x281E;&#x2825;&#x281D;&#x282B;<br />
+</div></p>
+<p><div class="braille">&#x281E;&#x2815;&#x2800;&#x2819;&#x280A;&#x2816;&#x283B;&#x2822;&#x281E;&#x2800;&#x281D;&#x2815;&#x281E;&#x2811;&#x280e;&#x2800;&#x282F;&#x2800;&#x280f;&#x2807;&#x2825;&#x2809;&#x2805;&#x282B;&#x2800;&#x283E;&#x2800;&#x282E;&#x2800;&#x280B;&#x282C;&#x283B;&#x280e;&#x2800;&#x281E;&#x2815;<br />
+</div></p>
+<p><div class="braille">&#x2809;&#x2817;&#x2802;&#x281E;&#x2811;&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2802;&#x2800;&#x2815;&#x2817;&#x2800;&#x280e;&#x280A;&#x280d;&#x280A;&#x2807;&#x281C;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x280e;&#x2802;<br />
+</div></p>
+<p><div class="braille">&#x2813;&#x2800;&#x2803;&#x2811;&#x2822;&#x2800;&#x2825;&#x280e;&#x282B;&#x2800;&#x283F;&#x2800;&#x283A;&#x2815;&#x2817;&#x2829;&#x280A;&#x280f;&#x2800;&#x282F;&#x2800;&#x2822;&#x281E;&#x283B;&#x281E;&#x2801;&#x2814;&#x2830;&#x281E;&#x2800;&#x283F;&#x2800;&#x2839;&#x2833;&#x280e;&#x282F;&#x280e;&#x2800;&#x2837;<br />
+</div></p>
+<p><div class="braille">&#x283D;&#x2811;&#x281C;&#x280e;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2820;&#x2803;&#x280A;&#x2803;&#x2807;&#x280A;&#x2809;&#x2801;&#x2807;&#x2800;&#x2820;&#x2805;&#x282C;&#x2800;&#x2820;&#x2819;&#x2801;&#x2827;&#x280A;&#x2819;&#x2800;&#x283A;&#x2817;&#x2815;&#x281E;&#x2811;&#x2800;&#x2838;&#x280d;<br />
+</div></p>
+<p><div class="braille">&#x2827;&#x283B;&#x280e;&#x2811;&#x280e;&#x2800;&#x2814;&#x2800;&#x280f;&#x2817;&#x2801;&#x280A;&#x280e;&#x2811;&#x2800;&#x2837;&#x2800;&#x2826;&#x2800;&#x2820;&#x281B;&#x2815;&#x2819;&#x2800;&#x2831;&#x2800;&#x2836;&#x2800;&#x280e;&#x2825;&#x281D;&#x281B;&#x2800;&#x283E;&#x2800;&#x282E;<br />
+</div></p>
+<p><div class="braille">&#x2813;&#x281C;&#x280f;&#x2832;&#x2800;&#x2826;&#x2820;&#x280f;&#x280e;&#x2801;&#x2807;&#x280d;&#x2800;&#x283C;&#x2819;&#x2809;&#x2812;&#x283C;&#x2819;&#x2800;&#x2820;&#x282E;&#x281D;&#x2800;&#x283A;&#x2800;&#x2820;&#x280A;&#x2800;&#x281B;&#x2800;&#x2825;&#x281D;&#x281E;&#x2815;<br />
+</div></p>
+<p><div class="braille">&#x282E;&#x2800;&#x2801;&#x2807;&#x281E;&#x281C;&#x2800;&#x2837;&#x2800;&#x2820;&#x281B;&#x2815;&#x2819;&#x2802;&#x2800;&#x2820;&#x2825;&#x281D;&#x281E;&#x2815;&#x2800;&#x2820;&#x281B;&#x2815;&#x2819;&#x2800;&#x280d;&#x283D;&#x2800;&#x2811;&#x282D;&#x2809;&#x2811;&#x282B;&#x282C;&#x2800;&#x281A;&#x2815;&#x283D;&#x2806;<br />
+</div></p>
+<p><div class="braille">&#x2820;&#x282F;&#x2800;&#x2818;&#x2825;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x283A;&#x2800;&#x2820;&#x280A;&#x2800;&#x280f;&#x2817;&#x2801;&#x280A;&#x280e;&#x2811;&#x2800;&#x282E;&#x2811;&#x2802;&#x2800;&#x2820;&#x2815;&#x2800;&#x2820;&#x281B;&#x2815;&#x2819;&#x2802;&#x2800;&#x280d;&#x283D;<br />
+</div></p>
+<p><div class="braille">&#x2820;&#x281B;&#x2815;&#x2819;&#x2832;&#x2834;&#x2800;&#x2810;&#x2823;&#x2820;&#x2820;&#x2801;&#x280e;&#x2827;&#x2810;&#x281C;&#x2800;&#x2820;&#x2815;&#x282E;&#x2817;&#x2800;&#x2801;&#x281D;&#x2809;&#x280A;&#x2822;&#x281E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2824;&#x2807;<br />
+</div></p>
+<p><div class="braille">&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x280e;&#x2800;&#x2836;&#x2800;&#x280B;&#x2828;&#x2819;&#x2800;&#x2814;&#x2800;&#x2820;&#x2825;&#x2817;&#x2802;&#x2800;&#x2807;&#x2815;&#x2809;&#x2801;&#x281E;&#x282B;&#x2800;&#x2814;&#x2800;&#x280d;&#x2815;&#x2819;&#x283B;&#x281D;&#x2800;&#x2810;&#x2819;<br />
+</div></p>
+<p><div class="braille">&#x2820;&#x280A;&#x2817;&#x2801;&#x281F;&#x2800;&#x2831;&#x2800;&#x281C;&#x2811;&#x2800;&#x2839;&#x2810;&#x2833;&#x2800;&#x281E;&#x2815;&#x2800;&#x2819;&#x2801;&#x281E;&#x2811;&#x2800;&#x2803;&#x2801;&#x2809;&#x2805;&#x2800;&#x281E;&#x2815;&#x2800;&#x283C;&#x2803;&#x2811;&#x281A;&#x281A;<br />
+</div></p>
+<p><div class="braille">&#x2820;&#x2803;&#x2832;&#x2820;&#x2809;&#x2832;&#x2800;&#x2820;&#x2839;&#x2833;&#x2823;&#x2800;&#x282D;&#x2800;&#x280d;&#x280A;&#x2823;&#x281E;&#x2800;&#x2806;&#x2800;&#x281C;&#x281B;&#x2825;&#x282B;&#x2800;&#x281E;&#x2800;&#x2820;&#x2819;&#x2801;&#x2827;&#x280A;&#x2819;&#x2804;&#x280e;&#x2800;&#x2813;&#x281C;&#x280f;<br />
+</div></p>
+<p><div class="braille">&#x2834;&#x2800;&#x281D;&#x2800;&#x282E;&#x2800;&#x280e;&#x2801;&#x280d;&#x2811;&#x2800;&#x2835;&#x2800;&#x2833;&#x2817;&#x2800;&#x2813;&#x281C;&#x280f;&#x280e;&#x2800;&#x281E;&#x2819;&#x2802;&#x2800;&#x282E;&#x2800;&#x280A;&#x2819;&#x2811;&#x2801;&#x2800;&#x280A;&#x280e;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x280A;&#x280d;&#x280A;&#x2807;&#x281C;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x281C;&#x2811;&#x2800;&#x281E;&#x2825;&#x281D;&#x282B;&#x2800;&#x281E;&#x2815;&#x2800;&#x2801;&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x2801;&#x2807;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x2809;&#x2801;&#x2807;&#x2811;&#x2800;&#x282F;&#x2800;&#x280f;&#x2807;&#x2825;&#x2809;&#x2805;&#x282B;&#x2800;&#x283E;&#x2800;&#x280B;&#x282C;&#x283B;&#x280e;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2827;&#x280A;&#x2803;&#x2817;&#x2801;&#x281E;&#x282C;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;<br />
+</div></p>
+<p><div class="braille">&#x281C;&#x2811;&#x2800;&#x280d;&#x2801;&#x2819;&#x2811;&#x2800;&#x2807;&#x2833;&#x2819;&#x283B;&#x2800;&#x2806;&#x2809;&#x2800;&#x282E;&#x283D;&#x2800;&#x2827;&#x280A;&#x2803;&#x2817;&#x2801;&#x281E;&#x2811;&#x2800;&#x282E;&#x2800;&#x283A;&#x2815;&#x2815;&#x2819;&#x2800;&#x2837;&#x2800;&#x2801;<br />
+</div></p>
+<p><div class="braille">&#x280e;&#x2828;&#x2819;&#x2800;&#x2803;&#x2815;&#x282D;&#x2800;&#x282F;&#x2800;&#x282E;&#x2800;&#x2801;&#x280A;&#x2817;&#x2800;&#x2814;&#x280e;&#x280A;&#x2819;&#x2811;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x2803;&#x2815;&#x282D;&#x2832;&#x2800;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2820;&#x282E;&#x2800;&#x2803;&#x2801;&#x280e;&#x280A;&#x2809;&#x2800;&#x283F;&#x280d;&#x2800;&#x2837;&#x2800;&#x2801;&#x2800;&#x280d;&#x2800;&#x280d;&#x2815;&#x2819;&#x283B;&#x281D;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x280B;&#x2807;&#x2801;&#x281E;<br />
+</div></p>
+<p><div class="braille">&#x283A;&#x2815;&#x2815;&#x2819;&#x2822;&#x2800;&#x2820;&#x280e;&#x2809;&#x2801;&#x2807;&#x2822;&#x2811;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x283E;&#x2800;&#x2801;&#x281D;&#x2800;&#x2811;&#x280d;&#x280f;&#x281E;&#x283D;&#x2800;&#x2809;&#x2822;&#x281E;&#x283B;&#x2832;<br />
+</div></p>
+<p><div class="braille">&#x2820;&#x282E;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x280B;&#x280A;&#x2807;&#x2807;&#x2800;&#x282E;&#x2800;&#x2809;&#x2822;&#x281E;&#x283B;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x2817;&#x2825;&#x281D;&#x281D;&#x282C;<br />
+</div></p>
+<p><div class="braille">&#x280f;&#x281C;&#x2801;&#x2807;&#x2807;&#x2811;&#x2807;&#x2800;&#x281E;&#x2815;&#x2800;&#x282E;&#x2800;&#x2807;&#x2830;&#x281B;&#x2811;&#x280C;&#x2800;&#x282B;&#x281B;&#x2811;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x2831;&#x2800;&#x280A;&#x280e;<br />
+</div></p>
+<p><div class="braille">&#x2809;&#x2801;&#x2807;&#x2807;&#x282B;&#x2800;&#x282E;&#x2800;&#x2809;&#x2815;&#x2807;&#x2825;&#x280d;&#x281D;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x281D;&#x2811;&#x282D;&#x281E;&#x2800;&#x2807;&#x2830;&#x281B;&#x2811;&#x280C;&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;&#x2800;&#x280A;&#x280e;&#x2800;&#x282E;<br />
+</div></p>
+<p><div class="braille">&#x2803;&#x2815;&#x282D;&#x2800;&#x2815;&#x2817;&#x2800;&#x280e;&#x2828;&#x2819;&#x2803;&#x2815;&#x281C;&#x2819;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2829;&#x2815;&#x2817;&#x281E;&#x2811;&#x280C;&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;&#x2800;&#x280A;&#x280e;&#x2800;&#x282E;&#x2800;&#x281D;&#x2811;&#x2809;&#x2805;<br />
+</div></p>
+<p><div class="braille">&#x282E;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x2801;&#x281E;&#x281E;&#x2801;&#x2821;&#x2800;&#x2810;&#x2813;&#x2800;&#x281E;&#x2815;&#x2800;&#x282E;&#x2800;&#x281E;&#x2825;&#x281D;&#x282C;&#x2800;&#x280f;&#x2811;&#x281B;&#x280e;&#x2832;&#x2800;&#x2820;&#x280A;&#x280d;&#x2801;&#x281B;&#x2814;&#x2811;<br />
+</div></p>
+<p><div class="braille">&#x2801;&#x2800;&#x2807;&#x281C;&#x281B;&#x2811;&#x2800;&#x280e;&#x2807;&#x280A;&#x2809;&#x2811;&#x2800;&#x2837;&#x2800;&#x280f;&#x280A;&#x2835;&#x2835;&#x2801;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x280f;&#x2815;&#x2814;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;&#x281E;&#x282A;&#x281C;&#x2819;&#x2800;&#x283D;<br />
+</div></p>
+<p><div class="braille">&#x282F;&#x2800;&#x282E;&#x2800;&#x2809;&#x2817;&#x2825;&#x280C;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x283A;&#x2801;&#x283D;&#x2800;&#x280B;&#x2800;&#x283D;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2809;&#x2817;&#x2825;&#x280C;&#x2800;&#x280A;&#x280e;&#x2800;&#x282E;&#x2800;&#x281D;&#x2811;&#x2809;&#x2805;<br />
+</div></p>
+<p><div class="braille">&#x2837;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2810;&#x2817;&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;&#x2800;&#x2837;&#x2800;&#x283D;&#x2817;&#x2800;&#x280e;&#x2807;&#x280A;&#x2809;&#x2811;&#x2800;&#x280A;&#x280e;&#x2800;&#x282E;&#x2800;&#x280e;&#x2828;&#x2819;<br />
+</div></p>
+<p><div class="braille">&#x2803;&#x2815;&#x282D;&#x2802;&#x2800;&#x282D;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x2807;&#x2807;&#x2800;&#x2829;&#x2815;&#x2817;&#x281E;&#x283B;&#x2800;&#x2839;&#x2801;&#x281D;&#x2800;&#x282E;&#x2800;&#x2807;&#x2811;&#x280B;&#x281E;&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;&#x2800;&#x2831;<br />
+</div></p>
+<p><div class="braille">&#x280A;&#x280e;&#x2800;&#x282E;&#x2800;&#x2809;&#x2815;&#x2807;&#x2825;&#x280d;&#x281D;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x280A;&#x280e;&#x2800;&#x2817;&#x2833;&#x2823;&#x2807;&#x283D;&#x2800;&#x2839;&#x2800;&#x2829;&#x2801;&#x280f;&#x2811;&#x2802;&#x2800;&#x282F;<br />
+</div></p>
+<p><div class="braille">&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x2817;&#x2825;&#x281D;&#x2800;&#x280B;&#x2800;&#x282E;&#x2800;&#x281D;&#x2811;&#x2809;&#x2805;&#x2800;&#x282B;&#x281B;&#x2811;&#x2800;&#x2801;&#x281E;&#x2800;&#x2801;&#x281D;&#x2800;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x280C;&#x2817;&#x2801;&#x280A;&#x2823;&#x281E;<br />
+</div></p>
+<p><div class="braille">&#x2819;&#x282A;&#x281D;&#x2800;&#x281E;&#x2815;&#x2800;&#x282E;&#x2800;&#x280e;&#x2828;&#x2819;&#x2800;&#x2803;&#x2815;&#x282D;&#x2800;&#x2815;&#x281D;&#x2800;&#x283D;&#x2817;&#x2800;&#x2810;&#x2817;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;<br />
+</div></p>
+<p><div class="braille">&#x2811;&#x282D;&#x281E;&#x2817;&#x2811;&#x280d;&#x2811;&#x2800;&#x2810;&#x2817;&#x2800;&#x281C;&#x2811;&#x2800;&#x280d;&#x2821;&#x2800;&#x2829;&#x2815;&#x2817;&#x281E;&#x283B;&#x2800;&#x2839;&#x2801;&#x281D;&#x2800;&#x282E;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x2815;&#x281D;&#x2800;&#x283D;&#x2817;<br />
+</div></p>
+<p><div class="braille">&#x2807;&#x2811;&#x280B;&#x281E;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;&#x2800;&#x2807;&#x2811;&#x280B;&#x281E;&#x2800;&#x281C;&#x2811;&#x2800;&#x2807;&#x282A;&#x283B;&#x2800;&#x281D;&#x2815;&#x281E;&#x2811;&#x280e;&#x2800;&#x282F;&#x2800;&#x282E;<br />
+</div></p>
+<p><div class="braille">&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;&#x2800;&#x2810;&#x2817;&#x2800;&#x281C;&#x2811;&#x2800;&#x2813;&#x280A;&#x2823;&#x283B;&#x2832;&#x2800;&#x2820;&#x281E;&#x2815;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2802;<br />
+</div></p>
+<p><div class="braille">&#x280A;&#x280d;&#x2801;&#x281B;&#x2814;&#x2811;&#x2800;&#x281E;&#x2800;&#x282E;&#x2800;&#x280e;&#x2807;&#x280A;&#x2809;&#x2811;&#x2800;&#x2837;&#x2800;&#x280f;&#x280A;&#x2835;&#x2835;&#x2801;&#x2800;&#x280A;&#x280e;&#x2800;&#x280C;&#x282F;&#x282C;&#x2800;&#x2815;&#x281D;&#x2800;&#x282D;&#x280e;<br />
+</div></p>
+<p><div class="braille">&#x280f;&#x2815;&#x2814;&#x281E;&#x2802;&#x2800;&#x282F;&#x2800;&#x281E;&#x2800;&#x282E;&#x2800;&#x2810;&#x2817;&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;&#x2802;&#x2800;&#x2815;&#x2817;&#x2800;&#x280e;&#x2828;&#x2819;&#x2800;&#x2803;&#x2815;&#x282D;&#x2802;&#x2800;&#x280A;&#x280e;&#x2800;&#x2807;&#x2802;&#x281D;&#x282C;<br />
+</div></p>
+<p><div class="braille">&#x2815;&#x281D;&#x2800;&#x283D;&#x2817;&#x2800;&#x2829;&#x2833;&#x2807;&#x2819;&#x283B;&#x2832;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2820;&#x2813;&#x281C;&#x280f;&#x280e;&#x2800;&#x2809;&#x2815;&#x280d;&#x2811;&#x2800;&#x2814;&#x2800;&#x2801;&#x2807;&#x2807;&#x2800;&#x280e;&#x280A;&#x2835;&#x2811;&#x280e;&#x2802;&#x2800;&#x2810;&#x280e;&#x2800;&#x2803;&#x2801;&#x2807;&#x2828;&#x2811;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;<br />
+&#x280B;&#x2807;&#x2815;&#x2815;&#x2817;&#x2800;&#x2815;&#x2817;&#x2800;&#x2801;&#x2800;&#x280C;&#x282F;&#x2802;&#x2800;&#x282F;&#x2800;&#x2810;&#x280e;&#x2800;&#x281C;&#x2811;&#x2800;&#x280e;&#x280d;&#x2801;&#x2807;&#x2807;&#x2800;&#x2822;&#x2800;&#x281E;&#x2815;&#x2800;&#x280e;&#x280A;&#x281E;&#x2800;&#x2814;<br />
+&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x283B;&#x2804;&#x280e;&#x2800;&#x2807;&#x2801;&#x280f;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x283B;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x280e;&#x2800;&#x280e;&#x2802;&#x281E;&#x282B;&#x2832;&#x2800;&#x2820;&#x282E;<br />
+&#x2813;&#x281C;&#x280f;&#x2800;&#x280A;&#x280e;&#x2800;&#x2813;&#x2811;&#x2807;&#x2819;&#x2800;&#x283E;&#x2800;&#x282E;&#x2800;&#x2829;&#x281C;&#x280f;&#x2811;&#x280C;&#x2802;&#x2800;&#x2815;&#x2817;&#x2800;&#x280d;&#x2815;&#x280C;&#x2800;&#x2801;&#x2809;&#x2825;&#x281E;&#x2811;<br />
+&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x2815;&#x2817;&#x2800;&#x2809;&#x2815;&#x2817;&#x281D;&#x283B;&#x2800;&#x280f;&#x2815;&#x2814;&#x281E;&#x282C;&#x2800;&#x281E;&#x282A;&#x281C;&#x2819;&#x2800;&#x282E;&#x2800;&#x281B;&#x2817;&#x2828;&#x2819;&#x2800;&#x282F;&#x2800;&#x282E;&#x2800;&#x280e;&#x2828;&#x2819;<br />
+&#x2803;&#x2815;&#x282D;&#x2800;&#x2807;&#x2802;&#x281D;&#x282C;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x283B;&#x2804;&#x280e;&#x2800;&#x2810;&#x2817;&#x2800;&#x2829;&#x2833;&#x2807;&#x2819;&#x283B;&#x2832;&#x2800;&#x2820;&#x282E;<br />
+&#x2809;&#x2815;&#x2807;&#x2825;&#x280d;&#x281D;&#x2800;&#x280A;&#x280e;&#x2800;&#x2813;&#x2811;&#x2807;&#x2819;&#x2800;&#x2801;&#x283A;&#x2801;&#x283D;&#x2800;&#x280B;&#x2800;&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x283B;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x2829;&#x2815;&#x2817;&#x281E;&#x2811;&#x280C;<br />
+&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x281C;&#x2811;&#x2800;&#x2809;&#x2807;&#x2815;&#x280e;&#x2811;&#x280C;&#x2800;&#x281E;&#x2815;&#x2800;&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x283B;&#x2804;&#x280e;&#x2800;&#x2829;&#x2833;&#x2807;&#x2819;&#x283B;&#x2800;&#x282F;&#x2800;&#x282E;<br />
+&#x2807;&#x2830;&#x281B;&#x2811;&#x280C;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x281C;&#x2811;&#x2800;&#x2801;&#x283A;&#x2801;&#x283D;&#x2800;&#x280B;&#x2800;&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x283B;&#x2832;&#x2800;&#x2820;&#x282E;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x281C;&#x2811;<br />
+&#x280d;&#x2815;&#x280C;&#x2807;&#x283D;&#x2800;&#x2827;&#x283B;&#x281E;&#x280A;&#x2809;&#x2801;&#x2807;&#x2802;&#x2800;&#x282F;&#x2800;&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x283B;&#x2800;&#x280f;&#x2807;&#x2801;&#x2809;&#x2811;&#x280e;&#x2800;&#x2813;&#x283B;&#x2800;&#x2810;&#x2817;&#x2800;&#x2813;&#x282F;<br />
+&#x2815;&#x281D;&#x2800;&#x282E;&#x2800;&#x2810;&#x2817;&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2800;&#x282F;&#x2800;&#x282E;&#x2800;&#x2807;&#x2811;&#x280B;&#x281E;&#x2800;&#x2813;&#x282F;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;<br />
+&#x2807;&#x2811;&#x280B;&#x281E;&#x2832;&#x2800;&#x2820;&#x2825;&#x280e;&#x2825;&#x2801;&#x2807;&#x2807;&#x283D;&#x2802;&#x2800;&#x282E;&#x2800;&#x2810;&#x2817;&#x2800;&#x2813;&#x282F;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x280e;&#x2800;&#x282E;&#x2800;&#x2813;&#x280A;&#x2823;<br />
+&#x280C;&#x2817;&#x282C;&#x280e;&#x2802;&#x2800;&#x2809;&#x2807;&#x2815;&#x280e;&#x2811;&#x280C;&#x2800;&#x281E;&#x2815;&#x2800;&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x283B;&#x2804;&#x280e;&#x2800;&#x2829;&#x2833;&#x2807;&#x2819;&#x283B;&#x2800;&#x2815;&#x2817;&#x2800;&#x2813;&#x2802;&#x2819;&#x2802;<br />
+&#x282F;&#x2800;&#x282E;&#x2800;&#x2807;&#x2811;&#x280B;&#x281E;&#x2800;&#x2813;&#x282F;&#x2800;&#x2817;&#x2802;&#x2821;&#x2811;&#x280e;&#x2800;&#x2833;&#x2800;&#x281E;&#x2815;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x2800;&#x282E;&#x2800;&#x2807;&#x282A;&#x283B;&#x2800;&#x2807;&#x2830;&#x281B;&#x283B;<br />
+&#x280C;&#x2817;&#x282C;&#x280e;&#x2832;<br />
+</div></p>
+<p><div class="braille">&#x2800;&#x2800;&#x2820;&#x2801;&#x281D;&#x283D;&#x2800;&#x2805;&#x2814;&#x2819;&#x2800;&#x2837;&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x2800;&#x2809;&#x2800;&#x2806;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x282B;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2802;&#x2800;&#x282F;<br />
+</div></p>
+<p><div class="braille">&#x282D;&#x2800;&#x2813;&#x2801;&#x280e;&#x2800;&#x2803;&#x2811;&#x2822;&#x2800;&#x2825;&#x280e;&#x282B;&#x2800;&#x283F;&#x2800;&#x2809;&#x2822;&#x281E;&#x2825;&#x2817;&#x280A;&#x2811;&#x280e;&#x2800;&#x281E;&#x2815;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x2800;&#x2801;&#x281D;&#x283D;&#x2839;&#x282C;&#x2800;&#x280B;<br />
+</div></p>
+<p><div class="braille">&#x2809;&#x2807;&#x2801;&#x280e;&#x280e;&#x280A;&#x2809;&#x2801;&#x2807;&#x2800;&#x281E;&#x2815;&#x2800;&#x2819;&#x2828;&#x2811;&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x2802;&#x2800;&#x282F;&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x2800;&#x2837;<br />
+</div></p>
+<p><div class="braille">&#x283A;&#x2815;&#x2817;&#x2829;&#x280A;&#x280f;&#x2832;&#x2800;&#x2820;&#x283D;&#x2800;&#x280d;&#x2801;&#x283D;&#x2800;&#x2806;&#x2800;&#x280d;&#x2815;&#x280C;&#x2800;&#x280B;&#x2801;&#x280d;&#x280A;&#x2807;&#x280A;&#x281C;&#x2800;&#x283E;&#x2800;&#x282E;&#x2800;&#x280e;&#x2828;&#x2819;&#x2800;&#x2837;&#x2800;&#x2801;<br />
+</div></p>
+<p><div class="braille">&#x2813;&#x281C;&#x280f;&#x2800;&#x2831;&#x2822;&#x2800;&#x2839;&#x2814;&#x2805;&#x282C;&#x2800;&#x2837;&#x2800;&#x2819;&#x2817;&#x2802;&#x280d;&#x280e;&#x2800;&#x2815;&#x2817;&#x2800;&#x2801;&#x281D;&#x281B;&#x2811;&#x2807;&#x280e;&#x2800;&#x2814;&#x2800;&#x280d;&#x2815;&#x2827;&#x280A;&#x2811;&#x280e;<br />
+</div></p>
+<p><div class="braille">	&#x2815;&#x2817;&#x2800;&#x2815;&#x282E;&#x2817;&#x2800;&#x281E;&#x283D;&#x280f;&#x2811;&#x280e;&#x2800;&#x2837;&#x2800;&#x2829;&#x282A;&#x280e;&#x2832;<br />
+</div></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(594)">Reading Complete</buttton></div><br/>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4" />
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled>Submit</button>
+<br/>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br />Accuracy: --%</div>
+    <br />
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_d_so_many_strings.brl', ',s ,_m ,/r+s~  ,by ,ru/y ,p]ez~  ,&quot;o ( ! mo/ anci5t 9/ru;ts &quot;kn to man~is ! h>p4 ,f xs mo/ basic =m1 a /r+~/ret*$ on a hunt+ b[ & pluck$1 to xs mo/~adv.ed =m1 z _m z #dg /r+s ) p$als to~adju/ pit*es on a 3c]t or symphonic h>p1~! 3cept is ! same4 ,s&quot;eal /r+s >e tun$~to di6]5t notes & pluck$ ) ! f+]s to~cr1te music4 ,! h>p1 or simil> 9/ru;ts1~h be5 us$ = wor%ip & 5t]ta9;t = ?\\s&s (~ye>s4 ,! ,biblical ,k+ ,david wrote _m~v]ses 9 praise ( 8 ,god : 7 sung ) !~h>p4 8,psalm #dc3#d ,!n w ,i g unto~! alt> ( ,god1 ,unto ,god my exce$+ joy2~,& ^u ! h>p w ,i praise !e1 ,o ,god1 my~,god40 &quot;<,,asv&quot;> ,o!r anci5t h>p-l~9/ru;ts 7 f.d 9 ,ur1 locat$ 9 mod]n &quot;d~,iraq : >e ?&quot;\\ to date back to #bejj~,b4,c4 ,?\\< x mi<t 2 >gu$ t ,david\'s h>p~0 n ! same z \\r h>ps td1 ! idea is~simil>4 ,! /r+s >e tun$ to a musical~scale & pluck$ ) f+]s4 ,! vibrat+ /r+s~>e made l\\d] 2c !y vibrate ! wood ( a~s.d box & ! air 9side ( ! box4 ~  ,! basic =m ( a m mod]n h>p is a flat~wood5 ,scal5e triangle ) an empty c5t]4~,! /r+s fill ! c5t] ( ! triangle runn+~p>allel to ! l;ge/ $ge ( ! triangle : is~call$ ! column4 ,! next l;ge/ side is !~box or s.dbo>d4 ,! %orte/ side is ! neck~! /r+s atta* &quot;h to ! tun+ pegs4 ,imag9e~a l>ge slice ( pizza4 ,! po9t is t[>d y~& ! cru/ is away f y4 ,! cru/ is ! neck~( ! h>p4 ,! &quot;r side ( yr slice is ! s.d~box1 x is a ll %ort] ?an ! left side :~is ! column4 ,! h>p is r\\<ly ? %ape1 &~/r+s run f ! neck $ge at an angle /rai<t~d[n to ! s.d box on yr &quot;r4 ,! /r+s on !~extreme &quot;r >e m* %ort] ?an ! /r+s on yr~left4 ,! /r+s on ! left >e l[] notes & !~/r+s on ! &quot;r >e hi<]4 ,to play ! h>p1~imag9e t ! slice ( pizza is /&+ on xs~po9t1 & t ! &quot;r side1 or s.d box1 is l1n+~on yr %\\ld]4~  ,h>ps come 9 all sizes1 &quot;s bal.e on ! floor or a /&1 & &quot;s >e small 5 to sit 9 ! play]\'s lap4 ,! h>p] plays s1t$4 ,! h>p is held ) ! %>pe/1 or mo/ acute angle or corn] po9t+ t[>d ! gr.d & ! s.d box l1n+ on ! play]\'s &quot;r %\\ld]4 ,! column is held away f ! play]4 ,! %orte/ /r+s >e close/ to ! play]\'s %\\ld] & ! l;ge/ /r+s >e away f ! play]4 ,! /r+s >e mo/ly v]tical1 & ! play] places h] &quot;r h& on ! &quot;r side ( ! /r+s & ! left h& on ! left4 ,usually1 ! &quot;r h& plays ! hi< /r+s1 close/ to ! play]\'s %\\ld] or h1d1 & ! left h& r1*es \\ to play ! l[] l;g] /r+s4~  ,any k9d ( music c 2 play$ on ! h>p1 &~x has be5 us$ = c5turies to play any?+ f~classical to d.e music1 & music (~wor%ip4 ,y may 2 mo/ famili> ) ! s.d ( a~h>p :5 ?9k+ ( dr1ms or angels 9 movies~	or o!r types ( %[s4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_d_so_many_strings.txt', 'So Many Strings~  By Rusty Perez~  One of the most ancient instruments known to man is the harp. From its most basic form, a string stretched on a hunting bow and plucked, to its most advanced form, as many as 47 strings with pedals to adjust pitches on a concert or symphonic harp, the concept is the same. Several strings are tuned to different notes and plucked with the fingers to create music. The harp, or similar instruments, have been used for worship and entertainment for thousands of years. The Biblical King David wrote many verses in praise of his God which were sung with the harp. &quot; Psalm 43:4 Then will I go unto the altar of God, Unto God my exceeding joy; And upon the harp will I praise thee, O God, my God.&quot; (ASV) Other ancient harp-like instruments were found in Ur, located in modern day Iraq which are thought to date back to 2500 B.C. Though it might be argued that David\'s harp was not the same as our harps today, the idea is similar. The strings are tuned to a musical scale and plucked with fingers. The vibrating strings are made louder because they vibrate the wood of a sound box and the air inside of the box.~  The basic form of a more modern harp is a flat wooden Scalene triangle with an empty center. The strings fill the center of the triangle running parallel to the longest edge of the triangle which is called the column. The next longest side is the box or soundboard. The shortest side is the neck the strings attach here to the tuning pegs. Imagine a large slice of pizza. The point is toward you and the crust is away from you. The crust is the neck of the harp. The right side of your slice is the sound box, it is a little shorter than the left side which is the column. The harp is roughly this shape, and strings run from the neck edge at an angle straight down to the sound box on your right. The strings on the extreme right are much shorter than the strings on your left. The strings on the left are lower notes and the strings on the right are higher. To play the harp, imagine that the slice of pizza is standing on its point, and that the right side, or sound box, is leaning on your shoulder. ~  Harps come in all sizes, some balance on the floor or a stand, and some are small enough to sit in the player\'s lap. The harper plays seated. The harp is held with the sharpest, or most acute angle or corner pointing toward the ground and the sound box leaning on the player\'s right shoulder. The column is held away from the player. The shortest strings are closest to the player\'s shoulder and the longest strings are away from the player. The strings are mostly vertical, and the player places her right hand on the right side of the strings and the left hand on the left. Usually, the right hand plays the high strings, closest to the player\'s shoulder or head, and the left hand reaches out to play the longer lower strings.~  Any kind of music can be played on the harp, and it has been used for centuries to play anything from classical to dance music, and music of worship. You may be most familiar with the sound of a harp when thinking of dreams or angels in movies or other types of shows. ')">Download Answer</button>
+    </div>
+    <br/>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>So Many Strings</p><p style="text-indent: 1.5em;">  By Rusty Perez</p><p style="text-indent: 1.5em;">  One of the most ancient instruments known to man is the harp. From its most basic form, a string stretched on a hunting bow and plucked, to its most advanced form, as many as 47 strings with pedals to adjust pitches on a concert or symphonic harp, the concept is the same. Several strings are tuned to different notes and plucked with the fingers to create music. The harp, or similar instruments, have been used for worship and entertainment for thousands of years. The Biblical King David wrote many verses in praise of his God which were sung with the harp. " Psalm 43:4 Then will I go unto the altar of God, Unto God my exceeding joy; And upon the harp will I praise thee, O God, my God." (ASV) Other ancient harp-like instruments were found in Ur, located in modern day Iraq which are thought to date back to 2500 B.C. Though it might be argued that David's harp was not the same as our harps today, the idea is similar. The strings are tuned to a musical scale and plucked with fingers. The vibrating strings are made louder because they vibrate the wood of a sound box and the air inside of the box.</p><p style="text-indent: 1.5em;">  The basic form of a more modern harp is a flat wooden Scalene triangle with an empty center. The strings fill the center of the triangle running parallel to the longest edge of the triangle which is called the column. The next longest side is the box or soundboard. The shortest side is the neck the strings attach here to the tuning pegs. Imagine a large slice of pizza. The point is toward you and the crust is away from you. The crust is the neck of the harp. The right side of your slice is the sound box, it is a little shorter than the left side which is the column. The harp is roughly this shape, and strings run from the neck edge at an angle straight down to the sound box on your right. The strings on the extreme right are much shorter than the strings on your left. The strings on the left are lower notes and the strings on the right are higher. To play the harp, imagine that the slice of pizza is standing on its point, and that the right side, or sound box, is leaning on your shoulder. </p><p style="text-indent: 1.5em;">  Harps come in all sizes, some balance on the floor or a stand, and some are small enough to sit in the player's lap. The harper plays seated. The harp is held with the sharpest, or most acute angle or corner pointing toward the ground and the sound box leaning on the player's right shoulder. The column is held away from the player. The shortest strings are closest to the player's shoulder and the longest strings are away from the player. The strings are mostly vertical, and the player places her right hand on the right side of the strings and the left hand on the left. Usually, the right hand plays the high strings, closest to the player's shoulder or head, and the left hand reaches out to play the longer lower strings.</p><p style="text-indent: 1.5em;">  Any kind of music can be played on the harp, and it has been used for centuries to play anything from classical to dance music, and music of worship. You may be most familiar with the sound of a harp when thinking of dreams or angels in movies or other types of shows. </p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/07_lp_assessment_d_so_many_strings">
+    <input type="hidden" name="_token" value="qFfEUMZz6raxBKvAIvNUBLBVEuPlHp4Q0LKSbK1s" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/07_lp_assessment_d_so_many_strings";
+    var resetURL="/uebfa/practice/07_lp_assessment_d_so_many_strings";
+    window.onload = userScore;</script>
+
+
+<h2>So Many Strings
+
+ATOS 7.46 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">&#x2820;&#x2831;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x280B;&#x2815;&#x2807;&#x2807;&#x282A;&#x282C;&#x2800;&#x280A;&#x280e;&#x2800;&#x282E;&#x2800;&#x280d;&#x2815;&#x280C;&#x2800;&#x280A;&#x280d;&#x280f;&#x2815;&#x2817;&#x281E;&#x2801;&#x281D;&#x281E;&#x2800;&#x280A;&#x2819;&#x2811;&#x2801;&#x2802;&#x2800;&#x282F;<br />&#x2800;&#x2813;&#x282A;&#x2800;&#x2819;&#x2815;&#x2811;&#x280e;&#x2800;&#x282D;&#x2800;&#x2817;&#x2811;&#x2807;&#x2801;&#x281E;&#x2811;&#x2800;&#x281E;&#x2815;&#x2800;&#x282E;&#x2800;&#x2817;&#x2811;&#x280C;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x2811;&#x280e;&#x280e;&#x2801;&#x283D;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> &#x2820;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2825;&#x2807;&#x281C;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x2832;&#x2800;&#x2820;&#x2839;<br />&#x2800;&#x2819;&#x280A;&#x2809;&#x281E;&#x2801;&#x281E;&#x2811;&#x280e;&#x2800;&#x2813;&#x282A;&#x2800;&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x283B;&#x2800;&#x2813;&#x2815;&#x2807;&#x2819;&#x280e;&#x2800;&#x282E;<br />&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x2832;</label><br /><br /></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> &#x2820;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x281D;&#x2800;&#x2801;&#x281D;&#x2809;&#x280A;&#x2822;&#x281E;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x2832;</label><br /></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> &#x2820;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x280A;&#x280e;&#x2800;&#x2810;&#x2815;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x280d;&#x2815;&#x280C;&#x2800;&#x2801;&#x281D;&#x2809;&#x280A;&#x2822;&#x281E;<br />&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x280e;&#x2832;&#x2800;&#x2820;&#x2801;&#x2807;&#x2839;&#x2800;&#x282D;&#x2800;&#x2813;&#x2801;&#x280e;&#x2800;&#x2821;&#x2801;&#x281D;&#x281B;&#x282B;&#x2800;&#x2810;&#x2839;&#x2800;&#x282E;<br />&#x2800;&#x2809;&#x2822;&#x281E;&#x2825;&#x2817;&#x280A;&#x2811;&#x280e;&#x2802;&#x2800;&#x282D;&#x2800;&#x2813;&#x2801;&#x280e;&#x2800;&#x2801;&#x2807;&#x283A;&#x2800;&#x2803;&#x2811;&#x2822;&#x2800;&#x2825;&#x280e;&#x282B;&#x2800;&#x281E;&#x2815;<br />&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x2800;&#x2838;&#x280d;&#x2800;&#x2805;&#x2814;&#x2819;&#x280e;&#x2800;&#x2837;&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x2832;</label><br /><br /></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> &#x2820;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x2813;&#x2801;&#x280e;&#x2800;&#x2803;&#x2811;&#x2822;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x282B;&#x2800;&#x2803;&#x283D;&#x2800;&#x2805;&#x282C;&#x280e;&#x2800;&#x282F;<br />&#x2800;&#x2809;&#x2815;&#x280d;&#x280d;&#x2815;&#x281D;&#x2800;&#x280f;&#x2832;&#x2800;&#x2820;&#x2839;&#x2800;&#x280A;&#x280e;&#x2800;&#x2831;&#x283D;&#x2800;&#x282D;&#x2800;&#x2813;&#x2801;&#x280e;<br />&#x2800;&#x280e;&#x2825;&#x2817;&#x2827;&#x280A;&#x2827;&#x282B;&#x2800;&#x283F;&#x2800;&#x280e;&#x2800;&#x2807;&#x2830;&#x281B;&#x2832;</label><br /><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">&#x2820;&#x2813;&#x282A;&#x2800;&#x2819;&#x2815;&#x2811;&#x280e;&#x2800;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x2811;&#x282D;&#x280f;&#x2807;&#x2801;&#x2814;&#x2800;&#x282E;&#x2800;&#x2829;&#x2801;&#x280f;&#x2811;&#x2800;&#x282F;&#x2800;&#x280d;&#x2811;&#x2839;&#x2815;&#x2819;&#x2800;&#x2837;<br />&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x282C;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2826;&#x2800;&#x2820;&#x2831;&#x283D;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> &#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x2819;&#x2811;&#x280e;&#x2809;&#x2817;&#x280A;&#x2803;&#x282B;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x2835;&#x2800;&#x2801;<br />&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x282F;&#x2800;&#x2829;&#x282A;&#x282B;&#x2800;&#x2813;&#x282A;&#x2800;&#x282E;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x283B;&#x2800;&#x2813;&#x2815;&#x2807;&#x2819;&#x280e;<br />&#x2800;&#x282D;&#x2832;</label><br /><br /></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> &#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x283A;&#x2817;&#x2815;&#x281E;&#x2811;&#x2800;&#x281E;&#x2800;&#x2813;&#x281C;&#x280f;&#x280e;&#x2800;&#x2809;&#x2800;&#x2813;&#x2800;&#x2835;&#x2800;&#x2838;&#x280d;&#x2800;&#x2835;<br />&#x2800;&#x283C;&#x2819;&#x281B;&#x2800;&#x280C;&#x2817;&#x282C;&#x280e;&#x2832;</label><br /><br /></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> &#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x2809;&#x2815;&#x280d;&#x280f;&#x281C;&#x282B;&#x2800;&#x282E;&#x2800;&#x2829;&#x2801;&#x280f;&#x2811;&#x2800;&#x2837;&#x2800;&#x2801;&#x2800;&#x2813;&#x281C;&#x280f;<br />&#x2800;&#x281E;&#x2815;&#x2800;&#x2801;&#x2800;&#x280e;&#x2807;&#x280A;&#x2809;&#x2811;&#x2800;&#x2837;&#x2800;&#x280f;&#x280A;&#x2835;&#x2835;&#x2801;&#x2832;</label><br /><br /></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> &#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x2809;&#x2815;&#x280d;&#x280f;&#x281C;&#x2811;&#x280e;&#x2800;&#x282E;&#x2800;&#x2829;&#x2801;&#x280f;&#x2811;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;<br />&#x2800;&#x281E;&#x2815;&#x2800;&#x2801;&#x2800;&#x280e;&#x2807;&#x280A;&#x2809;&#x2811;&#x2800;&#x2837;&#x2800;&#x280f;&#x280A;&#x2835;&#x2835;&#x2801;&#x2802;&#x2800;&#x2806;&#x2809;&#x2800;&#x280f;&#x280A;&#x2835;&#x2835;&#x2801;&#x2800;&#x280A;&#x280e;<br />&#x2800;&#x280B;&#x2801;&#x280d;&#x280A;&#x2807;&#x280A;&#x281C;&#x2800;&#x281E;&#x2815;&#x2800;&#x280d;&#x2815;&#x280C;&#x2800;&#x2817;&#x2802;&#x2819;&#x283B;&#x280e;&#x2800;&#x282F;&#x2800;&#x2801;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x280d;&#x2801;&#x283D;<br />&#x2800;&#x281D;&#x2800;&#x2806;&#x2800;&#x280B;&#x2801;&#x280d;&#x280A;&#x2807;&#x280A;&#x281C;&#x2832;</label><br /><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">&#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x280d;&#x2822;&#x2830;&#x281D;&#x280e;&#x2800;&#x2820;&#x2805;&#x282C;&#x2800;&#x2820;&#x2819;&#x2801;&#x2827;&#x280A;&#x2819;&#x2800;&#x282F;&#x2800;&#x282E;&#x2800;&#x2820;&#x280f;&#x280e;&#x2801;&#x2807;&#x280d;&#x280e;&#x2802;&#x2800;&#x282F;<br />&#x2800;&#x282E;&#x2800;&#x280e;&#x2828;&#x2819;&#x2800;&#x2837;&#x2800;&#x2813;&#x281C;&#x280f;&#x280e;&#x2800;&#x2814;&#x2800;&#x280d;&#x2815;&#x2827;&#x280A;&#x2811;&#x280e;&#x2832;&#x2800;&#x2820;&#x2831;&#x283D;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> &#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x2801;&#x2807;&#x2807;&#x2825;&#x2819;&#x2811;&#x280e;&#x2800;&#x281E;&#x2815;&#x2800;&#x2820;&#x2805;&#x282C;&#x2800;&#x2820;&#x2819;&#x2801;&#x2827;&#x280A;&#x2819;<br />&#x2800;&#x281E;&#x2815;&#x2800;&#x2819;&#x2811;&#x280d;&#x2815;&#x281D;&#x280C;&#x2817;&#x2801;&#x281E;&#x2811;&#x2800;&#x2813;&#x282A;&#x2800;&#x2801;&#x281D;&#x2809;&#x280A;&#x2822;&#x281E;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;<br />&#x2800;&#x280A;&#x280e;&#x2802;&#x2800;&#x282F;&#x2800;&#x281E;&#x2815;&#x2800;&#x2819;&#x2811;&#x280d;&#x2815;&#x281D;&#x280C;&#x2817;&#x2801;&#x281E;&#x2811;&#x2800;&#x2810;&#x2815;&#x2800;&#x283A;&#x2801;&#x283D;&#x2800;&#x2814;&#x2800;&#x2831;<br />&#x2800;&#x282D;&#x2800;&#x2834;&#x2800;&#x2825;&#x280e;&#x282B;&#x2832;</label><br /><br /></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> &#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x2825;&#x280e;&#x2811;&#x280e;&#x2800;&#x282E;&#x2800;&#x2803;&#x280A;&#x2803;&#x2807;&#x2811;&#x2800;&#x281E;&#x2815;&#x2800;&#x2829;&#x282A;&#x2800;&#x281E;&#x2800;&#x282E;<br />&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x2809;&#x2800;&#x2815;&#x281D;&#x2807;&#x283D;&#x2800;&#x2806;&#x2800;&#x2801;&#x2800;&#x2817;&#x2811;&#x2807;&#x280A;&#x281B;&#x280A;&#x2833;&#x280e;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x2832;</label><br /><br /></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> &#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x280d;&#x2822;&#x2830;&#x281D;&#x280e;&#x2800;&#x281C;&#x2821;&#x2811;&#x2815;&#x2807;&#x2815;&#x281B;&#x280A;&#x2809;&#x2801;&#x2807;&#x2800;&#x280B;&#x2814;&#x2819;&#x282C;&#x280e;<br />&#x2800;&#x281E;&#x2815;&#x2800;&#x2819;&#x2811;&#x280d;&#x2815;&#x281D;&#x280C;&#x2817;&#x2801;&#x281E;&#x2811;&#x2800;&#x281E;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x281D;<br />&#x2800;&#x2801;&#x281D;&#x2809;&#x280A;&#x2822;&#x281E;&#x2800;&#x282F;&#x2800;&#x2819;&#x2802;&#x2819;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x2832;</label><br /><br /></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> &#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x280d;&#x2822;&#x2830;&#x281D;&#x280e;&#x2800;&#x2818;&#x282E;&#x2800;&#x2801;&#x281D;&#x2809;&#x280A;&#x2822;&#x281E;&#x2800;&#x283F;&#x280d;&#x280e;&#x2800;&#x2837;&#x2800;&#x282E;<br />&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x2815;&#x281D;&#x2807;&#x283D;&#x2800;&#x281E;&#x2815;&#x2800;&#x280d;&#x2801;&#x2805;&#x2811;&#x2800;&#x2826;&#x2800;&#x2811;&#x280e;&#x280e;&#x2801;&#x283D;&#x2800;&#x2807;&#x2830;&#x281B;&#x283B;&#x2832;</label><br /><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">&#x2820;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x281F;&#x2825;&#x2815;&#x281E;&#x2811;&#x280e;&#x2800;&#x282E;&#x2800;&#x2820;&#x2803;&#x280A;&#x2803;&#x2807;&#x280A;&#x2809;&#x2801;&#x2807;&#x2800;&#x2803;&#x2815;&#x2815;&#x2805;&#x2800;&#x2837;<br />&#x2800;&#x2820;&#x280f;&#x280e;&#x2801;&#x2807;&#x280d;&#x280e;&#x2800;&#x2819;&#x2811;&#x280d;&#x2815;&#x281D;&#x280C;&#x2817;&#x2801;&#x281E;&#x282C;&#x2800;&#x281E;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x2834;&#x2800;&#x2825;&#x280e;&#x282B;&#x2800;&#x283F;<br />&#x2800;&#x283A;&#x2815;&#x2817;&#x2829;&#x280A;&#x280f;&#x2802;&#x2800;&#x2803;&#x2800;&#x2801;&#x281D;&#x2800;&#x2811;&#x281C;&#x2807;&#x280A;&#x283B;&#x2800;&#x2811;&#x280e;&#x280e;&#x2801;&#x283D;&#x2800;&#x280d;&#x2822;&#x2830;&#x281D;&#x280e;&#x2800;&#x281E;&#x2800;&#x280f;&#x2815;&#x280f;&#x2825;&#x2807;&#x281C;<br />&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x2800;&#x2834;&#x2800;&#x280f;&#x2807;&#x2801;&#x283D;&#x282B;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2832;&#x2800;&#x2820;&#x2831;&#x2801;&#x281E;&#x2800;&#x2819;&#x2815;&#x2811;&#x280e;&#x2800;&#x2839;<br />&#x2800;&#x2819;&#x2811;&#x280d;&#x2815;&#x281D;&#x280C;&#x2817;&#x2801;&#x281E;&#x2811;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> &#x2820;&#x2818;&#x282E;&#x2800;&#x281C;&#x2811;&#x2800;&#x281E;&#x283A;&#x2815;&#x2800;&#x2819;&#x280A;&#x2816;&#x283B;&#x2822;&#x281E;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x280e;&#x2800;&#x2825;&#x280e;&#x282B;&#x2800;&#x283F;<br />&#x2800;&#x2819;&#x280A;&#x2816;&#x283B;&#x2822;&#x281E;&#x2800;&#x280f;&#x2825;&#x2817;&#x280f;&#x2815;&#x280e;&#x2811;&#x280e;&#x2832;</label><br /><br /></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> &#x2820;&#x2839;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x2807;&#x2830;&#x281B;&#x2824;&#x280C;&#x282F;&#x282C;&#x2800;&#x281C;&#x281B;&#x2825;&#x2830;&#x281E;&#x2832;</label><br /></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> &#x2820;&#x2839;&#x2800;&#x2819;&#x2811;&#x280d;&#x2815;&#x281D;&#x280C;&#x2817;&#x2801;&#x281E;&#x2811;&#x280e;&#x2800;&#x281E;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x280A;&#x280e;&#x2800;&#x2815;&#x281D;&#x2807;&#x283D;<br />&#x2800;&#x2801;&#x281D;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x2800;&#x282F;&#x2800;&#x281E;&#x2800;&#x282E;&#x2800;&#x280d;&#x2825;&#x280e;&#x280A;&#x2809;&#x280A;&#x2801;&#x281D;&#x2800;&#x2809;&#x2800;&#x2825;&#x280e;&#x2811;&#x2800;&#x282D;<br />&#x2800;&#x283F;&#x2800;&#x282E;&#x2800;&#x280f;&#x2825;&#x2817;&#x280f;&#x2815;&#x280e;&#x2811;&#x2800;&#x281E;&#x2800;&#x2814;&#x280e;&#x280f;&#x280A;&#x2817;&#x2811;&#x280e;&#x2800;&#x2813;&#x280d;&#x2800;&#x2815;&#x2817;&#x2800;&#x2813;&#x283B;&#x2832;</label><br /><br /></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> &#x2820;&#x282D;&#x2800;&#x2819;&#x2811;&#x280d;&#x2815;&#x281D;&#x280C;&#x2817;&#x2801;&#x281E;&#x2811;&#x280e;&#x2800;&#x281E;&#x2800;&#x2815;&#x2827;&#x283B;&#x2800;&#x282E;&#x2800;&#x283D;&#x2811;&#x281C;&#x280e;&#x2800;&#x282E;<br />&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x2813;&#x2801;&#x280e;&#x2800;&#x2811;&#x2827;&#x2815;&#x2807;&#x2827;&#x282B;&#x2800;&#x280B;&#x2800;&#x2801;&#x2800;&#x281B;&#x2819;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x2800;&#x281E;&#x2815;<br />&#x2800;&#x2801;&#x281D;&#x2800;&#x2811;&#x2827;&#x280A;&#x2807;&#x2800;&#x2814;&#x280C;&#x2817;&#x2825;&#x2830;&#x281E;&#x2832;</label><br /><br /></span></div></fieldset></div><br /><br />
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">&#x2820;&#x2814;&#x2800;&#x280f;&#x281C;&#x2801;&#x281B;&#x2817;&#x2801;&#x280f;&#x2813;&#x2800;&#x283C;&#x2803;&#x2800;&#x282E;&#x2800;&#x2801;&#x2825;&#x2839;&#x2815;&#x2817;&#x2800;&#x2819;&#x2811;&#x280e;&#x2809;&#x2817;&#x280A;&#x2803;&#x2811;&#x280e;&#x2800;&#x282E;&#x2800;&#x2813;&#x281C;&#x280f;&#x2800;&#x2835;<br />&#x2800;&#x2801;&#x2800;&#x280B;&#x2807;&#x2801;&#x281E;&#x2800;&#x2826;&#x2820;&#x280e;&#x2809;&#x2801;&#x2807;&#x2822;&#x2811;&#x2834;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2832;&#x2800;&#x2820;&#x2803;&#x2801;&#x280e;&#x282B;&#x2800;&#x2815;&#x281D;&#x2800;&#x282E;<br />&#x2800;&#x2817;&#x2811;&#x280C;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x2819;&#x2811;&#x280e;&#x2809;&#x2817;&#x280A;&#x280f;&#x2830;&#x281D;&#x2802;&#x2800;&#x2831;&#x2801;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;&#x2801;&#x2800;&#x2826;&#x2820;&#x280e;&#x2809;&#x2801;&#x2807;&#x2822;&#x2811;&#x2834;<br />&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2826;</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> &#x2801;&#x281D;&#x2800;&#x2811;&#x281F;&#x2825;&#x280A;&#x2807;&#x2801;&#x281E;&#x283B;&#x2801;&#x2807;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;</label><br /></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> &#x2801;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x283E;&#x2800;&#x281E;&#x283A;&#x2815;&#x2800;&#x2811;&#x281F;&#x2825;&#x2801;&#x2807;&#x2800;&#x2807;&#x2822;&#x281B;&#x2839;<br />&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;&#x280e;</label><br /><br /></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> &#x2801;&#x2800;&#x2810;&#x2817;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x283E;&#x2800;&#x2810;&#x2815;&#x2800;&#x283C;&#x280A;&#x281A;&#x2800;&#x2819;&#x2811;&#x281B;&#x2817;&#x2811;&#x2811;<br />&#x2800;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;</label><br /><br /></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> &#x2801;&#x2800;&#x281E;&#x2817;&#x280A;&#x2801;&#x281D;&#x281B;&#x2807;&#x2811;&#x2800;&#x283E;&#x2800;&#x281D;&#x2815;&#x2800;&#x280e;&#x280A;&#x2819;&#x2811;&#x280e;&#x2800;&#x2837;&#x2800;&#x2811;&#x281F;&#x2825;&#x2801;&#x2807;<br />&#x2800;&#x2807;&#x2822;&#x281B;&#x2839;</label><br /><br /></span></div></fieldset></div><br /><br />
+
+    <input type="submit" value="Check Answers" />
+    </form>
+
+</div>
+    
+    <br /><br /><div></div>    
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

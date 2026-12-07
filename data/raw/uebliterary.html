@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="a982d506-57ca-45c6-9555-2d6be265eb33">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="a982d506-57ca-45c6-9555-2d6be265eb33";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+<script>
+  function checkScore(name, score, elId)
+  {
+    if (score!=null)
+      document.getElementById(elId).value=name+", "+score;
+  }
+  function checkReadingScore(score, elId)
+  {
+    if (score != null)
+      document.getElementById(elId).value=score;
+  }
+  function loadCertificates()
+  {
+     if (localStorage.getItem("userName"))
+     {
+       var userName = localStorage.getItem("userName");
+       const nameElements = document.querySelectorAll(".userName");
+       nameElements.forEach(element => {
+         element.value = userName;
+       });
+       document.getElementById("registercert").innerHTML = 'Welcome '+userName +'. <br />Click <a href="register">here</a> to reset exercise scores.';
+     }
+     else
+     {
+       document.getElementById("registercert").innerHTML = '<a href="register">Register</a> your name for certificates.';
+     }  
+     // Unit 1
+     var u1aScore=localStorage.getItem("uebliterary/answers/1a");
+     var u1bScore=localStorage.getItem("uebliterary/answers/1b");
+     var u1Reading=localStorage.getItem("uebliterary/01bunit1readingworkout");
+     checkScore("Braille Alphabet Practice", u1aScore, "unit1a");
+     checkScore("Braille Number Practice", u1bScore, "unit1b");
+     checkReadingScore(u1Reading, "reading_score_1");
+     if ((u1aScore!=null) || (u1bScore!=null) || (u1Reading != null))
+       document.getElementById("u1c").disabled = false;
+
+     // Unit 2
+     var u2Score=localStorage.getItem("uebliterary/answers/2");
+     var u2Reading=localStorage.getItem("uebliterary/02bunit2readingworkout");
+     checkScore("Alphabetic Wordsign Practice", u2Score, "unit2");
+     checkReadingScore(u2Reading, "reading_score_2");
+     if ((u2Score!=null) || (u2Reading != null))
+       document.getElementById("u2c").disabled = false;
+
+     // Unit 3
+     var u3Score=localStorage.getItem("uebliterary/answers/3");
+     var u3Reading=localStorage.getItem("uebliterary/03cunit3readingworkout");
+     checkScore("Unit 3 Practice", u3Score, "unit3");
+     checkReadingScore(u3Reading, "reading_score_3");
+     if ((u3Score!=null) || (u3Reading != null))
+       document.getElementById("u3c").disabled = false;
+
+     // Unit 4
+     var u4Score=localStorage.getItem("uebliterary/answers/4");
+     checkScore("Signs of Operation and Comparison Practice", u4Score, "unit4");
+     if (u4Score!=null)
+       document.getElementById("u4c").disabled = false;
+
+     // Unit 5
+     var u5aScore=localStorage.getItem("uebliterary/answers/5a");
+     var u5bScore=localStorage.getItem("uebliterary/answers/5b");
+     var u5Reading=localStorage.getItem("uebliterary/05cunit5readingworkout");
+     checkScore("More Single-Cell Punctuation Practice", u5aScore, "unit5a");
+     checkScore("Shortform Words (First Two Letters) Practice", u5bScore, "unit5b");
+     checkReadingScore(u5Reading, "reading_score_5");
+     if ((u5aScore!=null) || (u5bScore!=null) || (u5Reading != null))
+       document.getElementById("u5c").disabled = false;
+
+     // Unit 6
+     var u6aScore=localStorage.getItem("uebliterary/answers/6a");
+     var u6bScore=localStorage.getItem("uebliterary/answers/6b");
+     var u6Reading=localStorage.getItem("uebliterary/06cunit6unit6readingworkout");
+     checkScore("Strong Groupsigns and Wordsigns Practice", u6aScore, "unit6a");
+     checkScore("Shortform Words Practice", u6bScore, "unit6b");
+     checkReadingScore(u6Reading, "reading_score_6");
+     if ((u6aScore!=null) || (u6bScore!=null) || (u6Reading != null))
+	     document.getElementById("u6c").disabled = false;
+
+     // Unit 7
+     var u7aScore=localStorage.getItem("uebliterary/answers/7a");
+     var u7bScore=localStorage.getItem("uebliterary/answers/7b");
+     var u7Reading=localStorage.getItem("uebliterary/07cunit7readingworkout");
+     checkScore("Strong Groupsigns Practice", u7aScore, "unit7a");
+     checkScore("Shortform Words (Three Letter) Practice", u7bScore, "unit7b");
+     checkReadingScore(u7Reading, "reading_score_7");
+     if ((u7aScore!=null) || (u7bScore!=null) || (u7Reading != null))
+       document.getElementById("u7c").disabled = false;
+  
+     // Unit 8
+     var u8Score=localStorage.getItem("uebliterary/answers/8");
+     checkScore("Modes Practice", u8Score, "unit8");
+     if (u8Score!=null)
+       document.getElementById("u8c").disabled = false;
+
+     // Unit 9
+     var u9Score=localStorage.getItem("uebliterary/answers/9");
+     var u9Reading=localStorage.getItem("uebliterary/09bunit9readingworkout");
+     checkScore("Inital-Letter Contractions: Dot 5 Indicator Practice", u9Score, "unit9");
+     checkReadingScore(u9Reading, "reading_score_9");
+     if ((u9Score!=null) || (u9Reading != null))
+       document.getElementById("u9c").disabled = false;
+
+     // Unit 10
+     var u10aScore=localStorage.getItem("uebliterary/answers/10a");
+     var u10bScore=localStorage.getItem("uebliterary/answers/10b");
+     checkScore("Fractions Practice", u10aScore, "unit10a");
+     checkScore("Grouping Signs Practice", u10bScore, "unit10b");
+     if ((u10aScore!=null) || (u10bScore!=null))
+       document.getElementById("u10c").disabled = false;
+
+     // Unit 11
+     var u11aScore=localStorage.getItem("uebliterary/answers/11a");
+     var u11bScore=localStorage.getItem("uebliterary/answers/11b");
+     var u11Reading=localStorage.getItem("uebliterary/11cunit11readingworkout");
+     checkScore("Two-Cell Punctuation Practice", u11aScore, "unit11a");
+     checkScore("Shortform Words (Reflexive Pronouns) Practice", u11bScore, "unit11b");
+     checkReadingScore(u11Reading, "reading_score_11");
+     if ((u11aScore!=null) || (u11bScore!=null) || (u11Reading != null))
+       document.getElementById("u11c").disabled = false;
+
+     // Unit 12
+     var u12Score=localStorage.getItem("uebliterary/answers/12");
+     var u12Reading=localStorage.getItem("uebliterary/12cunit12readingworkout");
+     checkScore("More Initial-Letter Contractions Practice", u12Score, "unit12");
+     checkReadingScore(u12Reading, "reading_score_12");
+     if ((u12Score!=null) || (u12Reading != null))
+       document.getElementById("u12c").disabled = false;
+
+     // Unit 13
+     var u13Score=localStorage.getItem("uebliterary/answers/13");
+     checkScore("More Modes: Capital and Grade 1 Practice", u13Score, "unit13");
+     if (u13Score!=null)
+       document.getElementById("u13c").disabled = false;
+
+     // Unit 14
+     var u14aScore=localStorage.getItem("uebliterary/answers/14a");
+     var u14bScore=localStorage.getItem("uebliterary/answers/14b");
+     var u14Reading=localStorage.getItem("uebliterary/14cunit14readingworkout");
+     checkScore("Lower Wordsigns Practice", u14aScore, "unit14a");
+     checkScore("Shortform Words (Low B/Letter T) Practice", u14bScore, "unit14b");
+     checkReadingScore(u14Reading, "reading_score_14");
+     if ((u14aScore!=null) || (u14bScore!=null) || (u14Reading != null))
+       document.getElementById("u14c").disabled = false;
+
+     // Unit 15
+     var u15aScore=localStorage.getItem("uebliterary/answers/15a");
+     var u15bScore=localStorage.getItem("uebliterary/answers/15b");
+     var u15Reading=localStorage.getItem("uebliterary/15cunit15readingworkout");
+     checkScore("Lower Groupsigns Practice", u15aScore, "unit15a");
+     checkScore("Shortform Words (Add G) Practice", u15bScore, "unit15b");
+     checkReadingScore(u15Reading, "reading_score_15");
+     if ((u15aScore!=null) || (u15bScore!=null) || (u15Reading != null))
+       document.getElementById("u15c").disabled = false;
+
+     // Unit 16
+     var u16aScore=localStorage.getItem("uebliterary/answers/16a");
+     var u16bScore=localStorage.getItem("uebliterary/answers/16b");
+     checkScore("Shapes and Omissions Practice", u16aScore, "unit16a");
+     checkScore("Other Geometric Symbols Practice", u16bScore, "unit16b");
+     if ((u16aScore!=null) || (u16bScore!=null))
+       document.getElementById("u16c").disabled = false;
+
+     // Unit 17
+     var u17Score=localStorage.getItem("uebliterary/answers/17");
+     var u17Reading=localStorage.getItem("uebliterary/17cunit17readingworkout");
+     checkScore("Final-Letter Groupsigns Practice", u17Score, "unit17");
+     checkReadingScore(u17Reading, "reading_score_17");
+     if ((u17Score!=null) || (u17Reading != null))
+       document.getElementById("u17c").disabled = false;
+
+     // Unit 18
+     var u18Score=localStorage.getItem("uebliterary/answers/18");
+     checkScore("Less Common Math Symbols Practice", u18Score, "unit18");
+     if (u18Score!=null)
+       document.getElementById("u18c").disabled = false;
+
+     // Unit 19
+     var u19Score=localStorage.getItem("uebliterary/answers/19");
+     checkScore("Less Common Punctuation Symbols and Roman Numerals Practice", u19Score, "unit19");
+     if (u19Score!=null)
+       document.getElementById("u19c").disabled = false;
+
+     // Unit 20
+     var u20Score=localStorage.getItem("uebliterary/answers/20");
+     checkScore("Braille Specific Symbols and Formatting Practice", u20Score, "unit20");
+     if (u20Score!=null)
+       document.getElementById("u20c").disabled = false;
+  }
+  window.onload = loadCertificates;
+</script>
+
+<style>
+h2
+{
+font-size: 125%;
+}
+form input[type="submit"]{
+
+    background: none;
+    border: none;
+    color: #0066CC;
+    text-decoration: none;
+    cursor: pointer;
+    padding-inline: 0px;
+    box-sizing: border-box;
+}
+form input[type="submit"]:hover{
+    text-decoration: underline;
+}
+form input[type="submit"]:disabled
+{
+    color: grey;
+    text-decoration: none;
+}
+</style>
+
+<h1>Braille Brain: UEB Foundation</h1>
+
+<div id="registercert"></div>
+
+<h2>Unit 1: Braille Letters and Numbers</h2>
+<ul>
+<li><a href="uebliterary/unit1">The Braille Alphabet and Numbers</a></li>
+<li><a href="uebliterary/practice/1a">Braille Alphabet Practice</a></li>
+<li><a href="uebliterary/practice/1b">Braille Number Practice</a></li>
+<li><a href="uebliterary/unit1reading">Unit 1 Reading Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="1" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="The Braille Alphabet and Numbers" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit1a" value="Braille Alphabet Practice,Not Completed,-" />
+    <input type="hidden" name="lesson_score[]" id="unit1b" value="Braille Number Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_1" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 1 Certificate" id="u1c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 2: Alphabetic Wordsigns</h2>
+<ul>
+<li><a href="uebliterary/unit2">Alphabetic Wordsigns</a></li>
+<li><a href="uebliterary/practice/2">Alphabetic Wordsigns Practice</a></li>
+<li><a href="uebliterary/unit2reading">Unit 2 Reading Workout (75 words)</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="2" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Alphabetic Wordsigns" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit2" value="Alphabetic Wordsigns Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_2" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 2 Certificate" id="u2c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 3: Strong Contractions (and, for, of, the, with), Capital and Ending Punctuation</h2>
+<ul>
+<li><a href="uebliterary/unit3a">Strong Contractions (and, for, of, the, with)</a></li>
+<li><a href="uebliterary/unit3b">Capitals and Ending Punctuation</a></li>
+<li><a href="uebliterary/practice/3">Unit 3 Practice</a></li>
+<li><a href="uebliterary/unit3reading">Unit 3 Reading Workout (75 words)</a></li>
+<li><a href="uebliterary/unit3writing">Unit 3 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="3" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Strong Contractions (and, for, of, the, with), Capital and Ending Punctuation" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit3" value="Unit 3 Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_3" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 3 Certificate" id="u3c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 4: Math Signs of Operation and Comparison</h2>
+<ul>
+<li><a href="uebliterary/unit4">Signs of Operation and Comparison</a></li>
+<li><a href="uebliterary/practice/4">Signs of Operation and Comparison Practice</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="4" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Signs of Operation and Comparison" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit4" value="Signs of Operation and Comparison Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_4" value="~" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 4 Certificate" id="u4c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 5: Single Cell Punctuation and Shortform Words</h2>
+<ul>
+<li><a href="uebliterary/unit5a">More Single-Cell Punctuation</a></li>
+<li><a href="uebliterary/practice/5a">More Single-Cell Punctuation Practice</a></li>
+<li><a href="uebliterary/unit5b">Shortform Words (First Two Letters)</a></li>
+<li><a href="uebliterary/practice/5b">Shortform Words (First Two Letters) Practice</a></li>
+<li><a href="uebliterary/unit5reading">Unit 5 Reading Workout (100 words) ATOS 6.5</a></li>
+<li><a href="uebliterary/unit5writing">Unit 5 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="5" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="More Single-Cell Punctuation and Shortform Words" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit5a" value="More Single-Cell Punctuation Practice,Not Completed,-" />
+    <input type="hidden" name="lesson_score[]" id="unit5b" value="Shortform Words (First Two Letters) Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_5" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 5 Certificate" id="u5c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 6: Strong Groupsigns (ch, sh, th, wh, ou, st), Wordsigns, and Shortform Words</h2>
+<ul>
+<li><a href="uebliterary/unit6a">Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, set)</a></li>
+<li><a href="uebliterary/practice/6a">Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, set) Practice</a></li>
+<li><a href="uebliterary/unit6b">Shortform Words (First Letter/Last Letter)</a></li>
+<li><a href="uebliterary/practice/6b">Shortform Words (First Letter/Last Letter) Practice</a></li>
+<li><a href="uebliterary/unit6reading">Unit 6 Reading Workout (100 words) ATOS 5.3</a></li>
+<li><a href="uebliterary/unit6writing">Unit 6 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="6" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Strong Groupsigns and Wordsigns and Shortform Words" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit6a" value="Strong Groupsigns and Wordsigns Practice,Not Completed,-" />
+    <input type="hidden" name="lesson_score[]" id="unit6b" value="Shortform Words (First Letter/Last Letter) Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_6" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 6 Certificate" id="u6c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 7: Strong Groupsigns (ar, er, ed, gh, ow, ing) and Shortform Words</h2>
+<ul>
+<li><a href="uebliterary/unit7a">Strong Groupsigns (ar, ed, gh, ow, ing)</a></li>
+<li><a href="uebliterary/practice/7a">Strong Groupsigns (ar, ed, gh, ow, ing) Practice</a></li>
+<li><a href="uebliterary/unit7b">Shortform Words (Three Letter)</a></li>
+<li><a href="uebliterary/practice/7b">Shortform Words (Three Letter) Practice</a></li>
+<li><a href="uebliterary/unit7reading">Unit 7 Reading Workout (100 words) ATOS 6.8</a></li>
+<li><a href="uebliterary/unit7writing">Unit 7 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="7" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Strong Groupsigns and Shortform Words" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit7a" value="Strong Groupsigns Practice,Not Completed,-" />
+    <input type="hidden" name="lesson_score[]" id="unit7b" value="Shortform Words (Three Letter) Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_7" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 7 Certificate" id="u7c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 8: Modes: Contracted, Uncontracted, and Grade 1 Indicator</h2>
+<ul>
+<li><a href="uebliterary/unit8a">Modes: Contracted, Uncontracted, and Grade 1 Indicator</a></li>
+<li><a href="uebliterary/unit8b">Modes: Numeric Mode</a></li>
+<li><a href="uebliterary/practice/8">Modes Practice</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="8" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Modes: Contracted, Uncontracted, and Grade 1 Indicator" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit8" value="Modes Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_8" value="~" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 8 Certificate" id="u8c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 9:  Initial-Letter Contractions: Dot 5 Indicator</h2>
+<ul>
+<li><a href="uebliterary/unit9a">Initial-Letter Contractions: Dot 5 Indicator</a></li>
+<li><a href="uebliterary/practice/9">Initial-Letter Contractions: Dot 5 Indicator Practice</a></li>
+<li><a href="uebliterary/unit9reading">Unit 9 Reading Workout (100 words) ATOS 5.6</a></li>
+<li><a href="uebliterary/unit9writing">Unit 9 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="9" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Initial-Letter Contractions: Dot 5 Indicator" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit9" value="Initial-Letter Contractions: Dot 5 Indicator Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_9" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 9 Certificate" id="u9c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 10: Fractions, Mixed Numbers, and Slashes and Grouping Signs</h2>
+<ul>
+<li><a href="uebliterary/unit10a">Fractions, Mixed Numbers, and Slashes</a></li>
+<li><a href="uebliterary/practice/10a">Fractions Practice</a></li>
+<li><a href="uebliterary/unit10b">Grouping Signs</a></li>
+<li><a href="uebliterary/practice/10b">Grouping Signs Practice</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="10" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Fractions, Mixed Numbers, and Slashes and Grouping Signs" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit10a" value="Fractions Practice,Not Completed,-" />
+    <input type="hidden" name="lesson_score[]" id="unit10b" value="Grouping Signs Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_10" value="~" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 10 Certificate" id="u10c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 11: Two-Cell Punctuation and Shortform Words</h2>
+<ul>
+<li><a href="uebliterary/unit11a">Two-Cell Punctuation</a></li>
+<li><a href="uebliterary/practice/11a">Two-Cell Punctuation Practice</a></li>
+<li><a href="uebliterary/unit11b">Shortform Words (Reflexive Pronouns)</a></li>
+<li><a href="uebliterary/practice/11b">Shortform Words (Reflexive Pronouns) Practice</a></li>
+<li><a href="uebliterary/unit11reading">Unit 11 Reading Workout (100 words) ATOS 4.9</a></li>
+<li><a href="uebliterary/unit11writing">Unit 11 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="11" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Two-Cell Punctuation and Shortform Words" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit11a" value="Two-Cell Punctuation Practice,Not Completed,-" />
+    <input type="hidden" name="lesson_score[]" id="unit11b" value="Shortform Words (Reflexive Pronouns) Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_11" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 11 Certificate" id="u11c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 12: More Initial-Letter Contractions: Dots 4-5 Indicator and Dot 4-5-6 Indicator</h2>
+<ul>
+<li><a href="uebliterary/unit12a">More Initial-Letter Contractions Dots 4-5 Indicator</a></li>
+<li><a href="uebliterary/unit12b">More Initial-Letter Contractions Dots 4-5-6 Indicator</a></li>
+<li><a href="uebliterary/practice/12">More Initial-Letter Contractions Practice</a></li>
+<li><a href="uebliterary/unit12reading">Unit 12 Reading Workout (100 words) ATOS 5.9</a></li>
+<li><a href="uebliterary/unit12writing">Unit 12 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="12" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="More Initial-Letter Contractions: Dot 4-5 Indicator and Dot 4-5-6 Indicator" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit12" value="More Initial-Letter Contractions Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_12" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 12 Certificate" id="u12c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 13: Typeform Mode, Passage Mode</h2>
+<ul>
+<li><a href="uebliterary/unit13a">Typeform Modes</a></li>
+<li><a href="uebliterary/unit13b">More Modes: Capital and Grade 1 Passages</a></li>
+<li><a href="uebliterary/practice/13">Typeform and Passage Mode Practice</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="13" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Typeform Mode, Passage Mode" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit13" value="More Modes: Capital and Grade 1 Passages Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_13" value="~" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 13 Certificate" id="u13c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 14: Lower Wordsigns (his, was, were, be, in, enough) and Shortform Words</h2>
+<ul>
+<li><a href="uebliterary/unit14a">Lower Wordsigns (his, was, were, be, in, enough)</a></li>
+<li><a href="uebliterary/practice/14a">Lower Wordsigns (his, was, were, be, in, enough)  Practice</a></li>
+<li><a href="uebliterary/unit14b">Shortform Words (Low B/Letter T)</a></li>
+<li><a href="uebliterary/practice/14b">Shortform Words (Low B/Letter T) Practice</a></li>
+<li><a href="uebliterary/unit14reading">Unit 14 Reading Workout (100 words) ATOS 5.2</a></li>
+<li><a href="uebliterary/unit14writing">Unit 14 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="14" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Lower Wordsigns (his, wea, were, be, in, ehough) and Shortform Words" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit14a" value="Lower Wordsigns Practice,Not Completed,-" />
+    <input type="hidden" name="lesson_score[]" id="unit14b" value="Shortform Words (Low B/Letter T) Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_14" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 14 Certificate" id="u14c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 15: Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) and Shortform Words</h2>
+<ul>
+<li><a href="uebliterary/unit15a">Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en)</a></li>
+<li><a href="uebliterary/practice/15a">Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) Practice</a></li>
+<li><a href="uebliterary/unit15b">Shortform Words (Add G)</a></li>
+<li><a href="uebliterary/practice/15b">Shortform Words (Add G) Practice</a></li>
+<li><a href="uebliterary/unit15reading">Unit 15 Reading Workout (100 words) ATOS 6.9</a></li>
+<li><a href="uebliterary/unit15writing">Unit 15 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="15" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) and Shortform Words" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit15a" value="Lower Groupsigns Practice,Not Completed,-" />
+    <input type="hidden" name="lesson_score[]" id="unit15b" value="Shortform Words (Add G) Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_15" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 15 Certificate" id="u15c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 16: Shapes, Omissions, and Geometric Symbols</h2>
+<ul>
+<li><a href="uebliterary/unit16a">Shapes and Omissions</a></li>
+<li><a href="uebliterary/practice/16a">Shapes and Omissions Practice</a></li>
+<li><a href="uebliterary/unit16b">Other Geometric Symbols</a></li>
+<li><a href="uebliterary/practice/16b">Other Geometric Symbols Practice</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="16" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Shapes, Omissions, and Geometric Symbols" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit16a" value="Shapes and Omisssions Practice,Not Completed,-" />
+    <input type="hidden" name="lesson_score[]" id="unit16b" value="Other Geometric Symbols Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_16" value="~" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 16 Certificate" id="u16c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 17: Final-Letter Groupsigns: Dots 4-6 Indicator, Dot 5-6 Indicator</h2>
+<ul>
+<li><a href="uebliterary/unit17a">Final-Letter Groupsigns: Dots 4-6 Indicator</a></li>
+<li><a href="uebliterary/unit17b">Final-Letter Groupsigns: Dots 5-6 Indicator</a></li>
+<li><a href="uebliterary/practice/17">Final-Letter Groupsigns Practice</a></li>
+<li><a href="uebliterary/unit17reading">Unit 17 Reading Workout (100 words) ATOS 6.5</a></li>
+<li><a href="uebliterary/unit17writing">Unit 17 Writing Workout</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="17" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Final-Letter Groupsigns: Dots 4-6 Indicator, Dots 5-6 Indicator" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit17" value="Final-Letter Groupsigns Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_17" value="-" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 17 Certificate" id="u17c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 18: Less Common Math Symbols and Spatial Math</h2>
+<ul>
+<li><a href="uebliterary/unit18a">Less Common Math Symbols</a></li>
+<li><a href="uebliterary/practice/18">Less Common Math Symbols Practice</a></li>
+<li><a href="uebliterary/unit18b">Spatial Math</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="18" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Less Common Math Symbols and Spatial Math" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit18" value="Less Common Math Symbols Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_18" value="~" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 18 Certificate" id="u18c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 19: Less Common Punctuation Symbols and Roman Numerals</h2>
+<ul>
+<li><a href="uebliterary/unit19a">Less Common Punctuation Symbols</a></li>
+<li><a href="uebliterary/unit19b">Roman Numerals</a></li>
+<li><a href="uebliterary/practice/19">Less Common Punctuation Symbols and Roman Numerals Practice</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="19" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Less Common Punctuation Symbols and Roman Numerals" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit19" value="Less Common Punctuation Symbols and Roman Numerals Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_19" value="~" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 19 Certificate" id="u19c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 20: Braille Specific Symbols and Formatting</h2>
+<ul>
+<li><a href="uebliterary/unit20a">Braille Specific Symbols and Formatting</a></li>
+<li><a href="uebliterary/practice/20">Braille Specific Symbols and Formatting Practice</a></li>
+<li>
+    <form method="POST" action="/uebliterary/pdf/certificate">
+    <input type="hidden" name="_token" value="EsDHQY8Q2IKok2QUwi4pcKaWmab7dXdrJ9LyrjiK" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="20" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Braille Specific Symbols and Formatting" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit20" value="Braille Specific Symbols and Formatting Practice,Not Completed,-" />
+    <input type="hidden" name="reading_score" id="reading_score_20" value="~" />
+    <input type="hidden" name="writing_score" id="writing_score" value="" />
+    <input type="submit" value="Unit 20 Certificate" id="u20c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 21: Brain Boost Extras</h2>
+<ul>
+<li><a href="uebliterary/unit21a">Brain Boost UEB Reading Workout 1</a></li>
+<li><a href="uebliterary/unit21b">Brain Boost UEB Reading Workout 2</a></li>
+<li><a href="uebliterary/unit21c">Brain Boost UEB Reading Workout 3</a></li>
+<li><a href="uebliterary/unit21d">Brain Boost UEB Writing Workout</a></li>
+</ul>
+
+    <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

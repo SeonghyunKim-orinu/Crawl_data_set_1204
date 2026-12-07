@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="rwDcPLS8tygJE9qA4zWm5muh3pvOQ9RPwipe68XL">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"rwDcPLS8tygJE9qA4zWm5muh3pvOQ9RPwipe68XL"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="a6f8c7ff-cff8-4781-bad9-0aae0fd125a2">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="a6f8c7ff-cff8-4781-bad9-0aae0fd125a2";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1><strong>Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]</strong></h1>
+</header>
+
+<p>The following punctuation symbols are used wherever they are found in print. They follow print spacing.</p>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 61%"/>
+<col style="width: 38%"/>
+</colgroup>
+
+<tr>
+<td>Copyright (©)</td>
+<td><span class="braille">&#x2818;&#x2809;</span></td>
+</tr>
+
+
+<tr>
+<td>Trademark (™)</td>
+<td><span class="braille">&#x2818;&#x281E;</span></td>
+</tr>
+<tr>
+<td>Registered Trademark (®)</td>
+<td><span class="braille">&#x2818;&#x2817;</span></td>
+</tr>
+<tr>
+<td>Ditto</td>
+<td><span class="braille">&#x2810;&#x2802;</span></td>
+</tr>
+<tr>
+<td>Paragraph (¶)</td>
+<td><span class="braille">&#x2818;&#x280f;</span></td>
+</tr>
+<tr>
+<td>Section (§)</td>
+<td><span class="braille">&#x2818;&#x280e;</span></td>
+</tr>
+<tr>
+<td>Acute Accent (´)</td>
+<td><span class="braille">&#x2818;&#x280C;</span></td>
+</tr>
+<tr>
+<td>Tilde Above</td>
+<td><span class="braille">&#x2818;&#x283B</span></td>
+</tr>
+<tr>
+<td>Tilde (Swung Dash) (~)</td>
+<td><span class="braille">&#x2808&#x2814;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<ul>
+<li><p>The Copyright (©), Trademark (™) and Registered Trademark (<sup>®</sup>) symbols are not raised above the baseline and superscript is not used.</p></li>
+</ul>
+
+<h2 id="examples">Examples:</h2>
+
+<p>McDog<strong><span class="brlemphasis">™</span> </strong>dog treats</p>
+<p><span class="braille">&#x2820;&#x280d;&#x2809;&#x2820;&#x2819;&#x2815;&#x281B;</span><span class="brlemphasis"><strong><span class="braille">&#x2818;&#x281E;</span></strong></span><span class="braille">&#x2800;&#x2819;&#x2815;&#x281B;&#x2800;&#x281E;&#x2817;&#x2802;&#x281E;&#x280e;</span></p>
+
+<p>Toasty Mo's<span class="brlemphasis"><strong><sup>®</sup></strong></span> brand cereal</p>
+<p><span class="braille">&#x2820;&#x281E;&#x2815;&#x2801;&#x280C;&#x283D;&#x2800;&#x2820;&#x280d;&#x2815;&#x2804;&#x280e;</span><span class="brlemphasis"><strong><span class="braille">&#x2818;&#x2817;</span></strong><span class="braille">&#x2800;</span></span><span class="braille">&#x2803;&#x2817;&#x282F;&#x2800;&#x2809;&#x283B&#x2802;&#x2807;</span></p>
+
+<p>Lyrics Copyright <span class="brlemphasis"><strong>©</strong></span> 2020 Jane Bonny</p>
+<p><span class="braille">&#x2820;&#x2807;&#x283D;&#x2817;&#x280A;&#x2809;&#x280e;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2818;&#x2809;</span></strong></span><span class="braille">&#x2800;&#x283C;&#x2803;&#x281A;&#x2803;&#x281A;&#x2800;&#x2820;&#x281A;&#x2801;&#x281D;&#x2811;&#x2800;&#x2820;&#x2803;&#x2815;&#x281D;&#x281D;&#x283D;</span></p>
+
+<h2 id="tildes">Tildes</h2>
+<p>El ni<span class="brlemphasis"><strong>ñ</strong></span>o</p>
+<p><span class="braille">&#x2820;&#x2811;&#x2807;&#x2800;&#x281D;&#x280A;</span><span class="brlemphasis"><strong><span class="braille">&#x2818;&#x283B</span></strong></span><span class="braille">&#x281D;&#x2815;</span></p>
+
+<p><span class="brlemphasis"><strong>~</strong></span>20 minutes</p>
+<p><span class="brlemphasis"><strong><span class="braille">&#x2808&#x2814;</span></strong></span><span class="braille">&#x283C;&#x2803;&#x281A;&#x2800;&#x280d;&#x2814;&#x2825;&#x281E;&#x2811;&#x280e;</span></p>
+
+<h2 id="accent">Accent</h2>
+<p>caf<span class="brlemphasis"><strong>é</strong></span></p>
+<p><span class="braille">&#x2809;&#x2801;&#x280B;</span><span class="brlemphasis"><strong><span class="braille">&#x2818;&#x280C;</span></strong></span><span class="braille">&#x2811;</span></p>
+
+<p>buenos d<span class="brlemphasis"><strong>í</strong></span>as</p>
+<p><span class="braille">&#x2803;&#x2825;&#x2822;&#x2815;&#x280e;&#x2800;&#x2819;</span><span class="brlemphasis"><strong><span class="braille">&#x2818;&#x280C;</span></strong></span><span class="braille">&#x280A;&#x2801;&#x280e;</span></p>
+
+<h2 id="paragraph-and-section">Paragraph and Section</h2>
+<p>Miers, 2000, <span class="brlemphasis"><strong>¶</strong></span>5</p>
+<p><span class="braille">&#x2820;&#x280d;&#x280A;&#x283B&#x280e;&#x2802;&#x2800;&#x283C;&#x2803;&#x281A;&#x281A;&#x281A;&#x2802;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2818;&#x280f;</span></strong></span><span class="braille">&#x283C;&#x2811;</span></p>
+
+<p>Refer to doc. A <span class="brlemphasis"><strong>§</strong></span>2</p>
+<p><span class="braille">&#x2820;&#x2817;&#x2811;&#x280B;&#x283B&#x2800;&#x281E;&#x2815;&#x2800;&#x2819;&#x2815;&#x2809;&#x2832;&#x2800;&#x2820;&#x2801;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2818;&#x280e;</span></strong></span><span class="braille">&#x283C;&#x2803;</span></p>
+
+<h2 id="ditto">Ditto</h2>
+<p>1. electric company</p>
+<p>2. phone    <span class="brlemphasis"><strong>"</strong></span></p>
+<p>3. water    <span class="brlemphasis"><strong>"</strong></span></p>
+<p><span class="braille">&#x283C;&#x2801;&#x2832;&#x2800;&#x2811;&#x2807;&#x2811;&#x2809;&#x281E;&#x2817;&#x280A;&#x2809;&#x2800;&#x2809;&#x2815;&#x280d;&#x280f;&#x2801;&#x281D;&#x283D;</span></p>
+<p><span class="braille">&#x283C;&#x2803;&#x2832;&#x2800;&#x280f;&#x2813;&#x2810;&#x2815;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2810;&#x2802;</span></strong></span></p>
+<p><span class="braille">&#x283C;&#x2809;&#x2832;&#x2800;&#x283A;&#x2801;&#x281E;&#x283B&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;</span><span class="brlemphasis"><strong><span class="braille">&#x2810;&#x2802;</span></strong></span></p>
+
+    <br /><br /><div><a href="/uebliterary/unit18b">Previous</a> - <a href="/uebliterary/unit19b">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

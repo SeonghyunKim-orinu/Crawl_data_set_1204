@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Advanced </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="80e7dca4-bf93-4e52-8d13-a08cbb59374a">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="80e7dca4-bf93-4e52-8d13-a08cbb59374a";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center; background-color: #4169E1;">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebadvanced" style="margin-left: 0px;">
+      <img src="/img/UEB_Math.png" id="header-img" alt="Braille Brain Logo and UEB Advanced" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+<style>
+h2
+{
+font-size: 125%;
+}
+form input[type="submit"]{
+
+    background: none;
+    border: none;
+    color: #0066CC;
+    text-decoration: none;
+    cursor: pointer;
+    padding-inline: 0px;
+    box-sizing: border-box;
+}
+form input[type="submit"]:hover{
+    text-decoration: underline;
+}
+form input[type="submit"]:disabled
+{
+    color: grey;
+    text-decoration: none;
+}
+</style>
+
+<script>
+  function checkScore(name, score, elId)
+  {
+    if (score!=null)
+      document.getElementById(elId).value=name+", "+score;
+  }
+  function loadCertificates()
+  {
+     if (localStorage.getItem("userName"))
+     {
+       var userName = localStorage.getItem("userName");
+       const nameElements = document.querySelectorAll(".userName");
+       nameElements.forEach(element => {
+         element.value = userName;
+       });
+       document.getElementById("registercert").innerHTML = 'Welcome '+userName +'. <br />Click <a href="register">here</a> to reset exercise scores.';
+     }
+     else
+     {
+       document.getElementById("registercert").innerHTML = '<a href="register">Register</a> your name for certificates.';
+     }
+     // Unit 1
+     var u1Score=localStorage.getItem("uebadvanced/answers/1a");
+     checkScore("Introduction to UEB Advanced Practice", u1Score, "unit1");
+     if (u1Score!=null)
+	     document.getElementById("u1c").disabled = false;
+
+     // Unit 2
+     var u2Score=localStorage.getItem("uebadvanced/answers/2a");
+     checkScore("Subscript and Superscript: Level Change Indicators Practice", u2Score, "unit2");
+     if (u2Score!=null)
+             document.getElementById("u2c").disabled = false;
+
+     // Unit 3
+     var u3Score=localStorage.getItem("uebadvanced/answers/3a");
+     checkScore("Complex Fractions Practice", u3Score, "unit3");
+     if (u3Score!=null)
+             document.getElementById("u3c").disabled = false;
+
+     // Unit 4
+     var u4Score=localStorage.getItem("uebadvanced/answers/4a");
+     checkScore("Roots and Radicals Practice", u4Score, "unit4");
+     if (u4Score!=null)
+             document.getElementById("u4c").disabled = false;
+
+     // Unit 5
+     var u5Score=localStorage.getItem("uebadvanced/answers/5a");
+     checkScore("Shapes Practice", u5Score, "unit5");
+     if (u5Score!=null)
+             document.getElementById("u5c").disabled = false;
+
+     // Unit 6
+     var u6Score=localStorage.getItem("uebadvanced/answers/6a");
+     checkScore("Angles and Arrows and Greek Letters", u6Score, "unit6");
+     if (u6Score!=null)
+             document.getElementById("u6c").disabled = false;
+
+     // Unit 7
+     var u7Score=localStorage.getItem("uebadvanced/answers/7a");
+     checkScore("Constants and Other Common Math Symbols Practice", u7Score, "unit7");
+     if (u7Score!=null)
+             document.getElementById("u7c").disabled = false;
+
+     // Unit 8
+     var u8Score=localStorage.getItem("uebadvanced/answers/8a");
+     checkScore("Directly Under/Directly Over Practice", u8Score, "unit8");
+     if (u8Score!=null)
+             document.getElementById("u8c").disabled = false;
+
+     // Unit 9
+     var u9Score=localStorage.getItem("uebadvanced/answers/9a");
+     checkScore("Sine Cosine Tangent Practice", u9Score, "unit9");
+     if (u9Score!=null)
+             document.getElementById("u9c").disabled = false;
+
+     // Unit 10
+     var u10Score=localStorage.getItem("uebadvanced/answers/10a");
+     checkScore("Set Notation Practice", u10Score, "unit10");
+     if (u10Score!=null)
+             document.getElementById("u10c").disabled = false;
+
+     // Unit 11
+     var u11Score=localStorage.getItem("uebadvanced/answers/11a");
+     checkScore("CHEMISTRY Practice", u11Score, "unit11");
+     if (u11Score!=null)
+             document.getElementById("u11c").disabled = false;
+
+     // Unit 12
+     var u12Score=localStorage.getItem("uebadvanced/answers/12a");
+     checkScore("Spatial Math: Graphical Representations Practice", u12Score, "unit12");
+     if (u12Score!=null)
+             document.getElementById("u12c").disabled = false;
+  }
+window.onload = loadCertificates;
+</script>
+
+<h1>Braille Brain: UEB Advanced</h1>
+
+<div id="registercert"></div>
+
+<h2>Unit 1: Introduction</h2>
+<ul>
+<li><a href="uebadvanced/unit1">Introduction to the UEB Advanced</a></li>
+<li><a href="uebadvanced/practice/1a">Introduction to the UEB Advanced Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/1">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="1" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Introduction to UEB Advanced" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit1" value="" />
+    <input type="submit" value="Unit 1 Certificate" id="u1c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 2: Subscript and Superscript: Level Change Indicators</h2>
+<ul>
+<li><a href="uebadvanced/unit2">Subscript and Superscript: Level Change Indicators</a></li>
+<li><a href="uebadvanced/practice/2a">Subscript and Superscript: Level Change Indicators Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/2">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="2" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Subscript and Superscript: Level of Change Indicators" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit2" value="" />
+    <input type="submit" value="Unit 2 Certificate" id="u2c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 3: Complex Fractions</h2>
+<ul>
+<li><a href="uebadvanced/unit3">Complex Fractions</a></li>
+<li><a href="uebadvanced/practice/3a">Complex Fractions Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/3">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="3" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Complex Fractions" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit3" value="" />
+    <input type="submit" value="Unit 3 Certificate" id="u3c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 4: Roots and Radicals</h2>
+<ul>
+<li><a href="uebadvanced/unit4">Roots and Radicals</a></li>
+<li><a href="uebadvanced/practice/4a">Roots and Radicals Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/4">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="4" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Roots and Radicals" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit4" value="" />
+    <input type="submit" value="Unit 4 Certificate" id="u4c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 5: Shapes</h2>
+<ul>
+<li><a href="uebadvanced/unit5">Shapes</a></li>
+<li><a href="uebadvanced/practice/5a">Shapes Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/5">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="5" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Shapes" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit5" value="" />
+    <input type="submit" value="Unit 5 Certificate" id="u5c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 6: Angles and Arrows and Greek Letters</h2>
+<ul>
+<li><a href="uebadvanced/unit6">Angles and Arrows and Greek Letters</a></li>
+<li><a href="uebadvanced/practice/6a">Angles and Arrows and Greek Letters Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/6">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="6" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Angles and Arrows and Greek Letters" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit6" value="" />
+    <input type="submit" value="Unit 6 Certificate" id="u6c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 7: Constants and Other Common Math Symbols</h2>
+<ul>
+<li><a href="uebadvanced/unit7">Constants and Other Common Math Symbols</a></li>
+<li><a href="uebadvanced/practice/7a">Constants and Other Common Math Symbols Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/7">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="7" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Constants and Other Common Math Symbols" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit7" value="" />
+    <input type="submit" value="Unit 7 Certificate" id="u7c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 8: Directly Under/Directly Over</h2>
+<ul>
+<li><a href="uebadvanced/unit8">Directly Under and Directly Over</a></li>
+<li><a href="uebadvanced/practice/8a">Directly Under/Directly Over Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/8">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="8" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Directly Under and Directly Over" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit8" value="" />
+    <input type="submit" value="Unit 8 Certificate" id="u8c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 9: Sine, Cosine, Tangent</h2>
+<ul>
+<li><a href="uebadvanced/unit9">Sine, Cosine, Tangent</a></li>
+<li><a href="uebadvanced/practice/9a">Sine, Cosine, Tangent Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/9">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="9" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Sine Cosine Tangent" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit9" value="" />
+    <input type="submit" value="Unit 9 Certificate" id="u9c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<p><b>Note:</b> Chapters 10 - 12 are coming soon</p>
+<h2>Unit 10: Set Notation</h2>
+<ul>
+<li><a href="uebadvanced/unit10">Set Notation</a></li>
+<li><a href="uebadvanced/practice/10a">Set Notation Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/10">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="10" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Set Notation" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit10" value="" />
+    <input type="submit" value="Unit 10 Certificate" id="u10c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 11: CHEMISTRY</h2>
+<ul>
+<li><a href="uebadvanced/unit11">CHEMISTRY</a></li>
+<li><a href="uebadvanced/practice/11a">CHEMISTRY Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/11">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="11" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="CHEMISTRY" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit11" value="" />
+    <input type="submit" value="Unit 11 Certificate" id="u11c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 12: Spatial Math: Graphical Representations</h2>
+<ul>
+<li><a href="uebadvanced/unit12">Spatial Math: Graphical Representations</a></li>
+<li><a href="uebadvanced/practice/12a">Spatial Math: Graphical Representations Practice</a></li>
+<li>
+    <form method="POST" action="/uebadvanced/pdf/12">
+    <input type="hidden" name="_token" value="X4X3X3lNzkZUKDAOIeSJ2GzzOOb8wOtfpPJLt1Ze" autocomplete="off">    <input type="hidden" name="_method" value="PUT">    <input type="hidden" name="lesson_unit" id="lesson_unit" value="12" />
+    <input type="hidden" name="lesson_title" id="lesson_title" value="Spatical Math: Graphical Representations" />
+    <input type="hidden" name="lesson_name" id="lesson_name" class="userName" value="" />
+    <input type="hidden" name="lesson_score[]" id="unit12" value="" />
+    <input type="submit" value="Unit 12 Certificate" id="u12c" disabled="disabled">
+    </form>
+</li>
+</ul>
+<h2>Unit 13: Common Formulas and Equations</h2>
+<ul>
+<li><a href="uebadvanced/unit13">Common Formulas and Equations</a></li>
+</ul>
+
+
+    <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="vhh4FfGIhnuE3Go7l24JibPG851L8kaUfU2Xqmhj">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"vhh4FfGIhnuE3Go7l24JibPG851L8kaUfU2Xqmhj"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="197cb647-998f-4e8f-9dc5-743e1e48e194">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="197cb647-998f-4e8f-9dc5-743e1e48e194";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1>Unit 6 Simple Fractions and Mixed Numbers</h1>
+</header>
+
+<p>A simple fraction is a fraction whose numerator and denominator are whole numbers. It may contain numbers, letters, or expressions, but internal fractions may not appear in the numerator or denominator.</p>
+<p> When a simple fraction occurs within Nemeth Code, an opening simple fraction indicator is place immediately in front of the numerator. The numbers are separated by a fraction line and the closing simple fraction indicator is placed immediately after the denominator. No numeric indicator is used between fraction indicators.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 80%"/>
+<col style="width: 19%"/>
+</colgroup>
+
+<tr>
+<td>Opening Simple Fraction Indicator</td>
+<td><span class="braille">&#x2839;</span></td>
+</tr>
+
+
+<tr>
+<td>Closing Simple Fraction Indicator</td>
+<td><span class="braille">&#x283C;</span></td>
+</tr>
+<tr>
+<td>Horizontal Fraction Line</td>
+<td><span class="braille">&#x280C;</span></td>
+</tr>
+<tr>
+<td>Diagonal Fraction Line</td>
+<td><span class="braille">&#x2838;&#x280C;</span></td>
+</tr>
+<tr>
+<td>Opening Mixed Number Indicator</td>
+<td><span class="braille">&#x2838;&#x2839;</span></td>
+</tr>
+<tr>
+<td>Closing Mixed Number Indicator</td>
+<td><span class="braille">&#x2838;&#x283C;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<h1 id="horizontal-fraction-line">Horizontal Fraction Line</h1>
+<p>When the numerator and denominator are separated by a horizontal fraction line, the horizontal fraction line is used.</p>
+<h1 id="example">Example:</h1>
+
+
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true" mathvariant="bold">
+<mfrac>
+<mn>3</mn>
+<mn>4</mn>
+</mfrac>
+</mstyle>
+</math>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 21%"/>
+<col style="width: 15%"/>
+<col style="width: 23%"/>
+<col style="width: 15%"/>
+<col style="width: 23%"/>
+</colgroup>
+
+<tr>
+<td>Opening Simple Fraction Indicator</td>
+<td>Number</td>
+<td>Horizontal Fraction Line</td>
+<td>Number</td>
+<td>Closing Simple Fraction Indicator</td>
+</tr>
+
+
+<tr>
+<td><span class="brlemphasis"><span class="braille">&#x2839;</span></span></td>
+<td><span class="braille">&#x2812;</span></td>
+<td><span class="brlemphasis"><span class="braille">&#x280C;</span></span></td>
+<td><span class="braille">&#x2832;</span></td>
+<td><span class="brlemphasis"><span class="braille">&#x280d;</span></span></td>
+</tr>
+
+</table>
+
+<br/>
+<p><span class="brlemphasis"><span class="braille">&#x2839;</span></span><span class="braille">&#x2812;</span><span class="brlemphasis"><span class="braille">&#x280C;</span></span><span class="braille">&#x2832;</span><span class="brlemphasis"><span class="braille">&#x283C;</span></span></p>
+
+<h1 id="more-examples">More Examples: </h1>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>2</mn>
+<mn>3</mn>
+</mfrac>
+</mstyle>
+<mo><</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>3</mn>
+<mn>4</mn>
+</mfrac>
+</mstyle>
+</mrow>
+</math>
+<p> <span class="braille">&#x2839;&#x2806;&#x280C;&#x2812;&#x283C;&#x2800;&#x2810;&#x2805;&#x2800;&#x2839;&#x2812;&#x280C;&#x2832;&#x283C;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true">
+<mfrac>
+<mrow>
+<mi>a</mi>
+<mo>+</mo>
+<mi>b</mi>
+</mrow>
+<mi>c</mi>
+</mfrac>
+</mstyle>
+</math>
+<p> <span class="braille">&#x2839;&#x2801;&#x282C;&#x2803;&#x280C;&#x2809;&#x283C;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true">
+<mfrac>
+<mn>1</mn>
+<mn>2</mn>
+</mfrac>
+</mstyle>
+<mo>&#x22C5;</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>2</mn>
+<mn>3</mn>
+</mfrac>
+</mstyle>
+<mo>=</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mrow>
+<mn>1</mn>
+<mo>&#x22C5;</mo>
+<mn>2</mn>
+</mrow>
+<mrow>
+<mn>2</mn>
+<mo>&#x22C5;</mo>
+<mn>3</mn>
+</mrow>
+</mfrac>
+</mstyle>
+<mo>=</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>2</mn>
+<mn>6</mn>
+</mfrac>
+</mstyle>
+<mo>=</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>1</mn>
+<mn>3</mn>
+</mfrac>
+</mstyle>
+</math>
+<p><span class="braille">&#x2839;&#x2802;&#x280C;&#x2806;&#x283C;&#x2821;&#x2839;&#x2806;&#x280C;&#x2812;&#x283C;&#x2800;&#x2828;&#x2805;&#x2800;&#x2839;&#x2802;&#x2821;&#x2806;&#x280C;&#x2806;&#x2821;&#x2812;&#x283C;&#x2800;&#x2828;&#x2805;&#x2800;&#x2839;&#x2806;&#x280C;&#x2816;&#x283C;&#x2800;&#x2828;&#x2805;&#x2800;&#x2839;&#x2802;&#x280C;&#x2812;&#x283C;</span></p>
+<p>* Notice that spacing follows Nemeth rules for Operations and Comparisons</p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mfenced>
+<mstyle displaystyle="true">
+<mfrac>
+<mi>a</mi>
+<mi>b</mi>
+</mfrac>
+</mstyle>
+</mfenced>
+<mo>&#x2062;</mo>
+<mfenced>
+<mstyle displaystyle="true">
+<mfrac>
+<mi>a</mi>
+<mi>b</mi>
+</mfrac>
+</mstyle>
+</mfenced>
+</math>
+<p> <span class="braille">&#x2837;&#x2839;&#x2801;&#x280C;&#x2803;&#x283C;&#x283E;&#x2837;&#x2839;&#x2801;&#x280C;&#x2803;&#x283C;&#x283E;</span></p>
+<p>* Notice that there is no space between the parenthesis even if it looks like it in print.</p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtext>We ate</mtext>
+<mspace width='thickmathspace'/>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>1</mn>
+<mn>2</mn>
+</mfrac>
+</mstyle>
+<mspace width='thickmathspace'/>
+<mtext>of the pie already!</mtext>
+</math>
+<p><span class="braille">&#x2820;&#x283A;&#x2811;&#x2800;&#x2801;&#x281E;&#x2811;&#x2800;&#x2838;&#x2829;&#x2800;&#x2839;&#x2802;&#x280C;&#x2806;&#x283C;&#x2800;&#x2838;&#x2831;&#x2800;&#x2837;&#x2800;&#x282E;&#x2800;&#x280f;&#x280A;&#x2811;&#x2800;&#x2801;&#x2807;&#x2817;&#x2816;</span></p>
+<p>* This sentence is written with Nemeth Code switch indicators.</p>
+
+<h1 id="diagonal-fraction-line">Diagonal Fraction Line</h1>
+<p>When the numerator and denominator are separated by a diagonal line, the diagonal fraction line is used.</p>
+<h1 id="example-1"> Example:</h1>
+
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true">
+<mfrac bevelled="true">
+<mn>2</mn>
+<mn>3</mn>
+</mfrac>
+</mstyle>
+</math>
+
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 20%"/>
+<col style="width: 13%"/>
+<col style="width: 14%"/>
+<col style="width: 13%"/>
+<col style="width: 38%"/>
+</colgroup>
+
+<tr>
+<td>Opening Simple Fraction Indicator</td>
+<td>Number</td>
+<td>Diagonal Fraction Line</td>
+<td>Number</td>
+<td> Closing   Simple  Fraction Indicator</td>
+</tr>
+
+
+<tr>
+<td><span class="brlemphasis"><span class="braille">&#x2839;</span></span></td>
+<td><span class="braille">&#x2806;</span></td>
+<td><span class="brlemphasis"><span class="braille">&#x2838;&#x280C;</span></span></td>
+<td><span class="braille">&#x2812;</span></td>
+<td><span class="brlemphasis"><span class="braille">&#x283C;</span></span></td>
+</tr>
+
+</table>
+
+<br/>
+<p> <span class="braille"></span><span class="brlemphasis"><span class="braille">&#x2839;</span></span><span class="braille">&#x2806;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x280C;</span></span><span class="braille">&#x2812;</span><span class="brlemphasis"><span class="braille">&#x283C;</span></span></p>
+
+<h1 id="more-examples-1">More Examples:</h1>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true">
+<mfrac bevelled="true">
+<mrow>
+<mn>2</mn>
+<mo>&#x2062;</mo>
+<mi>x</mi>
+</mrow>
+<mi>y</mi>
+</mfrac>
+</mstyle>
+</math>
+<p> <span class="braille">&#x2839;&#x2806;&#x282D;&#x2838;&#x280C;&#x283D;&#x283C;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtext>What is</mtext>
+<mspace width='thickmathspace'/>
+<mstyle displaystyle="true">
+<mfrac bevelled="true">
+<mn>1</mn>
+<mn>3</mn>
+</mfrac>
+</mstyle>
+<mspace width='thickmathspace'/>
+<mtext>of</mtext>
+<mspace width='thickmathspace'/>
+<mn>100</mn>
+<mtext>?</mtext>
+</math>
+<p><span class="braille">&#x2820;&#x2831;&#x2801;&#x281E;&#x2800;&#x280A;&#x280e;&#x2800;&#x2838;&#x2829;&#x2800;&#x2839;&#x2802;&#x2838;&#x280C;&#x2812;&#x283C;&#x2800;&#x2820;&#x2804;&#x2837;&#x2800;&#x283C;&#x2802;&#x2834;&#x2834;&#x2800;&#x2838;&#x2831;&#x2826;</span></p>
+<p>* This sentence is written with Nemeth Code switch indicators.</p>
+
+<h1 id="mixed-numbers">Mixed Numbers</h1>
+<p>A mixed number is a whole number and a fraction combined into one unspaced number where the fraction follows the whole number. The fractional part of the mixed number must be preceded by an opening mixed number indicator and followed by a closing mixed number indicator. When the numerator and denominator are separated by a horizontal fraction line, the horizontal fraction line is used. When the numerator and denominator are separated by a diagonal line, the diagonal fraction line is used.</p>
+<h1 id="example-2">Example:</h1>
+
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mn>1</mn>
+<mo>&#x2064;</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>3</mn>
+<mn>4</mn>
+</mfrac>
+</mstyle>
+</math>
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 16%"/>
+<col style="width: 19%"/>
+<col style="width: 13%"/>
+<col style="width: 18%"/>
+<col style="width: 13%"/>
+<col style="width: 18%"/>
+</colgroup>
+
+<tr>
+<td>Whole Number</td>
+<td>Opening Mixed Number Indicator</td>
+<td>Number</td>
+<td>Horizontal Fraction Line</td>
+<td>Number</td>
+<td>Closing Mixed Number Indicator</td>
+</tr>
+
+
+<tr>
+<td><span class="braille">&#x283C;&#x2802;</span></td>
+<td><span class="brlemphasis"><span class="braille">&#x2838;&#x2839;</span></span></td>
+<td><span class="braille">&#x2812;</span></td>
+<td><span class="brlemphasis"><span class="braille">&#x280C;</span></span></td>
+<td><span class="braille">&#x2832;</span></td>
+<td><span class="brlemphasis"><span class="braille">&#x2838;&#x283C;</span></span></td>
+</tr>
+
+</table>
+
+<br/>
+<p><span class="braille">&#x283C;&#x2802;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x2839;</span></span><span class="braille">&#x2812;</span><span class="brlemphasis"><span class="braille">&#x280C;</span></span><span class="braille">&#x2832;</span><span class="brlemphasis"><span class="braille">&#x2838;&#x283C;</span></span></p>
+
+<h1 id="more-examples-2">More Examples:</h1>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mn>5</mn>
+<mo>+</mo>
+<mn>1</mn>
+<mo>&#x2064;</mo>
+<mstyle displaystyle="true">
+<mfrac bevelled="true">
+<mn>3</mn>
+<mn>4</mn>
+</mfrac>
+</mstyle>
+<mo>=</mo>
+<mspace width='thickmathspace'/>
+<mtext>?</mtext>
+</math>
+<p> <span class="braille">&#x283C;&#x2822;&#x282C;&#x2802;&#x2838;&#x2839;&#x2802;&#x2838;&#x280C;&#x2806;&#x2838;&#x283C;&#x2800;&#x2828;&#x2805;&#x2800;&#x283F;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mn>6</mn>
+<mo>&#x2064;</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mi>p</mi>
+<mn>7</mn>
+</mfrac>
+</mstyle>
+</math>
+<p> <span class="braille">&#x283C;&#x2816;&#x2838;&#x2839;&#x280f;&#x280C;&#x2836;&#x2838;&#x283C;</span></p>
+
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mfenced open='{' close='}' separators=','>
+<mn>0</mn>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>1</mn>
+<mn>2</mn>
+</mfrac>
+</mstyle>
+<mn>1</mn>
+<mrow>
+<mn>1</mn>
+<mo>&#x2064;</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>1</mn>
+<mn>2</mn>
+</mfrac>
+</mstyle>
+</mrow>
+<mn>2</mn>
+</mfenced>
+</math>
+<p> <span class="braille">&#x2828;&#x2837;&#x2834;&#x2820;&#x2800;&#x2839;&#x2802;&#x280C;&#x2806;&#x283C;&#x2820;&#x2800;&#x2802;&#x2820;&#x2800;&#x2802;&#x2838;&#x2839;&#x2802;&#x280C;&#x2806;&#x2838;&#x283C;&#x2820;&#x2800;&#x2806;&#x2828;&#x283E;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtext>I ran</mtext>
+<mspace width='thickmathspace'/>
+<mn>2</mn>
+<mo>&#x2064;</mo>
+<mstyle displaystyle="true">
+<mfrac bevelled="true">
+<mn>1</mn>
+<mn>4</mn>
+</mfrac>
+</mstyle>
+<mspace width='thickmathspace'/>
+<mtext>laps around the track today.</mtext>
+</math>
+<p> <span class="braille">&#x2820;&#x280A;&#x2800;&#x2817;&#x2801;&#x281D;&#x2800;&#x2838;&#x2829;&#x2800;&#x283C;&#x2806;&#x2838;&#x2839;&#x2802;&#x2838;&#x280C;&#x2832;&#x2838;&#x283C;&#x2800;&#x2838;&#x2831;&#x2800;&#x2807;&#x2801;&#x280f;&#x280e;&#x2800;&#x281C;&#x2828;&#x2819;&#x2800;&#x282E;&#x2800;&#x281E;&#x2817;&#x2801;&#x2809;&#x2805;&#x2800;&#x281E;&#x2819;&#x2832;</span></p>
+<p>* This sentence is written with Nemeth Code switch indicators.</p>
+
+<h1 id="brain-boost">Brain Boost</h1>
+<h2 id="spatial-arrangement-with-fractions">Spatial Arrangement with Fractions</h2>
+
+<p>In braille, most fractions are written horizontally with the numerator, a fraction line, and the denominator all on one line. When a fraction is written out in its graphic form, the numerator and denominator line up vertically and are separated by a spatial fraction line. Unlike spatial arrangements for addition and subtraction, the numeric indicator must be used in both the numerator and the denominator.</p>
+
+
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 74%"/>
+<col style="width: 25%"/>
+</colgroup>
+
+<tr>
+<td>Opening Fraction Indicator</td>
+<td><span class="braille">&#x2839;</span></td>
+</tr>
+
+
+<tr>
+<td>Closing Fraction Indicator</td>
+<td><span class="braille">&#x283C;</span></td>
+</tr>
+<tr>
+<td>Spatial Fraction Line (varying length)</td>
+<td><span class="braille">&#x2812;&#x2812;&#x2812;</span></td>
+</tr>
+
+</table>
+
+<br/>
+<p>The fraction line should be only as wide as the term. It is preceded (unspaced) by an opening fraction indicator and followed (unspaced) by a closing fraction indicator.</p>
+
+<h1 id="example-3">Example:</h1>
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true">
+<mfrac>
+<mn>3</mn>
+<mn>4</mn>
+</mfrac>
+</mstyle>
+</math>
+<p></p>
+<p><span class="braille">&#x2800;&#x283C;&#x2812;&#x2800;</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2839;&#x2812;&#x2812;&#x283C;</span></span></p>
+<p><span class="braille">&#x2800;&#x283C;&#x2832;</span></p>
+<p> * Notice that a numeric indicator is required because the number follows a space.</p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true">
+<mfrac>
+<mn>7</mn>
+<mn>25</mn>
+</mfrac>
+</mstyle>
+</math>
+<p></p>
+<p><span class="braille">&#x2800;&#x283C;&#x2836;&#x2800;&#x2800;</span></p>
+<p><span class="brlemphasis"><span class="braille">&#x2839;&#x2812;&#x2812;&#x2812;&#x283C;</span></span></p>
+<p><span class="braille">&#x2800;&#x283C;&#x2806;&#x2822;</span></p>
+<p>* If the numbers are an uneven number of digits, move the smaller number left.</p>
+
+<h1 id="cancellation-indicators">Cancellation Indicators</h1>
+<p><strong> </strong>As with regrouping of addition and subtraction problems (Unit 5), spatial math formation often shows cancellations made when simplifying or reducing fractions. The opening cancellation symbol and closing cancellation symbol encloses the number or character to be cancelled. The new number or character is written directly above the cancelled number.</p>
+
+
+<br/><table class="brailletable">
+<colgroup>
+<col style="width: 74%"/>
+<col style="width: 25%"/>
+</colgroup>
+
+<tr>
+<td>Opening Cancellation</td>
+<td><span class="braille">&#x282A</span></td>
+</tr>
+
+
+<tr>
+<td>Closing Cancellation</td>
+<td><span class="braille">&#x283B</span></td>
+</tr>
+
+</table>
+
+<br/>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mtable columnalign='right'>
+<mtr>
+<mtd>
+<mn>1</mn>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mphantom>
+<mn>0</mn>
+</mphantom>
+<menclose notation="updiagonalstrike" mathcolor="red" >
+<mstyle color="black">
+<mn>3</mn>
+</mstyle>
+</menclose>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<menclose notation="updiagonalstrike" mathcolor="red" >
+<mstyle color="black">
+<mn>27</mn>
+</mstyle>
+</menclose>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>9</mn>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">&#x2800;&#x283C;&#x2802;</span></p>
+<p><span class="braille">&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282A;</span></span><span class="braille">&#x2812;</span><span class="brlemphasis"><span class="braille">&#x283B;</span></span></p>
+<p><span class="braille">&#x2839;&#x2812;&#x2812;&#x2812;&#x2812;&#x283C;</span></p>
+<p><span class="braille">&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282A;</span></span><span class="braille">&#x2806;&#x2836;</span><span class="brlemphasis"><span class="braille">&#x283B;</span></span><span class="braille">&#x2800;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x283C;&#x2814;</span></p>
+
+<math xmlns = "http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true">
+<mfrac>
+<mrow>
+<mover>
+<menclose notation="updiagonalstrike" mathcolor="red">
+<mstyle color="black">
+<mn>2</mn>
+</mstyle>
+</menclose>
+<mn>1</mn>
+</mover>
+</mrow>
+<mn>4</mn>
+</mfrac>
+</mstyle>
+<mo>&times;</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>3</mn>
+<mrow>
+<munder>
+<menclose notation="updiagonalstrike" mathcolor="red">
+<mstyle color="black">
+<mn>2</mn>
+</mstyle>
+</menclose>
+<mn>1</mn>
+</munder>
+</mrow>
+</mfrac>
+</mstyle>
+<mo>=</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>3</mn>
+<mn>4</mn>
+</mfrac>
+</mstyle>
+</math>
+<p></p>
+<p><span class="braille">&#x2800;&#x283C;&#x2802;</span></p>
+<p><span class="braille">&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282A;</span></span><span class="braille">&#x2806;</span><span class="brlemphasis"><span class="braille">&#x283B;</span></span><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x283C;&#x2812;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x283C;&#x2812;</span></p>
+<p><span class="braille">&#x2839;&#x2812;&#x2812;&#x2812;&#x283C;&#x2808;&#x2821;&#x2839;&#x2812;&#x2812;&#x2812;&#x283C;&#x2800;&#x2828;&#x2805;&#x2800;&#x2839;&#x2812;&#x2812;&#x283C;</span></p>
+<p><span class="braille">&#x2800;&#x283C;&#x2832;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;</span><span class="brlemphasis"><span class="braille">&#x282A;</span></span><span class="braille">&#x2806;</span><span class="brlemphasis"><span class="braille">&#x283B;</span></span><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x283C;&#x2832;</span></p>
+<p><span class="braille">&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x2800;&#x283C;&#x2802;</span></p>
+
+    <br /><br /><div><a href="/nemeth/practice/5">Previous</a> - <a href="/nemeth/practice/6">Next</a></div>
+        <br /><br /><br />
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;" /><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;" /><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;" /></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"34cdfba832f5452f95eed4cc45d4de02","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
