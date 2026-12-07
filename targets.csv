@@ -1,0 +1,427 @@
+course,unit,url,title
+UEB_Foundation,1,/uebliterary/unit1,The Braille Alphabet and Numbers
+UEB_Foundation,1,/uebliterary/practice/1a,Braille Alphabet Practice
+UEB_Foundation,1,/uebliterary/practice/1b,Braille Number Practice
+UEB_Foundation,1,/uebliterary/unit1reading,Unit 1 Reading Workout
+UEB_Foundation,2,/uebliterary/unit2,Alphabetic Wordsigns
+UEB_Foundation,2,/uebliterary/practice/2,Alphabetic Wordsigns Practice
+UEB_Foundation,2,/uebliterary/unit2reading,Unit 2 Reading Workout (75 words)
+UEB_Foundation,3,/uebliterary/unit3a,"Strong Contractions (and, for, of, the, with)"
+UEB_Foundation,3,/uebliterary/unit3b,Capitals and Ending Punctuation
+UEB_Foundation,3,/uebliterary/practice/3,Unit 3 Practice
+UEB_Foundation,3,/uebliterary/unit3reading,Unit 3 Reading Workout (75 words)
+UEB_Foundation,3,/uebliterary/unit3writing,Unit 3 Writing Workout
+UEB_Foundation,4,/uebliterary/unit4,Signs of Operation and Comparison
+UEB_Foundation,4,/uebliterary/practice/4,Signs of Operation and Comparison Practice
+UEB_Foundation,5,/uebliterary/unit5a,More Single-Cell Punctuation
+UEB_Foundation,5,/uebliterary/practice/5a,More Single-Cell Punctuation Practice
+UEB_Foundation,5,/uebliterary/unit5b,Shortform Words (First Two Letters)
+UEB_Foundation,5,/uebliterary/practice/5b,Shortform Words (First Two Letters) Practice
+UEB_Foundation,5,/uebliterary/unit5reading,Unit 5 Reading Workout (100 words) ATOS 6.5
+UEB_Foundation,5,/uebliterary/unit5writing,Unit 5 Writing Workout
+UEB_Foundation,6,/uebliterary/unit6a,"Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, set)"
+UEB_Foundation,6,/uebliterary/practice/6a,"Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, set) Practice"
+UEB_Foundation,6,/uebliterary/unit6b,Shortform Words (First Letter/Last Letter)
+UEB_Foundation,6,/uebliterary/practice/6b,Shortform Words (First Letter/Last Letter) Practice
+UEB_Foundation,6,/uebliterary/unit6reading,Unit 6 Reading Workout (100 words) ATOS 5.3
+UEB_Foundation,6,/uebliterary/unit6writing,Unit 6 Writing Workout
+UEB_Foundation,7,/uebliterary/unit7a,"Strong Groupsigns (ar, ed, gh, ow, ing)"
+UEB_Foundation,7,/uebliterary/practice/7a,"Strong Groupsigns (ar, ed, gh, ow, ing) Practice"
+UEB_Foundation,7,/uebliterary/unit7b,Shortform Words (Three Letter)
+UEB_Foundation,7,/uebliterary/practice/7b,Shortform Words (Three Letter) Practice
+UEB_Foundation,7,/uebliterary/unit7reading,Unit 7 Reading Workout (100 words) ATOS 6.8
+UEB_Foundation,7,/uebliterary/unit7writing,Unit 7 Writing Workout
+UEB_Foundation,8,/uebliterary/unit8a,"Modes: Contracted, Uncontracted, and Grade 1 Indicator"
+UEB_Foundation,8,/uebliterary/unit8b,Modes: Numeric Mode
+UEB_Foundation,8,/uebliterary/practice/8,Modes Practice
+UEB_Foundation,9,/uebliterary/unit9a,Initial-Letter Contractions: Dot 5 Indicator
+UEB_Foundation,9,/uebliterary/practice/9,Initial-Letter Contractions: Dot 5 Indicator Practice
+UEB_Foundation,9,/uebliterary/unit9reading,Unit 9 Reading Workout (100 words) ATOS 5.6
+UEB_Foundation,9,/uebliterary/unit9writing,Unit 9 Writing Workout
+UEB_Foundation,10,/uebliterary/unit10a,"Fractions, Mixed Numbers, and Slashes"
+UEB_Foundation,10,/uebliterary/practice/10a,Fractions Practice
+UEB_Foundation,10,/uebliterary/unit10b,Grouping Signs
+UEB_Foundation,10,/uebliterary/practice/10b,Grouping Signs Practice
+UEB_Foundation,11,/uebliterary/unit11a,Two-Cell Punctuation
+UEB_Foundation,11,/uebliterary/practice/11a,Two-Cell Punctuation Practice
+UEB_Foundation,11,/uebliterary/unit11b,Shortform Words (Reflexive Pronouns)
+UEB_Foundation,11,/uebliterary/practice/11b,Shortform Words (Reflexive Pronouns) Practice
+UEB_Foundation,11,/uebliterary/unit11reading,Unit 11 Reading Workout (100 words) ATOS 4.9
+UEB_Foundation,11,/uebliterary/unit11writing,Unit 11 Writing Workout
+UEB_Foundation,12,/uebliterary/unit12a,More Initial-Letter Contractions Dots 4-5 Indicator
+UEB_Foundation,12,/uebliterary/unit12b,More Initial-Letter Contractions Dots 4-5-6 Indicator
+UEB_Foundation,12,/uebliterary/practice/12,More Initial-Letter Contractions Practice
+UEB_Foundation,12,/uebliterary/unit12reading,Unit 12 Reading Workout (100 words) ATOS 5.9
+UEB_Foundation,12,/uebliterary/unit12writing,Unit 12 Writing Workout
+UEB_Foundation,13,/uebliterary/unit13a,Typeform Modes
+UEB_Foundation,13,/uebliterary/unit13b,More Modes: Capital and Grade 1 Passages
+UEB_Foundation,13,/uebliterary/practice/13,Typeform and Passage Mode Practice
+UEB_Foundation,14,/uebliterary/unit14a,"Lower Wordsigns (his, was, were, be, in, enough)"
+UEB_Foundation,14,/uebliterary/practice/14a,"Lower Wordsigns (his, was, were, be, in, enough) Practice"
+UEB_Foundation,14,/uebliterary/unit14b,Shortform Words (Low B/Letter T)
+UEB_Foundation,14,/uebliterary/practice/14b,Shortform Words (Low B/Letter T) Practice
+UEB_Foundation,14,/uebliterary/unit14reading,Unit 14 Reading Workout (100 words) ATOS 5.2
+UEB_Foundation,14,/uebliterary/unit14writing,Unit 14 Writing Workout
+UEB_Foundation,15,/uebliterary/unit15a,"Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en)"
+UEB_Foundation,15,/uebliterary/practice/15a,"Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) Practice"
+UEB_Foundation,15,/uebliterary/unit15b,Shortform Words (Add G)
+UEB_Foundation,15,/uebliterary/practice/15b,Shortform Words (Add G) Practice
+UEB_Foundation,15,/uebliterary/unit15reading,Unit 15 Reading Workout (100 words) ATOS 6.9
+UEB_Foundation,15,/uebliterary/unit15writing,Unit 15 Writing Workout
+UEB_Foundation,16,/uebliterary/unit16a,Shapes and Omissions
+UEB_Foundation,16,/uebliterary/practice/16a,Shapes and Omissions Practice
+UEB_Foundation,16,/uebliterary/unit16b,Other Geometric Symbols
+UEB_Foundation,16,/uebliterary/practice/16b,Other Geometric Symbols Practice
+UEB_Foundation,17,/uebliterary/unit17a,Final-Letter Groupsigns: Dots 4-6 Indicator
+UEB_Foundation,17,/uebliterary/unit17b,Final-Letter Groupsigns: Dots 5-6 Indicator
+UEB_Foundation,17,/uebliterary/practice/17,Final-Letter Groupsigns Practice
+UEB_Foundation,17,/uebliterary/unit17reading,Unit 17 Reading Workout (100 words) ATOS 6.5
+UEB_Foundation,17,/uebliterary/unit17writing,Unit 17 Writing Workout
+UEB_Foundation,18,/uebliterary/unit18a,Less Common Math Symbols
+UEB_Foundation,18,/uebliterary/practice/18,Less Common Math Symbols Practice
+UEB_Foundation,18,/uebliterary/unit18b,Spatial Math
+UEB_Foundation,19,/uebliterary/unit19a,Less Common Punctuation Symbols
+UEB_Foundation,19,/uebliterary/unit19b,Roman Numerals
+UEB_Foundation,19,/uebliterary/practice/19,Less Common Punctuation Symbols and Roman Numerals Practice
+UEB_Foundation,20,/uebliterary/unit20a,Braille Specific Symbols and Formatting
+UEB_Foundation,20,/uebliterary/practice/20,Braille Specific Symbols and Formatting Practice
+UEB_Foundation,21,/uebliterary/unit21a,Brain Boost UEB Reading Workout 1
+UEB_Foundation,21,/uebliterary/unit21b,Brain Boost UEB Reading Workout 2
+UEB_Foundation,21,/uebliterary/unit21c,Brain Boost UEB Reading Workout 3
+UEB_Foundation,21,/uebliterary/unit21d,Brain Boost UEB Writing Workout
+UEB_Foundation_Assessments,PPK,/uebfa/shortppkA,A
+UEB_Foundation_Assessments,PPK,/uebfa/shortppkB,B
+UEB_Foundation_Assessments,PPK,/uebfa/shortppkC,C
+UEB_Foundation_Assessments,PPK,/uebfa/wordlistppkA,A
+UEB_Foundation_Assessments,PPK,/uebfa/wordlistppkB,B
+UEB_Foundation_Assessments,PK,/uebfa/shortpkA,A
+UEB_Foundation_Assessments,PK,/uebfa/shortpkB,B
+UEB_Foundation_Assessments,PK,/uebfa/shortpkC,C
+UEB_Foundation_Assessments,PK,/uebfa/shortpkD,D
+UEB_Foundation_Assessments,PK,/uebfa/shortpkE,E
+UEB_Foundation_Assessments,PK,/uebfa/shortpkF,F
+UEB_Foundation_Assessments,PK,/uebfa/wordlistpkA,A
+UEB_Foundation_Assessments,PK,/uebfa/wordlistpkB,B
+UEB_Foundation_Assessments,K,/uebfa/shortkA,A
+UEB_Foundation_Assessments,K,/uebfa/shortkB,B
+UEB_Foundation_Assessments,K,/uebfa/shortkC,C
+UEB_Foundation_Assessments,K,/uebfa/shortkD,D
+UEB_Foundation_Assessments,K,/uebfa/shortkE,E
+UEB_Foundation_Assessments,K,/uebfa/shortkF,F
+UEB_Foundation_Assessments,K,/uebfa/wordlistkA,A
+UEB_Foundation_Assessments,K,/uebfa/wordlistkB,B
+UEB_Foundation_Assessments,1,/uebfa/practice/01_lp_assessment_a_fieldtrip,A
+UEB_Foundation_Assessments,1,/uebfa/practice/01_lp_assessment_b_the_parking_lot,B
+UEB_Foundation_Assessments,1,/uebfa/practice/01_lp_assessment_c_animalhomes,C
+UEB_Foundation_Assessments,1,/uebfa/practice/01_lp_assessment_d_mouse,D
+UEB_Foundation_Assessments,1,/uebfa/practice/01_lp_assessment_e_yourturn,E
+UEB_Foundation_Assessments,1,/uebfa/practice/01_lp_assessment_f_breakfast,F
+UEB_Foundation_Assessments,1,/uebfa/practice/01_lp_assessment_g_leaf,G
+UEB_Foundation_Assessments,1,/uebfa/practice/01_lp_assessment_h_fall_art,H
+UEB_Foundation_Assessments,1,/uebfa/short01A,A
+UEB_Foundation_Assessments,1,/uebfa/short01B,B
+UEB_Foundation_Assessments,1,/uebfa/short01C,C
+UEB_Foundation_Assessments,1,/uebfa/short01D,D
+UEB_Foundation_Assessments,1,/uebfa/short01E,E
+UEB_Foundation_Assessments,1,/uebfa/short01F,F
+UEB_Foundation_Assessments,1,/uebfa/wordlist01A,A
+UEB_Foundation_Assessments,1,/uebfa/wordlist01B,B
+UEB_Foundation_Assessments,1,/uebfa/audio/Dict_01_A,A
+UEB_Foundation_Assessments,1,/uebfa/audio/Dict_01_B,B
+UEB_Foundation_Assessments,1,/uebfa/practice/MC_01_A,A
+UEB_Foundation_Assessments,1,/uebfa/practice/MC_01_B,B
+UEB_Foundation_Assessments,2,/uebfa/practice/02_lp_assessment_a_bridge,A
+UEB_Foundation_Assessments,2,/uebfa/practice/02_lp_assessment_b_energy_from_the_sun,B
+UEB_Foundation_Assessments,2,/uebfa/practice/02_lp_assessment_c_back_to_school,C
+UEB_Foundation_Assessments,2,/uebfa/practice/02_lp_assessment_d_city,D
+UEB_Foundation_Assessments,2,/uebfa/practice/02_lp_assessment_e_mariosfort,E
+UEB_Foundation_Assessments,2,/uebfa/practice/02_lp_assessment_f_foodgroups,F
+UEB_Foundation_Assessments,2,/uebfa/practice/02_lp_assessment_g_growing_pumpkins,G
+UEB_Foundation_Assessments,2,/uebfa/practice/02_lp_assessment_h_the_right_thing_to_do,H
+UEB_Foundation_Assessments,2,/uebfa/short02A,A
+UEB_Foundation_Assessments,2,/uebfa/short02B,B
+UEB_Foundation_Assessments,2,/uebfa/short02C,C
+UEB_Foundation_Assessments,2,/uebfa/short02D,D
+UEB_Foundation_Assessments,2,/uebfa/short02E,E
+UEB_Foundation_Assessments,2,/uebfa/short02F,F
+UEB_Foundation_Assessments,2,/uebfa/wordlist02A,A
+UEB_Foundation_Assessments,2,/uebfa/wordlist02B,B
+UEB_Foundation_Assessments,2,/uebfa/audio/Dict_02_A,A
+UEB_Foundation_Assessments,2,/uebfa/audio/Dict_02_B,B
+UEB_Foundation_Assessments,2,/uebfa/practice/MC_02_A,A
+UEB_Foundation_Assessments,2,/uebfa/practice/MC_02_B,B
+UEB_Foundation_Assessments,3,/uebfa/practice/03_lp_assessment_a_gardenfriend,A
+UEB_Foundation_Assessments,3,/uebfa/practice/03_lp_assessment_b_seedtravels,B
+UEB_Foundation_Assessments,3,/uebfa/practice/03_lp_assessment_c_peanuts,C
+UEB_Foundation_Assessments,3,/uebfa/practice/03_lp_assessment_d_applesauce,D
+UEB_Foundation_Assessments,3,/uebfa/practice/03_lp_assessment_e_packedbeach,E
+UEB_Foundation_Assessments,3,/uebfa/practice/03_lp_assessment_f_thor,F
+UEB_Foundation_Assessments,3,/uebfa/practice/03_lp_assessment_g_maze,G
+UEB_Foundation_Assessments,3,/uebfa/practice/03_lp_assessment_h_wildflowers,H
+UEB_Foundation_Assessments,3,/uebfa/short03A,A
+UEB_Foundation_Assessments,3,/uebfa/short03B,B
+UEB_Foundation_Assessments,3,/uebfa/short03C,C
+UEB_Foundation_Assessments,3,/uebfa/short03D,D
+UEB_Foundation_Assessments,3,/uebfa/short03E,E
+UEB_Foundation_Assessments,3,/uebfa/short03F,F
+UEB_Foundation_Assessments,3,/uebfa/wordlist03A,A
+UEB_Foundation_Assessments,3,/uebfa/wordlist03B,B
+UEB_Foundation_Assessments,3,/uebfa/audio/Dict_03_A,A
+UEB_Foundation_Assessments,3,/uebfa/audio/Dict_03_B,B
+UEB_Foundation_Assessments,3,/uebfa/practice/MC_03_A,A
+UEB_Foundation_Assessments,3,/uebfa/practice/MC_03_B,B
+UEB_Foundation_Assessments,4,/uebfa/practice/04_lp_assessment_a_musicaltheatercamp,A
+UEB_Foundation_Assessments,4,/uebfa/practice/04_lp_assessment_b_scarecrow,B
+UEB_Foundation_Assessments,4,/uebfa/practice/04_lp_assessment_c_collection,C
+UEB_Foundation_Assessments,4,/uebfa/practice/04_lp_assessment_d_mold,D
+UEB_Foundation_Assessments,4,/uebfa/practice/04_lp_assessment_e_playground,E
+UEB_Foundation_Assessments,4,/uebfa/practice/04_lp_assessment_f_rainforest,F
+UEB_Foundation_Assessments,4,/uebfa/practice/04_lp_assessment_g_macleansclass,G
+UEB_Foundation_Assessments,4,/uebfa/practice/04_lp_assessment_h_lighthouse,H
+UEB_Foundation_Assessments,4,/uebfa/short04A,A
+UEB_Foundation_Assessments,4,/uebfa/short04B,B
+UEB_Foundation_Assessments,4,/uebfa/short04C,C
+UEB_Foundation_Assessments,4,/uebfa/short04D,D
+UEB_Foundation_Assessments,4,/uebfa/short04E,E
+UEB_Foundation_Assessments,4,/uebfa/short04F,F
+UEB_Foundation_Assessments,4,/uebfa/wordlist04A,A
+UEB_Foundation_Assessments,4,/uebfa/wordlist04B,B
+UEB_Foundation_Assessments,4,/uebfa/audio/Dict_04_A,A
+UEB_Foundation_Assessments,4,/uebfa/audio/Dict_04_B,B
+UEB_Foundation_Assessments,4,/uebfa/practice/MC_04_A,A
+UEB_Foundation_Assessments,4,/uebfa/practice/MC_04_B,B
+UEB_Foundation_Assessments,5,/uebfa/practice/05_lp_assessment_a_hauntedhouse,A
+UEB_Foundation_Assessments,5,/uebfa/practice/05_lp_assessment_b_ships,B
+UEB_Foundation_Assessments,5,/uebfa/practice/05_lp_assessment_c_unluckyday,C
+UEB_Foundation_Assessments,5,/uebfa/practice/05_lp_assessment_d_robertoclemente,D
+UEB_Foundation_Assessments,5,/uebfa/practice/05_lp_assessment_e_creepyhouse,E
+UEB_Foundation_Assessments,5,/uebfa/practice/05_lp_assessment_f_great_reef,F
+UEB_Foundation_Assessments,5,/uebfa/practice/05_lp_assessment_g_speechcontest,G
+UEB_Foundation_Assessments,5,/uebfa/practice/05_lp_assessment_h_accidentalinventions,H
+UEB_Foundation_Assessments,5,/uebfa/short05A,A
+UEB_Foundation_Assessments,5,/uebfa/short05B,B
+UEB_Foundation_Assessments,5,/uebfa/short05C,C
+UEB_Foundation_Assessments,5,/uebfa/short05D,D
+UEB_Foundation_Assessments,5,/uebfa/short05E,E
+UEB_Foundation_Assessments,5,/uebfa/short05F,F
+UEB_Foundation_Assessments,5,/uebfa/wordlist05A,A
+UEB_Foundation_Assessments,5,/uebfa/wordlist05B,B
+UEB_Foundation_Assessments,5,/uebfa/audio/Dict_05_A,A
+UEB_Foundation_Assessments,5,/uebfa/audio/Dict_05_B,B
+UEB_Foundation_Assessments,5,/uebfa/practice/MC_05_A,A
+UEB_Foundation_Assessments,5,/uebfa/practice/MC_05_B,B
+UEB_Foundation_Assessments,6,/uebfa/practice/06_lp_assessment_a_springfestival,A
+UEB_Foundation_Assessments,6,/uebfa/practice/06_lp_assessment_b_cherrytrees,B
+UEB_Foundation_Assessments,6,/uebfa/practice/06_lp_assessment_c_wizkids,C
+UEB_Foundation_Assessments,6,/uebfa/practice/06_lp_assessment_d_alert,D
+UEB_Foundation_Assessments,6,/uebfa/practice/06_lp_assessment_e_captainlongbeard,E
+UEB_Foundation_Assessments,6,/uebfa/practice/06_lp_assessment_f_firstbattle,F
+UEB_Foundation_Assessments,6,/uebfa/practice/06_lp_assessment_g_schoolplay,G
+UEB_Foundation_Assessments,6,/uebfa/practice/06_lp_assessment_h_flyinghigh,H
+UEB_Foundation_Assessments,6,/uebfa/short06A,A
+UEB_Foundation_Assessments,6,/uebfa/short06B,B
+UEB_Foundation_Assessments,6,/uebfa/short06C,C
+UEB_Foundation_Assessments,6,/uebfa/short06D,D
+UEB_Foundation_Assessments,6,/uebfa/short06E,E
+UEB_Foundation_Assessments,6,/uebfa/short06F,F
+UEB_Foundation_Assessments,6,/uebfa/wordlist06A,A
+UEB_Foundation_Assessments,6,/uebfa/wordlist06B,B
+UEB_Foundation_Assessments,6,/uebfa/audio/Dict_06_A,A
+UEB_Foundation_Assessments,6,/uebfa/audio/Dict_06_B,B
+UEB_Foundation_Assessments,6,/uebfa/practice/MC_06_A,A
+UEB_Foundation_Assessments,6,/uebfa/practice/MC_06_B,B
+UEB_Foundation_Assessments,7,/uebfa/practice/07_lp_assessment_a_the_water_cycle,A
+UEB_Foundation_Assessments,7,/uebfa/practice/07_lp_assessment_b_the_nose,B
+UEB_Foundation_Assessments,7,/uebfa/practice/07_lp_assessment_c_to_build_a_fire,C
+UEB_Foundation_Assessments,7,/uebfa/practice/07_lp_assessment_d_so_many_strings,D
+UEB_Foundation_Assessments,7,/uebfa/practice/07_lp_assessment_e_there_will_come_soft_rain,E
+UEB_Foundation_Assessments,7,/uebfa/practice/07_lp_assessment_f_inaugural_speech_january_1961_jfk,F
+UEB_Foundation_Assessments,7,/uebfa/practice/07_lp_assessment_g_on_the_valley_of_the_moon,G
+UEB_Foundation_Assessments,7,/uebfa/practice/07_lp_assessment_h_the_yak,H
+UEB_Foundation_Assessments,7,/uebfa/short07A,A
+UEB_Foundation_Assessments,7,/uebfa/short07B,B
+UEB_Foundation_Assessments,7,/uebfa/short07C,C
+UEB_Foundation_Assessments,7,/uebfa/short07D,D
+UEB_Foundation_Assessments,7,/uebfa/short07E,E
+UEB_Foundation_Assessments,7,/uebfa/short07F,F
+UEB_Foundation_Assessments,7,/uebfa/wordlist07A,A
+UEB_Foundation_Assessments,7,/uebfa/wordlist07B,B
+UEB_Foundation_Assessments,7,/uebfa/audio/Dict_07_A,A
+UEB_Foundation_Assessments,7,/uebfa/audio/Dict_07_B,B
+UEB_Foundation_Assessments,7,/uebfa/practice/MC_07_A,A
+UEB_Foundation_Assessments,7,/uebfa/practice/MC_07_B,B
+UEB_Foundation_Assessments,8,/uebfa/practice/08_lp_assessment_a_the_hero_of_the_plague,A
+UEB_Foundation_Assessments,8,/uebfa/practice/08_lp_assessment_b_how_to_tell_a_story,B
+UEB_Foundation_Assessments,8,/uebfa/practice/08_lp_assessment_c_the_laborious_ant,C
+UEB_Foundation_Assessments,8,/uebfa/practice/08_lp_assessment_d_excerpt_from_walden,D
+UEB_Foundation_Assessments,8,/uebfa/practice/08_lp_assessment_e_fallacy_of_success,E
+UEB_Foundation_Assessments,8,/uebfa/practice/08_lp_assessment_f_ten_years_in_india,F
+UEB_Foundation_Assessments,8,/uebfa/practice/08_lp_assessment_g_lines_written_from_home,G
+UEB_Foundation_Assessments,8,/uebfa/practice/08_lp_assessment_h_stories_can_help_people_see,H
+UEB_Foundation_Assessments,8,/uebfa/short08A,A
+UEB_Foundation_Assessments,8,/uebfa/short08B,B
+UEB_Foundation_Assessments,8,/uebfa/short08C,C
+UEB_Foundation_Assessments,8,/uebfa/short08D,D
+UEB_Foundation_Assessments,8,/uebfa/short08E,E
+UEB_Foundation_Assessments,8,/uebfa/short08F,F
+UEB_Foundation_Assessments,8,/uebfa/wordlist08A,A
+UEB_Foundation_Assessments,8,/uebfa/wordlist08B,B
+UEB_Foundation_Assessments,8,/uebfa/audio/Dict_08_A,A
+UEB_Foundation_Assessments,8,/uebfa/audio/Dict_08_B,B
+UEB_Foundation_Assessments,8,/uebfa/practice/MC_08_A,A
+UEB_Foundation_Assessments,8,/uebfa/practice/MC_08_B,B
+UEB_Foundation_Assessments,9,/uebfa/practice/09_lp_assessment_a_from_self_reliance,A
+UEB_Foundation_Assessments,9,/uebfa/practice/09_lp_assessment_b_turlough_o_carolan,B
+UEB_Foundation_Assessments,9,/uebfa/practice/09_lp_assessment_c_jfks_inaugural_speech,C
+UEB_Foundation_Assessments,9,/uebfa/practice/09_lp_assessment_d_german_shepherds,D
+UEB_Foundation_Assessments,9,/uebfa/practice/09_lp_assessment_e_the_black_cat,E
+UEB_Foundation_Assessments,9,/uebfa/practice/09_lp_assessment_f_harper_lee,F
+UEB_Foundation_Assessments,9,/uebfa/practice/09_lp_assessment_g_prevention_of_hiv_and_aids_in_newborn_babies,G
+UEB_Foundation_Assessments,9,/uebfa/practice/09_lp_assessment_h_echo_and_narcissus,H
+UEB_Foundation_Assessments,9,/uebfa/short09A,A
+UEB_Foundation_Assessments,9,/uebfa/short09B,B
+UEB_Foundation_Assessments,9,/uebfa/short09C,C
+UEB_Foundation_Assessments,9,/uebfa/short09D,D
+UEB_Foundation_Assessments,9,/uebfa/short09E,E
+UEB_Foundation_Assessments,9,/uebfa/short09F,F
+UEB_Foundation_Assessments,9,/uebfa/wordlist09A,A
+UEB_Foundation_Assessments,9,/uebfa/wordlist09B,B
+UEB_Foundation_Assessments,9,/uebfa/audio/Dict_09_A,A
+UEB_Foundation_Assessments,9,/uebfa/audio/Dict_09_B,B
+UEB_Foundation_Assessments,9,/uebfa/practice/MC_09_A,A
+UEB_Foundation_Assessments,9,/uebfa/practice/MC_09_B,B
+UEB_Foundation_Assessments,10,/uebfa/practice/10_lp_assessment_a_daphne_and_phoebus,A
+UEB_Foundation_Assessments,10,/uebfa/practice/10_lp_assessment_b_the_spectator_no_4,B
+UEB_Foundation_Assessments,10,/uebfa/practice/10_lp_assessment_c_lincolns_second_inaugural_address,C
+UEB_Foundation_Assessments,10,/uebfa/practice/10_lp_assessment_d_the_united_states_declares_war_on_japan,D
+UEB_Foundation_Assessments,10,/uebfa/practice/10_lp_assessment_e_the_seven_ages_of_man,E
+UEB_Foundation_Assessments,10,/uebfa/practice/10_lp_assessment_f_story_papers,F
+UEB_Foundation_Assessments,10,/uebfa/practice/10_lp_assessment_g_the_fall_of_the_house_of_usher,G
+UEB_Foundation_Assessments,10,/uebfa/practice/10_lp_assessment_h_full_faith_and_credit_clause_multiple_lines,H
+UEB_Foundation_Assessments,10,/uebfa/short10A,A
+UEB_Foundation_Assessments,10,/uebfa/short10B,B
+UEB_Foundation_Assessments,10,/uebfa/short10C,C
+UEB_Foundation_Assessments,10,/uebfa/short10D,D
+UEB_Foundation_Assessments,10,/uebfa/short10E,E
+UEB_Foundation_Assessments,10,/uebfa/short10F,F
+UEB_Foundation_Assessments,10,/uebfa/wordlist10A,A
+UEB_Foundation_Assessments,10,/uebfa/wordlist10B,B
+UEB_Foundation_Assessments,10,/uebfa/audio/Dict_10_A,A
+UEB_Foundation_Assessments,10,/uebfa/audio/Dict_10_B,B
+UEB_Foundation_Assessments,10,/uebfa/practice/MC_10_A,A
+UEB_Foundation_Assessments,10,/uebfa/practice/MC_10_B,B
+UEB_Foundation_Assessments,11,/uebfa/practice/11_lp_assessment_a_the_significance_of_plessy_v_ferguson,A
+UEB_Foundation_Assessments,11,/uebfa/practice/11_lp_assessment_b_mythbusting_the_common_cold,B
+UEB_Foundation_Assessments,11,/uebfa/practice/11_lp_assessment_c_freedom_of_religion,C
+UEB_Foundation_Assessments,11,/uebfa/practice/11_lp_assessment_d_from_the_federalist_papers,D
+UEB_Foundation_Assessments,11,/uebfa/practice/11_lp_assessment_e_tinker_v_des_moines,E
+UEB_Foundation_Assessments,11,/uebfa/practice/11_lp_assessment_f_the_vikings,F
+UEB_Foundation_Assessments,11,/uebfa/practice/11_lp_assessment_g_new_york_times_v_the_united_states,G
+UEB_Foundation_Assessments,11,/uebfa/practice/11_lp_assessment_h_i_wandered_lonely_as_a_cloud,H
+UEB_Foundation_Assessments,11,/uebfa/short11A,A
+UEB_Foundation_Assessments,11,/uebfa/short11B,B
+UEB_Foundation_Assessments,11,/uebfa/short11C,C
+UEB_Foundation_Assessments,11,/uebfa/short11D,D
+UEB_Foundation_Assessments,11,/uebfa/short11E,E
+UEB_Foundation_Assessments,11,/uebfa/short11F,F
+UEB_Foundation_Assessments,11,/uebfa/wordlist11A,A
+UEB_Foundation_Assessments,11,/uebfa/wordlist11B,B
+UEB_Foundation_Assessments,11,/uebfa/audio/Dict_11_A,A
+UEB_Foundation_Assessments,11,/uebfa/audio/Dict_11_B,B
+UEB_Foundation_Assessments,11,/uebfa/practice/MC_11_A,A
+UEB_Foundation_Assessments,11,/uebfa/practice/MC_11_B,B
+UEB_Foundation_Assessments,12,/uebfa/practice/12_lp_assessment_a_daffodils_poem,A
+UEB_Foundation_Assessments,12,/uebfa/practice/12_lp_assessment_b_the_declaration_of_independence,B
+UEB_Foundation_Assessments,12,/uebfa/practice/12_lp_assessment_c_mitosis,C
+UEB_Foundation_Assessments,12,/uebfa/practice/12_lp_assessment_d_robert_frost_and_the_critics,D
+UEB_Foundation_Assessments,12,/uebfa/practice/12_lp_assessment_e_the_scarlet_letter,E
+UEB_Foundation_Assessments,12,/uebfa/practice/12_lp_assessment_f_black_death,F
+UEB_Foundation_Assessments,12,/uebfa/practice/12_lp_assessment_g_knighthood,G
+UEB_Foundation_Assessments,12,/uebfa/practice/12_lp_assessment_h_wound_healing,H
+UEB_Foundation_Assessments,12,/uebfa/short12A,A
+UEB_Foundation_Assessments,12,/uebfa/short12B,B
+UEB_Foundation_Assessments,12,/uebfa/short12C,C
+UEB_Foundation_Assessments,12,/uebfa/short12D,D
+UEB_Foundation_Assessments,12,/uebfa/short12E,E
+UEB_Foundation_Assessments,12,/uebfa/short12F,F
+UEB_Foundation_Assessments,12,/uebfa/wordlist12A,A
+UEB_Foundation_Assessments,12,/uebfa/wordlist12B,B
+UEB_Foundation_Assessments,12,/uebfa/audio/Dict_12_A,A
+UEB_Foundation_Assessments,12,/uebfa/audio/Dict_12_B,B
+UEB_Foundation_Assessments,12,/uebfa/practice/MC_12_A,A
+UEB_Foundation_Assessments,12,/uebfa/practice/MC_12_B,B
+UEB_Advanced,1,/uebadvanced/unit1,Introduction to the UEB Advanced
+UEB_Advanced,1,/uebadvanced/practice/1a,Introduction to the UEB Advanced Practice
+UEB_Advanced,2,/uebadvanced/unit2,Subscript and Superscript: Level Change Indicators
+UEB_Advanced,2,/uebadvanced/practice/2a,Subscript and Superscript: Level Change Indicators Practice
+UEB_Advanced,3,/uebadvanced/unit3,Complex Fractions
+UEB_Advanced,3,/uebadvanced/practice/3a,Complex Fractions Practice
+UEB_Advanced,4,/uebadvanced/unit4,Roots and Radicals
+UEB_Advanced,4,/uebadvanced/practice/4a,Roots and Radicals Practice
+UEB_Advanced,5,/uebadvanced/unit5,Shapes
+UEB_Advanced,5,/uebadvanced/practice/5a,Shapes Practice
+UEB_Advanced,6,/uebadvanced/unit6,Angles and Arrows and Greek Letters
+UEB_Advanced,6,/uebadvanced/practice/6a,Angles and Arrows and Greek Letters Practice
+UEB_Advanced,7,/uebadvanced/unit7,Constants and Other Common Math Symbols
+UEB_Advanced,7,/uebadvanced/practice/7a,Constants and Other Common Math Symbols Practice
+UEB_Advanced,8,/uebadvanced/unit8,Directly Under and Directly Over
+UEB_Advanced,8,/uebadvanced/practice/8a,Directly Under/Directly Over Practice
+UEB_Advanced,9,/uebadvanced/unit9,"Sine, Cosine, Tangent"
+UEB_Advanced,9,/uebadvanced/practice/9a,"Sine, Cosine, Tangent Practice"
+UEB_Advanced,10,/uebadvanced/unit10,Set Notation
+UEB_Advanced,10,/uebadvanced/practice/10a,Set Notation Practice
+UEB_Advanced,11,/uebadvanced/unit11,CHEMISTRY
+UEB_Advanced,11,/uebadvanced/practice/11a,CHEMISTRY Practice
+UEB_Advanced,12,/uebadvanced/unit12,Spatial Math: Graphical Representations
+UEB_Advanced,12,/uebadvanced/practice/12a,Spatial Math: Graphical Representations Practice
+UEB_Advanced,13,/uebadvanced/unit13,Common Formulas and Equations
+Nemeth,1,/nemeth/unit1a,Introduction to the Nemeth Code
+Nemeth,1,/nemeth/practice/1,Introduction to the Nemeth Code Practice
+Nemeth,2,/nemeth/unit2a,Signs of Operation and Comparison
+Nemeth,2,/nemeth/practice/2a,Signs of Operation and Comparison Practice
+Nemeth,2,/nemeth/unit2b,Signs of Omission
+Nemeth,2,/nemeth/practice/2b,Signs of Omission Practice
+Nemeth,3,/nemeth/unit3a,Punctuation Indicator
+Nemeth,3,/nemeth/practice/3a,Punctuation Indicator Practice
+Nemeth,3,/nemeth/unit3b,Group Symbols
+Nemeth,3,/nemeth/practice/3b,Group Symbols Practice
+Nemeth,4,/nemeth/unit4a,Nemeth Code Switch Indicator
+Nemeth,4,/nemeth/practice/4,Nemeth Code Switch Indicator Practice
+Nemeth,5,/nemeth/unit5a,Spatial Arrangement
+Nemeth,5,/nemeth/unit5b,Graphs and Tables
+Nemeth,5,/nemeth/practice/5,Spatial Math Practice
+Nemeth,6,/nemeth/unit6a,Simple Fractions and Mixed Numbers
+Nemeth,6,/nemeth/practice/6,Simple Fractions and Mixed Numbers Practice
+Nemeth,7,/nemeth/unit7a,English Letter Indicator
+Nemeth,7,/nemeth/practice/7,English Letter Indicator Practice
+Nemeth,8,/nemeth/unit8a,Abbreviations
+Nemeth,8,/nemeth/practice/8,Abbreviations Practice
+Nemeth,9,/nemeth/unit9a,Roman Numerals
+Nemeth,9,/nemeth/unit9b,Greek Letters
+Nemeth,9,/nemeth/practice/9,Roman Numerals and Greek Letters Practice
+Nemeth,10,/nemeth/unit10a,Type Form Indicators
+Nemeth,10,/nemeth/practice/10,Type Form Indicators Practice
+Nemeth,11,/nemeth/unit11a,Level Change Indicators
+Nemeth,11,/nemeth/practice/11,Level Change Indicators Practice
+Nemeth,12,/nemeth/unit12a,Complex Fractions
+Nemeth,12,/nemeth/unit12b,Runovers
+Nemeth,12,/nemeth/practice/12,Complex Fractions Practice
+Nemeth,13,/nemeth/unit13a,Radicals
+Nemeth,13,/nemeth/practice/13,Radicals Practice
+Nemeth,14,/nemeth/unit14a,Shapes and Angles
+Nemeth,14,/nemeth/practice/14,Shapes and Angles Practice
+Nemeth,15,/nemeth/unit15a,"Lines, Arrows, and Modifiers"
+Nemeth,15,/nemeth/practice/15,"Lines, Arrows, and Modifiers Practice"
+Nemeth,16,/nemeth/unit16a,Spatial Arrangement: Multiplication
+Nemeth,16,/nemeth/unit16b,Spatial Arrangement: Division
+Nemeth,16,/nemeth/practice/16,Spatial Math: Multiplication and Division Practice
+Nemeth,17,/nemeth/unit17a,More Signs of Comparison
+Nemeth,17,/nemeth/practice/17,More Signs of Comparison Practice
+Nemeth,18,/nemeth/unit18a,Set Notation
+Nemeth,18,/nemeth/practice/18,Set Notation Practice
+Nemeth,19,/nemeth/unit19a,More Functions
+Nemeth,19,/nemeth/practice/19,More Functions Practice
+Nemeth,20,/nemeth/unit20a,Chemistry
+Nemeth,20,/nemeth/practice/20,Chemistry Practice
+Nemeth,21,/nemeth/unit21a,Basic Nemeth Code Formatting
+Nemeth,21,/nemeth/unit21b,Common Formulas and Equations
