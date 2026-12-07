@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run python -m scraper.analyze *)",
+      "Bash(MSYS_NO_PATHCONV=1 uv run python -m scraper.analyze *)",
+      "Bash(uv run python -m scraper.parse *)",
+      "Bash(uv run python -m scraper.write *)",
+      "Bash(uv run python scripts/validate_csv.py *)",
+      "Bash(uv run pytest*)"
+    ]
+  }
+}
