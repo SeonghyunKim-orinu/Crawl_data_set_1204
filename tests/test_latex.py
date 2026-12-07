@@ -67,6 +67,8 @@ def test_html5_entity_names_are_decoded():
     (r"$x^{2+y}z$", r"x^{2+y}z"), (r"$x_{y_{z}}$", r"x_{y_{z}}"),
     # 원문의 달러 기호(\$)는 $ 그대로
     (r"Five #10 bags = \$25.", "Five #10 bags = $25."),
+    # 보이지 않는 표시 선택 문자 U+FE0E는 지운다(M10, Nemeth 15 s ↔︎ t)
+    ("s ↔︎ t", "s ↔ t"),
 ])
 def test_plain_math_from_tex(src, expected):
     assert plain_math(src) == expected
