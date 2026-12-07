@@ -5,7 +5,7 @@ from pathlib import Path
 
 from scraper.fetch import ROOT
 
-TARGETS = ROOT / "targets.csv"
+TARGETS = ROOT / "docs" / "targets.csv"
 # 버전마다 새 폴더에 두고 이전 결과는 덮어쓰지 않는다(사용자 결정 2026-12-07).
 # 산출물은 수집 차수별 폴더: outputs/1_st(v1, 1차 수집), 2_nd(v2, 재수집), 3_rd(v3, v2에서 문제 Unit만 고침).
 # 중간 파일은 data/interim(v1)·interim_v2·interim_v3
