@@ -1,0 +1,59 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "19",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit19a",
+      "type": "lesson",
+      "section": "Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",
+      "expected_count": 11,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=12",
+      "notes": "단어 수가 맞지 않아 제외 1건: 'Lyrics Copyright © 2020 Jane Bonny'↔⠠⠇⠽⠗⠊⠉⠎⠀⠘⠉⠀⠼⠃⠚⠃⠚⠀⠠⠚⠁"
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/unit19b",
+      "type": "lesson",
+      "section": "Unit 19 Roman Numerals [UEB § 9.6.1]",
+      "expected_count": 4,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [
+        {
+          "index": 1,
+          "text": "I II III IV V",
+          "cells": 5,
+          "auto_sentence": false
+        },
+        {
+          "index": 2,
+          "text": "VI VII VIII IX X",
+          "cells": 5,
+          "auto_sentence": false
+        }
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=4",
+      "notes": ""
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/practice/19",
+      "type": "practice",
+      "section": "Unit 19 Less Common Punctuation Practice",
+      "expected_count": 7,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=28, label.braille=20, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출; 객관식·Yes/No 5문항 중 정답 확인된 쌍 포함"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 18과 다름: {'lesson': 1, 'practice': 1, 'skip': 1} -> {'lesson': 2, 'practice': 1}",
+  "issues": []
+}

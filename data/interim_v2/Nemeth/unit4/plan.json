@@ -1,0 +1,34 @@
+{
+  "course": "Nemeth",
+  "unit": "4",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit4a",
+      "type": "lesson",
+      "section": "Unit 4 Nemeth Code Switch Indicators",
+      "expected_count": 6,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=16",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/4",
+      "type": "skip",
+      "section": "Unit 4 – Nemeth Code Switch Indicators Practice",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=26, label.braille=9, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 3과 다름: {'lesson': 2, 'practice': 1, 'skip': 1} -> {'lesson': 1, 'skip': 1}",
+  "issues": []
+}

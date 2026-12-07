@@ -1,0 +1,5 @@
+{"line": 1, "field": "print", "before": "$\\frac{2}{3}<\\frac{3}{4}$", "after": "\\frac{2}{3}<\\frac{3}{4}", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$\\frac{a+b}{c}$", "after": "\\frac{a+b}{c}", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "We ate $\\frac{1}{2}$ of the pie already!", "after": "We ate \\frac{1}{2} of the pie already!", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$\\frac{2x}{y}$", "after": "\\frac{2x}{y}", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "What is $\\frac{1}{3}$ of $100$?", "after": "What is \\frac{1}{3} of 100?", "reason": "math_marks_removed"}

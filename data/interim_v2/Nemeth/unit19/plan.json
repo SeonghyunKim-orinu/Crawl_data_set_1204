@@ -1,0 +1,34 @@
+{
+  "course": "Nemeth",
+  "unit": "19",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit19a",
+      "type": "lesson",
+      "section": "Unit 19 More Functions",
+      "expected_count": 16,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=22",
+      "notes": "단어 수가 맞지 않아 제외 6건: 'sin 30° cos 45°'↔⠎⠊⠝⠀⠼⠒⠴⠘⠨⠡⠉⠕⠎⠀⠼⠲⠢⠘⠨⠡ / 'sin(𝛼 + 𝛽) + sin(𝛼 − 𝛽)'↔⠎⠊⠝⠀⠷⠨⠁⠬⠨⠃⠾⠬⠎⠊⠝⠀⠷⠨⠁⠤ / 'Find the value of cos(60°).'↔⠠⠋⠔⠙⠀⠮⠀⠧⠁⠇⠥⠑⠀⠷⠀⠸⠩⠀⠉⠕ / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '2\\x034\\x04=' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '2\\x034\\x04='"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/19",
+      "type": "skip",
+      "section": "Unit 19 – More Functions Practice",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=29, label.braille=18, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

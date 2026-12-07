@@ -1,0 +1,16 @@
+﻿Section	Print	Braille
+Unit 21 Basic Nemeth Code Formatting	(Displayed Expression)	⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠀⠀⠀⠀⠀⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿⠿
+Unit 21 Common Formulas and Equations	A=lw	⠠⠁⠀⠨⠅⠀⠇⠺
+Unit 21 Common Formulas and Equations	A=\frac{1}{2}bh	⠠⠁⠀⠨⠅⠀⠹⠂⠌⠆⠼⠃⠓
+Unit 21 Common Formulas and Equations	A=πr²	⠠⠁⠀⠨⠅⠀⠨⠏⠗⠘⠆
+Unit 21 Common Formulas and Equations	C=2πr	⠠⠉⠀⠨⠅⠀⠼⠆⠨⠏⠗
+Unit 21 Common Formulas and Equations	a²+b²=c²	⠁⠘⠆⠐⠬⠃⠘⠆⠀⠨⠅⠀⠉⠘⠆
+Unit 21 Common Formulas and Equations	aⁿ{a}^{m}={a}^{n+m}	⠁⠘⠝⠐⠁⠘⠍⠀⠨⠅⠀⠁⠘⠝⠬⠍
+Unit 21 Common Formulas and Equations	\frac{a}{b}+\frac{c}{d}=\frac{ad+bc}{bd}	⠹⠁⠌⠃⠼⠬⠹⠉⠌⠙⠼⠀⠨⠅⠀⠹⠁⠙⠬⠃⠉⠌⠃⠙⠼
+Unit 21 Common Formulas and Equations	\frac{a}{b}×\frac{c}{d}=\frac{ac}{bd}	⠹⠁⠌⠃⠼⠈⠡⠹⠉⠌⠙⠼⠀⠨⠅⠀⠹⠁⠉⠌⠃⠙⠼
+Unit 21 Common Formulas and Equations	a⁻ⁿ=\frac{1}{aⁿ}	⠁⠘⠤⠝⠀⠨⠅⠀⠹⠂⠌⠁⠘⠝⠼
+Unit 21 Common Formulas and Equations	m=\frac{y₂-y₁}{x₂-x₁}	⠍⠀⠨⠅⠀⠹⠽⠆⠤⠽⠂⠌⠭⠆⠤⠭⠂⠼
+Unit 21 Common Formulas and Equations	m=\frac{Δy}{Δx}	⠍⠀⠨⠅⠀⠹⠨⠠⠙⠽⠌⠨⠠⠙⠭⠼
+Unit 21 Common Formulas and Equations	y=mx+b	⠽⠀⠿⠀⠍⠭⠬⠃
+Unit 21 Common Formulas and Equations	x=\frac{-b±\sqrt{b²-4ac}}{2a}	⠭⠀⠨⠅⠀⠹⠤⠃⠬⠤⠜⠃⠘⠆⠐⠤⠲⠁⠉⠻⠌⠆⠁⠼
+Unit 21 Common Formulas and Equations	\tan θ=\frac{\sin θ}{\cos θ}	⠞⠁⠝⠀⠨⠹⠀⠨⠅⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼

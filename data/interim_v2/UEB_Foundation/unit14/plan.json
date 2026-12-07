@@ -1,0 +1,89 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "14",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit14a",
+      "type": "lesson",
+      "section": "Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",
+      "expected_count": 9,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [
+        {
+          "index": 0,
+          "text": "his was were be in enough",
+          "cells": 6,
+          "auto_sentence": false
+        }
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=10",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/14a",
+      "type": "practice",
+      "section": "Unit 14 Lower Wordsigns Practice",
+      "expected_count": 5,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=24, label.braille=14, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit14b",
+      "type": "lesson",
+      "section": "Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9]",
+      "expected_count": 8,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=8",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/practice/14b",
+      "type": "practice",
+      "section": "Unit 14 Shortform Words Practice",
+      "expected_count": 5,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=18, label.braille=14, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+    },
+    {
+      "order": 5,
+      "url": "/uebliterary/unit14reading",
+      "type": "reading",
+      "section": "Unit 14 Reading Workout ATOS 5.2",
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0",
+      "notes": ""
+    },
+    {
+      "order": 6,
+      "url": "/uebliterary/unit14writing",
+      "type": "skip",
+      "section": "Unit 14 Writing Workout",
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0",
+      "notes": "사용자 지시로 제외; h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 13과 다름: {'lesson': 2, 'practice': 1} -> {'lesson': 2, 'practice': 2, 'reading': 1, 'skip': 1}",
+  "issues": []
+}

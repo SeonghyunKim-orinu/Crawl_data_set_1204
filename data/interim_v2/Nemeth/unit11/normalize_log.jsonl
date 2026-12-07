@@ -1,0 +1,13 @@
+{"line": 1, "field": "print", "before": "$9^{3}$", "after": "9³", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$x^{2}$", "after": "x²", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$4^{4}$ = 64", "after": "4⁴ = 64", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$2^{2}$, $3^{2}$, $4^{2}$", "after": "2², 3², 4²", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "The correct answer is 2 x 2 = $2^{2}$.", "after": "The correct answer is 2 x 2 = 2².", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$53_{6}$", "after": "53₆", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$x_{y}$", "after": "x_{y}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "Solve for x; $log_{10}x$", "after": "Solve for x; log₁₀x", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$a^{2}b$", "after": "a²b", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$\\frac{{x}^{2}}{{y}^{2}}$", "after": "\\frac{x²}{y²}", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$^{+}5$", "after": "⁺5", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "Solve 24 + $^{-}17$ =", "after": "Solve 24 + ⁻17 =", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "10 - $^{-}6$ =", "after": "10 - ⁻6 =", "reason": "math_marks_removed"}
