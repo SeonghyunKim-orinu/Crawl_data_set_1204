@@ -1,6 +1,8 @@
 """plan.json대로 페이지를 추출해 parsed.jsonl을 만든다. 값은 출처 그대로(정제 전)다.
 
 uv run python -m scraper.parse --course C --unit N
+
+v4: 네트워크를 쓰지 않고 data/raw_v4 캐시만 읽는다(paths.load). 지문·받아쓰기는 펼친 화면(reveal_)을 쓴다.
 """
 
 import argparse
@@ -8,7 +10,11 @@ import json
 import sys
 
 from scraper import pages, paths
-from scraper.fetch import ROOT, Blocked, FetchError, get, submit_choice, submit_practice
+from scraper.paths import ROOT, CacheMissing, load
+
+
+def get(url: str) -> str:
+    return load(url)
 
 
 def parse_page(page: dict) -> list[tuple[str, str]]:
@@ -23,9 +29,9 @@ def graded_pages(url: str, content) -> dict:
     """보기 번호 k → 모든 객관식에 보기 k를 골라 제출한 채점 페이지(U10·U12). 마지막 보기는 submit_practice 결과다.
     영문↔점자 객관식이 없으면 submit_practice 하나만 쓴다(요청을 늘리지 않는다)."""
     m = pages.max_choices(content) if pages.choice_questions(content) else 1
-    graded = {max(m - 1, 0): pages.content_of(submit_practice(url))}
+    graded = {max(m - 1, 0): pages.content_of(load(url, "answers"))}
     for k in range(m - 1):
-        graded[k] = pages.content_of(submit_choice(url, k))
+        graded[k] = pages.content_of(load(url, "choice", k))
     return graded
 
 
@@ -41,9 +47,10 @@ def extract_page(page: dict, content) -> list[tuple[str, str]]:
     if page["type"] == "practice":
         return pages.extract_practice_all(content, graded_pages(page["url"], content))
     if page["type"] in ("reading", "assessment"):
-        return pages.extract_passage(content)
+        return pages.extract_passage(pages.content_of(load(page["url"], "reveal")))  # Answers를 펼친 화면
     if page["type"] == "dictation":
-        return pages.extract_dictation(content, pages.content_of(submit_practice(page["url"])))
+        return pages.extract_dictation(pages.content_of(load(page["url"], "reveal")),
+                                       pages.content_of(load(page["url"], "answers")))
     raise ValueError(f"추출 규칙이 없는 유형: {page['type']}")
 
 
@@ -72,12 +79,8 @@ def main() -> int:
             continue
         try:
             rows = parse_page(page)
-        except Blocked as e:
-            # 차단 신호면 남은 페이지도 요청하지 않고 즉시 멈춘다
-            print(f"BLOCKED {page['url']}: {e}")
-            return 3
-        except FetchError as e:
-            failures.append(f"[네트워크] {page['url']}: {e}")
+        except CacheMissing as e:
+            failures.append(f"[캐시 없음] {page['url']}: {e}")
             continue
         except ValueError as e:
             failures.append(f"[계획과 HTML 불일치] {page['url']}: {e}")
@@ -86,7 +89,8 @@ def main() -> int:
         print(f"  {mark:<8} {len(rows):>3}/{page['expected_count']:<3} {page['url']}")
         if mark != "ok":
             failures.append(f"[계획과 HTML 불일치] {page['url']}: 기대 {page['expected_count']} / 추출 {len(rows)}")
-        records += [{"section": page["section"], "print": p, "braille": b, "source_url": page["url"]} for p, b in rows]
+        records += [{"section": page["section"], "print": p, "braille": b, "source_url": page["url"],
+                     "type": page["type"], "site_grade": page.get("site_grade", 2)} for p, b in rows]
 
     if failures:
         for f in failures:

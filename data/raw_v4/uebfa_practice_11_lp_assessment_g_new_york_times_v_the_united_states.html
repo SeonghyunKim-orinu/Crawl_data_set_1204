@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjcwMDgyMTIyMDY3NzAwNjklMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMTFfbHBfYXNzZXNzbWVudF9nX25ld195b3JrX3RpbWVzX3ZfdGhlX3VuaXRlZF9zdGF0ZXMlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="Naa0TUZizImvk4OO7fczYYa8f4Sftx5Y07VbLSrg">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"Naa0TUZizImvk4OO7fczYYa8f4Sftx5Y07VbLSrg"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="eacdc9e3-bd28-4322-8fe4-0b42a9b70563">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="eacdc9e3-bd28-4322-8fe4-0b42a9b70563";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>New York Times v. United States (1973)
+
+ATOS 11.99</h1>
+
+<p>Word Count: 775</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠝⠑⠺⠀⠠⠽⠕⠗⠅⠀⠠⠐⠞⠎⠀⠰⠧⠲⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠼⠁⠊⠛⠉⠐⠜⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠳⠗⠉⠑⠒⠀⠠⠛⠥⠞⠢⠃⠻⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠊⠀⠁⠙⠐⠓⠀⠞⠕⠀⠮⠀⠧⠊⠑⠺⠀⠞⠀⠮⠀⠠⠛⠕⠧⠻⠝⠰⠞⠄⠎⠀⠉⠁⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠛⠌⠀⠮⠀⠠⠺⠁⠩⠬⠞⠕⠝⠀⠠⠏⠕⠌⠀⠩⠙⠀⠓⠀⠃⠑⠢⠀⠲⠍⠊⠎⠎⠫⠀⠯⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠔⠚⠥⠝⠉⠰⠝⠀⠁⠛⠌⠀⠮⠀⠠⠝⠑⠺⠀⠠⠽⠕⠗⠅⠀⠠⠐⠞⠎⠀⠩⠙⠀⠓⠀⠃⠑⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠁⠉⠁⠞⠫⠀⠾⠳⠞⠀⠕⠗⠁⠇⠀⠜⠛⠥⠰⠞⠀⠱⠢⠀⠮⠀⠉⠁⠎⠑⠎⠀⠶⠀⠋⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠎⠢⠞⠫⠀⠞⠕⠀⠹⠀⠠⠉⠳⠗⠞⠲⠀⠠⠊⠀⠆⠇⠊⠑⠧⠑⠀⠞⠀⠑⠀⠍⠕⠰⠞⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠞⠔⠥⠨⠑⠀⠷⠀⠮⠀⠔⠚⠥⠝⠉⠰⠝⠎⠀⠁⠛⠌⠀⠘⠮⠀⠝⠑⠺⠎⠏⠁⠏⠻⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠍⠨⠞⠎⠀⠞⠕⠀⠁⠀⠋⠇⠁⠛⠗⠁⠝⠞⠂⠀⠔⠙⠑⠋⠢⠎⠊⠃⠇⠑⠂⠀⠯⠀⠒⠞⠔⠥⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠕⠇⠁⠰⠝⠀⠷⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠲⠀⠠⠋⠥⠗⠮⠗⠍⠕⠗⠑⠂⠀⠁⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠁⠇⠀⠜⠛⠥⠰⠞⠂⠀⠠⠊⠀⠁⠛⠗⠑⠑⠀⠉⠕⠍⠏⠇⠑⠞⠑⠇⠽⠀⠞⠀⠺⠑⠀⠍⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠖⠊⠗⠍⠀⠮⠀⠚⠥⠙⠛⠰⠞⠀⠷⠀⠮⠀⠠⠉⠳⠗⠞⠀⠷⠀⠠⠁⠏⠏⠂⠇⠎⠀⠿⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠲⠞⠗⠊⠉⠞⠀⠷⠀⠠⠉⠕⠇⠥⠍⠃⠊⠁⠀⠠⠉⠊⠗⠉⠥⠊⠞⠀⠯⠀⠗⠑⠧⠻⠎⠑⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠚⠥⠙⠛⠰⠞⠀⠷⠀⠮⠀⠠⠉⠳⠗⠞⠀⠷⠀⠠⠁⠏⠏⠂⠇⠎⠀⠿⠀⠮⠀⠠⠎⠑⠉⠕⠝⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠊⠗⠉⠥⠊⠞⠀⠿⠀⠮⠀⠗⠂⠎⠕⠝⠎⠀⠌⠁⠞⠫⠀⠃⠽⠀⠍⠽⠀⠠⠃⠗⠕⠮⠗⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠙⠳⠛⠇⠁⠎⠀⠯⠀⠠⠠⠃⠗⠢⠝⠁⠝⠲⠀⠠⠔⠀⠍⠽⠀⠧⠊⠑⠺⠀⠭⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠿⠞⠥⠝⠁⠞⠑⠀⠞⠀⠐⠎⠀⠷⠀⠍⠽⠀⠠⠃⠗⠑⠹⠗⠢⠀⠜⠑⠀⠁⠏⠏⠜⠢⠞⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠊⠇⠇⠬⠀⠞⠕⠀⠓⠕⠇⠙⠀⠞⠀⠮⠀⠏⠥⠃⠇⠊⠉⠁⠰⠝⠀⠷⠀⠝⠑⠺⠎⠀⠍⠁⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠎⠐⠞⠎⠀⠆⠀⠢⠚⠕⠔⠫⠲⠀⠠⠎⠡⠀⠁⠀⠓⠕⠇⠙⠬⠀⠺⠙⠀⠍⠁⠅⠑⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠁⠍⠃⠇⠑⠎⠀⠷⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠳⠗⠀⠠⠛⠕⠧⠻⠝⠰⠞⠀⠴⠀⠇⠁⠥⠝⠡⠫⠀⠔⠀⠼⠁⠛⠓⠊⠀⠾⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠙⠕⠏⠰⠝⠀⠷⠀⠮⠀⠠⠒⠌⠊⠞⠥⠰⠝⠲⠀⠠⠮⠀⠠⠃⠊⠇⠇⠀⠷⠀⠠⠐⠗⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠉⠇⠥⠙⠬⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠂⠀⠋⠕⠇⠇⠪⠫⠀⠔⠀⠼⠁⠛⠊⠁⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠝⠪⠂⠀⠿⠀⠮⠀⠋⠌⠀⠐⠞⠀⠔⠀⠮⠀⠼⠁⠓⠃⠀⠽⠑⠜⠎⠀⠎⠔⠉⠑⠀⠮⠀⠋⠨⠙⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠠⠗⠑⠏⠥⠃⠇⠊⠉⠂⠀⠮⠀⠋⠫⠻⠁⠇⠀⠉⠳⠗⠞⠎⠀⠜⠑⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠎⠅⠫⠀⠞⠕⠀⠓⠕⠇⠙⠀⠞⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠙⠕⠑⠎⠀⠝⠀⠍⠂⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠁⠞⠀⠭⠀⠎⠁⠽⠎⠂⠀⠃⠀⠗⠀⠍⠂⠝⠎⠀⠞⠀⠮⠀⠠⠛⠕⠧⠻⠝⠰⠞⠀⠉⠀⠓⠁⠇⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠏⠥⠃⠇⠊⠉⠁⠰⠝⠀⠷⠀⠉⠥⠗⠗⠢⠞⠀⠝⠑⠺⠎⠀⠷⠀⠧⠊⠞⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠕⠗⠞⠨⠑⠀⠞⠕⠀⠮⠀⠏⠀⠷⠀⠹⠀⠉⠨⠞⠗⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠎⠑⠑⠅⠬⠀⠔⠚⠥⠝⠉⠰⠝⠎⠀⠁⠛⠌⠀⠘⠮⠀⠝⠑⠺⠎⠏⠁⠏⠻⠎⠀⠯⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠭⠎⠀⠏⠗⠑⠎⠢⠞⠁⠰⠝⠀⠞⠕⠀⠮⠀⠠⠉⠳⠗⠞⠂⠀⠮⠀⠠⠑⠭⠑⠉⠥⠞⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠗⠁⠝⠡⠀⠎⠑⠑⠍⠎⠀⠞⠕⠀⠓⠀⠿⠛⠕⠞⠞⠢⠀⠮⠀⠑⠎⠎⠢⠞⠊⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠗⠏⠕⠎⠑⠀⠯⠀⠓⠊⠌⠕⠗⠽⠀⠷⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠲⠀⠠⠱⠢⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠒⠌⠊⠞⠥⠰⠝⠀⠴⠀⠁⠙⠕⠏⠞⠫⠂⠀⠸⠍⠀⠏⠀⠌⠗⠰⠛⠇⠽⠀⠕⠏⠏⠕⠎⠫⠀⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠉⠀⠮⠀⠙⠕⠉⠥⠰⠞⠀⠒⠞⠁⠔⠫⠀⠝⠕⠀⠠⠃⠊⠇⠇⠀⠷⠀⠠⠐⠗⠎⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠋⠑⠛⠥⠜⠙⠀⠉⠻⠞⠁⠔⠀⠃⠁⠎⠊⠉⠀⠋⠗⠑⠫⠕⠍⠎⠲⠀⠠⠮⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠎⠏⠑⠉⠊⠁⠇⠇⠽⠀⠋⠑⠜⠫⠀⠞⠀⠮⠀⠝⠑⠺⠀⠏⠪⠻⠎⠀⠛⠗⠁⠝⠞⠫⠀⠞⠕⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠢⠞⠗⠁⠇⠀⠛⠕⠧⠻⠝⠰⠞⠀⠍⠊⠣⠞⠀⠆⠀⠔⠞⠻⠏⠗⠑⠞⠫⠀⠞⠕⠀⠏⠻⠍⠊⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠛⠕⠧⠻⠝⠰⠞⠀⠞⠕⠀⠉⠥⠗⠞⠁⠊⠇⠀⠋⠗⠑⠫⠕⠍⠀⠷⠀⠗⠑⠇⠊⠛⠊⠕⠝⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠎⠎⠂⠀⠁⠎⠎⠑⠍⠃⠇⠽⠂⠀⠯⠀⠎⠏⠑⠑⠡⠲⠀⠠⠔⠀⠗⠑⠎⠏⠕⠝⠎⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠀⠕⠧⠻⠱⠑⠇⠍⠬⠀⠏⠥⠃⠇⠊⠉⠀⠉⠇⠁⠍⠕⠗⠂⠀⠠⠚⠁⠍⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠁⠙⠊⠎⠕⠝⠀⠷⠋⠻⠫⠀⠁⠀⠎⠻⠊⠑⠎⠀⠷⠀⠁⠍⠢⠙⠰⠞⠎⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠞⠊⠎⠋⠽⠀⠉⠊⠞⠊⠵⠢⠎⠀⠞⠀⠘⠮⠀⠛⠗⠞⠀⠇⠊⠃⠻⠞⠊⠑⠎⠀⠺⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠍⠁⠔⠀⠎⠁⠋⠑⠀⠯⠀⠆⠽⠀⠮⠀⠏⠪⠻⠀⠷⠀⠛⠕⠧⠻⠝⠰⠞⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠗⠊⠙⠛⠑⠲⠀⠠⠍⠁⠙⠊⠎⠕⠝⠀⠏⠗⠕⠏⠕⠎⠫⠀⠱⠁⠞⠀⠇⠁⠞⠻⠀⠆⠉⠁⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠔⠀⠹⠗⠑⠑⠀⠐⠏⠎⠂⠀⠞⠺⠕⠀⠷⠀⠱⠀⠜⠑⠀⠎⠑⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠳⠀⠆⠇⠂⠀⠯⠀⠐⠕⠀⠷⠀⠱⠀⠏⠗⠕⠉⠇⠁⠊⠍⠫⠒⠀⠦⠠⠮⠀⠏⠀⠩⠀⠝⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠏⠗⠊⠧⠫⠀⠕⠗⠀⠁⠃⠗⠊⠙⠛⠫⠀⠷⠀⠸⠮⠀⠐⠗⠀⠞⠕⠀⠎⠏⠂⠅⠂⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠗⠊⠞⠑⠂⠀⠕⠗⠀⠞⠕⠀⠏⠥⠃⠇⠊⠩⠀⠸⠮⠀⠎⠢⠞⠊⠰⠞⠎⠆⠀⠯⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠗⠑⠫⠕⠍⠀⠷⠀⠮⠀⠏⠗⠑⠎⠎⠂⠀⠵⠀⠐⠕⠀⠷⠀⠮⠀⠛⠗⠞⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠥⠇⠺⠜⠅⠎⠀⠷⠀⠇⠊⠃⠻⠞⠽⠂⠀⠩⠀⠆⠀⠔⠧⠊⠕⠇⠁⠃⠇⠑⠲⠴⠀⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠍⠢⠙⠰⠞⠎⠀⠶⠀⠷⠋⠻⠫⠀⠞⠕⠀⠉⠥⠗⠞⠁⠊⠇⠀⠯⠀⠗⠑⠌⠗⠊⠉⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠢⠻⠁⠇⠀⠏⠪⠻⠎⠀⠛⠗⠁⠝⠞⠫⠀⠞⠕⠀⠮⠀⠠⠑⠭⠑⠉⠥⠞⠊⠧⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠑⠛⠊⠎⠇⠁⠞⠊⠧⠑⠂⠀⠯⠀⠠⠚⠥⠙⠊⠉⠊⠁⠇⠀⠠⠃⠗⠁⠝⠡⠑⠎⠀⠞⠺⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠽⠑⠜⠎⠀⠆⠋⠀⠔⠀⠮⠀⠕⠗⠊⠛⠔⠁⠇⠀⠠⠒⠌⠊⠞⠥⠰⠝⠲⠀⠠⠮⠀⠠⠃⠊⠇⠇⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠐⠗⠎⠀⠡⠁⠝⠛⠫⠀⠮⠀⠕⠗⠊⠛⠔⠁⠇⠀⠠⠒⠌⠊⠞⠥⠰⠝⠀⠔⠞⠕⠀⠁⠀⠝⠑⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠜⠞⠻⠀⠐⠥⠀⠱⠀⠝⠕⠀⠃⠗⠁⠝⠡⠀⠷⠀⠛⠕⠧⠻⠝⠰⠞⠀⠉⠙⠀⠁⠃⠗⠊⠙⠛⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠏⠄⠎⠀⠋⠗⠑⠫⠕⠍⠎⠀⠷⠀⠏⠗⠑⠎⠎⠂⠀⠎⠏⠑⠑⠡⠂⠀⠗⠑⠇⠊⠛⠊⠕⠝⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠁⠎⠎⠑⠍⠃⠇⠽⠲⠀⠠⠽⠑⠞⠀⠮⠀⠠⠎⠕⠇⠊⠉⠊⠞⠕⠗⠀⠠⠛⠢⠻⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠛⠥⠑⠎⠀⠯⠀⠐⠎⠀⠍⠑⠍⠃⠻⠎⠀⠷⠀⠮⠀⠠⠉⠳⠗⠞⠀⠁⠏⠏⠑⠜⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠛⠗⠑⠑⠀⠞⠀⠮⠀⠛⠢⠻⠁⠇⠀⠏⠪⠻⠎⠀⠷⠀⠮⠀⠠⠛⠕⠧⠻⠝⠰⠞⠀⠁⠙⠕⠏⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠮⠀⠕⠗⠊⠛⠔⠁⠇⠀⠠⠒⠌⠊⠞⠥⠰⠝⠀⠩⠙⠀⠆⠀⠔⠞⠻⠏⠗⠑⠞⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠍⠊⠞⠀⠯⠀⠗⠑⠌⠗⠊⠉⠞⠀⠮⠀⠎⠏⠑⠉⠊⠋⠊⠉⠀⠯⠀⠑⠍⠏⠓⠁⠞⠊⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠥⠜⠁⠝⠞⠑⠑⠎⠀⠷⠀⠮⠀⠠⠃⠊⠇⠇⠀⠷⠀⠠⠐⠗⠎⠀⠁⠙⠕⠏⠞⠫⠀⠇⠁⠞⠻⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠉⠀⠊⠍⠁⠛⠔⠑⠀⠝⠕⠀⠛⠗⠞⠻⠀⠏⠻⠧⠻⠨⠝⠀⠷⠀⠓⠊⠌⠕⠗⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠁⠙⠊⠎⠕⠝⠀⠯⠀⠮⠀⠕⠮⠗⠀⠠⠋⠗⠁⠍⠻⠎⠀⠷⠀⠮⠀⠠⠋⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠍⠢⠙⠰⠞⠂⠀⠁⠃⠇⠑⠀⠍⠢⠀⠞⠀⠮⠽⠀⠺⠻⠑⠂⠀⠺⠗⠕⠞⠑⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠁⠝⠛⠥⠁⠛⠑⠀⠮⠽⠀⠑⠜⠝⠑⠌⠇⠽⠀⠆⠇⠊⠑⠧⠫⠀⠉⠙⠀⠝⠐⠑⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠎⠐⠥⠌⠕⠕⠙⠒⠀⠦⠠⠒⠛⠗⠑⠎⠎⠀⠩⠀⠍⠁⠅⠑⠀⠝⠕⠀⠇⠁⠺⠲⠲⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠗⠊⠙⠛⠬⠀⠮⠀⠋⠗⠑⠫⠕⠍⠲⠲⠲⠀⠷⠀⠮⠀⠏⠗⠑⠎⠎⠲⠲⠲⠴⠀⠠⠃⠕⠹⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠊⠌⠕⠗⠽⠀⠯⠀⠇⠁⠝⠛⠥⠁⠛⠑⠀⠷⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠏⠏⠕⠗⠞⠀⠮⠀⠧⠊⠑⠺⠀⠞⠀⠮⠀⠏⠗⠑⠎⠎⠀⠍⠌⠀⠆⠀⠇⠑⠋⠞⠀⠋⠗⠑⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠏⠥⠃⠇⠊⠩⠀⠝⠑⠺⠎⠂⠀⠱⠁⠞⠐⠑⠀⠮⠀⠎⠳⠗⠉⠑⠂⠀⠾⠳⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠢⠎⠕⠗⠩⠊⠏⠂⠀⠔⠚⠥⠝⠉⠰⠝⠎⠂⠀⠕⠗⠀⠏⠗⠊⠕⠗⠀⠗⠑⠌⠗⠁⠔⠞⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠮⠀⠠⠋⠨⠙⠬⠀⠠⠐⠋⠎⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠁⠧⠑⠀⠮⠀⠋⠗⠑⠑⠀⠏⠗⠑⠎⠎⠀⠮⠀⠏⠗⠕⠞⠑⠉⠰⠝⠀⠭⠀⠍⠌⠀⠓⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠥⠇⠋⠊⠇⠇⠀⠭⠎⠀⠑⠎⠎⠢⠞⠊⠁⠇⠀⠗⠕⠇⠑⠀⠔⠀⠳⠗⠀⠙⠑⠍⠕⠉⠗⠁⠉⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠮⠀⠏⠗⠑⠎⠎⠀⠴⠀⠞⠕⠀⠎⠻⠧⠑⠀⠮⠀⠛⠕⠧⠻⠝⠫⠂⠀⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠕⠧⠻⠝⠕⠗⠎⠲⠀⠠⠮⠀⠠⠛⠕⠧⠻⠝⠰⠞⠄⠎⠀⠏⠪⠻⠀⠞⠕⠀⠉⠢⠎⠕⠗⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠎⠎⠀⠴⠀⠁⠃⠕⠇⠊⠩⠫⠀⠎⠀⠞⠀⠮⠀⠏⠗⠑⠎⠎⠀⠺⠙⠀⠗⠑⠍⠁⠔⠀⠿⠐⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠗⠑⠑⠀⠞⠕⠀⠉⠢⠎⠥⠗⠑⠀⠮⠀⠠⠛⠕⠧⠻⠝⠰⠞⠲⠀⠠⠮⠀⠏⠗⠑⠎⠎⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠞⠑⠉⠞⠫⠀⠎⠀⠞⠀⠭⠀⠉⠙⠀⠃⠜⠑⠀⠮⠀⠎⠑⠉⠗⠑⠞⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠕⠧⠻⠝⠰⠞⠀⠯⠀⠔⠿⠍⠀⠮⠀⠏⠲⠀⠠⠕⠝⠇⠽⠀⠁⠀⠋⠗⠑⠑⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠗⠑⠌⠗⠁⠔⠫⠀⠏⠗⠑⠎⠎⠀⠉⠀⠑⠖⠑⠉⠞⠊⠧⠑⠇⠽⠀⠑⠭⠏⠕⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠉⠑⠏⠰⠝⠀⠔⠀⠛⠕⠧⠻⠝⠰⠞⠲⠀⠠⠯⠀⠏⠜⠁⠍⠨⠞⠀⠁⠍⠰⠛⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠏⠕⠝⠎⠊⠃⠊⠇⠊⠞⠊⠑⠎⠀⠷⠀⠁⠀⠋⠗⠑⠑⠀⠏⠗⠑⠎⠎⠀⠊⠎⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠥⠞⠽⠀⠞⠕⠀⠏⠗⠑⠧⠢⠞⠀⠁⠝⠽⠀⠐⠏⠀⠷⠀⠮⠀⠛⠕⠧⠻⠝⠰⠞⠀⠋⠀⠙⠉⠧⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠏⠀⠯⠀⠎⠢⠙⠬⠀⠮⠍⠀⠷⠋⠀⠞⠕⠀⠲⠞⠁⠝⠞⠀⠇⠯⠎⠀⠞⠕⠀⠙⠊⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠑⠊⠛⠝⠀⠋⠐⠑⠎⠀⠯⠀⠿⠑⠊⠛⠝⠀⠩⠕⠞⠀⠯⠀⠩⠑⠇⠇⠲⠀⠠⠔⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠑⠺⠂⠀⠋⠜⠀⠋⠀⠙⠑⠎⠻⠧⠬⠀⠒⠙⠑⠍⠝⠁⠰⠝⠀⠿⠀⠸⠮⠀⠉⠳⠗⠁⠛⠑⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠏⠕⠗⠞⠬⠂⠀⠮⠀⠠⠝⠑⠺⠀⠠⠽⠕⠗⠅⠀⠠⠐⠞⠎⠂⠀⠮⠀⠠⠺⠁⠩⠬⠞⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠏⠕⠌⠂⠀⠯⠀⠕⠮⠗⠀⠝⠑⠺⠎⠏⠁⠏⠻⠎⠀⠩⠙⠀⠆⠀⠉⠕⠍⠍⠢⠙⠫⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠻⠧⠬⠀⠮⠀⠏⠥⠗⠏⠕⠎⠑⠀⠞⠀⠮⠀⠠⠋⠨⠙⠬⠀⠠⠐⠋⠎⠀⠎⠁⠺⠀⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠇⠑⠜⠇⠽⠲⠀⠠⠔⠀⠗⠑⠧⠂⠇⠬⠀⠮⠀⠐⠺⠬⠎⠀⠷⠀⠛⠕⠧⠻⠝⠰⠞⠀⠞⠀⠇⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠮⠀⠠⠧⠊⠑⠞⠝⠁⠍⠀⠺⠜⠂⠀⠮⠀⠝⠑⠺⠎⠏⠁⠏⠻⠎⠀⠝⠕⠃⠇⠽⠀⠙⠊⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠉⠊⠎⠑⠇⠽⠀⠞⠀⠱⠀⠮⠀⠠⠋⠨⠙⠻⠎⠀⠓⠕⠏⠫⠀⠯⠀⠞⠗⠥⠌⠫⠀⠮⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠙⠀⠙⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(775)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_g_new_york_times_v_the_united_states.brl', ',new ,york ,&quot;ts ;v4 ,unit$ ,/ates~&quot;&lt;#aigc&quot;&gt; ~  ,s\\rce3 ,gut5b]g~  ,i ad&quot;h to ! view t ! ,gov]n;t\'s case~ag/ ! ,wa%+ton ,po/ %d h be5 4miss$ &amp; t~! 9junc;n ag/ ! ,new ,york ,&quot;ts %d h be5~vacat$ )\\t oral &gt;gu;t :5 ! cases 7 f/~pres5t$ to ? ,c\\rt4 ,i 2lieve t e mo;t\'s~3t9u.e ( ! 9junc;ns ag/ ^! newspap]s~am.ts to a flagrant1 9def5sible1 &amp; 3t9u+~viola;n ( ! ,f/ ,am5d;t4 ,fur!rmore1 af~oral &gt;gu;t1 ,i agree completely t we m/~a6irm ! judg;t ( ! ,c\\rt ( ,app1ls = !~,4trict ( ,columbia ,circuit &amp; rev]se !~judg;t ( ! ,c\\rt ( ,app1ls = ! ,second~,circuit = ! r1sons /at$ by my ,bro!rs~,,d\\glas &amp; ,,br5nan4 ,9 my view x is~un=tunate t &quot;s ( my ,bre?r5 &gt;e app&gt;5tly~will+ to hold t ! publica;n ( news may~&quot;s&quot;ts 2 5jo9$4 ,s* a hold+ wd make a~%ambles ( ! ,f/ ,am5d;t4~  ,\\r ,gov]n;t 0 laun*$ 9 #aghi ) !~adop;n ( ! ,3/itu;n4 ,! ,bill ( ,&quot;rs1~9clud+ ! ,f/ ,am5d;t1 foll[$ 9 #agia4~,n[1 = ! f/ &quot;t 9 ! #ahb ye&gt;s s9ce ! f.d+~( ! ,republic1 ! f$]al c\\rts &gt;e       ~ask$ to hold t ! ,f/ ,am5d;t does n m1n~:at x says1 b r m1ns t ! ,gov]n;t c halt~! publica;n ( curr5t news ( vital~import.e to ! p ( ? c.try4~  ,9 seek+ 9junc;ns ag/ ^! newspap]s &amp; 9~xs pres5ta;n to ! ,c\\rt1 ! ,executive~,bran* seems to h =gott5 ! ess5tial~purpose &amp; hi/ory ( ! ,f/ ,am5d;t4 ,:5 !~,3/itu;n 0 adopt$1 _m p /r;gly oppos$ x~2c ! docu;t 3ta9$ no ,bill ( ,&quot;rs to~safegu&gt;d c]ta9 basic fre$oms4 ,!y~especially fe&gt;$ t ! new p[]s grant$ to a~c5tral gov]n;t mi&lt;t 2 9t]pret$ to p]mit~! gov]n;t to curtail fre$om ( religion1~press1 assembly1 &amp; spee*4 ,9 response to~an ov]:elm+ public clamor1 ,james~,madison (f]$ a s]ies ( am5d;ts to~satisfy citiz5s t ^! grt lib]ties wd~rema9 safe &amp; 2y ! p[] ( gov]n;t to~abridge4 ,madison propos$ :at lat] 2came~! ,f/ ,am5d;t 9 ?ree &quot;ps1 two ( : &gt;e set~\\ 2l1 &amp; &quot;o ( : proclaim$3 8,! p % n 2~depriv$ or abridg$ ( _! &quot;r to sp1k1 to~write1 or to publi% _! s5ti;ts2 &amp; !~fre$om ( ! press1 z &quot;o ( ! grt        ~bulw&gt;ks ( lib]ty1 % 2 9violable40  ,!~am5d;ts 7 (f]$ to curtail &amp; re/rict !~g5]al p[]s grant$ to ! ,executive1~,legislative1 &amp; ,judicial ,bran*es two~ye&gt;s 2f 9 ! orig9al ,3/itu;n4 ,! ,bill (~,&quot;rs *ang$ ! orig9al ,3/itu;n 9to a new~*&gt;t] &quot;u : no bran* ( gov]n;t cd abridge~! p\'s fre$oms ( press1 spee*1 religion1~&amp; assembly4 ,yet ! ,solicitor ,g5]al~&gt;gues &amp; &quot;s memb]s ( ! ,c\\rt appe&gt; to~agree t ! g5]al p[]s ( ! ,gov]n;t adopt$~9 ! orig9al ,3/itu;n %d 2 9t]pret$ to~limit &amp; re/rict ! specific &amp; emphatic~gu&gt;antees ( ! ,bill ( ,&quot;rs adopt$ lat]4~,i c imag9e no grt] p]v].n ( hi/ory4~,madison &amp; ! o!r ,fram]s ( ! ,f/~,am5d;t1 able m5 t !y w]e1 wrote 9~language !y e&gt;ne/ly 2liev$ cd n&quot;e 2~mis&quot;u/ood3 8,3gress % make no law444~abridg+ ! fre$om444 ( ! press4440 ,bo? !~hi/ory &amp; language ( ! ,f/ ,am5d;t~support ! view t ! press m/ 2 left free~to publi% news1 :at&quot;e ! s\\rce1 )\\t~c5sor%ip1 9junc;ns1 or prior re/ra9ts4~  ,9 ! ,f/ ,am5d;t ! ,f.d+ ,&quot;fs       ~gave ! free press ! protec;n x m/ h to~fulfill xs ess5tial role 9 \\r democracy4~,! press 0 to s]ve ! gov]n$1 n !~gov]nors4 ,! ,gov]n;t\'s p[] to c5sor !~press 0 aboli%$ s t ! press wd rema9 =&quot;e~free to c5sure ! ,gov]n;t4 ,! press 0~protect$ s t x cd b&gt;e ! secrets (~gov]n;t &amp; 9=m ! p4 ,only a free &amp;~unre/ra9$ press c e6ectively expose~decep;n 9 gov]n;t4 ,&amp; p&gt;am.t am;g !~responsibilities ( a free press is !~duty to prev5t any &quot;p ( ! gov]n;t f dcvg~! p &amp; s5d+ !m (f to 4tant l&amp;s to die (~=eign f&quot;es &amp; =eign %ot &amp; %ell4 ,9 my~view1 f&gt; f des]v+ 3demna;n = _! c\\rage\\s~report+1 ! ,new ,york ,&quot;ts1 ! ,wa%+ton~,po/1 &amp; o!r newspap]s %d 2 comm5d$ =~s]v+ ! purpose t ! ,f.d+ ,&quot;fs saw s~cle&gt;ly4 ,9 rev1l+ ! &quot;w+s ( gov]n;t t l$~to ! ,vietnam w&gt;1 ! newspap]s nobly did~precisely t : ! ,f.d]s hop$ &amp; tru/$ !y~wd d4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_g_new_york_times_v_the_united_states.txt', 'New York Times v. United States (1973)~  Source: Gutenberg~  I adhere to the view that the Government\'s case against the Washington Post should have been dismissed and that the injunction against the New York Times should have been vacated without oral argument when the cases were first presented to this Court. I believe that every moment\'s continuance of the injunctions against these newspapers amounts to a flagrant, indefensible, and continuing violation of the First Amendment. Furthermore, after oral argument, I agree completely that we must affirm the judgment of the Court of Appeals for the District of Columbia Circuit and reverse the judgment of the Court of Appeals for the Second Circuit for the reasons stated by my Brothers DOUGLAS and BRENNAN. In my view it is unfortunate that some of my Brethren are apparently willing to hold that the publication of news may sometimes be enjoined. Such a holding would make a shambles of the First Amendment.~  Our Government was launched in 1789 with the adoption of the Constitution. The Bill of Rights, including the First Amendment, followed in 1791. Now, for the first time in the 182 years since the founding of the Republic, the federal courts are asked to hold that the First Amendment does not mean what it says, but rather means that the Government can halt the publication of current news of vital importance to the people of this country.~  In seeking injunctions against these newspapers and in its presentation to the Court, the Executive Branch seems to have forgotten the essential purpose and history of the First Amendment. When the Constitution was adopted, many people strongly opposed it because the document contained no Bill of Rights to safeguard certain basic freedoms. They especially feared that the new powers granted to a central government might be interpreted to permit the government to curtail freedom of religion, press, assembly, and speech. In response to an overwhelming public clamor, James Madison offered a series of amendments to satisfy citizens that these great liberties would remain safe and beyond the power of government to abridge. Madison proposed what later became the First Amendment in three parts, two of which are set out below, and one of which proclaimed: &quot;The people shall not be deprived or abridged of their right to speak, to write, or to publish their sentiments; and the freedom of the press, as one of the great bulwarks of liberty, shall be inviolable.&quot;  The amendments were offered to curtail and restrict the general powers granted to the Executive, Legislative, and Judicial Branches two years before in the original Constitution. The Bill of Rights changed the original Constitution into a new charter under which no branch of government could abridge the people\'s freedoms of press, speech, religion, and assembly. Yet the Solicitor General argues and some members of the Court appear to agree that the general powers of the Government adopted in the original Constitution should be interpreted to limit and restrict the specific and emphatic guarantees of the Bill of Rights adopted later. I can imagine no greater perversion of history. Madison and the other Framers of the First Amendment, able men that they were, wrote in language they earnestly believed could never be misunderstood: &quot;Congress shall make no law . . . abridging the freedom . . . of the press . . . .&quot; Both the history and language of the First Amendment support the view that the press must be left free to publish news, whatever the source, without censorship, injunctions, or prior restraints.~  In the First Amendment the Founding Fathers gave the free press the protection it must have to fulfill its essential role in our democracy. The press was to serve the governed, not the governors. The Government\'s power to censor the press was abolished so that the press would remain forever free to censure the Government. The press was protected so that it could bare the secrets of government and inform the people. Only a free and unrestrained press can effectively expose deception in government. And paramount among the responsibilities of a free press is the duty to prevent any part of the government from deceiving the people and sending them off to distant lands to die of foreign fevers and foreign shot and shell. In my view, far from deserving condemnation for their courageous reporting, the New York Times, the Washington Post, and other newspapers should be commended for serving the purpose that the Founding Fathers saw so clearly. In revealing the workings of government that led to the Vietnam war, the newspapers nobly did precisely that which the Founders hoped and trusted they would do.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>New York Times v. United States (1973)</p><p style="text-indent: 1.5em;">  Source: Gutenberg</p><p style="text-indent: 1.5em;">  I adhere to the view that the Government's case against the Washington Post should have been dismissed and that the injunction against the New York Times should have been vacated without oral argument when the cases were first presented to this Court. I believe that every moment's continuance of the injunctions against these newspapers amounts to a flagrant, indefensible, and continuing violation of the First Amendment. Furthermore, after oral argument, I agree completely that we must affirm the judgment of the Court of Appeals for the District of Columbia Circuit and reverse the judgment of the Court of Appeals for the Second Circuit for the reasons stated by my Brothers DOUGLAS and BRENNAN. In my view it is unfortunate that some of my Brethren are apparently willing to hold that the publication of news may sometimes be enjoined. Such a holding would make a shambles of the First Amendment.</p><p style="text-indent: 1.5em;">  Our Government was launched in 1789 with the adoption of the Constitution. The Bill of Rights, including the First Amendment, followed in 1791. Now, for the first time in the 182 years since the founding of the Republic, the federal courts are asked to hold that the First Amendment does not mean what it says, but rather means that the Government can halt the publication of current news of vital importance to the people of this country.</p><p style="text-indent: 1.5em;">  In seeking injunctions against these newspapers and in its presentation to the Court, the Executive Branch seems to have forgotten the essential purpose and history of the First Amendment. When the Constitution was adopted, many people strongly opposed it because the document contained no Bill of Rights to safeguard certain basic freedoms. They especially feared that the new powers granted to a central government might be interpreted to permit the government to curtail freedom of religion, press, assembly, and speech. In response to an overwhelming public clamor, James Madison offered a series of amendments to satisfy citizens that these great liberties would remain safe and beyond the power of government to abridge. Madison proposed what later became the First Amendment in three parts, two of which are set out below, and one of which proclaimed: "The people shall not be deprived or abridged of their right to speak, to write, or to publish their sentiments; and the freedom of the press, as one of the great bulwarks of liberty, shall be inviolable."  The amendments were offered to curtail and restrict the general powers granted to the Executive, Legislative, and Judicial Branches two years before in the original Constitution. The Bill of Rights changed the original Constitution into a new charter under which no branch of government could abridge the people's freedoms of press, speech, religion, and assembly. Yet the Solicitor General argues and some members of the Court appear to agree that the general powers of the Government adopted in the original Constitution should be interpreted to limit and restrict the specific and emphatic guarantees of the Bill of Rights adopted later. I can imagine no greater perversion of history. Madison and the other Framers of the First Amendment, able men that they were, wrote in language they earnestly believed could never be misunderstood: "Congress shall make no law . . . abridging the freedom . . . of the press . . . ." Both the history and language of the First Amendment support the view that the press must be left free to publish news, whatever the source, without censorship, injunctions, or prior restraints.</p><p style="text-indent: 1.5em;">  In the First Amendment the Founding Fathers gave the free press the protection it must have to fulfill its essential role in our democracy. The press was to serve the governed, not the governors. The Government's power to censor the press was abolished so that the press would remain forever free to censure the Government. The press was protected so that it could bare the secrets of government and inform the people. Only a free and unrestrained press can effectively expose deception in government. And paramount among the responsibilities of a free press is the duty to prevent any part of the government from deceiving the people and sending them off to distant lands to die of foreign fevers and foreign shot and shell. In my view, far from deserving condemnation for their courageous reporting, the New York Times, the Washington Post, and other newspapers should be commended for serving the purpose that the Founding Fathers saw so clearly. In revealing the workings of government that led to the Vietnam war, the newspapers nobly did precisely that which the Founders hoped and trusted they would do.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/11_lp_assessment_g_new_york_times_v_the_united_states">
+    <input type="hidden" name="_token" value="Naa0TUZizImvk4OO7fczYYa8f4Sftx5Y07VbLSrg" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/11_lp_assessment_g_new_york_times_v_the_united_states";
+    var resetURL="/uebfa/practice/11_lp_assessment_g_new_york_times_v_the_united_states";
+    window.onload = userScore;</script>
+
+
+<h2>New York Times v. United States (1973)
+
+ATOS 11.99 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠃⠁⠎⠫⠀⠕⠝⠀⠮⠀⠰⠠⠥⠲⠀⠰⠠⠎⠲⠀⠠⠒⠌⠊⠞⠥⠰⠝⠂⠀⠱⠁⠞⠀⠴⠀⠮<br>⠀⠉⠢⠞⠗⠁⠇⠀⠇⠑⠛⠁⠇⠀⠏⠕⠔⠞⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠥⠎⠫<br>⠀⠞⠕⠀⠚⠥⠌⠊⠋⠽⠀⠭⠎⠀⠗⠥⠇⠬⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠮⠀⠠⠑⠎⠏⠊⠕⠝⠁⠛⠑⠀⠠⠁⠉⠞⠄⠎⠀⠘⠺⠬⠀⠏⠗⠑⠧⠢⠞⠬<br>⠀⠮⠀⠏⠗⠑⠎⠎⠀⠋⠀⠢⠙⠁⠝⠛⠻⠬⠀⠝⠁⠰⠝⠁⠇⠀⠎⠑⠉⠥⠗⠰⠽</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠮⠀⠠⠏⠗⠑⠎⠊⠙⠢⠞⠄⠎⠀⠊⠍⠏⠇⠊⠫⠀⠏⠪⠻⠎⠀⠵<br>⠀⠠⠉⠕⠍⠍⠯⠻⠤⠔⠤⠠⠡⠊⠑⠋⠀⠷⠀⠮⠀⠍⠊⠇⠊⠞⠜⠽</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠄⠎⠀⠁⠃⠊⠇⠰⠽⠀⠞⠕<br>⠀⠡⠁⠝⠛⠑⠀⠮⠀⠇⠁⠺⠀⠐⠹⠀⠚⠥⠙⠊⠉⠊⠁⠇⠀⠗⠑⠧⠊⠑⠺</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠮⠀⠏⠗⠊⠍⠁⠉⠽⠀⠷⠀⠮⠀⠼⠁⠎⠞⠀⠠⠁⠍⠢⠙⠰⠞⠀⠞⠕⠀⠮<br>⠀⠠⠒⠌⠊⠞⠥⠰⠝⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠗⠂⠎⠕⠝⠀⠙⠕⠑⠎⠀⠠⠚⠥⠌⠊⠉⠑⠀⠠⠃⠇⠁⠉⠅⠀⠛⠊⠧⠑⠀⠿<br>⠀⠠⠍⠁⠙⠊⠎⠕⠝⠄⠎⠀⠔⠞⠗⠕⠙⠥⠉⠰⠝⠀⠷⠀⠮⠀⠠⠃⠊⠇⠇⠀⠷⠀⠠⠐⠗⠎<br>⠀⠞⠕⠀⠮⠀⠠⠒⠌⠊⠞⠥⠰⠝⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠞⠕⠀⠛⠥⠜⠁⠝⠞⠑⠑⠀⠮⠀⠏⠪⠻⠀⠷⠀⠮⠀⠑⠭⠑⠉⠥⠞⠊⠧⠑<br>⠀⠃⠗⠁⠝⠡⠀⠷⠀⠛⠕⠧⠻⠝⠰⠞⠀⠞⠕⠀⠉⠜⠗⠽⠀⠳⠀⠇⠁⠺⠎</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠞⠕⠀⠛⠥⠜⠁⠝⠞⠑⠑⠀⠮⠀⠃⠁⠎⠊⠉⠀⠋⠗⠑⠫⠕⠍⠎⠀⠷⠀⠮<br>⠀⠏⠀⠜⠑⠀⠝⠀⠔⠋⠗⠬⠫⠀⠃⠽⠀⠮⠀⠛⠕⠧⠻⠝⠰⠞</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠞⠕⠀⠑⠌⠁⠃⠇⠊⠩⠀⠮⠀⠎⠑⠏⠜⠁⠰⠝⠀⠷⠀⠹⠗⠑⠑<br>⠀⠃⠗⠁⠝⠡⠑⠎⠀⠷⠀⠛⠕⠧⠻⠝⠰⠞</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠞⠕⠀⠑⠌⠁⠃⠇⠊⠩⠀⠁⠀⠚⠥⠙⠊⠉⠊⠜⠽⠀⠱⠀⠉⠀⠗⠑⠧⠊⠑⠺<br>⠀⠇⠑⠛⠊⠎⠇⠁⠰⠝⠀⠯⠀⠑⠭⠑⠉⠥⠞⠊⠧⠑⠀⠕⠗⠙⠻⠎⠀⠯<br>⠀⠚⠥⠙⠛⠑⠀⠸⠮⠀⠁⠙⠓⠻⠰⠑⠀⠞⠕⠀⠮⠀⠠⠒⠌⠊⠞⠥⠰⠝</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠮⠀⠞⠻⠍⠀⠦⠏⠗⠊⠕⠗⠀⠗⠑⠌⠗⠁⠔⠞⠴⠀⠍⠂⠝⠀⠔⠀⠹<br>⠀⠉⠳⠗⠞⠀⠙⠑⠉⠊⠨⠝⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠾⠓⠕⠇⠙⠬⠀⠔⠿⠍⠁⠰⠝⠀⠷⠀⠎⠳⠗⠉⠑⠎⠀⠋⠀⠮<br>⠀⠛⠕⠧⠻⠝⠰⠞</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠙⠑⠉⠊⠙⠬⠀⠁⠓⠂⠙⠀⠷⠀⠐⠞⠀⠱⠁⠞⠀⠞⠕⠀⠏⠥⠃⠇⠊⠩<br>⠀⠑⠧⠢⠀⠾⠳⠞⠀⠑⠧⠊⠙⠰⠑⠀⠷⠀⠁⠀⠗⠂⠇⠀⠌⠕⠗⠽</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠮⠀⠏⠪⠻⠀⠞⠕⠀⠏⠗⠑⠧⠢⠞⠀⠮⠀⠏⠗⠑⠎⠎⠀⠋<br>⠀⠏⠥⠃⠇⠊⠩⠬⠀⠍⠁⠞⠻⠊⠁⠇⠀⠒⠎⠊⠙⠻⠫⠀⠓⠜⠍⠰⠇⠀⠞⠕<br>⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠮⠀⠁⠃⠊⠇⠰⠽⠀⠷⠀⠮⠀⠝⠑⠺⠎⠏⠁⠏⠻⠀⠔⠙⠥⠌⠗⠽⠀⠞⠕<br>⠀⠉⠢⠎⠕⠗⠀⠭⠋⠀⠱⠢⠀⠁⠏⠏⠗⠕⠏⠗⠊⠁⠞⠑⠀⠾⠳⠞<br>⠀⠛⠕⠧⠻⠝⠰⠞⠀⠔⠞⠻⠋⠻⠰⠑</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠇⠑⠛⠁⠇⠀⠗⠂⠎⠕⠝⠬⠀⠙⠕⠑⠎⠀⠠⠚⠥⠌⠊⠉⠑⠀⠠⠃⠇⠁⠉⠅<br>⠀⠏⠗⠑⠎⠢⠞⠀⠔⠀⠦⠀⠕⠏⠔⠊⠕⠝⠀⠿⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠄⠎<br>⠀⠙⠑⠉⠊⠨⠝⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠮⠀⠏⠪⠻⠀⠷⠀⠮⠀⠑⠭⠑⠉⠥⠞⠊⠧⠑⠀⠃⠗⠁⠝⠡⠀⠷<br>⠀⠛⠕⠧⠻⠝⠰⠞⠀⠊⠎⠀⠞⠕⠕⠀⠧⠁⠛⠥⠑⠀⠞⠕⠀⠆⠀⠥⠎⠑⠰⠇<br>⠀⠔⠀⠹⠀⠉⠁⠎⠑</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠮⠀⠋⠗⠑⠫⠕⠍⠀⠷⠀⠮⠀⠏⠗⠑⠎⠎⠀⠊⠎⠀⠋⠥⠝⠙⠁⠰⠞⠁⠇<br>⠀⠞⠕⠀⠮⠀⠛⠕⠧⠻⠝⠰⠞⠀⠑⠌⠁⠃⠇⠊⠩⠫⠀⠃⠽⠀⠮⠀⠰⠠⠥⠲<br>⠀⠰⠠⠎⠲⠀⠠⠒⠌⠊⠞⠥⠰⠝</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠮⠀⠇⠑⠛⠊⠎⠇⠁⠞⠥⠗⠑⠀⠊⠎⠀⠮⠀⠕⠝⠇⠽⠀⠃⠗⠁⠝⠡⠀⠷<br>⠀⠛⠕⠧⠻⠝⠰⠞⠀⠱⠀⠉⠀⠩⠥⠞⠀⠙⠪⠝⠀⠮⠀⠏⠗⠑⠎⠎</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠮⠀⠋⠨⠙⠬⠀⠐⠋⠎⠀⠸⠓⠀⠝⠕⠀⠊⠙⠑⠁⠀⠓⠪<br>⠀⠞⠻⠗⠊⠃⠇⠑⠀⠮⠀⠠⠧⠊⠑⠞⠝⠁⠍⠀⠠⠺⠜⠀⠺⠙⠀⠆⠉⠕⠍⠑</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠚⠥⠌⠊⠉⠑⠀⠠⠃⠇⠁⠉⠅⠀⠍⠂⠝⠀⠱⠢⠀⠓⠑⠀⠎⠁⠽⠎<br>⠀⠦⠠⠊⠝⠀⠍⠽⠀⠧⠊⠑⠺⠀⠭⠀⠊⠎⠀⠥⠝⠿⠞⠥⠝⠁⠞⠑⠀⠞⠀⠐⠎⠀⠷⠀⠍⠽<br>⠀⠠⠃⠗⠑⠹⠗⠢⠀⠜⠑⠀⠁⠏⠏⠜⠢⠞⠇⠽⠀⠺⠊⠇⠇⠬⠀⠞⠕⠀⠓⠕⠇⠙⠀⠞⠀⠮<br>⠀⠏⠥⠃⠇⠊⠉⠁⠰⠝⠀⠷⠀⠝⠑⠺⠎⠀⠍⠁⠽⠀⠐⠎⠐⠞⠎⠀⠆⠀⠢⠚⠕⠔⠫⠴⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠓⠑⠀⠙⠕⠑⠎⠀⠝⠀⠐⠥⠌⠯⠀⠓⠪⠀⠁⠝⠽⠀⠕⠮⠗<br>⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠚⠥⠌⠊⠉⠑⠀⠉⠀⠙⠑⠉⠊⠙⠑<br>⠀⠁⠛⠌⠀⠁⠀⠋⠗⠑⠑⠀⠏⠗⠑⠎⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠓⠑⠀⠋⠑⠑⠇⠎⠀⠞⠀⠦⠀⠋⠁⠍⠊⠇⠽⠀⠙⠕⠑⠎⠀⠝<br>⠀⠎⠥⠏⠏⠕⠗⠞⠀⠦⠀⠏⠕⠎⠊⠰⠝⠀⠕⠝⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑<br>⠀⠠⠉⠳⠗⠞⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠓⠑⠀⠋⠔⠙⠎⠀⠭⠀⠎⠁⠙⠀⠞⠀⠐⠎⠀⠇⠑⠛⠁⠇<br>⠀⠎⠡⠕⠇⠜⠎⠀⠺⠙⠀⠁⠇⠇⠪⠀⠮⠀⠏⠗⠑⠎⠎⠀⠞⠕⠀⠢⠙⠁⠝⠛⠻<br>⠀⠝⠁⠰⠝⠁⠇⠀⠎⠑⠉⠥⠗⠰⠽⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠓⠑⠀⠊⠎⠀⠁⠝⠛⠗⠽⠀⠞⠀⠁⠝⠽⠐⠕⠀⠑⠇⠎⠑⠀⠕⠝⠀⠮<br>⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠺⠙⠀⠺⠗⠊⠞⠑⠀⠁⠝<br>⠀⠕⠏⠔⠊⠕⠝⠀⠕⠝⠀⠁⠀⠉⠁⠎⠑⠀⠓⠑⠀⠙⠑⠧⠕⠞⠫⠀⠦<br>⠀⠐⠞⠀⠞⠕⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

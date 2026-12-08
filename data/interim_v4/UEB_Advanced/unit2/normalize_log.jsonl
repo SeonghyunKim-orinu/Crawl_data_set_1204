@@ -1,0 +1,14 @@
+{"line": 1, "field": "print", "before": "$9^{2}$", "after": "9²", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "Vitamin $B_{3}$", "after": "Vitamin B₃", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$x^{2} + yz$", "after": "x² + yz", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$x^{2 + y}z$", "after": "x^{2 + y}z", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$x^{2+y}z$", "after": "x^{2+y}z", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$2 + n^{2 + m}$", "after": "2 + n^{2 + m}", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$n^{m}$", "after": "n^{m}", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$n^{- m}$", "after": "n^{- m}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$^{-}5+^{-}3$", "after": "⁻5+⁻3", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$x_{y_{z}}$", "after": "x_{y_{z}}", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$5^{y^{z}}$", "after": "5^{y^{z}}", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$x_{z}^{y}$", "after": "x_{z}^{y}", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "${x}^{a+2}$", "after": "{x}^{a+2}", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "${x}^{{y}^{z}}$", "after": "{x}^{{y}^{z}}", "reason": "math_marks_removed"}

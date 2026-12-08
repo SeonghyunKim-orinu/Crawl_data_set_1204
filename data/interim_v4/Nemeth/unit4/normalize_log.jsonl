@@ -1,0 +1,2 @@
+{"line": 7, "field": "print", "before": "Four for \\$2.40 = 60¢ each.", "after": "Four for $2.40 = 60¢ each.", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "What is 25% off \\$250.00?", "after": "What is 25% off $250.00?", "reason": "math_marks_removed"}

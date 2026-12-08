@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjk0MjEyNjQwNDIzNzIyODYlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMDdfbHBfYXNzZXNzbWVudF9nX29uX3RoZV92YWxsZXlfb2ZfdGhlX21vb24lMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="VnNDZAfW7BThol2xRWeBP0PXN63zzKiigkYPyoMO">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"VnNDZAfW7BThol2xRWeBP0PXN63zzKiigkYPyoMO"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="3bc8dc20-ae47-427d-b604-68e705bb7494">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="3bc8dc20-ae47-427d-b604-68e705bb7494";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>On the Valley of the Moon (<em>excerpt from Chapter 1</em>)
+
+ATOS 7.67</h1>
+
+<p>Word Count: 685</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠕⠝⠀⠮⠀⠠⠧⠁⠇⠇⠑⠽⠀⠷⠀⠮⠀⠠⠍⠕⠕⠝⠀⠐⠣⠑⠭⠉⠻⠏⠞⠀⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠡⠁⠏⠞⠻⠀⠼⠁⠐⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠽⠀⠠⠚⠁⠉⠅⠀⠠⠇⠕⠝⠙⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠙⠜⠅⠀⠭⠀⠺⠁⠎⠂⠀⠃⠀⠩⠑⠀⠍⠁⠙⠑⠀⠝⠕⠀⠍⠊⠌⠁⠅⠑⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠍⠊⠇⠊⠜⠀⠎⠁⠛⠀⠯⠀⠎⠉⠗⠑⠑⠡⠬⠀⠗⠑⠏⠗⠕⠁⠡⠀⠷⠀⠮⠀⠋⠗⠕⠝⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠁⠞⠑⠀⠺⠑⠇⠉⠕⠍⠑⠀⠐⠥⠀⠓⠻⠀⠓⠯⠲⠀⠠⠩⠑⠀⠺⠢⠞⠀⠁⠇⠰⠛⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠜⠗⠪⠀⠺⠁⠇⠅⠀⠞⠕⠀⠮⠀⠗⠑⠜⠂⠀⠁⠧⠕⠊⠙⠫⠀⠮⠀⠍⠊⠎⠎⠬⠀⠌⠑⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠳⠞⠀⠹⠔⠅⠬⠀⠁⠃⠀⠭⠂⠀⠯⠀⠢⠞⠻⠫⠀⠮⠀⠅⠊⠞⠡⠢⠂⠀⠐⠱⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠇⠊⠞⠜⠽⠀⠛⠁⠎⠤⠚⠑⠞⠀⠋⠇⠊⠉⠅⠻⠫⠲⠀⠠⠩⠑⠀⠞⠥⠗⠝⠫⠀⠭⠀⠥⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠮⠀⠃⠑⠌⠀⠷⠀⠭⠎⠀⠋⠇⠁⠍⠑⠲⠀⠠⠭⠀⠴⠀⠁⠀⠎⠍⠁⠇⠇⠀⠗⠕⠕⠍⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠀⠲⠕⠗⠙⠻⠇⠽⠂⠀⠆⠉⠀⠷⠀⠇⠁⠉⠅⠀⠷⠀⠋⠥⠗⠝⠊⠩⠬⠎⠀⠞⠕⠀⠲⠕⠗⠙⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠭⠲⠀⠠⠮⠀⠏⠇⠁⠌⠻⠂⠀⠲⠉⠕⠇⠕⠗⠫⠀⠃⠽⠀⠮⠀⠌⠂⠍⠀⠷⠀⠸⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠩⠤⠐⠙⠎⠂⠀⠴⠀⠉⠗⠊⠎⠎⠉⠗⠕⠎⠎⠫⠀⠾⠀⠉⠗⠁⠉⠅⠎⠀⠋⠀⠮⠀⠃⠊⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠜⠹⠟⠥⠁⠅⠑⠀⠷⠀⠮⠀⠏⠗⠑⠧⠊⠳⠎⠀⠎⠏⠗⠬⠲⠀⠠⠮⠀⠋⠇⠕⠕⠗⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠊⠙⠛⠫⠂⠀⠺⠊⠙⠑⠤⠉⠗⠁⠉⠅⠫⠂⠀⠯⠀⠥⠝⠑⠧⠢⠂⠀⠯⠀⠔⠀⠋⠗⠕⠝⠞⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠌⠕⠧⠑⠀⠭⠀⠴⠀⠺⠕⠗⠝⠀⠐⠹⠀⠯⠀⠗⠑⠏⠁⠊⠗⠫⠀⠾⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠊⠧⠑⠤⠛⠁⠇⠇⠕⠝⠀⠕⠊⠇⠤⠉⠀⠓⠁⠍⠍⠻⠫⠀⠋⠇⠁⠞⠀⠯⠀⠙⠳⠃⠇⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠀⠎⠔⠅⠂⠀⠁⠀⠙⠊⠗⠞⠽⠀⠗⠕⠇⠇⠻⠤⠞⠪⠑⠇⠂⠀⠎⠐⠑⠁⠇⠀⠡⠁⠊⠗⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠁⠀⠺⠕⠕⠙⠢⠀⠞⠁⠃⠇⠑⠀⠉⠕⠍⠏⠇⠑⠞⠫⠀⠮⠀⠏⠊⠉⠞⠥⠗⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠝⠀⠁⠏⠏⠇⠑⠤⠉⠕⠗⠑⠀⠉⠗⠥⠝⠡⠫⠀⠐⠥⠀⠓⠻⠀⠋⠕⠕⠞⠀⠵⠀⠩⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠗⠑⠺⠀⠁⠀⠡⠁⠊⠗⠀⠞⠕⠀⠮⠀⠞⠁⠃⠇⠑⠲⠀⠠⠕⠝⠀⠮⠀⠋⠗⠁⠽⠫⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠊⠇⠉⠇⠕⠹⠂⠀⠁⠀⠎⠥⠏⠏⠻⠀⠺⠁⠊⠞⠫⠲⠀⠠⠩⠑⠀⠁⠞⠞⠑⠍⠏⠞⠫⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠇⠙⠀⠃⠂⠝⠎⠂⠀⠹⠊⠉⠅⠀⠾⠀⠛⠗⠂⠎⠑⠂⠀⠃⠀⠛⠁⠧⠑⠀⠮⠍⠀⠥⠏⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠥⠞⠞⠻⠫⠀⠁⠀⠎⠇⠊⠉⠑⠀⠷⠀⠃⠗⠂⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠗⠊⠉⠅⠑⠞⠽⠀⠓⠳⠎⠑⠀⠩⠕⠕⠅⠀⠞⠕⠀⠁⠀⠓⠂⠧⠽⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠊⠙⠑⠨⠎⠀⠞⠗⠂⠙⠂⠀⠯⠀⠐⠹⠀⠮⠀⠔⠝⠻⠀⠙⠕⠕⠗⠀⠉⠁⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠜⠁⠓⠂⠀⠍⠊⠙⠙⠇⠑⠤⠁⠛⠫⠂⠀⠇⠕⠏⠤⠃⠗⠂⠌⠫⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠁⠊⠗⠤⠞⠳⠎⠇⠫⠂⠀⠓⠻⠀⠋⠁⠉⠑⠀⠇⠔⠫⠀⠾⠀⠉⠜⠑⠀⠯⠀⠋⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠑⠞⠥⠇⠨⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠓⠥⠓⠂⠀⠭⠄⠎⠀⠽⠂⠴⠀⠩⠑⠀⠛⠗⠥⠝⠞⠫⠀⠁⠀⠛⠗⠑⠑⠞⠬⠲⠀⠦⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠚⠀⠉⠙⠝⠄⠞⠀⠅⠑⠑⠏⠀⠹⠬⠎⠀⠺⠜⠍⠲⠀⠠⠎⠡⠀⠁⠀⠐⠙⠖⠀⠠⠊⠀⠝⠑⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠫⠀⠷⠀⠮⠀⠓⠂⠞⠲⠀⠠⠁⠝⠄⠀⠇⠇⠀⠠⠓⠢⠗⠽⠀⠉⠥⠞⠀⠦⠀⠇⠊⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠺⠰⠇⠲⠀⠠⠮⠀⠙⠕⠉⠞⠕⠗⠀⠸⠓⠀⠞⠕⠀⠏⠥⠞⠀⠋⠳⠗⠀⠌⠊⠞⠡⠑⠎⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠭⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠜⠁⠓⠀⠉⠁⠍⠑⠀⠕⠧⠻⠀⠯⠀⠌⠕⠕⠙⠀⠍⠨⠞⠁⠔⠳⠎⠇⠽⠀⠃⠽⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠁⠃⠇⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠱⠁⠞⠄⠎⠀⠮⠀⠍⠁⠞⠞⠻⠀⠾⠀⠮⠍⠀⠃⠂⠝⠎⠦⠴⠀⠩⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠁⠇⠇⠢⠛⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠝⠕⠹⠬⠂⠀⠕⠝⠇⠽⠲⠲⠲⠴⠀⠠⠎⠁⠭⠕⠝⠀⠉⠁⠥⠣⠞⠀⠓⠻⠀⠃⠗⠂⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠁⠧⠕⠊⠙⠫⠀⠮⠀⠹⠗⠂⠞⠢⠫⠀⠳⠞⠃⠥⠗⠌⠲⠀⠦⠠⠕⠝⠇⠽⠀⠠⠊⠄⠍⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠥⠝⠛⠗⠽⠲⠀⠠⠭⠄⠎⠀⠃⠑⠢⠀⠎⠀⠓⠕⠞⠀⠁⠇⠇⠀⠐⠙⠲⠀⠠⠭⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠻⠗⠊⠃⠇⠑⠀⠔⠀⠮⠀⠇⠁⠥⠝⠙⠗⠽⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠗⠑⠉⠅⠨⠎⠇⠽⠀⠩⠑⠀⠞⠕⠕⠅⠀⠁⠀⠍⠳⠹⠰⠇⠀⠷⠀⠮⠀⠉⠕⠇⠙⠀⠞⠑⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠀⠸⠓⠀⠃⠑⠢⠀⠌⠑⠑⠏⠫⠀⠎⠀⠇⠰⠛⠀⠞⠀⠭⠀⠴⠀⠇⠀⠁⠉⠊⠙⠀⠔⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠳⠹⠂⠀⠯⠀⠗⠑⠉⠅⠨⠎⠇⠽⠂⠀⠐⠥⠀⠮⠀⠑⠽⠑⠀⠷⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠌⠻⠤⠔⠤⠇⠁⠺⠂⠀⠩⠑⠀⠎⠺⠁⠇⠇⠪⠫⠀⠭⠀⠯⠀⠮⠀⠗⠑⠌⠀⠷⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠉⠥⠏⠰⠇⠲⠀⠠⠩⠑⠀⠺⠊⠏⠫⠀⠓⠻⠀⠍⠳⠹⠀⠕⠝⠀⠓⠻⠀⠓⠯⠅⠻⠡⠊⠑⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠛⠕⠞⠀⠥⠏⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠊⠀⠛⠥⠑⠎⠎⠀⠠⠊⠄⠇⠇⠀⠛⠀⠞⠕⠀⠃⠫⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠺⠕⠝⠙⠻⠀⠽⠀⠁⠔⠄⠞⠀⠳⠀⠞⠕⠀⠁⠀⠙⠨⠑⠂⠴⠀⠠⠎⠜⠁⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠝⠊⠖⠫⠲⠀⠦⠠⠋⠥⠝⠝⠽⠂⠀⠁⠔⠄⠞⠀⠭⠂⠀⠽⠀⠉⠕⠍⠑⠀⠓⠕⠍⠑⠀⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠂⠙⠀⠞⠊⠗⠫⠀⠑⠀⠝⠊⠣⠞⠂⠀⠁⠝⠄⠀⠽⠑⠞⠀⠁⠝⠽⠀⠝⠊⠣⠞⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠑⠑⠅⠀⠽⠀⠉⠀⠛⠑⠞⠀⠳⠀⠁⠝⠄⠀⠙⠨⠑⠀⠥⠝⠑⠜⠹⠇⠽⠀⠓⠳⠗⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠁⠭⠕⠝⠀⠌⠜⠞⠫⠀⠞⠕⠀⠎⠏⠂⠅⠂⠀⠎⠥⠏⠏⠗⠑⠎⠎⠫⠀⠓⠻⠋⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠊⠣⠞⠢⠫⠀⠇⠊⠏⠎⠂⠀⠮⠝⠀⠇⠕⠌⠀⠒⠞⠗⠕⠇⠀⠯⠀⠃⠇⠁⠵⠫⠀⠳⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠠⠺⠁⠎⠝⠄⠞⠀⠽⠀⠐⠑⠀⠐⠽⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠾⠳⠞⠀⠺⠁⠊⠞⠬⠀⠿⠀⠗⠑⠏⠇⠽⠂⠀⠩⠑⠀⠞⠥⠗⠝⠫⠀⠞⠕⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠫⠗⠕⠕⠍⠂⠀⠱⠀⠕⠏⠢⠫⠀⠙⠊⠗⠑⠉⠞⠇⠽⠀⠷⠋⠀⠮⠀⠅⠊⠞⠡⠢⠲⠀⠠⠭⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠎⠍⠁⠇⠇⠀⠗⠕⠕⠍⠂⠀⠑⠊⠣⠞⠀⠃⠽⠀⠞⠺⠑⠇⠧⠑⠂⠀⠯⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠜⠹⠟⠥⠁⠅⠑⠀⠸⠓⠀⠇⠑⠋⠞⠀⠭⠎⠀⠍⠜⠅⠎⠀⠘⠥⠀⠮⠀⠏⠇⠁⠌⠻⠲⠀⠠⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠫⠀⠯⠀⠡⠁⠊⠗⠀⠷⠀⠡⠂⠏⠀⠏⠔⠑⠀⠯⠀⠁⠀⠧⠀⠁⠝⠉⠊⠢⠞⠀⠡⠑⠌⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠗⠁⠺⠻⠎⠀⠒⠌⠊⠞⠥⠞⠫⠀⠮⠀⠋⠥⠗⠝⠊⠞⠥⠗⠑⠲⠀⠠⠎⠁⠭⠕⠝⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠅⠝⠀⠹⠀⠡⠑⠌⠀⠷⠀⠙⠗⠁⠺⠻⠎⠀⠁⠇⠇⠀⠓⠻⠀⠇⠊⠋⠑⠲⠀⠠⠮⠀⠧⠊⠨⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠭⠀⠴⠀⠺⠕⠧⠢⠀⠔⠞⠕⠀⠓⠻⠀⠑⠜⠇⠊⠑⠌⠀⠗⠑⠉⠕⠇⠇⠑⠉⠰⠝⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠩⠑⠀⠅⠝⠑⠺⠀⠭⠀⠸⠓⠀⠉⠗⠕⠎⠎⠫⠀⠮⠀⠏⠇⠁⠔⠎⠀⠾⠀⠓⠻⠀⠏⠀⠔⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠁⠊⠗⠊⠑⠀⠎⠡⠕⠕⠝⠻⠲⠀⠠⠭⠀⠴⠀⠷⠀⠎⠕⠇⠊⠙⠀⠍⠁⠓⠕⠛⠁⠝⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠐⠕⠀⠢⠙⠀⠴⠀⠉⠗⠁⠉⠅⠫⠀⠯⠀⠙⠢⠞⠫⠀⠋⠀⠮⠀⠉⠁⠏⠎⠊⠵⠑⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠛⠕⠝⠀⠔⠀⠠⠗⠕⠉⠅⠀⠠⠉⠁⠝⠽⠕⠝⠲⠀⠠⠁⠀⠃⠥⠇⠇⠑⠞⠤⠓⠕⠇⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠇⠥⠶⠫⠂⠀⠔⠀⠮⠀⠋⠁⠉⠑⠀⠷⠀⠮⠀⠞⠕⠏⠀⠙⠗⠁⠺⠻⠂⠀⠞⠕⠇⠙⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠊⠣⠞⠀⠾⠀⠮⠀⠠⠔⠙⠊⠁⠝⠎⠀⠁⠞⠀⠠⠇⠇⠀⠠⠍⠂⠙⠪⠲⠀⠠⠷⠀⠘⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠁⠏⠏⠢⠬⠎⠀⠓⠻⠀⠐⠍⠀⠸⠓⠀⠞⠕⠇⠙⠀⠓⠻⠆⠀⠁⠇⠀⠸⠓⠀⠩⠑⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠇⠙⠀⠞⠀⠮⠀⠡⠑⠌⠀⠸⠓⠀⠉⠕⠍⠑⠀⠾⠀⠮⠀⠋⠁⠍⠊⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠊⠛⠔⠁⠇⠇⠽⠀⠋⠀⠠⠢⠛⠇⠯⠀⠔⠀⠁⠀⠐⠙⠀⠑⠧⠢⠀⠑⠜⠇⠊⠻⠀⠹⠁⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠙⠀⠕⠝⠀⠱⠀⠠⠛⠑⠕⠗⠛⠑⠀⠠⠺⠁⠩⠬⠞⠕⠝⠀⠴⠀⠃⠕⠗⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠃⠧⠀⠮⠀⠡⠑⠌⠀⠷⠀⠙⠗⠁⠺⠻⠎⠂⠀⠕⠝⠀⠮⠀⠺⠁⠇⠇⠂⠀⠓⠥⠝⠛⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠍⠁⠇⠇⠀⠇⠕⠕⠅⠬⠤⠛⠇⠁⠎⠎⠲⠀⠠⠹⠗⠥⠌⠀⠐⠥⠀⠮⠀⠍⠕⠇⠙⠬⠀⠶<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠓⠕⠞⠕⠛⠗⠁⠏⠓⠎⠀⠷⠀⠐⠽⠀⠍⠢⠀⠯⠀⠺⠕⠍⠢⠂⠀⠯⠀⠷⠀⠏⠊⠉⠝⠊⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠳⠏⠎⠀⠐⠱⠔⠀⠮⠀⠐⠽⠀⠍⠢⠂⠀⠾⠀⠓⠁⠞⠎⠀⠗⠁⠅⠊⠩⠇⠽⠀⠕⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠉⠅⠎⠀⠷⠀⠸⠮⠀⠓⠂⠙⠎⠂⠀⠢⠉⠊⠗⠉⠇⠫⠀⠮⠀⠛⠊⠗⠇⠎⠀⠾⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠍⠎⠲⠀⠠⠋⠜⠮⠗⠀⠁⠇⠰⠛⠀⠕⠝⠀⠮⠀⠺⠁⠇⠇⠀⠶⠀⠁⠀⠉⠕⠇⠕⠗⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠇⠢⠙⠜⠀⠯⠀⠝⠥⠍⠻⠳⠎⠀⠉⠕⠇⠕⠗⠫⠀⠁⠙⠧⠻⠞⠊⠎⠑⠰⠞⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠅⠑⠞⠡⠑⠎⠀⠞⠕⠗⠝⠀⠳⠀⠷⠀⠍⠁⠛⠁⠵⠔⠑⠎⠲⠀⠠⠍⠕⠌⠀⠷⠀⠘⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠅⠑⠞⠡⠑⠎⠀⠶⠀⠷⠀⠓⠕⠗⠎⠑⠎⠲⠀⠠⠋⠀⠮⠀⠛⠁⠎⠤⠋⠊⠭⠞⠥⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠥⠝⠛⠀⠁⠀⠞⠁⠝⠛⠇⠫⠀⠃⠥⠝⠡⠀⠷⠀⠺⠑⠇⠇⠤⠎⠉⠗⠊⠆⠇⠫⠀⠙⠨⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠛⠗⠁⠍⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠁⠭⠕⠝⠀⠌⠜⠞⠫⠀⠞⠕⠀⠞⠁⠅⠑⠀⠷⠋⠀⠓⠻⠀⠓⠁⠞⠂⠀⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠙⠙⠢⠇⠽⠀⠎⠁⠞⠀⠙⠪⠝⠀⠕⠝⠀⠮⠀⠃⠫⠲⠀⠠⠩⠑⠀⠎⠕⠆⠫⠀⠎⠷⠞⠇⠽⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠀⠒⠎⠊⠙⠻⠫⠀⠗⠑⠏⠗⠑⠎⠨⠝⠂⠀⠃⠀⠮⠀⠺⠂⠅⠤⠇⠁⠞⠡⠫⠀⠙⠕⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠺⠥⠝⠛⠀⠝⠕⠊⠎⠑⠨⠎⠇⠽⠀⠕⠏⠢⠂⠀⠯⠀⠩⠑⠀⠴⠀⠌⠜⠞⠇⠫⠀⠃⠽⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠌⠻⠤⠔⠤⠇⠁⠺⠄⠎⠀⠧⠕⠊⠉⠑⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(685)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_g_on_the_valley_of_the_moon.brl', ',on ! ,valley ( ! ,moon &quot;&lt;exc]pt f~,*apt] #a&quot;&gt;~  ,by ,jack ,london~  ,d&gt;k x was1 b %e made no mi/ake1 !~famili&gt; sag &amp; scree*+ reproa* ( ! front~gate welcome &quot;u h] h&amp;4 ,%e w5t al;g !~n&gt;r[ walk to ! re&gt;1 avoid$ ! miss+ /ep~)\\t ?9k+ ab x1 &amp; 5t]$ ! kit*51 &quot;: a~solit&gt;y gas-jet flick]$4 ,%e turn$ x up~to ! be/ ( xs flame4 ,x 0 a small room1~n 4ord]ly1 2c ( lack ( furni%+s to 4ord]~x4 ,! pla/]1 4color$ by ! /1m ( _m~wa%-&quot;ds1 0 crisscross$ ) cracks f ! big~e&gt;?quake ( ! previ\\s spr+4 ,! floor 0~ridg$1 wide-crack$1 &amp; unev51 &amp; 9 front (~! /ove x 0 worn &quot;? &amp; repair$ ) a~five-gallon oil-c hamm]$ flat &amp; d\\ble4~,a s9k1 a dirty roll]-t[el1 s&quot;eal *airs1~&amp; a wood5 table complet$ ! picture4~  ,an apple-core crun*$ &quot;u h] foot z %e~drew a *air to ! table4 ,on ! fray$  ~oilclo?1 a supp] wait$4 ,%e attempt$ !~cold b1ns1 ?ick ) gr1se1 b gave !m up1 &amp;~butt]$ a slice ( br1d4~  ,! rickety h\\se %ook to a h1vy1~pride.s tr1d1 &amp; &quot;? ! 9n] door came~,s&gt;ah1 middle-ag$1 lop-br1/$1~hair-t\\sl$1 h] face l9$ ) c&gt;e &amp; fat~petul.e4~  8,huh1 x\'s y10 %e grunt$ a greet+4 8,i~j cdn\'t keep ?+s w&gt;m4 ,s* a &quot;d6 ,i ne&gt;~di$ ( ! h1t4 ,an\' ll ,h5ry cut 8 lip~aw;l4 ,! doctor _h to put f\\r /it*es 9~x40~  ,s&gt;ah came ov] &amp; /ood m.ta9\\sly by !~table4~  8,:at\'s ! matt] ) !m b1ns80 %e~*all5g$4~  8,no?+1 only4440 ,saxon cau&lt;t h] br1?~&amp; avoid$ ! ?r1t5$ \\tbur/4 8,only ,i\'m n~hungry4 ,x\'s be5 s hot all &quot;d4 ,x 0~t]rible 9 ! laundry40~  ,reck.sly %e took a m\\?;l ( ! cold tea~t _h be5 /eep$ s l;g t x 0 l acid 9 h]~m\\?1 &amp; reck.sly1 &quot;u ! eye ( h]~si/]-9-law1 %e swall[$ x &amp; ! re/ (  ~! cup;l4 ,%e wip$ h] m\\? on h] h&amp;k]*ief~&amp; got up4~  8,i guess ,i\'ll g to b$40~  8,wond] y a9\'t \\ to a d.e10 ,s&gt;ah~sni6$4 8,funny1 a9\'t x1 y come home s~d1d tir$ e ni&lt;t1 an\' yet any ni&lt;t 9 !~week y c get \\ an\' d.e une&gt;?ly h\\rs40~  ,saxon /&gt;t$ to sp1k1 suppress$ h]f )~ti&lt;t5$ lips1 !n lo/ 3trol &amp; blaz$ \\4~8,wasn\'t y &quot;e &quot;y80~  ,)\\t wait+ = reply1 %e turn$ to h]~b$room1 : op5$ directly (f ! kit*54 ,x 0~a small room1 ei&lt;t by twelve1 &amp; !~e&gt;?quake _h left xs m&gt;ks ^u ! pla/]4 ,a~b$ &amp; *air ( *1p p9e &amp; a v anci5t *e/ (~draw]s 3/itut$ ! furniture4 ,saxon _h~&quot;kn ? *e/ ( draw]s all h] life4 ,! vi.n~( x 0 wov5 9to h] e&gt;lie/ recollec;ns4~,%e knew x _h cross$ ! pla9s ) h] p 9 a~prairie s*oon]4 ,x 0 ( solid mahogany4~,&quot;o 5d 0 crack$ &amp; d5t$ f ! capsize ( !~wagon 9 ,rock ,canyon4 ,a bullet-hole1~plu7$1 9 ! face ( ! top draw]1 told ( !~fi&lt;t ) ! ,9dians at ,ll ,m1d[4 ,( ^!~happ5+s h] &quot;m _h told h]2 al _h %e  ~told t ! *e/ _h come ) ! family~orig9ally f ,5gl&amp; 9 a &quot;d ev5 e&gt;li] ?an !~&quot;d on : ,george ,wa%+ton 0 born4~  ,abv ! *e/ ( draw]s1 on ! wall1 hung a~small look+-glass4 ,?ru/ &quot;u ! mold+ 7~photographs ( &quot;y m5 &amp; wom51 &amp; ( picnic~gr\\ps &quot;:9 ! &quot;y m51 ) hats raki%ly on !~backs ( _! h1ds1 5circl$ ! girls ) _!~&gt;ms4 ,f&gt;!r al;g on ! wall 7 a color$~cal5d&gt; &amp; num]\\s color$ adv]tise;ts &amp;~sket*es torn \\ ( magaz9es4 ,mo/ ( ^!~sket*es 7 ( horses4 ,f ! gas-fixture~hung a tangl$ bun* ( well-scri2l$ d.e~programs4~  ,saxon /&gt;t$ to take (f h] hat1 b~sudd5ly sat d[n on ! b$4 ,%e so2$ s(tly1~) 3sid]$ repres.n1 b ! w1k-lat*$ door~swung noise.sly op51 &amp; %e 0 /&gt;tl$ by h]~si/]-9-law\'s voice4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_g_on_the_valley_of_the_moon.txt', 'On the Valley of the Moon (excerpt from Chapter 1)~  By Jack London~  Dark it was, but she made no mistake, the familiar sag and screeching reproach of the front gate welcome under her hand. She went along the narrow walk to the rear, avoided the missing step without thinking about it, and entered the kitchen, where a solitary gas-jet flickered. She turned it up to the best of its flame. It was a small room, not disorderly, because of lack of furnishings to disorder it. The plaster, discolored by the steam of many wash-days, was crisscrossed with cracks from the big earthquake of the previous spring. The floor was ridged, wide-cracked, and uneven, and in front of the stove it was worn through and repaired with a five-gallon oil-can hammered flat and double. A sink, a dirty roller-towel, several chairs, and a wooden table completed the picture.~  An apple-core crunched under her foot as she drew a chair to the table. On the frayed oilcloth, a supper waited. She attempted the cold beans, thick with grease, but gave them up, and buttered a slice of bread.~  The rickety house shook to a heavy, prideless tread, and through the inner door came Sarah, middle-aged, lop-breasted, hair-tousled, her face lined with care and fat petulance.~  &quot;Huh, it\'s you,&quot; she grunted a greeting. &quot;I just couldn\'t keep things warm. Such a day! I near died of the heat. An\' little Henry cut his lip awful. The doctor had to put four stitches in it.&quot;~  Sarah came over and stood mountainously by the table.~  &quot;What\'s the matter with them beans?&quot; she challenged.~  &quot;Nothing, only...&quot; Saxon caught her breath and avoided the threatened outburst. &quot;Only I\'m not hungry. It\'s been so hot all day. It was terrible in the laundry.&quot;~  Recklessly she took a mouthful of the cold tea that had been steeped so long that it was like acid in her mouth, and recklessly, under the eye of her sister-in-law, she swallowed it and the rest of the cupful. She wiped her mouth on her handkerchief and got up.~  &quot;I guess I\'ll go to bed.&quot;~  &quot;Wonder you ain\'t out to a dance,&quot; Sarah sniffed. &quot;Funny, ain\'t it, you come home so dead tired every night, an\' yet any night in the week you can get out an\' dance unearthly hours.&quot;~  Saxon started to speak, suppressed herself with tightened lips, then lost control and blazed out. &quot;Wasn\'t you ever young?&quot;~  Without waiting for reply, she turned to her bedroom, which opened directly off the kitchen. It was a small room, eight by twelve, and the earthquake had left its marks upon the plaster. A bed and chair of cheap pine and a very ancient chest of drawers constituted the furniture. Saxon had known this chest of drawers all her life. The vision of it was woven into her earliest recollections. She knew it had crossed the plains with her people in a prairie schooner. It was of solid mahogany. One end was cracked and dented from the capsize of the wagon in Rock Canyon. A bullet-hole, plugged, in the face of the top drawer, told of the fight with the Indians at Little Meadow. Of these happenings her mother had told her; also had she told that the chest had come with the family originally from England in a day even earlier than the day on which George Washington was born.~  Above the chest of drawers, on the wall, hung a small looking-glass. Thrust under the molding were photographs of young men and women, and of picnic groups wherein the young men, with hats rakishly on the backs of their heads, encircled the girls with their arms. Farther along on the wall were a colored calendar and numerous colored advertisements and sketches torn out of magazines. Most of these sketches were of horses. From the gas-fixture hung a tangled bunch of well-scribbled dance programs.~  Saxon started to take off her hat, but suddenly sat down on the bed. She sobbed softly, with considered repression, but the weak-latched door swung noiselessly open, and she was startled by her sister-in-law\'s voice.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible active">Answers</button>
+<div class="colcontent" style="display: block;">
+<p>On the Valley of the Moon (<em>excerpt from Chapter 1</em>)</p><p style="text-indent: 1.5em;">  By Jack London</p><p style="text-indent: 1.5em;">  Dark it was, but she made no mistake, the familiar sag and screeching reproach of the front gate welcome under her hand. She went along the narrow walk to the rear, avoided the missing step without thinking about it, and entered the kitchen, where a solitary gas-jet flickered. She turned it up to the best of its flame. It was a small room, not disorderly, because of lack of furnishings to disorder it. The plaster, discolored by the steam of many wash-days, was crisscrossed with cracks from the big earthquake of the previous spring. The floor was ridged, wide-cracked, and uneven, and in front of the stove it was worn through and repaired with a five-gallon oil-can hammered flat and double. A sink, a dirty roller-towel, several chairs, and a wooden table completed the picture.</p><p style="text-indent: 1.5em;">  An apple-core crunched under her foot as she drew a chair to the table. On the frayed oilcloth, a supper waited. She attempted the cold beans, thick with grease, but gave them up, and buttered a slice of bread.</p><p style="text-indent: 1.5em;">  The rickety house shook to a heavy, prideless tread, and through the inner door came Sarah, middle-aged, lop-breasted, hair-tousled, her face lined with care and fat petulance.</p><p style="text-indent: 1.5em;">  "Huh, it's you," she grunted a greeting. "I just couldn't keep things warm. Such a day! I near died of the heat. An' little Henry cut his lip awful. The doctor had to put four stitches in it."</p><p style="text-indent: 1.5em;">  Sarah came over and stood mountainously by the table.</p><p style="text-indent: 1.5em;">  "What's the matter with them beans?" she challenged.</p><p style="text-indent: 1.5em;">  "Nothing, only..." Saxon caught her breath and avoided the threatened outburst. "Only I'm not hungry. It's been so hot all day. It was terrible in the laundry."</p><p style="text-indent: 1.5em;">  Recklessly she took a mouthful of the cold tea that had been steeped so long that it was like acid in her mouth, and recklessly, under the eye of her sister-in-law, she swallowed it and the rest of the cupful. She wiped her mouth on her handkerchief and got up.</p><p style="text-indent: 1.5em;">  "I guess I'll go to bed."</p><p style="text-indent: 1.5em;">  "Wonder you ain't out to a dance," Sarah sniffed. "Funny, ain't it, you come home so dead tired every night, an' yet any night in the week you can get out an' dance unearthly hours."</p><p style="text-indent: 1.5em;">  Saxon started to speak, suppressed herself with tightened lips, then lost control and blazed out. "Wasn't you ever young?"</p><p style="text-indent: 1.5em;">  Without waiting for reply, she turned to her bedroom, which opened directly off the kitchen. It was a small room, eight by twelve, and the earthquake had left its marks upon the plaster. A bed and chair of cheap pine and a very ancient chest of drawers constituted the furniture. Saxon had known this chest of drawers all her life. The vision of it was woven into her earliest recollections. She knew it had crossed the plains with her people in a prairie schooner. It was of solid mahogany. One end was cracked and dented from the capsize of the wagon in Rock Canyon. A bullet-hole, plugged, in the face of the top drawer, told of the fight with the Indians at Little Meadow. Of these happenings her mother had told her; also had she told that the chest had come with the family originally from England in a day even earlier than the day on which George Washington was born.</p><p style="text-indent: 1.5em;">  Above the chest of drawers, on the wall, hung a small looking-glass. Thrust under the molding were photographs of young men and women, and of picnic groups wherein the young men, with hats rakishly on the backs of their heads, encircled the girls with their arms. Farther along on the wall were a colored calendar and numerous colored advertisements and sketches torn out of magazines. Most of these sketches were of horses. From the gas-fixture hung a tangled bunch of well-scribbled dance programs.</p><p style="text-indent: 1.5em;">  Saxon started to take off her hat, but suddenly sat down on the bed. She sobbed softly, with considered repression, but the weak-latched door swung noiselessly open, and she was startled by her sister-in-law's voice.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/07_lp_assessment_g_on_the_valley_of_the_moon">
+    <input type="hidden" name="_token" value="VnNDZAfW7BThol2xRWeBP0PXN63zzKiigkYPyoMO" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/07_lp_assessment_g_on_the_valley_of_the_moon";
+    var resetURL="/uebfa/practice/07_lp_assessment_g_on_the_valley_of_the_moon";
+    window.onload = userScore;</script>
+
+
+<h2>On the Valley of the Moon (<em>excerpt from Chapter 1</em>)
+
+ATOS 7.67 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠊⠎⠀⠠⠎⠜⠁⠓⠀⠁⠝⠛⠗⠽⠀⠆⠉⠀⠠⠎⠁⠭⠕⠝⠀⠙⠊⠙⠝⠄⠞⠀⠑⠁⠞⠀⠮<br>⠀⠃⠂⠝⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠽⠑⠎⠂⠀⠆⠉⠀⠃⠂⠝⠎⠀⠜⠑⠀⠓⠂⠇⠹⠽⠲</label><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠽⠑⠎⠂⠀⠆⠉⠀⠩⠑⠀⠐⠺⠫⠀⠁⠇⠇⠀⠐⠙⠀⠕⠝<br>⠀⠍⠁⠅⠬⠀⠮⠍⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠝⠕⠂⠀⠠⠎⠜⠁⠓⠀⠊⠎⠀⠁⠝⠛⠗⠽⠀⠯⠀⠞⠊⠗⠫⠀⠔⠀⠓⠻<br>⠀⠇⠊⠋⠑⠀⠎⠊⠞⠥⠁⠰⠝⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠝⠕⠂⠀⠠⠎⠜⠁⠓⠀⠊⠎⠀⠁⠝⠛⠗⠽⠀⠞⠀⠠⠎⠁⠭⠕⠝<br>⠀⠙⠊⠙⠝⠄⠞⠀⠍⠁⠅⠑⠀⠮⠀⠃⠂⠝⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠃⠑⠌⠀⠎⠥⠍⠍⠜⠊⠵⠑⠎⠀⠮⠀⠏⠁⠎⠎⠁⠛⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠎⠜⠁⠓⠀⠉⠕⠍⠑⠎⠀⠓⠕⠍⠑⠀⠇⠁⠞⠑⠀⠁⠋⠀⠁⠀⠓⠜⠙<br>⠀⠐⠙⠀⠁⠞⠀⠐⠺⠀⠯⠀⠠⠎⠁⠭⠕⠝⠀⠓⠁⠎⠀⠝⠀⠅⠑⠏⠞⠀⠮<br>⠀⠙⠔⠝⠻⠀⠺⠜⠍⠲⠀⠠⠎⠜⠁⠓⠀⠊⠎⠀⠁⠝⠛⠗⠽⠀⠆⠉⠀⠩⠑<br>⠀⠸⠉⠀⠛⠀⠞⠕⠀⠁⠀⠙⠨⠑⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠎⠁⠭⠕⠝⠀⠉⠕⠍⠑⠎⠀⠓⠕⠍⠑⠀⠇⠁⠞⠑⠀⠯⠀⠸⠉⠀⠑⠁⠞<br>⠀⠮⠀⠉⠕⠇⠙⠀⠎⠥⠏⠏⠻⠀⠠⠎⠜⠁⠓⠀⠓⠁⠎⠀⠇⠑⠋⠞⠀⠿<br>⠀⠓⠻⠲⠀⠠⠎⠜⠁⠓⠀⠥⠎⠑⠎⠀⠹⠀⠵⠀⠁⠀⠗⠂⠎⠕⠝⠀⠞⠕<br>⠀⠉⠕⠍⠏⠇⠁⠔⠀⠁⠃⠀⠠⠎⠁⠭⠕⠝⠄⠎⠀⠽⠳⠹⠀⠯<br>⠀⠋⠗⠑⠫⠕⠍⠂⠀⠯⠀⠓⠻⠀⠪⠝⠀⠙⠊⠖⠊⠉⠥⠇⠞⠀⠇⠊⠋⠑⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠎⠁⠭⠕⠝⠀⠉⠕⠍⠑⠎⠀⠓⠕⠍⠑⠀⠇⠁⠞⠑⠀⠯⠀⠞⠗⠊⠑⠎<br>⠀⠞⠕⠀⠑⠁⠞⠀⠮⠀⠎⠥⠏⠏⠻⠲⠀⠠⠎⠜⠁⠓⠀⠊⠎⠀⠓⠥⠗⠞⠀⠆⠉<br>⠀⠩⠑⠀⠹⠔⠅⠎⠀⠠⠎⠁⠭⠕⠝⠀⠙⠕⠑⠎⠝⠄⠞⠀⠇⠀⠮⠀⠃⠂⠝⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠎⠜⠁⠓⠀⠉⠕⠍⠑⠎⠀⠓⠕⠍⠑⠀⠯⠀⠗⠑⠋⠥⠎⠑⠎⠀⠞⠕<br>⠀⠑⠁⠞⠀⠓⠻⠀⠉⠕⠇⠙⠀⠎⠥⠏⠏⠻⠀⠯⠀⠉⠕⠍⠏⠇⠁⠔⠎⠀⠞⠕<br>⠀⠠⠎⠁⠭⠕⠝⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠹⠔⠅⠀⠁⠃⠀⠮⠀⠺⠁⠽⠀⠮⠀⠁⠥⠹⠕⠗⠀⠙⠑⠎⠉⠗⠊⠃⠑⠎⠀⠮⠀⠓⠳⠎⠑⠲<br>⠀⠠⠓⠪⠀⠊⠎⠀⠹⠀⠗⠑⠋⠇⠑⠉⠞⠫⠀⠔⠀⠮⠀⠏⠇⠕⠞⠀⠁⠃⠀⠮⠀⠇⠊⠋⠑⠀⠷<br>⠀⠠⠎⠜⠁⠓⠂⠀⠮⠀⠺⠕⠍⠁⠝⠀⠷⠀⠮⠀⠓⠳⠎⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠮⠀⠓⠳⠎⠑⠀⠊⠎⠀⠗⠥⠝⠤⠙⠪⠝⠀⠾⠀⠉⠗⠁⠉⠅⠎⠀⠔⠀⠮<br>⠀⠋⠇⠕⠕⠗⠀⠯⠀⠺⠁⠇⠇⠎⠂⠀⠯⠀⠝⠀⠍⠡⠀⠋⠥⠗⠝⠊⠞⠥⠗⠑⠲<br>⠀⠠⠎⠜⠁⠓⠄⠎⠀⠇⠊⠋⠑⠀⠊⠎⠀⠁⠇⠇⠀⠐⠺⠀⠯⠀⠝⠀⠍⠡<br>⠀⠋⠥⠝⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠎⠁⠭⠕⠝⠄⠎⠀⠐⠏⠀⠷⠀⠮⠀⠓⠕⠍⠑⠀⠊⠎<br>⠀⠙⠑⠉⠕⠗⠁⠞⠫⠀⠾⠀⠏⠗⠑⠞⠞⠽⠀⠏⠊⠉⠞⠥⠗⠑⠎⠀⠱<br>⠀⠗⠑⠋⠇⠑⠉⠞⠎⠀⠓⠻⠀⠓⠁⠏⠏⠽⠀⠎⠕⠉⠊⠁⠇⠀⠇⠊⠋⠑⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠎⠜⠁⠓⠀⠺⠊⠩⠑⠎⠀⠩⠑⠀⠸⠓⠀⠹⠗⠑⠑⠀⠏⠁⠊⠗⠎⠀⠷<br>⠀⠩⠕⠑⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠮⠀⠓⠳⠎⠑⠀⠊⠎⠀⠃⠗⠕⠅⠢⠤⠙⠪⠝⠂⠀⠃⠀⠹⠀⠙⠕⠑⠎<br>⠀⠝⠀⠁⠖⠑⠉⠞⠀⠠⠎⠜⠁⠓⠂⠀⠩⠑⠀⠊⠎⠀⠌⠀⠚⠕⠽⠰⠇⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠮⠀⠁⠥⠹⠕⠗⠀⠺⠗⠊⠞⠑⠎⠂⠀⠦⠠⠎⠜⠁⠓⠀⠉⠁⠍⠑⠀⠕⠧⠻⠀⠯⠀⠌⠕⠕⠙<br>⠀⠍⠨⠞⠁⠔⠳⠎⠇⠽⠀⠃⠽⠀⠮⠀⠞⠁⠃⠇⠑⠲⠴⠀⠠⠱⠁⠞⠀⠙⠕⠑⠎<br>⠀⠦⠍⠨⠞⠁⠔⠳⠎⠇⠽⠴⠀⠍⠂⠝⠀⠐⠓⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠌⠗⠰⠛⠇⠽</label><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠁⠝⠉⠊⠢⠞⠇⠽</label><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠓⠂⠧⠊⠇⠽</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠇⠜⠛⠑⠀⠯⠀⠹⠗⠂⠞⠢⠬</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠙⠕⠑⠎⠀⠮⠀⠁⠥⠹⠕⠗⠀⠩⠪⠀⠮⠀⠗⠂⠙⠻⠀⠱⠁⠞⠀⠑⠁⠡⠀⠷⠀⠮<br>⠀⠺⠕⠍⠢⠀⠋⠔⠙⠎⠀⠊⠍⠏⠕⠗⠞⠁⠝⠞⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠎⠜⠁⠓⠀⠗⠑⠏⠗⠑⠎⠢⠞⠎⠀⠁⠛⠑⠀⠯⠀⠑⠭⠏⠻⠊⠰⠑⠂⠀⠯<br>⠀⠠⠎⠁⠭⠕⠝⠀⠗⠑⠏⠗⠑⠎⠢⠞⠎⠀⠽⠳⠹⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠎⠁⠭⠕⠝⠀⠓⠁⠎⠀⠁⠀⠚⠕⠃⠀⠁⠞⠀⠮⠀⠇⠁⠥⠝⠙⠗⠽⠀⠯<br>⠀⠠⠎⠜⠁⠓⠀⠐⠺⠎⠀⠁⠞⠀⠓⠕⠍⠑⠀⠞⠁⠅⠬⠀⠉⠜⠑⠀⠷⠀⠓⠻<br>⠀⠅⠊⠙⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠎⠜⠁⠓⠄⠎⠀⠐⠏⠀⠷⠀⠮⠀⠓⠕⠍⠑⠂⠀⠮⠀⠅⠊⠞⠡⠢⠂<br>⠀⠊⠎⠀⠝⠀⠙⠑⠉⠕⠗⠁⠞⠫⠂⠀⠃⠀⠠⠎⠁⠭⠕⠝⠄⠎⠀⠗⠕⠕⠍<br>⠀⠓⠁⠎⠀⠏⠊⠉⠞⠥⠗⠑⠎⠀⠯⠀⠁⠀⠉⠁⠇⠢⠙⠜⠀⠕⠝⠀⠮<br>⠀⠺⠁⠇⠇⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠎⠜⠁⠓⠀⠊⠎⠀⠏⠕⠕⠗⠀⠯⠀⠕⠝⠇⠽⠀⠓⠁⠎⠀⠐⠕<br>⠀⠏⠁⠊⠗⠀⠷⠀⠩⠕⠑⠎⠂⠀⠃⠀⠠⠎⠁⠭⠕⠝⠀⠓⠁⠎⠀⠹⠗⠑⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

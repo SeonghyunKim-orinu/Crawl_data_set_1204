@@ -30,17 +30,18 @@ model: sonnet
 - `B7-1` `processed.jsonl` 행 수 = `parsed.jsonl` − 정책 제외 + `sentence_row_split` 로그 줄 − 나뉜 문단 수(관문 ④).
 - `B7-2` TSV 행 수가 관문 ⑤의 네 공식(기호 g2, 기호 g1, LaTeX g2, LaTeX g1)과 모두 같다.
 - `B8` TSV가 `processed.jsonl` 항목을 1장 행 순서대로 쓴 것과 같다(Section·Print·사이트 점자·grade 1 점자·Grade). 첫 불일치 자리를 알려 준다.
-- `B8-2` `processed.jsonl` = `parsed.jsonl` + `normalize_log.jsonl`의 변경. 지문 문장 행은 이어 붙이면 원래 문단과 같고(공백 차이만 허용), 새 행마다 `sentence_row_split` 로그의 `after`가 그 행 Print다.
+- `B8-2` `processed.jsonl` = `parsed.jsonl` + `normalize_log.jsonl`의 변경. 지문 문장 행은 이어 붙이면 원래 문단과 같고(공백 차이만 허용), 새 행마다 `sentence_row_split` 로그의 `after`가 그 행 Print다. 사용자 결정으로 뺀 문장(`field: sentence`, `reason: user_excluded_sentence`)은 `index` 자리에 다시 넣어 잇는다(CLAUDE.md 2장).
 - `B9` `parsed.jsonl`의 페이지별 항목 수·순서가 `plan.json`의 `expected_count`와 같다.
-- `B10` `parsed.jsonl` 줄마다, 그 줄에서 나온 기호 표기 행(각 항목의 첫 행)의 따옴표 수 합이 원문 따옴표 수와 같다.
-- `B11` grade 1 행: 기호 표기 grade 1은 `status: kept`·`exact: true`·`engine` = TSV 점자이거나 `status: site`(`site_grade: 1`)이고, LaTeX 표기 grade 1은 `kept_from_symbol`이다. 넣지 않은 `candidate`는 `g1_engine_mismatch`로 기록되었고, `g1_unsupported`·`g1_unsplittable` 항목에는 grade 1 행이 없다.
+- `B10` `parsed.jsonl` 줄마다, 그 줄에서 나온 기호 표기 행(각 항목의 첫 행)의 따옴표 수 합이 원문 따옴표 수와 같다. 사용자 결정으로 뺀 문장의 따옴표는 그 줄 몫으로 더한다.
+- `B11` grade 1 행: 기호 표기 grade 1은 `status: kept`·`exact: true`·`engine` = TSV 점자이거나 `status: site`(사이트 점자를 grade 1로 판별한 항목: `grade_basis`가 `site_page`·`engine_g1`(`exact: true`)·`rule_g1`(규칙 후보 = 사이트 점자), 검사 `B11-4`)이고, LaTeX 표기 grade 1은 `kept_from_symbol`이다. 넣지 않은 `candidate`는 `g1_engine_mismatch`로 기록되었고, `g1_unsupported`·`g1_unsplittable` 항목에는 grade 1 행이 없다(단, 사이트 점자를 grade 1로 판별한 항목의 `status: site` 행은 예외).
 - `B11-2` LaTeX 행의 `$` 밖 문장 부분이 기호 표기와 같고, 수식 부분의 공백(명령 뒤 TeX 문법 공백 제외)이 기호 표기 수식의 공백보다 많지 않다(UEB 11.2.2).
 - `B11-3` `print_latex`는 `latex_status: ok`일 때만 있다.
 - `B12-1` `engine_check.jsonl`에 TSV의 모든 행이 한 줄씩(Print·점자·grade·notation·status 일치) 있고, 넣지 않은 grade 1 후보가 모두 `line: null`로 있다.
-- `B12-2` `sentence_check.jsonl`이 지문의 기호 표기 grade 2 행 전부이고 `split` 값이 `processed.jsonl`과 같다.
+- `B11-4` 사이트 점자를 grade 1로 둔 행(`status: site`)의 판별 근거가 맞다(CLAUDE.md 1장 "Grade 행 규칙"): `grade_basis`가 `site_page`면 `processed`의 `grade1_status: site`, `engine_g1`이면 엔진 grade 1과 완전 일치(`exact: true`)이고 규칙 후보가 있으면 후보 = 사이트 점자, `rule_g1`이면 규칙 후보 `grade1` = 사이트 점자. 그 밖의 근거이거나 맞지 않으면 FAIL(원인 추정: engine-checker).
+- `B12-2` `sentence_check.jsonl`이 지문의 기호 표기 사이트 점자 행 전부(grade 2 행, 사이트 grade 1 항목은 그 grade 1 행)이고 `split` 값이 `processed.jsonl`과 같다.
 
 **C. 출처 대조·누락** — 직접 검사(불일치·설명되지 않는 누락이 하나라도 있으면 FAIL)
-13. 페이지마다 최소 1행, 전체로는 20행과 10% 중 큰 쪽만큼 사이트 점자 행(`status: site`: grade 2 행과 `site_grade: 1` 페이지의 기호 표기 grade 1 행)을 골라 `data/raw_v4/`의 원본과 Print, Braille가 일치하는지 확인한다. 전체가 20행보다 적으면 전부 검사한다.
+13. 페이지마다 최소 1행, 전체로는 20행과 10% 중 큰 쪽만큼 사이트 점자 행(`status: site`: grade 2 행과 사이트 점자를 grade 1로 판별한 항목의 기호 표기 grade 1 행)을 골라 `data/raw_v4/`의 원본과 Print, Braille가 일치하는지 확인한다. 전체가 20행보다 적으면 전부 검사한다.
     - 원본 파일은 4장의 캐시 이름 규칙으로 찾는다. `practice`는 `answers_{경로}.html`·`answers_{경로}_choice{k}.html`, 지문은 `reveal_{경로}.html`, 받아쓰기는 영문 `reveal_`·점자 `answers_`에서 확인한다. 지문 문장 행은 원본 문단 안에 그 문장이 그대로 있는지 본다.
     - 1장 규칙에 따른 차이는 불일치가 아니다: 기호 표기 행의 평문 수식은 원문 그대로, MathML·첨자는 기호·첨자 문자로 바꾼 TeX, 서체 태그 `<b>` `<i>` `<u>`, 낭독 표시·축약 괄호 제거. LaTeX 표기 행은 MathML이면 원본의 `<annotation encoding="application/x-tex">`와 같은지(연속 공백 접기, 맨 앞·뒤 `\ ` 제거만 허용), 평문이면 1장 LaTeX 역대응표로 기호 표기와 오가는지 확인한다.
     - grade 1 행(`kept`·`kept_from_symbol`)은 사이트에 없는 값이므로 원본 대조를 하지 않는다(B11이 엔진 완전 일치를 확인한다).

@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjkzMzk5Nzg3NTE4MzYyODMlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMDlfbHBfYXNzZXNzbWVudF9kX2dlcm1hbl9zaGVwaGVyZHMlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="j6Z0XZ5sD9uCPvZhiEGpqtz8R4yR8W0hlodSJ7CB">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"j6Z0XZ5sD9uCPvZhiEGpqtz8R4yR8W0hlodSJ7CB"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="c38d3465-ca10-45b7-bffd-afc248be31f6">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="c38d3465-ca10-45b7-bffd-afc248be31f6";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>German Shepherds
+
+ATOS 9.20</h1>
+
+<p>Word count: 537</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠀⠊⠎⠀⠁⠀⠃⠗⠑⠫⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠜⠛⠑⠤⠎⠊⠵⠫⠀⠐⠺⠬⠀⠙⠕⠛⠀⠞⠀⠕⠗⠊⠛⠔⠁⠞⠫⠀⠔⠀⠠⠛⠻⠸⠍⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠑⠫⠄⠎⠀⠷⠋⠊⠉⠊⠁⠇⠇⠽⠀⠗⠑⠉⠕⠛⠝⠊⠵⠫⠀⠐⠝⠀⠊⠎⠀⠠⠛⠻⠍⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠩⠑⠏⠓⠻⠙⠀⠠⠙⠕⠛⠀⠔⠀⠮⠀⠠⠢⠛⠇⠊⠩⠀⠇⠁⠝⠛⠥⠁⠛⠑⠂⠀⠐⠎⠐⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠆⠗⠑⠧⠊⠁⠞⠫⠀⠵⠀⠦⠠⠠⠛⠎⠙⠴⠂⠀⠯⠀⠭⠀⠁⠇⠀⠿⠍⠻⠇⠽⠀⠴⠀⠐⠅⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠮⠀⠠⠁⠇⠎⠁⠞⠊⠁⠝⠀⠯⠀⠠⠁⠇⠎⠁⠞⠊⠁⠝⠀⠠⠺⠕⠇⠋⠀⠠⠙⠕⠛⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠗⠊⠞⠁⠔⠲⠀⠠⠮⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠀⠊⠎⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠇⠁⠞⠊⠧⠑⠇⠽⠀⠝⠑⠺⠀⠃⠗⠑⠫⠀⠷⠀⠙⠕⠛⠂⠀⠾⠀⠸⠮⠀⠕⠗⠊⠛⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠁⠞⠬⠀⠞⠕⠀⠼⠁⠓⠊⠊⠲⠀⠠⠵⠀⠐⠏⠀⠷⠀⠮⠀⠠⠓⠻⠙⠬⠀⠠⠛⠗⠳⠏⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎⠀⠜⠑⠀⠐⠺⠬⠀⠙⠕⠛⠎⠀⠙⠑⠧⠑⠇⠕⠏⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠊⠛⠔⠁⠇⠇⠽⠀⠿⠀⠓⠻⠙⠬⠀⠩⠑⠑⠏⠲⠀⠠⠎⠔⠉⠑⠀⠞⠀⠐⠞⠂⠀⠓⠪⠐⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠉⠀⠷⠀⠸⠮⠀⠌⠗⠢⠛⠹⠂⠀⠔⠞⠑⠇⠇⠊⠛⠰⠑⠂⠀⠞⠗⠁⠔⠁⠃⠊⠇⠰⠽⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠃⠫⠊⠰⠑⠂⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎⠀⠜⠨⠙⠀⠮⠀⠸⠺⠀⠜⠑⠀⠷⠞⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠏⠗⠑⠋⠻⠗⠫⠀⠃⠗⠑⠫⠀⠿⠀⠸⠍⠀⠞⠽⠏⠑⠎⠀⠷⠀⠐⠺⠂⠀⠔⠉⠇⠥⠙⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠜⠡⠤⠯⠤⠗⠑⠎⠉⠥⠑⠂⠀⠏⠕⠇⠊⠉⠑⠀⠯⠀⠍⠊⠇⠊⠞⠜⠽⠀⠗⠕⠇⠑⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠧⠢⠀⠁⠉⠞⠬⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠀⠊⠎⠀⠮⠀⠎⠑⠉⠕⠝⠙⠤⠍⠕⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠏⠥⠇⠜⠀⠃⠗⠑⠫⠀⠷⠀⠙⠕⠛⠀⠔⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎⠀⠜⠑⠀⠇⠜⠛⠑⠀⠎⠊⠵⠫⠀⠙⠕⠛⠎⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠑⠫⠀⠌⠯⠜⠙⠀⠓⠑⠊⠣⠞⠀⠁⠞⠀⠮⠀⠾⠻⠎⠀⠊⠎⠀⠼⠃⠃⠤⠼⠃⠋<br>
+⠔⠡⠑⠎⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠑⠊⠣⠞⠀⠌⠯⠜⠙⠀⠊⠎⠀⠁⠝⠽⠐⠱⠀⠋⠀⠼⠃⠃⠤⠼⠓⠓⠀⠇⠃⠎⠲⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠮⠽⠀⠓⠀⠁⠀⠙⠕⠍⠫⠀⠿⠑⠓⠂⠙⠂⠀⠁⠀⠇⠰⠛⠀⠎⠟⠥⠜⠑⠤⠉⠥⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠥⠵⠵⠇⠑⠀⠯⠀⠁⠀⠃⠇⠁⠉⠅⠀⠝⠕⠎⠑⠲⠀⠠⠮⠀⠚⠁⠺⠎⠀⠜⠑⠀⠌⠗⠰⠛⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠀⠁⠀⠎⠉⠊⠎⠎⠕⠗⠤⠇⠀⠃⠊⠞⠑⠲⠀⠠⠮⠀⠑⠽⠑⠎⠀⠜⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠫⠊⠥⠍⠤⠎⠊⠵⠫⠀⠯⠀⠃⠗⠪⠝⠀⠾⠀⠁⠀⠇⠊⠧⠑⠇⠽⠂⠀⠔⠞⠑⠇⠇⠊⠛⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠎⠑⠇⠋⠤⠁⠎⠎⠥⠗⠫⠀⠇⠕⠕⠅⠲⠀⠠⠮⠀⠑⠜⠎⠀⠜⠑⠀⠇⠜⠛⠑⠀⠯⠀⠌⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠻⠑⠉⠞⠂⠀⠕⠏⠢⠀⠁⠞⠀⠮⠀⠋⠗⠕⠝⠞⠀⠯⠀⠏⠜⠁⠇⠇⠑⠇⠂⠀⠃⠀⠮⠽⠀⠷⠞⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠏⠥⠇⠇⠫⠀⠃⠁⠉⠅⠀⠙⠥⠗⠬⠀⠍⠕⠧⠑⠰⠞⠲⠀⠠⠮⠽⠀⠓⠀⠁⠀⠇⠰⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠑⠉⠅⠂⠀⠱⠀⠊⠎⠀⠗⠁⠊⠎⠫⠀⠱⠢⠀⠑⠭⠉⠊⠞⠫⠀⠯⠀⠇⠪⠻⠫⠀⠱⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠕⠧⠬⠀⠁⠞⠀⠁⠀⠋⠁⠌⠀⠏⠁⠉⠑⠲⠀⠠⠮⠀⠞⠁⠊⠇⠀⠊⠎⠀⠃⠥⠩⠽⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠂⠡⠑⠎⠀⠞⠕⠀⠮⠀⠓⠕⠉⠅⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎⠀⠓⠀⠁⠀⠧⠜⠊⠑⠞⠽⠀⠷⠀⠉⠕⠇⠕⠗⠎⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠕⠌⠀⠉⠕⠍⠍⠕⠝⠀⠷⠀⠱⠀⠜⠑⠀⠞⠁⠝⠸⠌⠃⠇⠁⠉⠅⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠫⠸⠌⠃⠇⠁⠉⠅⠲⠀⠠⠍⠕⠌⠀⠉⠕⠇⠕⠗⠀⠧⠜⠊⠑⠞⠊⠑⠎⠀⠓⠀⠃⠇⠁⠉⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠎⠅⠎⠀⠯⠀⠃⠇⠁⠉⠅⠀⠃⠕⠙⠽⠀⠍⠜⠅⠬⠎⠀⠱⠀⠉⠀⠗⠁⠝⠛⠑⠀⠋⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠇⠁⠎⠎⠊⠉⠀⠦⠎⠁⠙⠙⠇⠑⠴⠀⠞⠕⠀⠁⠝⠀⠕⠧⠻⠤⠁⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠃⠇⠁⠝⠅⠑⠞⠲⠴⠀⠠⠗⠜⠻⠀⠉⠕⠇⠕⠗⠀⠧⠜⠊⠁⠰⠝⠎⠀⠔⠉⠇⠥⠙⠑⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠃⠇⠑⠂⠀⠁⠇⠇⠤⠃⠇⠁⠉⠅⠂⠀⠁⠇⠇⠤⠱⠊⠞⠑⠂⠀⠇⠊⠧⠻⠀⠯⠀⠃⠇⠥⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠜⠊⠑⠞⠊⠑⠎⠲⠀⠠⠮⠀⠁⠇⠇⠤⠃⠇⠁⠉⠅⠀⠯⠀⠎⠁⠃⠇⠑⠀⠧⠜⠊⠑⠞⠊⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠁⠒⠑⠏⠞⠁⠃⠇⠑⠀⠁⠉⠀⠞⠕⠀⠍⠕⠌⠀⠌⠯⠜⠙⠎⠆⠀⠓⠪⠐⠑⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠇⠥⠑⠀⠯⠀⠇⠊⠧⠻⠀⠜⠑⠀⠒⠎⠊⠙⠻⠫⠀⠞⠕⠀⠆⠀⠎⠻⠊⠳⠎⠀⠋⠁⠥⠇⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠮⠀⠁⠇⠇⠤⠱⠊⠞⠑⠀⠊⠎⠀⠛⠗⠨⠙⠎⠀⠿⠀⠔⠌⠁⠝⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠟⠥⠁⠇⠊⠋⠊⠉⠁⠰⠝⠀⠔⠀⠐⠎⠀⠌⠯⠜⠙⠎⠲⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠕⠗⠞⠀⠁⠀⠙⠳⠃⠇⠑⠀⠉⠕⠁⠞⠲⠀⠠⠮⠀⠳⠞⠻⠀⠉⠕⠁⠞⠂⠀⠱⠀⠩⠫⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠇⠀⠽⠑⠜⠀⠗⠨⠙⠂⠀⠊⠎⠀⠉⠇⠕⠎⠑⠀⠯⠀⠙⠢⠎⠑⠀⠾⠀⠁⠀⠹⠊⠉⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠥⠉⠕⠁⠞⠲⠀⠠⠮⠀⠉⠕⠁⠞⠀⠊⠎⠀⠁⠒⠑⠏⠞⠫⠀⠔⠀⠞⠺⠕⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠜⠊⠁⠝⠞⠎⠆⠀⠍⠫⠊⠥⠍⠀⠯⠀⠇⠰⠛⠲⠀⠠⠮⠀⠇⠰⠛⠤⠓⠁⠊⠗⠀⠛⠢⠑⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠉⠑⠎⠎⠊⠧⠑⠂⠀⠍⠁⠅⠬⠀⠮⠀⠇⠰⠛⠤⠓⠁⠊⠗⠀⠧⠜⠊⠑⠞⠽⠀⠗⠜⠻⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎⠀⠶⠀⠃⠗⠫⠀⠎⠏⠑⠉⠊⠋⠊⠉⠁⠇⠇⠽⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠔⠞⠑⠇⠇⠊⠛⠰⠑⠂⠀⠁⠀⠞⠗⠁⠊⠞⠀⠿⠀⠱⠀⠮⠽⠀⠜⠑⠀⠝⠪<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠍⠳⠎⠲⠀⠠⠔⠀⠮⠀⠃⠕⠕⠅⠀⠠⠮⠀⠠⠔⠞⠑⠇⠇⠊⠛⠰⠑⠀⠷⠀⠠⠙⠕⠛⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠥⠹⠕⠗⠀⠠⠌⠁⠝⠇⠑⠽⠀⠠⠉⠕⠗⠢⠀⠗⠁⠝⠅⠫⠀⠮⠀⠃⠗⠑⠫⠀⠹⠊⠗⠙⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠑⠇⠇⠊⠛⠰⠑⠂⠀⠆⠓⠀⠠⠃⠕⠗⠙⠻⠀⠠⠉⠕⠇⠇⠊⠑⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠏⠕⠕⠙⠇⠑⠎⠲⠀⠠⠓⠑⠀⠋⠨⠙⠀⠞⠀⠮⠽⠀⠸⠓⠀⠮⠀⠁⠃⠊⠇⠰⠽⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠑⠜⠝⠀⠎⠊⠍⠏⠇⠑⠀⠞⠁⠎⠅⠎⠀⠁⠋⠀⠕⠝⠇⠽⠀⠋⠊⠧⠑⠀⠗⠑⠏⠑⠞⠊⠰⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠕⠃⠑⠽⠫⠀⠮⠀⠋⠌⠀⠉⠕⠍⠍⠯⠀⠛⠊⠧⠢⠀⠼⠊⠑⠨⠴⠀⠷⠀⠮⠀⠐⠞⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠳⠏⠇⠫⠀⠾⠀⠸⠮⠀⠌⠗⠢⠛⠹⠂⠀⠹⠀⠞⠗⠁⠊⠞⠀⠍⠁⠅⠑⠎⠀⠮⠀⠃⠗⠑⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠎⠊⠗⠁⠃⠇⠑⠀⠵⠀⠏⠕⠇⠊⠉⠑⠂⠀⠛⠥⠜⠙⠀⠯⠀⠎⠑⠜⠡⠀⠯⠀⠗⠑⠎⠉⠥⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠕⠛⠎⠂⠀⠵⠀⠮⠽⠀⠜⠑⠀⠁⠃⠇⠑⠀⠞⠕⠀⠟⠅⠇⠽⠀⠇⠑⠜⠝⠀⠧⠜⠊⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠁⠎⠅⠎⠀⠯⠀⠔⠞⠻⠏⠗⠑⠞⠀⠔⠌⠗⠥⠉⠰⠝⠎⠀⠃⠑⠞⠞⠻⠀⠹⠁⠝⠀⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠜⠛⠑⠀⠃⠗⠑⠫⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎⠀⠜⠑⠀⠓⠊⠣⠇⠽⠀⠁⠉⠞⠊⠧⠑⠀⠙⠕⠛⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠎⠉⠗⠊⠃⠫⠀⠔⠀⠃⠗⠑⠫⠀⠌⠯⠜⠙⠎⠀⠵⠀⠎⠑⠇⠋⠤⠁⠎⠎⠥⠗⠫⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠑⠫⠀⠊⠎⠀⠍⠜⠅⠫⠀⠃⠽⠀⠁⠀⠺⠊⠇⠇⠬⠰⠎⠀⠞⠕⠀⠇⠑⠜⠝⠀⠯⠀⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠁⠛⠻⠰⠎⠀⠞⠕⠀⠓⠀⠁⠀⠏⠥⠗⠏⠕⠎⠑⠲⠀⠠⠮⠽⠀⠜⠑⠀⠉⠥⠗⠊⠳⠎⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠅⠑⠎⠀⠮⠍⠀⠑⠭⠉⠑⠇⠇⠢⠞⠀⠛⠥⠜⠙⠀⠙⠕⠛⠎⠀⠯⠀⠎⠥⠊⠞⠁⠃⠇⠑⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠜⠡⠀⠍⠊⠎⠨⠝⠎⠲⠀⠠⠮⠽⠀⠉⠀⠆⠉⠕⠍⠑⠀⠕⠧⠻⠤⠏⠗⠕⠞⠑⠉⠞⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠸⠮⠀⠋⠁⠍⠊⠇⠽⠀⠯⠀⠞⠻⠗⠊⠞⠕⠗⠽⠂⠀⠑⠎⠏⠑⠉⠊⠁⠇⠇⠽⠀⠊⠋⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠉⠊⠁⠇⠊⠵⠫⠀⠉⠕⠗⠗⠑⠉⠞⠇⠽⠲⠀⠠⠮⠽⠀⠜⠑⠀⠝⠀⠔⠉⠇⠔⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠉⠕⠍⠑⠀⠊⠍⠍⠀⠋⠗⠎⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(537)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_d_german_shepherds.brl', ',g]man ,%eph]ds~  ,s\\rce3 ,wikip$ia~  ,! ,g]man ,%eph]d is a bre$ (~l&gt;ge-siz$ &quot;w+ dog t orig9at$ 9 ,g]_m4 ,!~bre$\'s (ficially recogniz$ &quot;n is ,g]man~,%eph]d ,dog 9 ! ,5gli% language1 &quot;s&quot;ts~a2reviat$ z 8,,gsd01 &amp; x al =m]ly 0 &quot;kn~z ! ,alsatian &amp; ,alsatian ,wolf ,dog 9~,brita94 ,! ,g]man ,%eph]d is a~relatively new bre$ ( dog1 ) _! orig9~dat+ to #ahii4 ,z &quot;p ( ! ,h]d+ ,gr\\p1~,g]man ,%eph]ds &gt;e &quot;w+ dogs develop$~orig9ally = h]d+ %eep4 ,s9ce t &quot;t1 h[&quot;e1~2c ( _! /r5g?1 9tellig;e1 tra9abil;y &amp;~ob$i;e1 ,g]man ,%eph]ds &gt;.d ! _w &gt;e (t5~! pref]r$ bre$ = _m types ( &quot;w1 9clud+~se&gt;*-&amp;-rescue1 police &amp; milit&gt;y roles &amp;~ev5 act+4~  ,! ,g]man ,%eph]d is ! second-mo/~popul&gt; bre$ ( dog 9 ! ,unit$ ,/ates4~,g]man ,%eph]ds &gt;e l&gt;ge siz$ dogs4 ,!~bre$ /&amp;&gt;d hei&lt;t at ! )]s is #bb-#bf 9*es4 ,!~wei&lt;t /&amp;&gt;d is any&quot;: f #bb-#hh lbs4   ~,!y h a dom$ =eh1d1 a l;g squ&gt;e-cut~muzzle &amp; a black nose4 ,! jaws &gt;e /r;g1~) a scissor-l bite4 ,! eyes &gt;e~m$ium-siz$ &amp; br[n ) a lively1 9tellig5t~&amp; self-assur$ look4 ,! e&gt;s &gt;e l&gt;ge &amp; /&amp;~]ect1 op5 at ! front &amp; p&gt;allel1 b !y (t5~&gt;e pull$ back dur+ move;t4 ,!y h a l;g~neck1 : is rais$ :5 excit$ &amp; l[]$ :5~mov+ at a fa/ pace4 ,! tail is bu%y &amp;~r1*es to ! hock4~  ,g]man ,%eph]ds h a v&gt;iety ( colors1 !~mo/ common ( : &gt;e tan_/black &amp;~r$_/black4 ,mo/ color v&gt;ieties h black~masks &amp; black body m&gt;k+s : c range f a~classic 8saddle0 to an ov]-all~8blanket40 ,r&gt;] color v&gt;ia;ns 9clude !~sable1 all-black1 all-:ite1 liv] &amp; blue~v&gt;ieties4 ,! all-black &amp; sable v&gt;ieties~&gt;e a3eptable ac to mo/ /&amp;&gt;ds2 h[&quot;e1 !~blue &amp; liv] &gt;e 3sid]$ to 2 s]i\\s faults~&amp; ! all-:ite is gr.ds = 9/ant~4qualifica;n 9 &quot;s /&amp;&gt;ds4 ,g]man ,%eph]ds~sport a d\\ble coat4 ,! \\t] coat1 : %$s~all ye&gt; r.d1 is close &amp; d5se ) a ?ick~&quot;ucoat4 ,! coat is a3ept$ 9 two      ~v&gt;iants2 m$ium &amp; l;g4 ,! l;g-hair g5e is~recessive1 mak+ ! l;g-hair v&gt;iety r&gt;]4~  ,g]man ,%eph]ds 7 br$ specifically =~_! 9tellig;e1 a trait = : !y &gt;e n[~fam\\s4 ,9 ! book ,! ,9tellig;e ( ,dogs1~au?or ,/anley ,cor5 rank$ ! bre$ ?ird =~9tellig;e1 2h ,bord] ,collies &amp;~,poodles4 ,he f.d t !y _h ! abil;y to~le&gt;n simple tasks af only five repeti;ns~&amp; obey$ ! f/ comm&amp; giv5 #ie.0 ( ! &quot;t4~,c\\pl$ ) _! /r5g?1 ? trait makes ! bre$~desirable z police1 gu&gt;d &amp; se&gt;* &amp; rescue~dogs1 z !y &gt;e able to qkly le&gt;n v&gt;i\\s~tasks &amp; 9t]pret 9/ruc;ns bett] ?an o!r~l&gt;ge bre$s4~  ,g]man ,%eph]ds &gt;e hi&lt;ly active dogs &amp;~describ$ 9 bre$ /&amp;&gt;ds z self-assur$4 ,!~bre$ is m&gt;k$ by a will+;s to le&gt;n &amp; an~eag];s to h a purpose4 ,!y &gt;e curi\\s :~makes !m excell5t gu&gt;d dogs &amp; suitable =~se&gt;* mis.ns4 ,!y c 2come ov]-protective~( _! family &amp; t]ritory1 especially if n~socializ$ correctly4 ,!y &gt;e n 9cl9$ to~2come imm frs4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_d_german_shepherds.txt', 'German Shepherds~  Source: Wikipedia~  The German Shepherd is a breed of large-sized working dog that originated in Germany. The breed\'s officially recognized name is German Shepherd Dog in the English language, sometimes abbreviated as &quot;GSD&quot;, and it also formerly was known as the Alsatian and Alsatian Wolf Dog in Britain. The German Shepherd is a relatively new breed of dog, with their origin dating to 1899. As part of the Herding Group, German Shepherds are working dogs developed originally for herding sheep. Since that time, however, because of their strength, intelligence, trainability and obedience, German Shepherds around the world are often the preferred breed for many types of work, including search-and-rescue, police and military roles and even acting. ~  The German Shepherd is the second-most popular breed of dog in the United States. German Shepherds are large sized dogs. The breed standard height at the withers is 22–26 inches. The weight standard is anywhere from 22–88 lbs. They have a domed forehead, a long square-cut muzzle and a black nose. The jaws are strong, with a scissor-like bite. The eyes are medium-sized and brown with a lively, intelligent and self-assured look. The ears are large and stand erect, open at the front and parallel, but they often are pulled back during movement. They have a long neck, which is raised when excited and lowered when moving at a fast pace. The tail is bushy and reaches to the hock.~  German Shepherds have a variety of colors, the most common of which are tan/black and red/black. Most color varieties have black masks and black body markings which can range from a classic &quot;saddle&quot; to an over-all &quot;blanket.&quot; Rarer color variations include the sable, all-black, all-white, liver and blue varieties. The all-black and sable varieties are acceptable according to most standards; however, the blue and liver are considered to be serious faults and the all-white is grounds for instant disqualification in some standards. German Shepherds sport a double coat. The outer coat, which sheds all year round, is close and dense with a thick undercoat. The coat is accepted in two variants; medium and long. The long-hair gene is recessive, making the long-hair variety rarer. ~  German Shepherds were bred specifically for their intelligence, a trait for which they are now famous. In the book The Intelligence of Dogs, author Stanley Coren ranked the breed third for intelligence, behind Border Collies and Poodles. He found that they had the ability to learn simple tasks after only five repetitions and obeyed the first command given 95% of the time. Coupled with their strength, this trait makes the breed desirable as police, guard and search and rescue dogs, as they are able to quickly learn various tasks and interpret instructions better than other large breeds. ~  German Shepherds are highly active dogs and described in breed standards as self-assured. The breed is marked by a willingness to learn and an eagerness to have a purpose. They are curious which makes them excellent guard dogs and suitable for search missions. They can become over-protective of their family and territory, especially if not socialized correctly. They are not inclined to become immediate friends.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>German Shepherds</p><p style="text-indent: 1.5em;">  Source: Wikipedia</p><p style="text-indent: 1.5em;">  The German Shepherd is a breed of large-sized working dog that originated in Germany. The breed's officially recognized name is German Shepherd Dog in the English language, sometimes abbreviated as "GSD", and it also formerly was known as the Alsatian and Alsatian Wolf Dog in Britain. The German Shepherd is a relatively new breed of dog, with their origin dating to 1899. As part of the Herding Group, German Shepherds are working dogs developed originally for herding sheep. Since that time, however, because of their strength, intelligence, trainability and obedience, German Shepherds around the world are often the preferred breed for many types of work, including search-and-rescue, police and military roles and even acting. </p><p style="text-indent: 1.5em;">  The German Shepherd is the second-most popular breed of dog in the United States. German Shepherds are large sized dogs. The breed standard height at the withers is 22–26 inches. The weight standard is anywhere from 22–88 lbs. They have a domed forehead, a long square-cut muzzle and a black nose. The jaws are strong, with a scissor-like bite. The eyes are medium-sized and brown with a lively, intelligent and self-assured look. The ears are large and stand erect, open at the front and parallel, but they often are pulled back during movement. They have a long neck, which is raised when excited and lowered when moving at a fast pace. The tail is bushy and reaches to the hock.</p><p style="text-indent: 1.5em;">  German Shepherds have a variety of colors, the most common of which are tan/black and red/black. Most color varieties have black masks and black body markings which can range from a classic "saddle" to an over-all "blanket." Rarer color variations include the sable, all-black, all-white, liver and blue varieties. The all-black and sable varieties are acceptable according to most standards; however, the blue and liver are considered to be serious faults and the all-white is grounds for instant disqualification in some standards. German Shepherds sport a double coat. The outer coat, which sheds all year round, is close and dense with a thick undercoat. The coat is accepted in two variants; medium and long. The long-hair gene is recessive, making the long-hair variety rarer. </p><p style="text-indent: 1.5em;">  German Shepherds were bred specifically for their intelligence, a trait for which they are now famous. In the book The Intelligence of Dogs, author Stanley Coren ranked the breed third for intelligence, behind Border Collies and Poodles. He found that they had the ability to learn simple tasks after only five repetitions and obeyed the first command given 95% of the time. Coupled with their strength, this trait makes the breed desirable as police, guard and search and rescue dogs, as they are able to quickly learn various tasks and interpret instructions better than other large breeds. </p><p style="text-indent: 1.5em;">  German Shepherds are highly active dogs and described in breed standards as self-assured. The breed is marked by a willingness to learn and an eagerness to have a purpose. They are curious which makes them excellent guard dogs and suitable for search missions. They can become over-protective of their family and territory, especially if not socialized correctly. They are not inclined to become immediate friends.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/09_lp_assessment_d_german_shepherds">
+    <input type="hidden" name="_token" value="j6Z0XZ5sD9uCPvZhiEGpqtz8R4yR8W0hlodSJ7CB" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/09_lp_assessment_d_german_shepherds";
+    var resetURL="/uebfa/practice/09_lp_assessment_d_german_shepherds";
+    window.onload = userScore;</script>
+
+
+<h2>German Shepherds
+
+ATOS 9.20 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠑⠭⠁⠍⠔⠑⠀⠑⠁⠡⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠇⠽⠲⠀⠠⠃⠁⠎⠫<br>⠀⠕⠝⠀⠱⠁⠞⠀⠑⠁⠡⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠒⠞⠗⠊⠃⠥⠞⠑⠎⠂⠀⠱⠁⠞⠀⠊⠎⠀⠮<br>⠀⠍⠁⠔⠀⠮⠍⠑⠀⠷⠀⠮⠀⠢⠞⠊⠗⠑⠀⠜⠞⠊⠉⠇⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠀⠙⠕⠛⠎⠀⠜⠑⠀⠏⠕⠏⠥⠇⠜⠀⠔<br>⠀⠮⠀⠠⠥⠲⠠⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠮⠀⠌⠯⠜⠙⠎⠀⠷⠀⠮⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙<br>⠀⠃⠗⠑⠫⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎⠀⠜⠑⠀⠧⠀⠕⠃⠫⠊⠢⠞⠲</label><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠛⠻⠍⠁⠝⠀⠩⠑⠏⠓⠻⠙⠎⠀⠉⠕⠍⠑⠀⠔⠀⠸⠍⠀⠉⠕⠇⠕⠗⠎⠲</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠃⠁⠎⠫⠀⠕⠝⠀⠹⠀⠜⠞⠊⠉⠇⠑⠂⠀⠱⠁⠞⠀⠙⠀⠽⠀⠹⠔⠅⠀⠊⠎⠀⠮<br>⠀⠁⠥⠹⠕⠗⠎⠄⠀⠑⠭⠏⠻⠞⠊⠎⠑⠦⠀⠠⠱⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠎⠀⠜⠑⠀⠙⠕⠛⠀⠞⠗⠁⠔⠻⠎⠲</label><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠎⠀⠜⠑⠀⠧⠑⠞⠻⠔⠜⠊⠁⠝⠎⠲</label><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠎⠀⠜⠑⠀⠙⠕⠛⠀⠃⠗⠑⠫⠻⠎⠀⠕⠗<br>⠀⠚⠥⠙⠛⠑⠎⠀⠎⠔⠉⠑⠀⠮⠽⠀⠐⠅⠀⠮⠀⠎⠏⠑⠉⠊⠋⠊⠉⠎⠀⠷<br>⠀⠮⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠀⠃⠗⠑⠫⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠎⠀⠜⠑⠀⠍⠊⠇⠊⠞⠜⠽⠀⠙⠕⠛⠀⠓⠯⠇⠻⠎<br>⠀⠆⠉⠀⠮⠽⠀⠐⠅⠀⠁⠃⠀⠕⠃⠫⠊⠰⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠺⠙⠀⠝⠀⠆⠀⠐⠕⠀⠷⠀⠮⠀⠍⠕⠌⠀⠥⠎⠑⠰⠇<br>⠀⠺⠁⠽⠎⠀⠞⠕⠀⠗⠑⠏⠗⠑⠎⠢⠞⠀⠮⠀⠔⠿⠍⠁⠰⠝⠀⠔⠀⠹⠀⠜⠞⠊⠉⠇⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠁⠀⠏⠊⠑⠀⠡⠜⠞⠀⠩⠪⠬⠀⠏⠕⠏⠥⠇⠜⠀⠃⠗⠑⠫⠎⠀⠷<br>⠀⠙⠕⠛⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠁⠀⠃⠜⠀⠛⠗⠁⠏⠓⠀⠉⠕⠍⠏⠜⠬⠀⠔⠞⠑⠇⠇⠊⠛⠰⠑⠀⠷<br>⠀⠙⠕⠛⠀⠃⠗⠑⠫⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠧⠜⠊⠳⠎⠀⠏⠓⠕⠞⠕⠎⠀⠩⠪⠬⠀⠠⠛⠻⠍⠁⠝<br>⠀⠠⠩⠑⠏⠓⠻⠙⠎⠀⠱⠀⠒⠿⠍⠀⠞⠕⠀⠮⠀⠌⠯⠜⠙⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠁⠀⠐⠞⠇⠔⠑⠀⠗⠑⠏⠗⠑⠎⠢⠞⠬⠀⠱⠢⠀⠁⠀⠠⠛⠻⠍⠁⠝<br>⠀⠠⠩⠑⠏⠓⠻⠙⠀⠪⠝⠻⠀⠉⠙⠀⠑⠭⠏⠑⠉⠞⠀⠓⠻⠀⠙⠕⠛⠀⠞⠕<br>⠀⠩⠫⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠊⠋⠀⠽⠀⠺⠁⠝⠞⠫⠀⠞⠕⠀⠺⠗⠊⠞⠑⠀⠁⠝⠀⠜⠞⠊⠉⠇⠑⠀⠋⠕⠉⠥⠎⠬⠀⠍<br>⠀⠕⠝⠀⠮⠀⠔⠞⠑⠇⠇⠊⠛⠰⠑⠀⠷⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎⠂⠀⠓⠪⠀⠺⠙<br>⠀⠽⠀⠡⠁⠝⠛⠑⠀⠹⠀⠜⠞⠊⠉⠇⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠁⠙⠙⠀⠍⠀⠑⠭⠁⠍⠏⠇⠑⠎⠀⠷⠀⠁⠉⠞⠊⠧⠊⠞⠊⠑⠎⠀⠞<br>⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠎⠀⠉⠀⠇⠑⠜⠝⠀⠞⠕⠀⠙⠂⠀⠯<br>⠀⠒⠙⠢⠎⠑⠀⠮⠀⠔⠿⠍⠁⠰⠝⠀⠁⠃⠀⠃⠗⠑⠫<br>⠀⠎⠏⠑⠉⠊⠋⠊⠉⠎⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠁⠙⠙⠀⠁⠝⠕⠮⠗⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠁⠃<br>⠀⠔⠞⠑⠇⠇⠊⠛⠰⠑⠂⠀⠃⠀⠇⠂⠧⠑⠀⠮⠀⠗⠑⠌⠀⠁⠇⠐⠕⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠮⠀⠜⠞⠊⠉⠇⠑⠀⠊⠎⠀⠏⠻⠋⠑⠉⠞⠀⠵⠀⠭⠀⠊⠎⠲</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠉⠕⠏⠽⠀⠍⠀⠔⠿⠍⠁⠰⠝⠀⠋⠀⠮⠀⠃⠕⠕⠅⠀⠁⠃⠀⠙⠕⠛<br>⠀⠔⠞⠑⠇⠇⠊⠛⠰⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠃⠁⠎⠫⠀⠕⠝⠀⠹⠀⠒⠞⠑⠭⠞⠂⠀⠦⠠⠮⠀⠠⠛⠻⠍⠁⠝⠀⠠⠩⠑⠏⠓⠻⠙⠀⠊⠎<br>⠀⠁⠀⠃⠗⠑⠫⠀⠷⠀⠇⠜⠛⠑⠤⠎⠊⠵⠫⠀⠐⠺⠬⠀⠙⠕⠛⠀⠞<br>⠀⠕⠗⠊⠛⠔⠁⠞⠫⠀⠔⠀⠠⠛⠻⠸⠍⠲⠴⠀⠱⠁⠞⠀⠙⠕⠑⠎⠀⠮⠀⠘⠺<br>⠀⠦⠃⠗⠑⠫⠴⠀⠍⠂⠝⠀⠯⠀⠱⠁⠞⠀⠐⠏⠀⠷⠀⠎⠏⠑⠑⠡⠀⠊⠎⠀⠭⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠞⠽⠏⠑⠀⠕⠗⠀⠅⠔⠙⠀⠤⠀⠭⠀⠉⠀⠆⠀⠥⠎⠫⠀⠵⠀⠁⠀⠧⠻⠃</label><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠞⠽⠏⠑⠀⠕⠗⠀⠅⠔⠙⠀⠤⠀⠠⠭⠀⠊⠎⠀⠁⠀⠝⠳⠝</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠁⠀⠅⠔⠙⠀⠷⠀⠡⠑⠑⠎⠑</label><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠞⠕⠀⠍⠥⠇⠞⠊⠏⠇⠽⠀⠁⠝⠊⠍⠁⠇⠎</label><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

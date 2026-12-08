@@ -1,0 +1,39 @@
+{
+  "course": "Nemeth",
+  "unit": "8",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit8a",
+      "type": "lesson",
+      "section": "Abbreviations",
+      "site_grade": 2,
+      "expected_count": 19,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "exclude": [
+        "⠠⠉⠜⠃⠕⠝⠤⠼⠁⠙⠀⠊⠎⠀⠺⠗⠊⠞⠞⠢⠀⠸⠩⠀⠰⠠⠉⠤⠼⠂⠲⠀⠸⠱⠲"
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=21, uncontracted표시=False",
+      "notes": "사용자 결정으로 제외: ⠠⠉⠜⠃⠕⠝⠤⠼⠁⠙⠀⠊⠎⠀⠺⠗⠊⠞⠞⠢⠀⠸⠩⠀⠰⠠⠉⠤⠼⠂⠲⠀⠸⠱⠲; h1이 비어 있어 목차 제목을 Section으로 사용"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/8",
+      "type": "practice",
+      "section": "Unit 8 – Letters in Math (Abbreviations) Practice",
+      "site_grade": 2,
+      "expected_count": 8,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=24, label.braille=20, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 6문항 중 정답 확인된 쌍 포함"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "단원 주제: 약어(Abbreviations) UEB/Nemeth 표기. 표 없음(두 페이지 모두 tables=[]). 사이트 비축약 표시 없음 → site_grade 2. 객관식 6문항(Question1,3,5,6,7,9) 모두 정확히 한 보기만 Correct·체크 확인, 6쌍 추출 + 옮겨 쓰기 2쌍 = 8. unit8a 모든 쌍을 읽음: 영문 '?'↔점자 ⠿ 일반 생략 기호(Nemeth 11.1.1), '<'↔⠐⠅(Nemeth 20.9 \"k) 등 규정 일치. 제외 1건: 'Carbon-14 is written C-14'는 점자 끝에 ⠸⠱⠲(마침표)가 있으나 영문에는 마침표 없음(문장부호 한쪽에만, Nemeth 4.6.5 문장부호는 종결 기호 뒤). v3(expected 20/8)와 비교: unit8a 20→19(제외 1건), practice 8 동일.",
+  "issues": []
+}

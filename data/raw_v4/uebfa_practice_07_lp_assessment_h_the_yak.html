@@ -1,0 +1,391 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjk0MDMzNDMwMDM4ODA3OSUyQyUyMnclMjIlM0ExMjgwJTJDJTIyaCUyMiUzQTcyMCUyQyUyMmolMjIlM0E3MjAlMkMlMjJlJTIyJTNBMTI4MCUyQyUyMmwlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmJyYWlsbGVicmFpbi5hcGh0ZWNoLm9yZyUyRnVlYmZhJTJGcHJhY3RpY2UlMkYwN19scF9hc3Nlc3NtZW50X2hfdGhlX3lhayUyMiUyQyUyMnIlMjIlM0ElMjIlMjIlMkMlMjJrJTIyJTNBMjQlMkMlMjJuJTIyJTNBJTIyVVRGLTglMjIlMkMlMjJvJTIyJTNBLTU0MCUyQyUyMnElMjIlM0ElNUIlNUQlN0Q="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="OlQGzKLMQbR2rclNUIEwuJFVrufx4133lesFELoR">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"OlQGzKLMQbR2rclNUIEwuJFVrufx4133lesFELoR"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="1324578d-6545-46f5-8a77-8bf69b9df4ee">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="1324578d-6545-46f5-8a77-8bf69b9df4ee";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>The Yak
+
+ATOS 7.71</h1>
+
+<p>Word Count: 880</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠮⠀⠠⠽⠁⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠽⠒⠀⠠⠁⠝⠕⠝⠽⠍⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠠⠽⠁⠅⠂⠀⠕⠗⠀⠛⠗⠥⠝⠞⠬⠀⠠⠕⠭⠂⠀⠵⠀⠭⠀⠊⠎⠀⠐⠎⠐⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠇⠇⠫⠀⠋⠀⠮⠀⠏⠑⠉⠥⠇⠊⠜⠀⠛⠗⠥⠝⠞⠀⠱⠀⠭⠀⠍⠁⠅⠑⠎⠂⠀⠊⠎⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠁⠞⠊⠧⠑⠀⠷⠀⠮⠀⠓⠊⠣⠀⠞⠁⠃⠇⠑⠤⠇⠯⠎⠀⠷⠀⠮⠀⠔⠞⠻⠊⠕⠗⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠎⠊⠁⠂⠀⠞⠕⠀⠮⠀⠝⠕⠗⠹⠀⠷⠀⠠⠔⠙⠊⠁⠠⠤⠦⠮⠀⠗⠕⠷⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠺⠂⠴⠀⠵⠀⠮⠀⠉⠨⠞⠗⠽⠀⠊⠎⠀⠷⠞⠢⠀⠉⠁⠇⠇⠫⠲⠀⠠⠭⠀⠊⠎⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠜⠛⠑⠀⠁⠝⠊⠍⠁⠇⠀⠷⠀⠮⠀⠕⠭⠀⠅⠔⠙⠂⠀⠾⠀⠁⠀⠍⠁⠎⠎⠊⠧⠑⠀⠓⠂⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠋⠗⠕⠝⠞⠂⠀⠯⠀⠭⠀⠊⠎⠀⠉⠕⠧⠻⠫⠀⠢⠞⠊⠗⠑⠇⠽⠀⠾⠀⠇⠰⠛⠀⠓⠁⠊⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠀⠗⠂⠡⠑⠎⠀⠁⠇⠍⠀⠙⠪⠝⠀⠞⠕⠀⠭⠎⠀⠓⠕⠷⠎⠲⠀⠠⠭⠀⠓⠁⠎⠀⠇⠜⠛⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠊⠙⠑⠤⠎⠏⠗⠂⠙⠬⠀⠓⠕⠗⠝⠎⠂⠀⠢⠙⠬⠀⠔⠀⠩⠜⠏⠀⠏⠕⠔⠞⠎⠂⠀⠯⠀⠭⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠳⠇⠙⠻⠎⠀⠜⠑⠀⠓⠊⠣⠀⠯⠀⠁⠇⠍⠀⠓⠥⠍⠏⠫⠲⠀⠠⠭⠎⠀⠇⠰⠛⠀⠞⠁⠊⠇⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠇⠊⠅⠑⠀⠮⠀⠞⠁⠊⠇⠀⠷⠀⠮⠀⠕⠭⠂⠀⠮⠀⠃⠥⠖⠁⠇⠕⠂⠀⠯⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠊⠎⠕⠝⠂⠀⠊⠎⠀⠉⠕⠧⠻⠫⠀⠾⠀⠇⠰⠛⠂⠀⠎⠊⠇⠅⠽⠀⠓⠁⠊⠗⠂⠀⠗⠂⠡⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠮⠀⠛⠗⠨⠙⠲⠀⠠⠱⠢⠀⠮⠀⠁⠝⠊⠍⠁⠇⠀⠊⠎⠀⠅⠊⠇⠇⠫⠂⠀⠹⠀⠞⠁⠊⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠎⠀⠷⠞⠢⠀⠍⠨⠞⠫⠀⠔⠀⠁⠝⠀⠊⠧⠕⠗⠽⠀⠕⠗⠀⠍⠑⠞⠁⠇⠀⠓⠯⠇⠑⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠎⠫⠀⠃⠽⠀⠠⠔⠙⠊⠁⠝⠀⠏⠗⠔⠉⠑⠎⠀⠵⠀⠁⠀⠋⠇⠽⠤⠱⠊⠎⠅⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠽⠁⠅⠄⠎⠀⠉⠕⠇⠕⠗⠀⠊⠎⠀⠥⠎⠥⠁⠇⠇⠽⠀⠃⠇⠁⠉⠅⠀⠕⠗⠀⠁⠀⠧⠀⠙⠜⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠪⠝⠂⠀⠃⠀⠐⠎⠐⠞⠎⠀⠭⠀⠊⠎⠀⠱⠊⠞⠑⠂⠀⠯⠀⠮⠀⠓⠁⠊⠗⠀⠕⠝⠀⠭⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠳⠇⠙⠻⠎⠀⠓⠁⠝⠛⠎⠀⠹⠊⠉⠅⠀⠯⠀⠇⠰⠛⠂⠀⠇⠀⠮⠀⠍⠁⠝⠑⠀⠷⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠕⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠠⠞⠊⠃⠑⠞⠀⠮⠀⠽⠁⠅⠀⠊⠎⠂⠀⠏⠻⠓⠂⠀⠮⠀⠍⠕⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠎⠑⠰⠇⠀⠁⠝⠊⠍⠁⠇⠀⠞⠕⠀⠆⠀⠋⠨⠙⠀⠔⠀⠮⠀⠉⠨⠞⠗⠽⠲⠀⠠⠭⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠜⠙⠽⠀⠯⠀⠌⠗⠰⠛⠂⠀⠯⠀⠹⠗⠊⠧⠑⠎⠀⠘⠥⠀⠮⠀⠩⠕⠗⠞⠀⠛⠗⠁⠎⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠪⠬⠀⠔⠀⠮⠀⠩⠑⠇⠞⠻⠫⠀⠧⠁⠇⠇⠑⠽⠎⠀⠷⠀⠮⠀⠇⠷⠞⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠓⠊⠍⠁⠇⠁⠽⠁⠀⠯⠀⠠⠅⠥⠢⠀⠠⠇⠥⠢⠀⠍⠨⠞⠁⠔⠎⠂⠀⠁⠞⠀⠁⠀⠓⠑⠊⠣⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠱⠀⠮⠀⠁⠊⠗⠀⠊⠎⠀⠞⠕⠕⠀⠉⠕⠇⠙⠀⠯⠀⠮⠀⠛⠗⠨⠙⠀⠞⠕⠕⠀⠗⠥⠶⠫⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠜⠑⠀⠿⠀⠍⠕⠌⠀⠁⠝⠊⠍⠁⠇⠎⠂⠀⠑⠎⠏⠑⠉⠊⠁⠇⠇⠽⠀⠙⠕⠍⠑⠌⠊⠉⠁⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠕⠎⠲⠀⠠⠹⠳⠣⠀⠓⠕⠗⠎⠑⠎⠀⠯⠀⠩⠑⠑⠏⠀⠜⠑⠀⠙⠕⠍⠑⠌⠊⠉⠁⠞⠫⠀⠃⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠞⠊⠃⠑⠞⠁⠝⠎⠂⠀⠮⠀⠽⠁⠅⠀⠔⠀⠸⠍⠀⠗⠑⠎⠏⠑⠉⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠏⠇⠁⠉⠑⠎⠀⠮⠍⠀⠃⠕⠹⠂⠀⠆⠎⠎⠀⠎⠻⠧⠬⠀⠮⠀⠥⠎⠑⠎⠀⠷⠀⠕⠭⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠀⠉⠪⠎⠀⠔⠀⠕⠮⠗⠀⠏⠇⠁⠉⠑⠎⠲⠀⠠⠇⠜⠛⠑⠀⠓⠻⠙⠎⠀⠷⠀⠽⠁⠅⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠙⠗⠊⠧⠢⠀⠋⠀⠏⠇⠁⠉⠑⠀⠞⠕⠀⠏⠇⠁⠉⠑⠀⠃⠽⠀⠮⠀⠺⠯⠻⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠞⠊⠃⠑⠞⠁⠝⠎⠂⠀⠱⠕⠀⠏⠊⠞⠡⠀⠸⠮⠀⠃⠇⠁⠉⠅⠀⠞⠢⠞⠎⠀⠐⠱⠀⠐⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠎⠀⠏⠁⠌⠥⠗⠁⠛⠑⠀⠿⠀⠸⠮⠀⠋⠇⠕⠉⠅⠎⠲⠀⠠⠘⠮⠀⠏⠀⠇⠊⠧⠑⠀⠧<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠜⠛⠑⠇⠽⠀⠘⠥⠀⠮⠀⠍⠊⠇⠅⠀⠷⠀⠸⠮⠀⠽⠁⠅⠎⠂⠀⠯⠀⠘⠥⠀⠮⠀⠃⠥⠞⠞⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠀⠮⠽⠀⠍⠁⠅⠑⠀⠋⠀⠭⠲⠀⠠⠮⠽⠀⠓⠀⠁⠀⠛⠗⠞⠀⠇⠊⠅⠬⠀⠿⠀⠞⠑⠁⠂⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠑⠎⠀⠋⠀⠠⠡⠔⠁⠀⠔⠀⠮⠀⠿⠍⠀⠷⠀⠃⠇⠕⠉⠅⠎⠀⠕⠗⠀⠃⠗⠊⠉⠅⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠀⠮⠽⠀⠃⠗⠂⠅⠀⠥⠏⠀⠵⠀⠮⠽⠀⠗⠑⠟⠥⠊⠗⠑⠀⠮⠍⠲⠀⠠⠱⠢⠀⠮⠀⠞⠑⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠎⠀⠃⠕⠊⠇⠬⠀⠔⠀⠮⠀⠅⠑⠞⠞⠇⠑⠂⠀⠮⠽⠀⠏⠥⠞⠀⠔⠀⠇⠜⠛⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠟⠥⠁⠝⠞⠊⠞⠊⠑⠎⠀⠷⠀⠍⠊⠇⠅⠀⠯⠀⠃⠥⠞⠞⠻⠂⠀⠯⠀⠑⠧⠢⠀⠎⠁⠇⠞⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠳⠣⠀⠮⠀⠍⠊⠭⠞⠥⠗⠑⠀⠊⠎⠀⠐⠕⠀⠱⠀⠺⠙⠀⠆⠀⠧⠀⠲⠁⠛⠗⠑⠂⠃⠇⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠁⠀⠠⠑⠥⠗⠕⠏⠂⠝⠂⠀⠭⠀⠊⠎⠀⠢⠚⠕⠽⠫⠀⠃⠽⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠞⠊⠃⠑⠞⠁⠝⠎⠂⠀⠯⠀⠊⠎⠀⠝⠕⠀⠙⠳⠃⠞⠀⠍⠁⠙⠑⠀⠍⠡⠀⠍⠀⠝⠳⠗⠊⠩⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠽⠀⠮⠀⠁⠙⠙⠊⠰⠝⠀⠷⠀⠮⠀⠝⠥⠞⠗⠊⠞⠊⠳⠎⠀⠍⠊⠇⠅⠀⠯⠀⠃⠥⠞⠞⠻⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠮⠀⠋⠇⠑⠩⠀⠷⠀⠮⠀⠽⠁⠅⠀⠊⠎⠀⠒⠎⠊⠙⠻⠫⠀⠞⠕⠀⠆⠀⠑⠭⠉⠑⠇⠇⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠕⠕⠙⠂⠀⠯⠀⠊⠎⠀⠑⠁⠞⠢⠀⠃⠽⠀⠘⠹⠀⠠⠞⠊⠃⠑⠞⠁⠝⠎⠀⠱⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠀⠁⠋⠿⠙⠀⠞⠕⠀⠙⠀⠎⠲⠀⠠⠃⠀⠁⠀⠎⠍⠁⠇⠇⠀⠺⠯⠻⠬⠀⠞⠗⠊⠃⠑⠀⠸⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠞⠢⠀⠅⠊⠇⠇⠀⠁⠀⠽⠁⠅⠀⠕⠗⠀⠁⠀⠩⠑⠑⠏⠀⠿⠀⠋⠕⠕⠙⠂⠀⠆⠉⠀⠮⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠉⠀⠑⠁⠞⠀⠮⠀⠱⠕⠇⠑⠀⠷⠀⠮⠀⠋⠇⠑⠩⠀⠱⠊⠇⠑⠀⠭⠀⠊⠎⠀⠋⠗⠑⠩⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠥⠎⠀⠁⠀⠏⠕⠗⠰⠝⠀⠊⠎⠀⠺⠁⠌⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠇⠰⠛⠀⠓⠁⠊⠗⠀⠷⠀⠮⠀⠽⠁⠅⠂⠀⠇⠀⠮⠀⠺⠕⠕⠇⠀⠷⠀⠛⠕⠁⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠩⠑⠑⠏⠂⠀⠊⠎⠀⠎⠥⠊⠞⠁⠃⠇⠑⠀⠿⠀⠎⠏⠔⠝⠬⠀⠔⠞⠕⠀⠹⠗⠂⠙⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠂⠧⠬⠀⠔⠞⠕⠀⠉⠇⠕⠹⠲⠀⠠⠮⠀⠠⠞⠊⠃⠑⠞⠁⠝⠎⠀⠎⠏⠔⠀⠇⠜⠛⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠟⠥⠁⠝⠞⠊⠞⠊⠑⠎⠀⠷⠀⠽⠁⠅⠄⠎⠀⠺⠕⠕⠇⠂⠀⠯⠀⠐⠎⠀⠷⠀⠭⠀⠮⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠂⠧⠑⠂⠀⠃⠀⠍⠡⠀⠷⠀⠮⠀⠺⠂⠧⠬⠀⠊⠎⠀⠙⠐⠕⠀⠃⠽⠀⠮⠀⠠⠡⠔⠑⠎⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠕⠀⠎⠑⠇⠇⠀⠮⠀⠉⠇⠕⠹⠀⠃⠁⠉⠅⠀⠞⠕⠀⠮⠀⠠⠞⠊⠃⠑⠞⠁⠝⠎⠲⠀⠠⠷⠀⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠇⠕⠹⠀⠮⠀⠠⠞⠊⠃⠑⠞⠁⠝⠎⠀⠍⠁⠅⠑⠀⠝⠀⠕⠝⠇⠽⠀⠸⠮⠀⠉⠇⠕⠮⠎⠂⠀⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠀⠮⠀⠇⠜⠛⠑⠀⠞⠢⠞⠎⠀⠐⠥⠀⠱⠀⠎⠀⠸⠍⠀⠷⠀⠮⠍⠀⠇⠊⠧⠑⠲⠀⠠⠵⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠕⠕⠇⠀⠊⠎⠀⠝⠀⠺⠁⠩⠫⠂⠀⠃⠇⠂⠡⠫⠂⠀⠕⠗⠀⠏⠗⠑⠏⠜⠫⠀⠔⠀⠁⠝⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠽⠀⠆⠋⠀⠭⠀⠊⠎⠀⠎⠏⠥⠝⠀⠯⠀⠺⠕⠧⠢⠂⠀⠮⠀⠉⠇⠕⠹⠀⠗⠑⠞⠁⠔⠎⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠁⠞⠥⠗⠁⠇⠀⠛⠗⠂⠎⠊⠰⠎⠀⠷⠀⠮⠀⠺⠕⠕⠇⠂⠀⠱⠀⠗⠢⠙⠻⠎⠀⠭⠀⠟<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠞⠻⠤⠏⠗⠕⠷⠂⠀⠯⠀⠹⠥⠎⠀⠍⠁⠅⠑⠎⠀⠭⠀⠁⠝⠀⠑⠭⠉⠑⠇⠇⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠞⠻⠊⠁⠇⠀⠿⠀⠞⠢⠞⠎⠲⠀⠠⠑⠧⠢⠀⠮⠀⠗⠕⠏⠑⠎⠀⠱⠀⠎⠥⠌⠁⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠢⠞⠎⠀⠜⠑⠀⠍⠁⠙⠑⠀⠷⠀⠽⠁⠅⠄⠎⠀⠺⠕⠕⠇⠲⠀⠠⠮⠀⠎⠅⠔⠂⠀⠞⠕⠕⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠽⠁⠅⠂⠀⠱⠢⠀⠏⠗⠑⠏⠜⠫⠀⠔⠀⠮⠀⠝⠁⠞⠊⠧⠑⠀⠺⠁⠽⠂⠀⠍⠁⠅⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠧⠀⠛⠙⠀⠎⠷⠞⠀⠇⠂⠮⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠽⠁⠅⠀⠊⠎⠀⠁⠇⠀⠥⠎⠫⠀⠵⠀⠁⠀⠃⠂⠌⠀⠷⠀⠃⠥⠗⠙⠢⠲⠀⠠⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠁⠙⠁⠅⠓⠀⠭⠀⠊⠎⠀⠓⠜⠰⠎⠫⠀⠞⠕⠀⠉⠜⠞⠎⠂⠀⠯⠀⠍⠁⠙⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠗⠁⠺⠀⠏⠇⠳⠣⠎⠂⠀⠃⠀⠔⠀⠕⠮⠗⠀⠏⠇⠁⠉⠑⠎⠀⠭⠀⠊⠎⠀⠥⠎⠥⠁⠇⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠁⠙⠫⠀⠾⠀⠏⠁⠉⠅⠎⠲⠀⠠⠔⠀⠠⠞⠊⠃⠑⠞⠀⠁⠀⠉⠇⠥⠍⠎⠽⠀⠺⠕⠕⠙⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠉⠅⠤⠎⠁⠙⠙⠇⠑⠀⠊⠎⠀⠇⠁⠊⠙⠀⠘⠥⠀⠮⠀⠽⠁⠅⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠉⠅⠂⠀⠯⠀⠮⠀⠏⠁⠉⠅⠎⠀⠜⠑⠀⠋⠁⠌⠢⠫⠀⠘⠥⠀⠑⠁⠡⠀⠎⠊⠙⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠭⠲⠀⠠⠹⠳⠣⠀⠁⠞⠀⠐⠞⠎⠀⠗⠑⠌⠨⠎⠂⠀⠮⠀⠽⠁⠅⠀⠊⠎⠀⠧<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠗⠑⠤⠋⠕⠕⠞⠫⠀⠯⠀⠏⠇⠕⠙⠙⠬⠂⠀⠯⠀⠙⠕⠑⠎⠀⠁⠀⠋⠁⠊⠗⠀⠁⠍⠨⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠐⠺⠀⠒⠎⠊⠙⠻⠬⠀⠮⠀⠝⠁⠞⠥⠗⠑⠀⠷⠀⠮⠀⠉⠨⠞⠗⠽⠲⠀⠠⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠢⠛⠇⠊⠩⠀⠞⠗⠁⠧⠑⠇⠻⠂⠀⠱⠕⠀⠕⠝⠉⠑⠀⠙⠗⠕⠧⠑⠀⠁⠀⠏⠁⠊⠗⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠁⠙⠫⠀⠽⠁⠅⠎⠀⠔⠀⠠⠞⠊⠃⠑⠞⠂⠀⠝⠕⠞⠊⠉⠫⠀⠞⠀⠮⠽⠀⠩⠪⠫⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠞⠀⠗⠑⠇⠥⠉⠞⠨⠑⠀⠞⠕⠀⠛⠀⠁⠝⠽⠀⠺⠁⠽⠀⠃⠀⠸⠮⠀⠪⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠽⠤⠯⠤⠃⠽⠀⠓⠑⠀⠋⠨⠙⠀⠞⠀⠮⠽⠀⠶⠀⠎⠑⠇⠑⠉⠞⠬⠀⠮⠀⠺⠁⠽⠂⠀⠱⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠹⠀⠭⠀⠴⠀⠒⠎⠊⠙⠻⠫⠀⠞⠕⠀⠆⠀⠁⠀⠓⠊⠣⠀⠗⠕⠁⠙⠂⠀⠴⠀⠕⠝⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠜⠅⠫⠀⠐⠓⠀⠯⠀⠐⠮⠀⠃⠽⠀⠁⠀⠋⠑⠺⠀⠋⠕⠕⠞⠏⠗⠔⠞⠎⠲⠀⠠⠎⠀⠇⠰⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠓⠑⠀⠁⠇⠇⠪⠫⠀⠮⠀⠽⠁⠅⠎⠀⠞⠕⠀⠛⠀⠸⠮⠀⠪⠝⠀⠺⠁⠽⠂⠀⠮⠽⠀⠺⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠝⠀⠺⠊⠇⠇⠬⠇⠽⠂⠀⠯⠀⠮⠀⠞⠗⠁⠧⠑⠇⠻⠀⠎⠕⠕⠝⠀⠲⠉⠕⠧⠻⠫⠀⠞⠀⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠴⠀⠃⠑⠌⠀⠞⠕⠀⠇⠂⠧⠑⠀⠮⠍⠀⠁⠇⠐⠕⠀⠯⠀⠎⠊⠍⠏⠇⠽⠀⠋⠕⠇⠇⠪⠀⠮⠍⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠕⠝⠉⠑⠀⠕⠗⠀⠞⠺⠊⠉⠑⠀⠱⠢⠀⠓⠑⠀⠸⠓⠀⠇⠕⠌⠀⠮⠀⠞⠗⠁⠉⠅⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠽⠁⠅⠎⠀⠇⠫⠀⠓⠍⠀⠃⠁⠉⠅⠀⠞⠕⠀⠭⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠝⠀⠕⠝⠇⠽⠀⠜⠑⠀⠽⠁⠅⠎⠀⠥⠎⠫⠀⠿⠀⠙⠗⠁⠥⠣⠞⠀⠯⠀⠿⠀⠉⠜⠗⠽⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠁⠙⠎⠂⠀⠃⠀⠮⠽⠀⠜⠑⠀⠁⠇⠀⠗⠊⠙⠙⠢⠂⠀⠁⠀⠎⠏⠑⠉⠊⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠙⠙⠇⠑⠀⠆⠬⠀⠮⠝⠀⠥⠎⠫⠲⠀⠠⠁⠇⠰⠛⠀⠮⠀⠗⠕⠁⠙⠎⠀⠆⠞⠀⠠⠏⠑⠅⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠠⠇⠓⠁⠎⠎⠁⠂⠀⠁⠀⠽⠁⠅⠀⠺⠀⠉⠜⠗⠽⠀⠭⠎⠀⠗⠊⠙⠻⠀⠞⠺⠢⠞⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠇⠑⠎⠀⠁⠀⠐⠙⠂⠀⠭⠀⠊⠎⠀⠎⠙⠂⠀⠕⠗⠀⠭⠀⠺⠀⠉⠜⠗⠽⠀⠁⠀⠇⠕⠁⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠢⠀⠍⠊⠇⠑⠎⠲⠀⠠⠍⠡⠀⠟⠅⠻⠀⠚⠳⠗⠝⠑⠽⠎⠀⠍⠁⠽⠀⠆⠀⠍⠁⠙⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠪⠐⠑⠂⠀⠃⠽⠀⠞⠁⠅⠬⠀⠋⠗⠑⠩⠀⠽⠁⠅⠎⠀⠁⠞⠀⠉⠻⠞⠁⠔⠀⠏⠕⠌⠎⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠁⠛⠑⠎⠲⠀⠠⠔⠀⠹⠀⠺⠁⠽⠀⠮⠀⠞⠗⠁⠧⠑⠇⠻⠀⠁⠇⠗⠀⠗⠑⠋⠻⠗⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠴⠀⠁⠃⠇⠑⠀⠞⠕⠀⠗⠊⠙⠑⠀⠐⠕⠀⠓⠥⠝⠙⠗⠫⠀⠯⠀⠎⠑⠧⠢⠞⠽⠤⠋⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠇⠑⠎⠀⠔⠀⠋⠊⠧⠑⠀⠐⠙⠎⠂⠀⠮⠀⠞⠺⠕⠀⠇⠰⠛⠑⠌⠀⠐⠙⠎⠄<br>
+</div><p></p>
+<p></p><div class="braille">⠚⠳⠗⠝⠑⠽⠎⠀⠆⠬⠀⠿⠞⠽⠤⠋⠊⠧⠑⠀⠯⠀⠿⠞⠽⠤⠞⠺⠕⠀⠍⠊⠇⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠏⠑⠉⠞⠊⠧⠑⠇⠽⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(880)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_h_the_yak.brl', ',! ,yak~  ,by3 ,anonym\\s~  ,! ,yak1 or grunt+ ,ox1 z x is &quot;s&quot;ts~call$ f ! peculi&gt; grunt : x makes1 is a~native ( ! hi&lt; table-l&amp;s ( ! 9t]ior (~,asia1 to ! nor? ( ,9dia,-8! ro( ( !~_w10 z ! c.try is (t5 call$4 ,x is a~l&gt;ge animal ( ! ox k9d1 ) a massive h1d~&amp; front1 &amp; x is cov]$ 5tirely ) l;g hair~: r1*es alm d[n to xs ho(s4 ,x has l&gt;ge1~wide-spr1d+ horns1 5d+ 9 %&gt;p po9ts1 &amp; xs~%\\ld]s &gt;e hi&lt; &amp; alm hump$4 ,xs l;g tail1~unlike ! tail ( ! ox1 ! bu6alo1 &amp; !~bison1 is cov]$ ) l;g1 silky hair1 r1*+~to ! gr.d4 ,:5 ! animal is kill$1 ? tail~is (t5 m.t$ 9 an ivory or metal h&amp;le1 &amp;~us$ by ,9dian pr9ces z a fly-:isk4 ,!~yak\'s color is usually black or a v d&gt;k~br[n1 b &quot;s&quot;ts x is :ite1 &amp; ! hair on xs~%\\ld]s hangs ?ick &amp; l;g1 l ! mane ( a~lion4~  ,9 ,tibet ! yak is1 p]h1 ! mo/~use;l animal to 2 f.d 9 ! c.try4 ,x is~h&gt;dy &amp; /r;g1 &amp; ?rives ^u ! %ort grass~gr[+ 9 ! %elt]$ valleys ( ! l(ty~,himalaya &amp; ,ku5 ,lu5 m.ta9s1 at a hei&lt;t~&quot;: ! air is too cold &amp; ! gr.d too ru7$ &amp;~b&gt;e = mo/ animals1 especially dome/icat$~&quot;os4 ,?\\&lt; horses &amp; %eep &gt;e dome/icat$ by~! ,tibetans1 ! yak 9 _m respects~replaces !m bo?1 2ss s]v+ ! uses ( ox5~or c[s 9 o!r places4 ,l&gt;ge h]ds ( yaks~&gt;e driv5 f place to place by ! w&amp;]+~,tibetans1 :o pit* _! black t5ts &quot;: &quot;!~is pa/urage = _! flocks4 ,^! p live v~l&gt;gely ^u ! milk ( _! yaks1 &amp; ^u ! butt]~: !y make f x4 ,!y h a grt lik+ = tea1 :~comes f ,*9a 9 ! =m ( blocks or bricks1~: !y br1k up z !y require !m4 ,:5 ! tea~is boil+ 9 ! kettle1 !y put 9 l&gt;ge~quantities ( milk &amp; butt]1 &amp; ev5 salt1 &amp;~?\\&lt; ! mixture is &quot;o : wd 2 v 4agre1ble~to a ,europ1n1 x is 5joy$ by !~,tibetans1 &amp; is no d\\bt made m* m n\\ri%+~by ! addi;n ( ! nutriti\\s milk &amp; butt]4~,! fle% ( ! yak is 3sid]$ to 2 excell5t~food1 &amp; is eat5 by ^? ,tibetans :o~c af=d to d s4 ,b a small w&amp;]+ tribe _c~(t5 kill a yak or a %eep = food1 2c !y~_c eat ! :ole ( ! fle% :ile x is fre%1 &amp;~?us a por;n is wa/$4~  ,! l;g hair ( ! yak1 l ! wool ( goats~&amp; %eep1 is suitable = sp9n+ 9to ?r1d &amp;~w1v+ 9to clo?4 ,! ,tibetans sp9 l&gt;ge~quantities ( yak\'s wool1 &amp; &quot;s ( x !y~w1ve1 b m* ( ! w1v+ is d&quot;o by ! ,*9ese1~:o sell ! clo? back to ! ,tibetans4 ,( ?~clo? ! ,tibetans make n only _! clo!s1 b~al ! l&gt;ge t5ts &quot;u : s _m ( !m live4 ,z !~wool is n wa%$1 bl1*$1 or prep&gt;$ 9 any~way 2f x is spun &amp; wov51 ! clo? reta9s !~natural gr1si;s ( ! wool1 : r5d]s x q~wat]-pro(1 &amp; ?us makes x an excell5t~mat]ial = t5ts4 ,ev5 ! ropes : su/a9 !~t5ts &gt;e made ( yak\'s wool4 ,! sk91 too1~( ! yak1 :5 prep&gt;$ 9 ! native way1 makes~a v gd s(t l1!r4~  ,! yak is al us$ z a b1/ ( burd54 ,9~,ladakh x is h&gt;;s$ to c&gt;ts1 &amp; made to~draw pl\\&lt;s1 b 9 o!r places x is usually~load$ ) packs4 ,9 ,tibet a clumsy wood5~pack-saddle is laid ^u ! yak\'s~back1 &amp; ! packs &gt;e fa/5$ ^u ea* side (~x4 ,?\\&lt; at &quot;ts re/.s1 ! yak is v~sure-foot$ &amp; plodd+1 &amp; does a fair am.t~( &quot;w 3sid]+ ! nature ( ! c.try4 ,an~,5gli% travel]1 :o once drove a pair (~load$ yaks 9 ,tibet1 notic$ t !y %[$ a~grt reluct.e to g any way b _! [n4~,by-&amp;-by he f.d t !y 7 select+ ! way1 :1~al? x 0 3sid]$ to 2 a hi&lt; road1 0 only~m&gt;k$ &quot;h &amp; &quot;! by a few footpr9ts4 ,s l;g~z he all[$ ! yaks to g _! [n way1 !y w5t~on will+ly1 &amp; ! travel] soon 4cov]$ t x~0 be/ to l1ve !m al&quot;o &amp; simply foll[ !m4~,once or twice :5 he _h lo/ ! track1 !~yaks l$ hm back to x4~  ,n only &gt;e yaks us$ = drau&lt;t &amp; = c&gt;ry+~loads1 b !y &gt;e al ridd51 a special~saddle 2+ !n us$4 ,al;g ! roads 2t ,pek9~&amp; ,lhassa1 a yak w c&gt;ry xs rid] tw5ty~miles a &quot;d1 x is sd1 or x w c&gt;ry a load~t5 miles4 ,m* qk] j\\rneys may 2 made1~h[&quot;e1 by tak+ fre% yaks at c]ta9 po/s or~/ages4 ,9 ? way ! travel] alr ref]r$ to~0 able to ride &quot;o hundr$ &amp; sev5ty-five~miles 9 five &quot;ds1 ! two l;ge/ &quot;ds\'~j\\rneys 2+ =ty-five &amp; =ty-two miles~respectively4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_h_the_yak.txt', 'The Yak~  By: Anonymous~  The Yak, or grunting Ox, as it is sometimes called from the peculiar grunt which it makes, is a native of the high table-lands of the interior of Asia, to the north of India—&quot; the roof of the world,&quot; as the country is often called. It is a large animal of the ox kind, with a massive head and front, and it is covered entirely with long hair which reaches almost down to its hoofs. It has large, wide-spreading horns, ending in sharp points, and its shoulders are high and almost humped. Its long tail, unlike the tail of the ox, the buffalo, and the bison, is covered with long, silky hair, reaching to the ground. When the animal is killed, this tail is often mounted in an ivory or metal handle, and used by Indian princes as a fly-whisk. The yak\'s color is usually black or a very dark brown, but sometimes it is white, and the hair on its shoulders hangs thick and long, like the mane of a lion.~  In Tibet the yak is, perhaps, the most useful animal to be found in the country. It is hardy and strong, and thrives upon the short grass growing in the sheltered valleys of the lofty Himalaya and Kuen Luen mountains, at a height where the air is too cold and the ground too rugged and bare for most animals, especially domesticated ones. Though horses and sheep are domesticated by the Tibetans, the yak in many respects replaces them both, besides serving the uses of oxen or cows in other places. Large herds of yaks are driven from place to place by the wandering Tibetans, who pitch their black tents where there is pasturage for their flocks. These people live very largely upon the milk of their yaks, and upon the butter which they make from it. They have a great liking for tea, which comes from China in the form of blocks or bricks, which they break up as they require them. When the tea is boiling in the kettle, they put in large quantities of milk and butter, and even salt, and though the mixture is one which would be very disagreeable to a European, it is enjoyed by the Tibetans, and is no doubt made much more nourishing by the addition of the nutritious milk and butter. The flesh of the yak is considered to be excellent food, and is eaten by those Tibetans who can afford to do so. But a small wandering tribe cannot often kill a yak or a sheep for food, because they cannot eat the whole of the flesh while it is fresh, and thus a portion is wasted.~  The long hair of the yak, like the wool of goats and sheep, is suitable for spinning into thread and weaving into cloth. The Tibetans spin large quantities of yak\'s wool, and some of it they weave, but much of the weaving is done by the Chinese, who sell the cloth back to the Tibetans. Of this cloth the Tibetans make not only their clothes, but also the large tents under which so many of them live. As the wool is not washed, bleached, or prepared in any way before it is spun and woven, the cloth retains the natural greasiness of the wool, which renders it quite water-proof, and thus makes it an excellent material for tents. Even the ropes which sustain the tents are made of yak\'s wool. The skin, too, of the yak, when prepared in the native way, makes a very good soft leather.~  The yak is also used as a beast of burden. In Ladakh it is harnessed to carts, and made to draw ploughs, but in other places it is usually loaded with packs. In Tibet a clumsy wooden pack-saddle is laid upon the yak\'s back, and the packs are fastened upon each side of it. Though at times restless, the yak is very sure-footed and plodding, and does a fair amount of work considering the nature of the country. An English traveler, who once drove a pair of loaded yaks in Tibet, noticed that they showed a great reluctance to go any way but their own. By-and-by he found that they were selecting the way, which, although it was considered to be a high road, was only marked here and there by a few footprints. So long as he allowed the yaks to go their own way, they went on willingly, and the traveler soon discovered that it was best to leave them alone and simply follow them. Once or twice when he had lost the track, the yaks led him back to it.~  Not only are yaks used for draught and for carrying loads, but they are also ridden, a special saddle being then used. Along the roads between Pekin and Lhassa, a yak will carry its rider twenty miles a day, it is said, or it will carry a load ten miles. Much quicker journeys may be made, however, by taking fresh yaks at certain posts or stages. In this way the traveler already referred to was able to ride one hundred and seventy-five miles in five days, the two longest days\' journeys being forty-five and forty-two miles respectively.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>The Yak</p><p style="text-indent: 1.5em;">  By: Anonymous</p><p style="text-indent: 1.5em;">  The Yak, or grunting Ox, as it is sometimes called from the peculiar grunt which it makes, is a native of the high table-lands of the interior of Asia, to the north of India—" the roof of the world," as the country is often called. It is a large animal of the ox kind, with a massive head and front, and it is covered entirely with long hair which reaches almost down to its hoofs. It has large, wide-spreading horns, ending in sharp points, and its shoulders are high and almost humped. Its long tail, unlike the tail of the ox, the buffalo, and the bison, is covered with long, silky hair, reaching to the ground. When the animal is killed, this tail is often mounted in an ivory or metal handle, and used by Indian princes as a fly-whisk. The yak's color is usually black or a very dark brown, but sometimes it is white, and the hair on its shoulders hangs thick and long, like the mane of a lion.</p><p style="text-indent: 1.5em;">  In Tibet the yak is, perhaps, the most useful animal to be found in the country. It is hardy and strong, and thrives upon the short grass growing in the sheltered valleys of the lofty Himalaya and Kuen Luen mountains, at a height where the air is too cold and the ground too rugged and bare for most animals, especially domesticated ones. Though horses and sheep are domesticated by the Tibetans, the yak in many respects replaces them both, besides serving the uses of oxen or cows in other places. Large herds of yaks are driven from place to place by the wandering Tibetans, who pitch their black tents where there is pasturage for their flocks. These people live very largely upon the milk of their yaks, and upon the butter which they make from it. They have a great liking for tea, which comes from China in the form of blocks or bricks, which they break up as they require them. When the tea is boiling in the kettle, they put in large quantities of milk and butter, and even salt, and though the mixture is one which would be very disagreeable to a European, it is enjoyed by the Tibetans, and is no doubt made much more nourishing by the addition of the nutritious milk and butter. The flesh of the yak is considered to be excellent food, and is eaten by those Tibetans who can afford to do so. But a small wandering tribe cannot often kill a yak or a sheep for food, because they cannot eat the whole of the flesh while it is fresh, and thus a portion is wasted.</p><p style="text-indent: 1.5em;">  The long hair of the yak, like the wool of goats and sheep, is suitable for spinning into thread and weaving into cloth. The Tibetans spin large quantities of yak's wool, and some of it they weave, but much of the weaving is done by the Chinese, who sell the cloth back to the Tibetans. Of this cloth the Tibetans make not only their clothes, but also the large tents under which so many of them live. As the wool is not washed, bleached, or prepared in any way before it is spun and woven, the cloth retains the natural greasiness of the wool, which renders it quite water-proof, and thus makes it an excellent material for tents. Even the ropes which sustain the tents are made of yak's wool. The skin, too, of the yak, when prepared in the native way, makes a very good soft leather.</p><p style="text-indent: 1.5em;">  The yak is also used as a beast of burden. In Ladakh it is harnessed to carts, and made to draw ploughs, but in other places it is usually loaded with packs. In Tibet a clumsy wooden pack-saddle is laid upon the yak's back, and the packs are fastened upon each side of it. Though at times restless, the yak is very sure-footed and plodding, and does a fair amount of work considering the nature of the country. An English traveler, who once drove a pair of loaded yaks in Tibet, noticed that they showed a great reluctance to go any way but their own. By-and-by he found that they were selecting the way, which, although it was considered to be a high road, was only marked here and there by a few footprints. So long as he allowed the yaks to go their own way, they went on willingly, and the traveler soon discovered that it was best to leave them alone and simply follow them. Once or twice when he had lost the track, the yaks led him back to it.</p><p style="text-indent: 1.5em;">  Not only are yaks used for draught and for carrying loads, but they are also ridden, a special saddle being then used. Along the roads between Pekin and Lhassa, a yak will carry its rider twenty miles a day, it is said, or it will carry a load ten miles. Much quicker journeys may be made, however, by taking fresh yaks at certain posts or stages. In this way the traveler already referred to was able to ride one hundred and seventy-five miles in five days, the two longest days' journeys being forty-five and forty-two miles respectively.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/07_lp_assessment_h_the_yak">
+    <input type="hidden" name="_token" value="OlQGzKLMQbR2rclNUIEwuJFVrufx4133lesFELoR" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/07_lp_assessment_h_the_yak";
+    var resetURL="/uebfa/practice/07_lp_assessment_h_the_yak";
+    window.onload = userScore;</script>
+
+
+<h2>The Yak
+
+ATOS 7.71 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠙⠑⠞⠁⠊⠇⠎⠀⠙⠑⠍⠕⠝⠌⠗⠁⠞⠑⠎⠀⠮<br>⠀⠊⠍⠏⠕⠗⠞⠨⠑⠀⠷⠀⠮⠀⠽⠁⠅⠀⠞⠕⠀⠮⠀⠠⠞⠊⠃⠑⠞⠁⠝⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠮⠀⠽⠁⠅⠀⠏⠗⠕⠧⠊⠙⠑⠎⠀⠍⠊⠇⠅⠀⠯⠀⠑⠧⠢⠀⠍⠂⠞<br>⠀⠞⠕⠀⠮⠀⠠⠞⠊⠃⠑⠞⠁⠝⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠹⠳⠣⠀⠓⠕⠗⠎⠑⠎⠀⠯⠀⠩⠑⠑⠏⠀⠜⠑<br>⠀⠙⠕⠍⠑⠌⠊⠉⠁⠞⠫⠀⠃⠽⠀⠮⠀⠠⠞⠊⠃⠑⠞⠁⠝⠎⠂⠀⠮<br>⠀⠽⠁⠅⠀⠔⠀⠸⠍⠀⠗⠑⠎⠏⠑⠉⠞⠎⠀⠗⠑⠏⠇⠁⠉⠑⠎⠀⠮⠍<br>⠀⠃⠕⠹⠂⠀⠆⠎⠎⠀⠎⠻⠧⠬⠀⠮⠀⠥⠎⠑⠎⠀⠷⠀⠕⠭⠢⠀⠕⠗<br>⠀⠉⠪⠎⠀⠔⠀⠕⠮⠗⠀⠏⠇⠁⠉⠑⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠮⠀⠽⠁⠅⠀⠉⠀⠆⠀⠗⠊⠙⠙⠢⠀⠼⠃⠚⠀⠍⠊⠇⠑⠎⠀⠁<br>⠀⠐⠙⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠮⠀⠽⠁⠉⠅⠀⠠⠊⠎⠀⠎⠥⠗⠑⠋⠕⠕⠞⠫⠀⠔<br>⠀⠍⠨⠞⠁⠔⠳⠎⠀⠜⠂⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠞⠑⠡⠝⠊⠟⠥⠑⠀⠙⠕⠑⠎⠀⠹⠀⠁⠥⠹⠕⠗⠀⠥⠎⠑⠀⠞⠕⠀⠓⠑⠇⠏⠀⠮<br>⠀⠗⠂⠙⠻⠀⠐⠥⠌⠯⠀⠱⠁⠞⠀⠮⠀⠽⠁⠅⠀⠇⠕⠕⠅⠎⠀⠇⠀⠯⠀⠱⠁⠞⠀⠭⠀⠉<br>⠀⠙⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠉⠕⠍⠏⠜⠊⠎⠕⠝⠀⠞⠕⠀⠸⠍⠀⠕⠮⠗⠀⠁⠝⠊⠍⠁⠇⠎</label><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠙⠑⠎⠉⠗⠊⠏⠰⠝⠀⠷⠀⠭⠎⠀⠿⠍⠀⠯⠀⠆⠓⠁⠧⠊⠕⠗</label><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠏⠗⠁⠊⠎⠑⠀⠷⠀⠭⠎⠀⠟⠥⠁⠇⠊⠞⠊⠑⠎</label><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠙⠑⠍⠕⠝⠌⠗⠁⠰⠝⠀⠷⠀⠭⠎⠀⠐⠡⠊⠌⠊⠉⠎</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠏⠥⠗⠏⠕⠎⠑⠀⠙⠕⠑⠎⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠼⠁⠀⠎⠻⠧⠑⠀⠔⠀⠹<br>⠀⠑⠎⠎⠁⠽⠀⠯⠀⠓⠪⠀⠙⠕⠑⠎⠀⠭⠀⠎⠻⠧⠑⠀⠹⠀⠏⠥⠗⠏⠕⠎⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠭⠀⠊⠎⠀⠮⠀⠔⠞⠗⠕⠙⠥⠉⠰⠝⠲</label><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠏⠜⠁⠛⠗⠁⠏⠓⠀⠼⠁⠀⠙⠑⠋⠔⠑⠎⠀⠊⠍⠏⠕⠗⠞⠁⠝⠞<br>⠀⠞⠻⠍⠎⠀⠯⠀⠊⠙⠂⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠏⠜⠁⠛⠗⠁⠏⠓⠀⠼⠁⠀⠙⠑⠎⠉⠗⠊⠃⠑⠎⠀⠱⠁⠞⠀⠁⠀⠽⠁⠅<br>⠀⠇⠕⠕⠅⠎⠀⠇⠀⠯⠀⠉⠕⠍⠏⠜⠑⠎⠀⠯⠀⠒⠞⠗⠁⠌⠎⠀⠭⠎<br>⠀⠏⠓⠽⠎⠊⠉⠁⠇⠀⠐⠡⠊⠌⠊⠉⠎⠀⠾⠀⠕⠮⠗⠀⠁⠝⠊⠍⠁⠇⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠏⠜⠁⠛⠗⠁⠏⠓⠀⠐⠕⠀⠙⠑⠎⠉⠗⠊⠃⠑⠎⠀⠓⠪<br>⠀⠝⠥⠞⠗⠊⠞⠊⠳⠎⠀⠽⠁⠅⠀⠍⠊⠇⠅⠀⠯⠀⠍⠂⠞⠀⠊⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠜⠑⠀⠮⠀⠁⠙⠧⠁⠝⠞⠁⠛⠑⠎⠀⠷⠀⠗⠂⠙⠬⠀⠹⠀⠞⠑⠭⠞⠀⠔⠀⠃⠗⠇<br>⠀⠕⠗⠀⠏⠗⠔⠞⠀⠔⠌⠂⠙⠀⠷⠀⠇⠊⠌⠢⠬⠀⠞⠕⠀⠁⠀⠗⠑⠉⠕⠗⠙⠬⠀⠕⠗<br>⠀⠧⠊⠙⠑⠕⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠐⠮⠀⠜⠑⠀⠝⠕⠀⠁⠙⠧⠁⠝⠞⠁⠛⠑⠎⠲</label><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠱⠢⠀⠗⠂⠙⠬⠀⠹⠀⠞⠑⠭⠞⠂⠀⠮⠀⠗⠂⠙⠻⠀⠉⠀⠐⠅⠀⠮<br>⠀⠎⠏⠑⠇⠇⠬⠎⠀⠷⠀⠮⠀⠐⠝⠎⠀⠷⠀⠿⠑⠊⠛⠝⠀⠇⠯⠎⠀⠯<br>⠀⠏⠑⠕⠏⠇⠑⠎⠀⠯⠀⠊⠎⠀⠝⠀⠒⠋⠥⠎⠫⠀⠃⠽⠀⠮<br>⠀⠏⠗⠕⠝⠥⠝⠉⠊⠁⠰⠝⠀⠷⠀⠮⠀⠘⠺⠀⠽⠁⠅⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠇⠊⠞⠻⠁⠉⠽⠀⠊⠎⠀⠁⠀⠧⠁⠇⠥⠁⠃⠇⠑⠀⠞⠕⠕⠇⠲</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠁⠀⠧⠊⠙⠑⠕⠀⠊⠎⠀⠁⠒⠑⠎⠎⠊⠃⠇⠑⠀⠑⠧⠢⠀⠞⠕⠀⠘⠹<br>⠀⠱⠕⠀⠸⠉⠀⠗⠂⠙⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠮⠀⠁⠥⠹⠕⠗⠀⠜⠛⠥⠑⠎⠀⠞⠂⠀⠦⠠⠔⠀⠠⠞⠊⠃⠑⠞⠀⠮⠀⠽⠁⠅⠀⠊⠎⠂<br>⠀⠏⠻⠓⠂⠀⠮⠀⠍⠕⠌⠀⠥⠎⠑⠰⠇⠀⠁⠝⠊⠍⠁⠇⠀⠞⠕⠀⠆⠀⠋⠨⠙⠀⠔⠀⠮<br>⠀⠉⠨⠞⠗⠽⠲⠴⠀⠠⠓⠪⠀⠙⠕⠑⠎⠀⠓⠑⠀⠏⠗⠕⠧⠑⠀⠹⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠓⠑⠀⠙⠕⠑⠎⠀⠝⠀⠏⠗⠕⠧⠑⠀⠹⠲⠀⠠⠕⠭⠢⠀⠯⠀⠉⠪⠎⠀⠉<br>⠀⠎⠻⠧⠑⠀⠮⠀⠎⠁⠍⠑⠀⠏⠥⠗⠏⠕⠎⠑⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠓⠑⠀⠜⠛⠥⠑⠎⠀⠐⠹⠀⠉⠕⠍⠏⠜⠊⠎⠕⠝⠲</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠹⠀⠊⠎⠀⠚⠀⠁⠝⠀⠕⠏⠔⠊⠕⠝⠀⠷⠀⠮⠀⠁⠥⠹⠕⠗⠲</label><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠓⠑⠀⠩⠪⠎⠂⠀⠔⠀⠑⠁⠡⠀⠏⠜⠁⠛⠗⠁⠏⠓⠂⠀⠞⠀⠮⠀⠽⠁⠅<br>⠀⠊⠎⠀⠁⠀⠗⠑⠇⠊⠁⠃⠇⠑⠀⠏⠁⠉⠅⠀⠁⠝⠊⠍⠁⠇⠂⠀⠉<br>⠀⠏⠗⠕⠧⠊⠙⠑⠀⠍⠂⠞⠂⠀⠍⠊⠇⠅⠂⠀⠇⠂⠮⠗⠂⠀⠯⠀⠺⠕⠕⠇⠲<br>⠀⠠⠭⠀⠊⠎⠀⠁⠀⠩⠑⠑⠏⠂⠀⠉⠪⠂⠀⠓⠕⠗⠎⠑⠀⠯⠀⠕⠭⠂<br>⠀⠁⠇⠇⠀⠔⠀⠐⠕⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

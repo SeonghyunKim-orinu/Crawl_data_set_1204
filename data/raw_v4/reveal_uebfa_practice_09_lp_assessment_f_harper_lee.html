@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjU3MDgxMzc0MzY4NzI3OTglMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMDlfbHBfYXNzZXNzbWVudF9mX2hhcnBlcl9sZWUlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="r6ppw1bryv50ixdYJlSBq1HqaCln1bbtxFRjBuyu">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"r6ppw1bryv50ixdYJlSBq1HqaCln1bbtxFRjBuyu"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="613fadbd-61b4-4461-b91e-3e4280412746">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="613fadbd-61b4-4461-b91e-3e4280412746";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Harper Lee
+
+ATOS 9.85</h1>
+
+<p>Word Count: 901</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠓⠜⠏⠻⠀⠠⠇⠑⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠝⠑⠇⠇⠑⠀⠠⠓⠜⠏⠻⠀⠠⠇⠑⠑⠀⠐⠣⠃⠕⠗⠝⠀⠠⠁⠏⠗⠊⠇⠀⠼⠃⠓⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠊⠃⠋⠐⠜⠀⠊⠎⠀⠁⠝⠀⠠⠁⠍⠻⠊⠉⠁⠝⠀⠝⠕⠧⠑⠇⠊⠌⠀⠐⠅⠝⠀⠿⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠊⠋⠁⠀⠠⠏⠥⠇⠊⠞⠵⠻⠤⠠⠏⠗⠊⠵⠑⠤⠺⠔⠝⠬⠀⠝⠕⠧⠑⠇⠀⠠⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠅⠊⠇⠇⠀⠁⠀⠠⠍⠕⠉⠅⠬⠃⠊⠗⠙⠂⠀⠱⠀⠙⠂⠇⠎⠀⠾⠀⠮⠀⠊⠎⠎⠥⠑⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠁⠉⠊⠎⠍⠀⠞⠀⠩⠑⠀⠕⠃⠎⠻⠧⠫⠀⠵⠀⠁⠀⠡⠀⠔⠀⠓⠻⠀⠓⠕⠍⠑⠞⠪⠝⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠕⠝⠗⠕⠑⠧⠊⠇⠇⠑⠂⠀⠠⠁⠇⠁⠃⠁⠍⠁⠲⠀⠠⠙⠑⠎⠏⠊⠞⠑⠀⠆⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠑⠑⠄⠎⠀⠕⠝⠇⠽⠀⠏⠥⠃⠇⠊⠩⠫⠀⠃⠕⠕⠅⠂⠀⠭⠀⠇⠫⠀⠞⠕⠀⠓⠻⠀⠆⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠺⠜⠙⠫⠀⠮⠀⠠⠏⠗⠑⠎⠊⠙⠢⠞⠊⠁⠇⠀⠠⠍⠫⠁⠇⠀⠷⠀⠠⠋⠗⠑⠫⠕⠍⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠻⠀⠒⠞⠗⠊⠃⠥⠰⠝⠀⠞⠕⠀⠇⠊⠞⠻⠁⠞⠥⠗⠑⠲⠀⠠⠇⠑⠑⠀⠓⠁⠎⠀⠗⠉⠧⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠥⠍⠻⠳⠎⠀⠓⠕⠝⠕⠗⠜⠽⠀⠙⠑⠛⠗⠑⠑⠎⠀⠃⠀⠓⠁⠎⠀⠁⠇⠺⠀⠙⠑⠉⠇⠔⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠍⠁⠅⠑⠀⠁⠀⠎⠏⠑⠑⠡⠲⠀⠠⠕⠮⠗⠀⠎⠊⠛⠝⠊⠋⠊⠉⠁⠝⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠞⠗⠊⠃⠥⠰⠝⠎⠀⠔⠉⠇⠥⠙⠑⠀⠁⠎⠎⠊⠌⠬⠀⠓⠻⠀⠉⠇⠕⠎⠑⠀⠋⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠞⠗⠥⠍⠁⠝⠀⠠⠉⠁⠏⠕⠞⠑⠀⠔⠀⠦⠀⠗⠑⠎⠑⠜⠡⠀⠿⠀⠮⠀⠃⠕⠕⠅⠀⠠⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠕⠇⠙⠀⠠⠃⠇⠕⠕⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠝⠑⠇⠇⠑⠀⠠⠓⠜⠏⠻⠀⠠⠇⠑⠑⠂⠀⠮⠀⠐⠽⠑⠌⠀⠷⠀⠋⠊⠧⠑⠀⠡⠝⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠍⠁⠎⠁⠀⠠⠉⠕⠇⠑⠍⠁⠝⠀⠠⠇⠑⠑⠀⠯⠀⠠⠋⠗⠨⠑⠎⠀⠠⠉⠥⠝⠝⠬⠓⠁⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠋⠔⠡⠂⠀⠴⠀⠗⠁⠊⠎⠫⠀⠔⠀⠠⠍⠕⠝⠗⠕⠑⠧⠊⠇⠇⠑⠂⠀⠠⠁⠇⠁⠃⠁⠍⠁⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠓⠻⠀⠋⠌⠀⠐⠝⠂⠀⠠⠝⠑⠇⠇⠑⠂⠀⠴⠀⠓⠻⠀⠛⠗⠯⠐⠍⠄⠎⠀⠐⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠇⠇⠫⠀⠃⠁⠉⠅⠺⠜⠙⠎⠲⠀⠠⠓⠻⠀⠐⠍⠀⠴⠀⠁⠀⠓⠕⠍⠑⠍⠁⠅⠻⠆⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠋⠂⠀⠁⠀⠿⠍⠻⠀⠝⠑⠺⠎⠏⠁⠏⠻⠀⠫⠊⠞⠕⠗⠀⠯⠀⠏⠗⠕⠏⠗⠊⠑⠞⠕⠗⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠁⠉⠞⠊⠉⠫⠀⠇⠁⠺⠀⠯⠀⠎⠻⠧⠫⠀⠔⠀⠮⠀⠠⠁⠇⠁⠃⠁⠍⠁⠀⠠⠌⠁⠞⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠑⠛⠊⠎⠇⠁⠞⠥⠗⠑⠀⠋⠀⠼⠁⠊⠃⠋⠀⠞⠕⠀⠼⠁⠊⠉⠓⠲⠀⠠⠆⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠲⠠⠉⠲⠀⠠⠇⠑⠑⠀⠆⠉⠁⠍⠑⠀⠁⠀⠞⠊⠞⠇⠑⠀⠇⠁⠺⠽⠻⠂⠀⠓⠑⠀⠕⠝⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠋⠢⠙⠫⠀⠞⠺⠕⠀⠃⠇⠁⠉⠅⠀⠍⠢⠀⠁⠒⠥⠎⠫⠀⠷⠀⠍⠥⠗⠙⠻⠬⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠱⠊⠞⠑⠀⠌⠕⠗⠑⠅⠑⠑⠏⠻⠲⠀⠠⠃⠕⠹⠀⠉⠇⠊⠢⠞⠎⠂⠀⠁⠀⠐⠋⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠝⠂⠀⠶⠀⠓⠁⠝⠛⠫⠲⠀⠠⠵⠀⠁⠀⠡⠂⠀⠠⠇⠑⠑⠀⠴⠀⠁⠀⠞⠕⠍⠃⠕⠽⠂⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠉⠕⠉⠊⠳⠎⠀⠗⠂⠙⠻⠂⠀⠯⠀⠃⠑⠌⠀⠋⠗⠎⠀⠾⠀⠓⠻⠀⠎⠡⠕⠕⠇⠍⠁⠞⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠝⠑⠊⠣⠃⠕⠗⠂⠀⠮⠀⠐⠽⠀⠠⠞⠗⠥⠍⠁⠝⠀⠠⠉⠁⠏⠕⠞⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠱⠊⠇⠑⠀⠢⠗⠕⠇⠇⠫⠀⠁⠞⠀⠠⠍⠕⠝⠗⠕⠑⠀⠠⠉⠨⠞⠽⠀⠠⠓⠊⠣<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠡⠕⠕⠇⠂⠀⠠⠇⠑⠑⠀⠙⠑⠧⠑⠇⠕⠏⠫⠀⠁⠝⠀⠔⠞⠻⠑⠌⠀⠔⠀⠠⠢⠛⠇⠊⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠞⠻⠁⠞⠥⠗⠑⠲⠀⠠⠁⠋⠀⠛⠗⠁⠙⠥⠁⠞⠬⠀⠋⠀⠓⠊⠣⠀⠎⠡⠕⠕⠇⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠊⠙⠙⠂⠀⠩⠑⠀⠺⠢⠞⠀⠞⠕⠀⠮⠀⠁⠇⠇⠤⠋⠑⠍⠁⠇⠑⠀⠠⠓⠥⠝⠞⠬⠙⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠕⠇⠇⠑⠛⠑⠀⠔⠀⠠⠍⠕⠝⠞⠛⠕⠍⠻⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠁⠧⠬⠀⠺⠗⠊⠞⠞⠢⠀⠎⠐⠑⠁⠇⠀⠇⠰⠛⠀⠌⠕⠗⠊⠑⠎⠂⠀⠠⠓⠜⠏⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠑⠑⠀⠋⠨⠙⠀⠁⠝⠀⠁⠛⠢⠞⠀⠔⠀⠠⠝⠕⠧⠑⠍⠃⠻⠀⠼⠁⠊⠑⠋⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠕⠇⠇⠪⠬⠀⠍⠕⠝⠹⠀⠁⠞⠀⠮⠀⠠⠍⠊⠡⠁⠑⠇⠀⠠⠃⠗⠪⠝⠎⠄⠀⠠⠑⠁⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠑⠚⠞⠓⠀⠞⠪⠝⠓⠳⠎⠑⠂⠀⠩⠑⠀⠗⠉⠧⠙⠀⠁⠀⠛⠊⠋⠞⠀⠷⠀⠁⠀⠽⠑⠜⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠛⠑⠎⠀⠋⠀⠮⠍⠀⠾⠀⠁⠀⠝⠕⠞⠑⠒⠀⠦⠠⠽⠀⠓⠀⠐⠕⠀⠽⠑⠜⠀⠷⠋⠀⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠽⠗⠀⠚⠕⠃⠀⠞⠕⠀⠺⠗⠊⠞⠑⠀⠱⠁⠞⠐⠑⠀⠽⠀⠏⠇⠂⠎⠑⠲⠀⠠⠍⠻⠗⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠡⠗⠊⠌⠍⠁⠎⠲⠴⠀⠠⠩⠑⠀⠑⠧⠢⠞⠥⠁⠇⠇⠽⠀⠩⠪⠫⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠝⠥⠎⠉⠗⠊⠏⠞⠀⠞⠕⠀⠠⠞⠁⠽⠀⠠⠓⠕⠓⠷⠋⠂⠀⠁⠝⠀⠫⠊⠞⠕⠗⠀⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠰⠠⠚⠲⠀⠰⠠⠃⠲⠀⠠⠇⠊⠏⠏⠔⠉⠕⠞⠞⠀⠈⠯⠀⠠⠉⠕⠲⠀⠠⠁⠞⠀⠹⠀⠏⠕⠔⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠭⠀⠌⠀⠗⠑⠎⠑⠍⠃⠇⠫⠀⠁⠀⠌⠗⠬⠀⠷⠀⠌⠕⠗⠊⠑⠎⠀⠍⠀⠹⠁⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠕⠧⠑⠇⠀⠠⠇⠑⠑⠀⠸⠓⠀⠔⠞⠢⠙⠫⠲⠀⠠⠐⠥⠀⠠⠓⠕⠓⠷⠋⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠥⠊⠙⠨⠑⠂⠀⠞⠺⠕⠀⠯⠀⠁⠀⠓⠁⠇⠋⠀⠽⠑⠜⠎⠀⠷⠀⠗⠑⠺⠗⠊⠞⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠕⠇⠇⠪⠫⠲⠀⠠⠱⠢⠀⠮⠀⠝⠕⠧⠑⠇⠀⠴⠀⠋⠔⠁⠇⠇⠽⠀⠗⠂⠙⠽⠂⠀⠝⠻⠧⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠀⠭⠄⠎⠀⠏⠕⠎⠎⠊⠃⠇⠑⠀⠋⠁⠊⠇⠥⠗⠑⠂⠀⠩⠑⠀⠕⠏⠞⠫⠀⠞⠕⠀⠥⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠐⠝⠀⠦⠠⠓⠜⠏⠻⠀⠠⠇⠑⠑⠂⠴⠀⠗⠀⠹⠁⠝⠀⠆⠀⠍⠊⠎⠊⠙⠢⠞⠊⠋⠊⠫⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠠⠝⠑⠇⠇⠊⠑⠲⠴⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠏⠥⠃⠇⠊⠩⠫⠀⠠⠚⠥⠇⠽⠀⠼⠁⠁⠂⠀⠼⠁⠊⠋⠚⠂⠀⠠⠞⠕⠀⠠⠅⠊⠇⠇⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠕⠉⠅⠬⠃⠊⠗⠙⠀⠴⠀⠁⠝⠀⠊⠍⠍⠀⠃⠑⠌⠎⠑⠇⠇⠻⠀⠯⠀⠺⠕⠝⠀⠛⠗⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠗⠊⠞⠊⠉⠁⠇⠀⠁⠒⠇⠁⠊⠍⠂⠀⠔⠉⠇⠥⠙⠬⠀⠮⠀⠠⠏⠥⠇⠊⠞⠵⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠏⠗⠊⠵⠑⠀⠿⠀⠠⠋⠊⠉⠰⠝⠀⠔⠀⠼⠁⠊⠋⠁⠲⠀⠠⠭⠀⠗⠑⠍⠁⠔⠎⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠑⠌⠎⠑⠇⠇⠻⠀⠾⠀⠍⠀⠹⠁⠝⠀⠼⠉⠚⠀⠍⠊⠇⠇⠊⠕⠝⠀⠉⠕⠏⠊⠑⠎⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠔⠞⠲⠀⠠⠔⠀⠼⠁⠊⠊⠊⠂⠀⠭⠀⠴⠀⠧⠕⠞⠫⠀⠦⠠⠃⠑⠌⠀⠠⠝⠕⠧⠑⠇⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠉⠢⠞⠥⠗⠽⠴⠀⠔⠀⠁⠀⠏⠕⠇⠇⠀⠃⠽⠀⠮⠀⠠⠇⠊⠃⠗⠜⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠚⠳⠗⠝⠁⠇⠲⠀⠠⠁⠃⠀⠮⠀⠎⠥⠒⠑⠎⠎⠀⠷⠀⠮⠀⠐⠺⠂⠀⠠⠇⠑⠑⠀⠎⠙⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠊⠀⠝⠐⠑⠀⠑⠭⠏⠑⠉⠞⠫⠀⠁⠝⠽⠀⠎⠕⠗⠞⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠎⠥⠒⠑⠎⠎⠀⠾⠀⠠⠍⠕⠉⠅⠬⠃⠊⠗⠙⠲⠀⠠⠊⠀⠴⠀⠓⠕⠏⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠿⠀⠁⠀⠟⠅⠀⠯⠀⠍⠻⠉⠊⠰⠇⠀⠙⠂⠹⠀⠁⠞⠀⠮⠀⠓⠯⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠗⠑⠧⠊⠑⠺⠻⠎⠀⠃⠂⠀⠁⠞⠀⠮⠀⠎⠁⠍⠑⠀⠐⠞⠂⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠎⠕⠗⠞⠀⠷⠀⠓⠕⠏⠫⠀⠐⠎⠐⠕⠀⠺⠙⠀⠇⠀⠭⠀⠢⠀⠞⠕⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠛⠊⠧⠑⠀⠍⠑⠀⠢⠉⠳⠗⠁⠛⠑⠰⠞⠲⠀⠠⠏⠥⠃⠇⠊⠉⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠢⠉⠳⠗⠁⠛⠑⠰⠞⠲⠀⠠⠊⠀⠓⠕⠏⠫⠀⠿⠀⠁⠀⠇⠇⠂⠀⠵⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠊⠀⠎⠙⠂⠀⠃⠀⠠⠊⠀⠛⠕⠞⠀⠗⠀⠁⠀⠱⠕⠇⠑⠀⠇⠕⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠯⠀⠔⠀⠐⠎⠀⠺⠁⠽⠎⠀⠹⠀⠴⠀⠚⠀⠁⠃⠀⠵⠀⠋⠐⠗⠢⠬⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠟⠅⠂⠀⠍⠻⠉⠊⠰⠇⠀⠙⠂⠹⠀⠠⠊⠄⠙⠀⠑⠭⠏⠑⠉⠞⠫⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠀⠀⠀⠀⠠⠤⠠⠓⠜⠏⠻⠀⠠⠇⠑⠑⠂⠀⠟⠥⠕⠞⠫⠀⠔⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠀⠀⠀⠀⠠⠝⠑⠺⠟⠥⠊⠌⠂⠀⠼⠁⠊⠋⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠇⠀⠠⠇⠑⠑⠂⠀⠮⠀⠞⠕⠍⠃⠕⠽⠀⠠⠎⠉⠳⠞⠀⠊⠎⠀⠮⠀⠙⠁⠥⠣⠞⠻⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠗⠑⠎⠏⠑⠉⠞⠫⠀⠎⠍⠁⠇⠇⠤⠞⠪⠝⠀⠠⠁⠇⠁⠃⠁⠍⠁⠀⠁⠞⠞⠕⠗⠝⠑⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠉⠳⠞⠄⠎⠀⠋⠗⠀⠠⠙⠊⠇⠇⠀⠴⠀⠔⠎⠏⠊⠗⠫⠀⠃⠽⠀⠠⠇⠑⠑⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠊⠇⠙⠓⠕⠕⠙⠀⠋⠗⠀⠯⠀⠝⠑⠊⠣⠃⠕⠗⠂⠀⠠⠞⠗⠥⠍⠁⠝⠀⠠⠉⠁⠏⠕⠞⠑⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠑⠑⠂⠀⠔⠀⠞⠥⠗⠝⠂⠀⠊⠎⠀⠮⠀⠍⠕⠙⠑⠇⠀⠿⠀⠁⠀⠐⠡⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠁⠏⠕⠞⠑⠄⠎⠀⠋⠌⠀⠝⠕⠧⠑⠇⠂⠀⠠⠕⠮⠗⠀⠠⠧⠕⠊⠉⠑⠎⠂⠀⠠⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠗⠕⠕⠍⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠱⠊⠇⠑⠀⠠⠇⠑⠑⠀⠓⠁⠎⠀⠙⠪⠝⠏⠇⠁⠽⠫⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠥⠞⠕⠃⠊⠕⠛⠗⠁⠏⠓⠊⠉⠁⠇⠀⠏⠜⠁⠇⠇⠑⠇⠎⠀⠔⠀⠮⠀⠃⠕⠕⠅⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠞⠗⠥⠍⠁⠝⠀⠠⠉⠁⠏⠕⠞⠑⠂⠀⠍⠢⠰⠝⠬⠀⠮⠀⠐⠡⠀⠠⠃⠕⠕⠀⠠⠗⠁⠙⠇⠑⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠠⠞⠕⠀⠠⠅⠊⠇⠇⠀⠁⠀⠠⠍⠕⠉⠅⠬⠃⠊⠗⠙⠂⠀⠙⠑⠎⠉⠗⠊⠃⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠞⠁⠊⠇⠎⠀⠓⠑⠀⠒⠎⠊⠙⠻⠫⠀⠃⠊⠕⠛⠗⠁⠏⠓⠊⠉⠁⠇⠒⠀⠦⠠⠊⠝⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠊⠛⠔⠁⠇⠀⠧⠻⠨⠝⠀⠷⠀⠠⠕⠮⠗⠀⠠⠧⠕⠊⠉⠑⠎⠂⠀⠠⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠗⠕⠕⠍⠎⠂⠀⠠⠊⠀⠸⠓⠀⠞⠀⠎⠁⠍⠑⠀⠍⠁⠝⠀⠇⠊⠧⠬⠀⠔⠀⠮⠀⠓⠳⠎⠑⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠎⠫⠀⠞⠕⠀⠇⠂⠧⠑⠀⠹⠬⠎⠀⠔⠀⠮⠀⠞⠗⠑⠑⠎⠂⠀⠯⠀⠮⠝⠀⠠⠊⠀⠞⠕⠕⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠀⠳⠲⠀⠠⠓⠑⠀⠴⠀⠁⠀⠗⠂⠇⠀⠍⠁⠝⠂⠀⠯⠀⠓⠑⠀⠇⠊⠧⠫⠀⠚⠀⠙⠪⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠕⠁⠙⠀⠋⠀⠥⠲⠀⠠⠺⠑⠀⠥⠎⠫⠀⠞⠕⠀⠛⠀⠯⠀⠛⠑⠞⠀⠘⠹⠀⠹⠬⠎⠀⠳⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠞⠗⠑⠑⠎⠲⠀⠠⠐⠑⠽⠹⠬⠀⠩⠑⠀⠺⠗⠕⠞⠑⠀⠁⠃⠀⠭⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠎⠕⠇⠥⠞⠑⠇⠽⠀⠞⠗⠥⠑⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠋⠀⠉⠕⠍⠏⠇⠑⠞⠬⠀⠠⠞⠕⠀⠠⠅⠊⠇⠇⠀⠁⠀⠠⠍⠕⠉⠅⠬⠃⠊⠗⠙⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠑⠑⠀⠁⠒⠕⠍⠏⠁⠝⠊⠫⠀⠠⠉⠁⠏⠕⠞⠑⠀⠞⠕⠀⠠⠓⠕⠇⠉⠕⠍⠃⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠅⠁⠝⠎⠁⠎⠂⠀⠞⠕⠀⠁⠎⠎⠊⠌⠀⠓⠍⠀⠔⠀⠗⠑⠎⠑⠜⠡⠬⠀⠱⠁⠞⠀⠮⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠐⠳⠀⠺⠙⠀⠆⠀⠁⠝⠀⠜⠞⠊⠉⠇⠑⠀⠕⠝⠀⠁⠀⠎⠍⠁⠇⠇⠀⠞⠪⠝⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠏⠕⠝⠎⠑⠀⠞⠕⠀⠮⠀⠍⠥⠗⠙⠻⠀⠷⠀⠁⠀⠋⠜⠍⠻⠀⠯⠀⠦⠀⠋⠁⠍⠊⠇⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠁⠏⠕⠞⠑⠀⠑⠭⠏⠯⠫⠀⠮⠀⠍⠁⠞⠻⠊⠁⠇⠀⠔⠞⠕⠀⠦⠀⠃⠑⠌⠤⠎⠑⠇⠇⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠕⠕⠅⠂⠀⠠⠔⠀⠠⠉⠕⠇⠙⠀⠠⠃⠇⠕⠕⠙⠀⠐⠣⠼⠁⠊⠋⠋⠐⠜⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠔⠉⠑⠀⠏⠥⠃⠇⠊⠉⠁⠰⠝⠀⠷⠀⠠⠞⠕⠀⠠⠅⠊⠇⠇⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠕⠉⠅⠬⠃⠊⠗⠙⠂⠀⠠⠇⠑⠑⠀⠓⠁⠎⠀⠛⠗⠁⠝⠞⠫⠀⠁⠇⠍⠀⠝⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠟⠥⠑⠌⠎⠀⠿⠀⠔⠞⠻⠧⠊⠑⠺⠎⠀⠕⠗⠀⠏⠥⠃⠇⠊⠉⠀⠁⠏⠏⠑⠜⠨⠑⠎⠀⠯⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠀⠮⠀⠑⠭⠉⠑⠏⠰⠝⠀⠷⠀⠁⠀⠋⠑⠺⠀⠩⠕⠗⠞⠀⠑⠎⠎⠁⠽⠎⠂⠀⠓⠁⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠃⠇⠊⠩⠫⠀⠝⠕⠹⠬⠀⠋⠥⠗⠮⠗⠲⠀⠠⠩⠑⠀⠙⠊⠙⠀⠐⠺⠀⠕⠝⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠉⠕⠝⠙⠀⠝⠕⠧⠑⠇⠀⠐⠠⠤⠀⠠⠮⠀⠠⠇⠰⠛⠀⠠⠛⠙⠃⠽⠑⠀⠐⠠⠤⠀⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠧⠢⠞⠥⠁⠇⠇⠽⠀⠋⠊⠇⠫⠀⠭⠀⠁⠺⠁⠽⠀⠥⠝⠋⠔⠊⠩⠫⠲⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠙⠥⠗⠬⠀⠮⠀⠍⠊⠙⠤⠼⠁⠊⠓⠚⠎⠂⠀⠩⠑⠀⠆⠛⠁⠝⠀⠁⠀⠋⠁⠉⠞⠥⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠕⠕⠅⠀⠁⠃⠀⠁⠝⠀⠠⠁⠇⠁⠃⠁⠍⠁⠀⠎⠻⠊⠁⠇⠀⠍⠥⠗⠙⠻⠻⠂⠀⠃⠀⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠞⠀⠭⠀⠁⠎⠊⠙⠑⠀⠱⠢⠀⠩⠑⠀⠴⠀⠝⠀⠎⠁⠞⠊⠎⠋⠊⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠕⠝⠀⠠⠝⠕⠧⠑⠍⠃⠻⠀⠼⠑⠂⠀⠼⠃⠚⠚⠛⠂⠀⠠⠛⠑⠕⠗⠛⠑⠀⠰⠠⠺⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠥⠩⠀⠏⠗⠑⠎⠢⠞⠫⠀⠠⠇⠑⠑⠀⠾⠀⠮⠀⠠⠏⠗⠑⠎⠊⠙⠢⠞⠊⠁⠇⠀⠠⠍⠫⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠠⠋⠗⠑⠫⠕⠍⠲⠀⠠⠹⠀⠊⠎⠀⠮⠀⠓⠊⠣⠑⠌⠀⠉⠊⠧⠊⠇⠊⠁⠝⠀⠁⠺⠜⠙⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠯⠀⠗⠑⠉⠕⠛⠝⠊⠵⠑⠎⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠕⠀⠓⠀⠍⠁⠙⠑⠀⠦⠁⠝⠀⠑⠎⠏⠑⠉⠊⠁⠇⠇⠽⠀⠺⠕⠗⠹⠽⠀⠒⠞⠗⠊⠃⠥⠰⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠮⠀⠎⠑⠉⠥⠗⠰⠽⠀⠕⠗⠀⠝⠁⠰⠝⠁⠇⠀⠔⠞⠻⠑⠌⠎⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠌⠁⠞⠑⠎⠂⠀⠸⠺⠀⠏⠂⠉⠑⠂⠀⠉⠥⠇⠞⠥⠗⠁⠇⠀⠕⠗⠀⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠛⠝⠊⠋⠊⠉⠁⠝⠞⠀⠏⠥⠃⠇⠊⠉⠀⠕⠗⠀⠏⠗⠊⠧⠁⠞⠑⠀⠢⠙⠂⠧⠕⠗⠎⠴⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠁⠀⠼⠃⠚⠁⠁⠀⠔⠞⠻⠧⠊⠑⠺⠀⠾⠀⠁⠝⠀⠠⠁⠥⠌⠗⠁⠇⠊⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠑⠺⠎⠏⠁⠏⠻⠂⠀⠠⠇⠑⠑⠄⠎⠀⠉⠇⠕⠎⠑⠀⠋⠗⠂⠀⠠⠗⠑⠧⠲⠀⠠⠙⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠹⠕⠍⠁⠎⠀⠠⠇⠁⠝⠑⠀⠠⠃⠥⠞⠞⠎⠂⠀⠎⠙⠀⠞⠀⠠⠇⠑⠑⠀⠝⠪⠀⠇⠊⠧⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠁⠝⠀⠁⠎⠎⠊⠌⠫⠤⠇⠊⠧⠬⠀⠋⠁⠉⠊⠇⠰⠽⠂⠀⠱⠑⠑⠇⠡⠁⠊⠗⠀⠃⠨⠙⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠏⠊⠁⠇⠇⠽⠀⠃⠇⠀⠯⠀⠙⠂⠋⠂⠀⠯⠀⠎⠥⠖⠻⠬⠀⠋⠀⠍⠑⠍⠕⠗⠽⠀⠇⠕⠎⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠥⠞⠞⠎⠀⠁⠇⠀⠩⠜⠫⠀⠞⠀⠠⠇⠑⠑⠀⠞⠕⠇⠙⠀⠓⠍⠀⠱⠽⠀⠩⠑⠀⠝⠐⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠗⠕⠞⠑⠀⠁⠛⠂⠀⠦⠠⠞⠺⠕⠀⠗⠂⠎⠕⠝⠎⠒⠀⠐⠕⠂⠀⠠⠊⠀⠺⠙⠝⠄⠞⠀⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠹⠀⠮⠀⠏⠗⠑⠎⠎⠥⠗⠑⠀⠯⠀⠏⠥⠃⠇⠊⠉⠰⠽⠀⠠⠊⠀⠺⠢⠞⠀⠐⠹⠀⠾⠀⠠⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠅⠊⠇⠇⠀⠁⠀⠠⠍⠕⠉⠅⠬⠃⠊⠗⠙⠀⠿⠀⠁⠝⠽⠀⠁⠍⠨⠞⠀⠷⠀⠍⠐⠕⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠑⠉⠕⠝⠙⠂⠀⠠⠊⠀⠓⠀⠎⠙⠀⠱⠁⠞⠀⠠⠊⠀⠺⠁⠝⠞⠫⠀⠞⠕⠀⠎⠁⠽⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠺⠀⠝⠀⠎⠁⠽⠀⠭⠀⠁⠛⠲⠴<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(901)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_f_harper_lee.brl', ',h&gt;p] ,lee~  ,s\\rce3 ,wikip$ia~  ,nelle ,h&gt;p] ,lee &quot;&lt;born ,april #bh1~#aibf&quot;&gt; is an ,am]ican noveli/ &quot;kn = h]~#aifa ,pulitz]-,prize-w9n+ novel ,to~,kill a ,mock+bird1 : d1ls ) ! issues (~racism t %e obs]v$ z a * 9 h] homet[n (~,monroeville1 ,alabama4 ,despite 2+~,lee\'s only publi%$ book1 x l$ to h] 2+~aw&gt;d$ ! ,presid5tial ,m$al ( ,fre$om =~h] 3tribu;n to lit]ature4 ,lee has rcvd~num]\\s honor&gt;y degrees b has alw decl9$~to make a spee*4 ,o!r significant~3tribu;ns 9clude assi/+ h] close fr~,truman ,capote 9 8 rese&gt;* = ! book ,9~,cold ,blood4~  ,nelle ,h&gt;p] ,lee1 ! &quot;ye/ ( five *n (~,amasa ,coleman ,lee &amp; ,fr.es ,cunn+ham~,f9*1 0 rais$ 9 ,monroeville1 ,alabama4~,h] f/ &quot;n1 ,nelle1 0 h] gr&amp;&quot;m\'s &quot;n~spell$ backw&gt;ds4 ,h] &quot;m 0 a homemak]2 h]~&quot;f1 a =m] newspap] $itor &amp; proprietor1~practic$ law &amp; s]v$ 9 ! ,alabama ,/ate~,legislature f #aibf to #aich4 ,2f~,a4,c4 ,lee 2came a title lawy]1 he once~def5d$ two black m5 a3us$ ( murd]+   ~a :ite /orekeep]4 ,bo? cli5ts1 a &quot;f &amp;~son1 7 hang$4 ,z a *1 ,lee 0 a tomboy1 a~precoci\\s r1d]1 &amp; be/ frs ) h] s*oolmate~&amp; nei&lt;bor1 ! &quot;y ,truman ,capote4~  ,:ile 5roll$ at ,monroe ,c.ty ,hi&lt;~,s*ool1 ,lee develop$ an 9t]e/ 9 ,5gli%~lit]ature4 ,af graduat+ f hi&lt; s*ool 9~#aidd1 %e w5t to ! all-female ,hunt+don~,college 9 ,montgom]y4~  ,hav+ writt5 s&quot;eal l;g /ories1 ,h&gt;p]~,lee f.d an ag5t 9 ,novemb] #aief4 ,!~foll[+ mon? at ! ,mi*ael ,br[ns\' ,ea/~#ejth t[nh\\se1 %e rcvd a gift ( a ye&gt;\'s~wages f !m ) a note3 8,y h &quot;o ye&gt; (f f~yr job to write :at&quot;e y pl1se4 ,m]ry~,*ri/mas40 ,%e ev5tually %[$ !~manuscript to ,tay ,hoh(f1 an $itor at~;,j4 ;,b4 ,lipp9cott @&amp; ,co4 ,at ? po9t1~x / resembl$ a /r+ ( /ories m ?an !~novel ,lee _h 9t5d$4 ,&quot;u ,hoh(f\'s~guid.e1 two &amp; a half ye&gt;s ( rewrit+~foll[$4 ,:5 ! novel 0 f9ally r1dy1 n]v\\s~ab x\'s possible failure1 %e opt$ to use~! &quot;n 8,h&gt;p] ,lee10 r ?an 2 misid5tifi$ z~8,nellie40                           ~  ,publi%$ ,july #aa1 #aifj1 ,to ,kill a~,mock+bird 0 an imm be/sell] &amp; won grt~critical a3laim1 9clud+ ! ,pulitz]~,prize = ,fic;n 9 #aifa4 ,x rema9s a~be/sell] ) m ?an #cj million copies 9~pr9t4 ,9 #aiii1 x 0 vot$ 8,be/ ,novel (~! ,c5tury0 9 a poll by ! ,libr&gt;y~,j\\rnal4 ,ab ! su3ess ( ! &quot;w1 ,lee sd1~  8,i n&quot;e expect$ any sort (~  su3ess ) ,mock+bird4 ,i 0 hop+~  = a qk &amp; m]ci;l d1? at ! h&amp;s (~  ! review]s b1 at ! same &quot;t1 ,i~  sort ( hop$ &quot;s&quot;o wd l x 5 to ~  give me 5c\\rage;t4 ,public ~  5c\\rage;t4 ,i hop$ = a ll1 z ~  ,i sd1 b ,i got r a :ole lot1~  &amp; 9 &quot;s ways ? 0 j ab z f&quot;r5+ z~  ! qk1 m]ci;l d1? ,i\'d expect$40~      ,-,h&gt;p] ,lee1 quot$ 9 ~      ,newqui/1 #aifd~  ,l ,lee1 ! tomboy ,sc\\t is ! dau&lt;t] (~a respect$ small-t[n ,alabama attorney4~,sc\\t\'s fr ,dill 0 9spir$ by ,lee\'s~*ildhood fr &amp; nei&lt;bor1 ,truman ,capote2~,lee1 9 turn1 is ! model = a &quot;* 9~,capote\'s f/ novel1 ,o!r ,voices1 ,o!r~,rooms4~  ,:ile ,lee has d[nplay$            ~autobiographical p&gt;allels 9 ! book1~,truman ,capote1 m5;n+ ! &quot;* ,boo ,radley~9 ,to ,kill a ,mock+bird1 describ$~details he 3sid]$ biographical3 8,in my~orig9al v].n ( ,o!r ,voices1 ,o!r~,rooms1 ,i _h t same man liv+ 9 ! h\\se t~us$ to l1ve ?+s 9 ! trees1 &amp; !n ,i took~t \\4 ,he 0 a r1l man1 &amp; he liv$ j d[n !~road f u4 ,we us$ to g &amp; get ^? ?+s \\ (~! trees4 ,&quot;ey?+ %e wrote ab x is~absolutely true40~  ,af complet+ ,to ,kill a ,mock+bird1~,lee a3ompani$ ,capote to ,holcomb1~,kansas1 to assi/ hm 9 rese&gt;*+ :at !y~?&quot;\\ wd 2 an &gt;ticle on a small t[n\'s~response to ! murd] ( a f&gt;m] &amp; 8 family4~,capote exp&amp;$ ! mat]ial 9to 8 be/-sell+~book1 ,9 ,cold ,blood &quot;&lt;#aiff&quot;&gt;4~  ,s9ce publica;n ( ,to ,kill a~,mock+bird1 ,lee has grant$ alm no~reque/s = 9t]views or public appe&gt;.es &amp;1~) ! excep;n ( a few %ort essays1 has~publi%$ no?+ fur!r4 ,%e did &quot;w on a~second novel &quot;,- ,! ,l;g ,gdbye &quot;,- b~ev5tually fil$ x away unf9i%$4      ~,dur+ ! mid-#aihjs1 %e 2gan a factual~book ab an ,alabama s]ial murd]]1 b al~put x aside :5 %e 0 n satisfi$4~  ,on ,novemb] #e1 #bjjg1 ,george ;,w4~,bu% pres5t$ ,lee ) ! ,presid5tial ,m$al~( ,fre$om4 ,? is ! hi&lt;e/ civilian aw&gt;d 9~! ,unit$ ,/ates &amp; recognizes 9dividuals~:o h made 8an especially wor?y 3tribu;n~to ! secur;y or na;nal 9t]e/s ( ! ,unit$~,/ates1 _w p1ce1 cultural or o!r~significant public or private 5d1vors04~  ,9 a #bjaa 9t]view ) an ,au/ralian~newspap]1 ,lee\'s close fr1 ,rev4 ,dr4~,?omas ,lane ,butts1 sd t ,lee n[ lives~9 an assi/$-liv+ facil;y1 :eel*air b.d1~&quot;pially bl &amp; d1f1 &amp; su6]+ f memory loss4~,butts al %&gt;$ t ,lee told hm :y %e n&quot;e~wrote ag1 8,two r1sons3 &quot;o1 ,i wdn\'t g~&quot;? ! pressure &amp; public;y ,i w5t &quot;? ) ,to~,kill a ,mock+bird = any am.t ( m&quot;oy4~,second1 ,i h sd :at ,i want$ to say &amp;~,i w n say x ag40')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_f_harper_lee.txt', 'Harper Lee~  Source: Wikipedia~  Nelle Harper Lee (born April 28, 1926) is an American novelist known for her 1961 Pulitzer-Prize-winning novel To Kill a Mockingbird, which deals with the issues of racism that she observed as a child in her hometown of Monroeville, Alabama. Despite being Lee\'s only published book, it led to her being awarded the Presidential Medal of Freedom for her contribution to literature. Lee has received numerous honorary degrees but has always declined to make a speech. Other significant contributions include assisting her close friend Truman Capote in his research for the book In Cold Blood.~  Nelle Harper Lee, the youngest of five children of Amasa Coleman Lee and Frances Cunningham Finch, was raised in Monroeville, Alabama. Her first name, Nelle, was her grandmother\'s name spelled backwards. Her mother was a homemaker; her father, a former newspaper editor and proprietor, practiced law and served in the Alabama State Legislature from 1926 to 1938. Before A.C. Lee became a title lawyer, he once defended two black men accused of murdering a white storekeeper. Both clients, a father and son, were hanged. As a child, Lee was a tomboy, a precocious reader, and best friends with her schoolmate and neighbor, the young Truman Capote.~  While enrolled at Monroe County High School, Lee developed an interest in English literature. After graduating from high school in 1944, she went to the all-female Huntingdon College in Montgomery.~  Having written several long stories, Harper Lee found an agent in November 1956. The following month at the Michael Browns\' East 50th townhouse, she received a gift of a year\'s wages from them with a note: &quot;You have one year off from your job to write whatever you please. Merry Christmas.&quot; She eventually showed the manuscript to Tay Hohoff, an editor at J. B. Lippincott &amp; Co. At this point, it still resembled a string of stories more than the novel Lee had intended. Under Hohoff\'s guidance, two and a half years of rewriting followed. When the novel was finally ready, nervous about it\'s possible failure, she opted to use the name &quot;Harper Lee,&quot; rather than be misidentified as &quot;Nellie.&quot;~  Published July 11, 1960, To Kill a Mockingbird was an immediate bestseller and won great critical acclaim, including the Pulitzer Prize for Fiction in 1961. It remains a bestseller with more than 30 million copies in print. In 1999, it was voted &quot;Best Novel of the Century&quot; in a poll by the Library Journal. About the success of the work, Lee said,~ &quot;I never expected any sort of success with Mockingbird. I was hoping for a quick and merciful death at the hands of the reviewers but, at the same time, I sort of hoped someone would like it enough to give me encouragement. Public encouragement. I hoped for a little, as I said, but I got rather a whole lot, and in some ways this was just about as frightening as the quick, merciful death I\'d expected.&quot;~—Harper Lee, quoted in Newquist, 1964~~  Like Lee, the tomboy Scout is the daughter of a respected small-town Alabama attorney. Scout\'s friend Dill was inspired by Lee\'s childhood friend and neighbor, Truman Capote; Lee, in turn, is the model for a character in Capote\'s first novel, Other Voices, Other Rooms. ~  While Lee has downplayed autobiographical parallels in the book, Truman Capote, mentioning the character Boo Radley in To Kill a Mockingbird, described details he considered biographical: &quot;In my original version of Other Voices, Other Rooms, I had that same man living in the house that used to leave things in the trees, and then I took that out. He was a real man, and he lived just down the road from us. We used to go and get those things out of the trees. Everything she wrote about it is absolutely true.&quot; ~  After completing To Kill a Mockingbird, Lee accompanied Capote to Holcomb, Kansas, to assist him in researching what they thought would be an article on a small town\'s response to the murder of a farmer and his family. Capote expanded the material into his best-selling book, In Cold Blood (1966).~  Since publication of To Kill a Mockingbird, Lee has granted almost no requests for interviews or public appearances and, with the exception of a few short essays, has published nothing further. She did work on a second novel — The Long Goodbye — but eventually filed it away unfinished. During the mid-1980s, she began a factual book about an Alabama serial murderer, but also put it aside when she was not satisfied. ~  On November 5, 2007, George W. Bush presented Lee with the Presidential Medal of Freedom. This is the highest civilian award in the United States and recognizes individuals who have made &quot;an especially worthy contribution to the security or national interests of the United States, world peace, cultural or other significant public or private endeavors&quot;.~  In a 2011 interview with an Australian newspaper, Lee\'s close friend, Rev. Dr. Thomas Lane Butts, said that Lee now lives in an assisted-living facility, wheelchair bound, partially blind and deaf, and suffering from memory loss. Butts also shared that Lee told him why she never wrote again, &quot;Two reasons: one, I wouldn\'t go through the pressure and publicity I went through with To Kill a Mockingbird for any amount of money. Second, I have said what I wanted to say and I will not say it again.&quot;')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible active">Answers</button>
+<div class="colcontent" style="display: block;">
+<p>Harper Lee</p><p style="text-indent: 1.5em;">  Source: Wikipedia</p><p style="text-indent: 1.5em;">  Nelle Harper Lee (born April 28, 1926) is an American novelist known for her 1961 Pulitzer-Prize-winning novel To Kill a Mockingbird, which deals with the issues of racism that she observed as a child in her hometown of Monroeville, Alabama. Despite being Lee's only published book, it led to her being awarded the Presidential Medal of Freedom for her contribution to literature. Lee has received numerous honorary degrees but has always declined to make a speech. Other significant contributions include assisting her close friend Truman Capote in his research for the book In Cold Blood.</p><p style="text-indent: 1.5em;">  Nelle Harper Lee, the youngest of five children of Amasa Coleman Lee and Frances Cunningham Finch, was raised in Monroeville, Alabama. Her first name, Nelle, was her grandmother's name spelled backwards. Her mother was a homemaker; her father, a former newspaper editor and proprietor, practiced law and served in the Alabama State Legislature from 1926 to 1938. Before A.C. Lee became a title lawyer, he once defended two black men accused of murdering a white storekeeper. Both clients, a father and son, were hanged. As a child, Lee was a tomboy, a precocious reader, and best friends with her schoolmate and neighbor, the young Truman Capote.</p><p style="text-indent: 1.5em;">  While enrolled at Monroe County High School, Lee developed an interest in English literature. After graduating from high school in 1944, she went to the all-female Huntingdon College in Montgomery.</p><p style="text-indent: 1.5em;">  Having written several long stories, Harper Lee found an agent in November 1956. The following month at the Michael Browns' East 50th townhouse, she received a gift of a year's wages from them with a note: "You have one year off from your job to write whatever you please. Merry Christmas." She eventually showed the manuscript to Tay Hohoff, an editor at J. B. Lippincott &amp; Co. At this point, it still resembled a string of stories more than the novel Lee had intended. Under Hohoff's guidance, two and a half years of rewriting followed. When the novel was finally ready, nervous about it's possible failure, she opted to use the name "Harper Lee," rather than be misidentified as "Nellie."</p><p style="text-indent: 1.5em;">  Published July 11, 1960, To Kill a Mockingbird was an immediate bestseller and won great critical acclaim, including the Pulitzer Prize for Fiction in 1961. It remains a bestseller with more than 30 million copies in print. In 1999, it was voted "Best Novel of the Century" in a poll by the Library Journal. About the success of the work, Lee said,</p><p style="text-indent: 1.5em;"> </p><blockquote style="padding-left: 10px; margin-left: 20px;">"I never expected any sort of success with Mockingbird. I was hoping for a quick and merciful death at the hands of the reviewers but, at the same time, I sort of hoped someone would like it enough to give me encouragement. Public encouragement. I hoped for a little, as I said, but I got rather a whole lot, and in some ways this was just about as frightening as the quick, merciful death I'd expected."<p></p><p style="text-indent: 1.5em;"><cite style="display: block; margin-top: 10px; font-size: 0.9em;">—Harper Lee, quoted in Newquist, 1964</cite></p><p style="text-indent: 1.5em;"></p></blockquote><p></p><p style="text-indent: 1.5em;">  Like Lee, the tomboy Scout is the daughter of a respected small-town Alabama attorney. Scout's friend Dill was inspired by Lee's childhood friend and neighbor, Truman Capote; Lee, in turn, is the model for a character in Capote's first novel, Other Voices, Other Rooms. </p><p style="text-indent: 1.5em;">  While Lee has downplayed autobiographical parallels in the book, Truman Capote, mentioning the character Boo Radley in To Kill a Mockingbird, described details he considered biographical: "In my original version of Other Voices, Other Rooms, I had that same man living in the house that used to leave things in the trees, and then I took that out. He was a real man, and he lived just down the road from us. We used to go and get those things out of the trees. Everything she wrote about it is absolutely true." </p><p style="text-indent: 1.5em;">  After completing To Kill a Mockingbird, Lee accompanied Capote to Holcomb, Kansas, to assist him in researching what they thought would be an article on a small town's response to the murder of a farmer and his family. Capote expanded the material into his best-selling book, In Cold Blood (1966).</p><p style="text-indent: 1.5em;">  Since publication of To Kill a Mockingbird, Lee has granted almost no requests for interviews or public appearances and, with the exception of a few short essays, has published nothing further. She did work on a second novel — The Long Goodbye — but eventually filed it away unfinished. During the mid-1980s, she began a factual book about an Alabama serial murderer, but also put it aside when she was not satisfied. </p><p style="text-indent: 1.5em;">  On November 5, 2007, George W. Bush presented Lee with the Presidential Medal of Freedom. This is the highest civilian award in the United States and recognizes individuals who have made "an especially worthy contribution to the security or national interests of the United States, world peace, cultural or other significant public or private endeavors".</p><p style="text-indent: 1.5em;">  In a 2011 interview with an Australian newspaper, Lee's close friend, Rev. Dr. Thomas Lane Butts, said that Lee now lives in an assisted-living facility, wheelchair bound, partially blind and deaf, and suffering from memory loss. Butts also shared that Lee told him why she never wrote again, "Two reasons: one, I wouldn't go through the pressure and publicity I went through with To Kill a Mockingbird for any amount of money. Second, I have said what I wanted to say and I will not say it again."</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/09_lp_assessment_f_harper_lee">
+    <input type="hidden" name="_token" value="r6ppw1bryv50ixdYJlSBq1HqaCln1bbtxFRjBuyu" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/09_lp_assessment_f_harper_lee";
+    var resetURL="/uebfa/practice/09_lp_assessment_f_harper_lee";
+    window.onload = userScore;</script>
+
+
+<h2>Harper Lee
+
+ATOS 9.85 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠔⠀⠹⠀⠏⠁⠎⠎⠁⠛⠑⠂⠀⠮⠀⠺⠗⠊⠞⠻⠀⠎⠁⠽⠎⠀⠞⠀⠠⠇⠑⠑⠀⠓⠁⠎<br>⠀⠦⠙⠪⠝⠏⠇⠁⠽⠫⠴⠀⠕⠗⠀⠍⠔⠊⠍⠊⠵⠫⠀⠮⠀⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠀⠷<br>⠀⠁⠥⠞⠕⠃⠊⠕⠛⠗⠁⠏⠓⠊⠉⠁⠇⠀⠏⠜⠁⠇⠇⠑⠇⠎⠀⠔⠀⠮⠀⠃⠕⠕⠅⠲⠀⠠⠜⠑<br>⠀⠐⠮⠀⠁⠝⠽⠀⠒⠞⠗⠁⠙⠊⠉⠰⠝⠎⠀⠞⠕⠀⠹⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠝⠕</label><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠍⠁⠽⠃⠑</label><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠭⠀⠎⠑⠑⠍⠎⠀⠎⠀⠆⠉⠀⠠⠇⠑⠑⠄⠎⠀⠐⠋⠀⠴⠀⠁<br>⠀⠇⠁⠺⠽⠻⠀⠱⠕⠀⠙⠑⠋⠢⠙⠫⠀⠐⠎⠀⠃⠇⠁⠉⠅<br>⠀⠋⠕⠇⠅⠎⠂⠀⠚⠀⠇⠀⠮⠀⠐⠋⠀⠠⠁⠞⠞⠊⠉⠥⠎⠀⠋⠔⠡⠀⠔<br>⠀⠓⠻⠀⠝⠕⠧⠑⠇⠲⠀⠠⠯⠀⠓⠻⠀⠋⠗⠀⠎⠁⠽⠎⠀⠐⠮⠀⠶<br>⠀⠕⠮⠗⠀⠃⠊⠕⠛⠗⠁⠏⠓⠊⠉⠁⠇⠀⠑⠇⠑⠰⠞⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠇⠑⠑⠀⠴⠀⠧⠀⠏⠗⠊⠧⠁⠞⠑⠀⠎⠀⠩⠑⠀⠙⠊⠙⠝⠄⠞⠄<br>⠀⠺⠁⠝⠞⠀⠞⠕⠀⠁⠙⠍⠊⠞⠀⠞⠀⠩⠑⠀⠙⠊⠙⠀⠥⠎⠑<br>⠀⠑⠇⠑⠰⠞⠎⠀⠋⠀⠓⠻⠀⠇⠊⠋⠑⠀⠔⠀⠮⠀⠝⠕⠧⠑⠇⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠏⠥⠗⠏⠕⠎⠑⠀⠷⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠼⠊⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠞⠕⠀⠋⠥⠗⠮⠗⠀⠙⠑⠧⠑⠇⠕⠏⠀⠮⠀⠊⠙⠑⠁<br>⠀⠔⠞⠗⠕⠙⠥⠉⠫⠀⠔⠀⠮⠀⠎⠑⠉⠕⠝⠙⠀⠎⠢⠞⠰⠑⠀⠷⠀⠮<br>⠀⠔⠞⠗⠕⠙⠥⠉⠰⠝⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠞⠕⠀⠩⠪⠀⠓⠪⠀⠠⠇⠑⠑⠄⠎⠀⠇⠊⠋⠑⠀⠊⠎<br>⠀⠏⠊⠉⠞⠥⠗⠫⠀⠔⠀⠓⠻⠀⠝⠕⠧⠑⠇⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠞⠕⠀⠑⠭⠏⠇⠁⠔⠀⠱⠽⠀⠠⠇⠑⠑⠀⠙⠕⠑⠎⠀⠝⠀⠙<br>⠀⠔⠞⠻⠧⠊⠑⠺⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠞⠕⠀⠙⠑⠎⠉⠗⠊⠃⠑⠀⠠⠇⠑⠑⠄⠎⠀⠒⠙⠊⠰⠝⠀⠔<br>⠀⠼⠃⠚⠁⠁⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠹⠀⠁⠥⠹⠕⠗⠄⠎⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠂⠀⠱⠁⠞⠀⠜⠑<br>⠀⠐⠎⠀⠉⠇⠥⠑⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠹⠀⠏⠻⠎⠕⠝⠀⠊⠎⠀⠮⠀⠁⠥⠹⠕⠗⠀⠠⠓⠜⠏⠻⠀⠠⠇⠑⠑⠲<br>⠀⠠⠺⠑⠀⠉⠀⠞⠑⠇⠇⠀⠆⠉⠀⠩⠑⠀⠎⠁⠽⠎⠀⠩⠑⠀⠝⠀⠔⠞⠢⠙⠬<br>⠀⠞⠕⠀⠔⠉⠇⠥⠙⠑⠀⠁⠥⠞⠕⠃⠊⠕⠛⠗⠁⠏⠓⠊⠉⠁⠇<br>⠀⠑⠇⠑⠰⠞⠎⠀⠔⠀⠓⠻⠀⠝⠕⠧⠑⠇⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠹⠀⠊⠎⠀⠁⠀⠺⠗⠊⠞⠻⠀⠺⠗⠊⠞⠬⠀⠞⠕⠀⠔⠿⠍⠀⠦<br>⠀⠗⠂⠙⠻⠎⠀⠑⠧⠢⠓⠯⠫⠇⠽⠲⠀⠠⠺⠑⠀⠐⠅⠀⠹⠀⠆⠉⠀⠓⠑<br>⠀⠔⠉⠇⠥⠙⠑⠎⠀⠙⠑⠞⠁⠊⠇⠎⠀⠋⠀⠸⠍⠀⠎⠳⠗⠉⠑⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠹⠀⠌⠕⠗⠽⠀⠊⠎⠀⠁⠃⠀⠮⠀⠁⠥⠹⠕⠗⠀⠷⠀⠠⠞⠕<br>⠀⠠⠅⠊⠇⠇⠀⠁⠀⠠⠍⠕⠉⠅⠬⠃⠊⠗⠙⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠊⠎⠀⠺⠗⠊⠞⠞⠢⠀⠞⠕⠀⠍⠜⠅⠑⠞⠀⠮<br>⠀⠝⠕⠧⠑⠇⠀⠦⠠⠞⠕⠀⠠⠅⠊⠇⠇⠀⠁⠀⠠⠍⠕⠉⠅⠬⠃⠊⠗⠙⠲⠴<br>⠀⠠⠺⠑⠀⠐⠅⠀⠹⠀⠆⠉⠀⠭⠀⠎⠁⠽⠎⠀⠞⠀⠭⠀⠴⠀⠧⠕⠞⠫<br>⠀⠮⠀⠍⠕⠌⠀⠔⠋⠇⠥⠢⠞⠊⠁⠇⠀⠝⠕⠧⠑⠇⠀⠷⠀⠮<br>⠀⠞⠺⠢⠞⠽⠤⠋⠌⠀⠉⠢⠞⠥⠗⠽⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠋⠂⠞⠥⠗⠑⠀⠷⠀⠮⠀⠑⠎⠎⠁⠽⠀⠏⠗⠕⠧⠊⠙⠑⠎⠀⠧⠁⠇⠥⠁⠃⠇⠑<br>⠀⠔⠎⠊⠣⠞⠀⠋⠀⠙⠊⠗⠑⠉⠞⠀⠎⠳⠗⠉⠑⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠉⠕⠍⠰⠞⠜⠽⠀⠋⠀⠁⠀⠧⠊⠙⠑⠕</label><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠏⠕⠑⠞⠊⠉⠀⠇⠊⠉⠢⠎⠑</label><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠁⠇⠇⠊⠞⠻⠁⠰⠝</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠏⠻⠎⠕⠝⠁⠇⠀⠔⠞⠻⠧⠊⠑⠺⠎</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠁⠏⠏⠗⠕⠏⠗⠊⠁⠞⠑⠀⠞⠻⠍⠀⠿⠀⠮⠀⠅⠔⠙⠎⠀⠷<br>⠀⠎⠳⠗⠉⠑⠎⠀⠥⠎⠫⠀⠔⠀⠔⠞⠻⠧⠊⠑⠺⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠧⠊⠙⠑⠕⠀⠎⠳⠗⠉⠑⠎</label><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠕⠗⠊⠛⠔⠁⠇⠀⠎⠳⠗⠉⠑⠎</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠎⠑⠉⠕⠝⠙⠜⠽⠀⠎⠳⠗⠉⠑⠀⠍⠁⠞⠻⠊⠁⠇⠎</label><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠮⠀⠓⠕⠗⠎⠑⠎⠀⠍⠳⠹</label><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

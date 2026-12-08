@@ -23,6 +23,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from scraper import paths  # noqa: E402  v4 경로(outputs/4_th, data/interim_v4, data/raw_v4)
 from scraper.paths import ROOT  # noqa: E402
 from scraper.merge import CELL_NL, decode_cell  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from validate_csv import kept_ok  # noqa: E402  grade 1 선별 기준은 Unit 검증과 같은 함수로 본다
 from scraper.pages import TYPEFORM_TAGS  # noqa: E402
 
 HEADER = ["Section", "Print", "Braille", "Grade"]
@@ -199,7 +201,7 @@ def check(merged: Path, src: Path) -> tuple[list[tuple[str, bool, str]], list[st
                 bad.append(i)
     add("D8 서체 태그 짝이 맞고 점자에 서체 기호가 있음", bad, f"행={sorted(set(bad))[:5]}")
     bad = [i for i, (r, (_, e)) in enumerate(zip(data, meta), 2)
-           if (r[3] == "1" and (e.get("status") not in GRADE1_STATUS or (e.get("status") == "kept" and e.get("exact") is not True)))
+           if (r[3] == "1" and (e.get("status") not in GRADE1_STATUS or (e.get("status") == "kept" and not kept_ok(e, r[2]))))
            or (r[3] == "2" and e.get("status") != "site") or str(e.get("grade")) != r[3] or e.get("braille") != r[2]]
     add("D9 grade 1 행은 kept(엔진 완전 일치)·kept_from_symbol·site만, grade 2 행은 사이트 점자(site)", bad, f"행={bad[:5]}")
 

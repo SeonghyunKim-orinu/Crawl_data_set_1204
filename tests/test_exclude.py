@@ -23,7 +23,23 @@ def test_no_exclude_is_identity():
     assert drop_excluded(rows, []) is rows
 
 
-def test_analyze_exclude_missing_braille_fails():
+def test_analyze_exclude_missing_braille_fails(monkeypatch):
+    from scraper import paths
     from scraper.analyze import analyze
+    monkeypatch.setattr(paths, "RAW", paths.ROOT / "data" / "raw")  # v4 analyze는 캐시만 읽는다(이름 규칙은 v3와 같다)
     with pytest.raises(ValueError):
         analyze("Nemeth", "7", [], exclude=[[URL, "⠿⠿⠿"]])
+
+
+def test_analyze_exclude_practice_choice():
+    """연습 객관식의 사이트 오류 한 쌍도 뺀다(2장 "사용자 결정 반영" 3번, UEB_Advanced practice/2a Q5)."""
+    from scraper import paths
+    from scraper.analyze import analyze
+    if not (paths.RAW / "answers_uebadvanced_practice_2a_choice1.html").exists():
+        pytest.skip("v4 캐시 없음")
+    bad = "⠰⠰⠭⠢⠣⠽⠔⠼⠃⠜"
+    full = {p["url"]: p for p in analyze("UEB_Advanced", "2", [])["pages"]}
+    plan = {p["url"]: p for p in analyze("UEB_Advanced", "2", [], exclude=[["/uebadvanced/practice/2a", bad]])["pages"]}
+    page = plan["/uebadvanced/practice/2a"]
+    assert page["exclude"] == [bad]
+    assert page["expected_count"] == full["/uebadvanced/practice/2a"]["expected_count"] - 1

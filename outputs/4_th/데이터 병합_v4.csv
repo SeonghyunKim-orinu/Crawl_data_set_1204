@@ -1,0 +1,1187 @@
+﻿Section,Print,Braille,Grade
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],a,⠁,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],b,⠃,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],c,⠉,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],d,⠙,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],e,⠑,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],f,⠋,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],g,⠛,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],h,⠓,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],i,⠊,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],j,⠚,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],k,⠅,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],l,⠇,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],m,⠍,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],n,⠝,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],o,⠕,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],p,⠏,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],q,⠟,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],r,⠗,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],s,⠎,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],t,⠞,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],u,⠥,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],v,⠧,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],w,⠺,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],x,⠭,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],y,⠽,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],z,⠵,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],welcome,⠺⠑⠇⠉⠕⠍⠑,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],we hope to help a lot,⠺⠑⠀⠓⠕⠏⠑⠀⠞⠕⠀⠓⠑⠇⠏⠀⠁⠀⠇⠕⠞,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],my cat wants to run away to hide,⠍⠽⠀⠉⠁⠞⠀⠺⠁⠝⠞⠎⠀⠞⠕⠀⠗⠥⠝⠀⠁⠺⠁⠽⠀⠞⠕⠀⠓⠊⠙⠑,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],1,⠼⠁,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],2,⠼⠃,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],3,⠼⠉,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],4,⠼⠙,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],5,⠼⠑,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],6,⠼⠋,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],7,⠼⠛,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],8,⠼⠓,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],9,⠼⠊,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],0,⠼⠚,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],floor 18,⠋⠇⠕⠕⠗⠀⠼⠁⠓,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],5 apples,⠼⠑⠀⠁⠏⠏⠇⠑⠎,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],room 34 or 35,⠗⠕⠕⠍⠀⠼⠉⠙⠀⠕⠗⠀⠼⠉⠑,1
+Unit 1 The Braille Alphabet and Numbers [UEB § 1.1],1000 balloons,⠼⠁⠚⠚⠚⠀⠃⠁⠇⠇⠕⠕⠝⠎,1
+Unit 1 Braille Alphabet Practice,a duck says quack,⠁⠀⠙⠥⠉⠅⠀⠎⠁⠽⠎⠀⠟⠥⠁⠉⠅,1
+Unit 1 Braille Alphabet Practice,my dog ate popcorn,⠍⠽⠀⠙⠕⠛⠀⠁⠞⠑⠀⠏⠕⠏⠉⠕⠗⠝,1
+Unit 1 Braille Alphabet Practice,a wild ox has big horns,⠁⠀⠺⠊⠇⠙⠀⠕⠭⠀⠓⠁⠎⠀⠃⠊⠛⠀⠓⠕⠗⠝⠎,1
+Unit 1 Braille Alphabet Practice,he plays a piano,⠓⠑⠀⠏⠇⠁⠽⠎⠀⠁⠀⠏⠊⠁⠝⠕,1
+Unit 1 Braille Alphabet Practice,two nickels make a dime,⠞⠺⠕⠀⠝⠊⠉⠅⠑⠇⠎⠀⠍⠁⠅⠑⠀⠁⠀⠙⠊⠍⠑,1
+Unit 1 Braille Alphabet Practice,a joke is funny,⠁⠀⠚⠕⠅⠑⠀⠊⠎⠀⠋⠥⠝⠝⠽,1
+Unit 1 Braille Alphabet Practice,elephants live at a zoo,⠑⠇⠑⠏⠓⠁⠝⠞⠎⠀⠇⠊⠧⠑⠀⠁⠞⠀⠁⠀⠵⠕⠕,1
+Unit 1 Braille Alphabet Practice,i want an apple,⠊⠀⠺⠁⠝⠞⠀⠁⠝⠀⠁⠏⠏⠇⠑,1
+Unit 1 Braille Alphabet Practice,i put on my glasses,⠊⠀⠏⠥⠞⠀⠕⠝⠀⠍⠽⠀⠛⠇⠁⠎⠎⠑⠎,1
+Unit 1 Braille Alphabet Practice,a bird sang,⠁⠀⠃⠊⠗⠙⠀⠎⠁⠝⠛,1
+Unit 1 Braille Number Practice,we saw 12 cats,⠺⠑⠀⠎⠁⠺⠀⠼⠁⠃⠀⠉⠁⠞⠎,1
+Unit 1 Braille Number Practice,12 tacos,⠼⠁⠃⠀⠞⠁⠉⠕⠎,1
+Unit 1 Braille Number Practice,8674309,⠼⠓⠋⠛⠙⠉⠚⠊,1
+Unit 1 Braille Number Practice,987654321,⠼⠊⠓⠛⠋⠑⠙⠉⠃⠁,1
+Unit 1 Braille Number Practice,apt 562,⠁⠏⠞⠀⠼⠑⠋⠃,1
+Unit 1 Braille Number Practice,five spells 5,⠋⠊⠧⠑⠀⠎⠏⠑⠇⠇⠎⠀⠼⠑,1
+Unit 1 Braille Number Practice,my address is 10295 elm place,⠍⠽⠀⠁⠙⠙⠗⠑⠎⠎⠀⠊⠎⠀⠼⠁⠚⠃⠊⠑⠀⠑⠇⠍⠀⠏⠇⠁⠉⠑,1
+Unit 1 Braille Number Practice,1034 james ave,⠼⠁⠚⠉⠙⠀⠚⠁⠍⠑⠎⠀⠁⠧⠑,1
+Unit 1 Braille Number Practice,i live at 987 oak lane,⠊⠀⠇⠊⠧⠑⠀⠁⠞⠀⠼⠊⠓⠛⠀⠕⠁⠅⠀⠇⠁⠝⠑,1
+Unit 1 Braille Number Practice,198073,⠼⠁⠊⠓⠚⠛⠉,1
+Unit 1 Reading Workout,happy is a dragonfly,⠓⠁⠏⠏⠽⠀⠊⠎⠀⠁⠀⠙⠗⠁⠛⠕⠝⠋⠇⠽,1
+Unit 1 Reading Workout,breezy is a blue sky,⠃⠗⠑⠑⠵⠽⠀⠊⠎⠀⠁⠀⠃⠇⠥⠑⠀⠎⠅⠽,1
+Unit 1 Reading Workout,valiant is a fox,⠧⠁⠇⠊⠁⠝⠞⠀⠊⠎⠀⠁⠀⠋⠕⠭,1
+Unit 1 Reading Workout,5 crickets jump,⠼⠑⠀⠉⠗⠊⠉⠅⠑⠞⠎⠀⠚⠥⠍⠏,1
+Unit 1 Reading Workout,a toad has prickles,⠁⠀⠞⠕⠁⠙⠀⠓⠁⠎⠀⠏⠗⠊⠉⠅⠇⠑⠎,1
+Unit 1 Reading Workout,an egret is funny,⠁⠝⠀⠑⠛⠗⠑⠞⠀⠊⠎⠀⠋⠥⠝⠝⠽,1
+Unit 1 Reading Workout,100 small ants walk quietly by,⠼⠁⠚⠚⠀⠎⠍⠁⠇⠇⠀⠁⠝⠞⠎⠀⠺⠁⠇⠅⠀⠟⠥⠊⠑⠞⠇⠽⠀⠃⠽,1
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",as you like it,⠵⠀⠽⠀⠇⠀⠭,2
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",as you like it,⠁⠎⠀⠽⠕⠥⠀⠇⠊⠅⠑⠀⠊⠞,1
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",you have more knowledge,⠽⠀⠓⠀⠍⠀⠅,2
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",you have more knowledge,⠽⠕⠥⠀⠓⠁⠧⠑⠀⠍⠕⠗⠑⠀⠅⠝⠕⠺⠇⠑⠙⠛⠑,1
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",people can go every place,⠏⠀⠉⠀⠛⠀⠑⠀⠏⠇⠁⠉⠑,2
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",people can go every place,⠏⠑⠕⠏⠇⠑⠀⠉⠁⠝⠀⠛⠕⠀⠑⠧⠑⠗⠽⠀⠏⠇⠁⠉⠑,1
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",it is rather hot,⠭⠀⠊⠎⠀⠗⠀⠓⠕⠞,2
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",it is rather hot,⠊⠞⠀⠊⠎⠀⠗⠁⠞⠓⠑⠗⠀⠓⠕⠞,1
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",we will have no more,⠺⠑⠀⠺⠀⠓⠀⠝⠕⠀⠍,2
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",we will have no more,⠺⠑⠀⠺⠊⠇⠇⠀⠓⠁⠧⠑⠀⠝⠕⠀⠍⠕⠗⠑,1
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",you do very well so we will make you boss,⠽⠀⠙⠀⠧⠀⠺⠑⠇⠇⠀⠎⠀⠺⠑⠀⠺⠀⠍⠁⠅⠑⠀⠽⠀⠃⠕⠎⠎,2
+"Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",you do very well so we will make you boss,⠽⠕⠥⠀⠙⠕⠀⠧⠑⠗⠽⠀⠺⠑⠇⠇⠀⠎⠕⠀⠺⠑⠀⠺⠊⠇⠇⠀⠍⠁⠅⠑⠀⠽⠕⠥⠀⠃⠕⠎⠎,1
+Unit 2 Alphabetic Wordsigns Practice,he is not quite as tall as i am,⠓⠑⠀⠊⠎⠀⠝⠀⠟⠀⠵⠀⠞⠁⠇⠇⠀⠵⠀⠊⠀⠁⠍,2
+Unit 2 Alphabetic Wordsigns Practice,he is not quite as tall as i am,⠓⠑⠀⠊⠎⠀⠝⠕⠞⠀⠟⠥⠊⠞⠑⠀⠁⠎⠀⠞⠁⠇⠇⠀⠁⠎⠀⠊⠀⠁⠍,1
+Unit 2 Alphabetic Wordsigns Practice,will mom let us go,⠺⠀⠍⠕⠍⠀⠇⠑⠞⠀⠥⠀⠛,2
+Unit 2 Alphabetic Wordsigns Practice,will mom let us go,⠺⠊⠇⠇⠀⠍⠕⠍⠀⠇⠑⠞⠀⠥⠎⠀⠛⠕,1
+Unit 2 Alphabetic Wordsigns Practice,that gift is from us,⠞⠀⠛⠊⠋⠞⠀⠊⠎⠀⠋⠀⠥,2
+Unit 2 Alphabetic Wordsigns Practice,that gift is from us,⠞⠓⠁⠞⠀⠛⠊⠋⠞⠀⠊⠎⠀⠋⠗⠕⠍⠀⠥⠎,1
+Unit 2 Alphabetic Wordsigns Practice,we can do that rather well,⠺⠑⠀⠉⠀⠙⠀⠞⠀⠗⠀⠺⠑⠇⠇,2
+Unit 2 Alphabetic Wordsigns Practice,we can do that rather well,⠺⠑⠀⠉⠁⠝⠀⠙⠕⠀⠞⠓⠁⠞⠀⠗⠁⠞⠓⠑⠗⠀⠺⠑⠇⠇,1
+Unit 2 Alphabetic Wordsigns Practice,people like to have knowledge,⠏⠀⠇⠀⠞⠕⠀⠓⠀⠅,2
+Unit 2 Alphabetic Wordsigns Practice,people like to have knowledge,⠏⠑⠕⠏⠇⠑⠀⠇⠊⠅⠑⠀⠞⠕⠀⠓⠁⠧⠑⠀⠅⠝⠕⠺⠇⠑⠙⠛⠑,1
+Unit 2 Alphabetic Wordsigns Practice,every boy can have more popcorn,⠑⠀⠃⠕⠽⠀⠉⠀⠓⠀⠍⠀⠏⠕⠏⠉⠕⠗⠝,2
+Unit 2 Alphabetic Wordsigns Practice,every boy can have more popcorn,⠑⠧⠑⠗⠽⠀⠃⠕⠽⠀⠉⠁⠝⠀⠓⠁⠧⠑⠀⠍⠕⠗⠑⠀⠏⠕⠏⠉⠕⠗⠝,1
+Unit 2 Alphabetic Wordsigns Practice,i like apples but you like hot dogs,⠊⠀⠇⠀⠁⠏⠏⠇⠑⠎⠀⠃⠀⠽⠀⠇⠀⠓⠕⠞⠀⠙⠕⠛⠎,2
+Unit 2 Alphabetic Wordsigns Practice,i like apples but you like hot dogs,⠊⠀⠇⠊⠅⠑⠀⠁⠏⠏⠇⠑⠎⠀⠃⠥⠞⠀⠽⠕⠥⠀⠇⠊⠅⠑⠀⠓⠕⠞⠀⠙⠕⠛⠎,1
+Unit 2 Alphabetic Wordsigns Practice,will you do more just like i do,⠺⠀⠽⠀⠙⠀⠍⠀⠚⠀⠇⠀⠊⠀⠙,2
+Unit 2 Alphabetic Wordsigns Practice,will you do more just like i do,⠺⠊⠇⠇⠀⠽⠕⠥⠀⠙⠕⠀⠍⠕⠗⠑⠀⠚⠥⠎⠞⠀⠇⠊⠅⠑⠀⠊⠀⠙⠕,1
+Unit 2 Reading Workout,it takes knowledge to draw figures,⠭⠀⠞⠁⠅⠑⠎⠀⠅⠀⠞⠕⠀⠙⠗⠁⠺⠀⠋⠊⠛⠥⠗⠑⠎,2
+Unit 2 Reading Workout,it takes knowledge to draw figures,⠊⠞⠀⠞⠁⠅⠑⠎⠀⠅⠝⠕⠺⠇⠑⠙⠛⠑⠀⠞⠕⠀⠙⠗⠁⠺⠀⠋⠊⠛⠥⠗⠑⠎,1
+Unit 2 Reading Workout,we can try a trapezoid,⠺⠑⠀⠉⠀⠞⠗⠽⠀⠁⠀⠞⠗⠁⠏⠑⠵⠕⠊⠙,2
+Unit 2 Reading Workout,we can try a trapezoid,⠺⠑⠀⠉⠁⠝⠀⠞⠗⠽⠀⠁⠀⠞⠗⠁⠏⠑⠵⠕⠊⠙,1
+Unit 2 Reading Workout,it will take us a bit but i am quite sure we can do it,⠭⠀⠺⠀⠞⠁⠅⠑⠀⠥⠀⠁⠀⠃⠊⠞⠀⠃⠀⠊⠀⠁⠍⠀⠟⠀⠎⠥⠗⠑⠀⠺⠑⠀⠉⠀⠙⠀⠭,2
+Unit 2 Reading Workout,it will take us a bit but i am quite sure we can do it,⠊⠞⠀⠺⠊⠇⠇⠀⠞⠁⠅⠑⠀⠥⠎⠀⠁⠀⠃⠊⠞⠀⠃⠥⠞⠀⠊⠀⠁⠍⠀⠟⠥⠊⠞⠑⠀⠎⠥⠗⠑⠀⠺⠑⠀⠉⠁⠝⠀⠙⠕⠀⠊⠞,1
+Unit 2 Reading Workout,you just have to go from angle 1 to angle 2 so that you have a top,⠽⠀⠚⠀⠓⠀⠞⠕⠀⠛⠀⠋⠀⠁⠝⠛⠇⠑⠀⠼⠁⠀⠞⠕⠀⠁⠝⠛⠇⠑⠀⠼⠃⠀⠎⠀⠞⠀⠽⠀⠓⠀⠁⠀⠞⠕⠏,2
+Unit 2 Reading Workout,you just have to go from angle 1 to angle 2 so that you have a top,⠽⠕⠥⠀⠚⠥⠎⠞⠀⠓⠁⠧⠑⠀⠞⠕⠀⠛⠕⠀⠋⠗⠕⠍⠀⠁⠝⠛⠇⠑⠀⠼⠁⠀⠞⠕⠀⠁⠝⠛⠇⠑⠀⠼⠃⠀⠎⠕⠀⠞⠓⠁⠞⠀⠽⠕⠥⠀⠓⠁⠧⠑⠀⠁⠀⠞⠕⠏,1
+Unit 2 Reading Workout,every angle has to have a side as well,⠑⠀⠁⠝⠛⠇⠑⠀⠓⠁⠎⠀⠞⠕⠀⠓⠀⠁⠀⠎⠊⠙⠑⠀⠵⠀⠺⠑⠇⠇,2
+Unit 2 Reading Workout,every angle has to have a side as well,⠑⠧⠑⠗⠽⠀⠁⠝⠛⠇⠑⠀⠓⠁⠎⠀⠞⠕⠀⠓⠁⠧⠑⠀⠁⠀⠎⠊⠙⠑⠀⠁⠎⠀⠺⠑⠇⠇,1
+Unit 2 Reading Workout,2 more to go,⠼⠃⠀⠍⠀⠞⠕⠀⠛,2
+Unit 2 Reading Workout,2 more to go,⠼⠃⠀⠍⠕⠗⠑⠀⠞⠕⠀⠛⠕,1
+Unit 2 Reading Workout,it is not very level,⠭⠀⠊⠎⠀⠝⠀⠧⠀⠇⠑⠧⠑⠇,2
+Unit 2 Reading Workout,it is not very level,⠊⠞⠀⠊⠎⠀⠝⠕⠞⠀⠧⠑⠗⠽⠀⠇⠑⠧⠑⠇,1
+Unit 2 Reading Workout,it looks rather like a flat box,⠭⠀⠇⠕⠕⠅⠎⠀⠗⠀⠇⠀⠁⠀⠋⠇⠁⠞⠀⠃⠕⠭,2
+Unit 2 Reading Workout,it looks rather like a flat box,⠊⠞⠀⠇⠕⠕⠅⠎⠀⠗⠁⠞⠓⠑⠗⠀⠇⠊⠅⠑⠀⠁⠀⠋⠇⠁⠞⠀⠃⠕⠭,1
+Unit 2 Reading Workout,no worries,⠝⠕⠀⠺⠕⠗⠗⠊⠑⠎,1
+Unit 2 Reading Workout,people will like it anyway,⠏⠀⠺⠀⠇⠀⠭⠀⠁⠝⠽⠺⠁⠽,2
+Unit 2 Reading Workout,people will like it anyway,⠏⠑⠕⠏⠇⠑⠀⠺⠊⠇⠇⠀⠇⠊⠅⠑⠀⠊⠞⠀⠁⠝⠽⠺⠁⠽,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",the dogs go for rides with people and have lots of fun,⠮⠀⠙⠕⠛⠎⠀⠛⠀⠿⠀⠗⠊⠙⠑⠎⠀⠾⠀⠏⠀⠯⠀⠓⠀⠇⠕⠞⠎⠀⠷⠀⠋⠥⠝,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",the dogs go for rides with people and have lots of fun,⠞⠓⠑⠀⠙⠕⠛⠎⠀⠛⠕⠀⠋⠕⠗⠀⠗⠊⠙⠑⠎⠀⠺⠊⠞⠓⠀⠏⠑⠕⠏⠇⠑⠀⠁⠝⠙⠀⠓⠁⠧⠑⠀⠇⠕⠞⠎⠀⠕⠋⠀⠋⠥⠝,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",randy foregoes therapy and withdraws to the sofa,⠗⠯⠽⠀⠿⠑⠛⠕⠑⠎⠀⠮⠗⠁⠏⠽⠀⠯⠀⠾⠙⠗⠁⠺⠎⠀⠞⠕⠀⠮⠀⠎⠷⠁,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",randy foregoes therapy and withdraws to the sofa,⠗⠁⠝⠙⠽⠀⠋⠕⠗⠑⠛⠕⠑⠎⠀⠞⠓⠑⠗⠁⠏⠽⠀⠁⠝⠙⠀⠺⠊⠞⠓⠙⠗⠁⠺⠎⠀⠞⠕⠀⠞⠓⠑⠀⠎⠕⠋⠁,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",hand,⠓⠯,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",hand,⠓⠁⠝⠙,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",form,⠿⠍,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",form,⠋⠕⠗⠍,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",off,⠷⠋,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",off,⠕⠋⠋,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",then,⠮⠝,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",then,⠞⠓⠑⠝,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",withdrew,⠾⠙⠗⠑⠺,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",withdrew,⠺⠊⠞⠓⠙⠗⠑⠺,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",grandma,⠛⠗⠯⠍⠁,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",grandma,⠛⠗⠁⠝⠙⠍⠁,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",effort,⠑⠋⠿⠞,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",effort,⠑⠋⠋⠕⠗⠞,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",proof,⠏⠗⠕⠷,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",proof,⠏⠗⠕⠕⠋,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",other,⠕⠮⠗,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",other,⠕⠞⠓⠑⠗,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",withhold,⠾⠓⠕⠇⠙,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",withhold,⠺⠊⠞⠓⠓⠕⠇⠙,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",demand,⠙⠑⠍⠯,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",demand,⠙⠑⠍⠁⠝⠙,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",afford,⠁⠋⠿⠙,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",afford,⠁⠋⠋⠕⠗⠙,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",soft,⠎⠷⠞,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",soft,⠎⠕⠋⠞,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",theme,⠮⠍⠑,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",theme,⠞⠓⠑⠍⠑,1
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",withal,⠾⠁⠇,2
+"Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",withal,⠺⠊⠞⠓⠁⠇,1
+"Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",Dan Brady,⠠⠙⠁⠝⠀⠠⠃⠗⠁⠙⠽,1
+"Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",BIG SALE,⠠⠠⠃⠊⠛⠀⠠⠠⠎⠁⠇⠑,1
+"Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",The quiz is next week.,⠠⠮⠀⠟⠥⠊⠵⠀⠊⠎⠀⠝⠑⠭⠞⠀⠺⠑⠑⠅⠲,2
+"Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",The quiz is next week.,⠠⠞⠓⠑⠀⠟⠥⠊⠵⠀⠊⠎⠀⠝⠑⠭⠞⠀⠺⠑⠑⠅⠲,1
+"Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",Can I have a hot dog?,⠠⠉⠀⠠⠊⠀⠓⠀⠁⠀⠓⠕⠞⠀⠙⠕⠛⠦,2
+"Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",Can I have a hot dog?,⠠⠉⠁⠝⠀⠠⠊⠀⠓⠁⠧⠑⠀⠁⠀⠓⠕⠞⠀⠙⠕⠛⠦,1
+"Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",Hey! The score is a tie!,⠠⠓⠑⠽⠖⠀⠠⠮⠀⠎⠉⠕⠗⠑⠀⠊⠎⠀⠁⠀⠞⠊⠑⠖,2
+"Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",Hey! The score is a tie!,⠠⠓⠑⠽⠖⠀⠠⠞⠓⠑⠀⠎⠉⠕⠗⠑⠀⠊⠎⠀⠁⠀⠞⠊⠑⠖,1
+Unit 3 Practice,Can we have soft cookies with milk?,⠠⠉⠀⠺⠑⠀⠓⠀⠎⠷⠞⠀⠉⠕⠕⠅⠊⠑⠎⠀⠾⠀⠍⠊⠇⠅⠦,2
+Unit 3 Practice,Can we have soft cookies with milk?,⠠⠉⠁⠝⠀⠺⠑⠀⠓⠁⠧⠑⠀⠎⠕⠋⠞⠀⠉⠕⠕⠅⠊⠑⠎⠀⠺⠊⠞⠓⠀⠍⠊⠇⠅⠦,1
+Unit 3 Practice,The book fell off the desk with a boom!,⠠⠮⠀⠃⠕⠕⠅⠀⠋⠑⠇⠇⠀⠷⠋⠀⠮⠀⠙⠑⠎⠅⠀⠾⠀⠁⠀⠃⠕⠕⠍⠖,2
+Unit 3 Practice,The book fell off the desk with a boom!,⠠⠞⠓⠑⠀⠃⠕⠕⠅⠀⠋⠑⠇⠇⠀⠕⠋⠋⠀⠞⠓⠑⠀⠙⠑⠎⠅⠀⠺⠊⠞⠓⠀⠁⠀⠃⠕⠕⠍⠖,1
+Unit 3 Practice,My brother gathers twigs for the fire.,⠠⠍⠽⠀⠃⠗⠕⠮⠗⠀⠛⠁⠮⠗⠎⠀⠞⠺⠊⠛⠎⠀⠿⠀⠮⠀⠋⠊⠗⠑⠲,2
+Unit 3 Practice,My brother gathers twigs for the fire.,⠠⠍⠽⠀⠃⠗⠕⠞⠓⠑⠗⠀⠛⠁⠞⠓⠑⠗⠎⠀⠞⠺⠊⠛⠎⠀⠋⠕⠗⠀⠞⠓⠑⠀⠋⠊⠗⠑⠲,1
+Unit 3 Practice,I told you to SIT!,⠠⠊⠀⠞⠕⠇⠙⠀⠽⠀⠞⠕⠀⠠⠠⠎⠊⠞⠖,2
+Unit 3 Practice,I told you to SIT!,⠠⠊⠀⠞⠕⠇⠙⠀⠽⠕⠥⠀⠞⠕⠀⠠⠠⠎⠊⠞⠖,1
+Unit 3 Practice,"Can you call me?
+I will wait for you.","⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦
+⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲",2
+Unit 3 Practice,"Can you call me?
+I will wait for you.","⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦
+⠠⠊⠀⠺⠊⠇⠇⠀⠺⠁⠊⠞⠀⠋⠕⠗⠀⠽⠕⠥⠲",1
+Unit 3 Practice,I put a bandage on my hand.,⠠⠊⠀⠏⠥⠞⠀⠁⠀⠃⠯⠁⠛⠑⠀⠕⠝⠀⠍⠽⠀⠓⠯⠲,2
+Unit 3 Practice,I put a bandage on my hand.,⠠⠊⠀⠏⠥⠞⠀⠁⠀⠃⠁⠝⠙⠁⠛⠑⠀⠕⠝⠀⠍⠽⠀⠓⠁⠝⠙⠲,1
+Unit 3 Practice,California is my home.,⠠⠉⠁⠇⠊⠿⠝⠊⠁⠀⠊⠎⠀⠍⠽⠀⠓⠕⠍⠑⠲,2
+Unit 3 Practice,California is my home.,⠠⠉⠁⠇⠊⠋⠕⠗⠝⠊⠁⠀⠊⠎⠀⠍⠽⠀⠓⠕⠍⠑⠲,1
+Unit 3 Reading Workout,A lot of people have bad attitudes!,⠠⠁⠀⠇⠕⠞⠀⠷⠀⠏⠀⠓⠀⠃⠁⠙⠀⠁⠞⠞⠊⠞⠥⠙⠑⠎⠖,2
+Unit 3 Reading Workout,A lot of people have bad attitudes!,⠠⠁⠀⠇⠕⠞⠀⠕⠋⠀⠏⠑⠕⠏⠇⠑⠀⠓⠁⠧⠑⠀⠃⠁⠙⠀⠁⠞⠞⠊⠞⠥⠙⠑⠎⠖,1
+Unit 3 Reading Workout,They just go off with no respect for others.,⠠⠮⠽⠀⠚⠀⠛⠀⠷⠋⠀⠾⠀⠝⠕⠀⠗⠑⠎⠏⠑⠉⠞⠀⠿⠀⠕⠮⠗⠎⠲,2
+Unit 3 Reading Workout,Do they worry?,⠠⠙⠀⠮⠽⠀⠺⠕⠗⠗⠽⠦,2
+Unit 3 Reading Workout,Do they worry?,⠠⠙⠕⠀⠞⠓⠑⠽⠀⠺⠕⠗⠗⠽⠦,1
+Unit 3 Reading Workout,Do they make an effort?,⠠⠙⠀⠮⠽⠀⠍⠁⠅⠑⠀⠁⠝⠀⠑⠋⠿⠞⠦,2
+Unit 3 Reading Workout,Do they make an effort?,⠠⠙⠕⠀⠞⠓⠑⠽⠀⠍⠁⠅⠑⠀⠁⠝⠀⠑⠋⠋⠕⠗⠞⠦,1
+Unit 3 Reading Workout,Do they bother to try?,⠠⠙⠀⠮⠽⠀⠃⠕⠮⠗⠀⠞⠕⠀⠞⠗⠽⠦,2
+Unit 3 Reading Workout,Do they bother to try?,⠠⠙⠕⠀⠞⠓⠑⠽⠀⠃⠕⠞⠓⠑⠗⠀⠞⠕⠀⠞⠗⠽⠦,1
+Unit 3 Reading Workout,I demand rules for daily life!,⠠⠊⠀⠙⠑⠍⠯⠀⠗⠥⠇⠑⠎⠀⠿⠀⠙⠁⠊⠇⠽⠀⠇⠊⠋⠑⠖,2
+Unit 3 Reading Workout,I demand rules for daily life!,⠠⠊⠀⠙⠑⠍⠁⠝⠙⠀⠗⠥⠇⠑⠎⠀⠋⠕⠗⠀⠙⠁⠊⠇⠽⠀⠇⠊⠋⠑⠖,1
+Unit 3 Reading Workout,1. Do not withhold a smile.,⠼⠁⠲⠀⠠⠙⠀⠝⠀⠾⠓⠕⠇⠙⠀⠁⠀⠎⠍⠊⠇⠑⠲,2
+Unit 3 Reading Workout,1. Do not withhold a smile.,⠼⠁⠲⠀⠠⠙⠕⠀⠝⠕⠞⠀⠺⠊⠞⠓⠓⠕⠇⠙⠀⠁⠀⠎⠍⠊⠇⠑⠲,1
+Unit 3 Reading Workout,2. Say hello or wave a hand.,⠼⠃⠲⠀⠠⠎⠁⠽⠀⠓⠑⠇⠇⠕⠀⠕⠗⠀⠺⠁⠧⠑⠀⠁⠀⠓⠯⠲,2
+Unit 3 Reading Workout,2. Say hello or wave a hand.,⠼⠃⠲⠀⠠⠎⠁⠽⠀⠓⠑⠇⠇⠕⠀⠕⠗⠀⠺⠁⠧⠑⠀⠁⠀⠓⠁⠝⠙⠲,1
+Unit 3 Reading Workout,3. Make an effort.,⠼⠉⠲⠀⠠⠍⠁⠅⠑⠀⠁⠝⠀⠑⠋⠿⠞⠲,2
+Unit 3 Reading Workout,3. Make an effort.,⠼⠉⠲⠀⠠⠍⠁⠅⠑⠀⠁⠝⠀⠑⠋⠋⠕⠗⠞⠲,1
+Unit 3 Reading Workout,4. And make sure to look happy!,⠼⠙⠲⠀⠠⠯⠀⠍⠁⠅⠑⠀⠎⠥⠗⠑⠀⠞⠕⠀⠇⠕⠕⠅⠀⠓⠁⠏⠏⠽⠖,2
+Unit 3 Reading Workout,4. And make sure to look happy!,⠼⠙⠲⠀⠠⠁⠝⠙⠀⠍⠁⠅⠑⠀⠎⠥⠗⠑⠀⠞⠕⠀⠇⠕⠕⠅⠀⠓⠁⠏⠏⠽⠖,1
+Unit 3 Reading Workout,We will pull it off if we do not forget the rules.,⠠⠺⠑⠀⠺⠀⠏⠥⠇⠇⠀⠭⠀⠷⠋⠀⠊⠋⠀⠺⠑⠀⠙⠀⠝⠀⠿⠛⠑⠞⠀⠮⠀⠗⠥⠇⠑⠎⠲,2
+Unit 3 Reading Workout,We will pull it off if we do not forget the rules.,⠠⠺⠑⠀⠺⠊⠇⠇⠀⠏⠥⠇⠇⠀⠊⠞⠀⠕⠋⠋⠀⠊⠋⠀⠺⠑⠀⠙⠕⠀⠝⠕⠞⠀⠋⠕⠗⠛⠑⠞⠀⠞⠓⠑⠀⠗⠥⠇⠑⠎⠲,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",5+6,⠼⠑⠐⠖⠼⠋,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$5+6$,⠼⠑⠐⠖⠼⠋,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",10-2,⠼⠁⠚⠐⠤⠼⠃,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",100x52,⠼⠁⠚⠚⠐⠦⠼⠑⠃,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",7∙8,⠼⠛⠐⠲⠼⠓,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",25÷5,⠼⠃⠑⠐⠌⠼⠑,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$25\div5$,⠼⠃⠑⠐⠌⠼⠑,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",9=5+4,⠼⠊⠀⠐⠶⠀⠼⠑⠐⠖⠼⠙,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$9=5+4$,⠼⠊⠀⠐⠶⠀⠼⠑⠐⠖⠼⠙,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",24∙8=,⠼⠃⠙⠐⠲⠼⠓⠀⠐⠶,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",33÷3=11,⠼⠉⠉⠐⠌⠼⠉⠀⠐⠶⠀⠼⠁⠁,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$33\div3=11$,⠼⠉⠉⠐⠌⠼⠉⠀⠐⠶⠀⠼⠁⠁,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",true or false 6x6<38,⠞⠗⠥⠑⠀⠕⠗⠀⠋⠁⠇⠎⠑⠀⠼⠋⠐⠦⠼⠋⠀⠈⠣⠀⠼⠉⠓,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",true or false $6x6<38$,⠞⠗⠥⠑⠀⠕⠗⠀⠋⠁⠇⠎⠑⠀⠼⠋⠐⠦⠼⠋⠀⠈⠣⠀⠼⠉⠓,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",a+3>7,⠁⠐⠖⠼⠉⠀⠈⠜⠀⠼⠛,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$a+3>7$,⠁⠐⠖⠼⠉⠀⠈⠜⠀⠼⠛,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",||||| |||,⠸⠸⠸⠸⠸⠀⠸⠸⠸,2
+Unit 4 Signs of Operation and Comparison Practice,59+72 = 131,⠼⠑⠊⠐⠖⠼⠛⠃⠀⠐⠶⠀⠼⠁⠉⠁,1
+Unit 4 Signs of Operation and Comparison Practice,$59+72 = 131$,⠼⠑⠊⠐⠖⠼⠛⠃⠀⠐⠶⠀⠼⠁⠉⠁,1
+Unit 4 Signs of Operation and Comparison Practice,27-15 > 10,⠼⠃⠛⠐⠤⠼⠁⠑⠀⠈⠜⠀⠼⠁⠚,2
+Unit 4 Signs of Operation and Comparison Practice,$27-15 > 10$,⠼⠃⠛⠐⠤⠼⠁⠑⠀⠈⠜⠀⠼⠁⠚,2
+Unit 4 Signs of Operation and Comparison Practice,2 < 7,⠼⠃⠀⠈⠣⠀⠼⠛,1
+Unit 4 Signs of Operation and Comparison Practice,$2 < 7$,⠼⠃⠀⠈⠣⠀⠼⠛,1
+Unit 4 Signs of Operation and Comparison Practice,6x4 > 20,⠼⠋⠐⠦⠼⠙⠀⠈⠜⠀⠼⠃⠚,2
+Unit 4 Signs of Operation and Comparison Practice,$6x4 > 20$,⠼⠋⠐⠦⠼⠙⠀⠈⠜⠀⠼⠃⠚,2
+Unit 4 Signs of Operation and Comparison Practice,8x4 = 32,⠼⠓⠐⠦⠼⠙⠀⠐⠶⠀⠼⠉⠃,2
+Unit 4 Signs of Operation and Comparison Practice,$8x4 = 32$,⠼⠓⠐⠦⠼⠙⠀⠐⠶⠀⠼⠉⠃,2
+Unit 4 Signs of Operation and Comparison Practice,9÷3 = 3,⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉,1
+Unit 4 Signs of Operation and Comparison Practice,$9\div3 = 3$,⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉,1
+Unit 4 Signs of Operation and Comparison Practice,4 = 16÷4,⠼⠙⠀⠐⠶⠀⠼⠁⠋⠐⠌⠼⠙,1
+Unit 4 Signs of Operation and Comparison Practice,$4 = 16\div4$,⠼⠙⠀⠐⠶⠀⠼⠁⠋⠐⠌⠼⠙,1
+Unit 4 Signs of Operation and Comparison Practice,7 = 11-4,⠼⠛⠀⠐⠶⠀⠼⠁⠁⠐⠤⠼⠙,2
+Unit 4 Signs of Operation and Comparison Practice,$7 = 11-4$,⠼⠛⠀⠐⠶⠀⠼⠁⠁⠐⠤⠼⠙,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],"The mural is crimson, beige, and blue.",⠠⠮⠀⠍⠥⠗⠁⠇⠀⠊⠎⠀⠉⠗⠊⠍⠎⠕⠝⠂⠀⠃⠑⠊⠛⠑⠂⠀⠯⠀⠃⠇⠥⠑⠲,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],"The mural is crimson, beige, and blue.",⠠⠞⠓⠑⠀⠍⠥⠗⠁⠇⠀⠊⠎⠀⠉⠗⠊⠍⠎⠕⠝⠂⠀⠃⠑⠊⠛⠑⠂⠀⠁⠝⠙⠀⠃⠇⠥⠑⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],I've got Mimi's cold.,⠠⠊⠄⠧⠑⠀⠛⠕⠞⠀⠠⠍⠊⠍⠊⠄⠎⠀⠉⠕⠇⠙⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],"""Hey, that is not fair!"" he yelled.",⠦⠠⠓⠑⠽⠂⠀⠞⠀⠊⠎⠀⠝⠀⠋⠁⠊⠗⠖⠴⠀⠓⠑⠀⠽⠑⠇⠇⠫⠲,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],"""Hey, that is not fair!"" he yelled.",⠦⠠⠓⠑⠽⠂⠀⠞⠓⠁⠞⠀⠊⠎⠀⠝⠕⠞⠀⠋⠁⠊⠗⠖⠴⠀⠓⠑⠀⠽⠑⠇⠇⠑⠙⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],Bob makes a pass; we score.,⠠⠃⠕⠃⠀⠍⠁⠅⠑⠎⠀⠁⠀⠏⠁⠎⠎⠆⠀⠺⠑⠀⠎⠉⠕⠗⠑⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],"Items: hat, pants, and jacket.",⠠⠊⠞⠑⠍⠎⠒⠀⠓⠁⠞⠂⠀⠏⠁⠝⠞⠎⠂⠀⠯⠀⠚⠁⠉⠅⠑⠞⠲,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],"Items: hat, pants, and jacket.",⠠⠊⠞⠑⠍⠎⠒⠀⠓⠁⠞⠂⠀⠏⠁⠝⠞⠎⠂⠀⠁⠝⠙⠀⠚⠁⠉⠅⠑⠞⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],It is 8:30.,⠠⠭⠀⠊⠎⠀⠼⠓⠒⠼⠉⠚⠲,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],It is 8:30.,⠠⠊⠞⠀⠊⠎⠀⠼⠓⠒⠼⠉⠚⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],We have a two-level home.,⠠⠺⠑⠀⠓⠀⠁⠀⠞⠺⠕⠤⠇⠑⠧⠑⠇⠀⠓⠕⠍⠑⠲,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],We have a two-level home.,⠠⠺⠑⠀⠓⠁⠧⠑⠀⠁⠀⠞⠺⠕⠤⠇⠑⠧⠑⠇⠀⠓⠕⠍⠑⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],Look at pages 5-7.,⠠⠇⠕⠕⠅⠀⠁⠞⠀⠏⠁⠛⠑⠎⠀⠼⠑⠤⠼⠛⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],I can tell you but…,⠠⠊⠀⠉⠀⠞⠑⠇⠇⠀⠽⠀⠃⠲⠲⠲,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],I can tell you but…,⠠⠊⠀⠉⠁⠝⠀⠞⠑⠇⠇⠀⠽⠕⠥⠀⠃⠥⠞⠲⠲⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],I can't eat it all.,⠠⠊⠀⠉⠄⠞⠀⠑⠁⠞⠀⠭⠀⠁⠇⠇⠲,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],I can't eat it all.,⠠⠊⠀⠉⠁⠝⠄⠞⠀⠑⠁⠞⠀⠊⠞⠀⠁⠇⠇⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],It's a very nice hat.,⠠⠭⠄⠎⠀⠁⠀⠧⠀⠝⠊⠉⠑⠀⠓⠁⠞⠲,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],It's a very nice hat.,⠠⠊⠞⠄⠎⠀⠁⠀⠧⠑⠗⠽⠀⠝⠊⠉⠑⠀⠓⠁⠞⠲,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],That'll do it!,⠠⠞⠄⠇⠇⠀⠙⠀⠭⠖,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],"""If I say 'go,' we run for it!""",⠦⠠⠊⠋⠀⠠⠊⠀⠎⠁⠽⠀⠠⠦⠛⠂⠠⠴⠀⠺⠑⠀⠗⠥⠝⠀⠿⠀⠭⠖⠴,2
+Unit 5 More Single Cell Punctuation Practice,"""It's not my fault!""",⠦⠠⠭⠄⠎⠀⠝⠀⠍⠽⠀⠋⠁⠥⠇⠞⠖⠴,2
+Unit 5 More Single Cell Punctuation Practice,"""It's not my fault!""",⠦⠠⠊⠞⠄⠎⠀⠝⠕⠞⠀⠍⠽⠀⠋⠁⠥⠇⠞⠖⠴,1
+Unit 5 More Single Cell Punctuation Practice,It is Andy's turn to bat.,⠠⠭⠀⠊⠎⠀⠠⠯⠽⠄⠎⠀⠞⠥⠗⠝⠀⠞⠕⠀⠃⠁⠞⠲,2
+Unit 5 More Single Cell Punctuation Practice,It is Andy's turn to bat.,⠠⠊⠞⠀⠊⠎⠀⠠⠁⠝⠙⠽⠄⠎⠀⠞⠥⠗⠝⠀⠞⠕⠀⠃⠁⠞⠲,1
+Unit 5 More Single Cell Punctuation Practice,It's a free-for-all!,⠠⠭⠄⠎⠀⠁⠀⠋⠗⠑⠑⠤⠿⠤⠁⠇⠇⠖,2
+Unit 5 More Single Cell Punctuation Practice,It's a free-for-all!,⠠⠊⠞⠄⠎⠀⠁⠀⠋⠗⠑⠑⠤⠋⠕⠗⠤⠁⠇⠇⠖,1
+Unit 5 More Single Cell Punctuation Practice,"The room gets gray, and the music dawns...",⠠⠮⠀⠗⠕⠕⠍⠀⠛⠑⠞⠎⠀⠛⠗⠁⠽⠂⠀⠯⠀⠮⠀⠍⠥⠎⠊⠉⠀⠙⠁⠺⠝⠎⠲⠲⠲,2
+Unit 5 More Single Cell Punctuation Practice,"The room gets gray, and the music dawns...",⠠⠞⠓⠑⠀⠗⠕⠕⠍⠀⠛⠑⠞⠎⠀⠛⠗⠁⠽⠂⠀⠁⠝⠙⠀⠞⠓⠑⠀⠍⠥⠎⠊⠉⠀⠙⠁⠺⠝⠎⠲⠲⠲,1
+Unit 5 More Single Cell Punctuation Practice,I have a big exam; I can't get to sleep.,⠠⠊⠀⠓⠀⠁⠀⠃⠊⠛⠀⠑⠭⠁⠍⠆⠀⠠⠊⠀⠉⠄⠞⠀⠛⠑⠞⠀⠞⠕⠀⠎⠇⠑⠑⠏⠲,2
+Unit 5 More Single Cell Punctuation Practice,I have a big exam; I can't get to sleep.,⠠⠊⠀⠓⠁⠧⠑⠀⠁⠀⠃⠊⠛⠀⠑⠭⠁⠍⠆⠀⠠⠊⠀⠉⠁⠝⠄⠞⠀⠛⠑⠞⠀⠞⠕⠀⠎⠇⠑⠑⠏⠲,1
+Unit 5 More Single Cell Punctuation Practice,We won 4-1.,⠠⠺⠑⠀⠺⠕⠝⠀⠼⠙⠤⠼⠁⠲,1
+Unit 5 More Single Cell Punctuation Practice,"""Look up!""",⠦⠠⠇⠕⠕⠅⠀⠥⠏⠖⠴,1
+Unit 5 More Single Cell Punctuation Practice,We will go at 2:00.,⠠⠺⠑⠀⠺⠀⠛⠀⠁⠞⠀⠼⠃⠒⠼⠚⠚⠲,2
+Unit 5 More Single Cell Punctuation Practice,We will go at 2:00.,⠠⠺⠑⠀⠺⠊⠇⠇⠀⠛⠕⠀⠁⠞⠀⠼⠃⠒⠼⠚⠚⠲,1
+Unit 5 Shortform Words (First Two Letters) [UEB § 10.9],I will call my friend again after a little bit.,⠠⠊⠀⠺⠀⠉⠁⠇⠇⠀⠍⠽⠀⠋⠗⠀⠁⠛⠀⠁⠋⠀⠁⠀⠇⠇⠀⠃⠊⠞⠲,2
+Unit 5 Shortform Words (First Two Letters) [UEB § 10.9],I will call my friend again after a little bit.,⠠⠊⠀⠺⠊⠇⠇⠀⠉⠁⠇⠇⠀⠍⠽⠀⠋⠗⠊⠑⠝⠙⠀⠁⠛⠁⠊⠝⠀⠁⠋⠞⠑⠗⠀⠁⠀⠇⠊⠞⠞⠇⠑⠀⠃⠊⠞⠲,1
+Unit 5 Shortform Words (First Two Letters) [UEB § 10.9],According to the news we will have either sun or fog.,⠠⠁⠉⠀⠞⠕⠀⠮⠀⠝⠑⠺⠎⠀⠺⠑⠀⠺⠀⠓⠀⠑⠊⠀⠎⠥⠝⠀⠕⠗⠀⠋⠕⠛⠲,2
+Unit 5 Shortform Words (First Two Letters) [UEB § 10.9],According to the news we will have either sun or fog.,⠠⠁⠉⠉⠕⠗⠙⠊⠝⠛⠀⠞⠕⠀⠞⠓⠑⠀⠝⠑⠺⠎⠀⠺⠑⠀⠺⠊⠇⠇⠀⠓⠁⠧⠑⠀⠑⠊⠞⠓⠑⠗⠀⠎⠥⠝⠀⠕⠗⠀⠋⠕⠛⠲,1
+Unit 5 Shortform Words (First Two Letters) [UEB § 10.9],It is cold and it is also about to hail.,⠠⠭⠀⠊⠎⠀⠉⠕⠇⠙⠀⠯⠀⠭⠀⠊⠎⠀⠁⠇⠀⠁⠃⠀⠞⠕⠀⠓⠁⠊⠇⠲,2
+Unit 5 Shortform Words (First Two Letters) [UEB § 10.9],It is cold and it is also about to hail.,⠠⠊⠞⠀⠊⠎⠀⠉⠕⠇⠙⠀⠁⠝⠙⠀⠊⠞⠀⠊⠎⠀⠁⠇⠎⠕⠀⠁⠃⠕⠥⠞⠀⠞⠕⠀⠓⠁⠊⠇⠲,1
+Unit 5 Shortform Words (First Two Letters) [UEB § 10.9],My boyfriend is blind.,⠠⠍⠽⠀⠃⠕⠽⠋⠗⠀⠊⠎⠀⠃⠇⠲,2
+Unit 5 Shortform Words (First Two Letters) [UEB § 10.9],My boyfriend is blind.,⠠⠍⠽⠀⠃⠕⠽⠋⠗⠊⠑⠝⠙⠀⠊⠎⠀⠃⠇⠊⠝⠙⠲,1
+Unit 5 Shortform Words Practice,"After I get up, I will eat.",⠠⠁⠋⠀⠠⠊⠀⠛⠑⠞⠀⠥⠏⠂⠀⠠⠊⠀⠺⠀⠑⠁⠞⠲,2
+Unit 5 Shortform Words Practice,"After I get up, I will eat.",⠠⠁⠋⠞⠑⠗⠀⠠⠊⠀⠛⠑⠞⠀⠥⠏⠂⠀⠠⠊⠀⠺⠊⠇⠇⠀⠑⠁⠞⠲,1
+Unit 5 Shortform Words Practice,We will visit my friend that is blind at either 1:00 or 2:00.,⠠⠺⠑⠀⠺⠀⠧⠊⠎⠊⠞⠀⠍⠽⠀⠋⠗⠀⠞⠀⠊⠎⠀⠃⠇⠀⠁⠞⠀⠑⠊⠀⠼⠁⠒⠼⠚⠚⠀⠕⠗⠀⠼⠃⠒⠼⠚⠚⠲,2
+Unit 5 Shortform Words Practice,We will visit my friend that is blind at either 1:00 or 2:00.,⠠⠺⠑⠀⠺⠊⠇⠇⠀⠧⠊⠎⠊⠞⠀⠍⠽⠀⠋⠗⠊⠑⠝⠙⠀⠞⠓⠁⠞⠀⠊⠎⠀⠃⠇⠊⠝⠙⠀⠁⠞⠀⠑⠊⠞⠓⠑⠗⠀⠼⠁⠒⠼⠚⠚⠀⠕⠗⠀⠼⠃⠒⠼⠚⠚⠲,1
+Unit 5 Shortform Words Practice,Is it about 12:00?,⠠⠊⠎⠀⠭⠀⠁⠃⠀⠼⠁⠃⠒⠼⠚⠚⠦,2
+Unit 5 Shortform Words Practice,Is it about 12:00?,⠠⠊⠎⠀⠊⠞⠀⠁⠃⠕⠥⠞⠀⠼⠁⠃⠒⠼⠚⠚⠦,1
+Unit 5 Shortform Words Practice,"The sun will rise again, according to my mom.",⠠⠮⠀⠎⠥⠝⠀⠺⠀⠗⠊⠎⠑⠀⠁⠛⠂⠀⠁⠉⠀⠞⠕⠀⠍⠽⠀⠍⠕⠍⠲,2
+Unit 5 Shortform Words Practice,"The sun will rise again, according to my mom.",⠠⠞⠓⠑⠀⠎⠥⠝⠀⠺⠊⠇⠇⠀⠗⠊⠎⠑⠀⠁⠛⠁⠊⠝⠂⠀⠁⠉⠉⠕⠗⠙⠊⠝⠛⠀⠞⠕⠀⠍⠽⠀⠍⠕⠍⠲,1
+Unit 5 Shortform Words Practice,The moon is about as little as it can get.,⠠⠮⠀⠍⠕⠕⠝⠀⠊⠎⠀⠁⠃⠀⠵⠀⠇⠇⠀⠵⠀⠭⠀⠉⠀⠛⠑⠞⠲,2
+Unit 5 Shortform Words Practice,The moon is about as little as it can get.,⠠⠞⠓⠑⠀⠍⠕⠕⠝⠀⠊⠎⠀⠁⠃⠕⠥⠞⠀⠁⠎⠀⠇⠊⠞⠞⠇⠑⠀⠁⠎⠀⠊⠞⠀⠉⠁⠝⠀⠛⠑⠞⠲,1
+Unit 5 Reading Workout ATOS 6.5,"According to records, Randy the Candy Man made sweets about 100 eons ago.",⠠⠁⠉⠀⠞⠕⠀⠗⠑⠉⠕⠗⠙⠎⠂⠀⠠⠗⠯⠽⠀⠮⠀⠠⠉⠯⠽⠀⠠⠍⠁⠝⠀⠍⠁⠙⠑⠀⠎⠺⠑⠑⠞⠎⠀⠁⠃⠀⠼⠁⠚⠚⠀⠑⠕⠝⠎⠀⠁⠛⠕⠲,2
+Unit 5 Reading Workout ATOS 6.5,"According to records, Randy the Candy Man made sweets about 100 eons ago.",⠠⠁⠉⠉⠕⠗⠙⠊⠝⠛⠀⠞⠕⠀⠗⠑⠉⠕⠗⠙⠎⠂⠀⠠⠗⠁⠝⠙⠽⠀⠞⠓⠑⠀⠠⠉⠁⠝⠙⠽⠀⠠⠍⠁⠝⠀⠍⠁⠙⠑⠀⠎⠺⠑⠑⠞⠎⠀⠁⠃⠕⠥⠞⠀⠼⠁⠚⠚⠀⠑⠕⠝⠎⠀⠁⠛⠕⠲,1
+Unit 5 Reading Workout ATOS 6.5,He sold them to all the boys and girls of the village.,⠠⠓⠑⠀⠎⠕⠇⠙⠀⠮⠍⠀⠞⠕⠀⠁⠇⠇⠀⠮⠀⠃⠕⠽⠎⠀⠯⠀⠛⠊⠗⠇⠎⠀⠷⠀⠮⠀⠧⠊⠇⠇⠁⠛⠑⠲,2
+Unit 5 Reading Workout ATOS 6.5,He sold them to all the boys and girls of the village.,⠠⠓⠑⠀⠎⠕⠇⠙⠀⠞⠓⠑⠍⠀⠞⠕⠀⠁⠇⠇⠀⠞⠓⠑⠀⠃⠕⠽⠎⠀⠁⠝⠙⠀⠛⠊⠗⠇⠎⠀⠕⠋⠀⠞⠓⠑⠀⠧⠊⠇⠇⠁⠛⠑⠲,1
+Unit 5 Reading Workout ATOS 6.5,He made the candy from a recipe that he hid from the village people.,⠠⠓⠑⠀⠍⠁⠙⠑⠀⠮⠀⠉⠯⠽⠀⠋⠀⠁⠀⠗⠑⠉⠊⠏⠑⠀⠞⠀⠓⠑⠀⠓⠊⠙⠀⠋⠀⠮⠀⠧⠊⠇⠇⠁⠛⠑⠀⠏⠲,2
+Unit 5 Reading Workout ATOS 6.5,He made the candy from a recipe that he hid from the village people.,⠠⠓⠑⠀⠍⠁⠙⠑⠀⠞⠓⠑⠀⠉⠁⠝⠙⠽⠀⠋⠗⠕⠍⠀⠁⠀⠗⠑⠉⠊⠏⠑⠀⠞⠓⠁⠞⠀⠓⠑⠀⠓⠊⠙⠀⠋⠗⠕⠍⠀⠞⠓⠑⠀⠧⠊⠇⠇⠁⠛⠑⠀⠏⠑⠕⠏⠇⠑⠲,1
+Unit 5 Reading Workout ATOS 6.5,He also withheld it from friends and did not let family see it either.,⠠⠓⠑⠀⠁⠇⠀⠾⠓⠑⠇⠙⠀⠭⠀⠋⠀⠋⠗⠎⠀⠯⠀⠙⠊⠙⠀⠝⠀⠇⠑⠞⠀⠋⠁⠍⠊⠇⠽⠀⠎⠑⠑⠀⠭⠀⠑⠊⠲,2
+Unit 5 Reading Workout ATOS 6.5,He also withheld it from friends and did not let family see it either.,⠠⠓⠑⠀⠁⠇⠎⠕⠀⠺⠊⠞⠓⠓⠑⠇⠙⠀⠊⠞⠀⠋⠗⠕⠍⠀⠋⠗⠊⠑⠝⠙⠎⠀⠁⠝⠙⠀⠙⠊⠙⠀⠝⠕⠞⠀⠇⠑⠞⠀⠋⠁⠍⠊⠇⠽⠀⠎⠑⠑⠀⠊⠞⠀⠑⠊⠞⠓⠑⠗⠲,1
+Unit 5 Reading Workout ATOS 6.5,"He told them all again and again, ""I am the only man with the knowledge to make my sweets!""",⠠⠓⠑⠀⠞⠕⠇⠙⠀⠮⠍⠀⠁⠇⠇⠀⠁⠛⠀⠯⠀⠁⠛⠂⠀⠦⠠⠊⠀⠁⠍⠀⠮⠀⠕⠝⠇⠽⠀⠍⠁⠝⠀⠾⠀⠮⠀⠅⠀⠞⠕⠀⠍⠁⠅⠑⠀⠍⠽⠀⠎⠺⠑⠑⠞⠎⠖⠴,2
+Unit 5 Reading Workout ATOS 6.5,"He told them all again and again, ""I am the only man with the knowledge to make my sweets!""",⠠⠓⠑⠀⠞⠕⠇⠙⠀⠞⠓⠑⠍⠀⠁⠇⠇⠀⠁⠛⠁⠊⠝⠀⠁⠝⠙⠀⠁⠛⠁⠊⠝⠂⠀⠦⠠⠊⠀⠁⠍⠀⠞⠓⠑⠀⠕⠝⠇⠽⠀⠍⠁⠝⠀⠺⠊⠞⠓⠀⠞⠓⠑⠀⠅⠝⠕⠺⠇⠑⠙⠛⠑⠀⠞⠕⠀⠍⠁⠅⠑⠀⠍⠽⠀⠎⠺⠑⠑⠞⠎⠖⠴,1
+Unit 5 Reading Workout ATOS 6.5,He drew the blinds and made the candy after sunset so that nobody saw the recipe.,⠠⠓⠑⠀⠙⠗⠑⠺⠀⠮⠀⠃⠇⠎⠀⠯⠀⠍⠁⠙⠑⠀⠮⠀⠉⠯⠽⠀⠁⠋⠀⠎⠥⠝⠎⠑⠞⠀⠎⠀⠞⠀⠝⠕⠃⠕⠙⠽⠀⠎⠁⠺⠀⠮⠀⠗⠑⠉⠊⠏⠑⠲,2
+Unit 5 Reading Workout ATOS 6.5,He drew the blinds and made the candy after sunset so that nobody saw the recipe.,⠠⠓⠑⠀⠙⠗⠑⠺⠀⠞⠓⠑⠀⠃⠇⠊⠝⠙⠎⠀⠁⠝⠙⠀⠍⠁⠙⠑⠀⠞⠓⠑⠀⠉⠁⠝⠙⠽⠀⠁⠋⠞⠑⠗⠀⠎⠥⠝⠎⠑⠞⠀⠎⠕⠀⠞⠓⠁⠞⠀⠝⠕⠃⠕⠙⠽⠀⠎⠁⠺⠀⠞⠓⠑⠀⠗⠑⠉⠊⠏⠑⠲,1
+Unit 5 Reading Workout ATOS 6.5,"P.S. He also sold licorice nubs, fudge bricks, cotton candy, and lollipops.",⠠⠏⠲⠠⠎⠲⠀⠠⠓⠑⠀⠁⠇⠀⠎⠕⠇⠙⠀⠇⠊⠉⠕⠗⠊⠉⠑⠀⠝⠥⠃⠎⠂⠀⠋⠥⠙⠛⠑⠀⠃⠗⠊⠉⠅⠎⠂⠀⠉⠕⠞⠞⠕⠝⠀⠉⠯⠽⠂⠀⠯⠀⠇⠕⠇⠇⠊⠏⠕⠏⠎⠲,2
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",cheese,⠡⠑⠑⠎⠑,2
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",cheese,⠉⠓⠑⠑⠎⠑,1
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",hush,⠓⠥⠩,2
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",hush,⠓⠥⠎⠓,1
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",teeth,⠞⠑⠑⠹,2
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",teeth,⠞⠑⠑⠞⠓,1
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",whale,⠱⠁⠇⠑,2
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",whale,⠺⠓⠁⠇⠑,1
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",pour,⠏⠳⠗,2
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",pour,⠏⠕⠥⠗,1
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",waste,⠺⠁⠌⠑,2
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",waste,⠺⠁⠎⠞⠑,1
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",This child still wants to go out.,⠠⠹⠀⠡⠀⠌⠀⠺⠁⠝⠞⠎⠀⠞⠕⠀⠛⠀⠳⠲,2
+"Unit 6 Strong Groupsigns and Wordsigns (ch, sh, th, wh, ou, st) [UEB §§ 10.2, 10.4]",Which color shall I pick?,⠠⠱⠀⠉⠕⠇⠕⠗⠀⠩⠀⠠⠊⠀⠏⠊⠉⠅⠦,2
+Unit 6 Strong Groupsigns Practice,She is a very shy child.,⠠⠩⠑⠀⠊⠎⠀⠁⠀⠧⠀⠩⠽⠀⠡⠲,2
+Unit 6 Strong Groupsigns Practice,She is a very shy child.,⠠⠎⠓⠑⠀⠊⠎⠀⠁⠀⠧⠑⠗⠽⠀⠎⠓⠽⠀⠉⠓⠊⠇⠙⠲,1
+Unit 6 Strong Groupsigns Practice,The chips crunch loudly.,⠠⠮⠀⠡⠊⠏⠎⠀⠉⠗⠥⠝⠡⠀⠇⠳⠙⠇⠽⠲,2
+Unit 6 Strong Groupsigns Practice,The chips crunch loudly.,⠠⠞⠓⠑⠀⠉⠓⠊⠏⠎⠀⠉⠗⠥⠝⠉⠓⠀⠇⠕⠥⠙⠇⠽⠲,1
+Unit 6 Strong Groupsigns Practice,Who will go with Beth?,⠠⠱⠕⠀⠺⠀⠛⠀⠾⠀⠠⠃⠑⠹⠦,2
+Unit 6 Strong Groupsigns Practice,Who will go with Beth?,⠠⠺⠓⠕⠀⠺⠊⠇⠇⠀⠛⠕⠀⠺⠊⠞⠓⠀⠠⠃⠑⠞⠓⠦,1
+Unit 6 Strong Groupsigns Practice,Stand still!,⠠⠌⠯⠀⠌⠖,2
+Unit 6 Strong Groupsigns Practice,Which bus did you take?,⠠⠱⠀⠃⠥⠎⠀⠙⠊⠙⠀⠽⠀⠞⠁⠅⠑⠦,2
+Unit 6 Strong Groupsigns Practice,Shall I cut out this picture?,⠠⠩⠀⠠⠊⠀⠉⠥⠞⠀⠳⠀⠹⠀⠏⠊⠉⠞⠥⠗⠑⠦,2
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",I would have if I could have.,⠠⠊⠀⠺⠙⠀⠓⠀⠊⠋⠀⠠⠊⠀⠉⠙⠀⠓⠲,2
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",I would have if I could have.,⠠⠊⠀⠺⠕⠥⠇⠙⠀⠓⠁⠧⠑⠀⠊⠋⠀⠠⠊⠀⠉⠕⠥⠇⠙⠀⠓⠁⠧⠑⠲,1
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",The children threw such a fuss.,⠠⠮⠀⠡⠝⠀⠹⠗⠑⠺⠀⠎⠡⠀⠁⠀⠋⠥⠎⠎⠲,2
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",The children threw such a fuss.,⠠⠞⠓⠑⠀⠉⠓⠊⠇⠙⠗⠑⠝⠀⠞⠓⠗⠑⠺⠀⠎⠥⠉⠓⠀⠁⠀⠋⠥⠎⠎⠲,1
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",Mom said we should run quickly home.,⠠⠍⠕⠍⠀⠎⠙⠀⠺⠑⠀⠩⠙⠀⠗⠥⠝⠀⠟⠅⠇⠽⠀⠓⠕⠍⠑⠲,2
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",Mom said we should run quickly home.,⠠⠍⠕⠍⠀⠎⠁⠊⠙⠀⠺⠑⠀⠎⠓⠕⠥⠇⠙⠀⠗⠥⠝⠀⠟⠥⠊⠉⠅⠇⠽⠀⠓⠕⠍⠑⠲,1
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",The first grade children wrote letters to him.,⠠⠮⠀⠋⠌⠀⠛⠗⠁⠙⠑⠀⠡⠝⠀⠺⠗⠕⠞⠑⠀⠇⠗⠎⠀⠞⠕⠀⠓⠍⠲,2
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",The first grade children wrote letters to him.,⠠⠞⠓⠑⠀⠋⠊⠗⠎⠞⠀⠛⠗⠁⠙⠑⠀⠉⠓⠊⠇⠙⠗⠑⠝⠀⠺⠗⠕⠞⠑⠀⠇⠑⠞⠞⠑⠗⠎⠀⠞⠕⠀⠓⠊⠍⠲,1
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",Mr. Goodman paid your bill.,⠠⠍⠗⠲⠀⠠⠛⠙⠍⠁⠝⠀⠏⠙⠀⠽⠗⠀⠃⠊⠇⠇⠲,2
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",Mr. Goodman paid your bill.,⠠⠍⠗⠲⠀⠠⠛⠕⠕⠙⠍⠁⠝⠀⠏⠁⠊⠙⠀⠽⠕⠥⠗⠀⠃⠊⠇⠇⠲,1
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",Ms. Quick said hello.,⠠⠍⠎⠲⠀⠠⠟⠅⠀⠎⠙⠀⠓⠑⠇⠇⠕⠲,2
+"Unit 6 Shortform Words (First Letter/Last Letter) [UEB §§ 10.9, 10.9.3-10.9.4]",Ms. Quick said hello.,⠠⠍⠎⠲⠀⠠⠟⠥⠊⠉⠅⠀⠎⠁⠊⠙⠀⠓⠑⠇⠇⠕⠲,1
+Unit 6 Shortform Words Practice,We have such a good class.,⠠⠺⠑⠀⠓⠀⠎⠡⠀⠁⠀⠛⠙⠀⠉⠇⠁⠎⠎⠲,2
+Unit 6 Shortform Words Practice,We have such a good class.,⠠⠺⠑⠀⠓⠁⠧⠑⠀⠎⠥⠉⠓⠀⠁⠀⠛⠕⠕⠙⠀⠉⠇⠁⠎⠎⠲,1
+Unit 6 Shortform Words Practice,It's on its way!,⠠⠭⠄⠎⠀⠕⠝⠀⠭⠎⠀⠺⠁⠽⠖,2
+Unit 6 Shortform Words Practice,It's on its way!,⠠⠊⠞⠄⠎⠀⠕⠝⠀⠊⠞⠎⠀⠺⠁⠽⠖,1
+Unit 6 Shortform Words Practice,I should call him.,⠠⠊⠀⠩⠙⠀⠉⠁⠇⠇⠀⠓⠍⠲,2
+Unit 6 Shortform Words Practice,I should call him.,⠠⠊⠀⠎⠓⠕⠥⠇⠙⠀⠉⠁⠇⠇⠀⠓⠊⠍⠲,1
+Unit 6 Shortform Words Practice,You must go quickly!,⠠⠽⠀⠍⠌⠀⠛⠀⠟⠅⠇⠽⠖,2
+Unit 6 Shortform Words Practice,You must go quickly!,⠠⠽⠕⠥⠀⠍⠥⠎⠞⠀⠛⠕⠀⠟⠥⠊⠉⠅⠇⠽⠖,1
+Unit 6 Shortform Words Practice,The bill is paid on the first.,⠠⠮⠀⠃⠊⠇⠇⠀⠊⠎⠀⠏⠙⠀⠕⠝⠀⠮⠀⠋⠌⠲,2
+Unit 6 Shortform Words Practice,The bill is paid on the first.,⠠⠞⠓⠑⠀⠃⠊⠇⠇⠀⠊⠎⠀⠏⠁⠊⠙⠀⠕⠝⠀⠞⠓⠑⠀⠋⠊⠗⠎⠞⠲,1
+Unit 6 Shortform Words Practice,The children paid what they could.,⠠⠮⠀⠡⠝⠀⠏⠙⠀⠱⠁⠞⠀⠮⠽⠀⠉⠙⠲,2
+Unit 6 Shortform Words Practice,The children paid what they could.,⠠⠞⠓⠑⠀⠉⠓⠊⠇⠙⠗⠑⠝⠀⠏⠁⠊⠙⠀⠺⠓⠁⠞⠀⠞⠓⠑⠽⠀⠉⠕⠥⠇⠙⠲,1
+Unit 6 Shortform Words Practice,Did you mail your letters?,⠠⠙⠊⠙⠀⠽⠀⠍⠁⠊⠇⠀⠽⠗⠀⠇⠗⠎⠦,2
+Unit 6 Shortform Words Practice,Did you mail your letters?,⠠⠙⠊⠙⠀⠽⠕⠥⠀⠍⠁⠊⠇⠀⠽⠕⠥⠗⠀⠇⠑⠞⠞⠑⠗⠎⠦,1
+Unit 6 Shortform Words Practice,Would you do good?,⠠⠺⠙⠀⠽⠀⠙⠀⠛⠙⠦,2
+Unit 6 Shortform Words Practice,Would you do good?,⠠⠺⠕⠥⠇⠙⠀⠽⠕⠥⠀⠙⠕⠀⠛⠕⠕⠙⠦,1
+Unit 6 Unit 6 Reading Workout ATOS 5.3,This animal can change its form rather quickly.,⠠⠹⠀⠁⠝⠊⠍⠁⠇⠀⠉⠀⠡⠁⠝⠛⠑⠀⠭⠎⠀⠿⠍⠀⠗⠀⠟⠅⠇⠽⠲,2
+Unit 6 Unit 6 Reading Workout ATOS 5.3,"At first, it is very, very hungry.",⠠⠁⠞⠀⠋⠌⠂⠀⠭⠀⠊⠎⠀⠧⠂⠀⠧⠀⠓⠥⠝⠛⠗⠽⠲,2
+Unit 6 Unit 6 Reading Workout ATOS 5.3,"At first, it is very, very hungry.",⠠⠁⠞⠀⠋⠊⠗⠎⠞⠂⠀⠊⠞⠀⠊⠎⠀⠧⠑⠗⠽⠂⠀⠧⠑⠗⠽⠀⠓⠥⠝⠛⠗⠽⠲,1
+Unit 6 Unit 6 Reading Workout ATOS 5.3,Can you guess what it is?,⠠⠉⠀⠽⠀⠛⠥⠑⠎⠎⠀⠱⠁⠞⠀⠭⠀⠊⠎⠦,2
+Unit 6 Unit 6 Reading Workout ATOS 5.3,Can you guess what it is?,⠠⠉⠁⠝⠀⠽⠕⠥⠀⠛⠥⠑⠎⠎⠀⠺⠓⠁⠞⠀⠊⠞⠀⠊⠎⠦,1
+Unit 6 Unit 6 Reading Workout ATOS 5.3,It's a moth.,⠠⠭⠄⠎⠀⠁⠀⠍⠕⠹⠲,2
+Unit 6 Unit 6 Reading Workout ATOS 5.3,It's a moth.,⠠⠊⠞⠄⠎⠀⠁⠀⠍⠕⠞⠓⠲,1
+Unit 6 Unit 6 Reading Workout ATOS 5.3,Moths have four stages of life.,⠠⠍⠕⠹⠎⠀⠓⠀⠋⠳⠗⠀⠌⠁⠛⠑⠎⠀⠷⠀⠇⠊⠋⠑⠲,2
+Unit 6 Unit 6 Reading Workout ATOS 5.3,Moths have four stages of life.,⠠⠍⠕⠞⠓⠎⠀⠓⠁⠧⠑⠀⠋⠕⠥⠗⠀⠎⠞⠁⠛⠑⠎⠀⠕⠋⠀⠇⠊⠋⠑⠲,1
+Unit 6 Unit 6 Reading Workout ATOS 5.3,It takes just two weeks for a moth to transform from pupa to adult.,⠠⠭⠀⠞⠁⠅⠑⠎⠀⠚⠀⠞⠺⠕⠀⠺⠑⠑⠅⠎⠀⠿⠀⠁⠀⠍⠕⠹⠀⠞⠕⠀⠞⠗⠁⠝⠎⠿⠍⠀⠋⠀⠏⠥⠏⠁⠀⠞⠕⠀⠁⠙⠥⠇⠞⠲,2
+Unit 6 Unit 6 Reading Workout ATOS 5.3,It takes just two weeks for a moth to transform from pupa to adult.,⠠⠊⠞⠀⠞⠁⠅⠑⠎⠀⠚⠥⠎⠞⠀⠞⠺⠕⠀⠺⠑⠑⠅⠎⠀⠋⠕⠗⠀⠁⠀⠍⠕⠞⠓⠀⠞⠕⠀⠞⠗⠁⠝⠎⠋⠕⠗⠍⠀⠋⠗⠕⠍⠀⠏⠥⠏⠁⠀⠞⠕⠀⠁⠙⠥⠇⠞⠲,1
+Unit 6 Unit 6 Reading Workout ATOS 5.3,Every species is unique.,⠠⠑⠀⠎⠏⠑⠉⠊⠑⠎⠀⠊⠎⠀⠥⠝⠊⠟⠥⠑⠲,2
+Unit 6 Unit 6 Reading Workout ATOS 5.3,Every species is unique.,⠠⠑⠧⠑⠗⠽⠀⠎⠏⠑⠉⠊⠑⠎⠀⠊⠎⠀⠥⠝⠊⠟⠥⠑⠲,1
+Unit 6 Unit 6 Reading Workout ATOS 5.3,"Stripes or colors can make moths look like other toxic bugs, which tells birds or other animals to stay away.",⠠⠌⠗⠊⠏⠑⠎⠀⠕⠗⠀⠉⠕⠇⠕⠗⠎⠀⠉⠀⠍⠁⠅⠑⠀⠍⠕⠹⠎⠀⠇⠕⠕⠅⠀⠇⠀⠕⠮⠗⠀⠞⠕⠭⠊⠉⠀⠃⠥⠛⠎⠂⠀⠱⠀⠞⠑⠇⠇⠎⠀⠃⠊⠗⠙⠎⠀⠕⠗⠀⠕⠮⠗⠀⠁⠝⠊⠍⠁⠇⠎⠀⠞⠕⠀⠌⠁⠽⠀⠁⠺⠁⠽⠲,2
+Unit 6 Unit 6 Reading Workout ATOS 5.3,Children who want to study them should just step outside and keep still.,⠠⠡⠝⠀⠱⠕⠀⠺⠁⠝⠞⠀⠞⠕⠀⠌⠥⠙⠽⠀⠮⠍⠀⠩⠙⠀⠚⠀⠌⠑⠏⠀⠳⠞⠎⠊⠙⠑⠀⠯⠀⠅⠑⠑⠏⠀⠌⠲,2
+Unit 6 Unit 6 Reading Workout ATOS 5.3,"This is a good way to gain knowledge about wildlife, but watch out, moths can also eat your clothes.",⠠⠹⠀⠊⠎⠀⠁⠀⠛⠙⠀⠺⠁⠽⠀⠞⠕⠀⠛⠁⠔⠀⠅⠀⠁⠃⠀⠺⠊⠇⠙⠇⠊⠋⠑⠂⠀⠃⠀⠺⠁⠞⠡⠀⠳⠂⠀⠍⠕⠹⠎⠀⠉⠀⠁⠇⠀⠑⠁⠞⠀⠽⠗⠀⠉⠇⠕⠮⠎⠲,2
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",care,⠉⠜⠑,2
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",care,⠉⠁⠗⠑,1
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",edit,⠫⠊⠞,2
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",edit,⠑⠙⠊⠞,1
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",tiger,⠞⠊⠛⠻,2
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",tiger,⠞⠊⠛⠑⠗,1
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",night,⠝⠊⠣⠞,2
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",night,⠝⠊⠛⠓⠞,1
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",now,⠝⠪,2
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",now,⠝⠕⠺,1
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",sing,⠎⠬,2
+"Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",sing,⠎⠊⠝⠛,1
+Unit 7 Strong Groupsigns Practice,We gathered flowers.,⠠⠺⠑⠀⠛⠁⠮⠗⠫⠀⠋⠇⠪⠻⠎⠲,2
+Unit 7 Strong Groupsigns Practice,We gathered flowers.,⠠⠺⠑⠀⠛⠁⠞⠓⠑⠗⠑⠙⠀⠋⠇⠕⠺⠑⠗⠎⠲,1
+Unit 7 Strong Groupsigns Practice,Did my alarm ring?,⠠⠙⠊⠙⠀⠍⠽⠀⠁⠇⠜⠍⠀⠗⠬⠦,2
+Unit 7 Strong Groupsigns Practice,Did my alarm ring?,⠠⠙⠊⠙⠀⠍⠽⠀⠁⠇⠁⠗⠍⠀⠗⠊⠝⠛⠦,1
+Unit 7 Strong Groupsigns Practice,The band played last night.,⠠⠮⠀⠃⠯⠀⠏⠇⠁⠽⠫⠀⠇⠁⠌⠀⠝⠊⠣⠞⠲,2
+Unit 7 Strong Groupsigns Practice,The band played last night.,⠠⠞⠓⠑⠀⠃⠁⠝⠙⠀⠏⠇⠁⠽⠑⠙⠀⠇⠁⠎⠞⠀⠝⠊⠛⠓⠞⠲,1
+Unit 7 Strong Groupsigns Practice,The snow tiger prowled at night.,⠠⠮⠀⠎⠝⠪⠀⠞⠊⠛⠻⠀⠏⠗⠪⠇⠫⠀⠁⠞⠀⠝⠊⠣⠞⠲,2
+Unit 7 Strong Groupsigns Practice,The snow tiger prowled at night.,⠠⠞⠓⠑⠀⠎⠝⠕⠺⠀⠞⠊⠛⠑⠗⠀⠏⠗⠕⠺⠇⠑⠙⠀⠁⠞⠀⠝⠊⠛⠓⠞⠲,1
+Unit 7 Strong Groupsigns Practice,I have a ring on my finger.,⠠⠊⠀⠓⠀⠁⠀⠗⠬⠀⠕⠝⠀⠍⠽⠀⠋⠬⠻⠲,2
+Unit 7 Strong Groupsigns Practice,I have a ring on my finger.,⠠⠊⠀⠓⠁⠧⠑⠀⠁⠀⠗⠊⠝⠛⠀⠕⠝⠀⠍⠽⠀⠋⠊⠝⠛⠑⠗⠲,1
+Unit 7 Strong Groupsigns Practice,Singers like to sing things.,⠠⠎⠬⠻⠎⠀⠇⠀⠞⠕⠀⠎⠬⠀⠹⠬⠎⠲,2
+Unit 7 Strong Groupsigns Practice,Singers like to sing things.,⠠⠎⠊⠝⠛⠑⠗⠎⠀⠇⠊⠅⠑⠀⠞⠕⠀⠎⠊⠝⠛⠀⠞⠓⠊⠝⠛⠎⠲,1
+Unit 7 Strong Groupsigns Practice,Bells are ringing.,⠠⠃⠑⠇⠇⠎⠀⠜⠑⠀⠗⠬⠬⠲,2
+Unit 7 Strong Groupsigns Practice,Bells are ringing.,⠠⠃⠑⠇⠇⠎⠀⠁⠗⠑⠀⠗⠊⠝⠛⠊⠝⠛⠲,1
+Shortform Words (Three Letter),They play together every afternoon.,⠠⠮⠽⠀⠏⠇⠁⠽⠀⠞⠛⠗⠀⠑⠀⠁⠋⠝⠲,2
+Shortform Words (Three Letter),"Neither choice is good, although I like the second or perhaps the last choice best.",⠠⠝⠑⠊⠀⠡⠕⠊⠉⠑⠀⠊⠎⠀⠛⠙⠂⠀⠁⠇⠹⠀⠠⠊⠀⠇⠀⠮⠀⠎⠑⠉⠕⠝⠙⠀⠕⠗⠀⠏⠻⠓⠀⠮⠀⠇⠁⠌⠀⠡⠕⠊⠉⠑⠀⠃⠑⠌⠲,2
+Shortform Words (Three Letter),"Neither choice is good, although I like the second or perhaps the last choice best.",⠠⠝⠑⠊⠞⠓⠑⠗⠀⠉⠓⠕⠊⠉⠑⠀⠊⠎⠀⠛⠕⠕⠙⠂⠀⠁⠇⠞⠓⠕⠥⠛⠓⠀⠠⠊⠀⠇⠊⠅⠑⠀⠞⠓⠑⠀⠎⠑⠉⠕⠝⠙⠀⠕⠗⠀⠏⠑⠗⠓⠁⠏⠎⠀⠞⠓⠑⠀⠇⠁⠎⠞⠀⠉⠓⠕⠊⠉⠑⠀⠃⠑⠎⠞⠲,1
+Shortform Words (Three Letter),"Above all, stand against evil.",⠠⠁⠃⠧⠀⠁⠇⠇⠂⠀⠌⠯⠀⠁⠛⠌⠀⠑⠧⠊⠇⠲,2
+Shortform Words (Three Letter),"Above all, stand against evil.",⠠⠁⠃⠕⠧⠑⠀⠁⠇⠇⠂⠀⠎⠞⠁⠝⠙⠀⠁⠛⠁⠊⠝⠎⠞⠀⠑⠧⠊⠇⠲,1
+Shortform Words (Three Letter),That is altogether impossible.,⠠⠞⠀⠊⠎⠀⠁⠇⠞⠀⠊⠍⠏⠕⠎⠎⠊⠃⠇⠑⠲,2
+Shortform Words (Three Letter),It is almost dark already!,⠠⠭⠀⠊⠎⠀⠁⠇⠍⠀⠙⠜⠅⠀⠁⠇⠗⠖,2
+Shortform Words (Three Letter),It is almost dark already!,⠠⠊⠞⠀⠊⠎⠀⠁⠇⠍⠕⠎⠞⠀⠙⠁⠗⠅⠀⠁⠇⠗⠑⠁⠙⠽⠖,1
+Shortform Words (Three Letter),"We ran across the snowy lawn, and afterward we drank hot chocolate.",⠠⠺⠑⠀⠗⠁⠝⠀⠁⠉⠗⠀⠮⠀⠎⠝⠪⠽⠀⠇⠁⠺⠝⠂⠀⠯⠀⠁⠋⠺⠀⠺⠑⠀⠙⠗⠁⠝⠅⠀⠓⠕⠞⠀⠡⠕⠉⠕⠇⠁⠞⠑⠲,2
+Shortform Words (Three Letter),"We ran across the snowy lawn, and afterward we drank hot chocolate.",⠠⠺⠑⠀⠗⠁⠝⠀⠁⠉⠗⠕⠎⠎⠀⠞⠓⠑⠀⠎⠝⠕⠺⠽⠀⠇⠁⠺⠝⠂⠀⠁⠝⠙⠀⠁⠋⠞⠑⠗⠺⠁⠗⠙⠀⠺⠑⠀⠙⠗⠁⠝⠅⠀⠓⠕⠞⠀⠉⠓⠕⠉⠕⠇⠁⠞⠑⠲,1
+Shortform Words (Three Letter),It is necessary to braille this immediately.,⠠⠭⠀⠊⠎⠀⠝⠑⠉⠀⠞⠕⠀⠃⠗⠇⠀⠹⠀⠊⠍⠍⠇⠽⠲,2
+Shortform Words (Three Letter),It is necessary to braille this immediately.,⠠⠊⠞⠀⠊⠎⠀⠝⠑⠉⠑⠎⠎⠁⠗⠽⠀⠞⠕⠀⠃⠗⠁⠊⠇⠇⠑⠀⠞⠓⠊⠎⠀⠊⠍⠍⠑⠙⠊⠁⠞⠑⠇⠽⠲,1
+Shortform Words (Three Letter),Love is always greater than riches.,⠠⠇⠕⠧⠑⠀⠊⠎⠀⠁⠇⠺⠀⠛⠗⠞⠻⠀⠹⠁⠝⠀⠗⠊⠡⠑⠎⠲,2
+Shortform Words (Three Letter),Love is always greater than riches.,⠠⠇⠕⠧⠑⠀⠊⠎⠀⠁⠇⠺⠁⠽⠎⠀⠛⠗⠑⠁⠞⠑⠗⠀⠞⠓⠁⠝⠀⠗⠊⠉⠓⠑⠎⠲,1
+Unit 7 Shortform Words Practice,Is it necessary to always brush your teeth?,⠠⠊⠎⠀⠭⠀⠝⠑⠉⠀⠞⠕⠀⠁⠇⠺⠀⠃⠗⠥⠩⠀⠽⠗⠀⠞⠑⠑⠹⠦,2
+Unit 7 Shortform Words Practice,Is it necessary to always brush your teeth?,⠠⠊⠎⠀⠊⠞⠀⠝⠑⠉⠑⠎⠎⠁⠗⠽⠀⠞⠕⠀⠁⠇⠺⠁⠽⠎⠀⠃⠗⠥⠎⠓⠀⠽⠕⠥⠗⠀⠞⠑⠑⠞⠓⠦,1
+Unit 7 Shortform Words Practice,It is altogether too hot!,⠠⠭⠀⠊⠎⠀⠁⠇⠞⠀⠞⠕⠕⠀⠓⠕⠞⠖,2
+Unit 7 Shortform Words Practice,It is altogether too hot!,⠠⠊⠞⠀⠊⠎⠀⠁⠇⠞⠕⠛⠑⠞⠓⠑⠗⠀⠞⠕⠕⠀⠓⠕⠞⠖,1
+Unit 7 Shortform Words Practice,Neither of us saw the clouds that afternoon.,⠠⠝⠑⠊⠀⠷⠀⠥⠀⠎⠁⠺⠀⠮⠀⠉⠇⠳⠙⠎⠀⠞⠀⠁⠋⠝⠲,2
+Unit 7 Shortform Words Practice,Neither of us saw the clouds that afternoon.,⠠⠝⠑⠊⠞⠓⠑⠗⠀⠕⠋⠀⠥⠎⠀⠎⠁⠺⠀⠞⠓⠑⠀⠉⠇⠕⠥⠙⠎⠀⠞⠓⠁⠞⠀⠁⠋⠞⠑⠗⠝⠕⠕⠝⠲,1
+Unit 7 Shortform Words Practice,"Put your books away immediately!
+It is almost lunch.","⠠⠏⠥⠞⠀⠽⠗⠀⠃⠕⠕⠅⠎⠀⠁⠺⠁⠽⠀⠊⠍⠍⠇⠽⠖
+⠠⠭⠀⠊⠎⠀⠁⠇⠍⠀⠇⠥⠝⠡⠲",2
+Unit 7 Shortform Words Practice,"Put your books away immediately!
+It is almost lunch.","⠠⠏⠥⠞⠀⠽⠕⠥⠗⠀⠃⠕⠕⠅⠎⠀⠁⠺⠁⠽⠀⠊⠍⠍⠑⠙⠊⠁⠞⠑⠇⠽⠖
+⠠⠊⠞⠀⠊⠎⠀⠁⠇⠍⠕⠎⠞⠀⠇⠥⠝⠉⠓⠲",1
+Unit 7 Shortform Words Practice,Perhaps we can frost the cupcakes together.,⠠⠏⠻⠓⠀⠺⠑⠀⠉⠀⠋⠗⠕⠌⠀⠮⠀⠉⠥⠏⠉⠁⠅⠑⠎⠀⠞⠛⠗⠲,2
+Unit 7 Shortform Words Practice,Perhaps we can frost the cupcakes together.,⠠⠏⠑⠗⠓⠁⠏⠎⠀⠺⠑⠀⠉⠁⠝⠀⠋⠗⠕⠎⠞⠀⠞⠓⠑⠀⠉⠥⠏⠉⠁⠅⠑⠎⠀⠞⠕⠛⠑⠞⠓⠑⠗⠲,1
+Unit 7 Shortform Words Practice,She stood above them with no regret afterward.,⠠⠩⠑⠀⠌⠕⠕⠙⠀⠁⠃⠧⠀⠮⠍⠀⠾⠀⠝⠕⠀⠗⠑⠛⠗⠑⠞⠀⠁⠋⠺⠲,2
+Unit 7 Shortform Words Practice,She stood above them with no regret afterward.,⠠⠎⠓⠑⠀⠎⠞⠕⠕⠙⠀⠁⠃⠕⠧⠑⠀⠞⠓⠑⠍⠀⠺⠊⠞⠓⠀⠝⠕⠀⠗⠑⠛⠗⠑⠞⠀⠁⠋⠞⠑⠗⠺⠁⠗⠙⠲,1
+Unit 7 Shortform Words Practice,"We are good friends, although she lives across town.",⠠⠺⠑⠀⠜⠑⠀⠛⠙⠀⠋⠗⠎⠂⠀⠁⠇⠹⠀⠩⠑⠀⠇⠊⠧⠑⠎⠀⠁⠉⠗⠀⠞⠪⠝⠲,2
+Unit 7 Shortform Words Practice,"We are good friends, although she lives across town.",⠠⠺⠑⠀⠁⠗⠑⠀⠛⠕⠕⠙⠀⠋⠗⠊⠑⠝⠙⠎⠂⠀⠁⠇⠞⠓⠕⠥⠛⠓⠀⠎⠓⠑⠀⠇⠊⠧⠑⠎⠀⠁⠉⠗⠕⠎⠎⠀⠞⠕⠺⠝⠲,1
+Unit 7 Shortform Words Practice,That is perhaps the greatest story!,⠠⠞⠀⠊⠎⠀⠏⠻⠓⠀⠮⠀⠛⠗⠞⠑⠌⠀⠌⠕⠗⠽⠖,2
+Unit 7 Shortform Words Practice,This page is already brailled.,⠠⠹⠀⠏⠁⠛⠑⠀⠊⠎⠀⠁⠇⠗⠀⠃⠗⠇⠙⠲,2
+Unit 7 Shortform Words Practice,He already spoke up against the plan.,⠠⠓⠑⠀⠁⠇⠗⠀⠎⠏⠕⠅⠑⠀⠥⠏⠀⠁⠛⠌⠀⠮⠀⠏⠇⠁⠝⠲,2
+Unit 7 Shortform Words Practice,He already spoke up against the plan.,⠠⠓⠑⠀⠁⠇⠗⠑⠁⠙⠽⠀⠎⠏⠕⠅⠑⠀⠥⠏⠀⠁⠛⠁⠊⠝⠎⠞⠀⠞⠓⠑⠀⠏⠇⠁⠝⠲,1
+Unit 7 Reading Workout ATOS 6.8,Prehistory is the period of human life prior to writing.,⠠⠏⠗⠑⠓⠊⠌⠕⠗⠽⠀⠊⠎⠀⠮⠀⠏⠻⠊⠕⠙⠀⠷⠀⠓⠥⠍⠁⠝⠀⠇⠊⠋⠑⠀⠏⠗⠊⠕⠗⠀⠞⠕⠀⠺⠗⠊⠞⠬⠲,2
+Unit 7 Reading Workout ATOS 6.8,Prehistory is the period of human life prior to writing.,⠠⠏⠗⠑⠓⠊⠎⠞⠕⠗⠽⠀⠊⠎⠀⠞⠓⠑⠀⠏⠑⠗⠊⠕⠙⠀⠕⠋⠀⠓⠥⠍⠁⠝⠀⠇⠊⠋⠑⠀⠏⠗⠊⠕⠗⠀⠞⠕⠀⠺⠗⠊⠞⠊⠝⠛⠲,1
+Unit 7 Reading Workout ATOS 6.8,"Although it seems like humans have always lived on this planet, the span is quite short compared to the age of the earth.",⠠⠁⠇⠹⠀⠭⠀⠎⠑⠑⠍⠎⠀⠇⠀⠓⠥⠍⠁⠝⠎⠀⠓⠀⠁⠇⠺⠀⠇⠊⠧⠫⠀⠕⠝⠀⠹⠀⠏⠇⠁⠝⠑⠞⠂⠀⠮⠀⠎⠏⠁⠝⠀⠊⠎⠀⠟⠀⠩⠕⠗⠞⠀⠉⠕⠍⠏⠜⠫⠀⠞⠕⠀⠮⠀⠁⠛⠑⠀⠷⠀⠮⠀⠑⠜⠹⠲,2
+Unit 7 Reading Workout ATOS 6.8,"Although it seems like humans have always lived on this planet, the span is quite short compared to the age of the earth.",⠠⠁⠇⠞⠓⠕⠥⠛⠓⠀⠊⠞⠀⠎⠑⠑⠍⠎⠀⠇⠊⠅⠑⠀⠓⠥⠍⠁⠝⠎⠀⠓⠁⠧⠑⠀⠁⠇⠺⠁⠽⠎⠀⠇⠊⠧⠑⠙⠀⠕⠝⠀⠞⠓⠊⠎⠀⠏⠇⠁⠝⠑⠞⠂⠀⠞⠓⠑⠀⠎⠏⠁⠝⠀⠊⠎⠀⠟⠥⠊⠞⠑⠀⠎⠓⠕⠗⠞⠀⠉⠕⠍⠏⠁⠗⠑⠙⠀⠞⠕⠀⠞⠓⠑⠀⠁⠛⠑⠀⠕⠋⠀⠞⠓⠑⠀⠑⠁⠗⠞⠓⠲,1
+Unit 7 Reading Workout ATOS 6.8,Uncovered rocks might date back to almost 4 billion years.,⠠⠥⠝⠉⠕⠧⠻⠫⠀⠗⠕⠉⠅⠎⠀⠍⠊⠣⠞⠀⠙⠁⠞⠑⠀⠃⠁⠉⠅⠀⠞⠕⠀⠁⠇⠍⠀⠼⠙⠀⠃⠊⠇⠇⠊⠕⠝⠀⠽⠑⠜⠎⠲,2
+Unit 7 Reading Workout ATOS 6.8,Uncovered rocks might date back to almost 4 billion years.,⠠⠥⠝⠉⠕⠧⠑⠗⠑⠙⠀⠗⠕⠉⠅⠎⠀⠍⠊⠛⠓⠞⠀⠙⠁⠞⠑⠀⠃⠁⠉⠅⠀⠞⠕⠀⠁⠇⠍⠕⠎⠞⠀⠼⠙⠀⠃⠊⠇⠇⠊⠕⠝⠀⠽⠑⠁⠗⠎⠲,1
+Unit 7 Reading Workout ATOS 6.8,Fossils show us the first living things on earth.,⠠⠋⠕⠎⠎⠊⠇⠎⠀⠩⠪⠀⠥⠀⠮⠀⠋⠌⠀⠇⠊⠧⠬⠀⠹⠬⠎⠀⠕⠝⠀⠑⠜⠹⠲,2
+Unit 7 Reading Workout ATOS 6.8,Fossils show us the first living things on earth.,⠠⠋⠕⠎⠎⠊⠇⠎⠀⠎⠓⠕⠺⠀⠥⠎⠀⠞⠓⠑⠀⠋⠊⠗⠎⠞⠀⠇⠊⠧⠊⠝⠛⠀⠞⠓⠊⠝⠛⠎⠀⠕⠝⠀⠑⠁⠗⠞⠓⠲,1
+Unit 7 Reading Workout ATOS 6.8,"Our planet formed and afterward, more types of animals appeared.",⠠⠳⠗⠀⠏⠇⠁⠝⠑⠞⠀⠿⠍⠫⠀⠯⠀⠁⠋⠺⠂⠀⠍⠀⠞⠽⠏⠑⠎⠀⠷⠀⠁⠝⠊⠍⠁⠇⠎⠀⠁⠏⠏⠑⠜⠫⠲,2
+Unit 7 Reading Workout ATOS 6.8,"Our planet formed and afterward, more types of animals appeared.",⠠⠕⠥⠗⠀⠏⠇⠁⠝⠑⠞⠀⠋⠕⠗⠍⠑⠙⠀⠁⠝⠙⠀⠁⠋⠞⠑⠗⠺⠁⠗⠙⠂⠀⠍⠕⠗⠑⠀⠞⠽⠏⠑⠎⠀⠕⠋⠀⠁⠝⠊⠍⠁⠇⠎⠀⠁⠏⠏⠑⠁⠗⠑⠙⠲,1
+Unit 7 Reading Workout ATOS 6.8,The next era gave rise to great shelled animals together with amphibians.,⠠⠮⠀⠝⠑⠭⠞⠀⠻⠁⠀⠛⠁⠧⠑⠀⠗⠊⠎⠑⠀⠞⠕⠀⠛⠗⠞⠀⠩⠑⠇⠇⠫⠀⠁⠝⠊⠍⠁⠇⠎⠀⠞⠛⠗⠀⠾⠀⠁⠍⠏⠓⠊⠃⠊⠁⠝⠎⠲,2
+Unit 7 Reading Workout ATOS 6.8,The next era gave rise to great shelled animals together with amphibians.,⠠⠞⠓⠑⠀⠝⠑⠭⠞⠀⠑⠗⠁⠀⠛⠁⠧⠑⠀⠗⠊⠎⠑⠀⠞⠕⠀⠛⠗⠑⠁⠞⠀⠎⠓⠑⠇⠇⠑⠙⠀⠁⠝⠊⠍⠁⠇⠎⠀⠞⠕⠛⠑⠞⠓⠑⠗⠀⠺⠊⠞⠓⠀⠁⠍⠏⠓⠊⠃⠊⠁⠝⠎⠲,1
+Unit 7 Reading Workout ATOS 6.8,Still other periods passed until humans arrived.,⠠⠌⠀⠕⠮⠗⠀⠏⠻⠊⠕⠙⠎⠀⠏⠁⠎⠎⠫⠀⠥⠝⠞⠊⠇⠀⠓⠥⠍⠁⠝⠎⠀⠜⠗⠊⠧⠫⠲,2
+Unit 7 Reading Workout ATOS 6.8,"We are called bipedal primates, or ""they walk on two legs,"" which allowed us the use of our hands.",⠠⠺⠑⠀⠜⠑⠀⠉⠁⠇⠇⠫⠀⠃⠊⠏⠫⠁⠇⠀⠏⠗⠊⠍⠁⠞⠑⠎⠂⠀⠕⠗⠀⠦⠮⠽⠀⠺⠁⠇⠅⠀⠕⠝⠀⠞⠺⠕⠀⠇⠑⠛⠎⠂⠴⠀⠱⠀⠁⠇⠇⠪⠫⠀⠥⠀⠮⠀⠥⠎⠑⠀⠷⠀⠳⠗⠀⠓⠯⠎⠲,2
+Unit 7 Reading Workout ATOS 6.8,"We are called bipedal primates, or ""they walk on two legs,"" which allowed us the use of our hands.",⠠⠺⠑⠀⠁⠗⠑⠀⠉⠁⠇⠇⠑⠙⠀⠃⠊⠏⠑⠙⠁⠇⠀⠏⠗⠊⠍⠁⠞⠑⠎⠂⠀⠕⠗⠀⠦⠞⠓⠑⠽⠀⠺⠁⠇⠅⠀⠕⠝⠀⠞⠺⠕⠀⠇⠑⠛⠎⠂⠴⠀⠺⠓⠊⠉⠓⠀⠁⠇⠇⠕⠺⠑⠙⠀⠥⠎⠀⠞⠓⠑⠀⠥⠎⠑⠀⠕⠋⠀⠕⠥⠗⠀⠓⠁⠝⠙⠎⠲,1
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",I would like 52 tomatoes.,⠠⠊⠀⠺⠙⠀⠇⠀⠼⠑⠃⠀⠞⠕⠍⠁⠞⠕⠑⠎⠲,2
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",I would like 52 tomatoes.,⠠⠊⠀⠺⠕⠥⠇⠙⠀⠇⠊⠅⠑⠀⠼⠑⠃⠀⠞⠕⠍⠁⠞⠕⠑⠎⠲,1
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",T-shirt,⠰⠠⠞⠤⠩⠊⠗⠞,2
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",a. b. c.,⠁⠲⠀⠰⠃⠲⠀⠰⠉⠲,2
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",a. b. c.,⠁⠲⠀⠃⠲⠀⠉⠲,1
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",Go to room m-1,⠠⠛⠀⠞⠕⠀⠗⠕⠕⠍⠀⠰⠍⠤⠼⠁,2
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",Go to room m-1,⠠⠛⠕⠀⠞⠕⠀⠗⠕⠕⠍⠀⠍⠤⠼⠁,1
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",I spell it C-h-a-r-l-i-e,⠠⠊⠀⠎⠏⠑⠇⠇⠀⠭⠀⠰⠰⠠⠉⠤⠓⠤⠁⠤⠗⠤⠇⠤⠊⠤⠑,2
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",I spell it C-h-a-r-l-i-e,⠠⠊⠀⠎⠏⠑⠇⠇⠀⠊⠞⠀⠠⠉⠤⠓⠤⠁⠤⠗⠤⠇⠤⠊⠤⠑,1
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",I always spell w-a-l-k near the dog.,⠠⠊⠀⠁⠇⠺⠀⠎⠏⠑⠇⠇⠀⠰⠰⠺⠤⠁⠤⠇⠤⠅⠀⠝⠑⠜⠀⠮⠀⠙⠕⠛⠲,2
+"Unit 8 Modes: Contracted, Uncontracted, and Grade 1 Indicator [UEB §§ 5.1-5.3, 5.7, 6.1, 10.1, 10.9]",I always spell w-a-l-k near the dog.,⠠⠊⠀⠁⠇⠺⠁⠽⠎⠀⠎⠏⠑⠇⠇⠀⠺⠤⠁⠤⠇⠤⠅⠀⠝⠑⠁⠗⠀⠞⠓⠑⠀⠙⠕⠛⠲,1
+"Unit 8 Modes: Numeric Mode [UEB §§ 6.1-6.3, 6.5.2, 6.8, 6.10]","1,345,201",⠼⠁⠂⠉⠙⠑⠂⠃⠚⠁,1
+"Unit 8 Modes: Numeric Mode [UEB §§ 6.1-6.3, 6.5.2, 6.8, 6.10]",0.000127,⠼⠚⠲⠚⠚⠚⠁⠃⠛,1
+"Unit 8 Modes: Numeric Mode [UEB §§ 6.1-6.3, 6.5.2, 6.8, 6.10]",1¼ cup sugar,⠼⠁⠼⠁⠌⠙⠀⠉⠥⠏⠀⠎⠥⠛⠜,2
+"Unit 8 Modes: Numeric Mode [UEB §§ 6.1-6.3, 6.5.2, 6.8, 6.10]",$1\frac{1}{4}$ cup sugar,⠼⠁⠼⠁⠌⠙⠀⠉⠥⠏⠀⠎⠥⠛⠜,2
+"Unit 8 Modes: Numeric Mode [UEB §§ 6.1-6.3, 6.5.2, 6.8, 6.10]",1st 2nd 3rd 4th,⠼⠁⠎⠞⠀⠼⠃⠝⠙⠀⠼⠉⠗⠙⠀⠼⠙⠞⠓,1
+"Unit 8 Modes: Numeric Mode [UEB §§ 6.1-6.3, 6.5.2, 6.8, 6.10]",My number is 432 567 4000,⠠⠍⠽⠀⠝⠥⠍⠃⠻⠀⠊⠎⠀⠼⠙⠉⠃⠐⠑⠋⠛⠐⠙⠚⠚⠚,2
+"Unit 8 Modes: Numeric Mode [UEB §§ 6.1-6.3, 6.5.2, 6.8, 6.10]",SS 009 88 0000,⠠⠠⠎⠎⠀⠼⠚⠚⠊⠐⠓⠓⠐⠚⠚⠚⠚,2
+Unit 8 Modes Practice,X marks the spot.,⠰⠠⠭⠀⠍⠜⠅⠎⠀⠮⠀⠎⠏⠕⠞⠲,2
+Unit 8 Modes Practice,X marks the spot.,⠠⠭⠀⠍⠁⠗⠅⠎⠀⠞⠓⠑⠀⠎⠏⠕⠞⠲,1
+Unit 8 Modes Practice,Dr. Will More,⠠⠙⠗⠲⠀⠠⠺⠀⠠⠍,2
+Unit 8 Modes Practice,Dr. Will More,⠠⠙⠗⠲⠀⠠⠺⠊⠇⠇⠀⠠⠍⠕⠗⠑,1
+Unit 8 Modes Practice,"1,345",⠼⠁⠂⠉⠙⠑,1
+Unit 8 Modes Practice,Did you take my favorite CD?,⠠⠙⠊⠙⠀⠽⠀⠞⠁⠅⠑⠀⠍⠽⠀⠋⠁⠧⠕⠗⠊⠞⠑⠀⠰⠠⠠⠉⠙⠦,2
+Unit 8 Modes Practice,Did you take my favorite CD?,⠠⠙⠊⠙⠀⠽⠕⠥⠀⠞⠁⠅⠑⠀⠍⠽⠀⠋⠁⠧⠕⠗⠊⠞⠑⠀⠠⠠⠉⠙⠦,1
+Unit 8 Modes Practice,Room C-1,⠠⠗⠕⠕⠍⠀⠰⠠⠉⠤⠼⠁,2
+Unit 8 Modes Practice,Room C-1,⠠⠗⠕⠕⠍⠀⠠⠉⠤⠼⠁,1
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],Where did Mother and Father go all day?,⠠⠐⠱⠀⠙⠊⠙⠀⠠⠐⠍⠀⠯⠀⠠⠐⠋⠀⠛⠀⠁⠇⠇⠀⠐⠙⠦,2
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],Sometimes there are questions I do not know.,⠠⠐⠎⠐⠞⠎⠀⠐⠮⠀⠜⠑⠀⠐⠟⠎⠀⠠⠊⠀⠙⠀⠝⠀⠐⠅⠲,2
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],Sometimes there are questions I do not know.,⠠⠎⠕⠍⠑⠞⠊⠍⠑⠎⠀⠞⠓⠑⠗⠑⠀⠁⠗⠑⠀⠟⠥⠑⠎⠞⠊⠕⠝⠎⠀⠠⠊⠀⠙⠕⠀⠝⠕⠞⠀⠅⠝⠕⠺⠲,1
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],Here is the one I brought.,⠠⠐⠓⠀⠊⠎⠀⠮⠀⠐⠕⠀⠠⠊⠀⠃⠗⠐⠳⠲,2
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],Here is the one I brought.,⠠⠓⠑⠗⠑⠀⠊⠎⠀⠞⠓⠑⠀⠕⠝⠑⠀⠠⠊⠀⠃⠗⠕⠥⠛⠓⠞⠲,1
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],Let's have a work party.,⠠⠇⠑⠞⠄⠎⠀⠓⠀⠁⠀⠐⠺⠀⠐⠏⠽⠲,2
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],Let's have a work party.,⠠⠇⠑⠞⠄⠎⠀⠓⠁⠧⠑⠀⠁⠀⠺⠕⠗⠅⠀⠏⠁⠗⠞⠽⠲,1
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],I couldn't understand the young child's question.,⠠⠊⠀⠉⠙⠝⠄⠞⠀⠐⠥⠌⠯⠀⠮⠀⠐⠽⠀⠡⠄⠎⠀⠐⠟⠲,2
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],I couldn't understand the young child's question.,⠠⠊⠀⠉⠕⠥⠇⠙⠝⠄⠞⠀⠥⠝⠙⠑⠗⠎⠞⠁⠝⠙⠀⠞⠓⠑⠀⠽⠕⠥⠝⠛⠀⠉⠓⠊⠇⠙⠄⠎⠀⠟⠥⠑⠎⠞⠊⠕⠝⠲,1
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],There is never time to play.,⠠⠐⠮⠀⠊⠎⠀⠝⠐⠑⠀⠐⠞⠀⠞⠕⠀⠏⠇⠁⠽⠲,2
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],I slept throughout the night.,⠠⠊⠀⠎⠇⠑⠏⠞⠀⠐⠹⠳⠞⠀⠮⠀⠝⠊⠣⠞⠲,2
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],I slept throughout the night.,⠠⠊⠀⠎⠇⠑⠏⠞⠀⠞⠓⠗⠕⠥⠛⠓⠕⠥⠞⠀⠞⠓⠑⠀⠝⠊⠛⠓⠞⠲,1
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],Father bought new underwear.,⠠⠐⠋⠀⠃⠐⠳⠀⠝⠑⠺⠀⠐⠥⠺⠑⠜⠲,2
+Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1],Father bought new underwear.,⠠⠋⠁⠞⠓⠑⠗⠀⠃⠕⠥⠛⠓⠞⠀⠝⠑⠺⠀⠥⠝⠙⠑⠗⠺⠑⠁⠗⠲,1
+Unit 9 Initial Letter Contractions Practice,Have you paid the landlord?,⠠⠓⠀⠽⠀⠏⠙⠀⠮⠀⠇⠯⠐⠇⠦,2
+Unit 9 Initial Letter Contractions Practice,Have you paid the landlord?,⠠⠓⠁⠧⠑⠀⠽⠕⠥⠀⠏⠁⠊⠙⠀⠞⠓⠑⠀⠇⠁⠝⠙⠇⠕⠗⠙⠦,1
+Unit 9 Initial Letter Contractions Practice,Sometimes I know I am right!,⠠⠐⠎⠐⠞⠎⠀⠠⠊⠀⠐⠅⠀⠠⠊⠀⠁⠍⠀⠐⠗⠖,2
+Unit 9 Initial Letter Contractions Practice,Sometimes I know I am right!,⠠⠎⠕⠍⠑⠞⠊⠍⠑⠎⠀⠠⠊⠀⠅⠝⠕⠺⠀⠠⠊⠀⠁⠍⠀⠗⠊⠛⠓⠞⠖,1
+Unit 9 Initial Letter Contractions Practice,Where did Mother go?,⠠⠐⠱⠀⠙⠊⠙⠀⠠⠐⠍⠀⠛⠦,2
+Unit 9 Initial Letter Contractions Practice,I work here.,⠠⠊⠀⠐⠺⠀⠐⠓⠲,2
+Unit 9 Initial Letter Contractions Practice,I work here.,⠠⠊⠀⠺⠕⠗⠅⠀⠓⠑⠗⠑⠲,1
+Unit 9 Initial Letter Contractions Practice,That character has a small part to play.,⠠⠞⠀⠐⠡⠀⠓⠁⠎⠀⠁⠀⠎⠍⠁⠇⠇⠀⠐⠏⠀⠞⠕⠀⠏⠇⠁⠽⠲,2
+Unit 9 Initial Letter Contractions Practice,Youngsters don't understand how to use money.,⠠⠐⠽⠌⠻⠎⠀⠙⠕⠝⠄⠞⠀⠐⠥⠌⠯⠀⠓⠪⠀⠞⠕⠀⠥⠎⠑⠀⠍⠐⠕⠽⠲,2
+Unit 9 Initial Letter Contractions Practice,Youngsters don't understand how to use money.,⠠⠽⠕⠥⠝⠛⠎⠞⠑⠗⠎⠀⠙⠕⠝⠄⠞⠀⠥⠝⠙⠑⠗⠎⠞⠁⠝⠙⠀⠓⠕⠺⠀⠞⠕⠀⠥⠎⠑⠀⠍⠕⠝⠑⠽⠲,1
+Unit 9 Initial Letter Contractions Practice,Someday I will get there on time.,⠠⠐⠎⠐⠙⠀⠠⠊⠀⠺⠀⠛⠑⠞⠀⠐⠮⠀⠕⠝⠀⠐⠞⠲,2
+Unit 9 Initial Letter Contractions Practice,Someday I will get there on time.,⠠⠎⠕⠍⠑⠙⠁⠽⠀⠠⠊⠀⠺⠊⠇⠇⠀⠛⠑⠞⠀⠞⠓⠑⠗⠑⠀⠕⠝⠀⠞⠊⠍⠑⠲,1
+Unit 9 Initial Letter Contractions Practice,I heard thunder yesterday.,⠠⠊⠀⠓⠑⠜⠙⠀⠹⠐⠥⠀⠽⠑⠌⠻⠐⠙⠲,2
+Unit 9 Initial Letter Contractions Practice,I heard thunder yesterday.,⠠⠊⠀⠓⠑⠁⠗⠙⠀⠞⠓⠥⠝⠙⠑⠗⠀⠽⠑⠎⠞⠑⠗⠙⠁⠽⠲,1
+Unit 9 Reading Workout ATOS 5.6,"Egypt is a dry, hot place.",⠠⠑⠛⠽⠏⠞⠀⠊⠎⠀⠁⠀⠙⠗⠽⠂⠀⠓⠕⠞⠀⠏⠇⠁⠉⠑⠲,1
+Unit 9 Reading Workout ATOS 5.6,Two smaller rivers meet to form the larger Nile River that runs through it.,⠠⠞⠺⠕⠀⠎⠍⠁⠇⠇⠻⠀⠗⠊⠧⠻⠎⠀⠍⠑⠑⠞⠀⠞⠕⠀⠿⠍⠀⠮⠀⠇⠜⠛⠻⠀⠠⠝⠊⠇⠑⠀⠠⠗⠊⠧⠻⠀⠞⠀⠗⠥⠝⠎⠀⠐⠹⠀⠭⠲,2
+Unit 9 Reading Workout ATOS 5.6,Two smaller rivers meet to form the larger Nile River that runs through it.,⠠⠞⠺⠕⠀⠎⠍⠁⠇⠇⠑⠗⠀⠗⠊⠧⠑⠗⠎⠀⠍⠑⠑⠞⠀⠞⠕⠀⠋⠕⠗⠍⠀⠞⠓⠑⠀⠇⠁⠗⠛⠑⠗⠀⠠⠝⠊⠇⠑⠀⠠⠗⠊⠧⠑⠗⠀⠞⠓⠁⠞⠀⠗⠥⠝⠎⠀⠞⠓⠗⠕⠥⠛⠓⠀⠊⠞⠲,1
+Unit 9 Reading Workout ATOS 5.6,"The name Nile can be translated ""great canal.""",⠠⠮⠀⠐⠝⠀⠠⠝⠊⠇⠑⠀⠉⠀⠆⠀⠞⠗⠁⠝⠎⠇⠁⠞⠫⠀⠦⠛⠗⠞⠀⠉⠁⠝⠁⠇⠲⠴,2
+Unit 9 Reading Workout ATOS 5.6,"The name Nile can be translated ""great canal.""",⠠⠞⠓⠑⠀⠝⠁⠍⠑⠀⠠⠝⠊⠇⠑⠀⠉⠁⠝⠀⠃⠑⠀⠞⠗⠁⠝⠎⠇⠁⠞⠑⠙⠀⠦⠛⠗⠑⠁⠞⠀⠉⠁⠝⠁⠇⠲⠴,1
+Unit 9 Reading Workout ATOS 5.6,The people of historic Egypt relied on water from the Nile River to stay alive.,⠠⠮⠀⠏⠀⠷⠀⠓⠊⠌⠕⠗⠊⠉⠀⠠⠑⠛⠽⠏⠞⠀⠗⠑⠇⠊⠫⠀⠕⠝⠀⠺⠁⠞⠻⠀⠋⠀⠮⠀⠠⠝⠊⠇⠑⠀⠠⠗⠊⠧⠻⠀⠞⠕⠀⠌⠁⠽⠀⠁⠇⠊⠧⠑⠲,2
+Unit 9 Reading Workout ATOS 5.6,The people of historic Egypt relied on water from the Nile River to stay alive.,⠠⠞⠓⠑⠀⠏⠑⠕⠏⠇⠑⠀⠕⠋⠀⠓⠊⠎⠞⠕⠗⠊⠉⠀⠠⠑⠛⠽⠏⠞⠀⠗⠑⠇⠊⠑⠙⠀⠕⠝⠀⠺⠁⠞⠑⠗⠀⠋⠗⠕⠍⠀⠞⠓⠑⠀⠠⠝⠊⠇⠑⠀⠠⠗⠊⠧⠑⠗⠀⠞⠕⠀⠎⠞⠁⠽⠀⠁⠇⠊⠧⠑⠲,1
+Unit 9 Reading Workout ATOS 5.6,Everyone lived and worked close to the river where they could use it to water the fields.,⠠⠐⠑⠽⠐⠕⠀⠇⠊⠧⠫⠀⠯⠀⠐⠺⠫⠀⠉⠇⠕⠎⠑⠀⠞⠕⠀⠮⠀⠗⠊⠧⠻⠀⠐⠱⠀⠮⠽⠀⠉⠙⠀⠥⠎⠑⠀⠭⠀⠞⠕⠀⠺⠁⠞⠻⠀⠮⠀⠋⠊⠑⠇⠙⠎⠲,2
+Unit 9 Reading Workout ATOS 5.6,Everyone lived and worked close to the river where they could use it to water the fields.,⠠⠑⠧⠑⠗⠽⠕⠝⠑⠀⠇⠊⠧⠑⠙⠀⠁⠝⠙⠀⠺⠕⠗⠅⠑⠙⠀⠉⠇⠕⠎⠑⠀⠞⠕⠀⠞⠓⠑⠀⠗⠊⠧⠑⠗⠀⠺⠓⠑⠗⠑⠀⠞⠓⠑⠽⠀⠉⠕⠥⠇⠙⠀⠥⠎⠑⠀⠊⠞⠀⠞⠕⠀⠺⠁⠞⠑⠗⠀⠞⠓⠑⠀⠋⠊⠑⠇⠙⠎⠲,1
+Unit 9 Reading Workout ATOS 5.6,"People fished, traveled, and transported goods by boat there as well.",⠠⠏⠀⠋⠊⠩⠫⠂⠀⠞⠗⠁⠧⠑⠇⠫⠂⠀⠯⠀⠞⠗⠁⠝⠎⠏⠕⠗⠞⠫⠀⠛⠙⠎⠀⠃⠽⠀⠃⠕⠁⠞⠀⠐⠮⠀⠵⠀⠺⠑⠇⠇⠲,2
+Unit 9 Reading Workout ATOS 5.6,"People fished, traveled, and transported goods by boat there as well.",⠠⠏⠑⠕⠏⠇⠑⠀⠋⠊⠎⠓⠑⠙⠂⠀⠞⠗⠁⠧⠑⠇⠑⠙⠂⠀⠁⠝⠙⠀⠞⠗⠁⠝⠎⠏⠕⠗⠞⠑⠙⠀⠛⠕⠕⠙⠎⠀⠃⠽⠀⠃⠕⠁⠞⠀⠞⠓⠑⠗⠑⠀⠁⠎⠀⠺⠑⠇⠇⠲,1
+Unit 9 Reading Workout ATOS 5.6,They built houses from bricks made from the mud of the Nile River.,⠠⠮⠽⠀⠃⠥⠊⠇⠞⠀⠓⠳⠎⠑⠎⠀⠋⠀⠃⠗⠊⠉⠅⠎⠀⠍⠁⠙⠑⠀⠋⠀⠮⠀⠍⠥⠙⠀⠷⠀⠮⠀⠠⠝⠊⠇⠑⠀⠠⠗⠊⠧⠻⠲,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",5 + 1 ½ =,⠼⠑⠐⠖⠼⠁⠼⠁⠌⠃⠀⠐⠶,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",2¼ C flour,⠼⠃⠼⠁⠌⠙⠀⠰⠠⠉⠀⠋⠇⠳⠗,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$2\frac{1}{4}$ C flour,⠼⠃⠼⠁⠌⠙⠀⠰⠠⠉⠀⠋⠇⠳⠗,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",Answer yes/no,⠠⠁⠝⠎⠺⠻⠀⠽⠑⠎⠸⠌⠝⠕,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",Answer yes/no,⠠⠁⠝⠎⠺⠑⠗⠀⠽⠑⠎⠸⠌⠝⠕,1
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",538/4,⠼⠑⠉⠓⠸⠌⠼⠙,1
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",11/01/2019,⠼⠁⠁⠸⠌⠼⠚⠁⠸⠌⠼⠃⠚⠁⠊,1
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",2/3 C flour,⠼⠃⠸⠌⠼⠉⠀⠰⠠⠉⠀⠋⠇⠳⠗,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",2/3 C flour,⠼⠃⠸⠌⠼⠉⠀⠠⠉⠀⠋⠇⠕⠥⠗,1
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",5=\frac{X}{2},⠼⠑⠀⠐⠶⠀⠰⠷⠠⠭⠨⠌⠼⠃⠾,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$5=\frac{X}{2}$,⠼⠑⠀⠐⠶⠀⠰⠷⠠⠭⠨⠌⠼⠃⠾,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",\frac{a+b}{c},⠰⠰⠷⠁⠐⠖⠃⠨⠌⠉⠾,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$\frac{a+b}{c}$,⠰⠰⠷⠁⠐⠖⠃⠨⠌⠉⠾,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",\sqrt{16},⠰⠩⠼⠁⠋⠬,1
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$\sqrt{16}$,⠰⠩⠼⠁⠋⠬,1
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",-\sqrt{25},⠐⠤⠰⠩⠼⠃⠑⠬,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$-\sqrt{25}$,⠐⠤⠰⠩⠼⠃⠑⠬,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",2\sqrt{25},⠼⠃⠩⠼⠃⠑⠬,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$2\sqrt{25}$,⠼⠃⠩⠼⠃⠑⠬,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",C:\Desktop\Files,⠠⠉⠒⠸⠡⠠⠙⠑⠎⠅⠞⠕⠏⠸⠡⠠⠋⠊⠇⠑⠎,1
+Unit 10 Fractions Practice,Can I borrow ¼ ounce of nutmeg?,⠠⠉⠀⠠⠊⠀⠃⠕⠗⠗⠪⠀⠼⠁⠌⠙⠀⠳⠝⠉⠑⠀⠷⠀⠝⠥⠞⠍⠑⠛⠦,2
+Unit 10 Fractions Practice,Can I borrow $\frac{1}{4}$ ounce of nutmeg?,⠠⠉⠀⠠⠊⠀⠃⠕⠗⠗⠪⠀⠼⠁⠌⠙⠀⠳⠝⠉⠑⠀⠷⠀⠝⠥⠞⠍⠑⠛⠦,2
+Unit 10 Fractions Practice,Typical sight is 20/20.,⠠⠞⠽⠏⠊⠉⠁⠇⠀⠎⠊⠣⠞⠀⠊⠎⠀⠼⠃⠚⠸⠌⠼⠃⠚⠲,2
+Unit 10 Fractions Practice,Typical sight is 20/20.,⠠⠞⠽⠏⠊⠉⠁⠇⠀⠎⠊⠛⠓⠞⠀⠊⠎⠀⠼⠃⠚⠸⠌⠼⠃⠚⠲,1
+Unit 10 Fractions Practice,True/False,⠠⠞⠗⠥⠑⠸⠌⠠⠋⠁⠇⠎⠑,1
+Unit 10 Fractions Practice,2¼ C nuts,⠼⠃⠼⠁⠌⠙⠀⠰⠠⠉⠀⠝⠥⠞⠎,2
+Unit 10 Fractions Practice,$2\frac{1}{4}$ C nuts,⠼⠃⠼⠁⠌⠙⠀⠰⠠⠉⠀⠝⠥⠞⠎,2
+Unit 10 Fractions Practice,½ + ½ = 1,⠼⠁⠌⠃⠐⠖⠼⠁⠌⠃⠀⠐⠶⠀⠼⠁,1
+Unit 10 Fractions Practice,$\frac{1}{2} + \frac{1}{2} = 1$,⠼⠁⠌⠃⠐⠖⠼⠁⠌⠃⠀⠐⠶⠀⠼⠁,1
+Unit 10 Fractions Practice,Mother added ¾ cup of chocolate chips.,⠠⠐⠍⠀⠁⠙⠙⠫⠀⠼⠉⠌⠙⠀⠉⠥⠏⠀⠷⠀⠡⠕⠉⠕⠇⠁⠞⠑⠀⠡⠊⠏⠎⠲,2
+Unit 10 Fractions Practice,Mother added $\frac{3}{4}$ cup of chocolate chips.,⠠⠐⠍⠀⠁⠙⠙⠫⠀⠼⠉⠌⠙⠀⠉⠥⠏⠀⠷⠀⠡⠕⠉⠕⠇⠁⠞⠑⠀⠡⠊⠏⠎⠲,2
+Unit 10 Fractions Practice,Brother ate ½ of the pie.,⠠⠃⠗⠕⠮⠗⠀⠁⠞⠑⠀⠼⠁⠌⠃⠀⠷⠀⠮⠀⠏⠊⠑⠲,2
+Unit 10 Fractions Practice,Brother ate $\frac{1}{2}$ of the pie.,⠠⠃⠗⠕⠮⠗⠀⠁⠞⠑⠀⠼⠁⠌⠃⠀⠷⠀⠮⠀⠏⠊⠑⠲,2
+Unit 10 Fractions Practice,Labor Day is 9/1.,⠠⠇⠁⠃⠕⠗⠀⠠⠐⠙⠀⠊⠎⠀⠼⠊⠸⠌⠼⠁⠲,2
+Unit 10 Fractions Practice,Labor Day is 9/1.,⠠⠇⠁⠃⠕⠗⠀⠠⠙⠁⠽⠀⠊⠎⠀⠼⠊⠸⠌⠼⠁⠲,1
+Unit 10 Fractions Practice,11/01/2019,⠼⠁⠁⠸⠌⠼⠚⠁⠸⠌⠼⠃⠚⠁⠊,1
+Unit 10 Grouping Signs,2(2+6),⠼⠃⠐⠣⠼⠃⠐⠖⠼⠋⠐⠜,1
+Unit 10 Grouping Signs,$2(2+6)$,⠼⠃⠐⠣⠼⠃⠐⠖⠼⠋⠐⠜,1
+Unit 10 Grouping Signs,I want five (5) oranges.,⠠⠊⠀⠺⠁⠝⠞⠀⠋⠊⠧⠑⠀⠐⠣⠼⠑⠐⠜⠀⠕⠗⠁⠝⠛⠑⠎⠲,1
+Unit 10 Grouping Signs,Jojo (Amy's boyfriend) sang bass.,⠠⠚⠕⠚⠕⠀⠐⠣⠠⠁⠍⠽⠄⠎⠀⠃⠕⠽⠋⠗⠐⠜⠀⠎⠁⠝⠛⠀⠃⠁⠎⠎⠲,2
+Unit 10 Grouping Signs,Jojo (Amy's boyfriend) sang bass.,⠠⠚⠕⠚⠕⠀⠐⠣⠠⠁⠍⠽⠄⠎⠀⠃⠕⠽⠋⠗⠊⠑⠝⠙⠐⠜⠀⠎⠁⠝⠛⠀⠃⠁⠎⠎⠲,1
+Unit 10 Grouping Signs,buenos dias [good day],⠃⠥⠑⠝⠕⠎⠀⠙⠊⠁⠎⠀⠨⠣⠛⠙⠀⠐⠙⠨⠜,2
+Unit 10 Grouping Signs,Hapy [sic] birthday!,⠠⠓⠁⠏⠽⠀⠨⠣⠎⠊⠉⠨⠜⠀⠃⠊⠗⠹⠐⠙⠖,2
+Unit 10 Grouping Signs,"Number set: {2, 4, 6, 8, 10}",⠠⠝⠥⠍⠃⠻⠀⠎⠑⠞⠒⠀⠸⠣⠼⠃⠂⠀⠼⠙⠂⠀⠼⠋⠂⠀⠼⠓⠂⠀⠼⠁⠚⠸⠜,2
+Unit 10 Grouping Signs,"Choose a side {onion rings, fries, coleslaw, salad} and order.",⠠⠡⠕⠕⠎⠑⠀⠁⠀⠎⠊⠙⠑⠀⠸⠣⠕⠝⠊⠕⠝⠀⠗⠬⠎⠂⠀⠋⠗⠊⠑⠎⠂⠀⠉⠕⠇⠑⠎⠇⠁⠺⠂⠀⠎⠁⠇⠁⠙⠸⠜⠀⠯⠀⠕⠗⠙⠻⠲,2
+Unit 10 Grouping Signs,<frown>,⠈⠣⠋⠗⠪⠝⠈⠜,2
+Unit 10 Grouping Signs,<customer@memail.con>,⠈⠣⠉⠥⠌⠕⠍⠻⠈⠁⠍⠑⠍⠁⠊⠇⠲⠉⠕⠝⠈⠜,2
+Unit 10 Grouping Signs Practice,We have more then [sic] we can eat.,⠠⠺⠑⠀⠓⠀⠍⠀⠮⠝⠀⠨⠣⠎⠊⠉⠨⠜⠀⠺⠑⠀⠉⠀⠑⠁⠞⠲,2
+Unit 10 Grouping Signs Practice,"set: {5, 10, 15, 20}",⠎⠑⠞⠒⠀⠸⠣⠼⠑⠂⠀⠼⠁⠚⠂⠀⠼⠁⠑⠂⠀⠼⠃⠚⠸⠜,1
+Unit 10 Grouping Signs Practice,"More, and Chu (2010)",⠠⠍⠂⠀⠯⠀⠠⠡⠥⠀⠐⠣⠼⠃⠚⠁⠚⠐⠜,2
+Unit 10 Grouping Signs Practice,"More, and Chu (2010)",⠠⠍⠕⠗⠑⠂⠀⠁⠝⠙⠀⠠⠉⠓⠥⠀⠐⠣⠼⠃⠚⠁⠚⠐⠜,1
+Unit 10 Grouping Signs Practice,Feliz Navidad [Merry Christmas],⠠⠋⠑⠇⠊⠵⠀⠠⠝⠁⠧⠊⠙⠁⠙⠀⠨⠣⠠⠍⠻⠗⠽⠀⠠⠡⠗⠊⠌⠍⠁⠎⠨⠜,2
+Unit 10 Grouping Signs Practice,<smirk>,⠈⠣⠎⠍⠊⠗⠅⠈⠜,1
+Unit 10 Grouping Signs Practice,(2+3)(5+6),⠐⠣⠼⠃⠐⠖⠼⠉⠐⠜⠐⠣⠼⠑⠐⠖⠼⠋⠐⠜,1
+Unit 10 Grouping Signs Practice,$(2+3)(5+6)$,⠐⠣⠼⠃⠐⠖⠼⠉⠐⠜⠐⠣⠼⠑⠐⠖⠼⠋⠐⠜,1
+Unit 10 Grouping Signs Practice,"one thousand (1,000)",⠐⠕⠀⠹⠳⠎⠯⠀⠐⠣⠼⠁⠂⠚⠚⠚⠐⠜,2
+Unit 10 Grouping Signs Practice,"one thousand (1,000)",⠕⠝⠑⠀⠞⠓⠕⠥⠎⠁⠝⠙⠀⠐⠣⠼⠁⠂⠚⠚⠚⠐⠜,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],$0.57,⠈⠎⠼⠚⠲⠑⠛,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],$6.39,⠈⠎⠼⠋⠲⠉⠊,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],24¢,⠼⠃⠙⠈⠉,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],55¢,⠼⠑⠑⠈⠉,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],4 apples @ $.35,⠼⠙⠀⠁⠏⠏⠇⠑⠎⠀⠈⠁⠀⠈⠎⠼⠲⠉⠑,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],@frankdonald,⠈⠁⠋⠗⠁⠝⠅⠙⠕⠝⠁⠇⠙,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],Smite & Blarney,⠠⠎⠍⠊⠞⠑⠀⠈⠯⠀⠠⠃⠇⠜⠝⠑⠽,2
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],Smite & Blarney,⠠⠎⠍⠊⠞⠑⠀⠈⠯⠀⠠⠃⠇⠁⠗⠝⠑⠽,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],O & M,⠠⠕⠀⠈⠯⠀⠰⠠⠍,2
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],O & M,⠠⠕⠀⠈⠯⠀⠠⠍,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],*cash price only,⠐⠔⠉⠁⠩⠀⠏⠗⠊⠉⠑⠀⠕⠝⠇⠽,2
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],See footnote **,⠠⠎⠑⠑⠀⠋⠕⠕⠞⠝⠕⠞⠑⠀⠐⠔⠐⠔,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],• first,⠸⠲⠀⠋⠌,2
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],• second,⠸⠲⠀⠎⠑⠉⠕⠝⠙,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],• third,⠸⠲⠀⠹⠊⠗⠙,2
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],#survivor,⠸⠹⠎⠥⠗⠧⠊⠧⠕⠗,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],Press the # key to start.,⠠⠏⠗⠑⠎⠎⠀⠮⠀⠸⠹⠀⠅⠑⠽⠀⠞⠕⠀⠌⠜⠞⠲,2
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],Wait–don't go!,⠠⠺⠁⠊⠞⠠⠤⠙⠕⠝⠄⠞⠀⠛⠖,2
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],Wait–don't go!,⠠⠺⠁⠊⠞⠠⠤⠙⠕⠝⠄⠞⠀⠛⠕⠖,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],"We can ride – no, let's walk.",⠠⠺⠑⠀⠉⠀⠗⠊⠙⠑⠀⠠⠤⠀⠝⠕⠂⠀⠇⠑⠞⠄⠎⠀⠺⠁⠇⠅⠲,2
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],"We can ride – no, let's walk.",⠠⠺⠑⠀⠉⠁⠝⠀⠗⠊⠙⠑⠀⠠⠤⠀⠝⠕⠂⠀⠇⠑⠞⠄⠎⠀⠺⠁⠇⠅⠲,1
+Unit 11 Two-cell Punctuation Practice,Press the # key.,⠠⠏⠗⠑⠎⠎⠀⠮⠀⠸⠹⠀⠅⠑⠽⠲,2
+Unit 11 Two-cell Punctuation Practice,Craft & Barns,⠠⠉⠗⠁⠋⠞⠀⠈⠯⠀⠠⠃⠜⠝⠎,2
+Unit 11 Two-cell Punctuation Practice,Craft & Barns,⠠⠉⠗⠁⠋⠞⠀⠈⠯⠀⠠⠃⠁⠗⠝⠎,1
+Unit 11 Two-cell Punctuation Practice,1 gumball @ 25¢,⠼⠁⠀⠛⠥⠍⠃⠁⠇⠇⠀⠈⠁⠀⠼⠃⠑⠈⠉,1
+Unit 11 Two-cell Punctuation Practice,email: sam222@sample.com,⠑⠍⠁⠊⠇⠒⠀⠎⠁⠍⠼⠃⠃⠃⠈⠁⠎⠁⠍⠏⠇⠑⠲⠉⠕⠍,1
+Unit 11 Two-cell Punctuation Practice,Your change is 75¢.,⠠⠽⠗⠀⠡⠁⠝⠛⠑⠀⠊⠎⠀⠼⠛⠑⠈⠉⠲,2
+Unit 11 Two-cell Punctuation Practice,Wait – let me see that!,⠠⠺⠁⠊⠞⠀⠠⠤⠀⠇⠑⠞⠀⠍⠑⠀⠎⠑⠑⠀⠞⠖,2
+Unit 11 Two-cell Punctuation Practice,Wait – let me see that!,⠠⠺⠁⠊⠞⠀⠠⠤⠀⠇⠑⠞⠀⠍⠑⠀⠎⠑⠑⠀⠞⠓⠁⠞⠖,1
+Unit 11 Two-cell Punctuation Practice,*cash only*,⠐⠔⠉⠁⠩⠀⠕⠝⠇⠽⠐⠔,2
+Unit 11 Two-cell Punctuation Practice,She got $10.00 for her birthday.,⠠⠩⠑⠀⠛⠕⠞⠀⠈⠎⠼⠁⠚⠲⠚⠚⠀⠿⠀⠓⠻⠀⠃⠊⠗⠹⠐⠙⠲,2
+Unit 11 Two-cell Punctuation Practice,She got $10.00 for her birthday.,⠠⠎⠓⠑⠀⠛⠕⠞⠀⠈⠎⠼⠁⠚⠲⠚⠚⠀⠋⠕⠗⠀⠓⠑⠗⠀⠃⠊⠗⠞⠓⠙⠁⠽⠲,1
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",Love thyself.,⠠⠇⠕⠧⠑⠀⠹⠽⠋⠲,2
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",Love thyself.,⠠⠇⠕⠧⠑⠀⠞⠓⠽⠎⠑⠇⠋⠲,1
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",The child colored by himself.,⠠⠮⠀⠡⠀⠉⠕⠇⠕⠗⠫⠀⠃⠽⠀⠓⠍⠋⠲,2
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",The child colored by himself.,⠠⠞⠓⠑⠀⠉⠓⠊⠇⠙⠀⠉⠕⠇⠕⠗⠑⠙⠀⠃⠽⠀⠓⠊⠍⠎⠑⠇⠋⠲,1
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",You can do it by yourself.,⠠⠽⠀⠉⠀⠙⠀⠭⠀⠃⠽⠀⠽⠗⠋⠲,2
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",You can do it by yourself.,⠠⠽⠕⠥⠀⠉⠁⠝⠀⠙⠕⠀⠊⠞⠀⠃⠽⠀⠽⠕⠥⠗⠎⠑⠇⠋⠲,1
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",Birthdays are a time for spoiling oneself.,⠠⠃⠊⠗⠹⠐⠙⠎⠀⠜⠑⠀⠁⠀⠐⠞⠀⠿⠀⠎⠏⠕⠊⠇⠬⠀⠐⠕⠋⠲,2
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",Birthdays are a time for spoiling oneself.,⠠⠃⠊⠗⠞⠓⠙⠁⠽⠎⠀⠁⠗⠑⠀⠁⠀⠞⠊⠍⠑⠀⠋⠕⠗⠀⠎⠏⠕⠊⠇⠊⠝⠛⠀⠕⠝⠑⠎⠑⠇⠋⠲,1
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",The toy ran by itself.,⠠⠮⠀⠞⠕⠽⠀⠗⠁⠝⠀⠃⠽⠀⠭⠋⠲,2
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",The toy ran by itself.,⠠⠞⠓⠑⠀⠞⠕⠽⠀⠗⠁⠝⠀⠃⠽⠀⠊⠞⠎⠑⠇⠋⠲,1
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",We built this company by ourselves.,⠠⠺⠑⠀⠃⠥⠊⠇⠞⠀⠹⠀⠉⠕⠍⠏⠁⠝⠽⠀⠃⠽⠀⠳⠗⠧⠎⠲,2
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",We built this company by ourselves.,⠠⠺⠑⠀⠃⠥⠊⠇⠞⠀⠞⠓⠊⠎⠀⠉⠕⠍⠏⠁⠝⠽⠀⠃⠽⠀⠕⠥⠗⠎⠑⠇⠧⠑⠎⠲,1
+"Unit 11 Shortform Words (Reflexive Pronouns) [UEB §§ 10.9.1, 10.9.2, 10.9.4]",They acted without questioning themselves.,⠠⠮⠽⠀⠁⠉⠞⠫⠀⠾⠳⠞⠀⠐⠟⠬⠀⠮⠍⠧⠎⠲,2
+Unit 11 Shortform Words Practice,Mother drove herself wild with worry.,⠠⠐⠍⠀⠙⠗⠕⠧⠑⠀⠓⠻⠋⠀⠺⠊⠇⠙⠀⠾⠀⠺⠕⠗⠗⠽⠲,2
+Unit 11 Shortform Words Practice,Mother drove herself wild with worry.,⠠⠍⠕⠞⠓⠑⠗⠀⠙⠗⠕⠧⠑⠀⠓⠑⠗⠎⠑⠇⠋⠀⠺⠊⠇⠙⠀⠺⠊⠞⠓⠀⠺⠕⠗⠗⠽⠲,1
+Unit 11 Shortform Words Practice,She only thought about herself.,⠠⠩⠑⠀⠕⠝⠇⠽⠀⠹⠐⠳⠀⠁⠃⠀⠓⠻⠋⠲,2
+Unit 11 Shortform Words Practice,She only thought about herself.,⠠⠎⠓⠑⠀⠕⠝⠇⠽⠀⠞⠓⠕⠥⠛⠓⠞⠀⠁⠃⠕⠥⠞⠀⠓⠑⠗⠎⠑⠇⠋⠲,1
+Unit 11 Shortform Words Practice,Calm yourselves!,⠠⠉⠁⠇⠍⠀⠽⠗⠧⠎⠖,2
+Unit 11 Shortform Words Practice,Calm yourselves!,⠠⠉⠁⠇⠍⠀⠽⠕⠥⠗⠎⠑⠇⠧⠑⠎⠖,1
+Unit 11 Shortform Words Practice,I will build it myself.,⠠⠊⠀⠺⠀⠃⠥⠊⠇⠙⠀⠭⠀⠍⠽⠋⠲,2
+Unit 11 Shortform Words Practice,I will build it myself.,⠠⠊⠀⠺⠊⠇⠇⠀⠃⠥⠊⠇⠙⠀⠊⠞⠀⠍⠽⠎⠑⠇⠋⠲,1
+Unit 11 Shortform Words Practice,He hurt himself with the hammer.,⠠⠓⠑⠀⠓⠥⠗⠞⠀⠓⠍⠋⠀⠾⠀⠮⠀⠓⠁⠍⠍⠻⠲,2
+Unit 11 Shortform Words Practice,He hurt himself with the hammer.,⠠⠓⠑⠀⠓⠥⠗⠞⠀⠓⠊⠍⠎⠑⠇⠋⠀⠺⠊⠞⠓⠀⠞⠓⠑⠀⠓⠁⠍⠍⠑⠗⠲,1
+Unit 11 Shortform Words Practice,We made it ourselves.,⠠⠺⠑⠀⠍⠁⠙⠑⠀⠭⠀⠳⠗⠧⠎⠲,2
+Unit 11 Shortform Words Practice,We made it ourselves.,⠠⠺⠑⠀⠍⠁⠙⠑⠀⠊⠞⠀⠕⠥⠗⠎⠑⠇⠧⠑⠎⠲,1
+Unit 11 Shortform Words Practice,They helped themselves to dessert.,⠠⠮⠽⠀⠓⠑⠇⠏⠫⠀⠮⠍⠧⠎⠀⠞⠕⠀⠙⠑⠎⠎⠻⠞⠲,2
+Unit 11 Shortform Words Practice,Watch thyself.,⠠⠺⠁⠞⠡⠀⠹⠽⠋⠲,2
+Unit 11 Shortform Words Practice,Watch thyself.,⠠⠺⠁⠞⠉⠓⠀⠞⠓⠽⠎⠑⠇⠋⠲,1
+Unit 11 Shortform Words Practice,Watch yourself or you may fall.,⠠⠺⠁⠞⠡⠀⠽⠗⠋⠀⠕⠗⠀⠽⠀⠍⠁⠽⠀⠋⠁⠇⠇⠲,2
+Unit 11 Shortform Words Practice,Watch yourself or you may fall.,⠠⠺⠁⠞⠉⠓⠀⠽⠕⠥⠗⠎⠑⠇⠋⠀⠕⠗⠀⠽⠕⠥⠀⠍⠁⠽⠀⠋⠁⠇⠇⠲,1
+Unit 11 Shortform Words Practice,One must apply oneself.,⠠⠐⠕⠀⠍⠌⠀⠁⠏⠏⠇⠽⠀⠐⠕⠋⠲,2
+Unit 11 Shortform Words Practice,One must apply oneself.,⠠⠕⠝⠑⠀⠍⠥⠎⠞⠀⠁⠏⠏⠇⠽⠀⠕⠝⠑⠎⠑⠇⠋⠲,1
+Unit 11 Reading Workout ATOS 4.9,Shawna saw something quiver on the grass.,⠠⠩⠁⠺⠝⠁⠀⠎⠁⠺⠀⠐⠎⠹⠬⠀⠟⠥⠊⠧⠻⠀⠕⠝⠀⠮⠀⠛⠗⠁⠎⠎⠲,2
+Unit 11 Reading Workout ATOS 4.9,"""It's a $5.00 bill!"" she said to herself.",⠦⠠⠭⠄⠎⠀⠁⠀⠈⠎⠼⠑⠲⠚⠚⠀⠃⠊⠇⠇⠖⠴⠀⠩⠑⠀⠎⠙⠀⠞⠕⠀⠓⠻⠋⠲,2
+Unit 11 Reading Workout ATOS 4.9,"""It's a $5.00 bill!"" she said to herself.",⠦⠠⠊⠞⠄⠎⠀⠁⠀⠈⠎⠼⠑⠲⠚⠚⠀⠃⠊⠇⠇⠖⠴⠀⠎⠓⠑⠀⠎⠁⠊⠙⠀⠞⠕⠀⠓⠑⠗⠎⠑⠇⠋⠲,1
+Unit 11 Reading Workout ATOS 4.9,"She stooped down to get it, but the breeze took it away and it wedged itself high up a tree.",⠠⠩⠑⠀⠌⠕⠕⠏⠫⠀⠙⠪⠝⠀⠞⠕⠀⠛⠑⠞⠀⠭⠂⠀⠃⠀⠮⠀⠃⠗⠑⠑⠵⠑⠀⠞⠕⠕⠅⠀⠭⠀⠁⠺⠁⠽⠀⠯⠀⠭⠀⠺⠫⠛⠫⠀⠭⠋⠀⠓⠊⠣⠀⠥⠏⠀⠁⠀⠞⠗⠑⠑⠲,2
+Unit 11 Reading Workout ATOS 4.9,"She stooped down to get it, but the breeze took it away and it wedged itself high up a tree.",⠠⠎⠓⠑⠀⠎⠞⠕⠕⠏⠑⠙⠀⠙⠕⠺⠝⠀⠞⠕⠀⠛⠑⠞⠀⠊⠞⠂⠀⠃⠥⠞⠀⠞⠓⠑⠀⠃⠗⠑⠑⠵⠑⠀⠞⠕⠕⠅⠀⠊⠞⠀⠁⠺⠁⠽⠀⠁⠝⠙⠀⠊⠞⠀⠺⠑⠙⠛⠑⠙⠀⠊⠞⠎⠑⠇⠋⠀⠓⠊⠛⠓⠀⠥⠏⠀⠁⠀⠞⠗⠑⠑⠲,1
+Unit 11 Reading Workout ATOS 4.9,"""I am so mad at myself for not getting that money faster,"" she thought.",⠦⠠⠊⠀⠁⠍⠀⠎⠀⠍⠁⠙⠀⠁⠞⠀⠍⠽⠋⠀⠿⠀⠝⠀⠛⠑⠞⠞⠬⠀⠞⠀⠍⠐⠕⠽⠀⠋⠁⠌⠻⠂⠴⠀⠩⠑⠀⠹⠐⠳⠲,2
+Unit 11 Reading Workout ATOS 4.9,"""I am so mad at myself for not getting that money faster,"" she thought.",⠦⠠⠊⠀⠁⠍⠀⠎⠕⠀⠍⠁⠙⠀⠁⠞⠀⠍⠽⠎⠑⠇⠋⠀⠋⠕⠗⠀⠝⠕⠞⠀⠛⠑⠞⠞⠊⠝⠛⠀⠞⠓⠁⠞⠀⠍⠕⠝⠑⠽⠀⠋⠁⠎⠞⠑⠗⠂⠴⠀⠎⠓⠑⠀⠞⠓⠕⠥⠛⠓⠞⠲,1
+Unit 11 Reading Workout ATOS 4.9,"Later that afternoon, the bill drifted down from the tree and settled on the grass near a father and a young boy.",⠠⠇⠁⠞⠻⠀⠞⠀⠁⠋⠝⠂⠀⠮⠀⠃⠊⠇⠇⠀⠙⠗⠊⠋⠞⠫⠀⠙⠪⠝⠀⠋⠀⠮⠀⠞⠗⠑⠑⠀⠯⠀⠎⠑⠞⠞⠇⠫⠀⠕⠝⠀⠮⠀⠛⠗⠁⠎⠎⠀⠝⠑⠜⠀⠁⠀⠐⠋⠀⠯⠀⠁⠀⠐⠽⠀⠃⠕⠽⠲,2
+Unit 11 Reading Workout ATOS 4.9,"Later that afternoon, the bill drifted down from the tree and settled on the grass near a father and a young boy.",⠠⠇⠁⠞⠑⠗⠀⠞⠓⠁⠞⠀⠁⠋⠞⠑⠗⠝⠕⠕⠝⠂⠀⠞⠓⠑⠀⠃⠊⠇⠇⠀⠙⠗⠊⠋⠞⠑⠙⠀⠙⠕⠺⠝⠀⠋⠗⠕⠍⠀⠞⠓⠑⠀⠞⠗⠑⠑⠀⠁⠝⠙⠀⠎⠑⠞⠞⠇⠑⠙⠀⠕⠝⠀⠞⠓⠑⠀⠛⠗⠁⠎⠎⠀⠝⠑⠁⠗⠀⠁⠀⠋⠁⠞⠓⠑⠗⠀⠁⠝⠙⠀⠁⠀⠽⠕⠥⠝⠛⠀⠃⠕⠽⠲,1
+Unit 11 Reading Workout ATOS 4.9,"""Look, here is a $5.00 bill,"" they exclaimed.",⠦⠠⠇⠕⠕⠅⠂⠀⠐⠓⠀⠊⠎⠀⠁⠀⠈⠎⠼⠑⠲⠚⠚⠀⠃⠊⠇⠇⠂⠴⠀⠮⠽⠀⠑⠭⠉⠇⠁⠊⠍⠫⠲,2
+Unit 11 Reading Workout ATOS 4.9,"""Look, here is a $5.00 bill,"" they exclaimed.",⠦⠠⠇⠕⠕⠅⠂⠀⠓⠑⠗⠑⠀⠊⠎⠀⠁⠀⠈⠎⠼⠑⠲⠚⠚⠀⠃⠊⠇⠇⠂⠴⠀⠞⠓⠑⠽⠀⠑⠭⠉⠇⠁⠊⠍⠑⠙⠲,1
+Unit 11 Reading Workout ATOS 4.9,"""We can buy ourselves two slices of pizza.",⠦⠠⠺⠑⠀⠉⠀⠃⠥⠽⠀⠳⠗⠧⠎⠀⠞⠺⠕⠀⠎⠇⠊⠉⠑⠎⠀⠷⠀⠏⠊⠵⠵⠁⠲,2
+Unit 11 Reading Workout ATOS 4.9,"""We can buy ourselves two slices of pizza.",⠦⠠⠺⠑⠀⠉⠁⠝⠀⠃⠥⠽⠀⠕⠥⠗⠎⠑⠇⠧⠑⠎⠀⠞⠺⠕⠀⠎⠇⠊⠉⠑⠎⠀⠕⠋⠀⠏⠊⠵⠵⠁⠲,1
+Unit 11 Reading Workout ATOS 4.9,"The cashier gave them back 89¢ and said, ""Thank you and help yourselves.""",⠠⠮⠀⠉⠁⠩⠊⠻⠀⠛⠁⠧⠑⠀⠮⠍⠀⠃⠁⠉⠅⠀⠼⠓⠊⠈⠉⠀⠯⠀⠎⠙⠂⠀⠦⠠⠹⠁⠝⠅⠀⠽⠀⠯⠀⠓⠑⠇⠏⠀⠽⠗⠧⠎⠲⠴,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",Whose shoes are these?,⠠⠘⠱⠀⠩⠕⠑⠎⠀⠜⠑⠀⠘⠮⠦,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",I can't spell those words.,⠠⠊⠀⠉⠄⠞⠀⠎⠏⠑⠇⠇⠀⠘⠹⠀⠘⠺⠎⠲,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",I can't spell those words.,⠠⠊⠀⠉⠁⠝⠄⠞⠀⠎⠏⠑⠇⠇⠀⠞⠓⠕⠎⠑⠀⠺⠕⠗⠙⠎⠲,1
+"Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",Once upon a time…,⠠⠕⠝⠉⠑⠀⠘⠥⠀⠁⠀⠐⠞⠲⠲⠲,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",Once upon a time…,⠠⠕⠝⠉⠑⠀⠥⠏⠕⠝⠀⠁⠀⠞⠊⠍⠑⠲⠲⠲,1
+"Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",Whose dog is on my porch?,⠠⠘⠱⠀⠙⠕⠛⠀⠊⠎⠀⠕⠝⠀⠍⠽⠀⠏⠕⠗⠡⠦,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",Those words are hard to say.,⠠⠘⠹⠀⠘⠺⠎⠀⠜⠑⠀⠓⠜⠙⠀⠞⠕⠀⠎⠁⠽⠲,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",Will someone set these books upon that table?,⠠⠺⠀⠐⠎⠐⠕⠀⠎⠑⠞⠀⠘⠮⠀⠃⠕⠕⠅⠎⠀⠘⠥⠀⠞⠀⠞⠁⠃⠇⠑⠦,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",Will someone set these books upon that table?,⠠⠺⠊⠇⠇⠀⠎⠕⠍⠑⠕⠝⠑⠀⠎⠑⠞⠀⠞⠓⠑⠎⠑⠀⠃⠕⠕⠅⠎⠀⠥⠏⠕⠝⠀⠞⠓⠁⠞⠀⠞⠁⠃⠇⠑⠦,1
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",I cannot eat that many apples!,⠠⠊⠀⠸⠉⠀⠑⠁⠞⠀⠞⠀⠸⠍⠀⠁⠏⠏⠇⠑⠎⠖,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",I cannot eat that many apples!,⠠⠊⠀⠉⠁⠝⠝⠕⠞⠀⠑⠁⠞⠀⠞⠓⠁⠞⠀⠍⠁⠝⠽⠀⠁⠏⠏⠇⠑⠎⠖,1
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",Their child is full of spirit.,⠠⠸⠮⠀⠡⠀⠊⠎⠀⠋⠥⠇⠇⠀⠷⠀⠸⠎⠲,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",He had worldly knowledge.,⠠⠓⠑⠀⠸⠓⠀⠸⠺⠇⠽⠀⠅⠲,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",He had worldly knowledge.,⠠⠓⠑⠀⠓⠁⠙⠀⠺⠕⠗⠇⠙⠇⠽⠀⠅⠝⠕⠺⠇⠑⠙⠛⠑⠲,1
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",Is there truly a spirit world?,⠠⠊⠎⠀⠐⠮⠀⠞⠗⠥⠇⠽⠀⠁⠀⠸⠎⠀⠸⠺⠦,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",Is there truly a spirit world?,⠠⠊⠎⠀⠞⠓⠑⠗⠑⠀⠞⠗⠥⠇⠽⠀⠁⠀⠎⠏⠊⠗⠊⠞⠀⠺⠕⠗⠇⠙⠦,1
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",They had their package brought to their house.,⠠⠮⠽⠀⠸⠓⠀⠸⠮⠀⠏⠁⠉⠅⠁⠛⠑⠀⠃⠗⠐⠳⠀⠞⠕⠀⠸⠮⠀⠓⠳⠎⠑⠲,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",Many people cannot stand black licorice.,⠠⠸⠍⠀⠏⠀⠸⠉⠀⠌⠯⠀⠃⠇⠁⠉⠅⠀⠇⠊⠉⠕⠗⠊⠉⠑⠲,2
+"Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",Many people cannot stand black licorice.,⠠⠍⠁⠝⠽⠀⠏⠑⠕⠏⠇⠑⠀⠉⠁⠝⠝⠕⠞⠀⠎⠞⠁⠝⠙⠀⠃⠇⠁⠉⠅⠀⠇⠊⠉⠕⠗⠊⠉⠑⠲,1
+Unit 12 More Initial Letter Contractions Practice,Whose socks are these?,⠠⠘⠱⠀⠎⠕⠉⠅⠎⠀⠜⠑⠀⠘⠮⠦,2
+Unit 12 More Initial Letter Contractions Practice,Those kids have spirit!,⠠⠘⠹⠀⠅⠊⠙⠎⠀⠓⠀⠸⠎⠖,2
+Unit 12 More Initial Letter Contractions Practice,Upon my word!,⠠⠘⠥⠀⠍⠽⠀⠘⠺⠖,2
+Unit 12 More Initial Letter Contractions Practice,Upon my word!,⠠⠥⠏⠕⠝⠀⠍⠽⠀⠺⠕⠗⠙⠖,1
+Unit 12 More Initial Letter Contractions Practice,Their spirited child drove them wild.,⠠⠸⠮⠀⠸⠎⠫⠀⠡⠀⠙⠗⠕⠧⠑⠀⠮⠍⠀⠺⠊⠇⠙⠲,2
+Unit 12 More Initial Letter Contractions Practice,So many people cannot yodel.,⠠⠎⠀⠸⠍⠀⠏⠀⠸⠉⠀⠽⠕⠙⠑⠇⠲,2
+Unit 12 More Initial Letter Contractions Practice,So many people cannot yodel.,⠠⠎⠕⠀⠍⠁⠝⠽⠀⠏⠑⠕⠏⠇⠑⠀⠉⠁⠝⠝⠕⠞⠀⠽⠕⠙⠑⠇⠲,1
+Unit 12 More Initial Letter Contractions Practice,We cannot all talk at the same time!,⠠⠺⠑⠀⠸⠉⠀⠁⠇⠇⠀⠞⠁⠇⠅⠀⠁⠞⠀⠮⠀⠎⠁⠍⠑⠀⠐⠞⠖,2
+Unit 12 More Initial Letter Contractions Practice,We cannot all talk at the same time!,⠠⠺⠑⠀⠉⠁⠝⠝⠕⠞⠀⠁⠇⠇⠀⠞⠁⠇⠅⠀⠁⠞⠀⠞⠓⠑⠀⠎⠁⠍⠑⠀⠞⠊⠍⠑⠖,1
+Unit 12 Reading Workout ATOS 5.9,Another word for tsunami is big wave.,⠠⠁⠝⠕⠮⠗⠀⠘⠺⠀⠿⠀⠞⠎⠥⠝⠁⠍⠊⠀⠊⠎⠀⠃⠊⠛⠀⠺⠁⠧⠑⠲,2
+Unit 12 Reading Workout ATOS 5.9,Another word for tsunami is big wave.,⠠⠁⠝⠕⠞⠓⠑⠗⠀⠺⠕⠗⠙⠀⠋⠕⠗⠀⠞⠎⠥⠝⠁⠍⠊⠀⠊⠎⠀⠃⠊⠛⠀⠺⠁⠧⠑⠲,1
+Unit 12 Reading Workout ATOS 5.9,These giant waves are some of the world's greatest natural forces.,⠠⠘⠮⠀⠛⠊⠁⠝⠞⠀⠺⠁⠧⠑⠎⠀⠜⠑⠀⠐⠎⠀⠷⠀⠮⠀⠸⠺⠄⠎⠀⠛⠗⠞⠑⠌⠀⠝⠁⠞⠥⠗⠁⠇⠀⠿⠉⠑⠎⠲,2
+Unit 12 Reading Workout ATOS 5.9,"Sometimes they are called tidal waves, but their power has nothing to do with tides.",⠠⠐⠎⠐⠞⠎⠀⠮⠽⠀⠜⠑⠀⠉⠁⠇⠇⠫⠀⠞⠊⠙⠁⠇⠀⠺⠁⠧⠑⠎⠂⠀⠃⠀⠸⠮⠀⠏⠪⠻⠀⠓⠁⠎⠀⠝⠕⠹⠬⠀⠞⠕⠀⠙⠀⠾⠀⠞⠊⠙⠑⠎⠲,2
+Unit 12 Reading Workout ATOS 5.9,"Sometimes they are called tidal waves, but their power has nothing to do with tides.",⠠⠎⠕⠍⠑⠞⠊⠍⠑⠎⠀⠞⠓⠑⠽⠀⠁⠗⠑⠀⠉⠁⠇⠇⠑⠙⠀⠞⠊⠙⠁⠇⠀⠺⠁⠧⠑⠎⠂⠀⠃⠥⠞⠀⠞⠓⠑⠊⠗⠀⠏⠕⠺⠑⠗⠀⠓⠁⠎⠀⠝⠕⠞⠓⠊⠝⠛⠀⠞⠕⠀⠙⠕⠀⠺⠊⠞⠓⠀⠞⠊⠙⠑⠎⠲,1
+Unit 12 Reading Workout ATOS 5.9,"A tidal wave can push the sea upon the land, putting those who live near at risk.",⠠⠁⠀⠞⠊⠙⠁⠇⠀⠺⠁⠧⠑⠀⠉⠀⠏⠥⠩⠀⠮⠀⠎⠑⠁⠀⠘⠥⠀⠮⠀⠇⠯⠂⠀⠏⠥⠞⠞⠬⠀⠘⠹⠀⠱⠕⠀⠇⠊⠧⠑⠀⠝⠑⠜⠀⠁⠞⠀⠗⠊⠎⠅⠲,2
+Unit 12 Reading Workout ATOS 5.9,"A tidal wave can push the sea upon the land, putting those who live near at risk.",⠠⠁⠀⠞⠊⠙⠁⠇⠀⠺⠁⠧⠑⠀⠉⠁⠝⠀⠏⠥⠎⠓⠀⠞⠓⠑⠀⠎⠑⠁⠀⠥⠏⠕⠝⠀⠞⠓⠑⠀⠇⠁⠝⠙⠂⠀⠏⠥⠞⠞⠊⠝⠛⠀⠞⠓⠕⠎⠑⠀⠺⠓⠕⠀⠇⠊⠧⠑⠀⠝⠑⠁⠗⠀⠁⠞⠀⠗⠊⠎⠅⠲,1
+Unit 12 Reading Workout ATOS 5.9,The year 2011 had a wave whose power destroyed the coast of Japan.,⠠⠮⠀⠽⠑⠜⠀⠼⠃⠚⠁⠁⠀⠸⠓⠀⠁⠀⠺⠁⠧⠑⠀⠘⠱⠀⠏⠪⠻⠀⠙⠑⠌⠗⠕⠽⠫⠀⠮⠀⠉⠕⠁⠌⠀⠷⠀⠠⠚⠁⠏⠁⠝⠲,2
+Unit 12 Reading Workout ATOS 5.9,The year 2011 had a wave whose power destroyed the coast of Japan.,⠠⠞⠓⠑⠀⠽⠑⠁⠗⠀⠼⠃⠚⠁⠁⠀⠓⠁⠙⠀⠁⠀⠺⠁⠧⠑⠀⠺⠓⠕⠎⠑⠀⠏⠕⠺⠑⠗⠀⠙⠑⠎⠞⠗⠕⠽⠑⠙⠀⠞⠓⠑⠀⠉⠕⠁⠎⠞⠀⠕⠋⠀⠠⠚⠁⠏⠁⠝⠲,1
+Unit 12 Reading Workout ATOS 5.9,It took place after an underwater earthquake.,⠠⠭⠀⠞⠕⠕⠅⠀⠏⠇⠁⠉⠑⠀⠁⠋⠀⠁⠝⠀⠐⠥⠺⠁⠞⠻⠀⠑⠜⠹⠟⠥⠁⠅⠑⠲,2
+Unit 12 Reading Workout ATOS 5.9,It took place after an underwater earthquake.,⠠⠊⠞⠀⠞⠕⠕⠅⠀⠏⠇⠁⠉⠑⠀⠁⠋⠞⠑⠗⠀⠁⠝⠀⠥⠝⠙⠑⠗⠺⠁⠞⠑⠗⠀⠑⠁⠗⠞⠓⠟⠥⠁⠅⠑⠲,1
+Unit 12 Reading Workout ATOS 5.9,"Not only did it destroy the land, it also devastated the spirit of the people.",⠠⠝⠀⠕⠝⠇⠽⠀⠙⠊⠙⠀⠭⠀⠙⠑⠌⠗⠕⠽⠀⠮⠀⠇⠯⠂⠀⠭⠀⠁⠇⠀⠙⠑⠧⠁⠌⠁⠞⠫⠀⠮⠀⠸⠎⠀⠷⠀⠮⠀⠏⠲,2
+Unit 12 Reading Workout ATOS 5.9,"Not only did it destroy the land, it also devastated the spirit of the people.",⠠⠝⠕⠞⠀⠕⠝⠇⠽⠀⠙⠊⠙⠀⠊⠞⠀⠙⠑⠎⠞⠗⠕⠽⠀⠞⠓⠑⠀⠇⠁⠝⠙⠂⠀⠊⠞⠀⠁⠇⠎⠕⠀⠙⠑⠧⠁⠎⠞⠁⠞⠑⠙⠀⠞⠓⠑⠀⠎⠏⠊⠗⠊⠞⠀⠕⠋⠀⠞⠓⠑⠀⠏⠑⠕⠏⠇⠑⠲,1
+Unit 12 Reading Workout ATOS 5.9,Many people had to move and the work to rebuild goes on to this day.,⠠⠸⠍⠀⠏⠀⠸⠓⠀⠞⠕⠀⠍⠕⠧⠑⠀⠯⠀⠮⠀⠐⠺⠀⠞⠕⠀⠗⠑⠃⠥⠊⠇⠙⠀⠛⠕⠑⠎⠀⠕⠝⠀⠞⠕⠀⠹⠀⠐⠙⠲,2
+Unit 12 Reading Workout ATOS 5.9,Many people had to move and the work to rebuild goes on to this day.,⠠⠍⠁⠝⠽⠀⠏⠑⠕⠏⠇⠑⠀⠓⠁⠙⠀⠞⠕⠀⠍⠕⠧⠑⠀⠁⠝⠙⠀⠞⠓⠑⠀⠺⠕⠗⠅⠀⠞⠕⠀⠗⠑⠃⠥⠊⠇⠙⠀⠛⠕⠑⠎⠀⠕⠝⠀⠞⠕⠀⠞⠓⠊⠎⠀⠙⠁⠽⠲,1
+Unit 13 Typeform Modes [UEB § 9.1.2],<b>W</b>ee <b>W</b>illy <b>W</b>ilson,⠘⠆⠠⠺⠑⠑⠀⠘⠆⠠⠺⠊⠇⠇⠽⠀⠘⠆⠠⠺⠊⠇⠎⠕⠝,2
+Unit 13 Typeform Modes [UEB § 9.1.2],Mom's cookies are the <u>best!</u>,⠠⠍⠕⠍⠄⠎⠀⠉⠕⠕⠅⠊⠑⠎⠀⠜⠑⠀⠮⠀⠸⠂⠃⠑⠌⠖,2
+Unit 13 Typeform Modes [UEB § 9.1.2],<b>Super</b>Market,⠘⠂⠠⠎⠥⠏⠻⠘⠄⠠⠍⠜⠅⠑⠞,2
+Unit 13 Typeform Modes [UEB § 9.1.2],You spell it <i>truly</i> not <i>tru<u>e</u>ly</i>.,⠠⠽⠀⠎⠏⠑⠇⠇⠀⠭⠀⠨⠂⠞⠗⠥⠇⠽⠀⠝⠀⠨⠂⠞⠗⠥⠸⠆⠑⠇⠽⠲,2
+Unit 13 Typeform Modes [UEB § 9.1.2],Letter b + ought = <b>b</b>ought.,⠠⠇⠗⠀⠰⠃⠀⠐⠖⠀⠐⠳⠀⠐⠶⠀⠘⠆⠃⠐⠳⠲,2
+Unit 13 Typeform Modes [UEB § 9.1.2],"As the glass fell, Andrew saw it <i>crash!</i>",⠠⠵⠀⠮⠀⠛⠇⠁⠎⠎⠀⠋⠑⠇⠇⠂⠀⠠⠯⠗⠑⠺⠀⠎⠁⠺⠀⠭⠀⠨⠂⠉⠗⠁⠩⠖,2
+Unit 13 Typeform Modes [UEB § 9.1.2],I prefer <i>Time</i> to <i>Wall Street Journal</i>.,⠠⠊⠀⠏⠗⠑⠋⠻⠀⠨⠂⠠⠐⠞⠀⠞⠕⠀⠨⠶⠠⠺⠁⠇⠇⠀⠠⠌⠗⠑⠑⠞⠀⠠⠚⠳⠗⠝⠁⠇⠨⠄⠲,2
+Unit 13 Typeform Modes [UEB § 9.1.2],Do you know of <u>The Walls of the World</u>?,⠠⠙⠀⠽⠀⠐⠅⠀⠷⠀⠸⠶⠠⠮⠀⠠⠺⠁⠇⠇⠎⠀⠷⠀⠮⠀⠠⠸⠺⠸⠄⠦,2
+Unit 13 Typeform Modes [UEB § 9.1.2],One <b>should not</b> eat too much candy.,⠠⠐⠕⠀⠘⠂⠩⠙⠀⠘⠂⠝⠀⠑⠁⠞⠀⠞⠕⠕⠀⠍⠡⠀⠉⠯⠽⠲,2
+"Unit 13 More Modes: Capital and Grade 1 Passages [UEB §§ 5.4, 8.4-8.6]","He drove by the sign that said ONE WAY ONLY!
+He didn't see the oncoming cars.","⠠⠓⠑⠀⠙⠗⠕⠧⠑⠀⠃⠽⠀⠮⠀⠎⠊⠛⠝⠀⠞⠀⠎⠙⠀⠠⠠⠠⠐⠕⠀⠺⠁⠽⠀⠕⠝⠇⠽⠖⠠⠄
+⠠⠓⠑⠀⠙⠊⠙⠝⠄⠞⠀⠎⠑⠑⠀⠮⠀⠕⠝⠉⠕⠍⠬⠀⠉⠜⠎⠲",2
+"Unit 13 More Modes: Capital and Grade 1 Passages [UEB §§ 5.4, 8.4-8.6]","For your spelling test, write these words letter by letter: P-u-m-p-k-i-n, c-a-n-d-y, c-o-s-t-u-m-e, t-r-e-a-t.",⠠⠿⠀⠽⠗⠀⠎⠏⠑⠇⠇⠬⠀⠞⠑⠌⠂⠀⠺⠗⠊⠞⠑⠀⠘⠮⠀⠘⠺⠎⠀⠇⠗⠀⠃⠽⠀⠇⠗⠒⠀⠰⠰⠰⠠⠏⠤⠥⠤⠍⠤⠏⠤⠅⠤⠊⠤⠝⠂⠀⠉⠤⠁⠤⠝⠤⠙⠤⠽⠂⠀⠉⠤⠕⠤⠎⠤⠞⠤⠥⠤⠍⠤⠑⠂⠀⠞⠤⠗⠤⠑⠤⠁⠤⠞⠲⠰⠄,2
+"Unit 13 More Modes: Capital and Grade 1 Passages [UEB §§ 5.4, 8.4-8.6]","For your spelling test, write these words letter by letter: P-u-m-p-k-i-n, c-a-n-d-y, c-o-s-t-u-m-e, t-r-e-a-t.",⠠⠋⠕⠗⠀⠽⠕⠥⠗⠀⠎⠏⠑⠇⠇⠊⠝⠛⠀⠞⠑⠎⠞⠂⠀⠺⠗⠊⠞⠑⠀⠞⠓⠑⠎⠑⠀⠺⠕⠗⠙⠎⠀⠇⠑⠞⠞⠑⠗⠀⠃⠽⠀⠇⠑⠞⠞⠑⠗⠒⠀⠠⠏⠤⠥⠤⠍⠤⠏⠤⠅⠤⠊⠤⠝⠂⠀⠉⠤⠁⠤⠝⠤⠙⠤⠽⠂⠀⠉⠤⠕⠤⠎⠤⠞⠤⠥⠤⠍⠤⠑⠂⠀⠞⠤⠗⠤⠑⠤⠁⠤⠞⠲,1
+"Unit 13 More Modes: Capital and Grade 1 Passages [UEB §§ 5.4, 8.4-8.6]",Some kids say the letters l m n o p as one letter.,⠠⠐⠎⠀⠅⠊⠙⠎⠀⠎⠁⠽⠀⠮⠀⠇⠗⠎⠀⠰⠰⠰⠇⠀⠍⠀⠝⠀⠕⠀⠏⠰⠄⠀⠵⠀⠐⠕⠀⠇⠗⠲,2
+"Unit 13 More Modes: Capital and Grade 1 Passages [UEB §§ 5.4, 8.4-8.6]",Some kids say the letters l m n o p as one letter.,⠠⠎⠕⠍⠑⠀⠅⠊⠙⠎⠀⠎⠁⠽⠀⠞⠓⠑⠀⠇⠑⠞⠞⠑⠗⠎⠀⠇⠀⠍⠀⠝⠀⠕⠀⠏⠀⠁⠎⠀⠕⠝⠑⠀⠇⠑⠞⠞⠑⠗⠲,1
+"Unit 13 More Modes: Capital and Grade 1 Passages [UEB §§ 5.4, 8.4-8.6]","The sign said, BIG PARTY AT COLLEGE HALL! RSVP.",⠠⠮⠀⠎⠊⠛⠝⠀⠎⠙⠂⠀⠠⠠⠠⠃⠊⠛⠀⠐⠏⠽⠀⠁⠞⠀⠉⠕⠇⠇⠑⠛⠑⠀⠓⠁⠇⠇⠖⠀⠗⠎⠧⠏⠲⠠⠄,2
+"Unit 13 More Modes: Capital and Grade 1 Passages [UEB §§ 5.4, 8.4-8.6]",You say hoTEL not HOtel.,⠠⠽⠀⠎⠁⠽⠀⠓⠕⠠⠠⠞⠑⠇⠀⠝⠀⠠⠠⠓⠕⠠⠄⠞⠑⠇⠲,2
+Unit 13 Mode Practice,<i>Boom!</i> The fireworks exploded.,⠨⠂⠠⠃⠕⠕⠍⠖⠀⠠⠮⠀⠋⠊⠗⠑⠐⠺⠎⠀⠑⠭⠏⠇⠕⠙⠫⠲,2
+Unit 13 Mode Practice,BTW U R MY BFF,⠰⠰⠰⠠⠠⠠⠃⠞⠺⠀⠥⠀⠗⠀⠍⠽⠀⠃⠋⠋⠠⠄⠰⠄,2
+Unit 13 Mode Practice,Have you heard of the TV series <u>Camelot?</u>,⠠⠓⠀⠽⠀⠓⠑⠜⠙⠀⠷⠀⠮⠀⠠⠠⠞⠧⠀⠎⠻⠊⠑⠎⠀⠸⠂⠠⠉⠁⠍⠑⠇⠕⠞⠦,2
+Unit 13 Mode Practice,Letter b + right = <b>b</b>right.,⠠⠇⠗⠀⠰⠃⠀⠐⠖⠀⠐⠗⠀⠐⠶⠀⠘⠆⠃⠐⠗⠲,2
+Unit 13 Mode Practice,I will <b>not</b> go to the party!,⠠⠊⠀⠺⠀⠘⠂⠝⠀⠛⠀⠞⠕⠀⠮⠀⠐⠏⠽⠖,2
+Unit 13 Mode Practice,I said we live on a <b>cul-de-sac.</b>,⠠⠊⠀⠎⠙⠀⠺⠑⠀⠇⠊⠧⠑⠀⠕⠝⠀⠁⠀⠘⠂⠉⠥⠇⠤⠙⠑⠤⠎⠁⠉⠲,2
+Unit 13 Mode Practice,"The sign said, MEGA SALE ON NOW!",⠠⠮⠀⠎⠊⠛⠝⠀⠎⠙⠂⠀⠠⠠⠠⠍⠑⠛⠁⠀⠎⠁⠇⠑⠀⠕⠝⠀⠝⠪⠖⠠⠄,2
+Unit 13 Mode Practice,We sang <u>Hark Hear the Bells</u> at the program.,⠠⠺⠑⠀⠎⠁⠝⠛⠀⠸⠶⠠⠓⠜⠅⠀⠠⠓⠑⠜⠀⠮⠀⠠⠃⠑⠇⠇⠎⠸⠄⠀⠁⠞⠀⠮⠀⠏⠗⠕⠛⠗⠁⠍⠲,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",His mother will be home soon.,⠠⠦⠀⠐⠍⠀⠺⠀⠆⠀⠓⠕⠍⠑⠀⠎⠕⠕⠝⠲,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",His mother will be home soon.,⠠⠓⠊⠎⠀⠍⠕⠞⠓⠑⠗⠀⠺⠊⠇⠇⠀⠃⠑⠀⠓⠕⠍⠑⠀⠎⠕⠕⠝⠲,1
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",Were the children in school?,⠠⠶⠀⠮⠀⠡⠝⠀⠔⠀⠎⠡⠕⠕⠇⠦,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",Were the children in school?,⠠⠺⠑⠗⠑⠀⠞⠓⠑⠀⠉⠓⠊⠇⠙⠗⠑⠝⠀⠊⠝⠀⠎⠉⠓⠕⠕⠇⠦,1
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",Father said that was enough for you.,⠠⠐⠋⠀⠎⠙⠀⠞⠀⠴⠀⠢⠀⠿⠀⠽⠲,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",Father said that was enough for you.,⠠⠋⠁⠞⠓⠑⠗⠀⠎⠁⠊⠙⠀⠞⠓⠁⠞⠀⠺⠁⠎⠀⠑⠝⠕⠥⠛⠓⠀⠋⠕⠗⠀⠽⠕⠥⠲,1
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",He and his dog should be quiet!,⠠⠓⠑⠀⠯⠀⠦⠀⠙⠕⠛⠀⠩⠙⠀⠆⠀⠟⠥⠊⠑⠞⠖,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",He and his dog should be quiet!,⠠⠓⠑⠀⠁⠝⠙⠀⠓⠊⠎⠀⠙⠕⠛⠀⠎⠓⠕⠥⠇⠙⠀⠃⠑⠀⠟⠥⠊⠑⠞⠖,1
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",They were having a big festival.,⠠⠮⠽⠀⠶⠀⠓⠁⠧⠬⠀⠁⠀⠃⠊⠛⠀⠋⠑⠌⠊⠧⠁⠇⠲,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",Was there enough food for everyone?,⠠⠴⠀⠐⠮⠀⠢⠀⠋⠕⠕⠙⠀⠿⠀⠐⠑⠽⠐⠕⠦,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",Was there enough food for everyone?,⠠⠺⠁⠎⠀⠞⠓⠑⠗⠑⠀⠑⠝⠕⠥⠛⠓⠀⠋⠕⠕⠙⠀⠋⠕⠗⠀⠑⠧⠑⠗⠽⠕⠝⠑⠦,1
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",I don't have a box to put it in.,⠠⠊⠀⠙⠕⠝⠄⠞⠀⠓⠀⠁⠀⠃⠕⠭⠀⠞⠕⠀⠏⠥⠞⠀⠭⠀⠊⠝⠲,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",I don't have a box to put it in.,⠠⠊⠀⠙⠕⠝⠄⠞⠀⠓⠁⠧⠑⠀⠁⠀⠃⠕⠭⠀⠞⠕⠀⠏⠥⠞⠀⠊⠞⠀⠊⠝⠲,1
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",Where can he be?,⠠⠐⠱⠀⠉⠀⠓⠑⠀⠃⠑⠦,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]","I didn't know where you were, and I wondered where you could be.",⠠⠊⠀⠙⠊⠙⠝⠄⠞⠀⠐⠅⠀⠐⠱⠀⠽⠀⠺⠻⠑⠂⠀⠯⠀⠠⠊⠀⠺⠕⠝⠙⠻⠫⠀⠐⠱⠀⠽⠀⠉⠙⠀⠃⠑⠲,2
+"Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]","I didn't know where you were, and I wondered where you could be.",⠠⠊⠀⠙⠊⠙⠝⠄⠞⠀⠅⠝⠕⠺⠀⠺⠓⠑⠗⠑⠀⠽⠕⠥⠀⠺⠑⠗⠑⠂⠀⠁⠝⠙⠀⠠⠊⠀⠺⠕⠝⠙⠑⠗⠑⠙⠀⠺⠓⠑⠗⠑⠀⠽⠕⠥⠀⠉⠕⠥⠇⠙⠀⠃⠑⠲,1
+Unit 14 Lower Wordsigns Practice,Be alert for bears!,⠠⠆⠀⠁⠇⠻⠞⠀⠿⠀⠃⠑⠜⠎⠖,2
+Unit 14 Lower Wordsigns Practice,Be alert for bears!,⠠⠃⠑⠀⠁⠇⠑⠗⠞⠀⠋⠕⠗⠀⠃⠑⠁⠗⠎⠖,1
+Unit 14 Lower Wordsigns Practice,They were here again.,⠠⠮⠽⠀⠶⠀⠐⠓⠀⠁⠛⠲,2
+Unit 14 Lower Wordsigns Practice,His ankle was busted!,⠠⠦⠀⠁⠝⠅⠇⠑⠀⠴⠀⠃⠥⠌⠫⠖,2
+Unit 14 Lower Wordsigns Practice,His ankle was busted!,⠠⠓⠊⠎⠀⠁⠝⠅⠇⠑⠀⠺⠁⠎⠀⠃⠥⠎⠞⠑⠙⠖,1
+Unit 14 Lower Wordsigns Practice,Will you be in the school play?,⠠⠺⠀⠽⠀⠆⠀⠔⠀⠮⠀⠎⠡⠕⠕⠇⠀⠏⠇⠁⠽⠦,2
+Unit 14 Lower Wordsigns Practice,Will you be in the school play?,⠠⠺⠊⠇⠇⠀⠽⠕⠥⠀⠃⠑⠀⠊⠝⠀⠞⠓⠑⠀⠎⠉⠓⠕⠕⠇⠀⠏⠇⠁⠽⠦,1
+Unit 14 Lower Wordsigns Practice,Was his exam turned in on time?,⠠⠴⠀⠦⠀⠑⠭⠁⠍⠀⠞⠥⠗⠝⠫⠀⠔⠀⠕⠝⠀⠐⠞⠦,2
+Unit 14 Lower Wordsigns Practice,Was his exam turned in on time?,⠠⠺⠁⠎⠀⠓⠊⠎⠀⠑⠭⠁⠍⠀⠞⠥⠗⠝⠑⠙⠀⠊⠝⠀⠕⠝⠀⠞⠊⠍⠑⠦,1
+Unit 14 Lower Wordsigns Practice,Do you have enough juice in the cup?,⠠⠙⠀⠽⠀⠓⠀⠢⠀⠚⠥⠊⠉⠑⠀⠔⠀⠮⠀⠉⠥⠏⠦,2
+Unit 14 Lower Wordsigns Practice,Do you have enough juice in the cup?,⠠⠙⠕⠀⠽⠕⠥⠀⠓⠁⠧⠑⠀⠑⠝⠕⠥⠛⠓⠀⠚⠥⠊⠉⠑⠀⠊⠝⠀⠞⠓⠑⠀⠉⠥⠏⠦,1
+Unit 14 Lower Wordsigns Practice,The snacks were in Coby's backpack.,⠠⠮⠀⠎⠝⠁⠉⠅⠎⠀⠶⠀⠔⠀⠠⠉⠕⠃⠽⠄⠎⠀⠃⠁⠉⠅⠏⠁⠉⠅⠲,2
+Unit 14 Lower Wordsigns Practice,The snacks were in Coby's backpack.,⠠⠞⠓⠑⠀⠎⠝⠁⠉⠅⠎⠀⠺⠑⠗⠑⠀⠊⠝⠀⠠⠉⠕⠃⠽⠄⠎⠀⠃⠁⠉⠅⠏⠁⠉⠅⠲,1
+Unit 14 Lower Wordsigns Practice,It was enough just to be in his class.,⠠⠭⠀⠴⠀⠢⠀⠚⠀⠞⠕⠀⠆⠀⠔⠀⠦⠀⠉⠇⠁⠎⠎⠲,2
+Unit 14 Lower Wordsigns Practice,It was enough just to be in his class.,⠠⠊⠞⠀⠺⠁⠎⠀⠑⠝⠕⠥⠛⠓⠀⠚⠥⠎⠞⠀⠞⠕⠀⠃⠑⠀⠊⠝⠀⠓⠊⠎⠀⠉⠇⠁⠎⠎⠲,1
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],Zander will arrive before tomorrow.,⠠⠵⠯⠻⠀⠺⠀⠜⠗⠊⠧⠑⠀⠆⠋⠀⠞⠍⠲,2
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],Zander will arrive before tomorrow.,⠠⠵⠁⠝⠙⠑⠗⠀⠺⠊⠇⠇⠀⠁⠗⠗⠊⠧⠑⠀⠃⠑⠋⠕⠗⠑⠀⠞⠕⠍⠕⠗⠗⠕⠺⠲,1
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],Vegas was above and beyond.,⠠⠧⠑⠛⠁⠎⠀⠴⠀⠁⠃⠧⠀⠯⠀⠆⠽⠲,2
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],Vegas was above and beyond.,⠠⠧⠑⠛⠁⠎⠀⠺⠁⠎⠀⠁⠃⠕⠧⠑⠀⠁⠝⠙⠀⠃⠑⠽⠕⠝⠙⠲,1
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],I can't go tonight because I have to work.,⠠⠊⠀⠉⠄⠞⠀⠛⠀⠞⠝⠀⠆⠉⠀⠠⠊⠀⠓⠀⠞⠕⠀⠐⠺⠲,2
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],I can't go tonight because I have to work.,⠠⠊⠀⠉⠁⠝⠄⠞⠀⠛⠕⠀⠞⠕⠝⠊⠛⠓⠞⠀⠃⠑⠉⠁⠥⠎⠑⠀⠠⠊⠀⠓⠁⠧⠑⠀⠞⠕⠀⠺⠕⠗⠅⠲,1
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],"Between you and me, I'm bored.",⠠⠆⠞⠀⠽⠀⠯⠀⠍⠑⠂⠀⠠⠊⠄⠍⠀⠃⠕⠗⠫⠲,2
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],"Between you and me, I'm bored.",⠠⠃⠑⠞⠺⠑⠑⠝⠀⠽⠕⠥⠀⠁⠝⠙⠀⠍⠑⠂⠀⠠⠊⠄⠍⠀⠃⠕⠗⠑⠙⠲,1
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],Look beside the chair.,⠠⠇⠕⠕⠅⠀⠆⠎⠀⠮⠀⠡⠁⠊⠗⠲,2
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],Look beside the chair.,⠠⠇⠕⠕⠅⠀⠃⠑⠎⠊⠙⠑⠀⠞⠓⠑⠀⠉⠓⠁⠊⠗⠲,1
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],I have no other siblings besides my brother.,⠠⠊⠀⠓⠀⠝⠕⠀⠕⠮⠗⠀⠎⠊⠃⠇⠬⠎⠀⠆⠎⠎⠀⠍⠽⠀⠃⠗⠕⠮⠗⠲,2
+Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9],I have no other siblings besides my brother.,⠠⠊⠀⠓⠁⠧⠑⠀⠝⠕⠀⠕⠞⠓⠑⠗⠀⠎⠊⠃⠇⠊⠝⠛⠎⠀⠃⠑⠎⠊⠙⠑⠎⠀⠍⠽⠀⠃⠗⠕⠞⠓⠑⠗⠲,1
+Unit 14 Shortform Words Practice,There were milk and cookies before bed.,⠠⠐⠮⠀⠶⠀⠍⠊⠇⠅⠀⠯⠀⠉⠕⠕⠅⠊⠑⠎⠀⠆⠋⠀⠃⠫⠲,2
+Unit 14 Shortform Words Practice,It was behind the dresser.,⠠⠭⠀⠴⠀⠆⠓⠀⠮⠀⠙⠗⠑⠎⠎⠻⠲,2
+Unit 14 Shortform Words Practice,It was behind the dresser.,⠠⠊⠞⠀⠺⠁⠎⠀⠃⠑⠓⠊⠝⠙⠀⠞⠓⠑⠀⠙⠗⠑⠎⠎⠑⠗⠲,1
+Unit 14 Shortform Words Practice,The little town sat below the hill.,⠠⠮⠀⠇⠇⠀⠞⠪⠝⠀⠎⠁⠞⠀⠆⠇⠀⠮⠀⠓⠊⠇⠇⠲,2
+Unit 14 Shortform Words Practice,The little town sat below the hill.,⠠⠞⠓⠑⠀⠇⠊⠞⠞⠇⠑⠀⠞⠕⠺⠝⠀⠎⠁⠞⠀⠃⠑⠇⠕⠺⠀⠞⠓⠑⠀⠓⠊⠇⠇⠲,1
+Unit 14 Shortform Words Practice,He could not go because he lost his keys.,⠠⠓⠑⠀⠉⠙⠀⠝⠀⠛⠀⠆⠉⠀⠓⠑⠀⠇⠕⠌⠀⠦⠀⠅⠑⠽⠎⠲,2
+Unit 14 Shortform Words Practice,He could not go because he lost his keys.,⠠⠓⠑⠀⠉⠕⠥⠇⠙⠀⠝⠕⠞⠀⠛⠕⠀⠃⠑⠉⠁⠥⠎⠑⠀⠓⠑⠀⠇⠕⠎⠞⠀⠓⠊⠎⠀⠅⠑⠽⠎⠲,1
+Unit 14 Shortform Words Practice,Sometimes money falls in between the sofa cushions.,⠠⠐⠎⠐⠞⠎⠀⠍⠐⠕⠽⠀⠋⠁⠇⠇⠎⠀⠔⠀⠆⠞⠀⠮⠀⠎⠷⠁⠀⠉⠥⠩⠊⠕⠝⠎⠲,2
+Unit 14 Shortform Words Practice,Sometimes money falls in between the sofa cushions.,⠠⠎⠕⠍⠑⠞⠊⠍⠑⠎⠀⠍⠕⠝⠑⠽⠀⠋⠁⠇⠇⠎⠀⠊⠝⠀⠃⠑⠞⠺⠑⠑⠝⠀⠞⠓⠑⠀⠎⠕⠋⠁⠀⠉⠥⠎⠓⠊⠕⠝⠎⠲,1
+Unit 14 Shortform Words Practice,Who will be there tomorrow besides the two of us?,⠠⠱⠕⠀⠺⠀⠆⠀⠐⠮⠀⠞⠍⠀⠆⠎⠎⠀⠮⠀⠞⠺⠕⠀⠷⠀⠥⠦,2
+Unit 14 Shortform Words Practice,Who will be there tomorrow besides the two of us?,⠠⠺⠓⠕⠀⠺⠊⠇⠇⠀⠃⠑⠀⠞⠓⠑⠗⠑⠀⠞⠕⠍⠕⠗⠗⠕⠺⠀⠃⠑⠎⠊⠙⠑⠎⠀⠞⠓⠑⠀⠞⠺⠕⠀⠕⠋⠀⠥⠎⠦,1
+Unit 14 Shortform Words Practice,Milly left work at noon today because she was sick.,⠠⠍⠊⠇⠇⠽⠀⠇⠑⠋⠞⠀⠐⠺⠀⠁⠞⠀⠝⠕⠕⠝⠀⠞⠙⠀⠆⠉⠀⠩⠑⠀⠴⠀⠎⠊⠉⠅⠲,2
+Unit 14 Shortform Words Practice,Milly left work at noon today because she was sick.,⠠⠍⠊⠇⠇⠽⠀⠇⠑⠋⠞⠀⠺⠕⠗⠅⠀⠁⠞⠀⠝⠕⠕⠝⠀⠞⠕⠙⠁⠽⠀⠃⠑⠉⠁⠥⠎⠑⠀⠎⠓⠑⠀⠺⠁⠎⠀⠎⠊⠉⠅⠲,1
+Unit 14 Shortform Words Practice,The thunderstorm today was beyond belief.,⠠⠮⠀⠹⠐⠥⠌⠕⠗⠍⠀⠞⠙⠀⠴⠀⠆⠽⠀⠆⠇⠊⠑⠋⠲,2
+Unit 14 Shortform Words Practice,The thunderstorm today was beyond belief.,⠠⠞⠓⠑⠀⠞⠓⠥⠝⠙⠑⠗⠎⠞⠕⠗⠍⠀⠞⠕⠙⠁⠽⠀⠺⠁⠎⠀⠃⠑⠽⠕⠝⠙⠀⠃⠑⠇⠊⠑⠋⠲,1
+Unit 14 Shortform Words Practice,Harry dropped his last dime beneath the grate.,⠠⠓⠜⠗⠽⠀⠙⠗⠕⠏⠏⠫⠀⠦⠀⠇⠁⠌⠀⠙⠊⠍⠑⠀⠆⠝⠀⠮⠀⠛⠗⠁⠞⠑⠲,2
+Unit 14 Shortform Words Practice,Harry dropped his last dime beneath the grate.,⠠⠓⠁⠗⠗⠽⠀⠙⠗⠕⠏⠏⠑⠙⠀⠓⠊⠎⠀⠇⠁⠎⠞⠀⠙⠊⠍⠑⠀⠃⠑⠝⠑⠁⠞⠓⠀⠞⠓⠑⠀⠛⠗⠁⠞⠑⠲,1
+Unit 14 Shortform Words Practice,Tonight's moon is beneath the horizon.,⠠⠞⠝⠄⠎⠀⠍⠕⠕⠝⠀⠊⠎⠀⠆⠝⠀⠮⠀⠓⠕⠗⠊⠵⠕⠝⠲,2
+Unit 14 Shortform Words Practice,Tonight's moon is beneath the horizon.,⠠⠞⠕⠝⠊⠛⠓⠞⠄⠎⠀⠍⠕⠕⠝⠀⠊⠎⠀⠃⠑⠝⠑⠁⠞⠓⠀⠞⠓⠑⠀⠓⠕⠗⠊⠵⠕⠝⠲,1
+Unit 14 Reading Workout ATOS 5.2,"Have you ever wondered what clouds are made of, or where they come from?",⠠⠓⠀⠽⠀⠐⠑⠀⠺⠕⠝⠙⠻⠫⠀⠱⠁⠞⠀⠉⠇⠳⠙⠎⠀⠜⠑⠀⠍⠁⠙⠑⠀⠷⠂⠀⠕⠗⠀⠐⠱⠀⠮⠽⠀⠉⠕⠍⠑⠀⠋⠦,2
+Unit 14 Reading Workout ATOS 5.2,"Have you ever wondered what clouds are made of, or where they come from?",⠠⠓⠁⠧⠑⠀⠽⠕⠥⠀⠑⠧⠑⠗⠀⠺⠕⠝⠙⠑⠗⠑⠙⠀⠺⠓⠁⠞⠀⠉⠇⠕⠥⠙⠎⠀⠁⠗⠑⠀⠍⠁⠙⠑⠀⠕⠋⠂⠀⠕⠗⠀⠺⠓⠑⠗⠑⠀⠞⠓⠑⠽⠀⠉⠕⠍⠑⠀⠋⠗⠕⠍⠦,1
+Unit 14 Reading Workout ATOS 5.2,Clouds are just water.,⠠⠉⠇⠳⠙⠎⠀⠜⠑⠀⠚⠀⠺⠁⠞⠻⠲,2
+Unit 14 Reading Workout ATOS 5.2,Clouds are just water.,⠠⠉⠇⠕⠥⠙⠎⠀⠁⠗⠑⠀⠚⠥⠎⠞⠀⠺⠁⠞⠑⠗⠲,1
+Unit 14 Reading Workout ATOS 5.2,"The sun pulls together little water droplets in the sky, and if enough droplets gather, they form a cloud.",⠠⠮⠀⠎⠥⠝⠀⠏⠥⠇⠇⠎⠀⠞⠛⠗⠀⠇⠇⠀⠺⠁⠞⠻⠀⠙⠗⠕⠏⠇⠑⠞⠎⠀⠔⠀⠮⠀⠎⠅⠽⠂⠀⠯⠀⠊⠋⠀⠢⠀⠙⠗⠕⠏⠇⠑⠞⠎⠀⠛⠁⠮⠗⠂⠀⠮⠽⠀⠿⠍⠀⠁⠀⠉⠇⠳⠙⠲,2
+Unit 14 Reading Workout ATOS 5.2,"The sun pulls together little water droplets in the sky, and if enough droplets gather, they form a cloud.",⠠⠞⠓⠑⠀⠎⠥⠝⠀⠏⠥⠇⠇⠎⠀⠞⠕⠛⠑⠞⠓⠑⠗⠀⠇⠊⠞⠞⠇⠑⠀⠺⠁⠞⠑⠗⠀⠙⠗⠕⠏⠇⠑⠞⠎⠀⠊⠝⠀⠞⠓⠑⠀⠎⠅⠽⠂⠀⠁⠝⠙⠀⠊⠋⠀⠑⠝⠕⠥⠛⠓⠀⠙⠗⠕⠏⠇⠑⠞⠎⠀⠛⠁⠞⠓⠑⠗⠂⠀⠞⠓⠑⠽⠀⠋⠕⠗⠍⠀⠁⠀⠉⠇⠕⠥⠙⠲,1
+Unit 14 Reading Workout ATOS 5.2,Luke Howard was a cloud expert and his system of naming clouds still exists today.,⠠⠇⠥⠅⠑⠀⠠⠓⠪⠜⠙⠀⠴⠀⠁⠀⠉⠇⠳⠙⠀⠑⠭⠏⠻⠞⠀⠯⠀⠦⠀⠎⠽⠌⠑⠍⠀⠷⠀⠝⠁⠍⠬⠀⠉⠇⠳⠙⠎⠀⠌⠀⠑⠭⠊⠌⠎⠀⠞⠙⠲,2
+Unit 14 Reading Workout ATOS 5.2,Luke Howard was a cloud expert and his system of naming clouds still exists today.,⠠⠇⠥⠅⠑⠀⠠⠓⠕⠺⠁⠗⠙⠀⠺⠁⠎⠀⠁⠀⠉⠇⠕⠥⠙⠀⠑⠭⠏⠑⠗⠞⠀⠁⠝⠙⠀⠓⠊⠎⠀⠎⠽⠎⠞⠑⠍⠀⠕⠋⠀⠝⠁⠍⠊⠝⠛⠀⠉⠇⠕⠥⠙⠎⠀⠎⠞⠊⠇⠇⠀⠑⠭⠊⠎⠞⠎⠀⠞⠕⠙⠁⠽⠲,1
+Unit 14 Reading Workout ATOS 5.2,"Thick clouds can be called cumulus, wispy ones are called cirrus, and fog is just an area of low-lying clouds.",⠠⠹⠊⠉⠅⠀⠉⠇⠳⠙⠎⠀⠉⠀⠆⠀⠉⠁⠇⠇⠫⠀⠉⠥⠍⠥⠇⠥⠎⠂⠀⠺⠊⠎⠏⠽⠀⠐⠕⠎⠀⠜⠑⠀⠉⠁⠇⠇⠫⠀⠉⠊⠗⠗⠥⠎⠂⠀⠯⠀⠋⠕⠛⠀⠊⠎⠀⠚⠀⠁⠝⠀⠜⠑⠁⠀⠷⠀⠇⠪⠤⠇⠽⠬⠀⠉⠇⠳⠙⠎⠲,2
+Unit 14 Reading Workout ATOS 5.2,"On a breezy day, clouds can travel quite fast.",⠠⠕⠝⠀⠁⠀⠃⠗⠑⠑⠵⠽⠀⠐⠙⠂⠀⠉⠇⠳⠙⠎⠀⠉⠀⠞⠗⠁⠧⠑⠇⠀⠟⠀⠋⠁⠌⠲,2
+Unit 14 Reading Workout ATOS 5.2,"On a breezy day, clouds can travel quite fast.",⠠⠕⠝⠀⠁⠀⠃⠗⠑⠑⠵⠽⠀⠙⠁⠽⠂⠀⠉⠇⠕⠥⠙⠎⠀⠉⠁⠝⠀⠞⠗⠁⠧⠑⠇⠀⠟⠥⠊⠞⠑⠀⠋⠁⠎⠞⠲,1
+Unit 14 Reading Workout ATOS 5.2,Have you looked up today?,⠠⠓⠀⠽⠀⠇⠕⠕⠅⠫⠀⠥⠏⠀⠞⠙⠦,2
+Unit 14 Reading Workout ATOS 5.2,Have you looked up today?,⠠⠓⠁⠧⠑⠀⠽⠕⠥⠀⠇⠕⠕⠅⠑⠙⠀⠥⠏⠀⠞⠕⠙⠁⠽⠦,1
+Unit 14 Reading Workout ATOS 5.2,Were there clouds?,⠠⠶⠀⠐⠮⠀⠉⠇⠳⠙⠎⠦,2
+Unit 14 Reading Workout ATOS 5.2,Were there clouds?,⠠⠺⠑⠗⠑⠀⠞⠓⠑⠗⠑⠀⠉⠇⠕⠥⠙⠎⠦,1
+Unit 14 Reading Workout ATOS 5.2,"Watch out, because if the droplets fall, you can get wet.",⠠⠺⠁⠞⠡⠀⠳⠂⠀⠆⠉⠀⠊⠋⠀⠮⠀⠙⠗⠕⠏⠇⠑⠞⠎⠀⠋⠁⠇⠇⠂⠀⠽⠀⠉⠀⠛⠑⠞⠀⠺⠑⠞⠲,2
+Unit 14 Reading Workout ATOS 5.2,"Watch out, because if the droplets fall, you can get wet.",⠠⠺⠁⠞⠉⠓⠀⠕⠥⠞⠂⠀⠃⠑⠉⠁⠥⠎⠑⠀⠊⠋⠀⠞⠓⠑⠀⠙⠗⠕⠏⠇⠑⠞⠎⠀⠋⠁⠇⠇⠂⠀⠽⠕⠥⠀⠉⠁⠝⠀⠛⠑⠞⠀⠺⠑⠞⠲,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",It was raining so they went to England instead.,⠠⠭⠀⠴⠀⠗⠁⠔⠬⠀⠎⠀⠮⠽⠀⠺⠢⠞⠀⠞⠕⠀⠠⠢⠛⠇⠯⠀⠔⠌⠂⠙⠲,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",It was raining so they went to England instead.,⠠⠊⠞⠀⠺⠁⠎⠀⠗⠁⠊⠝⠊⠝⠛⠀⠎⠕⠀⠞⠓⠑⠽⠀⠺⠑⠝⠞⠀⠞⠕⠀⠠⠑⠝⠛⠇⠁⠝⠙⠀⠊⠝⠎⠞⠑⠁⠙⠲,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",Ingrid grows green ginger.,⠠⠔⠛⠗⠊⠙⠀⠛⠗⠪⠎⠀⠛⠗⠑⠢⠀⠛⠬⠻⠲,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",I believe we will discuss the contest.,⠠⠊⠀⠆⠇⠊⠑⠧⠑⠀⠺⠑⠀⠺⠀⠲⠉⠥⠎⠎⠀⠮⠀⠒⠞⠑⠌⠲,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",I believe we will discuss the contest.,⠠⠊⠀⠃⠑⠇⠊⠑⠧⠑⠀⠺⠑⠀⠺⠊⠇⠇⠀⠙⠊⠎⠉⠥⠎⠎⠀⠞⠓⠑⠀⠉⠕⠝⠞⠑⠎⠞⠲,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",That is quite disconcerting.,⠠⠞⠀⠊⠎⠀⠟⠀⠲⠉⠕⠝⠉⠻⠞⠬⠲,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",Use clean bubbles to wash the ruffles.,⠠⠥⠎⠑⠀⠉⠇⠂⠝⠀⠃⠥⠆⠇⠑⠎⠀⠞⠕⠀⠺⠁⠩⠀⠮⠀⠗⠥⠖⠇⠑⠎⠲,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",Use clean bubbles to wash the ruffles.,⠠⠥⠎⠑⠀⠉⠇⠑⠁⠝⠀⠃⠥⠃⠃⠇⠑⠎⠀⠞⠕⠀⠺⠁⠎⠓⠀⠞⠓⠑⠀⠗⠥⠋⠋⠇⠑⠎⠲,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",Eat your eggs and souffle.,⠠⠑⠁⠞⠀⠽⠗⠀⠑⠶⠎⠀⠯⠀⠎⠳⠖⠇⠑⠲,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",Eat your eggs and souffle.,⠠⠑⠁⠞⠀⠽⠕⠥⠗⠀⠑⠛⠛⠎⠀⠁⠝⠙⠀⠎⠕⠥⠋⠋⠇⠑⠲,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",I read that everyone has an accent.,⠠⠊⠀⠗⠂⠙⠀⠞⠀⠐⠑⠽⠐⠕⠀⠓⠁⠎⠀⠁⠝⠀⠁⠒⠢⠞⠲,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",I read that everyone has an accent.,⠠⠊⠀⠗⠑⠁⠙⠀⠞⠓⠁⠞⠀⠑⠧⠑⠗⠽⠕⠝⠑⠀⠓⠁⠎⠀⠁⠝⠀⠁⠉⠉⠑⠝⠞⠲,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",The ship appears ready for take-off.,⠠⠮⠀⠩⠊⠏⠀⠁⠏⠏⠑⠜⠎⠀⠗⠂⠙⠽⠀⠿⠀⠞⠁⠅⠑⠤⠷⠋⠲,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",The ship appears ready for take-off.,⠠⠞⠓⠑⠀⠎⠓⠊⠏⠀⠁⠏⠏⠑⠁⠗⠎⠀⠗⠑⠁⠙⠽⠀⠋⠕⠗⠀⠞⠁⠅⠑⠤⠕⠋⠋⠲,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",Coffee warms my heart.,⠠⠉⠷⠋⠑⠑⠀⠺⠜⠍⠎⠀⠍⠽⠀⠓⠑⠜⠞⠲,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",Coffee warms my heart.,⠠⠉⠕⠋⠋⠑⠑⠀⠺⠁⠗⠍⠎⠀⠍⠽⠀⠓⠑⠁⠗⠞⠲,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",taffy,⠞⠁⠖⠽,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",taffy,⠞⠁⠋⠋⠽,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",staffing,⠌⠁⠖⠬,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",staffing,⠎⠞⠁⠋⠋⠊⠝⠛,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",eggs,⠑⠶⠎,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",eggs,⠑⠛⠛⠎,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",piggy,⠏⠊⠶⠽,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",piggy,⠏⠊⠛⠛⠽,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",read,⠗⠂⠙,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",read,⠗⠑⠁⠙,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",steady,⠌⠂⠙⠽,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",steady,⠎⠞⠑⠁⠙⠽,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",accent,⠁⠒⠢⠞,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",accent,⠁⠉⠉⠑⠝⠞,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",cubby,⠉⠥⠆⠽,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",cubby,⠉⠥⠃⠃⠽,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",hobby,⠓⠕⠆⠽,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",hobby,⠓⠕⠃⠃⠽,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",yucca,⠽⠥⠒⠁,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",yucca,⠽⠥⠉⠉⠁,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",coin,⠉⠕⠔,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",coin,⠉⠕⠊⠝,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",winter,⠺⠔⠞⠻,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",winter,⠺⠊⠝⠞⠑⠗,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",went,⠺⠢⠞,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",went,⠺⠑⠝⠞,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",enter,⠢⠞⠻,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",enter,⠑⠝⠞⠑⠗,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",behave,⠆⠓⠁⠧⠑,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",behave,⠃⠑⠓⠁⠧⠑,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",belief,⠆⠇⠊⠑⠋,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",belief,⠃⠑⠇⠊⠑⠋,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",discuss,⠲⠉⠥⠎⠎,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",discuss,⠙⠊⠎⠉⠥⠎⠎,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",disobey,⠲⠕⠃⠑⠽,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",disobey,⠙⠊⠎⠕⠃⠑⠽,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",convict,⠒⠧⠊⠉⠞,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",convict,⠉⠕⠝⠧⠊⠉⠞,1
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",connect,⠒⠝⠑⠉⠞,2
+"Unit 15 Lower Groupsigns (be, con, dis, ea, bb, cc, ff, gg, in, en) [UEB §§ 10.6, 10.6.1, 10.6.5, 10.6.8]",connect,⠉⠕⠝⠝⠑⠉⠞,1
+Unit 15 Lower Groupsigns Practice,The giggling became out of control.,⠠⠮⠀⠛⠊⠶⠇⠬⠀⠆⠉⠁⠍⠑⠀⠳⠀⠷⠀⠒⠞⠗⠕⠇⠲,2
+Unit 15 Lower Groupsigns Practice,The giggling became out of control.,⠠⠞⠓⠑⠀⠛⠊⠛⠛⠇⠊⠝⠛⠀⠃⠑⠉⠁⠍⠑⠀⠕⠥⠞⠀⠕⠋⠀⠉⠕⠝⠞⠗⠕⠇⠲,1
+Unit 15 Lower Groupsigns Practice,Please behave when inside.,⠠⠏⠇⠂⠎⠑⠀⠆⠓⠁⠧⠑⠀⠱⠢⠀⠔⠎⠊⠙⠑⠲,2
+Unit 15 Lower Groupsigns Practice,Please behave when inside.,⠠⠏⠇⠑⠁⠎⠑⠀⠃⠑⠓⠁⠧⠑⠀⠺⠓⠑⠝⠀⠊⠝⠎⠊⠙⠑⠲,1
+Unit 15 Lower Groupsigns Practice,He will enroll in the contest.,⠠⠓⠑⠀⠺⠀⠢⠗⠕⠇⠇⠀⠔⠀⠮⠀⠒⠞⠑⠌⠲,2
+Unit 15 Lower Groupsigns Practice,He will enroll in the contest.,⠠⠓⠑⠀⠺⠊⠇⠇⠀⠑⠝⠗⠕⠇⠇⠀⠊⠝⠀⠞⠓⠑⠀⠉⠕⠝⠞⠑⠎⠞⠲,1
+Unit 15 Lower Groupsigns Practice,Discontinue the eardrops.,⠠⠲⠉⠕⠝⠞⠔⠥⠑⠀⠮⠀⠑⠜⠙⠗⠕⠏⠎⠲,2
+Unit 15 Lower Groupsigns Practice,Discontinue the eardrops.,⠠⠙⠊⠎⠉⠕⠝⠞⠊⠝⠥⠑⠀⠞⠓⠑⠀⠑⠁⠗⠙⠗⠕⠏⠎⠲,1
+Unit 15 Lower Groupsigns Practice,She will be disqualified.,⠠⠩⠑⠀⠺⠀⠆⠀⠲⠟⠥⠁⠇⠊⠋⠊⠫⠲,2
+Unit 15 Lower Groupsigns Practice,She will be disqualified.,⠠⠎⠓⠑⠀⠺⠊⠇⠇⠀⠃⠑⠀⠙⠊⠎⠟⠥⠁⠇⠊⠋⠊⠑⠙⠲,1
+Unit 15 Lower Groupsigns Practice,Buffy eats eggs.,⠠⠃⠥⠖⠽⠀⠑⠁⠞⠎⠀⠑⠶⠎⠲,2
+Unit 15 Lower Groupsigns Practice,Buffy eats eggs.,⠠⠃⠥⠋⠋⠽⠀⠑⠁⠞⠎⠀⠑⠛⠛⠎⠲,1
+Unit 15 Lower Groupsigns Practice,beaded bracelet ideas,⠃⠂⠙⠫⠀⠃⠗⠁⠉⠑⠇⠑⠞⠀⠊⠙⠂⠎,2
+Unit 15 Lower Groupsigns Practice,beaded bracelet ideas,⠃⠑⠁⠙⠑⠙⠀⠃⠗⠁⠉⠑⠇⠑⠞⠀⠊⠙⠑⠁⠎,1
+Unit 15 Lower Groupsigns Practice,Please find the bubbles.,⠠⠏⠇⠂⠎⠑⠀⠋⠔⠙⠀⠮⠀⠃⠥⠆⠇⠑⠎⠲,2
+Unit 15 Lower Groupsigns Practice,Please find the bubbles.,⠠⠏⠇⠑⠁⠎⠑⠀⠋⠊⠝⠙⠀⠞⠓⠑⠀⠃⠥⠃⠃⠇⠑⠎⠲,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],I declare I am innocent!,⠠⠊⠀⠙⠉⠇⠀⠠⠊⠀⠁⠍⠀⠔⠝⠕⠉⠢⠞⠖,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],I declare I am innocent!,⠠⠊⠀⠙⠑⠉⠇⠁⠗⠑⠀⠠⠊⠀⠁⠍⠀⠊⠝⠝⠕⠉⠑⠝⠞⠖,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],The tourist declared the items at customs.,⠠⠮⠀⠞⠳⠗⠊⠌⠀⠙⠉⠇⠙⠀⠮⠀⠊⠞⠑⠍⠎⠀⠁⠞⠀⠉⠥⠌⠕⠍⠎⠲,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],The tourist declared the items at customs.,⠠⠞⠓⠑⠀⠞⠕⠥⠗⠊⠎⠞⠀⠙⠑⠉⠇⠁⠗⠑⠙⠀⠞⠓⠑⠀⠊⠞⠑⠍⠎⠀⠁⠞⠀⠉⠥⠎⠞⠕⠍⠎⠲,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],We all began rejoicing when the rain ceased.,⠠⠺⠑⠀⠁⠇⠇⠀⠆⠛⠁⠝⠀⠗⠚⠉⠛⠀⠱⠢⠀⠮⠀⠗⠁⠔⠀⠉⠂⠎⠫⠲,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],We all began rejoicing when the rain ceased.,⠠⠺⠑⠀⠁⠇⠇⠀⠃⠑⠛⠁⠝⠀⠗⠑⠚⠕⠊⠉⠊⠝⠛⠀⠺⠓⠑⠝⠀⠞⠓⠑⠀⠗⠁⠊⠝⠀⠉⠑⠁⠎⠑⠙⠲,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],There was much to rejoice about after the game.,⠠⠐⠮⠀⠴⠀⠍⠡⠀⠞⠕⠀⠗⠚⠉⠀⠁⠃⠀⠁⠋⠀⠮⠀⠛⠁⠍⠑⠲,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],To deceive is to lie.,⠠⠞⠕⠀⠙⠉⠧⠀⠊⠎⠀⠞⠕⠀⠇⠊⠑⠲,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],To deceive is to lie.,⠠⠞⠕⠀⠙⠑⠉⠑⠊⠧⠑⠀⠊⠎⠀⠞⠕⠀⠇⠊⠑⠲,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],The scam was deceiving.,⠠⠮⠀⠎⠉⠁⠍⠀⠴⠀⠙⠉⠧⠛⠲,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],The scam was deceiving.,⠠⠞⠓⠑⠀⠎⠉⠁⠍⠀⠺⠁⠎⠀⠙⠑⠉⠑⠊⠧⠊⠝⠛⠲,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],He conceived the melody on the spot.,⠠⠓⠑⠀⠒⠉⠧⠙⠀⠮⠀⠍⠑⠇⠕⠙⠽⠀⠕⠝⠀⠮⠀⠎⠏⠕⠞⠲,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],He conceived the melody on the spot.,⠠⠓⠑⠀⠉⠕⠝⠉⠑⠊⠧⠑⠙⠀⠞⠓⠑⠀⠍⠑⠇⠕⠙⠽⠀⠕⠝⠀⠞⠓⠑⠀⠎⠏⠕⠞⠲,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],I am conceiving a plan.,⠠⠊⠀⠁⠍⠀⠒⠉⠧⠛⠀⠁⠀⠏⠇⠁⠝⠲,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],I am conceiving a plan.,⠠⠊⠀⠁⠍⠀⠉⠕⠝⠉⠑⠊⠧⠊⠝⠛⠀⠁⠀⠏⠇⠁⠝⠲,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],People perceive things differently.,⠠⠏⠀⠏⠻⠉⠧⠀⠹⠬⠎⠀⠙⠊⠖⠻⠢⠞⠇⠽⠲,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],People perceive things differently.,⠠⠏⠑⠕⠏⠇⠑⠀⠏⠑⠗⠉⠑⠊⠧⠑⠀⠞⠓⠊⠝⠛⠎⠀⠙⠊⠋⠋⠑⠗⠑⠝⠞⠇⠽⠲,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],Am I perceiving this correctly?,⠠⠁⠍⠀⠠⠊⠀⠏⠻⠉⠧⠛⠀⠹⠀⠉⠕⠗⠗⠑⠉⠞⠇⠽⠦,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],Am I perceiving this correctly?,⠠⠁⠍⠀⠠⠊⠀⠏⠑⠗⠉⠑⠊⠧⠊⠝⠛⠀⠞⠓⠊⠎⠀⠉⠕⠗⠗⠑⠉⠞⠇⠽⠦,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],Did I receive a package?,⠠⠙⠊⠙⠀⠠⠊⠀⠗⠉⠧⠀⠁⠀⠏⠁⠉⠅⠁⠛⠑⠦,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],Did I receive a package?,⠠⠙⠊⠙⠀⠠⠊⠀⠗⠑⠉⠑⠊⠧⠑⠀⠁⠀⠏⠁⠉⠅⠁⠛⠑⠦,1
+Unit 15 Shortform Words (Add G) [UEB § 10.9],The students will be receiving awards tomorrow.,⠠⠮⠀⠌⠥⠙⠢⠞⠎⠀⠺⠀⠆⠀⠗⠉⠧⠛⠀⠁⠺⠜⠙⠎⠀⠞⠍⠲,2
+Unit 15 Shortform Words (Add G) [UEB § 10.9],The students will be receiving awards tomorrow.,⠠⠞⠓⠑⠀⠎⠞⠥⠙⠑⠝⠞⠎⠀⠺⠊⠇⠇⠀⠃⠑⠀⠗⠑⠉⠑⠊⠧⠊⠝⠛⠀⠁⠺⠁⠗⠙⠎⠀⠞⠕⠍⠕⠗⠗⠕⠺⠲,1
+Unit 15 Shortform Words Practice,The convict deceived us.,⠠⠮⠀⠒⠧⠊⠉⠞⠀⠙⠉⠧⠙⠀⠥⠲,2
+Unit 15 Shortform Words Practice,The convict deceived us.,⠠⠞⠓⠑⠀⠉⠕⠝⠧⠊⠉⠞⠀⠙⠑⠉⠑⠊⠧⠑⠙⠀⠥⠎⠲,1
+Unit 15 Shortform Words Practice,Did I perceive sarcasm?,⠠⠙⠊⠙⠀⠠⠊⠀⠏⠻⠉⠧⠀⠎⠜⠉⠁⠎⠍⠦,2
+Unit 15 Shortform Words Practice,Did I perceive sarcasm?,⠠⠙⠊⠙⠀⠠⠊⠀⠏⠑⠗⠉⠑⠊⠧⠑⠀⠎⠁⠗⠉⠁⠎⠍⠦,1
+Unit 15 Shortform Words Practice,The children will be receiving citizenship awards today.,⠠⠮⠀⠡⠝⠀⠺⠀⠆⠀⠗⠉⠧⠛⠀⠉⠊⠞⠊⠵⠢⠩⠊⠏⠀⠁⠺⠜⠙⠎⠀⠞⠙⠲,2
+Unit 15 Shortform Words Practice,The children will be receiving citizenship awards today.,⠠⠞⠓⠑⠀⠉⠓⠊⠇⠙⠗⠑⠝⠀⠺⠊⠇⠇⠀⠃⠑⠀⠗⠑⠉⠑⠊⠧⠊⠝⠛⠀⠉⠊⠞⠊⠵⠑⠝⠎⠓⠊⠏⠀⠁⠺⠁⠗⠙⠎⠀⠞⠕⠙⠁⠽⠲,1
+Unit 15 Shortform Words Practice,The disguise was deceiving.,⠠⠮⠀⠲⠛⠥⠊⠎⠑⠀⠴⠀⠙⠉⠧⠛⠲,2
+Unit 15 Shortform Words Practice,The disguise was deceiving.,⠠⠞⠓⠑⠀⠙⠊⠎⠛⠥⠊⠎⠑⠀⠺⠁⠎⠀⠙⠑⠉⠑⠊⠧⠊⠝⠛⠲,1
+Unit 15 Shortform Words Practice,I expect to receive a diploma.,⠠⠊⠀⠑⠭⠏⠑⠉⠞⠀⠞⠕⠀⠗⠉⠧⠀⠁⠀⠙⠊⠏⠇⠕⠍⠁⠲,2
+Unit 15 Shortform Words Practice,I expect to receive a diploma.,⠠⠊⠀⠑⠭⠏⠑⠉⠞⠀⠞⠕⠀⠗⠑⠉⠑⠊⠧⠑⠀⠁⠀⠙⠊⠏⠇⠕⠍⠁⠲,1
+Unit 15 Shortform Words Practice,I am perceiving a change in the weather.,⠠⠊⠀⠁⠍⠀⠏⠻⠉⠧⠛⠀⠁⠀⠡⠁⠝⠛⠑⠀⠔⠀⠮⠀⠺⠂⠮⠗⠲,2
+Unit 15 Shortform Words Practice,I am perceiving a change in the weather.,⠠⠊⠀⠁⠍⠀⠏⠑⠗⠉⠑⠊⠧⠊⠝⠛⠀⠁⠀⠉⠓⠁⠝⠛⠑⠀⠊⠝⠀⠞⠓⠑⠀⠺⠑⠁⠞⠓⠑⠗⠲,1
+Unit 15 Shortform Words Practice,I declare I am not guilty!,⠠⠊⠀⠙⠉⠇⠀⠠⠊⠀⠁⠍⠀⠝⠀⠛⠥⠊⠇⠞⠽⠖,2
+Unit 15 Shortform Words Practice,I declare I am not guilty!,⠠⠊⠀⠙⠑⠉⠇⠁⠗⠑⠀⠠⠊⠀⠁⠍⠀⠝⠕⠞⠀⠛⠥⠊⠇⠞⠽⠖,1
+Unit 15 Shortform Words Practice,I can't conceive of the idea.,⠠⠊⠀⠉⠄⠞⠀⠒⠉⠧⠀⠷⠀⠮⠀⠊⠙⠑⠁⠲,2
+Unit 15 Shortform Words Practice,I can't conceive of the idea.,⠠⠊⠀⠉⠁⠝⠄⠞⠀⠉⠕⠝⠉⠑⠊⠧⠑⠀⠕⠋⠀⠞⠓⠑⠀⠊⠙⠑⠁⠲,1
+Unit 15 Shortform Words Practice,The mayor declared a holiday.,⠠⠮⠀⠍⠁⠽⠕⠗⠀⠙⠉⠇⠙⠀⠁⠀⠓⠕⠇⠊⠐⠙⠲,2
+Unit 15 Shortform Words Practice,The mayor declared a holiday.,⠠⠞⠓⠑⠀⠍⠁⠽⠕⠗⠀⠙⠑⠉⠇⠁⠗⠑⠙⠀⠁⠀⠓⠕⠇⠊⠙⠁⠽⠲,1
+Unit 15 Reading Workout ATOS 6.9,"When you think of Washington D.C., do you imagine the White House?",⠠⠱⠢⠀⠽⠀⠹⠔⠅⠀⠷⠀⠠⠺⠁⠩⠬⠞⠕⠝⠀⠠⠙⠲⠠⠉⠲⠂⠀⠙⠀⠽⠀⠊⠍⠁⠛⠔⠑⠀⠮⠀⠠⠱⠊⠞⠑⠀⠠⠓⠳⠎⠑⠦,2
+Unit 15 Reading Workout ATOS 6.9,It is the official home to the president of the United States.,⠠⠭⠀⠊⠎⠀⠮⠀⠷⠋⠊⠉⠊⠁⠇⠀⠓⠕⠍⠑⠀⠞⠕⠀⠮⠀⠏⠗⠑⠎⠊⠙⠢⠞⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠲,2
+Unit 15 Reading Workout ATOS 6.9,"In 1791, a French architect conceived plans to build a great presidential palace, but George Washington disliked it.",⠠⠔⠀⠼⠁⠛⠊⠁⠂⠀⠁⠀⠠⠋⠗⠢⠡⠀⠜⠡⠊⠞⠑⠉⠞⠀⠒⠉⠧⠙⠀⠏⠇⠁⠝⠎⠀⠞⠕⠀⠃⠥⠊⠇⠙⠀⠁⠀⠛⠗⠞⠀⠏⠗⠑⠎⠊⠙⠢⠞⠊⠁⠇⠀⠏⠁⠇⠁⠉⠑⠂⠀⠃⠀⠠⠛⠑⠕⠗⠛⠑⠀⠠⠺⠁⠩⠬⠞⠕⠝⠀⠲⠇⠊⠅⠫⠀⠭⠲,2
+Unit 15 Reading Workout ATOS 6.9,"In 1791, a French architect conceived plans to build a great presidential palace, but George Washington disliked it.",⠠⠊⠝⠀⠼⠁⠛⠊⠁⠂⠀⠁⠀⠠⠋⠗⠑⠝⠉⠓⠀⠁⠗⠉⠓⠊⠞⠑⠉⠞⠀⠉⠕⠝⠉⠑⠊⠧⠑⠙⠀⠏⠇⠁⠝⠎⠀⠞⠕⠀⠃⠥⠊⠇⠙⠀⠁⠀⠛⠗⠑⠁⠞⠀⠏⠗⠑⠎⠊⠙⠑⠝⠞⠊⠁⠇⠀⠏⠁⠇⠁⠉⠑⠂⠀⠃⠥⠞⠀⠠⠛⠑⠕⠗⠛⠑⠀⠠⠺⠁⠎⠓⠊⠝⠛⠞⠕⠝⠀⠙⠊⠎⠇⠊⠅⠑⠙⠀⠊⠞⠲,1
+Unit 15 Reading Workout ATOS 6.9,It was Thomas Jefferson who suggested holding the contest that would declare James Hoban the winner.,⠠⠭⠀⠴⠀⠠⠹⠕⠍⠁⠎⠀⠠⠚⠑⠖⠻⠎⠕⠝⠀⠱⠕⠀⠎⠥⠶⠑⠌⠫⠀⠓⠕⠇⠙⠬⠀⠮⠀⠒⠞⠑⠌⠀⠞⠀⠺⠙⠀⠙⠉⠇⠀⠠⠚⠁⠍⠑⠎⠀⠠⠓⠕⠃⠁⠝⠀⠮⠀⠺⠔⠝⠻⠲,2
+Unit 15 Reading Workout ATOS 6.9,"His plans were chosen, and he received a $500 prize.",⠠⠦⠀⠏⠇⠁⠝⠎⠀⠶⠀⠡⠕⠎⠢⠂⠀⠯⠀⠓⠑⠀⠗⠉⠧⠙⠀⠁⠀⠈⠎⠼⠑⠚⠚⠀⠏⠗⠊⠵⠑⠲,2
+Unit 15 Reading Workout ATOS 6.9,"His plans were chosen, and he received a $500 prize.",⠠⠓⠊⠎⠀⠏⠇⠁⠝⠎⠀⠺⠑⠗⠑⠀⠉⠓⠕⠎⠑⠝⠂⠀⠁⠝⠙⠀⠓⠑⠀⠗⠑⠉⠑⠊⠧⠑⠙⠀⠁⠀⠈⠎⠼⠑⠚⠚⠀⠏⠗⠊⠵⠑⠲,1
+Unit 15 Reading Workout ATOS 6.9,The difficult work began in 1792 but it wasn't until 1800 that then President Adams would move in.,⠠⠮⠀⠙⠊⠖⠊⠉⠥⠇⠞⠀⠐⠺⠀⠆⠛⠁⠝⠀⠔⠀⠼⠁⠛⠊⠃⠀⠃⠀⠭⠀⠺⠁⠎⠝⠄⠞⠀⠥⠝⠞⠊⠇⠀⠼⠁⠓⠚⠚⠀⠞⠀⠮⠝⠀⠠⠏⠗⠑⠎⠊⠙⠢⠞⠀⠠⠁⠙⠁⠍⠎⠀⠺⠙⠀⠍⠕⠧⠑⠀⠊⠝⠲,2
+Unit 15 Reading Workout ATOS 6.9,The difficult work began in 1792 but it wasn't until 1800 that then President Adams would move in.,⠠⠞⠓⠑⠀⠙⠊⠋⠋⠊⠉⠥⠇⠞⠀⠺⠕⠗⠅⠀⠃⠑⠛⠁⠝⠀⠊⠝⠀⠼⠁⠛⠊⠃⠀⠃⠥⠞⠀⠊⠞⠀⠺⠁⠎⠝⠄⠞⠀⠥⠝⠞⠊⠇⠀⠼⠁⠓⠚⠚⠀⠞⠓⠁⠞⠀⠞⠓⠑⠝⠀⠠⠏⠗⠑⠎⠊⠙⠑⠝⠞⠀⠠⠁⠙⠁⠍⠎⠀⠺⠕⠥⠇⠙⠀⠍⠕⠧⠑⠀⠊⠝⠲,1
+Unit 15 Reading Workout ATOS 6.9,"During the war of 1812, it was burned down and had to be rebuilt.",⠠⠙⠥⠗⠬⠀⠮⠀⠺⠜⠀⠷⠀⠼⠁⠓⠁⠃⠂⠀⠭⠀⠴⠀⠃⠥⠗⠝⠫⠀⠙⠪⠝⠀⠯⠀⠸⠓⠀⠞⠕⠀⠆⠀⠗⠑⠃⠥⠊⠇⠞⠲,2
+Unit 15 Reading Workout ATOS 6.9,"During the war of 1812, it was burned down and had to be rebuilt.",⠠⠙⠥⠗⠊⠝⠛⠀⠞⠓⠑⠀⠺⠁⠗⠀⠕⠋⠀⠼⠁⠓⠁⠃⠂⠀⠊⠞⠀⠺⠁⠎⠀⠃⠥⠗⠝⠑⠙⠀⠙⠕⠺⠝⠀⠁⠝⠙⠀⠓⠁⠙⠀⠞⠕⠀⠃⠑⠀⠗⠑⠃⠥⠊⠇⠞⠲,1
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",△ XYZ,⠰⠫⠼⠉⠀⠠⠠⠭⠽⠵,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",$\triangle$ $XYZ$,⠰⠫⠼⠉⠀⠠⠠⠭⠽⠵,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",4+4=□,⠼⠙⠐⠖⠼⠙⠀⠐⠶⠀⠰⠫⠼⠙,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",$4+4=\square$,⠼⠙⠐⠖⠼⠙⠀⠐⠶⠀⠰⠫⠼⠙,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",△XYZ,⠰⠫⠼⠉⠱⠠⠠⠭⠽⠵,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",$\triangle XYZ$,⠰⠫⠼⠉⠱⠠⠠⠭⠽⠵,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",4◯4=8,⠼⠙⠫⠿⠱⠼⠙⠀⠐⠶⠀⠼⠓,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",$4\bigcirc 4=8$,⠼⠙⠫⠿⠱⠼⠙⠀⠐⠶⠀⠼⠓,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",▲XYZ,⠸⠫⠼⠉⠱⠠⠠⠭⠽⠵,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",$\blacktriangle XYZ$,⠸⠫⠼⠉⠱⠠⠠⠭⠽⠵,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",2+2 = ?,⠼⠃⠐⠖⠼⠃⠀⠐⠶⠀⠰⠦,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",2+_ = 4,⠼⠃⠐⠖⠨⠤⠀⠐⠶⠀⠼⠙,1
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",Drop d—d – <i>just kidding</i>.,⠠⠙⠗⠕⠏⠀⠙⠐⠠⠤⠙⠀⠠⠤⠀⠨⠂⠚⠀⠨⠂⠅⠊⠙⠙⠬⠲,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",The weather is _ outside.,⠠⠮⠀⠺⠂⠮⠗⠀⠊⠎⠀⠨⠤⠀⠳⠞⠎⠊⠙⠑⠲,2
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",4 □ 3= 12,⠼⠙⠫⠼⠙⠱⠼⠉⠀⠐⠶⠀⠼⠁⠃,2
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",△EFG,⠰⠫⠼⠉⠱⠠⠠⠑⠋⠛,2
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",$\triangle EFG$,⠰⠫⠼⠉⠱⠠⠠⠑⠋⠛,2
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",▲XYZ,⠸⠫⠼⠉⠱⠠⠠⠭⠽⠵,2
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",25÷5 = ◯,⠼⠃⠑⠐⠌⠼⠑⠀⠐⠶⠀⠰⠫⠿,2
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",$25\div5 = \bigcirc$,⠼⠃⠑⠐⠌⠼⠑⠀⠐⠶⠀⠰⠫⠿,2
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",2x_ = 4,⠼⠃⠐⠦⠨⠤⠀⠐⠶⠀⠼⠙,2
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",12-5 = ?,⠼⠁⠃⠐⠤⠼⠑⠀⠐⠶⠀⠰⠦,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",∠3,⠸⠪⠼⠉,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$\angle3$,⠸⠪⠼⠉,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",Measure ∠CED.,⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠉⠙⠑⠲,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",Measure $\angle CED$.,⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠉⠙⠑⠲,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",2₃,⠼⠃⠢⠼⠉,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$2_{3}$,⠼⠃⠢⠼⠉,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",9²,⠼⠊⠔⠼⠃,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$9^{2}$,⠼⠊⠔⠼⠃,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",H₂O,⠠⠓⠰⠢⠼⠃⠠⠕,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$H_{2}O$,⠠⠓⠰⠢⠼⠃⠠⠕,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",A = πr²,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",A = $\pi r^{2}$,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",π = 3.14…,⠨⠏⠀⠐⠶⠀⠼⠉⠲⠁⠙⠲⠲⠲,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",C = 2πr,⠰⠠⠉⠀⠐⠶⠀⠼⠃⠨⠏⠗,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$C = 2\pi r$,⠰⠠⠉⠀⠐⠶⠀⠼⠃⠨⠏⠗,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]","5' 6""",⠼⠑⠶⠀⠼⠋⠶⠶,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]","I would like the 6"" sub please.",⠠⠊⠀⠺⠙⠀⠇⠀⠮⠀⠼⠋⠶⠶⠀⠎⠥⠃⠀⠏⠇⠂⠎⠑⠲,2
+Unit 16 Other Geometric Symbols Practice,Vitamin B₁₂ is a supplement.,⠠⠧⠊⠞⠁⠍⠔⠀⠠⠃⠰⠢⠼⠁⠃⠀⠊⠎⠀⠁⠀⠎⠥⠏⠏⠇⠑⠰⠞⠲,2
+Unit 16 Other Geometric Symbols Practice,Vitamin $B_{12}$ is a supplement.,⠠⠧⠊⠞⠁⠍⠔⠀⠠⠃⠰⠢⠼⠁⠃⠀⠊⠎⠀⠁⠀⠎⠥⠏⠏⠇⠑⠰⠞⠲,2
+Unit 16 Other Geometric Symbols Practice,"3' 5""",⠼⠉⠶⠀⠼⠑⠶⠶,2
+Unit 16 Other Geometric Symbols Practice,measure ∠EFG,⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠑⠋⠛,2
+Unit 16 Other Geometric Symbols Practice,measure $\angle EFG$,⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠑⠋⠛,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],He blesses the occasion.,⠠⠓⠑⠀⠃⠨⠎⠑⠎⠀⠮⠀⠕⠒⠁⠨⠝⠲,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],He blesses the occasion.,⠠⠓⠑⠀⠃⠇⠑⠎⠎⠑⠎⠀⠞⠓⠑⠀⠕⠉⠉⠁⠎⠊⠕⠝⠲,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],The hikers found the mountain pass.,⠠⠮⠀⠓⠊⠅⠻⠎⠀⠋⠨⠙⠀⠮⠀⠍⠨⠞⠁⠔⠀⠏⠁⠎⠎⠲,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],The hikers found the mountain pass.,⠠⠞⠓⠑⠀⠓⠊⠅⠑⠗⠎⠀⠋⠕⠥⠝⠙⠀⠞⠓⠑⠀⠍⠕⠥⠝⠞⠁⠊⠝⠀⠏⠁⠎⠎⠲,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],The dancer seems weightless.,⠠⠮⠀⠙⠨⠑⠗⠀⠎⠑⠑⠍⠎⠀⠺⠑⠊⠣⠞⠨⠎⠲,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],The dancer seems weightless.,⠠⠞⠓⠑⠀⠙⠁⠝⠉⠑⠗⠀⠎⠑⠑⠍⠎⠀⠺⠑⠊⠛⠓⠞⠇⠑⠎⠎⠲,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],chance,⠡⠨⠑,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],chance,⠉⠓⠁⠝⠉⠑,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],cancel,⠉⠨⠑⠇,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],cancel,⠉⠁⠝⠉⠑⠇,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],finance,⠋⠔⠨⠑,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],finance,⠋⠊⠝⠁⠝⠉⠑,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],advance,⠁⠙⠧⠨⠑,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],advance,⠁⠙⠧⠁⠝⠉⠑,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],balance,⠃⠁⠇⠨⠑,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],balance,⠃⠁⠇⠁⠝⠉⠑,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],founder,⠋⠨⠙⠻,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],founder,⠋⠕⠥⠝⠙⠑⠗,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],around,⠜⠨⠙,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],around,⠁⠗⠕⠥⠝⠙,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],surround,⠎⠥⠗⠗⠨⠙,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],surround,⠎⠥⠗⠗⠕⠥⠝⠙,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],rebound,⠗⠑⠃⠨⠙,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],rebound,⠗⠑⠃⠕⠥⠝⠙,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],confound,⠒⠋⠨⠙,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],confound,⠉⠕⠝⠋⠕⠥⠝⠙,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],bless,⠃⠨⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],bless,⠃⠇⠑⠎⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],endless,⠢⠙⠨⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],endless,⠑⠝⠙⠇⠑⠎⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],unless,⠥⠝⠨⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],unless,⠥⠝⠇⠑⠎⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],careless,⠉⠜⠑⠨⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],careless,⠉⠁⠗⠑⠇⠑⠎⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],hopeless,⠓⠕⠏⠑⠨⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],hopeless,⠓⠕⠏⠑⠇⠑⠎⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],envisioning,⠢⠧⠊⠨⠝⠬,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],envisioning,⠑⠝⠧⠊⠎⠊⠕⠝⠊⠝⠛,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],version,⠧⠻⠨⠝,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],version,⠧⠑⠗⠎⠊⠕⠝,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],occasional,⠕⠒⠁⠨⠝⠁⠇,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],occasional,⠕⠉⠉⠁⠎⠊⠕⠝⠁⠇,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],session,⠎⠑⠎⠨⠝,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],session,⠎⠑⠎⠎⠊⠕⠝,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],missions,⠍⠊⠎⠨⠝⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],missions,⠍⠊⠎⠎⠊⠕⠝⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],amount,⠁⠍⠨⠞,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],amount,⠁⠍⠕⠥⠝⠞,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],county,⠉⠨⠞⠽,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],county,⠉⠕⠥⠝⠞⠽,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],country,⠉⠨⠞⠗⠽,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],country,⠉⠕⠥⠝⠞⠗⠽,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],recount,⠗⠑⠉⠨⠞,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],recount,⠗⠑⠉⠕⠥⠝⠞,1
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],fountain,⠋⠨⠞⠁⠔,2
+Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],fountain,⠋⠕⠥⠝⠞⠁⠊⠝,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],A long fence encloses the city.,⠠⠁⠀⠇⠰⠛⠀⠋⠰⠑⠀⠢⠉⠇⠕⠎⠑⠎⠀⠮⠀⠉⠰⠽⠲,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],A long fence encloses the city.,⠠⠁⠀⠇⠕⠝⠛⠀⠋⠑⠝⠉⠑⠀⠑⠝⠉⠇⠕⠎⠑⠎⠀⠞⠓⠑⠀⠉⠊⠞⠽⠲,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],There was excitement and expectation.,⠠⠐⠮⠀⠴⠀⠑⠭⠉⠊⠞⠑⠰⠞⠀⠯⠀⠑⠭⠏⠑⠉⠞⠁⠰⠝⠲,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],She was full of gratefulness.,⠠⠩⠑⠀⠴⠀⠋⠥⠇⠇⠀⠷⠀⠛⠗⠁⠞⠑⠰⠇⠰⠎⠲,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],She was full of gratefulness.,⠠⠎⠓⠑⠀⠺⠁⠎⠀⠋⠥⠇⠇⠀⠕⠋⠀⠛⠗⠁⠞⠑⠋⠥⠇⠝⠑⠎⠎⠲,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],hence,⠓⠰⠑,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],hence,⠓⠑⠝⠉⠑,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],sentence,⠎⠢⠞⠰⠑,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],sentence,⠎⠑⠝⠞⠑⠝⠉⠑,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],silence,⠎⠊⠇⠰⠑,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],silence,⠎⠊⠇⠑⠝⠉⠑,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],absence,⠁⠃⠎⠰⠑,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],absence,⠁⠃⠎⠑⠝⠉⠑,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],science,⠎⠉⠊⠰⠑,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],science,⠎⠉⠊⠑⠝⠉⠑,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],among,⠁⠍⠰⠛,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],among,⠁⠍⠕⠝⠛,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],songs,⠎⠰⠛⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],songs,⠎⠕⠝⠛⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],strong,⠌⠗⠰⠛,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],strong,⠎⠞⠗⠕⠝⠛,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],wrong,⠺⠗⠰⠛,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],wrong,⠺⠗⠕⠝⠛,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],longer,⠇⠰⠛⠻,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],longer,⠇⠕⠝⠛⠑⠗,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],useful,⠥⠎⠑⠰⠇,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],useful,⠥⠎⠑⠋⠥⠇,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],awfully,⠁⠺⠰⠇⠇⠽,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],awfully,⠁⠺⠋⠥⠇⠇⠽,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],harmful,⠓⠜⠍⠰⠇,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],harmful,⠓⠁⠗⠍⠋⠥⠇,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],carefully,⠉⠜⠑⠰⠇⠇⠽,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],carefully,⠉⠁⠗⠑⠋⠥⠇⠇⠽,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],wasteful,⠺⠁⠌⠑⠰⠇,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],wasteful,⠺⠁⠎⠞⠑⠋⠥⠇,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],action,⠁⠉⠰⠝,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],action,⠁⠉⠞⠊⠕⠝,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],motion,⠍⠕⠰⠝,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],motion,⠍⠕⠞⠊⠕⠝,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],optional,⠕⠏⠰⠝⠁⠇,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],optional,⠕⠏⠞⠊⠕⠝⠁⠇,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],fraction,⠋⠗⠁⠉⠰⠝,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],fraction,⠋⠗⠁⠉⠞⠊⠕⠝,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],nation,⠝⠁⠰⠝,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],nation,⠝⠁⠞⠊⠕⠝,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],kindness,⠅⠔⠙⠰⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],kindness,⠅⠊⠝⠙⠝⠑⠎⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],fitness,⠋⠊⠞⠰⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],fitness,⠋⠊⠞⠝⠑⠎⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],oneness,⠐⠕⠰⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],oneness,⠕⠝⠑⠝⠑⠎⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],sadness,⠎⠁⠙⠰⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],sadness,⠎⠁⠙⠝⠑⠎⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],illnesses,⠊⠇⠇⠰⠎⠑⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],illnesses,⠊⠇⠇⠝⠑⠎⠎⠑⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],moment,⠍⠕⠰⠞,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],moment,⠍⠕⠍⠑⠝⠞,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],cement,⠉⠑⠰⠞,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],cement,⠉⠑⠍⠑⠝⠞,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],torments,⠞⠕⠗⠰⠞⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],torments,⠞⠕⠗⠍⠑⠝⠞⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],garments,⠛⠜⠰⠞⠎,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],garments,⠛⠁⠗⠍⠑⠝⠞⠎,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],commenting,⠉⠕⠍⠰⠞⠬,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],commenting,⠉⠕⠍⠍⠑⠝⠞⠊⠝⠛,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],unity,⠥⠝⠰⠽,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],unity,⠥⠝⠊⠞⠽,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],pity,⠏⠰⠽,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],pity,⠏⠊⠞⠽,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],cavity,⠉⠁⠧⠰⠽,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],cavity,⠉⠁⠧⠊⠞⠽,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],reality,⠗⠂⠇⠰⠽,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],reality,⠗⠑⠁⠇⠊⠞⠽,1
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],nationality,⠝⠁⠰⠝⠁⠇⠰⠽,2
+Unit 17 Final-Letter Groupsigns: Dots 5-6 Indicator [UEB § 10.8],nationality,⠝⠁⠞⠊⠕⠝⠁⠇⠊⠞⠽,1
+Unit 17 Final Letter Groupsigns Practice,carelessness,⠉⠜⠑⠨⠎⠰⠎,2
+Unit 17 Final Letter Groupsigns Practice,carelessness,⠉⠁⠗⠑⠇⠑⠎⠎⠝⠑⠎⠎,1
+Unit 17 Final Letter Groupsigns Practice,She works at the city department of transportation.,⠠⠩⠑⠀⠐⠺⠎⠀⠁⠞⠀⠮⠀⠉⠰⠽⠀⠙⠑⠐⠏⠰⠞⠀⠷⠀⠞⠗⠁⠝⠎⠏⠕⠗⠞⠁⠰⠝⠲,2
+Unit 17 Final Letter Groupsigns Practice,She works at the city department of transportation.,⠠⠎⠓⠑⠀⠺⠕⠗⠅⠎⠀⠁⠞⠀⠞⠓⠑⠀⠉⠊⠞⠽⠀⠙⠑⠏⠁⠗⠞⠍⠑⠝⠞⠀⠕⠋⠀⠞⠗⠁⠝⠎⠏⠕⠗⠞⠁⠞⠊⠕⠝⠲,1
+Unit 17 Final Letter Groupsigns Practice,It was a fanciful occasion.,⠠⠭⠀⠴⠀⠁⠀⠋⠁⠝⠉⠊⠰⠇⠀⠕⠒⠁⠨⠝⠲,2
+Unit 17 Final Letter Groupsigns Practice,It was a fanciful occasion.,⠠⠊⠞⠀⠺⠁⠎⠀⠁⠀⠋⠁⠝⠉⠊⠋⠥⠇⠀⠕⠉⠉⠁⠎⠊⠕⠝⠲,1
+Unit 17 Final Letter Groupsigns Practice,The drums counted off the cadence.,⠠⠮⠀⠙⠗⠥⠍⠎⠀⠉⠨⠞⠫⠀⠷⠋⠀⠮⠀⠉⠁⠙⠰⠑⠲,2
+Unit 17 Final Letter Groupsigns Practice,The drums counted off the cadence.,⠠⠞⠓⠑⠀⠙⠗⠥⠍⠎⠀⠉⠕⠥⠝⠞⠑⠙⠀⠕⠋⠋⠀⠞⠓⠑⠀⠉⠁⠙⠑⠝⠉⠑⠲,1
+Unit 17 Final Letter Groupsigns Practice,The fire hound belongs at the station.,⠠⠮⠀⠋⠊⠗⠑⠀⠓⠨⠙⠀⠆⠇⠰⠛⠎⠀⠁⠞⠀⠮⠀⠌⠁⠰⠝⠲,2
+Unit 17 Final Letter Groupsigns Practice,The fire hound belongs at the station.,⠠⠞⠓⠑⠀⠋⠊⠗⠑⠀⠓⠕⠥⠝⠙⠀⠃⠑⠇⠕⠝⠛⠎⠀⠁⠞⠀⠞⠓⠑⠀⠎⠞⠁⠞⠊⠕⠝⠲,1
+Unit 17 Final Letter Groupsigns Practice,What a beautiful mountain!,⠠⠱⠁⠞⠀⠁⠀⠃⠂⠥⠞⠊⠰⠇⠀⠍⠨⠞⠁⠔⠖,2
+Unit 17 Final Letter Groupsigns Practice,advancement,⠁⠙⠧⠨⠑⠰⠞,2
+Unit 17 Final Letter Groupsigns Practice,advancement,⠁⠙⠧⠁⠝⠉⠑⠍⠑⠝⠞,1
+Unit 17 Reading Workout ATOS 6.5,What is an invention?,⠠⠱⠁⠞⠀⠊⠎⠀⠁⠝⠀⠔⠧⠢⠰⠝⠦,2
+Unit 17 Reading Workout ATOS 6.5,It starts with a need.,⠠⠭⠀⠌⠜⠞⠎⠀⠾⠀⠁⠀⠝⠑⠫⠲,2
+Unit 17 Reading Workout ATOS 6.5,It starts with a need.,⠠⠊⠞⠀⠎⠞⠁⠗⠞⠎⠀⠺⠊⠞⠓⠀⠁⠀⠝⠑⠑⠙⠲,1
+Unit 17 Reading Workout ATOS 6.5,Perhaps people need a better or faster way of doing something.,⠠⠏⠻⠓⠀⠏⠀⠝⠑⠫⠀⠁⠀⠃⠑⠞⠞⠻⠀⠕⠗⠀⠋⠁⠌⠻⠀⠺⠁⠽⠀⠷⠀⠙⠕⠬⠀⠐⠎⠹⠬⠲,2
+Unit 17 Reading Workout ATOS 6.5,Perhaps people need a better or faster way of doing something.,⠠⠏⠑⠗⠓⠁⠏⠎⠀⠏⠑⠕⠏⠇⠑⠀⠝⠑⠑⠙⠀⠁⠀⠃⠑⠞⠞⠑⠗⠀⠕⠗⠀⠋⠁⠎⠞⠑⠗⠀⠺⠁⠽⠀⠕⠋⠀⠙⠕⠊⠝⠛⠀⠎⠕⠍⠑⠞⠓⠊⠝⠛⠲,1
+Unit 17 Reading Workout ATOS 6.5,"Before long, someone conceives an idea and makes it happen.",⠠⠆⠋⠀⠇⠰⠛⠂⠀⠐⠎⠐⠕⠀⠒⠉⠧⠎⠀⠁⠝⠀⠊⠙⠑⠁⠀⠯⠀⠍⠁⠅⠑⠎⠀⠭⠀⠓⠁⠏⠏⠢⠲,2
+Unit 17 Reading Workout ATOS 6.5,"Before long, someone conceives an idea and makes it happen.",⠠⠃⠑⠋⠕⠗⠑⠀⠇⠕⠝⠛⠂⠀⠎⠕⠍⠑⠕⠝⠑⠀⠉⠕⠝⠉⠑⠊⠧⠑⠎⠀⠁⠝⠀⠊⠙⠑⠁⠀⠁⠝⠙⠀⠍⠁⠅⠑⠎⠀⠊⠞⠀⠓⠁⠏⠏⠑⠝⠲,1
+Unit 17 Reading Workout ATOS 6.5,"For instance, before the invention of the thermometer, brewers had to check the temperature of their mash by sticking their thumb into the vat.",⠠⠿⠀⠔⠌⠨⠑⠂⠀⠆⠋⠀⠮⠀⠔⠧⠢⠰⠝⠀⠷⠀⠮⠀⠮⠗⠍⠕⠍⠑⠞⠻⠂⠀⠃⠗⠑⠺⠻⠎⠀⠸⠓⠀⠞⠕⠀⠡⠑⠉⠅⠀⠮⠀⠞⠑⠍⠏⠻⠁⠞⠥⠗⠑⠀⠷⠀⠸⠮⠀⠍⠁⠩⠀⠃⠽⠀⠌⠊⠉⠅⠬⠀⠸⠮⠀⠹⠥⠍⠃⠀⠔⠞⠕⠀⠮⠀⠧⠁⠞⠲,2
+Unit 17 Reading Workout ATOS 6.5,"For instance, before the invention of the thermometer, brewers had to check the temperature of their mash by sticking their thumb into the vat.",⠠⠋⠕⠗⠀⠊⠝⠎⠞⠁⠝⠉⠑⠂⠀⠃⠑⠋⠕⠗⠑⠀⠞⠓⠑⠀⠊⠝⠧⠑⠝⠞⠊⠕⠝⠀⠕⠋⠀⠞⠓⠑⠀⠞⠓⠑⠗⠍⠕⠍⠑⠞⠑⠗⠂⠀⠃⠗⠑⠺⠑⠗⠎⠀⠓⠁⠙⠀⠞⠕⠀⠉⠓⠑⠉⠅⠀⠞⠓⠑⠀⠞⠑⠍⠏⠑⠗⠁⠞⠥⠗⠑⠀⠕⠋⠀⠞⠓⠑⠊⠗⠀⠍⠁⠎⠓⠀⠃⠽⠀⠎⠞⠊⠉⠅⠊⠝⠛⠀⠞⠓⠑⠊⠗⠀⠞⠓⠥⠍⠃⠀⠊⠝⠞⠕⠀⠞⠓⠑⠀⠧⠁⠞⠲,1
+Unit 17 Reading Workout ATOS 6.5,They had to be careful to get it just right before adding the yeast.,⠠⠮⠽⠀⠸⠓⠀⠞⠕⠀⠆⠀⠉⠜⠑⠰⠇⠀⠞⠕⠀⠛⠑⠞⠀⠭⠀⠚⠀⠐⠗⠀⠆⠋⠀⠁⠙⠙⠬⠀⠮⠀⠽⠂⠌⠲,2
+Unit 17 Reading Workout ATOS 6.5,"If the mixture wasn't the right temperature, the yeast would not ferment, and the batch would be useless.",⠠⠊⠋⠀⠮⠀⠍⠊⠭⠞⠥⠗⠑⠀⠺⠁⠎⠝⠄⠞⠀⠮⠀⠐⠗⠀⠞⠑⠍⠏⠻⠁⠞⠥⠗⠑⠂⠀⠮⠀⠽⠂⠌⠀⠺⠙⠀⠝⠀⠋⠻⠰⠞⠂⠀⠯⠀⠮⠀⠃⠁⠞⠡⠀⠺⠙⠀⠆⠀⠥⠎⠑⠨⠎⠲,2
+Unit 17 Reading Workout ATOS 6.5,"If the mixture wasn't the right temperature, the yeast would not ferment, and the batch would be useless.",⠠⠊⠋⠀⠞⠓⠑⠀⠍⠊⠭⠞⠥⠗⠑⠀⠺⠁⠎⠝⠄⠞⠀⠞⠓⠑⠀⠗⠊⠛⠓⠞⠀⠞⠑⠍⠏⠑⠗⠁⠞⠥⠗⠑⠂⠀⠞⠓⠑⠀⠽⠑⠁⠎⠞⠀⠺⠕⠥⠇⠙⠀⠝⠕⠞⠀⠋⠑⠗⠍⠑⠝⠞⠂⠀⠁⠝⠙⠀⠞⠓⠑⠀⠃⠁⠞⠉⠓⠀⠺⠕⠥⠇⠙⠀⠃⠑⠀⠥⠎⠑⠇⠑⠎⠎⠲,1
+Unit 17 Reading Workout ATOS 6.5,"This is why people still use the expression ""rule of thumb"" to this day.",⠠⠹⠀⠊⠎⠀⠱⠽⠀⠏⠀⠌⠀⠥⠎⠑⠀⠮⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠦⠗⠥⠇⠑⠀⠷⠀⠹⠥⠍⠃⠴⠀⠞⠕⠀⠹⠀⠐⠙⠲,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],x = ±8,⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$x = \pm8$,⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],x:y,⠭⠰⠒⠽,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],x:y,⠭⠒⠽,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],a ≠ b,⠁⠀⠐⠶⠈⠱⠀⠰⠃,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$a \neq b$,⠁⠀⠐⠶⠈⠱⠀⠰⠃,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],x ≤ 10,⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$x \leq 10$,⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],x ≥ 2,⠰⠭⠀⠸⠈⠜⠀⠼⠃,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$x \geq 2$,⠰⠭⠀⠸⠈⠜⠀⠼⠃,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],line m ∥ line n,⠇⠔⠑⠀⠰⠍⠀⠼⠇⠀⠇⠔⠑⠀⠰⠝,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],EF ⊥ EG,⠠⠠⠑⠋⠀⠼⠤⠀⠠⠠⠑⠛,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],∠L ≅ ∠M,⠸⠪⠠⠇⠀⠐⠸⠔⠀⠸⠪⠠⠍,1
+Unit 18 Less Common Math Symbols Practice,x+1 = ±5,⠭⠐⠖⠼⠁⠀⠐⠶⠀⠸⠖⠼⠑,2
+Unit 18 Less Common Math Symbols Practice,$x+1 = \pm5$,⠭⠐⠖⠼⠁⠀⠐⠶⠀⠸⠖⠼⠑,2
+Unit 18 Less Common Math Symbols Practice,-7 ≥ -8,⠐⠤⠼⠛⠀⠸⠈⠜⠀⠐⠤⠼⠓,2
+Unit 18 Less Common Math Symbols Practice,x:y,⠭⠰⠒⠽,2
+Unit 18 Less Common Math Symbols Practice,x:y,⠭⠒⠽,1
+Unit 18 Less Common Math Symbols Practice,Line Q ⊥ R,⠠⠇⠔⠑⠀⠰⠠⠟⠀⠼⠤⠀⠰⠠⠗,2
+Unit 18 Less Common Math Symbols Practice,if 3:8 :: 12:r,⠊⠋⠀⠼⠉⠒⠼⠓⠀⠒⠒⠀⠼⠁⠃⠒⠗,1
+Unit 18 Less Common Math Symbols Practice,3²≠6,⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋,1
+Unit 18 Less Common Math Symbols Practice,${3}^{2}\neq 6$,⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋,1
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",McDog™ dog treats,⠠⠍⠉⠠⠙⠕⠛⠘⠞⠀⠙⠕⠛⠀⠞⠗⠂⠞⠎,2
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",Toasty Mo's® brand cereal,⠠⠞⠕⠁⠌⠽⠀⠠⠍⠕⠄⠎⠘⠗⠀⠃⠗⠯⠀⠉⠻⠂⠇,2
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",El niño,⠠⠑⠇⠀⠝⠊⠘⠻⠝⠕,1
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",~20 minutes,⠈⠔⠼⠃⠚⠀⠍⠔⠥⠞⠑⠎,2
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",café,⠉⠁⠋⠘⠌⠑,1
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",buenos días,⠃⠥⠢⠕⠎⠀⠙⠘⠌⠊⠁⠎,2
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]","Miers, 2000, ¶5",⠠⠍⠊⠻⠎⠂⠀⠼⠃⠚⠚⠚⠂⠀⠘⠏⠼⠑,2
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",Refer to doc. A §2,⠠⠗⠑⠋⠻⠀⠞⠕⠀⠙⠕⠉⠲⠀⠠⠁⠀⠘⠎⠼⠃,2
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",1. electric company,⠼⠁⠲⠀⠑⠇⠑⠉⠞⠗⠊⠉⠀⠉⠕⠍⠏⠁⠝⠽,1
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]","2. phone """,⠼⠃⠲⠀⠏⠓⠐⠕⠀⠀⠀⠀⠀⠐⠂,2
+"Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]","3. water """,⠼⠉⠲⠀⠺⠁⠞⠻⠀⠀⠀⠀⠀⠐⠂,2
+Unit 19 Roman Numerals [UEB § 9.6.1],pages vi-x,⠏⠁⠛⠑⠎⠀⠧⠊⠤⠰⠭,2
+Unit 19 Roman Numerals [UEB § 9.6.1],pages vi-x,⠏⠁⠛⠑⠎⠀⠧⠊⠤⠭,1
+Unit 19 Roman Numerals [UEB § 9.6.1],Super Bowl LV,⠠⠎⠥⠏⠻⠀⠠⠃⠪⠇⠀⠠⠠⠇⠧,2
+Unit 19 Roman Numerals [UEB § 9.6.1],Super Bowl LV,⠠⠎⠥⠏⠑⠗⠀⠠⠃⠕⠺⠇⠀⠠⠠⠇⠧,1
+Unit 19 Roman Numerals [UEB § 9.6.1],Olympiad XXIX,⠠⠕⠇⠽⠍⠏⠊⠁⠙⠀⠠⠠⠭⠭⠊⠭,1
+Unit 19 Roman Numerals [UEB § 9.6.1],Mark V,⠠⠍⠜⠅⠀⠰⠠⠧,2
+Unit 19 Roman Numerals [UEB § 9.6.1],Mark V,⠠⠍⠁⠗⠅⠀⠠⠧,1
+Unit 19 Less Common Punctuation Practice,Lovesick Loser © 1990,⠠⠇⠕⠧⠑⠎⠊⠉⠅⠀⠠⠇⠕⠎⠻⠀⠘⠉⠀⠼⠁⠊⠊⠚,2
+Unit 19 Less Common Punctuation Practice,WWII,⠠⠠⠺⠺⠊⠊,1
+Unit 19 Less Common Punctuation Practice,pages x-xi,⠏⠁⠛⠑⠎⠀⠰⠭⠤⠭⠊,2
+Unit 19 Less Common Punctuation Practice,pages x-xi,⠏⠁⠛⠑⠎⠀⠭⠤⠭⠊,1
+Unit 19 Less Common Punctuation Practice,Hi all ~ just a quick reminder…,⠠⠓⠊⠀⠁⠇⠇⠀⠈⠔⠀⠚⠀⠁⠀⠟⠅⠀⠗⠑⠍⠔⠙⠻⠲⠲⠲,2
+Unit 19 Less Common Punctuation Practice,GreenJeans™,⠠⠛⠗⠑⠢⠠⠚⠂⠝⠎⠘⠞,2
+Unit 19 Less Common Punctuation Practice,Coocoo Cocoa® Mix,⠠⠉⠕⠕⠉⠕⠕⠀⠠⠉⠕⠉⠕⠁⠘⠗⠀⠠⠍⠊⠭,1
+Unit 19 Less Common Punctuation Practice,I met my fiancé in the café.,⠠⠊⠀⠍⠑⠞⠀⠍⠽⠀⠋⠊⠁⠝⠉⠘⠌⠑⠀⠔⠀⠮⠀⠉⠁⠋⠘⠌⠑⠲,2
+Unit 19 Less Common Punctuation Practice,C = 100,⠰⠠⠉⠀⠐⠶⠀⠼⠁⠚⠚,1
+Unit 19 Less Common Punctuation Practice,$C = 100$,⠰⠠⠉⠀⠐⠶⠀⠼⠁⠚⠚,1
+Brain Boost Reading Workout 1,"In 4th grade, I had an assignment to recount the Declaration of Independence.",⠠⠔⠀⠼⠙⠞⠓⠀⠛⠗⠁⠙⠑⠂⠀⠠⠊⠀⠸⠓⠀⠁⠝⠀⠁⠎⠎⠊⠛⠝⠰⠞⠀⠞⠕⠀⠗⠑⠉⠨⠞⠀⠮⠀⠠⠙⠑⠉⠇⠜⠁⠰⠝⠀⠷⠀⠠⠔⠙⠑⠏⠢⠙⠰⠑⠲,2
+Brain Boost Reading Workout 1,"In 4th grade, I had an assignment to recount the Declaration of Independence.",⠠⠊⠝⠀⠼⠙⠞⠓⠀⠛⠗⠁⠙⠑⠂⠀⠠⠊⠀⠓⠁⠙⠀⠁⠝⠀⠁⠎⠎⠊⠛⠝⠍⠑⠝⠞⠀⠞⠕⠀⠗⠑⠉⠕⠥⠝⠞⠀⠞⠓⠑⠀⠠⠙⠑⠉⠇⠁⠗⠁⠞⠊⠕⠝⠀⠕⠋⠀⠠⠊⠝⠙⠑⠏⠑⠝⠙⠑⠝⠉⠑⠲,1
+Brain Boost Reading Workout 1,"My good friend, Randy, and I were partners.",⠠⠍⠽⠀⠛⠙⠀⠋⠗⠂⠀⠠⠗⠯⠽⠂⠀⠯⠀⠠⠊⠀⠶⠀⠐⠏⠝⠻⠎⠲,2
+Brain Boost Reading Workout 1,"My good friend, Randy, and I were partners.",⠠⠍⠽⠀⠛⠕⠕⠙⠀⠋⠗⠊⠑⠝⠙⠂⠀⠠⠗⠁⠝⠙⠽⠂⠀⠁⠝⠙⠀⠠⠊⠀⠺⠑⠗⠑⠀⠏⠁⠗⠞⠝⠑⠗⠎⠲,1
+Brain Boost Reading Workout 1,Immediately we began with straightforward repetition of every word.,⠠⠊⠍⠍⠇⠽⠀⠺⠑⠀⠆⠛⠁⠝⠀⠾⠀⠌⠗⠁⠊⠣⠞⠿⠺⠜⠙⠀⠗⠑⠏⠑⠞⠊⠰⠝⠀⠷⠀⠑⠀⠘⠺⠲,2
+Brain Boost Reading Workout 1,Immediately we began with straightforward repetition of every word.,⠠⠊⠍⠍⠑⠙⠊⠁⠞⠑⠇⠽⠀⠺⠑⠀⠃⠑⠛⠁⠝⠀⠺⠊⠞⠓⠀⠎⠞⠗⠁⠊⠛⠓⠞⠋⠕⠗⠺⠁⠗⠙⠀⠗⠑⠏⠑⠞⠊⠞⠊⠕⠝⠀⠕⠋⠀⠑⠧⠑⠗⠽⠀⠺⠕⠗⠙⠲,1
+Brain Boost Reading Workout 1,Quite quickly we realized there was not enough time for us to finish.,⠠⠟⠀⠟⠅⠇⠽⠀⠺⠑⠀⠗⠂⠇⠊⠵⠫⠀⠐⠮⠀⠴⠀⠝⠀⠢⠀⠐⠞⠀⠿⠀⠥⠀⠞⠕⠀⠋⠔⠊⠩⠲,2
+Brain Boost Reading Workout 1,Quite quickly we realized there was not enough time for us to finish.,⠠⠟⠥⠊⠞⠑⠀⠟⠥⠊⠉⠅⠇⠽⠀⠺⠑⠀⠗⠑⠁⠇⠊⠵⠑⠙⠀⠞⠓⠑⠗⠑⠀⠺⠁⠎⠀⠝⠕⠞⠀⠑⠝⠕⠥⠛⠓⠀⠞⠊⠍⠑⠀⠋⠕⠗⠀⠥⠎⠀⠞⠕⠀⠋⠊⠝⠊⠎⠓⠲,1
+Brain Boost Reading Workout 2,I soon lost interest and looked for a way to use more of my creativity.,⠠⠊⠀⠎⠕⠕⠝⠀⠇⠕⠌⠀⠔⠞⠻⠑⠌⠀⠯⠀⠇⠕⠕⠅⠫⠀⠿⠀⠁⠀⠺⠁⠽⠀⠞⠕⠀⠥⠎⠑⠀⠍⠀⠷⠀⠍⠽⠀⠉⠗⠂⠞⠊⠧⠰⠽⠲,2
+Brain Boost Reading Workout 2,I soon lost interest and looked for a way to use more of my creativity.,⠠⠊⠀⠎⠕⠕⠝⠀⠇⠕⠎⠞⠀⠊⠝⠞⠑⠗⠑⠎⠞⠀⠁⠝⠙⠀⠇⠕⠕⠅⠑⠙⠀⠋⠕⠗⠀⠁⠀⠺⠁⠽⠀⠞⠕⠀⠥⠎⠑⠀⠍⠕⠗⠑⠀⠕⠋⠀⠍⠽⠀⠉⠗⠑⠁⠞⠊⠧⠊⠞⠽⠲,1
+Brain Boost Reading Workout 2,"I named it ""You and the USA!""",⠠⠊⠀⠐⠝⠙⠀⠭⠀⠦⠠⠽⠀⠯⠀⠮⠀⠠⠠⠥⠎⠁⠖⠴,2
+Brain Boost Reading Workout 2,"I named it ""You and the USA!""",⠠⠊⠀⠝⠁⠍⠑⠙⠀⠊⠞⠀⠦⠠⠽⠕⠥⠀⠁⠝⠙⠀⠞⠓⠑⠀⠠⠠⠥⠎⠁⠖⠴,1
+Brain Boost UEB Reading Workout 3,What in the world had I done?,⠠⠱⠁⠞⠀⠔⠀⠮⠀⠸⠺⠀⠸⠓⠀⠠⠊⠀⠙⠐⠕⠦,2
+Brain Boost UEB Reading Workout 3,"In my carelessness, I had pushed the wrong button.",⠠⠔⠀⠍⠽⠀⠉⠜⠑⠨⠎⠰⠎⠂⠀⠠⠊⠀⠸⠓⠀⠏⠥⠩⠫⠀⠮⠀⠺⠗⠰⠛⠀⠃⠥⠞⠞⠕⠝⠲,2
+Brain Boost UEB Reading Workout 3,"In my carelessness, I had pushed the wrong button.",⠠⠊⠝⠀⠍⠽⠀⠉⠁⠗⠑⠇⠑⠎⠎⠝⠑⠎⠎⠂⠀⠠⠊⠀⠓⠁⠙⠀⠏⠥⠎⠓⠑⠙⠀⠞⠓⠑⠀⠺⠗⠕⠝⠛⠀⠃⠥⠞⠞⠕⠝⠲,1
+Brain Boost UEB Reading Workout 3,"When I explained my blunder to my mother, she said, ""Don't worry, the computer performed an automatic back-up.",⠠⠱⠢⠀⠠⠊⠀⠑⠭⠏⠇⠁⠔⠫⠀⠍⠽⠀⠃⠇⠐⠥⠀⠞⠕⠀⠍⠽⠀⠐⠍⠂⠀⠩⠑⠀⠎⠙⠂⠀⠦⠠⠙⠕⠝⠄⠞⠀⠺⠕⠗⠗⠽⠂⠀⠮⠀⠉⠕⠍⠏⠥⠞⠻⠀⠏⠻⠿⠍⠫⠀⠁⠝⠀⠁⠥⠞⠕⠍⠁⠞⠊⠉⠀⠃⠁⠉⠅⠤⠥⠏⠲,2
+Brain Boost UEB Reading Workout 3,"It's right here.""",⠠⠭⠄⠎⠀⠐⠗⠀⠐⠓⠲⠴,2
+Brain Boost UEB Reading Workout 3,"It's right here.""",⠠⠊⠞⠄⠎⠀⠗⠊⠛⠓⠞⠀⠓⠑⠗⠑⠲⠴,1
+Brain Boost UEB Reading Workout 3,"In my excitement, I danced around the room and shouted, ""People are going to like this!""",⠠⠔⠀⠍⠽⠀⠑⠭⠉⠊⠞⠑⠰⠞⠂⠀⠠⠊⠀⠙⠨⠑⠙⠀⠜⠨⠙⠀⠮⠀⠗⠕⠕⠍⠀⠯⠀⠩⠳⠞⠫⠂⠀⠦⠠⠏⠀⠜⠑⠀⠛⠕⠬⠀⠞⠕⠀⠇⠀⠹⠖⠴,2
+Brain Boost UEB Reading Workout 3,"In my excitement, I danced around the room and shouted, ""People are going to like this!""",⠠⠊⠝⠀⠍⠽⠀⠑⠭⠉⠊⠞⠑⠍⠑⠝⠞⠂⠀⠠⠊⠀⠙⠁⠝⠉⠑⠙⠀⠁⠗⠕⠥⠝⠙⠀⠞⠓⠑⠀⠗⠕⠕⠍⠀⠁⠝⠙⠀⠎⠓⠕⠥⠞⠑⠙⠂⠀⠦⠠⠏⠑⠕⠏⠇⠑⠀⠁⠗⠑⠀⠛⠕⠊⠝⠛⠀⠞⠕⠀⠇⠊⠅⠑⠀⠞⠓⠊⠎⠖⠴,1

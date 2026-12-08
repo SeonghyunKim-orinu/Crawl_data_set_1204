@@ -26,7 +26,7 @@ def item(print_, braille, **kw):
     return base | kw
 
 
-def build(tmp_path, monkeypatch, latex="$9\\div3 = 3$"):
+def build(tmp_path, monkeypatch, latex="$9\\div3 = 3$", div_site_g1=False):
     monkeypatch.setattr(paths, "OUTPUTS", tmp_path / "out")
     monkeypatch.setattr(paths, "INTERIM", tmp_path / "interim")
     udir = paths.unit_dir("C", "1")
@@ -37,7 +37,8 @@ def build(tmp_path, monkeypatch, latex="$9\\div3 = 3$"):
                               ('"Hey," he said.', HEY, "lesson")]]
     processed = [
         item("floor 18", FLOOR, split_from=1),
-        item("9÷3 = 3", DIV, print_latex=latex, latex_status="ok", split_from=2),
+        item("9÷3 = 3", DIV, print_latex=latex, latex_status="ok", split_from=2,
+             **({"grade1": "", "grade1_status": "g1_unsupported"} if div_site_g1 else {})),
         item("I ran.", RAN, type="reading", split_from=3, split="split"),
         item("He sat.", SAT, type="reading", split_from=3, split="split"),
         item('"Hey," he said.', HEY, split_from=5),
@@ -47,17 +48,21 @@ def build(tmp_path, monkeypatch, latex="$9\\div3 = 3$"):
            {"line": 4, "field": "print", "before": "I ran. He sat.", "after": "He sat.", "reason": "sentence_row_split"}]
     # (Print, Braille, Grade, notation, status)
     rows = [("floor 18", FLOOR, "2", "text", "site"), ("floor 18", FLOOR, "1", "text", "kept"),
-            ("9÷3 = 3", DIV, "2", "symbol", "site"), ("9÷3 = 3", DIV, "1", "symbol", "kept"),
-            (latex, DIV, "2", "latex", "site"), (latex, DIV, "1", "latex", "kept_from_symbol"),
+            *([("9÷3 = 3", DIV, "1", "symbol", "site"), (latex, DIV, "1", "latex", "kept_from_symbol")] if div_site_g1 else
+              [("9÷3 = 3", DIV, "2", "symbol", "site"), ("9÷3 = 3", DIV, "1", "symbol", "kept"),
+               (latex, DIV, "2", "latex", "site"), (latex, DIV, "1", "latex", "kept_from_symbol")]),
             ("I ran.", RAN, "2", "text", "site"), ("I ran.", RAN, "1", "text", "kept"),
             ("He sat.", SAT, "2", "text", "site"), ("He sat.", SAT, "1", "text", "kept"),
             ('"Hey," he said.', HEY, "2", "text", "site")]
     engine = [{"line": i, "section": SEC, "print": p, "notation": nt, "grade": int(g), "braille": b, "engine": b,
-               "exact": True, "similarity": 1.0, "status": st} for i, (p, b, g, nt, st) in enumerate(rows, 1)]
+               "exact": True, "similarity": 1.0, "status": st,
+               **({"grade_basis": "engine_g1", "item": 2} if div_site_g1 and p in ("9÷3 = 3", latex) else {})}
+              for i, (p, b, g, nt, st) in enumerate(rows, 1)]
     engine.append({"line": None, "section": SEC, "print": '"Hey," he said.', "notation": "text", "grade": 1,
                    "braille": HEY, "engine": "⠦⠠⠓⠑⠽⠂⠴", "exact": False, "similarity": 0.5, "status": "g1_engine_mismatch"})
-    sentences = [{"line": 7, "split": "split", "print": "I ran.", "similarity": 1.0},
-                 {"line": 9, "split": "split", "print": "He sat.", "similarity": 1.0}]
+    s0 = 5 if div_site_g1 else 7  # 9÷3 행이 4개에서 2개로 줄면 지문 행 번호가 2씩 당겨진다
+    sentences = [{"line": s0, "split": "split", "print": "I ran.", "similarity": 1.0},
+                 {"line": s0 + 2, "split": "split", "print": "He sat.", "similarity": 1.0}]
     plan = {"status": "ready", "pages": [{"url": "/a", "expected_count": 5}]}
 
     def dump(name, recs):
@@ -86,6 +91,13 @@ def test_valid_unit_passes(tmp_path, monkeypatch):
     results, notes = validate_csv.check("C", "1")
     assert failed(results) == []
     assert any(n.startswith("COUNT TSV grade2 6 / grade1 5") for n in notes)
+
+
+def test_engine_g1_math_item_without_candidate_passes(tmp_path, monkeypatch):
+    # 수식 항목은 규칙 후보를 못 만들어도(g1_unsupported) 사이트 점자가 엔진 grade 1과 같으면
+    # 사이트 점자 grade 1 행만 둔다(CLAUDE.md 1장 "Grade 행 규칙", 사용자 결정 2026-12-08)
+    build(tmp_path, monkeypatch, div_site_g1=True)
+    assert failed(validate_csv.check("C", "1")[0]) == []
 
 
 def test_unkept_grade1_row_fails(tmp_path, monkeypatch):
@@ -196,3 +208,61 @@ def test_all_excluded_unit_passes(tmp_path, monkeypatch):
     (udir / "normalize_log.jsonl").write_text(json.dumps({"line": 1, "field": "row", "before": "you", "after": "",
                                                           "reason": "excluded_single_cell_word"}) + "\n", encoding="utf-8")
     assert failed(validate_csv.check("C", "3")[0]) == []
+
+
+def test_nemeth_kept_needs_text_parts_exact():
+    """Nemeth grade 1은 문장 부분만 엔진과 같으면 된다(수식 부분은 사이트 점자, Nemeth 2022 Rule 4)."""
+    rec = {"exact": False, "engine": "x", "parts": [{"kind": "text", "exact": True}, {"kind": "math", "exact": False}]}
+    assert validate_csv.kept_ok(rec, "y")
+    rec["parts"][0]["exact"] = False
+    assert not validate_csv.kept_ok(rec, "y")
+    assert validate_csv.kept_ok({"exact": True, "engine": "⠁", "parts": None}, "⠁")
+
+
+def _rewrite(path, keep, add=()):
+    recs = [json.loads(l) for l in path.read_text(encoding="utf-8").splitlines()]
+    recs = [r for r in recs if keep(r)] + list(add)
+    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs), encoding="utf-8")
+
+
+def test_user_excluded_sentence_passes(tmp_path, monkeypatch):
+    # 지문 문장 하나만 사이트 오류로 뺀 경우(사용자 결정 2026-12-08): 로그의 sentence 항목을 제자리에 넣어 문단을 잇는다
+    udir, tsv = build(tmp_path, monkeypatch)
+    _rewrite(udir / "processed.jsonl", lambda r: r["print"] != "He sat.")
+    _rewrite(udir / "normalize_log.jsonl", lambda r: r.get("after") != "He sat.",
+             [{"line": 3, "field": "sentence", "index": 1, "before": "He sat.", "after": "", "braille": SAT,
+               "reason": "user_excluded_sentence"}])
+    _rewrite(udir / "engine_check.jsonl", lambda r: r["print"] != "He sat.")
+    recs = [json.loads(l) for l in (udir / "engine_check.jsonl").read_text(encoding="utf-8").splitlines()]
+    for r in recs:
+        if r["line"] and r["line"] > 10:
+            r["line"] -= 2
+    (udir / "engine_check.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs), encoding="utf-8")
+    _rewrite(udir / "sentence_check.jsonl", lambda r: r["print"] != "He sat.")
+    lines = tsv.read_bytes().split(b"\r\n")
+    tsv.write_bytes(b"\r\n".join(l for l in lines if "He sat.".encode() not in l))
+    assert failed(validate_csv.check("C", "1")[0]) == []
+
+
+def test_user_excluded_sentence_quotes_counted(tmp_path, monkeypatch):
+    # 뺀 문장에만 따옴표가 있어도 B10은 그 따옴표를 원래 문단 몫으로 센다(사용자 승인 2026-12-08, Unit 21)
+    udir, tsv = build(tmp_path, monkeypatch)
+    para = 'I ran. "He sat."'
+    recs = [json.loads(l) for l in (udir / "parsed.jsonl").read_text(encoding="utf-8").splitlines()]
+    recs[2]["print"] = para
+    (udir / "parsed.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs), encoding="utf-8")
+    _rewrite(udir / "processed.jsonl", lambda r: r["print"] != "He sat.")
+    _rewrite(udir / "normalize_log.jsonl", lambda r: r.get("after") not in ("He sat.", "I ran."),
+             [{"line": 3, "field": "print", "before": para, "after": "I ran.", "reason": "sentence_row_split"},
+              {"line": 3, "field": "sentence", "index": 1, "before": '"He sat."', "after": "", "braille": SAT,
+               "reason": "user_excluded_sentence"}])
+    _rewrite(udir / "engine_check.jsonl", lambda r: r["print"] != "He sat.")
+    recs = [json.loads(l) for l in (udir / "engine_check.jsonl").read_text(encoding="utf-8").splitlines()]
+    for r in recs:
+        if r["line"] and r["line"] > 10:
+            r["line"] -= 2
+    (udir / "engine_check.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs), encoding="utf-8")
+    _rewrite(udir / "sentence_check.jsonl", lambda r: r["print"] != "He sat.")
+    lines = tsv.read_bytes().split(b"\r\n")
+    tsv.write_bytes(b"\r\n".join(l for l in lines if "He sat.".encode() not in l))
+    assert failed(validate_csv.check("C", "1")[0]) == []

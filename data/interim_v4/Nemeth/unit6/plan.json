@@ -1,0 +1,36 @@
+{
+  "course": "Nemeth",
+  "unit": "6",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit6a",
+      "type": "lesson",
+      "section": "Unit 6 Simple Fractions and Mixed Numbers",
+      "site_grade": 2,
+      "expected_count": 5,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=30, uncontracted표시=False",
+      "notes": "단어 수가 맞지 않아 제외 3건: 표(이름표로 판단): Opening Simple Fraction Indicator, Number, Horizontal Fraction Line, Number / 표(이름표로 판단): Opening Simple Fraction Indicator, Number, Diagonal Fraction Line, Number / 표(이름표로 판단): Whole Number, Opening Mixed Number Indicator, Number, Horizontal Fraction Line"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/practice/6",
+      "type": "practice",
+      "section": "Unit 6 – Simple Fractions and Mixed Numbers Practice",
+      "site_grade": 2,
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=30, label.braille=16, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 2문항 중 정답 확인된 쌍 포함"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 5과 다름: {'lesson': 1, 'skip': 2} -> {'lesson': 1, 'practice': 1}",
+  "issues": []
+}

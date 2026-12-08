@@ -1,0 +1,529 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjc4NDY5MjM4MzE4Nzc0OCUyQyUyMnclMjIlM0ExMjgwJTJDJTIyaCUyMiUzQTcyMCUyQyUyMmolMjIlM0E3MjAlMkMlMjJlJTIyJTNBMTI4MCUyQyUyMmwlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmJyYWlsbGVicmFpbi5hcGh0ZWNoLm9yZyUyRnVlYmZhJTJGcHJhY3RpY2UlMkYxMF9scF9hc3Nlc3NtZW50X2dfdGhlX2ZhbGxfb2ZfdGhlX2hvdXNlX29mX3VzaGVyJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="R6k3Zqi6rSgxhuO2V9olDIwGFU4HIz9r3XQIrbeW">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"R6k3Zqi6rSgxhuO2V9olDIwGFU4HIz9r3XQIrbeW"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="700008f5-45f9-460c-901e-67a52ec9efe5">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="700008f5-45f9-460c-901e-67a52ec9efe5";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>The Fall of the House of Usher
+
+ATOS 10.74</h1>
+
+<p>Word Count: 1508</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠑⠭⠉⠻⠏⠞⠀⠋⠀⠠⠮⠀⠠⠋⠁⠇⠇⠀⠷⠀⠮⠀⠠⠓⠳⠎⠑⠀⠷⠀⠠⠥⠩⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠃⠽⠀⠠⠫⠛⠜⠀⠠⠁⠇⠇⠁⠝⠀⠠⠏⠕⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠹⠀⠋⠔⠁⠇⠀⠏⠁⠎⠎⠁⠛⠑⠀⠋⠀⠠⠫⠛⠜⠀⠠⠁⠇⠇⠢⠀⠠⠏⠕⠑⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠍⠳⠎⠀⠌⠕⠗⠽⠀⠋⠔⠙⠎⠀⠮⠀⠝⠜⠗⠁⠞⠕⠗⠂⠀⠥⠝⠁⠃⠇⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠇⠑⠑⠏⠂⠀⠗⠂⠙⠬⠀⠁⠇⠳⠙⠀⠞⠕⠀⠦⠀⠋⠗⠀⠯⠀⠓⠕⠌⠂⠀⠠⠗⠕⠙⠻⠊⠉⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠥⠩⠻⠂⠀⠱⠕⠀⠓⠍⠋⠀⠊⠎⠀⠥⠝⠁⠃⠇⠑⠀⠞⠕⠀⠗⠑⠌⠀⠙⠥⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠻⠧⠑⠎⠲⠀⠠⠚⠀⠐⠙⠎⠀⠏⠗⠊⠕⠗⠂⠀⠮⠀⠞⠺⠕⠀⠍⠢⠀⠸⠓⠀⠏⠇⠁⠉⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠃⠕⠙⠽⠀⠷⠀⠠⠗⠕⠙⠻⠊⠉⠅⠀⠠⠥⠩⠻⠄⠎⠀⠞⠺⠔⠀⠎⠊⠌⠻⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠁⠙⠑⠇⠑⠔⠂⠀⠔⠀⠁⠀⠧⠁⠥⠇⠞⠀⠆⠇⠀⠸⠮⠀⠋⠁⠍⠊⠇⠽⠀⠍⠁⠝⠨⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠁⠝⠞⠊⠟⠥⠑⠀⠧⠕⠇⠥⠍⠑⠀⠱⠀⠠⠊⠀⠸⠓⠀⠞⠁⠅⠢⠀⠥⠏⠀⠴⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠠⠍⠁⠙⠀⠠⠞⠗⠊⠌⠴⠀⠷⠀⠠⠎⠊⠗⠀⠠⠇⠁⠥⠝⠉⠑⠇⠕⠞⠀⠠⠉⠁⠝⠝⠬⠆⠀⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠸⠓⠀⠉⠁⠇⠇⠫⠀⠭⠀⠁⠀⠋⠁⠧⠕⠗⠊⠞⠑⠀⠷⠀⠠⠥⠩⠻⠄⠎⠀⠍⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠙⠀⠚⠑⠌⠀⠹⠁⠝⠀⠔⠀⠑⠜⠝⠑⠌⠆⠀⠿⠂⠀⠔⠀⠞⠗⠥⠹⠂⠀⠐⠮⠀⠊⠎⠀⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠭⠎⠀⠥⠝⠉⠳⠹⠀⠯⠀⠥⠝⠊⠍⠁⠛⠔⠁⠞⠊⠧⠑⠀⠏⠗⠕⠇⠊⠭⠰⠽⠀⠱⠀⠉⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠀⠸⠓⠀⠔⠞⠻⠑⠌⠀⠿⠀⠮⠀⠇⠷⠞⠽⠀⠯⠀⠸⠎⠥⠁⠇⠀⠊⠙⠂⠇⠰⠽⠀⠷⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠗⠲⠀⠠⠭⠀⠺⠁⠎⠂⠀⠓⠪⠐⠑⠂⠀⠮⠀⠕⠝⠇⠽⠀⠃⠕⠕⠅⠀⠊⠍⠍⠇⠽⠀⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠯⠆⠀⠯⠀⠠⠊⠀⠔⠙⠥⠇⠛⠫⠀⠁⠀⠧⠁⠛⠥⠑⠀⠓⠕⠏⠑⠀⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠉⠊⠞⠑⠰⠞⠀⠱⠀⠝⠪⠀⠁⠛⠊⠞⠁⠞⠫⠀⠮⠀⠓⠽⠏⠕⠡⠕⠝⠙⠗⠊⠁⠉⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠣⠞⠀⠋⠔⠙⠀⠗⠑⠇⠊⠑⠋⠀⠐⠣⠿⠀⠮⠀⠓⠊⠌⠕⠗⠽⠀⠷⠀⠍⠢⠞⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠕⠗⠙⠻⠀⠊⠎⠀⠋⠥⠇⠇⠀⠷⠀⠎⠊⠍⠊⠇⠜⠀⠁⠝⠕⠍⠁⠇⠊⠑⠎⠐⠜⠀⠑⠧⠢⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠑⠭⠞⠗⠑⠍⠑⠰⠎⠀⠷⠀⠮⠀⠋⠕⠇⠇⠽⠀⠱⠀⠠⠊⠀⠩⠙⠀⠗⠂⠙⠲⠀⠠⠉⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠓⠀⠚⠥⠙⠛⠫⠂⠀⠔⠙⠑⠫⠂⠀⠃⠽⠀⠮⠀⠺⠊⠇⠙⠀⠕⠧⠻⠌⠗⠁⠔⠫⠀⠁⠊⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠧⠊⠧⠁⠉⠰⠽⠀⠾⠀⠱⠀⠓⠑⠀⠓⠑⠜⠅⠢⠫⠂⠀⠕⠗⠀⠁⠏⠏⠜⠢⠞⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠜⠅⠢⠫⠂⠀⠞⠕⠀⠮⠀⠘⠺⠎⠀⠷⠀⠮⠀⠞⠁⠇⠑⠂⠀⠠⠊⠀⠍⠊⠣⠞⠀⠺⠑⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠀⠒⠛⠗⠁⠞⠥⠇⠁⠞⠫⠀⠍⠽⠋⠀⠘⠥⠀⠮⠀⠎⠥⠒⠑⠎⠎⠀⠷⠀⠍⠽<br>
+⠙⠑⠎⠊⠛⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠊⠀⠸⠓⠀⠜⠗⠊⠧⠫⠀⠁⠞⠀⠞⠀⠺⠑⠇⠇⠤⠐⠅⠝⠀⠏⠕⠗⠰⠝⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠕⠗⠽⠀⠐⠱⠀⠠⠑⠮⠇⠗⠫⠂⠀⠮⠀⠓⠻⠕⠀⠷⠀⠮⠀⠠⠞⠗⠊⠌⠂⠀⠓⠁⠧⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠐⠳⠀⠔⠀⠧⠁⠔⠀⠿⠀⠏⠂⠉⠂⠃⠇⠑⠀⠁⠙⠍⠊⠎⠨⠝⠀⠔⠞⠕⠀⠮⠀⠙⠺⠑⠇⠇⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠓⠻⠍⠊⠞⠂⠀⠏⠗⠕⠉⠑⠫⠎⠀⠞⠕⠀⠍⠁⠅⠑⠀⠛⠙⠀⠁⠝⠀⠢⠞⠗⠨⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠽⠀⠿⠉⠑⠲⠀⠠⠐⠓⠂⠀⠭⠀⠺⠀⠆⠀⠗⠑⠍⠑⠍⠃⠻⠫⠂⠀⠮⠀⠘⠺⠎⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠜⠗⠁⠞⠊⠧⠑⠀⠗⠥⠝⠀⠹⠥⠎⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠯⠀⠠⠑⠮⠇⠗⠫⠂⠀⠱⠕⠀⠴⠀⠃⠽⠀⠝⠁⠞⠥⠗⠑⠀⠷⠀⠁⠀⠙⠐⠳⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠜⠞⠂⠀⠯⠀⠱⠕⠀⠴⠀⠝⠪⠀⠍⠊⠣⠞⠽⠀⠾⠁⠇⠂⠀⠕⠝⠀⠁⠒⠨⠞⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠪⠻⠰⠇⠰⠎⠀⠷⠀⠮⠀⠺⠔⠑⠀⠱⠀⠓⠑⠀⠸⠓⠀⠙⠗⠥⠝⠅⠢⠂⠀⠺⠁⠊⠞⠫⠀⠝⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠰⠛⠻⠀⠞⠕⠀⠓⠕⠇⠙⠀⠏⠜⠇⠑⠽⠀⠾⠀⠮⠀⠓⠻⠍⠊⠞⠂⠀⠱⠕⠂⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠕⠹⠂⠀⠴⠀⠷⠀⠁⠝⠀⠕⠃⠌⠔⠁⠞⠑⠀⠯⠀⠍⠁⠇⠊⠉⠑⠰⠇⠀⠞⠥⠗⠝⠂⠀⠃⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠑⠑⠇⠬⠀⠮⠀⠗⠁⠔⠀⠘⠥⠀⠦⠀⠩⠳⠇⠙⠻⠎⠂⠀⠯⠀⠋⠑⠜⠬⠀⠮⠀⠗⠊⠎⠬⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠞⠑⠍⠏⠑⠌⠂⠀⠥⠏⠇⠊⠋⠞⠫⠀⠦⠀⠍⠁⠉⠑⠀⠳⠞⠐⠗⠂⠀⠯⠂⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠇⠪⠎⠂⠀⠍⠁⠙⠑⠀⠟⠅⠇⠽⠀⠗⠕⠕⠍⠀⠔⠀⠮⠀⠏⠇⠁⠝⠅⠬⠎⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠕⠕⠗⠀⠿⠀⠦⠀⠛⠁⠥⠝⠞⠇⠑⠞⠫⠀⠓⠯⠆⠀⠯⠀⠝⠪⠀⠏⠥⠇⠇⠬⠀⠐⠮⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠥⠗⠙⠊⠇⠽⠂⠀⠓⠑⠀⠎⠀⠉⠗⠁⠉⠅⠫⠂⠀⠯⠀⠗⠊⠏⠏⠫⠂⠀⠯⠀⠞⠕⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠇⠀⠁⠎⠐⠥⠂⠀⠞⠀⠮⠀⠝⠕⠊⠎⠑⠀⠷⠀⠮⠀⠙⠗⠽⠀⠯⠀⠓⠕⠇⠇⠪⠤⠎⠨⠙⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠕⠕⠙⠀⠁⠇⠜⠥⠍⠫⠀⠯⠀⠗⠑⠧⠻⠃⠻⠁⠞⠫⠀⠐⠹⠳⠞⠀⠮⠀⠿⠑⠌⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠞⠀⠮⠀⠞⠻⠍⠔⠁⠰⠝⠀⠷⠀⠹⠀⠎⠢⠞⠰⠑⠀⠠⠊⠀⠌⠜⠞⠫⠀⠯⠂⠀⠿⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠕⠰⠞⠂⠀⠏⠁⠥⠎⠫⠆⠀⠿⠀⠭⠀⠁⠏⠏⠑⠜⠫⠀⠞⠕⠀⠍⠑⠀⠐⠣⠁⠇⠹⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠞⠀⠕⠝⠉⠑⠀⠒⠉⠇⠥⠙⠫⠀⠞⠀⠍⠽⠀⠑⠭⠉⠊⠞⠫⠀⠋⠁⠝⠉⠽⠀⠸⠓⠀⠙⠉⠧⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠑⠐⠜⠠⠤⠭⠀⠁⠏⠏⠑⠜⠫⠀⠞⠕⠀⠍⠑⠀⠞⠂⠀⠋⠀⠐⠎⠀⠧⠀⠗⠑⠍⠕⠞⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠗⠰⠝⠀⠷⠀⠮⠀⠍⠁⠝⠨⠝⠂⠀⠐⠮⠀⠉⠁⠍⠑⠂⠀⠔⠙⠊⠌⠔⠉⠞⠇⠽⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠽⠀⠑⠜⠎⠂⠀⠱⠁⠞⠀⠍⠊⠣⠞⠀⠓⠀⠃⠑⠢⠂⠀⠔⠀⠭⠎⠀⠑⠭⠁⠉⠞<br>
+⠎⠊⠍⠊⠇⠜⠰⠽⠀⠷⠀⠐⠡⠂⠀⠮⠀⠑⠡⠕⠀⠐⠣⠃⠀⠁⠀⠌⠊⠋⠇⠫⠀⠯⠀⠙⠥⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠕⠀⠉⠻⠞⠁⠔⠇⠽⠐⠜⠀⠷⠀⠮⠀⠧⠀⠉⠗⠁⠉⠅⠬⠀⠯⠀⠗⠊⠏⠏⠬⠀⠎⠨⠙⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠊⠗⠀⠠⠇⠁⠥⠝⠉⠑⠇⠕⠞⠀⠸⠓⠀⠎⠀⠐⠏⠊⠉⠥⠇⠜⠇⠽⠀⠙⠑⠎⠉⠗⠊⠃⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠭⠀⠺⠁⠎⠂⠀⠆⠽⠀⠙⠳⠃⠞⠂⠀⠮⠀⠉⠕⠔⠉⠊⠙⠰⠑⠀⠁⠇⠐⠕⠀⠱⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠗⠑⠌⠫⠀⠍⠽⠀⠁⠞⠞⠢⠰⠝⠆⠀⠿⠂⠀⠁⠍⠊⠙⠀⠮⠀⠗⠁⠞⠞⠇⠬⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠩⠑⠎⠀⠷⠀⠮⠀⠉⠁⠎⠑⠰⠞⠎⠂⠀⠯⠀⠮⠀⠕⠗⠙⠔⠜⠽⠀⠉⠕⠍⠍⠬⠇⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠕⠊⠎⠑⠎⠀⠷⠀⠮⠀⠌⠀⠔⠉⠗⠂⠎⠬⠀⠌⠕⠗⠍⠂⠀⠮⠀⠎⠨⠙⠂⠀⠔⠀⠭⠋⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠓⠀⠝⠕⠹⠬⠂⠀⠎⠥⠗⠑⠇⠽⠂⠀⠱⠀⠩⠙⠀⠓⠀⠔⠞⠻⠑⠌⠫⠀⠕⠗⠀⠲⠞⠥⠗⠃⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠑⠲⠀⠠⠊⠀⠒⠞⠔⠥⠫⠀⠮⠀⠌⠕⠗⠽⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠃⠀⠮⠀⠛⠙⠀⠡⠁⠍⠏⠊⠕⠝⠀⠠⠑⠮⠇⠗⠫⠂⠀⠝⠪⠀⠢⠞⠻⠬⠀⠾⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠕⠕⠗⠂⠀⠴⠀⠎⠕⠗⠑⠀⠢⠗⠁⠛⠫⠀⠯⠀⠁⠍⠁⠵⠫⠀⠞⠕⠀⠏⠻⠉⠧⠀⠝⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠛⠝⠁⠇⠀⠷⠀⠮⠀⠍⠁⠇⠊⠉⠑⠰⠇⠀⠓⠻⠍⠊⠞⠆⠀⠃⠂⠀⠔⠀⠮⠀⠌⠂⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠮⠷⠂⠀⠁⠀⠙⠗⠁⠛⠕⠝⠀⠷⠀⠁⠀⠎⠉⠁⠇⠽⠀⠯⠀⠏⠗⠕⠙⠊⠛⠊⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠍⠂⠝⠕⠗⠂⠀⠯⠀⠷⠀⠁⠀⠋⠊⠻⠽⠀⠞⠰⠛⠥⠑⠂⠀⠱⠀⠎⠁⠞⠑⠀⠔⠀⠛⠥⠜⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠋⠀⠁⠀⠏⠁⠇⠁⠉⠑⠀⠷⠀⠛⠕⠇⠙⠂⠀⠾⠀⠁⠀⠋⠇⠕⠕⠗⠀⠷⠀⠎⠊⠇⠧⠻⠲⠲⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠯⠀⠠⠑⠮⠇⠗⠫⠀⠥⠏⠇⠊⠋⠞⠫⠀⠦⠀⠍⠁⠉⠑⠂⠀⠯⠀⠌⠗⠥⠉⠅⠀⠘⠥⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠂⠙⠀⠷⠀⠮⠀⠙⠗⠁⠛⠕⠝⠂⠀⠱⠀⠋⠑⠇⠇⠀⠆⠋⠀⠓⠍⠂⠀⠯⠀⠛⠁⠧⠑⠀⠥⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠀⠏⠑⠌⠽⠀⠃⠗⠂⠹⠂⠀⠾⠀⠁⠀⠩⠗⠊⠑⠅⠀⠎⠀⠓⠕⠗⠗⠊⠙⠀⠯⠀⠓⠜⠩⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠁⠇⠀⠎⠀⠏⠊⠻⠉⠬⠂⠀⠞⠀⠠⠑⠮⠇⠗⠫⠀⠸⠓⠀⠋⠁⠔⠀⠞⠕⠀⠉⠇⠕⠎⠑⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠜⠎⠀⠾⠀⠦⠀⠓⠯⠎⠀⠁⠛⠌⠀⠮⠀⠙⠗⠂⠙⠰⠇⠀⠝⠕⠊⠎⠑⠀⠷⠀⠭⠂⠀⠮⠀⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠱⠷⠀⠴⠀⠝⠐⠑⠀⠆⠋⠀⠓⠑⠜⠙⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠓⠀⠁⠛⠀⠠⠊⠀⠏⠁⠥⠎⠫⠀⠁⠃⠗⠥⠏⠞⠇⠽⠂⠀⠯⠀⠝⠪⠀⠾⠀⠁<br>
+⠋⠑⠑⠇⠬⠀⠷⠀⠺⠊⠇⠙⠀⠁⠍⠁⠵⠑⠰⠞⠠⠤⠿⠀⠐⠮⠀⠉⠙⠀⠆⠀⠝⠕⠀⠙⠳⠃⠞<br>
+⠱⠁⠞⠐⠑⠀⠞⠂⠀⠔⠀⠹⠀⠔⠌⠨⠑⠂⠀⠠⠊⠀⠙⠊⠙⠀⠁⠉⠞⠥⠁⠇⠇⠽⠀⠓⠑⠜<br>
+⠐⠣⠁⠇⠹⠀⠋⠀⠱⠁⠞⠀⠙⠊⠗⠑⠉⠰⠝⠀⠭⠀⠏⠗⠕⠉⠑⠫⠫⠀⠠⠊⠀⠋⠨⠙⠀⠭<br>
+⠊⠍⠏⠕⠎⠎⠊⠃⠇⠑⠀⠞⠕⠀⠎⠁⠽⠐⠜⠀⠁⠀⠇⠪⠀⠯⠀⠁⠏⠏⠜⠢⠞⠇⠽<br>
+⠲⠞⠁⠝⠞⠂⠀⠃⠀⠓⠜⠩⠂⠀⠏⠗⠕⠞⠗⠁⠉⠞⠫⠂⠀⠯⠀⠍⠕⠌⠀⠥⠝⠥⠎⠥⠁⠇<br>
+⠎⠉⠗⠂⠍⠬⠀⠕⠗⠀⠛⠗⠁⠞⠬⠀⠎⠨⠙⠠⠤⠮⠀⠑⠭⠁⠉⠞⠀⠉⠨⠞⠻⠐⠏⠀⠷<br>
+⠱⠁⠞⠀⠍⠽⠀⠋⠁⠝⠉⠽⠀⠸⠓⠀⠁⠇⠗⠀⠒⠚⠥⠗⠫⠀⠥⠏⠀⠿⠀⠮<br>
+⠙⠗⠁⠛⠕⠝⠄⠎⠀⠥⠝⠝⠁⠞⠥⠗⠁⠇⠀⠩⠗⠊⠑⠅⠀⠵⠀⠙⠑⠎⠉⠗⠊⠃⠫⠀⠃⠽⠀⠮<br>
+⠗⠕⠍⠨⠑⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠕⠏⠏⠗⠑⠎⠎⠫⠂⠀⠵⠀⠠⠊⠀⠉⠻⠞⠁⠔⠇⠽⠀⠺⠁⠎⠂⠀⠘⠥⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠒⠥⠗⠗⠰⠑⠀⠷⠀⠹⠀⠎⠑⠉⠕⠝⠙⠀⠯⠀⠍⠕⠌⠀⠑⠭⠞⠗⠁⠕⠗⠙⠔⠜⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠔⠉⠊⠙⠰⠑⠂⠀⠃⠽⠀⠁⠀⠹⠳⠎⠯⠀⠒⠋⠇⠊⠉⠞⠬⠀⠎⠢⠎⠁⠰⠝⠎⠂⠀⠔⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠕⠝⠙⠻⠀⠯⠀⠑⠭⠞⠗⠑⠍⠑⠀⠞⠻⠗⠕⠗⠀⠶⠀⠏⠗⠫⠕⠍⠔⠁⠝⠞⠂⠀⠠⠊⠀⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠞⠁⠔⠫⠀⠎⠥⠖⠊⠉⠊⠢⠞⠀⠏⠗⠑⠎⠰⠑⠀⠷⠀⠍⠔⠙⠀⠞⠕⠀⠁⠧⠕⠊⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠉⠊⠞⠬⠂⠀⠃⠽⠀⠁⠝⠽⠀⠕⠃⠎⠻⠧⠁⠰⠝⠂⠀⠮⠀⠎⠢⠎⠊⠞⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠻⠧⠳⠎⠰⠎⠀⠷⠀⠍⠽⠀⠉⠕⠍⠏⠁⠝⠊⠕⠝⠲⠲⠀⠠⠊⠀⠗⠑⠎⠥⠍⠫⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠜⠗⠁⠞⠊⠧⠑⠀⠷⠀⠠⠎⠊⠗⠀⠠⠇⠁⠥⠝⠉⠑⠇⠕⠞⠂⠀⠱⠀⠹⠥⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠉⠑⠫⠫⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠯⠀⠝⠪⠂⠀⠮⠀⠡⠁⠍⠏⠊⠕⠝⠂⠀⠓⠁⠧⠬⠀⠑⠎⠉⠁⠏⠫⠀⠋⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠻⠗⠊⠃⠇⠑⠀⠋⠥⠗⠽⠀⠷⠀⠮⠀⠙⠗⠁⠛⠕⠝⠂⠀⠃⠑⠹⠔⠅⠬⠀⠓⠍⠋⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠁⠵⠢⠀⠩⠊⠑⠇⠙⠂⠀⠯⠀⠷⠀⠮⠀⠃⠗⠂⠅⠬⠀⠥⠏⠀⠷⠀⠮⠀⠢⠡⠁⠝⠞⠰⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠀⠴⠀⠘⠥⠀⠭⠂⠀⠗⠑⠍⠕⠧⠫⠀⠮⠀⠉⠜⠉⠁⠎⠎⠀⠋⠀⠳⠀⠷⠀⠮⠀⠺⠁⠽⠀⠆⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠍⠂⠀⠯⠀⠁⠏⠏⠗⠕⠁⠡⠫⠀⠧⠁⠇⠕⠗⠳⠎⠇⠽⠀⠕⠧⠻⠀⠮⠀⠎⠊⠇⠧⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠧⠑⠰⠞⠀⠷⠀⠮⠀⠉⠁⠌⠇⠑⠀⠞⠕⠀⠐⠱⠀⠮⠀⠩⠊⠑⠇⠙⠀⠴⠀⠘⠥⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠇⠇⠆⠀⠱⠀⠔⠀⠎⠕⠕⠹⠀⠞⠜⠗⠊⠫⠀⠝⠀⠿⠀⠦⠀⠋⠥⠇⠇⠀⠉⠕⠍⠬⠂⠀⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠑⠇⠇⠀⠙⠪⠝⠀⠁⠞⠀⠦⠀⠋⠑⠑⠞⠀⠘⠥⠀⠮⠀⠎⠊⠇⠧⠻⠀⠋⠇⠕⠕⠗⠂⠀⠾⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠣⠞⠽⠀⠛⠗⠞⠀⠯⠀⠞⠻⠗⠊⠃⠇⠑⠀⠗⠬⠬⠀⠎⠨⠙⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠝⠕⠀⠎⠕⠕⠝⠻⠀⠸⠓⠀⠘⠮⠀⠎⠽⠇⠇⠁⠃⠇⠑⠎⠀⠏⠁⠎⠎⠫⠀⠍⠽<br>
+⠇⠊⠏⠎⠂⠀⠹⠁⠝⠠⠤⠵⠀⠊⠋⠀⠁⠀⠩⠊⠑⠇⠙⠀⠷⠀⠃⠗⠁⠎⠎⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠙⠑⠫⠂⠀⠁⠞⠀⠮⠀⠍⠕⠰⠞⠂⠀⠋⠁⠇⠇⠢⠀⠓⠂⠧⠊⠇⠽⠀⠘⠥⠀⠁⠀⠋⠇⠕⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠎⠊⠇⠧⠻⠠⠤⠠⠊⠀⠆⠉⠁⠍⠑⠀⠁⠺⠜⠑⠀⠷⠀⠁⠀⠲⠞⠔⠉⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠕⠇⠇⠪⠂⠀⠍⠑⠞⠁⠇⠇⠊⠉⠂⠀⠯⠀⠉⠇⠁⠝⠛⠕⠗⠳⠎⠂⠀⠽⠑⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠏⠏⠜⠢⠞⠇⠽⠀⠍⠥⠖⠇⠫⠂⠀⠗⠑⠧⠻⠃⠻⠁⠰⠝⠲⠀⠠⠉⠕⠍⠏⠇⠑⠞⠑⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠝⠻⠧⠫⠂⠀⠠⠊⠀⠇⠂⠏⠫⠀⠞⠕⠀⠍⠽⠀⠋⠑⠑⠞⠆⠀⠃⠀⠮⠀⠍⠂⠎⠥⠗⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠕⠉⠅⠬⠀⠍⠕⠧⠑⠰⠞⠀⠷⠀⠠⠥⠩⠻⠀⠴⠀⠥⠝⠙⠊⠌⠥⠗⠃⠫⠲⠀⠠⠊⠀⠗⠥⠩⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠮⠀⠡⠁⠊⠗⠀⠔⠀⠱⠀⠓⠑⠀⠎⠁⠞⠲⠀⠠⠦⠀⠑⠽⠑⠎⠀⠶⠀⠃⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠊⠭⠫⠇⠽⠀⠆⠋⠀⠓⠍⠂⠀⠯⠀⠐⠹⠳⠞⠀⠦⠀⠱⠕⠇⠑⠀⠉⠨⠞⠢⠨⠑⠀⠐⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠊⠛⠝⠫⠀⠁⠀⠌⠕⠝⠽⠀⠗⠊⠛⠊⠙⠰⠽⠲⠀⠠⠃⠂⠀⠵⠀⠠⠊⠀⠏⠇⠁⠉⠫⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠯⠀⠘⠥⠀⠦⠀⠩⠳⠇⠙⠻⠂⠀⠐⠮⠀⠉⠁⠍⠑⠀⠁⠀⠌⠗⠰⠛⠀⠩⠥⠙⠙⠻⠀⠕⠧⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠀⠱⠕⠇⠑⠀⠏⠻⠎⠕⠝⠆⠀⠁⠀⠎⠊⠉⠅⠇⠽⠀⠎⠍⠊⠇⠑⠀⠟⠥⠊⠧⠻⠫⠀⠁⠃⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠏⠎⠆⠀⠯⠀⠠⠊⠀⠎⠁⠺⠀⠞⠀⠓⠑⠀⠎⠏⠕⠅⠑⠀⠔⠀⠁⠀⠇⠪⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠥⠗⠗⠊⠫⠂⠀⠯⠀⠛⠊⠆⠻⠬⠀⠍⠥⠗⠍⠥⠗⠂⠀⠵⠀⠊⠋⠀⠥⠝⠉⠕⠝⠎⠉⠊⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠍⠽⠀⠏⠗⠑⠎⠰⠑⠲⠀⠠⠃⠢⠙⠬⠀⠉⠇⠕⠎⠑⠇⠽⠀⠕⠧⠻⠀⠓⠍⠂⠀⠠⠊⠀⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠢⠛⠹⠀⠙⠗⠁⠝⠅⠀⠔⠀⠮⠀⠓⠊⠙⠑⠳⠎⠀⠊⠍⠏⠕⠗⠞⠀⠷⠀⠦⠀⠘⠺⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠝⠀⠓⠑⠜⠀⠭⠦⠠⠤⠽⠑⠎⠂⠀⠠⠊⠀⠓⠑⠜⠀⠭⠂⠀⠯⠀⠓⠀⠓⠑⠜⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠭⠲⠀⠠⠇⠰⠛⠠⠤⠇⠰⠛⠠⠤⠇⠰⠛⠠⠤⠸⠍⠀⠍⠔⠥⠞⠑⠎⠂⠀⠸⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠳⠗⠎⠂⠀⠸⠍⠀⠐⠙⠎⠂⠀⠓⠀⠠⠊⠀⠓⠑⠜⠙⠀⠭⠠⠤⠽⠑⠞⠀⠠⠊⠀⠙⠜⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠠⠤⠕⠓⠂⠀⠏⠰⠽⠀⠍⠑⠂⠀⠍⠊⠎⠻⠁⠃⠇⠑⠀⠺⠗⠑⠞⠡⠀⠞⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠍⠖⠠⠤⠠⠊⠀⠙⠜⠫⠀⠝⠠⠤⠠⠊⠀⠙⠜⠫⠀⠝⠀⠎⠏⠂⠅⠖⠀⠠⠺⠑⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠞⠀⠓⠻⠀⠇⠊⠧⠬⠀⠔⠀⠮⠀⠞⠕⠍⠃⠖⠀⠠⠎⠙⠀⠠⠊⠀⠝⠀⠞⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠢⠎⠑⠎⠀⠶⠀⠁⠉⠥⠞⠑⠦⠀⠠⠊⠀⠝⠪⠀⠞⠑⠇⠇⠀⠽⠀⠞⠀⠠⠊⠀⠓⠑⠜⠙⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠌⠀⠋⠑⠑⠃⠇⠑⠀⠍⠕⠧⠑⠰⠞⠎⠀⠔⠀⠮⠀⠓⠕⠇⠇⠪⠀⠉⠷⠋⠔⠲⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠜⠙⠀⠮⠍⠠⠤⠸⠍⠂⠀⠸⠍⠀⠐⠙⠎⠀⠁⠛⠕⠠⠤⠽⠑⠞⠀⠠⠊⠀⠙⠜⠫<br>
+⠝⠠⠤⠠⠊⠀⠙⠜⠫⠀⠝⠀⠎⠏⠂⠅⠖⠀⠠⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠪⠠⠤⠞⠕⠤⠝⠊⠣⠞⠠⠤⠠⠑⠮⠇⠗⠫⠠⠤⠓⠁⠖⠀⠓⠁⠖⠠⠤⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠂⠅⠬⠀⠷⠀⠮⠀⠓⠻⠍⠊⠞⠄⠎⠀⠙⠕⠕⠗⠂⠀⠯⠀⠮⠀⠙⠂⠹⠤⠉⠗⠽⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠗⠁⠛⠕⠝⠂⠀⠯⠀⠮⠀⠉⠇⠁⠝⠛⠕⠗⠀⠷⠀⠮⠀⠩⠊⠑⠇⠙⠖⠠⠤⠎⠁⠽⠂⠀⠗⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠗⠢⠙⠬⠀⠷⠀⠓⠻⠀⠉⠷⠋⠔⠂⠀⠯⠀⠮⠀⠛⠗⠁⠞⠬⠀⠷⠀⠮⠀⠊⠗⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠬⠑⠎⠀⠷⠀⠓⠻⠀⠏⠗⠊⠎⠕⠝⠂⠀⠯⠀⠓⠻⠀⠌⠗⠥⠶⠇⠑⠎⠀⠾⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠏⠏⠻⠫⠀⠜⠡⠺⠁⠽⠀⠷⠀⠮⠀⠧⠁⠥⠇⠞⠖⠀⠠⠕⠓⠖⠀⠱⠊⠮⠗⠀⠩⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠇⠽⠦⠀⠠⠺⠀⠩⠑⠀⠝⠀⠆⠀⠐⠓⠀⠁⠝⠕⠝⠦⠀⠠⠊⠎⠀⠩⠑⠀⠝⠀⠓⠥⠗⠗⠽⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠥⠏⠃⠗⠁⠊⠙⠀⠍⠑⠀⠿⠀⠍⠽⠀⠓⠁⠌⠑⠦⠀⠠⠓⠀⠠⠊⠀⠝⠀⠓⠑⠜⠙⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠕⠕⠞⠌⠑⠏⠀⠕⠝⠀⠮⠀⠌⠁⠊⠗⠦⠀⠠⠙⠀⠠⠊⠀⠝⠀⠲⠞⠬⠥⠊⠩⠀⠞⠀⠓⠂⠧⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠓⠕⠗⠗⠊⠃⠇⠑⠀⠃⠂⠞⠬⠀⠷⠀⠓⠻⠀⠓⠑⠜⠞⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠁⠙⠍⠁⠝⠖⠴⠠⠤⠐⠓⠀⠓⠑⠀⠎⠏⠗⠁⠝⠛⠀⠋⠥⠗⠊⠳⠎⠇⠽⠀⠞⠕⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠑⠑⠞⠂⠀⠯⠀⠩⠗⠊⠑⠅⠫⠀⠳⠀⠦⠀⠎⠽⠇⠇⠁⠃⠇⠑⠎⠂⠀⠵⠀⠊⠋⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠋⠿⠞⠀⠓⠑⠀⠶⠀⠛⠊⠧⠬⠀⠥⠏⠀⠦⠀⠎⠳⠇⠠⠤⠦⠠⠍⠁⠙⠍⠁⠝⠖⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠑⠇⠇⠀⠽⠀⠞⠀⠩⠑⠀⠝⠪⠀⠌⠯⠎⠀⠾⠳⠞⠀⠮⠀⠙⠕⠕⠗⠖⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠵⠀⠊⠋⠀⠔⠀⠮⠀⠎⠥⠏⠻⠓⠥⠍⠁⠝⠀⠢⠻⠛⠽⠀⠷⠀⠦⠀⠥⠞⠞⠻⠨⠑⠀⠐⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠓⠀⠃⠑⠢⠀⠋⠨⠙⠀⠮⠀⠏⠕⠞⠢⠉⠽⠀⠷⠀⠁⠀⠎⠏⠑⠇⠇⠂⠀⠮⠀⠓⠥⠛⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠞⠊⠟⠥⠑⠀⠏⠁⠝⠑⠇⠎⠀⠞⠕⠀⠱⠀⠮⠀⠎⠏⠂⠅⠻⠀⠏⠕⠔⠞⠫⠀⠹⠗⠑⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠇⠪⠇⠽⠀⠃⠁⠉⠅⠂⠀⠘⠥⠀⠮⠀⠔⠌⠁⠝⠞⠂⠀⠸⠮⠀⠏⠕⠝⠙⠻⠳⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠃⠕⠝⠽⠀⠚⠁⠺⠎⠲⠀⠠⠭⠀⠴⠀⠮⠀⠐⠺⠀⠷⠀⠮⠀⠗⠥⠩⠬⠀⠛⠥⠌⠠⠤⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠝⠀⠾⠳⠞⠀⠘⠹⠀⠙⠕⠕⠗⠎⠀⠐⠮⠀⠙⠊⠙⠀⠌⠯⠀⠮⠀⠇⠷⠞⠽⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠢⠩⠗⠳⠙⠫⠀⠋⠊⠛⠥⠗⠑⠀⠷⠀⠮⠀⠇⠁⠙⠽⠀⠠⠍⠁⠙⠑⠇⠔⠑⠀⠷⠀⠠⠥⠩⠻⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠐⠮⠀⠴⠀⠃⠇⠕⠕⠙⠀⠘⠥⠀⠓⠻⠀⠱⠊⠞⠑⠀⠗⠕⠃⠑⠎⠂⠀⠯⠀⠮⠀⠑⠧⠊⠙⠰⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠐⠎⠀⠃⠊⠞⠞⠻⠀⠌⠗⠥⠶⠇⠑⠀⠘⠥⠀⠑⠀⠏⠕⠗⠰⠝⠀⠷⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠍⠁⠉⠊⠁⠞⠫⠀⠋⠗⠁⠍⠑⠲⠀⠠⠿⠀⠁⠀⠍⠕⠰⠞⠀⠩⠑⠀⠗⠑⠍⠁⠔⠫<br>
+⠞⠗⠑⠍⠃⠇⠬⠀⠯⠀⠗⠑⠑⠇⠬⠀⠞⠕⠀⠯⠀⠋⠗⠕⠀⠘⠥⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠗⠑⠩⠕⠇⠙⠠⠤⠮⠝⠂⠀⠾⠀⠁⠀⠇⠪⠀⠍⠕⠁⠝⠬⠀⠉⠗⠽⠂⠀⠋⠑⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠂⠧⠊⠇⠽⠀⠔⠺⠜⠙⠀⠘⠥⠀⠮⠀⠏⠻⠎⠕⠝⠀⠷⠀⠓⠻⠀⠃⠗⠕⠮⠗⠂⠀⠯⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠻⠀⠧⠊⠕⠇⠢⠞⠀⠯⠀⠝⠪⠀⠋⠔⠁⠇⠀⠙⠂⠹⠤⠁⠛⠕⠝⠊⠑⠎⠂⠀⠃⠕⠗⠑⠀⠓⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠮⠀⠋⠇⠕⠕⠗⠀⠁⠀⠉⠕⠗⠏⠎⠑⠂⠀⠯⠀⠁⠀⠧⠊⠉⠞⠊⠍⠀⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠻⠗⠕⠗⠎⠀⠓⠑⠀⠸⠓⠀⠁⠝⠞⠊⠉⠊⠏⠁⠞⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠋⠀⠞⠀⠡⠁⠍⠃⠻⠂⠀⠯⠀⠋⠀⠞⠀⠍⠁⠝⠨⠝⠂⠀⠠⠊⠀⠋⠇⠫⠀⠁⠣⠁⠌⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠮⠀⠌⠕⠗⠍⠀⠴⠀⠌⠀⠁⠃⠗⠕⠁⠙⠀⠔⠀⠁⠇⠇⠀⠭⠎⠀⠺⠗⠁⠹⠀⠵⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠨⠙⠀⠍⠽⠋⠀⠉⠗⠕⠎⠎⠬⠀⠮⠀⠕⠇⠙⠀⠉⠁⠥⠎⠑⠺⠁⠽⠲⠀⠠⠎⠥⠙⠙⠢⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠮⠀⠩⠕⠞⠀⠁⠇⠰⠛⠀⠮⠀⠏⠁⠹⠀⠁⠀⠺⠊⠇⠙⠀⠇⠊⠣⠞⠂⠀⠯⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠥⠗⠝⠫⠀⠞⠕⠀⠎⠑⠑⠀⠱⠰⠑⠀⠁⠀⠛⠇⠂⠍⠀⠎⠀⠥⠝⠥⠎⠥⠁⠇⠀⠉⠙⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠎⠎⠥⠫⠆⠀⠿⠀⠮⠀⠧⠁⠌⠀⠓⠳⠎⠑⠀⠯⠀⠭⠎⠀⠩⠁⠙⠪⠎⠀⠶⠀⠁⠇⠐⠕⠀⠆⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠑⠲⠀⠠⠮⠀⠗⠁⠙⠊⠨⠑⠀⠴⠀⠞⠀⠷⠀⠮⠀⠋⠥⠇⠇⠂⠀⠎⠑⠞⠞⠬⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠇⠕⠕⠙⠤⠗⠫⠀⠍⠕⠕⠝⠀⠱⠀⠝⠪⠀⠩⠐⠕⠀⠧⠊⠧⠊⠙⠇⠽⠀⠐⠹⠀⠞⠀⠕⠝⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠜⠑⠇⠽⠤⠲⠉⠻⠝⠊⠃⠇⠑⠀⠋⠊⠎⠎⠥⠗⠑⠀⠷⠀⠱⠀⠠⠊⠀⠓⠀⠆⠋⠀⠎⠏⠕⠅⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠑⠭⠞⠢⠙⠬⠀⠋⠀⠮⠀⠗⠕⠷⠀⠷⠀⠮⠀⠃⠥⠊⠇⠙⠬⠂⠀⠔⠀⠁⠀⠵⠊⠛⠵⠁⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠗⠑⠉⠰⠝⠂⠀⠞⠕⠀⠮⠀⠃⠁⠎⠑⠲⠀⠠⠱⠊⠇⠑⠀⠠⠊⠀⠛⠁⠵⠫⠂⠀⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠊⠎⠎⠥⠗⠑⠀⠗⠁⠏⠊⠙⠇⠽⠀⠺⠊⠙⠢⠫⠠⠤⠐⠮⠀⠉⠁⠍⠑⠀⠁⠀⠋⠊⠻⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠂⠹⠀⠷⠀⠮⠀⠱⠊⠗⠇⠺⠔⠙⠠⠤⠮⠀⠢⠞⠊⠗⠑⠀⠕⠗⠃⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠞⠑⠇⠇⠊⠞⠑⠀⠃⠥⠗⠌⠀⠁⠞⠀⠕⠝⠉⠑⠀⠘⠥⠀⠍⠽⠀⠎⠊⠣⠞⠠⠤⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠁⠔⠀⠗⠑⠑⠇⠫⠀⠵⠀⠠⠊⠀⠎⠁⠺⠀⠮⠀⠍⠊⠣⠞⠽⠀⠺⠁⠇⠇⠎⠀⠗⠥⠩⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠎⠐⠥⠠⠤⠐⠮⠀⠴⠀⠁⠀⠇⠰⠛⠀⠞⠥⠍⠥⠇⠞⠥⠳⠎⠀⠩⠳⠞⠬⠀⠎⠨⠙⠀⠇⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠕⠊⠉⠑⠀⠷⠀⠁⠀⠹⠳⠎⠯⠀⠺⠁⠞⠻⠎⠠⠤⠯⠀⠮⠀⠙⠑⠑⠏⠀⠯⠀⠙⠁⠝⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠜⠝⠀⠁⠞⠀⠍⠽⠀⠋⠑⠑⠞⠀⠉⠇⠕⠎⠫⠀⠎⠥⠇⠇⠢⠇⠽⠀⠯⠀⠎⠊⠇⠢⠞⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠧⠻⠀⠮⠀⠋⠗⠁⠛⠰⠞⠎⠀⠷⠀⠮⠀⠦⠠⠓⠳⠎⠑⠀⠷⠀⠠⠥⠩⠻⠲⠴<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(1508)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('10_lp_assessment_g_the_fall_of_the_house_of_usher.brl', ',exc]pt f ,! ,fall ( ! ,h\\se ( ,u%]~  by ,$g&gt; ,allan ,poe~  ,? f9al passage f ,$g&gt; ,all5 ,poe\'s~fam\\s /ory f9ds ! n&gt;rator1 unable to~sleep1 r1d+ al\\d to 8 fr &amp; ho/1 ,rod]ick~,u%]1 :o hmf is unable to re/ due to~n]ves4 ,j &quot;ds prior1 ! two m5 _h plac$~! body ( ,rod]ick ,u%]\'s tw9 si/]1~,madele91 9 a vault 2l _! family man.n4~  ,! antique volume : ,i _h tak5 up 0 !~8,mad ,tri/0 ( ,sir ,launcelot ,cann+2 b~,i _h call$ x a favorite ( ,u%]\'s m 9~sad je/ ?an 9 e&gt;ne/2 =1 9 tru?1 &quot;! is ll~9 xs unc\\? &amp; unimag9ative prolix;y : cd~h _h 9t]e/ = ! l(ty &amp; _sual id1l;y ( my~fr4 ,x was1 h[&quot;e1 ! only book immly at~h&amp;2 &amp; ,i 9dulg$ a vague hope t !~excite;t : n[ agitat$ ! hypo*ondriac1~mi&lt;t f9d relief &quot;&lt;= ! hi/ory ( m5tal~4ord] is full ( simil&gt; anomalies&quot;&gt; ev5 9~! extreme;s ( ! folly : ,i %d r1d4 ,cd~,i h judg$1 9de$1 by ! wild ov]/ra9$ air~( vivac;y ) : he he&gt;k5$1 or app&gt;5tly~he&gt;k5$1 to ! ^ws ( ! tale1 ,i mi&lt;t well~h 3gratulat$ myf ^u ! su3ess ( my design4~  ,i _h &gt;riv$ at t well-&quot;kn por;n ( !~/ory &quot;: ,e!lr$1 ! h]o ( ! ,tri/1 hav+~s&quot;\\ 9 va9 = p1c1ble admis.n 9to ! dwell+~( ! h]mit1 proce$s to make gd an 5tr.e~by =ce4 ,&quot;h1 x w 2 rememb]$1 ! ^ws ( !~n&gt;rative run ?us3~  8,&amp; ,e!lr$1 :o 0 by nature ( a d&quot;\\y~he&gt;t1 &amp; :o 0 n[ mi&lt;ty )al1 on a3.t ( !~p[];l;s ( ! w9e : he _h drunk51 wait$ no~l;g] to hold p&gt;ley ) ! h]mit1 :o1 9~soo?1 0 ( an ob/9ate &amp; malice;l turn1 b1~feel+ ! ra9 ^u 8 %\\ld]s1 &amp; fe&gt;+ ! ris+ (~! tempe/1 uplift$ 8 mace \\t&quot;r1 &amp;1 )~bl[s1 made qkly room 9 ! plank+s ( !~door = 8 gauntlet$ h&amp;2 &amp; n[ pull+ &quot;!)~/urdily1 he s crack$1 &amp; ripp$1 &amp; tore~all as&quot;u1 t ! noise ( ! dry &amp; holl[-s.d+~wood al&gt;um$ &amp; rev]b]at$ &quot;?\\t ! =e/40~  ,at ! t]m9a;n ( ? s5t;e ,i /&gt;t$ &amp;1 = a~mo;t1 paus$2 = x appe&gt;$ to me &quot;&lt;al? ,i~at once 3clud$ t my excit$ fancy _h dcvd~me&quot;&gt;,-x appe&gt;$ to me t1 f &quot;s v remote~por;n ( ! man.n1 &quot;! came1 9di/9ctly to~my e&gt;s1 :at mi&lt;t h be51 9 xs exact simil&gt;;y ( &quot;*1 ! e*o &quot;&lt;b a /ifl$ &amp; dull~&quot;o c]ta9ly&quot;&gt; ( ! v crack+ &amp; ripp+ s.d :~,sir ,launcelot _h s &quot;picul&gt;ly describ$4~,x was1 2y d\\bt1 ! co9cid;e al&quot;o : _h~&gt;re/$ my att5;n2 =1 amid ! rattl+ ( !~sa%es ( ! case;ts1 &amp; ! ord9&gt;y comm+l$~noises ( ! / 9cr1s+ /orm1 ! s.d1 9 xf1~_h no?+1 surely1 : %d h 9t]e/$ or 4turb$~me4 ,i 3t9u$ ! /ory3~  8,b ! gd *ampion ,e!lr$1 n[ 5t]+ )9 !~door1 0 sore 5rag$ &amp; amaz$ to p]cv no~signal ( ! malice;l h]mit2 b1 9 ! /1d~&quot;!(1 a dragon ( a scaly &amp; prodigi\\s~dem1nor1 &amp; ( a fi]y t;gue1 : sate 9 gu&gt;d~2f a palace ( gold1 ) a floor ( silv]444~  ,&amp; ,e!lr$ uplift$ 8 mace1 &amp; /ruck ^u !~h1d ( ! dragon1 : fell 2f hm1 &amp; gave up~8 pe/y br1?1 ) a %riek s horrid &amp; h&gt;%1 &amp;~)al s pi]c+1 t ,e!lr$ _h fa9 to close 8~e&gt;s ) 8 h&amp;s ag/ ! dr1d;l noise ( x1 ! l~&quot;:( 0 n&quot;e 2f he&gt;d40~  ,&quot;h ag ,i paus$ abruptly1 &amp; n[ ) a feel+ ( wild amaze;t,-= &quot;! cd 2 no d\\bt :at&quot;e t1 9 ? 9/.e1 ,i did actually he&gt; &quot;&lt;al? f :at direc;n x proce$$ ,i f.d x impossible to say&quot;&gt; a l[ &amp; app&gt;5tly 4tant1 b h&gt;%1 protract$1 &amp; mo/ unusual scr1m+ or grat+ s.d,-! exact c.t]&quot;p ( :at my fancy _h alr 3jur$ up = ! dragon\'s unnatural %riek z describ$ by ! rom.er4~  ,oppress$1 z ,i c]ta9ly was1 ^u !~o3urr;e ( ? second &amp; mo/ extraord9&gt;y~co9cid;e1 by a ?\\s&amp; 3flict+ s5sa;ns1 9 :~wond] &amp; extreme t]ror 7 pr$om9ant1 ,i /~reta9$ su6ici5t pres;e ( m9d to avoid~excit+1 by any obs]va;n1 ! s5sitive~n]v\\s;s ( my companion44 ,i resum$ !~n&gt;rative ( ,sir ,launcelot1 : ?us~proce$$3~  8,&amp; n[1 ! *ampion1 hav+ escap$ f !~t]rible fury ( ! dragon1 be?9k+ hmf ( !~braz5 %ield1 &amp; ( ! br1k+ up ( ! 5*ant;t~: 0 ^u x1 remov$ ! c&gt;cass f \\ ( ! way 2f~hm1 &amp; approa*$ valor\\sly ov] ! silv]~pave;t ( ! ca/le to &quot;: ! %ield 0 ^u !~wall2 : 9 soo? t&gt;ri$ n = 8 full com+1 b~fell d[n at 8 feet ^u ! silv] floor1 ) a~mi&lt;ty grt &amp; t]rible r++ s.d40~  ,no soon] _h ^! syllables pass$ my lips1 ?an,-z if a %ield ( brass _h~9de$1 at ! mo;t1 fall5 h1vily ^u a floor~( silv],-,i 2came aw&gt;e ( a 4t9ct1~holl[1 metallic1 &amp; clangor\\s1 yet~app&gt;5tly mu6l$1 rev]b]a;n4 ,completely~unn]v$1 ,i l1p$ to my feet2 b ! m1sur$~rock+ move;t ( ,u%] 0 undi/urb$4 ,i ru%$~to ! *air 9 : he sat4 ,8 eyes 7 b5t~fix$ly 2f hm1 &amp; &quot;?\\t 8 :ole c.t5.e &quot;!~reign$ a /ony rigid;y4 ,b1 z ,i plac$ my~h&amp; ^u 8 %\\ld]1 &quot;! came a /r;g %udd] ov]~8 :ole p]son2 a sickly smile quiv]$ ab 8~lips2 &amp; ,i saw t he spoke 9 a l[1~hurri$1 &amp; gi2]+ murmur1 z if unconsci\\s~( my pres;e4 ,b5d+ closely ov] hm1 ,i at~l5g? drank 9 ! hide\\s import ( 8 ^ws4~  8,n he&gt; x8,-yes1 ,i he&gt; x1 &amp; h he&gt;d~x4 ,l;g,-l;g,-l;g,-_m m9utes1 _m~h\\rs1 _m &quot;ds1 h ,i he&gt;d x,-yet ,i d&gt;$~n,-oh1 p;y me1 mis]able wret* t ,i~am6,-,i d&gt;$ n,-,i d&gt;$ n sp1k6 ,we h~put h] liv+ 9 ! tomb6 ,sd ,i n t my~s5ses 7 acute8 ,i n[ tell y t ,i he&gt;d h]~f/ feeble move;ts 9 ! holl[ c(f94 ,i~he&gt;d !m,-_m1 _m &quot;ds ago,-yet ,i d&gt;$ n,-,i d&gt;$ n sp1k6 ,&amp;~n[,-to-ni&lt;t,-,e!lr$,-ha6 ha6,-!~br1k+ ( ! h]mit\'s door1 &amp; ! d1?-cry ( !~dragon1 &amp; ! clangor ( ! %ield6,-say1 r1~! r5d+ ( h] c(f91 &amp; ! grat+ ( ! iron~h+es ( h] prison1 &amp; h] /ru7les )9 !~copp]$ &gt;*way ( ! vault6 ,oh6 :i!r % ,i~fly8 ,w %e n 2 &quot;h anon8 ,is %e n hurry+~to upbraid me = my ha/e8 ,h ,i n he&gt;d h]~foot/ep on ! /air8 ,d ,i n 4t+ui% t h1vy~&amp; horrible b1t+ ( h] he&gt;t8~,madman60,-&quot;h he sprang furi\\sly to 8~feet1 &amp; %riek$ \\ 8 syllables1 z if 9 !~ef=t he 7 giv+ up 8 s\\l,-8,madman6 ,i~tell y t %e n[ /&amp;s )\\t ! door60~  ,z if 9 ! sup]human 5]gy ( 8 utt].e &quot;!~_h be5 f.d ! pot5cy ( a spell1 ! huge~antique panels to : ! sp1k] po9t$ ?rew~sl[ly back1 ^u ! 9/ant1 _! pond]\\s &amp;~ebony jaws4 ,x 0 ! &quot;w ( ! ru%+ gu/,-b~!n )\\t ^? doors &quot;! did /&amp; ! l(ty &amp;~5%r\\d$ figure ( ! lady ,madel9e ( ,u%]4~,&quot;! 0 blood ^u h] :ite robes1 &amp; ! evid;e~( &quot;s bitt] /ru7le ^u e por;n ( h]~emaciat$ frame4 ,= a mo;t %e rema9$ trembl+ &amp; reel+ to &amp; fro ^u !~?re%old,-!n1 ) a l[ moan+ cry1 fell~h1vily 9w&gt;d ^u ! p]son ( h] bro!r1 &amp; 9~h] viol5t &amp; n[ f9al d1?-agonies1 bore hm~to ! floor a corpse1 &amp; a victim to !~t]rors he _h anticipat$4~  ,f t *amb]1 &amp; f t man.n1 ,i fl$ a&lt;a/4~,! /orm 0 / abroad 9 all xs wra? z ,i~f.d myf cross+ ! old causeway4 ,sudd5ly~&quot;! %ot al;g ! pa? a wild li&lt;t1 &amp; ,i~turn$ to see :;e a gl1m s unusual cd h~issu$2 = ! va/ h\\se &amp; xs %ad[s 7 al&quot;o 2h~me4 ,! radi.e 0 t ( ! full1 sett+1 &amp;~blood-r$ moon : n[ %&quot;o vividly &quot;? t once~b&gt;ely-4c]nible fissure ( : ,i h 2f spok5~z ext5d+ f ! ro( ( ! build+1 9 a zigzag~direc;n1 to ! base4 ,:ile ,i gaz$1 ?~fissure rapidly wid5$,-&quot;! came a fi]ce~br1? ( ! :irlw9d,-! 5tire orb ( !~satellite bur/ at once ^u my si&lt;t,-my~bra9 reel$ z ,i saw ! mi&lt;ty walls ru%+~as&quot;u,-&quot;! 0 a l;g tumultu\\s %\\t+ s.d l !~voice ( a ?\\s&amp; wat]s,-&amp; ! deep &amp; dank~t&gt;n at my feet clos$ sull5ly &amp; sil5tly~ov] ! frag;ts ( ! 8,h\\se ( ,u%]40')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('10_lp_assessment_g_the_fall_of_the_house_of_usher.txt', 'The Fall of the House of Usher~  by Edgar Allan Poe~  This final passage from Edgar Allen Poe\'s famous story finds the narrator, unable to sleep, reading aloud to his friend and host, Roderick Usher, who himself is unable to rest due to nerves.  Just days prior, the two men had placed the body of Roderick Usher\'s twin sister, Madelein, in a vault below their family mansion.~  The antique volume which I had taken up was the &quot;Mad Trist&quot; of Sir Launcelot Canning; but I had called it a favorite of Usher\'s more in sad jest than in earnest; for, in truth, there is little in its uncouth and unimaginative prolixity which could have had interest for the lofty and spiritual ideality of my friend. It was, however, the only book immediately at hand; and I indulged a vague hope that the excitement which now agitated the hypochondriac, might find relief (for the history of mental disorder is full of similar anomalies) even in the extremeness of the folly which I should read. Could I have judged, indeed, by the wild overstrained air of vivacity with which he hearkened, or apparently hearkened, to the words of the tale, I might well have congratulated myself upon the success of my design.~  I had arrived at that well-known portion of the story where Ethelred, the hero of the Trist, having sought in vain for peaceable admission into the dwelling of the hermit, proceeds to make good an entrance by force. Here, it will be remembered, the words of the narrative run thus:~  &quot;And Ethelred, who was by nature of a doughty heart, and who was now mighty withal, on account of the powerfulness of the wine which he had drunken, waited no longer to hold parley with the hermit, who, in sooth, was of an obstinate and maliceful turn, but, feeling the rain upon his shoulders, and fearing the rising of the tempest, uplifted his mace outright, and, with blows, made quickly room in the plankings of the door for his gauntleted hand; and now pulling therewith sturdily, he so cracked, and ripped, and tore all asunder, that the noise of the dry and hollow-sounding wood alarumed and reverberated throughout the forest.&quot;~  At the termination of this sentence I started and, for a moment, paused; for it appeared to me (although I at once concluded that my excited fancy had deceived me)—it appeared to me that, from some very remote portion of the mansion, there came, indistinctly to my ears, what might have been, in its exact similarity of character, the echo (but a stifled and dull one certainly) of the very cracking and ripping sound which Sir Launcelot had so particularly described. It was, beyond doubt, the coincidence alone which had arrested my attention; for, amid the rattling of the sashes of the casements, and the ordinary commingled noises of the still increasing storm, the sound, in itself, had nothing, surely, which should have interested or disturbed me. I continued the story:~  &quot;But the good champion Ethelred, now entering within the door, was sore enraged and amazed to perceive no signal of the maliceful hermit; but, in the stead thereof, a dragon of a scaly and prodigious demeanor, and of a fiery tongue, which sate in guard before a palace of gold, with a floor of silver…~  And Ethelred uplifted his mace, and struck upon the head of the dragon, which fell before him, and gave up his pesty breath, with a shriek so horrid and harsh, and withal so piercing, that Ethelred had fain to close his ears with his hands against the dreadful noise of it, the like whereof was never before heard.&quot;~  Here again I paused abruptly, and now with a feeling of wild amazement—for there could be no doubt whatever that, in this instance, I did actually hear (although from what direction it proceeded I found it impossible to say) a low and apparently distant, but harsh, protracted, and most unusual screaming or grating sound—the exact counterpart of what my fancy had already conjured up for the dragon\'s unnatural shriek as described by the romancer.~  Oppressed, as I certainly was, upon the occurrence of this second and most extraordinary coincidence, by a thousand conflicting sensations, in which wonder and extreme terror were predominant, I still retained sufficient presence of mind to avoid exciting, by any observation, the sensitive nervousness of my companion.. I resumed the narrative of Sir Launcelot, which thus proceeded:~  &quot;And now, the champion, having escaped from the terrible fury of the dragon, bethinking himself of the brazen shield, and of the breaking up of the enchantment which was upon it, removed the carcass from out of the way before him, and approached valorously over the silver pavement of the castle to where the shield was upon the wall; which in sooth tarried not for his full coming, but fell down at his feet upon the silver floor, with a mighty great and terrible ringing sound.&quot;~  No sooner had these syllables passed my lips, than—as if a shield of brass had indeed, at the moment, fallen heavily upon a floor of silver—I became aware of a distinct, hollow, metallic, and clangorous, yet apparently muffled, reverberation. Completely unnerved, I leaped to my feet; but the measured rocking movement of Usher was undisturbed. I rushed to the chair in which he sat. His eyes were bent fixedly before him, and throughout his whole countenance there reigned a stony rigidity. But, as I placed my hand upon his shoulder, there came a strong shudder over his whole person; a sickly smile quivered about his lips; and I saw that he spoke in a low, hurried, and gibbering murmur, as if unconscious of my presence. Bending closely over him, I at length drank in the hideous import of his words.~  &quot;Not hear it?—yes, I hear it, and have heard it. Long—long—long—many minutes, many hours, many days, have I heard it—yet I dared not—oh, pity me, miserable wretch that I am!—I dared not—I dared not speak! We have put her living in the tomb! Said I not that my senses were acute? I now tell you that I heard her first feeble movements in the hollow coffin. I heard them—many, many days ago—yet I dared not—I dared not speak! And now—to-night—Ethelred—ha! ha!—the breaking of the hermit\'s door, and the death-cry of the dragon, and the clangor of the shield!—say, rather, the rending of her coffin, and the grating of the iron hinges of her prison, and her struggles within the coppered archway of the vault! Oh! whither shall I fly? Will she not be here anon? Is she not hurrying to upbraid me for my haste? Have I not heard her footstep on the stair? Do I not distinguish that heavy and horrible beating of her heart? Madman!&quot;—here he sprang furiously to his feet, and shrieked out his syllables, as if in the effort he were giving up his soul—&quot;Madman! I tell you that she now stands without the door!&quot;~  As if in the superhuman energy of his utterance there had been found the potency of a spell, the huge antique panels to which the speaker pointed threw slowly back, upon the instant, their ponderous and ebony jaws. It was the work of the rushing gust—but then without those doors there did stand the lofty and enshrouded figure of the lady Madeline of Usher. There was blood upon her white robes, and the evidence of some bitter struggle upon every portion of her emaciated frame. For a moment she remained trembling and reeling to and fro upon the threshold—then, with a low moaning cry, fell heavily inward upon the person of her brother, and in her violent and now final death-agonies, bore him to the floor a corpse, and a victim to the terrors he had anticipated.~  From that chamber, and from that mansion, I fled aghast. The storm was still abroad in all its wrath as I found myself crossing the old causeway. Suddenly there shot along the path a wild light, and I turned to see whence a gleam so unusual could have issued; for the vast house and its shadows were alone behind me. The radiance was that of the full, setting, and blood-red moon which now shone vividly through that once barely-discernible fissure of which I have before spoken as extending from the roof of the building, in a zigzag direction, to the base. While I gazed, this fissure rapidly widened—there came a fierce breath of the whirlwind—the entire orb of the satellite burst at once upon my sight—my brain reeled as I saw the mighty walls rushing asunder—there was a long tumultuous shouting sound like the voice of a thousand waters—and the deep and dank tarn at my feet closed sullenly and silently over the fragments of the &quot;House of Usher.&quot;')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>The Fall of the House of Usher</p><p style="text-indent: 1.5em;">  by Edgar Allan Poe</p><p style="text-indent: 1.5em;">  This final passage from Edgar Allen Poe's famous story finds the narrator, unable to sleep, reading aloud to his friend and host, Roderick Usher, who himself is unable to rest due to nerves.  Just days prior, the two men had placed the body of Roderick Usher's twin sister, Madelein, in a vault below their family mansion.</p><p style="text-indent: 1.5em;">  The antique volume which I had taken up was the "Mad Trist" of Sir Launcelot Canning; but I had called it a favorite of Usher's more in sad jest than in earnest; for, in truth, there is little in its uncouth and unimaginative prolixity which could have had interest for the lofty and spiritual ideality of my friend. It was, however, the only book immediately at hand; and I indulged a vague hope that the excitement which now agitated the hypochondriac, might find relief (for the history of mental disorder is full of similar anomalies) even in the extremeness of the folly which I should read. Could I have judged, indeed, by the wild overstrained air of vivacity with which he hearkened, or apparently hearkened, to the words of the tale, I might well have congratulated myself upon the success of my design.</p><p style="text-indent: 1.5em;">  I had arrived at that well-known portion of the story where Ethelred, the hero of the Trist, having sought in vain for peaceable admission into the dwelling of the hermit, proceeds to make good an entrance by force. Here, it will be remembered, the words of the narrative run thus:</p><p style="text-indent: 1.5em;">  "And Ethelred, who was by nature of a doughty heart, and who was now mighty withal, on account of the powerfulness of the wine which he had drunken, waited no longer to hold parley with the hermit, who, in sooth, was of an obstinate and maliceful turn, but, feeling the rain upon his shoulders, and fearing the rising of the tempest, uplifted his mace outright, and, with blows, made quickly room in the plankings of the door for his gauntleted hand; and now pulling therewith sturdily, he so cracked, and ripped, and tore all asunder, that the noise of the dry and hollow-sounding wood alarumed and reverberated throughout the forest."</p><p style="text-indent: 1.5em;">  At the termination of this sentence I started and, for a moment, paused; for it appeared to me (although I at once concluded that my excited fancy had deceived me)—it appeared to me that, from some very remote portion of the mansion, there came, indistinctly to my ears, what might have been, in its exact similarity of character, the echo (but a stifled and dull one certainly) of the very cracking and ripping sound which Sir Launcelot had so particularly described. It was, beyond doubt, the coincidence alone which had arrested my attention; for, amid the rattling of the sashes of the casements, and the ordinary commingled noises of the still increasing storm, the sound, in itself, had nothing, surely, which should have interested or disturbed me. I continued the story:</p><p style="text-indent: 1.5em;">  "But the good champion Ethelred, now entering within the door, was sore enraged and amazed to perceive no signal of the maliceful hermit; but, in the stead thereof, a dragon of a scaly and prodigious demeanor, and of a fiery tongue, which sate in guard before a palace of gold, with a floor of silver…</p><p style="text-indent: 1.5em;">  And Ethelred uplifted his mace, and struck upon the head of the dragon, which fell before him, and gave up his pesty breath, with a shriek so horrid and harsh, and withal so piercing, that Ethelred had fain to close his ears with his hands against the dreadful noise of it, the like whereof was never before heard."</p><p style="text-indent: 1.5em;">  Here again I paused abruptly, and now with a feeling of wild amazement—for there could be no doubt whatever that, in this instance, I did actually hear (although from what direction it proceeded I found it impossible to say) a low and apparently distant, but harsh, protracted, and most unusual screaming or grating sound—the exact counterpart of what my fancy had already conjured up for the dragon's unnatural shriek as described by the romancer.</p><p style="text-indent: 1.5em;">  Oppressed, as I certainly was, upon the occurrence of this second and most extraordinary coincidence, by a thousand conflicting sensations, in which wonder and extreme terror were predominant, I still retained sufficient presence of mind to avoid exciting, by any observation, the sensitive nervousness of my companion.. I resumed the narrative of Sir Launcelot, which thus proceeded:</p><p style="text-indent: 1.5em;">  "And now, the champion, having escaped from the terrible fury of the dragon, bethinking himself of the brazen shield, and of the breaking up of the enchantment which was upon it, removed the carcass from out of the way before him, and approached valorously over the silver pavement of the castle to where the shield was upon the wall; which in sooth tarried not for his full coming, but fell down at his feet upon the silver floor, with a mighty great and terrible ringing sound."</p><p style="text-indent: 1.5em;">  No sooner had these syllables passed my lips, than—as if a shield of brass had indeed, at the moment, fallen heavily upon a floor of silver—I became aware of a distinct, hollow, metallic, and clangorous, yet apparently muffled, reverberation. Completely unnerved, I leaped to my feet; but the measured rocking movement of Usher was undisturbed. I rushed to the chair in which he sat. His eyes were bent fixedly before him, and throughout his whole countenance there reigned a stony rigidity. But, as I placed my hand upon his shoulder, there came a strong shudder over his whole person; a sickly smile quivered about his lips; and I saw that he spoke in a low, hurried, and gibbering murmur, as if unconscious of my presence. Bending closely over him, I at length drank in the hideous import of his words.</p><p style="text-indent: 1.5em;">  "Not hear it?—yes, I hear it, and have heard it. Long—long—long—many minutes, many hours, many days, have I heard it—yet I dared not—oh, pity me, miserable wretch that I am!—I dared not—I dared not speak! We have put her living in the tomb! Said I not that my senses were acute? I now tell you that I heard her first feeble movements in the hollow coffin. I heard them—many, many days ago—yet I dared not—I dared not speak! And now—to-night—Ethelred—ha! ha!—the breaking of the hermit's door, and the death-cry of the dragon, and the clangor of the shield!—say, rather, the rending of her coffin, and the grating of the iron hinges of her prison, and her struggles within the coppered archway of the vault! Oh! whither shall I fly? Will she not be here anon? Is she not hurrying to upbraid me for my haste? Have I not heard her footstep on the stair? Do I not distinguish that heavy and horrible beating of her heart? Madman!"—here he sprang furiously to his feet, and shrieked out his syllables, as if in the effort he were giving up his soul—"Madman! I tell you that she now stands without the door!"</p><p style="text-indent: 1.5em;">  As if in the superhuman energy of his utterance there had been found the potency of a spell, the huge antique panels to which the speaker pointed threw slowly back, upon the instant, their ponderous and ebony jaws. It was the work of the rushing gust—but then without those doors there did stand the lofty and enshrouded figure of the lady Madeline of Usher. There was blood upon her white robes, and the evidence of some bitter struggle upon every portion of her emaciated frame. For a moment she remained trembling and reeling to and fro upon the threshold—then, with a low moaning cry, fell heavily inward upon the person of her brother, and in her violent and now final death-agonies, bore him to the floor a corpse, and a victim to the terrors he had anticipated.</p><p style="text-indent: 1.5em;">  From that chamber, and from that mansion, I fled aghast. The storm was still abroad in all its wrath as I found myself crossing the old causeway. Suddenly there shot along the path a wild light, and I turned to see whence a gleam so unusual could have issued; for the vast house and its shadows were alone behind me. The radiance was that of the full, setting, and blood-red moon which now shone vividly through that once barely-discernible fissure of which I have before spoken as extending from the roof of the building, in a zigzag direction, to the base. While I gazed, this fissure rapidly widened—there came a fierce breath of the whirlwind—the entire orb of the satellite burst at once upon my sight—my brain reeled as I saw the mighty walls rushing asunder—there was a long tumultuous shouting sound like the voice of a thousand waters—and the deep and dank tarn at my feet closed sullenly and silently over the fragments of the "House of Usher."</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/10_lp_assessment_g_the_fall_of_the_house_of_usher">
+    <input type="hidden" name="_token" value="R6k3Zqi6rSgxhuO2V9olDIwGFU4HIz9r3XQIrbeW" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/10_lp_assessment_g_the_fall_of_the_house_of_usher";
+    var resetURL="/uebfa/practice/10_lp_assessment_g_the_fall_of_the_house_of_usher";
+    window.onload = userScore;</script>
+
+
+<h2>The Fall of the House of Usher
+
+ATOS 10.74 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠑⠖⠑⠉⠞⠀⠙⠕⠑⠎⠀⠠⠏⠕⠑⠄⠎⠀⠔⠉⠇⠥⠨⠝⠀⠷⠀⠮⠀⠌⠕⠗⠽⠀⠷<br>⠀⠠⠑⠮⠇⠗⠫⠀⠓⠀⠕⠝⠀⠮⠀⠝⠜⠗⠁⠞⠕⠗⠄⠎⠀⠞⠁⠇⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠭⠀⠎⠻⠧⠑⠎⠀⠵⠀⠁⠀⠃⠐⠗⠀⠉⠨⠞⠻⠏⠕⠔⠞⠀⠞⠕⠀⠮<br>⠀⠛⠇⠕⠕⠍⠽⠀⠑⠏⠊⠎⠕⠙⠑⠀⠙⠑⠎⠉⠗⠊⠃⠫⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠭⠎⠀⠓⠻⠕⠊⠉⠀⠐⠡⠀⠒⠞⠗⠁⠌⠎⠀⠩⠜⠏⠇⠽⠀⠾<br>⠀⠠⠗⠕⠙⠻⠊⠉⠅⠀⠠⠥⠩⠻⠄⠎⠀⠋⠑⠜⠰⠇⠰⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠭⠎⠀⠞⠻⠗⠊⠋⠽⠬⠀⠋⠊⠉⠰⠝⠀⠍⠁⠅⠑⠎⠀⠃⠕⠹⠀⠍⠢<br>⠀⠗⠂⠙⠽⠀⠞⠕⠀⠆⠇⠊⠑⠧⠑⠀⠮⠀⠺⠕⠗⠌⠀⠔⠀⠸⠮<br>⠀⠊⠍⠁⠛⠔⠁⠰⠝⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠭⠀⠍⠁⠅⠑⠎⠀⠮⠀⠁⠉⠰⠝⠀⠷⠀⠮⠀⠍⠁⠔⠀⠌⠕⠗⠽⠀⠍<br>⠀⠓⠥⠍⠕⠗⠳⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠮⠀⠝⠜⠗⠁⠞⠕⠗⠀⠍⠂⠝⠀⠃⠽⠀⠉⠁⠇⠇⠬⠀⠠⠥⠩⠻⠀⠁<br>⠀⠦⠓⠽⠏⠕⠡⠕⠝⠙⠗⠊⠁⠉⠴⠀⠔⠀⠮⠀⠋⠌⠀⠏⠜⠁⠛⠗⠁⠏⠓⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠥⠩⠻⠀⠎⠥⠖⠻⠎⠀⠋⠀⠏⠓⠽⠎⠊⠉⠁⠇⠀⠎⠽⠍⠏⠞⠕⠍⠎⠀⠷<br>⠀⠁⠀⠍⠢⠞⠁⠇⠀⠲⠂⠎⠑⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠥⠩⠻⠀⠊⠎⠀⠷⠀⠁⠀⠗⠁⠙⠊⠉⠁⠇⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇<br>⠀⠐⠏⠽⠀⠕⠏⠏⠕⠎⠫⠀⠞⠕⠀⠮⠀⠝⠜⠗⠁⠞⠕⠗⠄⠎⠀⠪⠝<br>⠀⠏⠕⠇⠊⠞⠊⠉⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠥⠩⠻⠀⠊⠎⠀⠎⠥⠖⠻⠬⠀⠁⠀⠞⠻⠍⠔⠁⠇⠀⠊⠇⠇⠰⠎⠀⠞<br>⠀⠑⠁⠞⠎⠀⠁⠺⠁⠽⠀⠁⠞⠀⠁⠀⠏⠻⠎⠕⠝⠄⠎⠀⠃⠐⠕⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠥⠩⠻⠀⠊⠎⠀⠋⠁⠅⠬⠀⠦⠀⠺⠂⠅⠰⠎⠀⠞⠕⠀⠛⠑⠞⠀⠮<br>⠀⠝⠜⠗⠁⠞⠕⠗⠀⠞⠕⠀⠋⠑⠑⠇⠀⠏⠰⠽⠀⠿⠀⠓⠍⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠙⠕⠑⠎⠀⠮⠀⠢⠙⠬⠀⠷⠀⠮⠀⠌⠕⠗⠽⠀⠍⠁⠅⠑⠀⠮⠀⠞⠊⠞⠇⠑<br>⠀⠊⠗⠕⠝⠊⠉⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠗⠕⠙⠻⠊⠉⠅⠀⠠⠥⠩⠻⠀⠋⠁⠇⠇⠎⠀⠙⠪⠝⠀⠆⠋⠀⠓⠑<br>⠀⠙⠊⠑⠎⠂⠀⠑⠡⠕⠬⠀⠮⠀⠦⠋⠁⠇⠇⠴⠀⠔⠀⠮⠀⠞⠊⠞⠇⠑⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠍⠁⠙⠑⠇⠑⠔⠑⠀⠠⠥⠩⠻⠀⠋⠁⠇⠇⠎⠀⠔⠀⠇⠕⠧⠑⠀⠾⠀⠮<br>⠀⠝⠜⠗⠁⠞⠕⠗⠂⠀⠇⠂⠙⠬⠀⠞⠕⠀⠮⠀⠙⠪⠝⠋⠁⠇⠇⠀⠷⠀⠮<br>⠀⠠⠥⠩⠻⠀⠋⠁⠍⠊⠇⠽⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠮⠀⠓⠳⠎⠑⠀⠇⠊⠞⠻⠁⠇⠇⠽⠀⠋⠁⠇⠇⠎⠀⠔⠞⠕⠀⠮<br>⠀⠞⠜⠝⠀⠑⠧⠢⠀⠵⠀⠮⠀⠠⠥⠩⠻⠀⠋⠁⠍⠊⠇⠽⠀⠇⠔⠑⠀⠢⠙⠎<br>⠀⠔⠀⠙⠂⠹⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠮⠀⠌⠕⠗⠽⠀⠞⠁⠅⠑⠎⠀⠏⠇⠁⠉⠑⠀⠙⠥⠗⠬⠀⠮<br>⠀⠎⠏⠗⠬⠐⠞⠂⠀⠝⠀⠮⠀⠋⠁⠇⠇⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠁⠎⠏⠑⠉⠞⠎⠀⠷⠀⠹⠀⠌⠕⠗⠽⠀⠜⠑⠀⠩⠜⠫⠀⠃⠽⠀⠍⠡⠀⠷<br>⠀⠠⠫⠛⠜⠀⠠⠁⠇⠇⠢⠀⠠⠏⠕⠑⠄⠎⠀⠕⠮⠗⠀⠺⠗⠊⠞⠬⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠏⠕⠑⠀⠓⠁⠎⠀⠁⠀⠞⠢⠙⠢⠉⠽⠀⠞⠕⠀⠋⠕⠉⠥⠎⠀⠕⠝⠀⠮<br>⠀⠏⠎⠽⠡⠕⠇⠕⠛⠊⠉⠁⠇⠀⠌⠁⠞⠑⠀⠷⠀⠍⠥⠗⠙⠻⠻⠎⠀⠯⠀⠸⠮<br>⠀⠧⠊⠉⠞⠊⠍⠎⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠏⠕⠑⠀⠊⠎⠀⠐⠅⠝⠀⠿⠀⠦⠀⠞⠻⠎⠑⠀⠘⠺⠬⠀⠯<br>⠀⠎⠊⠍⠏⠇⠑⠀⠎⠢⠞⠰⠑⠎⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠏⠕⠑⠀⠴⠀⠁⠀⠧⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇⠀⠺⠗⠊⠞⠻⠀⠱⠕<br>⠀⠹⠔⠇⠽⠀⠲⠛⠥⠊⠎⠫⠀⠦⠀⠉⠗⠊⠞⠊⠉⠊⠎⠍⠎⠀⠷<br>⠀⠛⠕⠧⠻⠝⠰⠞⠀⠔⠀⠦⠀⠋⠊⠉⠰⠝⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠏⠕⠑⠀⠓⠁⠎⠀⠁⠀⠗⠑⠏⠥⠞⠁⠰⠝⠀⠿<br>⠀⠙⠑⠎⠉⠗⠊⠏⠞⠊⠧⠑⠀⠏⠗⠕⠎⠑⠀⠋⠕⠉⠥⠎⠫⠀⠕⠝⠀⠮<br>⠀⠎⠥⠏⠻⠝⠁⠞⠥⠗⠁⠇⠀⠯⠀⠙⠜⠅⠰⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠇⠊⠞⠻⠜⠽⠀⠙⠑⠧⠊⠉⠑⠀⠙⠕⠑⠎⠀⠠⠏⠕⠑⠀⠥⠎⠑⠀⠱⠢⠀⠓⠑<br>⠀⠙⠑⠎⠉⠗⠊⠃⠑⠎⠀⠠⠍⠁⠙⠑⠇⠑⠔⠀⠠⠥⠩⠻⠄⠎⠀⠢⠞⠗⠨⠑⠒⠀⠦⠠⠐⠮⠀⠴<br>⠀⠃⠇⠕⠕⠙⠀⠘⠥⠀⠓⠻⠀⠱⠊⠞⠑⠀⠗⠕⠃⠑⠎⠂⠀⠯⠀⠮⠀⠑⠧⠊⠙⠰⠑⠀⠷⠀⠐⠎<br>⠀⠃⠊⠞⠞⠻⠀⠌⠗⠥⠶⠇⠑⠀⠘⠥⠀⠑⠀⠏⠕⠗⠰⠝⠀⠷⠀⠓⠻⠀⠑⠍⠁⠉⠊⠁⠞⠫<br>⠀⠋⠗⠁⠍⠑⠦⠴</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠁⠇⠇⠊⠞⠻⠁⠰⠝</label><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠍⠑⠞⠁⠏⠓⠕⠗</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠕⠝⠕⠍⠁⠞⠕⠏⠕⠑⠊⠁</label><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠊⠍⠁⠛⠻⠽</label><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

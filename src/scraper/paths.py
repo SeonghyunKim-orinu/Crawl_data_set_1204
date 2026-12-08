@@ -29,3 +29,32 @@ def targets(course: str) -> list[dict]:
 def units(course: str) -> list[str]:
     """targets.csv에 나오는 순서대로 Unit 이름."""
     return list(dict.fromkeys(r["unit"] for r in targets(course)))
+
+
+# ---- v4 캐시 이름 규칙과 캐시 전용 로더 (CLAUDE.md 4장 "캐시 규칙"). 2·3단계는 네트워크를 쓰지 않고 이것만 쓴다 ----
+KINDS = ("page", "answers", "choice", "reveal")
+
+
+class CacheMissing(Exception):
+    """캐시에 없는 화면. 그 Unit을 1단계(collector)로 돌려보내야 한다."""
+
+
+def cache_file(url: str, kind: str = "page", k: int | None = None) -> Path:
+    """/uebliterary/practice/1a → uebliterary_practice_1a.html, answers_…, answers_…_choice{k}.html, reveal_…"""
+    stem = url.strip("/").replace("/", "_")
+    if kind == "page":
+        return RAW / f"{stem}.html"
+    if kind == "answers":
+        return RAW / f"answers_{stem}.html"
+    if kind == "choice":
+        return RAW / f"answers_{stem}_choice{k}.html"
+    if kind == "reveal":
+        return RAW / f"reveal_{stem}.html"
+    raise ValueError(f"알 수 없는 화면 종류: {kind}")
+
+
+def load(url: str, kind: str = "page", k: int | None = None) -> str:
+    path = cache_file(url, kind, k)
+    if not path.exists():
+        raise CacheMissing(f"캐시 없음: {path.name} (collector로 다시 받아야 함)")
+    return path.read_text(encoding="utf-8")

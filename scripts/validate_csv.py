@@ -45,6 +45,16 @@ def squash(s: str) -> str:
     return re.sub(r"[\s⠀]", "", s)
 
 
+def kept_ok(e: dict, braille: str) -> bool:
+    """선별된 grade 1(kept)이 기준을 지켰는지(CLAUDE.md 1장 "선별 기준").
+    UEB: 엔진 grade 1 결과와 행 전체가 완전히 같다. Nemeth(parts 있음): 문장 부분이 모두 엔진과 같다
+    (수식 부분은 사이트 점자를 그대로 이은 것이라 엔진 일치를 요구하지 않는다, Nemeth 2022 Rule 4)."""
+    if e.get("exact") is True and e.get("engine") == braille:
+        return True  # engine_check.py는 Nemeth grade 1의 수식 부분에 사이트 점자를 이으므로 보통 여기서 통과한다
+    text = [p for p in (e.get("parts") or []) if p.get("kind") == "text"]
+    return bool(text) and all(p.get("exact") is True for p in text)
+
+
 def latex_outside_matches(latex: str, symbol: str) -> list[tuple[str, str]] | None:
     """LaTeX 행의 $ 밖 문장 부분이 기호 표기와 같으면 [(LaTeX 수식, 기호 수식), ...], 다르면 None(1장 "LaTeX 표기")."""
     parts = re.split(r"\$([^$]*)\$", latex)
@@ -56,10 +66,13 @@ def latex_outside_matches(latex: str, symbol: str) -> list[tuple[str, str]] | No
     return list(zip(maths, m.groups()))
 
 
-def expected_rows(item: dict, tsv: list[list[str]], pos: int) -> list[tuple[list[str], str, str, str]]:
+def expected_rows(item: dict, tsv: list[list[str]], pos: int, site_g1: bool = False) -> list[tuple[list[str], str, str, str]]:
     """항목 하나가 TSV의 pos 자리부터 차지해야 할 행: [(행, notation, grade, status)].
-    grade 1 행은 TSV에 실제로 있을 때만 넣는다(선별 여부는 B11에서 engine_check로 확인)."""
-    sec, site = item["section"], item.get("grade1_status") == "site"
+    grade 1 행은 TSV에 실제로 있을 때만 넣는다(선별 여부는 B11에서 engine_check로 확인).
+    site_g1: engine-checker가 사이트 점자를 grade 1로 판별한 항목(사용자 결정 2026-12-08). grade 2 행 없이
+    사이트 점자를 grade 1 행으로 쓴다(판별 근거는 B11-4에서 확인)."""
+    sec, site = item["section"], item.get("grade1_status") == "site" or site_g1
+    g1_site = item["braille"]
     sym_notation = "text" if item.get("latex_status", "no_math") == "no_math" else "symbol"
     rows = []
 
@@ -69,7 +82,7 @@ def expected_rows(item: dict, tsv: list[list[str]], pos: int) -> list[tuple[list
     def block(print_, notation, g1_status):
         if not site:
             rows.append(([sec, print_, item["braille"], "2"], notation, "2", "site"))
-        g1 = [sec, print_, item.get("grade1", ""), "1"]
+        g1 = [sec, print_, g1_site if site else item.get("grade1", ""), "1"]
         if site or (item.get("grade1") and at(pos + len(rows)) == g1):
             rows.append((g1, notation, "1", g1_status))
 
@@ -79,7 +92,7 @@ def expected_rows(item: dict, tsv: list[list[str]], pos: int) -> list[tuple[list
         if not site:
             rows.append(([sec, item["print_latex"], item["braille"], "2"], "latex", "2", "site"))
         if has_sym_g1:
-            rows.append(([sec, item["print_latex"], item["grade1"], "1"], "latex", "1", "kept_from_symbol"))
+            rows.append(([sec, item["print_latex"], g1_site if site else item["grade1"], "1"], "latex", "1", "kept_from_symbol"))
     return rows
 
 
@@ -135,9 +148,12 @@ def check(course: str, unit: str) -> tuple[list[tuple[str, bool, str]], list[str
     add("A6-2 Unit 폴더에 Chapter{N}.tsv 말고 다른 파일 없음", not extra, f"{extra}")
 
     # B. 행 재구성: processed 항목 → TSV 행 묶음
+    # 사이트 점자를 grade 1로 판별한 항목: engine_check의 기호 표기 grade 1 site 행(TSV에 있는 것)
+    site_g1_items = {e.get("item") for e in engine if e.get("line") is not None and str(e.get("grade")) == "1"
+                     and e.get("notation") != "latex" and e.get("status") == "site"}
     built, pos, mismatch = [], 0, None  # built[i] = (item 번호, notation, grade, status), TSV 데이터 행 i+1
     for n, item in enumerate(processed, 1):
-        want = expected_rows(item, data, pos)
+        want = expected_rows(item, data, pos, n in site_g1_items)
         got = data[pos:pos + len(want)]
         if [w[0] for w in want] != got and mismatch is None:
             k = next((j for j, (w, g) in enumerate(zip(want, got)) if w[0] != g), len(got))
@@ -174,7 +190,7 @@ def check(course: str, unit: str) -> tuple[list[tuple[str, bool, str]], list[str
     add("B7-1 processed 행 수 = parsed − 제외 + 문장 분리 로그 − 나뉜 문단",
         len(processed) == want_proc,
         f"processed {len(processed)} / parsed {len(parsed)} − 제외 {len(excluded)} + 로그 {len(split_log)} − 문단 {len(split_paras)} = {want_proc}")
-    non_site = [p for p in processed if p.get("grade1_status") != "site"]
+    non_site = [p for n, p in enumerate(processed, 1) if p.get("grade1_status") != "site" and n not in site_g1_items]
     kept_g1 = sum(1 for e in engine if e.get("grade") in (1, "1") and e.get("notation") in ("text", "symbol") and e.get("status") == "kept")
     n_site = len(processed) - len(non_site)
     sym_g1_items = {n for n, _, g, st in built if g == "1" and st in ("kept", "site")} if ok_map else set()
@@ -210,11 +226,19 @@ def check(course: str, unit: str) -> tuple[list[tuple[str, bool, str]], list[str
             if p[field] != want:
                 bad.append(L)
                 break
+    # 사용자 결정으로 뺀 지문 문장(field sentence, 사용자 결정 2026-12-08): 문단을 다시 이을 때 제자리(index)에 넣는다
+    dropped = defaultdict(list)
+    for e in log:
+        if e.get("field") == "sentence" and e.get("reason") == "user_excluded_sentence":
+            dropped[e["line"]].append(e)
     for src, members in groups.items():
         # 나눈 문장을 이으면 원래 문단(공백 차이만 허용), 새 행마다 로그의 after = 그 행 Print
-        if (squash("".join(p["braille"] for _, p in members)) != squash(parsed[src - 1]["braille"])
+        seq = [(p["print"], p["braille"]) for _, p in members]
+        for e in sorted(dropped.get(src, []), key=lambda e: e["index"]):
+            seq.insert(e["index"], (e["before"], e["braille"]))
+        if (squash("".join(b for _, b in seq)) != squash(parsed[src - 1]["braille"])
                 or any(split_after.get(L, {}).get("after") != p["print"] for L, p in members)
-                or squash("".join(p["print"] for _, p in members)) != squash(split_after.get(members[0][0], {}).get("before", ""))):
+                or squash("".join(t for t, _ in seq)) != squash(split_after.get(members[0][0], {}).get("before", ""))):
             bad.append(members[0][0])
     add("B8-2 processed = parsed + normalize_log(지문 문장 행은 이으면 원래 문단)", not bad, f"processed 줄={bad[:5]}")
 
@@ -230,6 +254,9 @@ def check(course: str, unit: str) -> tuple[list[tuple[str, bool, str]], list[str
         for r, (n, nt, g, _) in zip(data, built):
             if nt != "latex" and g == built_first_grade(built, n):
                 q[processed[n - 1].get("split_from")] += sum(r[1].count(c) for c in QUOTES)
+        # 사용자 결정으로 뺀 지문 문장의 따옴표도 원래 문단 몫으로 센다(B8-2와 같다, 사용자 승인 2026-12-08)
+        for src, es in dropped.items():
+            q[src] += sum(e["before"].count(c) for e in es for c in QUOTES)
         bad = [s for s in {p.get("split_from") for p in processed}
                if not (isinstance(s, int) and 1 <= s <= len(parsed))
                or q[s] != sum(parsed[s - 1]["print"].count(c) for c in QUOTES)]
@@ -241,7 +268,7 @@ def check(course: str, unit: str) -> tuple[list[tuple[str, bool, str]], list[str
         for i, (r, (n, nt, g, st)) in enumerate(zip(data, built), 1):
             recs = by_line.get(i, [])
             e = recs[0] if len(recs) == 1 else {}
-            if g == "1" and st == "kept" and not (e.get("status") == "kept" and e.get("exact") is True and e.get("engine") == r[2]):
+            if g == "1" and st == "kept" and not (e.get("status") == "kept" and kept_ok(e, r[2])):
                 b11.append(i)
             if g == "1" and st in ("site", "kept_from_symbol") and e.get("status") != st:
                 b11.append(i)
@@ -255,10 +282,30 @@ def check(course: str, unit: str) -> tuple[list[tuple[str, bool, str]], list[str
             if item.get("grade1_status") == "candidate" and not any(b[0] == n and b[2] == "1" for b in built):
                 if not any(e.get("line") is None and e.get("print") == item["print"] and e.get("status") == "g1_engine_mismatch" for e in engine):
                     b11.append(f"항목{n}")
-            if item.get("grade1_status") in ("g1_unsupported", "g1_unsplittable") and any(b[0] == n and b[2] == "1" for b in built):
+            # 후보를 못 만드는 항목(수식 등)도 사이트 점자가 엔진 grade 1과 같으면(engine_g1) 사이트 점자 grade 1 행만 둔다
+            # (CLAUDE.md 1장 "Grade 행 규칙", 사용자 결정 2026-12-08). 그 행의 근거는 B11-4가 확인한다
+            if item.get("grade1_status") in ("g1_unsupported", "g1_unsplittable") and any(
+                    b[0] == n and b[2] == "1" and b[3] not in ("site", "kept_from_symbol") for b in built):
                 b11.append(f"항목{n}")
         add("B11 grade 1 행은 kept(엔진 완전 일치)·kept_from_symbol·site만, 못 넣은 후보는 사유가 기록됨", not b11, f"행={b11[:5]}")
         add("B11-2 LaTeX 행의 $ 밖 문장 = 기호 표기, 수식에 원문보다 많은 공백 없음(UEB 11.2.2)", not b112, f"행={b112[:5]}")
+        # B11-4: 사이트 점자 grade 판별 근거(사용자 결정 2026-12-08). grade 1로 둔 사이트 점자는
+        # 비축약 페이지(site_page)이거나, 엔진 grade 1과 같거나(engine_g1, exact), 규칙 비축약 점자와 같아야 한다(rule_g1).
+        b114 = []
+        for i, (r, (n, nt, g, st)) in enumerate(zip(data, built), 1):
+            if g != "1" or st != "site" or nt == "latex":
+                continue
+            item, recs = processed[n - 1], by_line.get(i, [])
+            e = recs[0] if len(recs) == 1 else {}
+            basis = e.get("grade_basis")
+            ok = (item.get("grade1_status") == "site" if basis == "site_page"
+                  else e.get("exact") is True and (item.get("grade1_status") != "candidate"
+                                                   or item.get("grade1") == item["braille"]) if basis == "engine_g1"
+                  else item.get("grade1_status") == "candidate" and item.get("grade1") == item["braille"] if basis == "rule_g1"
+                  else False)
+            if not ok or (basis != "site_page" and item.get("grade1_status") == "site"):
+                b114.append(i)
+        add("B11-4 사이트 점자를 grade 1로 둔 행은 판별 근거(site_page·engine_g1·rule_g1)가 맞음", not b114, f"행={b114[:5]}")
         bad = [n for n, p in enumerate(processed, 1)
                if bool(p.get("print_latex")) != (p.get("latex_status") == "ok")]
         add("B11-3 print_latex는 latex_status가 ok일 때만 있음", not bad, f"processed 줄={bad[:5]}")
@@ -285,12 +332,13 @@ def check(course: str, unit: str) -> tuple[list[tuple[str, bool, str]], list[str
             not bad and not extra_lines and len(dropped) == want_dropped and not bad_status,
             f"어긋난 TSV 행={bad[:5]} / 범위 밖 line={extra_lines[:5]} / 후보 기록 {len(dropped)}·기대 {want_dropped} / 사유 이상 {bad_status[:3]}")
         want_lines = [i for i, (n, nt, g, _) in enumerate(built, 1)
-                      if processed[n - 1].get("type") in READING and nt != "latex" and g == "2"]
+                      if processed[n - 1].get("type") in READING and nt != "latex"
+                      and g == built_first_grade(built, n)]  # 기호 표기 첫 행(grade 2, 사이트 grade 1 항목은 grade 1)
         got_lines = [s.get("line") for s in sentences]
         bad = [s.get("line") for s in sentences
                if isinstance(s.get("line"), int) and 1 <= s["line"] <= len(built)
                and s.get("split") != (processed[built[s["line"] - 1][0] - 1].get("split") or None)]
-        add("B12-2 sentence_check = 지문 기호 표기 grade 2 행 전부(split 값 일치)", got_lines == want_lines and not bad,
+        add("B12-2 sentence_check = 지문 기호 표기 사이트 점자 행 전부(split 값 일치)", got_lines == want_lines and not bad,
             f"기록 {len(got_lines)}행·기대 {len(want_lines)}행 / split 불일치 행={bad[:5]}")
 
     # D. 참고(FAIL 아님)

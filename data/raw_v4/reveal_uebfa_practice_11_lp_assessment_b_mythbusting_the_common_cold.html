@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjAxODA3NDIxNjA4MjEwODI0JTJDJTIydyUyMiUzQTEyODAlMkMlMjJoJTIyJTNBNzIwJTJDJTIyaiUyMiUzQTcyMCUyQyUyMmUlMjIlM0ExMjgwJTJDJTIybCUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGYnJhaWxsZWJyYWluLmFwaHRlY2gub3JnJTJGdWViZmElMkZwcmFjdGljZSUyRjExX2xwX2Fzc2Vzc21lbnRfYl9teXRoYnVzdGluZ190aGVfY29tbW9uX2NvbGQlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="xVLtrLRiD2MbVgE4ZSP3vS6e0CBUcCHwcWaTWMWQ">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"xVLtrLRiD2MbVgE4ZSP3vS6e0CBUcCHwcWaTWMWQ"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="15915040-f370-4185-a4b1-2ca8e48bf58e">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="15915040-f370-4185-a4b1-2ca8e48bf58e";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Mythbusting The Common Cold
+
+ATOS 11.48</h1>
+
+<p>Word Count: 586</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠍⠽⠹⠃⠥⠌⠬⠀⠠⠮⠀⠠⠉⠕⠍⠍⠕⠝⠀⠠⠉⠕⠇⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠂⠀⠁⠀⠧⠊⠗⠁⠇⠀⠔⠋⠑⠉⠞⠊⠳⠎⠀⠲⠂⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠥⠏⠏⠻⠀⠗⠑⠎⠏⠊⠗⠁⠞⠕⠗⠽⠀⠞⠗⠁⠉⠞⠀⠱⠀⠏⠗⠊⠍⠜⠊⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠖⠑⠉⠞⠎⠀⠮⠀⠝⠕⠎⠑⠂⠀⠓⠁⠎⠀⠃⠑⠢⠀⠾⠀⠥⠀⠎⠔⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠞⠊⠟⠥⠰⠽⠲⠀⠠⠯⠂⠀⠎⠔⠉⠑⠀⠺⠑⠀⠵⠀⠓⠥⠍⠁⠝⠎⠀⠜⠑⠀⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠍⠊⠇⠊⠜⠀⠾⠀⠘⠮⠀⠎⠝⠊⠖⠇⠑⠎⠂⠀⠎⠝⠑⠑⠵⠑⠎⠀⠯⠀⠌⠥⠖⠊⠰⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠗⠑⠇⠁⠞⠫⠀⠁⠡⠑⠎⠀⠯⠀⠏⠁⠔⠎⠀⠺⠑⠀⠓⠀⠉⠕⠍⠑⠀⠥⠏⠀⠾⠀⠸⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠁⠙⠊⠰⠝⠁⠇⠀⠆⠇⠊⠑⠋⠎⠀⠁⠃⠀⠮⠀⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠂⠀⠃⠀⠱⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠕⠑⠎⠀⠎⠉⠊⠰⠑⠀⠎⠁⠽⠀⠁⠃⠀⠮⠍⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠞⠗⠁⠙⠊⠰⠝⠁⠇⠀⠋⠕⠇⠅⠀⠮⠕⠗⠽⠀⠊⠎⠀⠞⠀⠁⠀⠉⠕⠇⠙⠀⠉⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠉⠁⠥⠣⠞⠴⠀⠃⠽⠀⠏⠗⠕⠇⠰⠛⠫⠀⠑⠭⠏⠕⠎⠥⠗⠑⠀⠞⠕⠀⠉⠕⠇⠙⠀⠺⠂⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠀⠵⠀⠗⠁⠔⠀⠕⠗⠀⠺⠔⠞⠻⠀⠒⠙⠊⠰⠝⠎⠂⠀⠱⠀⠊⠎⠀⠓⠪⠀⠮⠀⠲⠂⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠕⠞⠀⠭⠎⠀⠐⠝⠲⠀⠠⠐⠎⠀⠷⠀⠮⠀⠧⠊⠗⠥⠎⠑⠎⠀⠞⠀⠉⠁⠥⠎⠑⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠎⠀⠜⠑⠀⠎⠂⠎⠕⠝⠁⠇⠂⠀⠕⠒⠥⠗⠗⠬⠀⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠗⠑⠟⠥⠢⠞⠇⠽⠀⠙⠥⠗⠬⠀⠉⠕⠇⠙⠀⠕⠗⠀⠺⠑⠞⠀⠺⠂⠮⠗⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠂⠎⠕⠝⠀⠿⠀⠮⠀⠎⠂⠎⠕⠝⠁⠇⠰⠽⠀⠓⠁⠎⠀⠝⠀⠃⠑⠢⠀⠒⠉⠇⠥⠎⠊⠧⠑⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠞⠻⠍⠔⠫⠲⠀⠠⠹⠀⠍⠁⠽⠀⠕⠒⠥⠗⠀⠙⠥⠑⠀⠞⠕⠀⠉⠕⠇⠙⠀⠔⠙⠥⠉⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠁⠝⠛⠑⠎⠀⠔⠀⠮⠀⠗⠑⠎⠏⠊⠗⠁⠞⠕⠗⠽⠀⠎⠽⠌⠑⠍⠂⠀⠙⠑⠉⠗⠂⠎⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠍⠥⠝⠑⠀⠗⠑⠎⠏⠕⠝⠎⠑⠂⠀⠯⠀⠇⠪⠀⠓⠥⠍⠊⠙⠰⠽⠀⠔⠉⠗⠂⠎⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠗⠁⠇⠀⠞⠗⠁⠝⠎⠍⠊⠎⠨⠝⠀⠗⠁⠞⠑⠎⠂⠀⠏⠻⠓⠀⠙⠥⠑⠀⠞⠕⠀⠙⠗⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠊⠗⠀⠁⠇⠇⠪⠬⠀⠎⠍⠁⠇⠇⠀⠧⠊⠗⠁⠇⠀⠙⠗⠕⠏⠇⠑⠞⠎⠀⠞⠕⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠏⠻⠎⠑⠀⠋⠜⠮⠗⠀⠯⠀⠌⠁⠽⠀⠔⠀⠮⠀⠁⠊⠗⠀⠇⠰⠛⠻⠲⠀⠠⠭⠀⠍⠁⠽⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠥⠑⠀⠞⠕⠀⠎⠕⠉⠊⠁⠇⠀⠋⠁⠉⠞⠕⠗⠎⠂⠀⠎⠡⠀⠵⠀⠏⠀⠎⠏⠢⠙⠬⠀⠍⠀⠐⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠙⠕⠕⠗⠎⠂⠀⠝⠑⠜⠀⠁⠝⠀⠔⠋⠑⠉⠞⠫⠀⠏⠻⠎⠕⠝⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠉⠊⠋⠊⠉⠁⠇⠇⠽⠀⠡⠝⠀⠁⠞⠀⠎⠡⠕⠕⠇⠲⠀⠠⠐⠮⠀⠊⠎⠀⠐⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠞⠗⠕⠧⠻⠎⠽⠀⠕⠧⠻⠀⠮⠀⠗⠕⠇⠑⠀⠷⠀⠇⠪⠀⠃⠕⠙⠽⠀⠞⠑⠍⠏⠻⠁⠞⠥⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠁⠀⠗⠊⠎⠅⠀⠋⠁⠉⠞⠕⠗⠀⠿⠀⠮⠀⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠆⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠚⠕⠗⠰⠽⠀⠷⠀⠮⠀⠑⠧⠊⠙⠰⠑⠀⠎⠥⠶⠑⠌⠎⠀⠞⠀⠭⠀⠍⠁⠽⠀⠗⠑⠎⠥⠇⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠛⠗⠞⠻⠀⠎⠥⠎⠉⠑⠏⠞⠊⠃⠊⠇⠰⠽⠀⠞⠕⠀⠔⠋⠑⠉⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠝⠕⠀⠍⠫⠊⠉⠁⠰⠝⠎⠀⠕⠗⠀⠓⠻⠃⠁⠇⠀⠗⠑⠍⠫⠊⠑⠎⠀⠓⠀⠃⠑⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠉⠇⠥⠎⠊⠧⠑⠇⠽⠀⠙⠑⠍⠕⠝⠌⠗⠁⠞⠫⠀⠞⠕⠀⠩⠕⠗⠞⠢⠀⠮⠀⠙⠥⠗⠁⠰⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠔⠋⠑⠉⠰⠝⠲⠀⠠⠞⠗⠂⠞⠰⠞⠀⠹⠥⠎⠀⠉⠕⠍⠏⠗⠊⠎⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠽⠍⠏⠞⠕⠍⠁⠞⠊⠉⠀⠗⠑⠇⠊⠑⠋⠲⠀⠠⠛⠑⠞⠞⠬⠀⠏⠇⠢⠞⠽⠀⠷⠀⠗⠑⠌⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠗⠔⠅⠬⠀⠋⠇⠥⠊⠙⠎⠀⠞⠕⠀⠍⠁⠔⠞⠁⠔⠀⠓⠽⠙⠗⠁⠰⠝⠂⠀⠯⠀⠛⠜⠛⠇⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠀⠺⠜⠍⠀⠎⠁⠇⠞⠀⠺⠁⠞⠻⠂⠀⠜⠑⠀⠗⠂⠎⠕⠝⠁⠃⠇⠑⠀⠉⠕⠍⠿⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠂⠎⠥⠗⠑⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠙⠥⠑⠀⠞⠕⠀⠇⠁⠉⠅⠀⠷⠀⠌⠥⠙⠊⠑⠎⠂⠀⠭⠀⠊⠎⠀⠝⠀⠐⠅⠝⠀⠱⠑⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠉⠗⠂⠎⠫⠀⠋⠇⠥⠊⠙⠀⠔⠞⠁⠅⠑⠀⠊⠍⠏⠗⠕⠧⠑⠎⠀⠎⠽⠍⠏⠞⠕⠍⠎⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠕⠗⠞⠢⠎⠀⠗⠑⠎⠏⠊⠗⠁⠞⠕⠗⠽⠀⠊⠇⠇⠰⠎⠀⠯⠀⠁⠀⠎⠊⠍⠊⠇⠜⠀⠇⠁⠉⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠙⠁⠞⠁⠀⠑⠭⠊⠌⠎⠀⠿⠀⠮⠀⠥⠎⠑⠀⠷⠀⠓⠂⠞⠫⠀⠓⠥⠍⠊⠙⠊⠋⠊⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠊⠗⠲⠀⠠⠐⠕⠀⠌⠥⠙⠽⠀⠓⠁⠎⠀⠋⠨⠙⠀⠡⠑⠌⠀⠧⠁⠏⠕⠗⠀⠗⠥⠃⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠧⠊⠙⠑⠀⠐⠎⠀⠗⠑⠇⠊⠑⠋⠀⠷⠀⠝⠕⠉⠞⠥⠗⠝⠁⠇⠀⠉⠳⠣⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠛⠑⠎⠰⠝⠂⠀⠯⠀⠎⠇⠑⠑⠏⠀⠙⠊⠖⠊⠉⠥⠇⠞⠽⠲⠀⠠⠡⠑⠌⠀⠧⠁⠏⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠥⠃⠀⠕⠗⠀⠙⠊⠇⠥⠞⠫⠀⠑⠥⠉⠁⠇⠽⠏⠞⠥⠎⠀⠕⠊⠇⠀⠉⠀⠆⠀⠥⠎⠫⠀⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠎⠕⠇⠑⠎⠀⠷⠀⠮⠀⠋⠑⠑⠞⠂⠀⠁⠀⠍⠑⠹⠕⠙⠀⠑⠎⠏⠑⠉⠊⠁⠇⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠉⠕⠍⠍⠢⠙⠫⠀⠿⠀⠔⠋⠁⠝⠞⠎⠀⠯⠀⠐⠽⠀⠡⠝⠲⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠀⠓⠀⠝⠕⠀⠑⠖⠑⠉⠞⠀⠁⠛⠌⠀⠧⠊⠗⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠋⠑⠉⠰⠝⠎⠀⠯⠀⠹⠥⠎⠀⠓⠀⠝⠕⠀⠑⠖⠑⠉⠞⠀⠁⠛⠌⠀⠮⠀⠧⠊⠗⠥⠎⠑⠎⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠥⠎⠑⠀⠮⠀⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠲⠀⠠⠙⠥⠑⠀⠞⠕⠀⠸⠮⠀⠎⠊⠙⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠖⠑⠉⠞⠎⠂⠀⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠀⠉⠁⠥⠎⠑⠀⠕⠧⠻⠁⠇⠇⠀⠓⠜⠍⠂⠀⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠌⠀⠋⠗⠑⠟⠥⠢⠞⠇⠽⠀⠏⠗⠑⠎⠉⠗⠊⠃⠫⠲⠀⠠⠐⠎⠀⠷⠀⠮⠀⠗⠂⠎⠕⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠀⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠀⠜⠑⠀⠎⠀⠉⠕⠍⠍⠕⠝⠇⠽⠀⠏⠗⠑⠎⠉⠗⠊⠃⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠉⠇⠥⠙⠑⠀⠏⠄⠎⠀⠑⠭⠏⠑⠉⠞⠁⠰⠝⠎⠀⠿⠀⠮⠍⠂⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝⠎⠄<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠎⠊⠗⠑⠀⠞⠕⠀⠓⠑⠇⠏⠂⠀⠯⠀⠮⠀⠙⠊⠖⠊⠉⠥⠇⠞⠽⠀⠔⠀⠑⠭⠉⠇⠥⠙⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠏⠇⠊⠉⠁⠰⠝⠎⠀⠞⠀⠍⠁⠽⠀⠆⠀⠓⠑⠇⠏⠫⠀⠃⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠲⠀⠠⠐⠮⠀⠜⠑⠀⠝⠕⠀⠑⠖⠑⠉⠞⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠞⠊⠧⠊⠗⠁⠇⠀⠙⠗⠥⠛⠎⠀⠿⠀⠮⠀⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠀⠑⠧⠢⠀⠹⠳⠣<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠎⠀⠏⠗⠑⠇⠊⠍⠔⠜⠽⠀⠗⠑⠎⠑⠜⠡⠀⠓⠁⠎⠀⠩⠪⠝⠀⠃⠢⠑⠋⠊⠞⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠱⠊⠇⠑⠀⠐⠮⠀⠜⠑⠀⠸⠍⠀⠁⠇⠞⠻⠝⠁⠞⠊⠧⠑⠀⠞⠗⠂⠞⠰⠞⠎⠂⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠕⠇⠅⠀⠗⠑⠍⠫⠊⠑⠎⠂⠀⠀⠥⠎⠫⠀⠿⠀⠮⠀⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠂⠀⠐⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠎⠀⠔⠎⠥⠖⠊⠉⠊⠢⠞⠀⠎⠉⠊⠢⠞⠊⠋⠊⠉⠀⠑⠧⠊⠙⠰⠑⠀⠞⠕⠀⠎⠥⠏⠏⠕⠗⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠥⠎⠑⠀⠷⠀⠍⠕⠌⠂⠀⠇⠜⠛⠑⠇⠽⠀⠆⠉⠀⠐⠮⠀⠊⠎⠀⠇⠇⠀⠋⠥⠝⠙⠬⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠥⠙⠊⠑⠎⠀⠷⠀⠓⠕⠍⠑⠀⠗⠑⠍⠫⠊⠑⠎⠲⠀⠠⠵⠀⠷⠀⠼⠃⠚⠁⠚⠀⠐⠮⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠎⠥⠖⠊⠉⠊⠢⠞⠀⠑⠧⠊⠙⠰⠑⠀⠞⠕⠀⠗⠑⠉⠕⠍⠍⠢⠙⠀⠿⠀⠕⠗⠀⠁⠛⠌⠀⠑⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠐⠕⠽⠀⠕⠗⠀⠝⠁⠎⠁⠇⠀⠊⠗⠗⠊⠛⠁⠰⠝⠲⠀⠠⠵⠔⠉⠀⠓⠁⠎⠀⠃⠑⠢⠀⠥⠎⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠞⠗⠂⠞⠀⠎⠽⠍⠏⠞⠕⠍⠎⠂⠀⠾⠀⠌⠥⠙⠊⠑⠎⠀⠎⠥⠶⠑⠌⠬⠀⠞⠀⠵⠔⠉⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠋⠀⠞⠁⠅⠢⠀⠾⠔⠀⠼⠃⠙⠀⠓⠳⠗⠎⠀⠷⠀⠮⠀⠕⠝⠎⠑⠞⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠽⠍⠏⠞⠕⠍⠎⠂⠀⠗⠫⠥⠉⠑⠎⠀⠮⠀⠙⠥⠗⠁⠰⠝⠀⠯⠀⠎⠑⠧⠻⠰⠽⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠀⠔⠀⠕⠮⠗⠺⠊⠎⠑⠀⠓⠂⠇⠹⠽⠀⠏⠲⠀⠠⠙⠥⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠊⠙⠑⠀⠙⠊⠖⠻⠰⠑⠎⠀⠆⠞⠀⠮⠀⠌⠥⠙⠊⠑⠎⠂⠀⠋⠥⠗⠮⠗⠀⠗⠑⠎⠑⠜⠡<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠽⠀⠆⠀⠝⠑⠫⠫⠀⠞⠕⠀⠙⠑⠞⠻⠍⠔⠑⠀⠓⠪⠀⠯⠀⠱⠢⠀⠵⠔⠉⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠽⠀⠆⠀⠑⠖⠑⠉⠞⠊⠧⠑⠲⠀⠠⠧⠊⠞⠁⠍⠔⠀⠰⠠⠉⠄⠎⠀⠑⠖⠑⠉⠞⠀⠕⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠂⠀⠱⠊⠇⠑⠀⠑⠭⠞⠢⠎⠊⠧⠑⠇⠽⠀⠗⠑⠎⠑⠜⠡⠫⠂⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠁⠏⠏⠕⠔⠞⠬⠂⠀⠑⠭⠉⠑⠏⠞⠀⠔⠀⠇⠊⠍⠊⠞⠫⠀⠉⠊⠗⠉⠥⠍⠌⠨⠑⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠉⠊⠋⠊⠉⠁⠇⠇⠽⠂⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠎⠀⠑⠭⠻⠉⠊⠎⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠛⠕⠗⠳⠎⠇⠽⠀⠔⠀⠉⠕⠇⠙⠀⠢⠧⠊⠗⠕⠝⠰⠞⠎⠲⠀⠠⠐⠮⠀⠊⠎⠀⠝⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠊⠗⠍⠀⠑⠧⠊⠙⠰⠑⠀⠞⠀⠠⠑⠡⠔⠁⠉⠑⠁⠀⠏⠗⠕⠙⠥⠉⠞⠎⠀⠏⠗⠕⠧⠊⠙⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠽⠀⠍⠂⠝⠬⠰⠇⠀⠃⠢⠑⠋⠊⠞⠀⠔⠀⠞⠗⠂⠞⠬⠀⠕⠗⠀⠏⠗⠑⠧⠢⠞⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠇⠙⠎⠲⠀⠠⠭⠀⠊⠎⠀⠥⠝⠐⠅⠝⠀⠊⠋⠀⠛⠜⠇⠊⠉⠀⠊⠎⠀⠑⠖⠑⠉⠞⠊⠧⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠀⠎⠬⠇⠑⠀⠞⠗⠊⠁⠇⠀⠷⠀⠧⠊⠞⠁⠍⠔⠀⠰⠠⠙⠀⠙⠊⠙⠀⠝⠀⠋⠔⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠢⠑⠋⠊⠞⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(586)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_b_mythbusting_the_common_cold.brl', ',my?bu/+ ,! ,common ,cold~  ,s\\rce3 ,wikip$ia~  ,! common cold1 a viral 9fecti\\s 41se~( ! upp] respiratory tract : prim&gt;ily~a6ects ! nose1 has be5 ) u s9ce~antiqu;y4 ,&amp;1 s9ce we z humans &gt;e s~famili&gt; ) ^! sni6les1 sneezes &amp; /u6i;s &amp;~_! relat$ a*es &amp; pa9s we h come up ) _m~tradi;nal 2liefs ab ! common cold1 b :at~does sci;e say ab !m8~  ,! tradi;nal folk !ory is t a cold c 2~8cau&lt;t0 by prol;g$ exposure to cold w1!r~s* z ra9 or w9t] 3di;ns1 : is h[ ! 41se~got xs &quot;n4 ,&quot;s ( ! viruses t cause !~common colds &gt;e s1sonal1 o3urr+ m~frequ5tly dur+ cold or wet w1!r4 ,!~r1son = ! s1sonal;y has n be5 3clusively~det]m9$4 ,? may o3ur due to cold 9duc$~*anges 9 ! respiratory sy/em1 decr1s$~immune response1 &amp; l[ humid;y 9cr1s+~viral transmis.n rates1 p]h due to dry~air all[+ small viral droplets to     ~4p]se f&gt;!r &amp; /ay 9 ! air l;g]4 ,x may 2~due to social factors1 s* z p sp5d+ m &quot;t~9doors1 ne&gt; an 9fect$ p]son1~specifically *n at s*ool4 ,&quot;! is &quot;s~3trov]sy ov] ! role ( l[ body temp]ature~z a risk factor = ! common cold2 !~major;y ( ! evid;e su7e/s t x may result~9 grt] susceptibil;y to 9fec;n4~  ,no m$ica;ns or h]bal rem$ies h be5~3clusively demon/rat$ to %ort5 ! dura;n~( 9fec;n4 ,tr1t;t ?us comprises~symptomatic relief4 ,gett+ pl5ty ( re/1~dr9k+ fluids to ma9ta9 hydra;n1 &amp; g&gt;gl+~) w&gt;m salt wat]1 &gt;e r1sonable com=t~m1sures4~  ,due to lack ( /udies1 x is n &quot;kn :e!r~9cr1s$ fluid 9take improves symptoms or~%ort5s respiratory ill;s &amp; a simil&gt; lack~( data exi/s = ! use ( h1t$ humidifi$~air4 ,&quot;o /udy has f.d *e/ vapor rub to~provide &quot;s relief ( nocturnal c\\&lt;1~3ges;n1 &amp; sleep di6iculty4 ,*e/ vapor~rub or dilut$ eucalyptus oil c 2 us$ on~! soles ( ! feet1 a me?od especially~recomm5d$ = 9fants &amp; &quot;y *n4  ~  ,antibiotics h no e6ect ag/ viral~9fec;ns &amp; ?us h no e6ect ag/ ! viruses t~cause ! common cold4 ,due to _! side~e6ects1 antibiotics cause ov]all h&gt;m1 b~&gt;e / frequ5tly prescrib$4 ,&quot;s ( ! r1sons~t antibiotics &gt;e s commonly prescrib$~9clude p\'s expecta;ns = !m1 physicians\'~desire to help1 &amp; ! di6iculty 9 exclud+~complica;ns t may 2 help$ by~antibiotics4 ,&quot;! &gt;e no e6ective~antiviral drugs = ! common cold ev5 ?\\&lt;~&quot;s prelim9&gt;y rese&gt;* has %[n b5efits4~  ,:ile &quot;! &gt;e _m alt]native tr1t;ts1 or~folk rem$ies1  us$ = ! common cold1 &quot;!~is 9su6ici5t sci5tific evid;e to support~! use ( mo/1 l&gt;gely 2c &quot;! is ll fund+ =~/udies ( home rem$ies4 ,z ( #bjaj &quot;! is~9su6ici5t evid;e to recomm5d = or ag/ ei~h&quot;oy or nasal irriga;n4 ,z9c has be5 us$~to tr1t symptoms1 ) /udies su7e/+ t z9c1~if tak5 )9 #bd h\\rs ( ! onset (~symptoms1 r$uces ! dura;n &amp; sev];y ( !~common cold 9 o!rwise h1l?y p4 ,due to~wide di6];es 2t ! /udies1 fur!r rese&gt;*~may 2 ne$$ to det]m9e h[ &amp; :5 z9c     ~may 2 e6ective4 ,vitam9 ;,c\'s e6ect on !~common cold1 :ile ext5sively rese&gt;*$1 is~4appo9t+1 except 9 limit$ circum/.es1~specifically1 9dividuals ex]cis+~vigor\\sly 9 cold 5viron;ts4 ,&quot;! is no~firm evid;e t ,e*9acea products provide~any m1n+;l b5efit 9 tr1t+ or prev5t+~colds4 ,x is un&quot;kn if g&gt;lic is e6ective4~,a s+le trial ( vitam9 ;,d did n f9d~b5efit4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_b_mythbusting_the_common_cold.txt', 'Mythbusting The Common Cold~  Source: Wikipedia~  The common cold, a viral infectious disease of the upper respiratory tract which primarily affects the nose, has been with us since antiquity. And, since we as humans are so familiar with these sniffles, sneezes and stuffiness and their related aches and pains we have come up with many traditional beliefs about the common cold, but what does science say about them?~  The traditional folk theory is that a cold can be &quot;caught&quot; by prolonged exposure to cold weather such as rain or winter conditions, which is how the disease got its name. Some of the viruses that cause the common colds are seasonal, occurring more frequently during cold or wet weather. The reason for the seasonality has not been conclusively determined. This may occur due to cold induced changes in the respiratory system, decreased immune response, and low humidity increasing viral transmission rates, perhaps due to dry air allowing small viral droplets to disperse farther and stay in the air longer. It may be due to social factors, such as people spending more time indoors, near an infected person, specifically children at school. There is some controversy over the role of low body temperature as a risk factor for the common cold; the majority of the evidence suggests that it may result in greater susceptibility to infection.~  No medications or herbal remedies have been conclusively demonstrated to shorten the duration of infection. Treatment thus comprises symptomatic relief. Getting plenty of rest, drinking fluids to maintain hydration, and gargling with warm salt water, are reasonable comfort measures.  ~  Due to lack of studies, it is not known whether increased fluid intake improves symptoms or shortens respiratory illness and a similar lack of data exists for the use of heated humidified air. One study has found chest vapor rub to provide some relief of nocturnal cough, congestion, and sleep difficulty. Chest vapor rub or diluted eucalyptus oil can be used on the soles of the feet, a method especially recommended for infants and young children.~  Antibiotics have no effect against viral infections and thus have no effect against the viruses that cause the common cold. Due to their side effects, antibiotics cause overall harm, but are still frequently prescribed. Some of the reasons that antibiotics are so commonly prescribed include people\'s expectations for them, physicians\' desire to help, and the difficulty in excluding complications that may be helped by antibiotics. There are no effective antiviral drugs for the common cold even though some preliminary research has shown benefits.~  While there are many alternative treatments, or folk remedies,  used for the common cold, there is insufficient scientific evidence to support the use of most, largely because there is little funding for studies of home remedies. As of 2010 there is insufficient evidence to recommend for or against either honey or nasal irrigation. Zinc has been used to treat symptoms, with studies suggesting that zinc, if taken within 24 hours of the onset of symptoms, reduces the duration and severity of the common cold in otherwise healthy people. Due to wide differences between the studies, further research may be needed to determine how and when zinc may be effective. Vitamin C\'s effect on the common cold, while extensively researched, is disappointing, except in limited circumstances, specifically, individuals exercising vigorously in cold environments. There is no firm evidence that Echinacea products provide any meaningful benefit in treating or preventing colds. It is unknown if garlic is effective. A single trial of vitamin D did not find benefit.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible active">Answers</button>
+<div class="colcontent" style="display: block;">
+<p>Mythbusting The Common Cold</p><p style="text-indent: 1.5em;">  Source: Wikipedia</p><p style="text-indent: 1.5em;">  The common cold, a viral infectious disease of the upper respiratory tract which primarily affects the nose, has been with us since antiquity. And, since we as humans are so familiar with these sniffles, sneezes and stuffiness and their related aches and pains we have come up with many traditional beliefs about the common cold, but what does science say about them?</p><p style="text-indent: 1.5em;">  The traditional folk theory is that a cold can be "caught" by prolonged exposure to cold weather such as rain or winter conditions, which is how the disease got its name. Some of the viruses that cause the common colds are seasonal, occurring more frequently during cold or wet weather. The reason for the seasonality has not been conclusively determined. This may occur due to cold induced changes in the respiratory system, decreased immune response, and low humidity increasing viral transmission rates, perhaps due to dry air allowing small viral droplets to disperse farther and stay in the air longer. It may be due to social factors, such as people spending more time indoors, near an infected person, specifically children at school. There is some controversy over the role of low body temperature as a risk factor for the common cold; the majority of the evidence suggests that it may result in greater susceptibility to infection.</p><p style="text-indent: 1.5em;">  No medications or herbal remedies have been conclusively demonstrated to shorten the duration of infection. Treatment thus comprises symptomatic relief. Getting plenty of rest, drinking fluids to maintain hydration, and gargling with warm salt water, are reasonable comfort measures.  </p><p style="text-indent: 1.5em;">  Due to lack of studies, it is not known whether increased fluid intake improves symptoms or shortens respiratory illness and a similar lack of data exists for the use of heated humidified air. One study has found chest vapor rub to provide some relief of nocturnal cough, congestion, and sleep difficulty. Chest vapor rub or diluted eucalyptus oil can be used on the soles of the feet, a method especially recommended for infants and young children.</p><p style="text-indent: 1.5em;">  Antibiotics have no effect against viral infections and thus have no effect against the viruses that cause the common cold. Due to their side effects, antibiotics cause overall harm, but are still frequently prescribed. Some of the reasons that antibiotics are so commonly prescribed include people's expectations for them, physicians' desire to help, and the difficulty in excluding complications that may be helped by antibiotics. There are no effective antiviral drugs for the common cold even though some preliminary research has shown benefits.</p><p style="text-indent: 1.5em;">  While there are many alternative treatments, or folk remedies,  used for the common cold, there is insufficient scientific evidence to support the use of most, largely because there is little funding for studies of home remedies. As of 2010 there is insufficient evidence to recommend for or against either honey or nasal irrigation. Zinc has been used to treat symptoms, with studies suggesting that zinc, if taken within 24 hours of the onset of symptoms, reduces the duration and severity of the common cold in otherwise healthy people. Due to wide differences between the studies, further research may be needed to determine how and when zinc may be effective. Vitamin C's effect on the common cold, while extensively researched, is disappointing, except in limited circumstances, specifically, individuals exercising vigorously in cold environments. There is no firm evidence that Echinacea products provide any meaningful benefit in treating or preventing colds. It is unknown if garlic is effective. A single trial of vitamin D did not find benefit.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/11_lp_assessment_b_mythbusting_the_common_cold">
+    <input type="hidden" name="_token" value="xVLtrLRiD2MbVgE4ZSP3vS6e0CBUcCHwcWaTWMWQ" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/11_lp_assessment_b_mythbusting_the_common_cold";
+    var resetURL="/uebfa/practice/11_lp_assessment_b_mythbusting_the_common_cold";
+    window.onload = userScore;</script>
+
+
+<h2>Mythbusting The Common Cold
+
+ATOS 11.48 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠙⠑⠞⠁⠊⠇⠎⠀⠙⠑⠍⠕⠝⠌⠗⠁⠞⠑⠎⠀⠐⠎<br>⠀⠥⠝⠉⠻⠞⠁⠔⠞⠽⠀⠔⠀⠹⠀⠞⠑⠭⠞⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠍⠕⠌⠀⠷⠀⠮⠀⠙⠁⠞⠁⠀⠔⠀⠹⠀⠑⠎⠎⠁⠽⠀⠊⠎<br>⠀⠔⠉⠕⠝⠉⠇⠥⠎⠊⠧⠑⠀⠕⠗⠀⠥⠝⠉⠻⠞⠁⠔⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠑⠥⠉⠁⠇⠽⠏⠞⠥⠎⠀⠕⠊⠇⠀⠕⠝⠀⠮⠀⠋⠑⠑⠞⠀⠉⠀⠓⠑⠇⠏<br>⠀⠾⠀⠝⠊⠣⠞⠀⠐⠞⠀⠉⠳⠣⠬⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠀⠜⠑⠀⠝⠀⠓⠑⠇⠏⠰⠇⠀⠯⠀⠉⠙⠀⠆<br>⠀⠓⠜⠍⠰⠇⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠓⠕⠍⠑⠀⠗⠑⠍⠫⠊⠑⠎⠀⠜⠑⠀⠝⠀⠌⠥⠙⠊⠫⠀⠆⠉⠀⠮⠽<br>⠀⠺⠀⠝⠀⠍⠁⠅⠑⠀⠍⠐⠕⠽⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠜⠑⠀⠞⠺⠕⠀⠎⠊⠛⠝⠊⠋⠊⠉⠁⠝⠞⠀⠊⠙⠂⠎⠀⠱<br>⠀⠔⠞⠻⠁⠉⠞⠀⠔⠀⠹⠀⠩⠕⠗⠞⠀⠑⠎⠎⠁⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠉⠕⠇⠙⠀⠯⠀⠦⠮⠀⠉⠕⠇⠙⠴</label><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠋⠇⠥⠊⠙⠀⠔⠞⠁⠅⠑⠀⠅⠊⠇⠇⠎⠀⠮⠀⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙</label><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠎⠉⠊⠰⠑⠀⠲⠏⠗⠕⠧⠑⠎⠀⠕⠗⠀⠓⠁⠎⠀⠇⠇⠀⠞⠕⠀⠎⠁⠽<br>⠀⠁⠃⠀⠕⠇⠙⠀⠓⠕⠍⠑⠀⠗⠑⠍⠫⠊⠑⠎</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠧⠊⠞⠁⠍⠔⠀⠰⠠⠉⠀⠯⠀⠵⠔⠉</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠊⠎⠀⠝⠀⠁⠀⠋⠁⠉⠞⠕⠗⠀⠉⠕⠍⠏⠇⠊⠉⠁⠞⠬⠀⠮<br>⠀⠥⠎⠑⠀⠷⠀⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠀⠿⠀⠞⠗⠂⠞⠬⠀⠁⠀⠉⠕⠍⠍⠕⠝⠀⠉⠕⠇⠙⠲</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠀⠸⠉⠀⠉⠥⠗⠑⠀⠮⠀⠉⠕⠍⠍⠕⠝<br>⠀⠉⠕⠇⠙⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠀⠍⠁⠽⠀⠝⠀⠉⠥⠗⠑⠀⠁⠀⠉⠕⠇⠙⠂<br>⠀⠃⠀⠐⠎⠀⠒⠙⠊⠰⠝⠎⠀⠁⠒⠕⠍⠏⠁⠝⠽⠬⠀⠮⠀⠉⠕⠇⠙⠀⠉<br>⠀⠆⠀⠞⠗⠂⠞⠫⠀⠾⠀⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠏⠀⠗⠑⠟⠥⠑⠌⠀⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠀⠱⠢⠀⠮⠽⠀⠓⠀⠁<br>⠀⠉⠕⠇⠙⠀⠆⠉⠀⠮⠽⠀⠙⠀⠝⠀⠐⠅⠀⠞⠀⠮⠽⠀⠙⠀⠝⠀⠐⠺⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠕⠧⠻⠀⠥⠎⠑⠀⠷⠀⠁⠝⠞⠊⠃⠊⠕⠞⠊⠉⠎⠀⠉⠀⠗⠫⠥⠉⠑<br>⠀⠸⠮⠀⠑⠖⠑⠉⠞⠊⠧⠑⠰⠎⠀⠔⠀⠕⠮⠗⠀⠎⠊⠞⠥⠁⠰⠝⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠍⠂⠝⠬⠀⠷⠀⠮⠀⠘⠺⠀⠦⠞⠗⠂⠞⠰⠞⠴⠀⠵⠀⠹⠀⠑⠎⠎⠁⠽<br>⠀⠥⠝⠋⠕⠇⠙⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠁⠀⠉⠥⠗⠑</label><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠁⠀⠆⠓⠁⠧⠊⠕⠗</label><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠁⠀⠍⠫⠊⠉⠁⠰⠝</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠁⠀⠺⠁⠽⠀⠞⠕⠀⠗⠫⠥⠉⠑⠀⠎⠽⠍⠏⠞⠕⠍⠎</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠷⠀⠹⠀⠁⠥⠹⠕⠗⠀⠯⠀⠱⠽<br>⠀⠍⠊⠣⠞⠀⠹⠀⠆⠀⠑⠖⠑⠉⠞⠊⠧⠑⠀⠿⠀⠗⠂⠙⠻⠎⠀⠱⠕⠀⠆⠇⠊⠑⠧⠑⠀⠔<br>⠀⠓⠕⠍⠑⠀⠗⠑⠍⠫⠊⠑⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠹⠀⠑⠎⠎⠁⠽⠀⠴⠀⠺⠗⠊⠞⠞⠢⠀⠃⠽⠀⠁⠝<br>⠀⠁⠇⠞⠻⠝⠁⠞⠊⠧⠑⠀⠍⠫⠊⠉⠔⠑⠀⠎⠏⠑⠉⠊⠁⠇⠊⠌⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠹⠀⠑⠎⠎⠁⠽⠀⠊⠎⠀⠺⠗⠊⠞⠞⠢⠀⠋⠀⠁⠀⠎⠉⠊⠢⠞⠊⠋⠊⠉<br>⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠲⠀⠠⠹⠀⠍⠊⠣⠞⠀⠆⠀⠑⠖⠑⠉⠞⠊⠧⠑<br>⠀⠆⠉⠀⠭⠀⠙⠕⠑⠎⠀⠝⠀⠞⠁⠇⠅⠀⠙⠪⠝⠀⠞⠕⠀⠕⠗<br>⠀⠙⠑⠧⠁⠇⠥⠑⠀⠋⠕⠇⠅⠀⠕⠗⠀⠓⠕⠍⠑⠀⠗⠑⠍⠫⠊⠑⠎⠂<br>⠀⠎⠊⠍⠏⠇⠽⠀⠑⠭⠏⠇⠁⠔⠎⠀⠱⠽⠀⠮⠽⠀⠍⠁⠽⠀⠝⠀⠆<br>⠀⠑⠖⠑⠉⠞⠊⠧⠑⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠹⠀⠑⠎⠎⠁⠽⠀⠴⠀⠺⠗⠊⠞⠞⠢⠀⠃⠽⠀⠁⠀⠗⠑⠎⠑⠜⠡⠻⠲<br>⠀⠠⠭⠀⠩⠪⠎⠀⠱⠽⠀⠸⠍⠀⠗⠑⠍⠫⠊⠑⠎⠀⠸⠉⠀⠆⠀⠏⠗⠕⠧⠢<br>⠀⠞⠕⠀⠆⠀⠥⠎⠑⠰⠇⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠹⠀⠑⠎⠎⠁⠽⠀⠊⠎⠀⠒⠧⠔⠉⠬⠀⠆⠉⠀⠐⠑⠽⠐⠕<br>⠀⠆⠇⠊⠑⠧⠑⠎⠀⠔⠀⠎⠉⠊⠰⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

@@ -1,0 +1,453 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjE0OTA0NzExODU3Nzg2MDM1JTJDJTIydyUyMiUzQTEyODAlMkMlMjJoJTIyJTNBNzIwJTJDJTIyaiUyMiUzQTcyMCUyQyUyMmUlMjIlM0ExMjgwJTJDJTIybCUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGYnJhaWxsZWJyYWluLmFwaHRlY2gub3JnJTJGdWViZmElMkZwcmFjdGljZSUyRjEyX2xwX2Fzc2Vzc21lbnRfZl9ibGFja19kZWF0aCUyMiUyQyUyMnIlMjIlM0ElMjIlMjIlMkMlMjJrJTIyJTNBMjQlMkMlMjJuJTIyJTNBJTIyVVRGLTglMjIlMkMlMjJvJTIyJTNBLTU0MCUyQyUyMnElMjIlM0ElNUIlNUQlN0Q="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="Bwy206O5vEvzdaRt6qYWuE6kLnAtJhrySmtlBTZM">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"Bwy206O5vEvzdaRt6qYWuE6kLnAtJhrySmtlBTZM"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="26946ee7-6795-4a55-9842-b3a9797d413c">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="26946ee7-6795-4a55-9842-b3a9797d413c";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Black Death
+
+ATOS 12.22</h1>
+
+<p>Word Count: 961</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹⠀⠴⠀⠐⠕⠀⠷⠀⠮⠀⠍⠕⠌⠀⠙⠑⠧⠁⠌⠁⠞⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠯⠑⠍⠊⠉⠎⠀⠔⠀⠓⠥⠍⠁⠝⠀⠓⠊⠌⠕⠗⠽⠂⠀⠗⠑⠎⠥⠇⠞⠬⠀⠔⠀⠮⠀⠙⠂⠹⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠁⠝⠀⠑⠌⠊⠍⠁⠞⠫⠀⠼⠛⠑⠀⠞⠕⠀⠼⠃⠚⠚⠀⠍⠊⠇⠇⠊⠕⠝⠀⠏⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠂⠅⠬⠀⠔⠀⠠⠑⠥⠗⠕⠏⠑⠀⠔⠀⠮⠀⠽⠑⠜⠎⠀⠼⠁⠉⠙⠋⠤⠼⠑⠉⠲⠀⠠⠁⠇⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠮⠀⠶⠀⠎⠐⠑⠁⠇⠀⠉⠕⠍⠏⠑⠞⠬⠀⠮⠕⠗⠊⠑⠎⠀⠵⠀⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠞⠊⠕⠇⠕⠛⠽⠀⠷⠀⠮⠀⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹⠂⠀⠁⠝⠁⠇⠽⠎⠊⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠙⠝⠁⠀⠋⠀⠧⠊⠉⠞⠊⠍⠎⠀⠔⠀⠝⠕⠗⠮⠗⠝⠀⠯⠀⠎⠳⠮⠗⠝⠀⠠⠑⠥⠗⠕⠏⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠃⠇⠊⠩⠫⠀⠔⠀⠼⠃⠚⠁⠚⠀⠯⠀⠼⠃⠚⠁⠁⠀⠔⠙⠊⠉⠁⠞⠑⠎⠀⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠹⠕⠛⠢⠀⠗⠑⠎⠏⠕⠝⠎⠊⠃⠇⠑⠀⠴⠀⠮⠀⠠⠽⠻⠎⠔⠊⠁⠀⠏⠑⠌⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠉⠞⠻⠊⠥⠍⠂⠀⠏⠗⠕⠃⠁⠃⠇⠽⠀⠉⠁⠥⠎⠬⠀⠎⠐⠑⠁⠇⠀⠿⠍⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠇⠁⠛⠥⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹⠀⠊⠎⠀⠹⠐⠳⠀⠞⠕⠀⠓⠀⠕⠗⠊⠛⠔⠁⠞⠫⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠜⠊⠙⠀⠏⠇⠁⠔⠎⠀⠷⠀⠉⠢⠞⠗⠁⠇⠀⠠⠁⠎⠊⠁⠂⠀⠐⠱⠀⠭⠀⠮⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠁⠧⠑⠇⠇⠫⠀⠁⠇⠰⠛⠀⠮⠀⠠⠎⠊⠇⠅⠀⠠⠗⠕⠁⠙⠂⠀⠗⠂⠡⠬⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠗⠊⠍⠑⠁⠀⠃⠽⠀⠼⠁⠉⠙⠉⠲⠀⠠⠮⠀⠏⠇⠁⠛⠥⠑⠀⠲⠂⠎⠑⠂⠀⠉⠁⠥⠎⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠽⠀⠠⠽⠻⠎⠔⠊⠁⠀⠏⠑⠌⠊⠎⠂⠀⠊⠎⠀⠉⠕⠍⠍⠕⠝⠇⠽⠀⠏⠗⠑⠎⠢⠞⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠏⠥⠇⠁⠰⠝⠎⠀⠷⠀⠋⠇⠂⠎⠀⠉⠜⠗⠊⠫⠀⠃⠽⠀⠛⠗⠨⠙⠀⠗⠕⠙⠢⠞⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠉⠇⠥⠙⠬⠀⠍⠜⠍⠕⠞⠎⠂⠀⠔⠀⠧⠜⠊⠳⠎⠀⠜⠂⠎⠀⠔⠉⠇⠥⠙⠬⠀⠍⠡⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠎⠊⠁⠀⠯⠀⠠⠁⠋⠗⠊⠉⠁⠲⠀⠠⠛⠗⠁⠧⠑⠎⠀⠔⠀⠠⠅⠽⠗⠛⠊⠵⠌⠁⠝⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠎⠉⠗⠊⠏⠰⠝⠎⠀⠗⠑⠋⠻⠗⠬⠀⠞⠕⠀⠏⠇⠁⠛⠥⠑⠀⠯⠀⠜⠑⠀⠹⠐⠳⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠽⠀⠸⠍⠀⠑⠏⠊⠙⠑⠍⠊⠕⠇⠕⠛⠊⠌⠎⠀⠞⠕⠀⠍⠜⠅⠀⠮⠀⠳⠞⠃⠗⠂⠅⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠏⠊⠙⠑⠍⠊⠉⠂⠀⠋⠀⠱⠀⠭⠀⠉⠙⠀⠑⠁⠎⠊⠇⠽⠀⠓⠀⠎⠏⠗⠂⠙⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠡⠔⠁⠀⠯⠀⠠⠔⠙⠊⠁⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠋⠀⠐⠮⠂⠀⠭⠀⠴⠀⠍⠕⠌⠀⠇⠊⠅⠑⠇⠽⠀⠉⠜⠗⠊⠫⠀⠃⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠕⠗⠊⠢⠞⠁⠇⠀⠗⠁⠞⠀⠋⠇⠂⠎⠀⠇⠊⠧⠬⠀⠕⠝⠀⠮⠀⠃⠇⠁⠉⠅⠀⠗⠁⠞⠎⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠶⠀⠗⠑⠛⠥⠇⠜⠀⠏⠁⠎⠎⠢⠛⠻⠎⠀⠕⠝⠀⠍⠻⠡⠁⠝⠞⠀⠩⠊⠏⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠏⠗⠂⠙⠬⠀⠐⠹⠳⠞⠀⠮⠀⠠⠍⠫⠊⠞⠻⠗⠁⠝⠂⠝⠀⠯⠀⠠⠑⠥⠗⠕⠏⠑⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹⠀⠊⠎⠀⠑⠌⠊⠍⠁⠞⠫⠀⠞⠕⠀⠓⠀⠅⠊⠇⠇⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠉⠚⠤⠼⠋⠚⠨⠴⠀⠷⠀⠠⠑⠥⠗⠕⠏⠑⠄⠎⠀⠞⠕⠞⠁⠇⠀⠏⠕⠏⠥⠇⠁⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠇⠇⠀⠔⠀⠁⠇⠇⠂⠀⠮⠀⠏⠇⠁⠛⠥⠑⠀⠗⠫⠥⠉⠫⠀⠮⠀⠸⠺⠀⠏⠕⠏⠥⠇⠁⠰⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠀⠁⠝⠀⠑⠌⠊⠍⠁⠞⠫⠀⠼⠙⠑⠚⠀⠍⠊⠇⠇⠊⠕⠝⠀⠙⠪⠝⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠉⠑⠚⠤⠼⠉⠛⠑⠀⠍⠊⠇⠇⠊⠕⠝⠀⠔⠀⠮⠀⠼⠁⠙⠞⠓⠀⠉⠢⠞⠥⠗⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠁⠋⠍⠁⠹⠀⠷⠀⠮⠀⠏⠇⠁⠛⠥⠑⠀⠉⠗⠂⠞⠫⠀⠁⠀⠎⠻⠊⠑⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠇⠊⠛⠊⠳⠎⠂⠀⠎⠕⠉⠊⠁⠇⠂⠀⠯⠀⠑⠉⠕⠝⠕⠍⠊⠉⠀⠥⠏⠓⠂⠧⠁⠇⠎⠂⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠓⠀⠏⠗⠷⠨⠙⠀⠑⠖⠑⠉⠞⠎⠀⠕⠝⠀⠮⠀⠉⠳⠗⠎⠑⠀⠷⠀⠠⠑⠥⠗⠕⠏⠂⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠊⠌⠕⠗⠽⠲⠀⠠⠭⠀⠞⠕⠕⠅⠀⠼⠁⠑⠚⠀⠽⠑⠜⠎⠀⠿⠀⠠⠑⠥⠗⠕⠏⠑⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠏⠥⠇⠁⠰⠝⠀⠞⠕⠀⠗⠑⠉⠕⠧⠻⠲⠀⠠⠮⠀⠼⠁⠙⠞⠓⠤⠉⠢⠞⠥⠗⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠻⠥⠏⠰⠝⠀⠷⠀⠮⠀⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹⠀⠸⠓⠀⠁⠀⠙⠗⠁⠌⠊⠉⠀⠑⠖⠑⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠝⠀⠠⠑⠥⠗⠕⠏⠑⠄⠎⠀⠏⠕⠏⠥⠇⠁⠰⠝⠂⠀⠊⠗⠗⠑⠧⠕⠉⠁⠃⠇⠽⠀⠡⠁⠝⠛⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠎⠕⠉⠊⠁⠇⠀⠌⠗⠥⠉⠞⠥⠗⠑⠂⠀⠯⠀⠗⠑⠎⠥⠇⠞⠫⠀⠔⠀⠺⠊⠙⠑⠎⠏⠗⠂⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠻⠎⠑⠉⠥⠰⠝⠀⠷⠀⠍⠔⠕⠗⠊⠞⠊⠑⠎⠀⠎⠡⠀⠵⠀⠠⠚⠑⠺⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠑⠊⠛⠝⠻⠎⠂⠀⠃⠑⠶⠜⠎⠂⠀⠯⠀⠇⠑⠏⠻⠎⠲⠀⠠⠮⠀⠥⠝⠉⠻⠞⠁⠔⠞⠽⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠁⠊⠇⠽⠀⠎⠥⠗⠧⠊⠧⠁⠇⠀⠓⠁⠎⠀⠃⠑⠢⠀⠎⠑⠢⠀⠵⠀⠉⠗⠂⠞⠬⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠢⠻⠁⠇⠀⠍⠕⠕⠙⠀⠷⠀⠍⠕⠗⠃⠊⠙⠰⠽⠂⠀⠔⠋⠇⠥⠢⠉⠬⠀⠏⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠇⠊⠧⠑⠀⠿⠀⠮⠀⠍⠕⠰⠞⠂⠴⠀⠵⠀⠊⠇⠇⠥⠌⠗⠁⠞⠫⠀⠃⠽⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠊⠕⠧⠁⠝⠝⠊⠀⠠⠃⠕⠒⠁⠒⠊⠕⠀⠔⠀⠠⠮⠀⠠⠙⠑⠉⠁⠍⠻⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠼⠁⠉⠑⠉⠐⠜⠲⠀⠠⠮⠀⠊⠍⠏⠕⠗⠞⠨⠑⠀⠷⠀⠓⠽⠛⠊⠢⠑⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠉⠕⠛⠝⠊⠵⠫⠀⠕⠝⠇⠽⠀⠔⠀⠮⠀⠝⠔⠑⠞⠑⠢⠹⠀⠉⠢⠞⠥⠗⠽⠆⠀⠥⠝⠞⠊⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠝⠀⠭⠀⠴⠀⠉⠕⠍⠍⠕⠝⠀⠞⠀⠮⠀⠌⠗⠑⠑⠞⠎⠀⠶⠀⠋⠊⠇⠹⠽⠂⠀⠾⠀⠇⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠊⠍⠁⠇⠎⠀⠷⠀⠁⠇⠇⠀⠎⠕⠗⠞⠎⠀⠜⠨⠙⠀⠯⠀⠓⠥⠍⠁⠝⠀⠏⠜⠁⠎⠊⠞⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠨⠙⠬⠲⠀⠠⠁⠀⠞⠗⠁⠝⠎⠍⠊⠎⠎⠊⠃⠇⠑⠀⠲⠂⠎⠑⠀⠺⠀⠎⠏⠗⠂⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠁⠎⠊⠇⠽⠀⠔⠀⠎⠡⠀⠒⠙⠊⠰⠝⠎⠲⠀⠠⠐⠕⠀⠙⠑⠧⠑⠇⠕⠏⠰⠞⠀⠵⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠥⠇⠞⠀⠷⠀⠮⠀⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹⠀⠴⠀⠮⠀⠑⠌⠁⠃⠇⠊⠩⠰⠞⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠙⠑⠁⠀⠷⠀⠟⠥⠜⠁⠝⠞⠔⠑⠀⠔⠀⠠⠙⠥⠃⠗⠕⠧⠝⠊⠅⠀⠔⠀⠼⠁⠉⠛⠛⠀⠁⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠞⠔⠥⠬⠀⠳⠞⠃⠗⠂⠅⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠍⠫⠊⠑⠧⠁⠇⠀⠏⠀⠉⠁⠇⠇⠫⠀⠮⠀⠉⠁⠞⠁⠌⠗⠕⠏⠓⠑⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠙⠞⠓⠀⠉⠢⠞⠥⠗⠽⠀⠑⠊⠀⠮⠀⠦⠠⠛⠗⠞⠀⠠⠏⠑⠌⠊⠇⠰⠑⠴⠄⠀⠕⠗⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠠⠛⠗⠞⠀⠠⠏⠇⠁⠛⠥⠑⠴⠲⠀⠠⠺⠗⠊⠞⠻⠎⠀⠙⠥⠗⠬⠀⠮⠀⠐⠞⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠇⠁⠛⠥⠑⠀⠗⠑⠋⠻⠗⠫⠀⠞⠕⠀⠮⠀⠑⠧⠢⠞⠀⠵⠀⠮⠀⠦⠠⠛⠗⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠕⠗⠞⠁⠇⠰⠽⠲⠴⠀⠠⠎⠺⠫⠊⠩⠀⠯⠀⠠⠙⠁⠝⠊⠩⠀⠡⠗⠕⠝⠊⠉⠇⠑⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠼⠁⠛⠞⠓⠀⠉⠢⠞⠥⠗⠽⠀⠙⠑⠎⠉⠗⠊⠃⠫⠀⠮⠀⠑⠧⠢⠞⠎⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠃⠇⠁⠉⠅⠴⠀⠿⠀⠮⠀⠋⠌⠀⠐⠞⠂⠀⠝⠀⠞⠕⠀⠙⠑⠎⠉⠗⠊⠃⠑⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠁⠞⠑⠤⠌⠁⠛⠑⠀⠎⠊⠛⠝⠀⠷⠀⠮⠀⠲⠂⠎⠑⠂⠀⠔⠀⠱⠀⠮⠀⠎⠥⠖⠻⠻⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠅⠔⠀⠺⠙⠀⠃⠇⠁⠉⠅⠢⠀⠙⠥⠑⠀⠞⠕⠀⠎⠥⠃⠑⠏⠊⠙⠻⠍⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠍⠕⠗⠗⠓⠁⠛⠑⠎⠀⠐⠣⠃⠗⠕⠅⠢⠀⠃⠇⠕⠕⠙⠀⠧⠑⠎⠊⠇⠎⠀⠐⠥⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠅⠔⠐⠜⠀⠯⠀⠮⠀⠑⠭⠞⠗⠑⠍⠊⠞⠊⠑⠎⠀⠺⠙⠀⠙⠜⠅⠢⠀⠾⠀⠁⠀⠿⠍⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠁⠝⠛⠗⠢⠑⠂⠀⠃⠀⠍⠀⠇⠊⠅⠑⠇⠽⠀⠞⠕⠀⠗⠑⠋⠻⠀⠞⠕⠀⠃⠇⠁⠉⠅⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠢⠎⠑⠀⠷⠀⠛⠇⠥⠍⠀⠕⠗⠀⠙⠗⠂⠙⠰⠇⠀⠯⠀⠞⠕⠀⠙⠢⠕⠞⠑⠀⠮⠀⠞⠻⠗⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠛⠇⠕⠕⠍⠀⠷⠀⠮⠀⠑⠧⠢⠞⠎⠲⠀⠠⠛⠁⠎⠟⠥⠑⠞⠀⠐⠣⠼⠁⠊⠚⠓⠐⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠇⠁⠊⠍⠫⠀⠞⠀⠮⠀⠠⠇⠁⠞⠔⠀⠐⠝⠀⠦⠁⠞⠗⠁⠀⠍⠕⠗⠎⠴⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹⠐⠜⠀⠿⠀⠁⠝⠀⠑⠏⠊⠙⠑⠍⠊⠉⠀⠋⠌⠀⠁⠏⠏⠑⠜⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠍⠕⠙⠻⠝⠀⠐⠞⠎⠀⠔⠀⠼⠁⠋⠉⠁⠀⠔⠀⠁⠀⠃⠕⠕⠅⠀⠕⠝⠀⠠⠙⠁⠝⠊⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠊⠌⠕⠗⠽⠀⠃⠽⠀⠠⠚⠲⠠⠊⠲⠀⠠⠏⠕⠝⠞⠁⠝⠥⠎⠂⠀⠐⠱⠀⠠⠏⠕⠝⠞⠁⠝⠥⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠗⠕⠞⠑⠀⠁⠃⠀⠁⠀⠲⠂⠎⠑⠀⠞⠀⠕⠒⠥⠗⠗⠫⠀⠔⠀⠼⠁⠉⠙⠓⠲⠀⠠⠓⠪⠐⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠁⠎⠟⠥⠑⠞⠀⠙⠳⠃⠞⠫⠀⠞⠀⠠⠏⠕⠝⠞⠁⠝⠥⠎⠀⠴⠀⠗⠑⠋⠻⠗⠬⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠥⠃⠕⠝⠊⠉⠀⠏⠇⠁⠛⠥⠑⠲⠀⠠⠝⠐⠑⠮⠨⠎⠂⠀⠮⠀⠐⠝⠀⠎⠏⠗⠂⠙⠀⠐⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠉⠯⠔⠁⠧⠊⠁⠀⠯⠀⠮⠝⠀⠠⠛⠻⠸⠍⠲⠀⠠⠔⠀⠠⠢⠛⠇⠯⠂⠀⠭⠀⠴⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠞⠊⠇⠀⠼⠁⠓⠃⠉⠀⠞⠀⠮⠀⠍⠫⠊⠑⠧⠁⠇⠀⠑⠏⠊⠙⠑⠍⠊⠉⠀⠴⠀⠋⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠇⠇⠫⠀⠮⠀⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠒⠞⠑⠍⠏⠕⠗⠜⠽⠀⠁⠒⠨⠞⠎⠀⠷⠀⠎⠽⠍⠏⠞⠕⠍⠎⠀⠷⠀⠮⠀⠏⠇⠁⠛⠥⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠷⠞⠢⠀⠧⠜⠊⠫⠀⠕⠗⠀⠊⠍⠏⠗⠑⠉⠊⠎⠑⠲⠀⠠⠮⠀⠍⠕⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠍⠕⠝⠇⠽⠀⠝⠕⠞⠫⠀⠎⠽⠍⠏⠞⠕⠍⠀⠴⠀⠮⠀⠁⠏⠏⠑⠜⠨⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠥⠃⠕⠑⠎⠀⠔⠀⠮⠀⠛⠗⠕⠔⠂⠀⠮⠀⠝⠑⠉⠅⠀⠯⠀⠜⠍⠏⠊⠞⠎⠂⠀⠱⠀⠕⠕⠵⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠎⠀⠯⠀⠃⠇⠫⠀⠱⠢⠀⠕⠏⠢⠫⠲⠀⠠⠘⠮⠀⠃⠥⠃⠕⠑⠎⠀⠎⠏⠗⠂⠙⠀⠁⠉⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠃⠕⠙⠽⠀⠔⠀⠧⠜⠽⠬⠀⠎⠊⠵⠑⠎⠂⠀⠞⠥⠗⠝⠬⠀⠃⠇⠁⠉⠅⠀⠕⠗⠀⠃⠐⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠫⠀⠔⠀⠉⠕⠇⠕⠗⠲⠀⠠⠹⠀⠴⠀⠋⠕⠇⠇⠪⠫⠀⠃⠽⠀⠁⠉⠥⠞⠑⠀⠋⠐⠑⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠕⠍⠊⠞⠬⠀⠷⠀⠃⠇⠕⠕⠙⠲⠀⠠⠍⠕⠌⠀⠧⠊⠉⠞⠊⠍⠎⠀⠙⠊⠫⠀⠞⠺⠕⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠧⠢⠀⠐⠙⠎⠀⠁⠋⠀⠔⠊⠞⠊⠁⠇⠀⠔⠋⠑⠉⠰⠝⠲⠀⠠⠙⠁⠧⠊⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠓⠻⠇⠊⠓⠽⠀⠊⠙⠢⠞⠊⠋⠊⠑⠎⠀⠁⠝⠕⠮⠗⠀⠏⠕⠞⠢⠞⠊⠁⠇⠀⠎⠊⠛⠝⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠏⠇⠁⠛⠥⠑⠒⠀⠋⠗⠑⠉⠅⠇⠑⠤⠇⠀⠎⠏⠕⠞⠎⠀⠯⠀⠗⠁⠩⠑⠎⠀⠱⠀⠉⠙⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠥⠎⠫⠀⠃⠽⠀⠋⠇⠑⠁⠤⠃⠊⠞⠑⠎⠲⠀⠠⠐⠎⠀⠁⠒⠨⠞⠎⠂⠀⠇⠀⠞⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠳⠊⠎⠀⠠⠓⠑⠽⠇⠊⠛⠢⠂⠀⠁⠀⠍⠥⠎⠊⠉⠊⠁⠝⠀⠔⠀⠠⠁⠧⠊⠛⠝⠕⠝⠀⠱⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠫⠀⠷⠀⠮⠀⠏⠇⠁⠛⠥⠑⠀⠔⠀⠼⠁⠉⠙⠓⠂⠀⠝⠕⠞⠫⠀⠁⠀⠲⠞⠔⠉⠞⠀⠿⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠲⠂⠎⠑⠀⠱⠀⠔⠋⠑⠉⠞⠫⠀⠮⠀⠇⠥⠝⠛⠎⠀⠯⠀⠇⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠏⠊⠗⠁⠞⠕⠗⠽⠀⠏⠗⠕⠃⠇⠑⠍⠎⠀⠯⠀⠱⠀⠊⠎⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠙⠢⠞⠊⠋⠊⠫⠀⠾⠀⠏⠝⠑⠥⠍⠕⠝⠊⠉⠀⠏⠇⠁⠛⠥⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠍⠀⠗⠑⠉⠢⠞⠇⠽⠀⠕⠮⠗⠀⠿⠍⠎⠀⠷⠀⠏⠇⠁⠛⠥⠑⠀⠓⠀⠃⠑⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠇⠊⠉⠁⠞⠫⠀⠾⠀⠎⠽⠍⠏⠞⠕⠍⠎⠀⠔⠉⠇⠥⠙⠬⠀⠋⠐⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠚⠚⠤⠼⠁⠚⠋⠀⠘⠚⠠⠋⠂⠀⠓⠂⠙⠁⠡⠑⠎⠂⠀⠏⠁⠔⠰⠇⠀⠁⠡⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠚⠕⠔⠞⠎⠂⠀⠝⠁⠥⠎⠑⠁⠀⠯⠀⠧⠕⠍⠊⠞⠬⠂⠀⠯⠀⠁⠀⠛⠢⠻⠁⠇⠀⠋⠑⠑⠇⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠍⠁⠇⠁⠊⠎⠑⠲⠀⠠⠇⠑⠋⠞⠀⠥⠝⠞⠗⠂⠞⠫⠂⠀⠷⠀⠘⠹⠀⠞⠀⠒⠞⠗⠁⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠃⠥⠃⠕⠝⠊⠉⠀⠏⠇⠁⠛⠥⠑⠂⠀⠼⠓⠚⠀⠏⠻⠉⠢⠞⠀⠙⠊⠑⠀⠾⠔⠀⠑⠊⠣⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠙⠎⠲⠀⠠⠏⠝⠑⠥⠍⠕⠝⠊⠉⠀⠏⠇⠁⠛⠥⠑⠀⠓⠁⠎⠀⠁⠀⠍⠕⠗⠞⠁⠇⠰⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠁⠞⠑⠀⠷⠀⠼⠊⠚⠀⠞⠕⠀⠼⠊⠑⠀⠏⠻⠉⠢⠞⠲⠀⠠⠎⠽⠍⠏⠞⠕⠍⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠉⠇⠥⠙⠑⠀⠋⠐⠑⠂⠀⠉⠳⠣⠂⠀⠯⠀⠃⠇⠕⠕⠙⠤⠞⠬⠫⠀⠎⠏⠥⠞⠥⠍⠲⠀⠠⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠲⠂⠎⠑⠀⠏⠗⠕⠛⠗⠑⠎⠎⠑⠎⠂⠀⠎⠏⠥⠞⠥⠍⠀⠆⠉⠕⠍⠑⠎⠀⠋⠗⠑⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠇⠪⠬⠀⠯⠀⠃⠐⠗⠀⠗⠫⠲⠀⠠⠎⠑⠏⠞⠊⠉⠑⠍⠊⠉⠀⠏⠇⠁⠛⠥⠑⠀⠊⠎⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠂⠌⠀⠉⠕⠍⠍⠕⠝⠀⠷⠀⠮⠀⠹⠗⠑⠑⠀⠿⠍⠎⠂⠀⠾⠀⠁⠀⠍⠕⠗⠞⠁⠇⠰⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠁⠞⠑⠀⠝⠑⠜⠀⠼⠁⠚⠚⠨⠴⠲⠀⠠⠎⠽⠍⠏⠞⠕⠍⠎⠀⠜⠑⠀⠓⠊⠣⠀⠋⠐⠑⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠗⠏⠇⠑⠀⠎⠅⠔⠀⠏⠁⠞⠡⠑⠎⠲⠀⠠⠔⠀⠉⠁⠎⠑⠎⠀⠷⠀⠏⠝⠑⠥⠍⠕⠝⠊⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠐⠏⠊⠉⠥⠇⠜⠇⠽⠀⠎⠑⠏⠞⠊⠉⠑⠍⠊⠉⠀⠏⠇⠁⠛⠥⠑⠀⠮⠀⠏⠗⠕⠛⠗⠑⠎⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠲⠂⠎⠑⠀⠊⠎⠀⠎⠀⠗⠁⠏⠊⠙⠀⠞⠀⠐⠮⠀⠺⠙⠀⠷⠞⠢⠀⠆⠀⠝⠕⠀⠐⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠀⠮⠀⠙⠑⠧⠑⠇⠕⠏⠰⠞⠀⠷⠀⠮⠀⠢⠇⠜⠛⠫⠀⠇⠽⠍⠏⠓⠀⠝⠕⠙⠑⠎⠀⠞⠀⠶<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠕⠞⠫⠀⠵⠀⠃⠥⠃⠕⠑⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠮⠀⠓⠀⠃⠑⠢⠀⠝⠥⠍⠻⠳⠎⠀⠳⠞⠃⠗⠂⠅⠎⠀⠷⠀⠏⠇⠁⠛⠥⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠉⠥⠗⠗⠬⠀⠕⠒⠁⠨⠝⠁⠇⠇⠽⠀⠔⠀⠠⠑⠥⠗⠕⠏⠑⠀⠥⠝⠞⠊⠇⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠊⠞⠓⠀⠉⠢⠞⠥⠗⠽⠲⠀⠠⠐⠮⠀⠊⠎⠀⠐⠎⠀⠒⠞⠗⠕⠧⠻⠎⠽⠀⠕⠧⠻⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠙⠢⠞⠰⠽⠀⠷⠀⠮⠀⠲⠂⠎⠑⠂⠀⠃⠀⠔⠀⠭⠎⠀⠧⠊⠗⠥⠇⠢⠞⠀⠿⠍⠂⠀⠁⠋⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠗⠞⠀⠠⠏⠇⠁⠛⠥⠑⠀⠷⠀⠠⠍⠜⠎⠑⠊⠇⠇⠑⠀⠔⠀⠼⠁⠛⠃⠚⠤⠼⠃⠃⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠗⠞⠀⠠⠏⠇⠁⠛⠥⠑⠀⠷⠀⠼⠁⠛⠉⠓⠀⠐⠣⠱⠀⠓⠊⠞⠀⠠⠑⠁⠌⠻⠝⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠑⠥⠗⠕⠏⠑⠐⠜⠂⠀⠯⠀⠮⠀⠠⠗⠥⠎⠎⠊⠁⠝⠀⠏⠇⠁⠛⠥⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠛⠛⠚⠤⠼⠁⠛⠛⠃⠂⠀⠭⠀⠎⠑⠑⠍⠎⠀⠞⠕⠀⠓⠀⠛⠗⠁⠙⠥⠁⠇⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠁⠏⠏⠑⠜⠫⠀⠋⠀⠠⠑⠥⠗⠕⠏⠑⠲⠀⠠⠃⠽⠀⠮⠀⠑⠜⠇⠽⠀⠼⠁⠊⠞⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠢⠞⠥⠗⠽⠂⠀⠐⠣⠮⠀⠼⠁⠓⠚⠚⠄⠎⠂⠐⠜⠀⠮⠀⠹⠗⠂⠞⠀⠷⠀⠏⠇⠁⠛⠥⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠓⠀⠙⠊⠍⠔⠊⠩⠫⠂⠀⠃⠀⠭⠀⠴⠀⠟⠅⠇⠽⠀⠗⠑⠏⠇⠁⠉⠫⠀⠃⠽⠀⠁⠀⠝⠑⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠂⠎⠑⠒⠀⠮⠀⠠⠁⠎⠊⠁⠞⠊⠉⠀⠡⠕⠇⠻⠁⠀⠴⠀⠮⠀⠋⠌⠀⠷⠀⠎⠐⠑⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠕⠇⠻⠁⠀⠏⠯⠑⠍⠊⠉⠎⠀⠞⠕⠀⠎⠺⠑⠑⠏⠀⠐⠹⠀⠠⠁⠎⠊⠁⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠑⠥⠗⠕⠏⠑⠀⠙⠥⠗⠬⠀⠮⠀⠼⠁⠊⠞⠓⠀⠯⠀⠼⠃⠚⠞⠓⠀⠉⠢⠞⠥⠗⠊⠑⠎⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(961)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_f_black_death.brl', ',black ,d1?~  ,s\\rce3 ,wikip$ia~  ,! ,black ,d1? 0 &quot;o ( ! mo/ deva/at+~p&amp;emics 9 human hi/ory1 result+ 9 ! d1?s~( an e/imat$ #ge to #bjj million p &amp;~p1k+ 9 ,europe 9 ! ye&gt;s #acdf-#ec4 ,al?~&quot;! 7 s&quot;eal compet+ !ories z to !~etiology ( ! ,black ,d1?1 analysis (~,,dna f victims 9 nor!rn &amp; s\\!rn ,europe~publi%$ 9 #bjaj &amp; #bjaa 9dicates t !~pa?og5 responsible 0 ! ,y]s9ia pe/is~bact]ium1 probably caus+ s&quot;eal =ms (~plague4~  ,! ,black ,d1? is ?&quot;\\ to h orig9at$ 9~! &gt;id pla9s ( c5tral ,asia1 &quot;: x !n~travell$ al;g ! ,silk ,road1 r1*+ !~,crimea by #acdc4 ,! plague 41se1 caus$~by ,y]s9ia pe/is1 is commonly pres5t 9~popula;ns ( fl1s c&gt;ri$ by gr.d rod5ts1~9clud+ m&gt;mots1 9 v&gt;i\\s &gt;1s 9clud+ m* (~,asia &amp; ,africa4 ,graves 9 ,kyrgiz/an h~9scrip;ns ref]r+ to plague &amp; &gt;e ?&quot;\\  ~by _m epidemiologi/s to m&gt;k ! \\tbr1k ( !~epidemic1 f : x cd easily h spr1d to~,*9a &amp; ,9dia4~  ,f &quot;!1 x 0 mo/ likely c&gt;ri$ by~,ori5tal rat fl1s liv+ on ! black rats t~7 regul&gt; pass5g]s on m]*ant %ips4~,spr1d+ &quot;?\\t ! ,m$it]ran1n &amp; ,europe1 !~,black ,d1? is e/imat$ to h kill$~#cj-#fj.0 ( ,europe\'s total popula;n4~,all 9 all1 ! plague r$uc$ ! _w popula;n~f an e/imat$ #dej million d[n to~#cej-#cge million 9 ! #adth c5tury4~  ,! afma? ( ! plague cr1t$ a s]ies (~religi\\s1 social1 &amp; economic uph1vals1 :~_h pr(.d e6ects on ! c\\rse ( ,europ1n~hi/ory4 ,x took #aej ye&gt;s = ,europe\'s~popula;n to recov]4 ,! #adth-c5tury~]up;n ( ! ,black ,d1? _h a dra/ic e6ect~on ,europe\'s popula;n1 irrevocably *ang+~! social /ructure1 &amp; result$ 9 widespr1d~p]secu;n ( m9orities s* z ,jews1~=eign]s1 be7&gt;s1 &amp; lep]s4 ,! unc]ta9ty (~daily survival has be5 se5 z cr1t+ a~g5]al mood ( morbid;y1 9flu5c+ p to~8live = ! mo;t10 z illu/rat$ by       ~,giovanni ,bo3a3io 9 ,! ,decam]on~&quot;&lt;#acec&quot;&gt;4 ,! import.e ( hygi5e 0~recogniz$ only 9 ! n9ete5? c5tury2 until~!n x 0 common t ! /reets 7 fil?y1 ) live~animals ( all sorts &gt;.d &amp; human p&gt;asites~ab.d+4 ,a transmissible 41se w spr1d~easily 9 s* 3di;ns4 ,&quot;o develop;t z a~result ( ! ,black ,d1? 0 ! e/abli%;t ( !~idea ( qu&gt;ant9e 9 ,dubrovnik 9 #acgg af~3t9u+ \\tbr1ks4~  ,m$ieval p call$ ! cata/rophe ( !~#adth c5tury ei ! 8,grt ,pe/il;e0\' or !~8,grt ,plague04 ,writ]s dur+ ! &quot;t ( !~plague ref]r$ to ! ev5t z ! 8,grt~,mortal;y40 ,sw$i% &amp; ,dani% *ronicles (~! #agth c5tury describ$ ! ev5ts z~8black0 = ! f/ &quot;t1 n to describe !~late-/age sign ( ! 41se1 9 : ! su6]]\'s~sk9 wd black5 due to subepid]mal~hemorrhages &quot;&lt;brok5 blood vesils &quot;u !~sk9&quot;&gt; &amp; ! extremities wd d&gt;k5 ) a =m (~gangr5e1 b m likely to ref] to black 9 !~s5se ( glum or dr1d;l &amp; to d5ote ! t]ror~&amp; gloom ( ! ev5ts4 ,gasquet &quot;&lt;#aijh&quot;&gt;~claim$ t ! ,lat9 &quot;n 8atra mors0       ~&quot;&lt;,black ,d1?&quot;&gt; = an epidemic f/ appe&gt;$~9 mod]n &quot;ts 9 #afca 9 a book on ,dani%~hi/ory by ,j4,i4 ,pontanus1 &quot;: ,pontanus~wrote ab a 41se t o3urr$ 9 #acdh4 ,h[&quot;e1~,gasquet d\\bt$ t ,pontanus 0 ref]r+ to~bubonic plague4 ,n&quot;e!.s1 ! &quot;n spr1d &quot;?~,sc&amp;9avia &amp; !n ,g]_m4 ,9 ,5gl&amp;1 x 0 n~until #ahbc t ! m$ieval epidemic 0 f/~call$ ! ,black ,d1?4~  ,3tempor&gt;y a3.ts ( symptoms ( ! plague~&gt;e (t5 v&gt;i$ or imprecise4 ,! mo/~commonly not$ symptom 0 ! appe&gt;.e (~buboes 9 ! gro91 ! neck &amp; &gt;mpits1 : ooz$~pus &amp; bl$ :5 op5$4 ,^! buboes spr1d acr~! body 9 v&gt;y+ sizes1 turn+ black or b&quot;r~r$ 9 color4 ,? 0 foll[$ by acute f&quot;e &amp;~vomit+ ( blood4 ,mo/ victims di$ two to~sev5 &quot;ds af 9itial 9fec;n4 ,david~,h]lihy id5tifies ano!r pot5tial sign (~! plague3 freckle-l spots &amp; ra%es : cd 2~caus$ by flea-bites4 ,&quot;s a3.ts1 l t (~,l\\is ,heylig51 a musician 9 ,avignon :o~di$ ( ! plague 9 #acdh1 not$ a 4t9ct =m~( ! 41se : 9fect$ ! lungs &amp; l$ to~respiratory problems &amp; : is           ~id5tifi$ ) pneumonic plague4~  ,m rec5tly o!r =ms ( plague h be5~implicat$ ) symptoms 9clud+ f&quot;e (~#ajj-#ajf ^j,f1 h1da*es1 pa9;l a*+~jo9ts1 nausea &amp; vomit+1 &amp; a g5]al feel+~( malaise4 ,left untr1t$1 ( ^? t 3tract~! bubonic plague1 #hj p]c5t die )9 ei&lt;t~&quot;ds4 ,pneumonic plague has a mortal;y~rate ( #ij to #ie p]c5t4 ,symptoms~9clude f&quot;e1 c\\&lt;1 &amp; blood-t+$ sputum4 ,z~! 41se progresses1 sputum 2comes free~fl[+ &amp; b&quot;r r$4 ,septicemic plague is !~l1/ common ( ! ?ree =ms1 ) a mortal;y~rate ne&gt; #ajj.04 ,symptoms &gt;e hi&lt; f&quot;es &amp;~purple sk9 pat*es4 ,9 cases ( pneumonic~&amp; &quot;picul&gt;ly septicemic plague ! progress~( ! 41se is s rapid t &quot;! wd (t5 2 no &quot;t~= ! develop;t ( ! 5l&gt;g$ lymph nodes t 7~not$ z buboes4~  ,&quot;! h be5 num]\\s \\tbr1ks ( plague~recurr+ o3a.nally 9 ,europe until !~#aith c5tury4 ,&quot;! is &quot;s 3trov]sy ov] !~id5t;y ( ! 41se1 b 9 xs virul5t =m1 af !~,grt ,plague ( ,m&gt;seille 9 #agbj-#bb1 !~,grt ,plague ( #agch &quot;&lt;: hit ,ea/]n   ~,europe&quot;&gt;1 &amp; ! ,russian plague (~#aggj-#aggb1 x seems to h gradually~4appe&gt;$ f ,europe4 ,by ! e&gt;ly #aith~c5tury1 &quot;&lt;! #ahjj\'s1&quot;&gt; ! ?r1t ( plague~_h dim9i%$1 b x 0 qkly replac$ by a new~41se3 ! ,asiatic *ol]a 0 ! f/ ( s&quot;eal~*ol]a p&amp;emics to sweep &quot;? ,asia &amp;~,europe dur+ ! #aith &amp; #bjth c5turies4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_f_black_death.txt', 'Black Death~   Source: Wikipedia~  The Black Death was one of the most devastating pandemics in human history, resulting in the deaths of an estimated 75 to 200 million people and peaking in Europe in the years 1346–53. Although there were several competing theories as to the etiology of the Black Death, analysis of DNA from victims in northern and southern Europe published in 2010 and 2011 indicates that the pathogen responsible was the Yersinia pestis bacterium, probably causing several forms of plague.~  The Black Death is thought to have originated in the arid plains of central Asia, where it then travelled along the Silk Road, reaching the Crimea by 1343. The plague disease, caused by Yersinia pestis, is commonly present in populations of fleas carried by ground rodents, including marmots, in various areas including much of Asia and Africa. Graves in Kyrgizstan have inscriptions referring to plague and are thought by many epidemiologists to mark the outbreak of the epidemic, from which it could easily have spread to China and India. ~  From there, it was most likely carried by Oriental rat fleas living on the black rats that were regular passengers on merchant ships. Spreading throughout the Mediterranean and Europe, the Black Death is estimated to have killed 30–60% of Europe\'s total population. All in all, the plague reduced the world population from an estimated 450 million down to 350–375 million in the 14th century.~  The aftermath of the plague created a series of religious, social, and economic upheavals, which had profound effects on the course of European history. It took 150 years for Europe\'s population to recover. The 14th-century eruption of the Black Death had a drastic effect on Europe\'s population, irrevocably changing the social structure, and resulted in widespread persecution of minorities such as Jews, foreigners, beggars, and lepers. The uncertainty of daily survival has been seen as creating a general mood of morbidity, influencing people to &quot;live for the moment,&quot; as illustrated by Giovanni Boccaccio in The Decameron (1353). The importance of hygiene was recognized only in the nineteenth century; until then it was common that the streets were filthy, with live animals of all sorts around and human parasites abounding. A transmissible disease will spread easily in such conditions. One development as a result of the Black Death was the establishment of the idea of quarantine in Dubrovnik in 1377 after continuing outbreaks.~  Medieval people called the catastrophe of the 14th century either the &quot;Great Pestilence&quot;\' or the &quot;Great Plague&quot;. Writers during the time of the plague referred to the event as the &quot;Great Mortality.&quot; Swedish and Danish chronicles of the 17th century described the events as &quot;black&quot; for the first time, not to describe the late-stage sign of the disease, in which the sufferer\'s skin would blacken due to subepidermal hemorrhages (broken blood vesils under the skin) and the extremities would darken with a form of gangrene, but more likely to refer to black in the sense of glum or dreadful and to denote the terror and gloom of the events. Gasquet (1908) claimed that the Latin name &quot;atra mors&quot; (Black Death) for an epidemic first appeared in modern times in 1631 in a book on Danish history by J.I. Pontanus, where Pontanus wrote about a disease that occurred in 1348. However, Gasquet doubted that Pontanus was referring to bubonic plague. Nevertheless, the name spread through Scandinavia and then Germany. In England, it was not until 1823 that the medieval epidemic was first called the Black Death. ~  Contemporary accounts of symptoms of the plague are often varied or imprecise. The most commonly noted symptom was the appearance of buboes in the groin, the neck and armpits, which oozed pus and bled when opened. These buboes spread across the body in varying sizes, turning black or bright red in color. This was followed by acute fever and vomiting of blood. Most victims died two to seven days after initial infection. David Herlihy identifies another potential sign of the plague: freckle-like spots and rashes which could be caused by flea-bites. Some accounts, like that of Louis Heyligen, a musician in Avignon who died of the plague in 1348, noted a distinct form of the disease which infected the lungs and led to respiratory problems and which is identified with pneumonic plague.~  More recently other forms of plague have been implicated with symptoms including fever of 100–106 °F, headaches, painful aching joints, nausea and vomiting, and a general feeling of malaise. Left untreated, of those that contract the bubonic plague, 80 percent die within eight days. Pneumonic plague has a mortality rate of 90 to 95 percent. Symptoms include fever, cough, and blood-tinged sputum. As the disease progresses, sputum becomes free flowing and bright red. Septicemic plague is the least common of the three forms, with a mortality rate near 100%. Symptoms are high fevers and purple skin patches. In cases of pneumonic and particularly septicemic plague the progress of the disease is so rapid that there would often be no time for the development of the enlarged lymph nodes that were noted as buboes.~  There have been numerous outbreaks of plague recurring occasionally in Europe until the 19th century. There is some controversy over the identity of the disease, but in its virulent form, after the Great Plague of Marseille in 1720–22, the Great Plague of 1738 (which hit Eastern Europe), and the Russian plague of 1770-1772, it seems to have gradually disappeared from Europe. By the early 19th century, (the 1800\'s,) the threat of plague had diminished, but it was quickly replaced by a new disease: the Asiatic cholera was the first of several cholera pandemics to sweep through Asia and Europe during the 19th and 20th centuries.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>Black Death</p><p style="text-indent: 1.5em;">   Source: Wikipedia</p><p style="text-indent: 1.5em;">  The Black Death was one of the most devastating pandemics in human history, resulting in the deaths of an estimated 75 to 200 million people and peaking in Europe in the years 1346–53. Although there were several competing theories as to the etiology of the Black Death, analysis of DNA from victims in northern and southern Europe published in 2010 and 2011 indicates that the pathogen responsible was the Yersinia pestis bacterium, probably causing several forms of plague.</p><p style="text-indent: 1.5em;">  The Black Death is thought to have originated in the arid plains of central Asia, where it then travelled along the Silk Road, reaching the Crimea by 1343. The plague disease, caused by Yersinia pestis, is commonly present in populations of fleas carried by ground rodents, including marmots, in various areas including much of Asia and Africa. Graves in Kyrgizstan have inscriptions referring to plague and are thought by many epidemiologists to mark the outbreak of the epidemic, from which it could easily have spread to China and India. </p><p style="text-indent: 1.5em;">  From there, it was most likely carried by Oriental rat fleas living on the black rats that were regular passengers on merchant ships. Spreading throughout the Mediterranean and Europe, the Black Death is estimated to have killed 30–60% of Europe's total population. All in all, the plague reduced the world population from an estimated 450 million down to 350–375 million in the 14th century.</p><p style="text-indent: 1.5em;">  The aftermath of the plague created a series of religious, social, and economic upheavals, which had profound effects on the course of European history. It took 150 years for Europe's population to recover. The 14th-century eruption of the Black Death had a drastic effect on Europe's population, irrevocably changing the social structure, and resulted in widespread persecution of minorities such as Jews, foreigners, beggars, and lepers. The uncertainty of daily survival has been seen as creating a general mood of morbidity, influencing people to "live for the moment," as illustrated by Giovanni Boccaccio in The Decameron (1353). The importance of hygiene was recognized only in the nineteenth century; until then it was common that the streets were filthy, with live animals of all sorts around and human parasites abounding. A transmissible disease will spread easily in such conditions. One development as a result of the Black Death was the establishment of the idea of quarantine in Dubrovnik in 1377 after continuing outbreaks.</p><p style="text-indent: 1.5em;">  Medieval people called the catastrophe of the 14th century either the "Great Pestilence"' or the "Great Plague". Writers during the time of the plague referred to the event as the "Great Mortality." Swedish and Danish chronicles of the 17th century described the events as "black" for the first time, not to describe the late-stage sign of the disease, in which the sufferer's skin would blacken due to subepidermal hemorrhages (broken blood vesils under the skin) and the extremities would darken with a form of gangrene, but more likely to refer to black in the sense of glum or dreadful and to denote the terror and gloom of the events. Gasquet (1908) claimed that the Latin name "atra mors" (Black Death) for an epidemic first appeared in modern times in 1631 in a book on Danish history by J.I. Pontanus, where Pontanus wrote about a disease that occurred in 1348. However, Gasquet doubted that Pontanus was referring to bubonic plague. Nevertheless, the name spread through Scandinavia and then Germany. In England, it was not until 1823 that the medieval epidemic was first called the Black Death. </p><p style="text-indent: 1.5em;">  Contemporary accounts of symptoms of the plague are often varied or imprecise. The most commonly noted symptom was the appearance of buboes in the groin, the neck and armpits, which oozed pus and bled when opened. These buboes spread across the body in varying sizes, turning black or bright red in color. This was followed by acute fever and vomiting of blood. Most victims died two to seven days after initial infection. David Herlihy identifies another potential sign of the plague: freckle-like spots and rashes which could be caused by flea-bites. Some accounts, like that of Louis Heyligen, a musician in Avignon who died of the plague in 1348, noted a distinct form of the disease which infected the lungs and led to respiratory problems and which is identified with pneumonic plague.</p><p style="text-indent: 1.5em;">  More recently other forms of plague have been implicated with symptoms including fever of 100–106 °F, headaches, painful aching joints, nausea and vomiting, and a general feeling of malaise. Left untreated, of those that contract the bubonic plague, 80 percent die within eight days. Pneumonic plague has a mortality rate of 90 to 95 percent. Symptoms include fever, cough, and blood-tinged sputum. As the disease progresses, sputum becomes free flowing and bright red. Septicemic plague is the least common of the three forms, with a mortality rate near 100%. Symptoms are high fevers and purple skin patches. In cases of pneumonic and particularly septicemic plague the progress of the disease is so rapid that there would often be no time for the development of the enlarged lymph nodes that were noted as buboes.</p><p style="text-indent: 1.5em;">  There have been numerous outbreaks of plague recurring occasionally in Europe until the 19th century. There is some controversy over the identity of the disease, but in its virulent form, after the Great Plague of Marseille in 1720–22, the Great Plague of 1738 (which hit Eastern Europe), and the Russian plague of 1770-1772, it seems to have gradually disappeared from Europe. By the early 19th century, (the 1800's,) the threat of plague had diminished, but it was quickly replaced by a new disease: the Asiatic cholera was the first of several cholera pandemics to sweep through Asia and Europe during the 19th and 20th centuries.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/12_lp_assessment_f_black_death">
+    <input type="hidden" name="_token" value="Bwy206O5vEvzdaRt6qYWuE6kLnAtJhrySmtlBTZM" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/12_lp_assessment_f_black_death";
+    var resetURL="/uebfa/practice/12_lp_assessment_f_black_death";
+    window.onload = userScore;</script>
+
+
+<h2>Black Death
+
+ATOS 12.22 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠙⠑⠞⠁⠊⠇⠎⠀⠎⠥⠏⠏⠕⠗⠞⠀⠮⠀⠊⠙⠑⠁⠀⠞⠀⠮<br>⠀⠏⠇⠁⠛⠥⠑⠀⠸⠓⠀⠏⠕⠎⠊⠞⠊⠧⠑⠀⠑⠖⠑⠉⠞⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠮⠀⠏⠇⠁⠛⠥⠑⠀⠏⠕⠏⠥⠇⠜⠊⠵⠫⠀⠮⠀⠊⠙⠑⠁⠀⠷<br>⠀⠇⠊⠧⠬⠀⠿⠀⠮⠀⠍⠕⠰⠞⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠮⠀⠏⠇⠁⠛⠥⠑⠀⠴⠀⠗⠑⠎⠏⠕⠝⠎⠊⠃⠇⠑⠀⠿⠀⠮⠀⠊⠙⠑⠁<br>⠀⠷⠀⠟⠥⠜⠁⠝⠞⠔⠬⠀⠕⠗⠀⠀⠊⠎⠕⠇⠁⠞⠬⠀⠎⠊⠉⠅⠀⠯<br>⠀⠔⠋⠑⠉⠞⠊⠳⠎⠀⠏⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠮⠀⠏⠇⠁⠛⠥⠑⠀⠉⠁⠥⠎⠫⠀⠁⠀⠍⠊⠌⠗⠥⠌⠀⠷<br>⠀⠍⠔⠕⠗⠊⠞⠊⠑⠎⠀⠎⠡⠀⠵⠀⠃⠑⠶⠜⠎⠀⠠⠚⠑⠺⠎<br>⠀⠿⠑⠊⠛⠝⠻⠎⠀⠯⠀⠇⠑⠏⠻⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠮⠀⠏⠇⠁⠛⠥⠑⠀⠉⠁⠥⠎⠫⠀⠁⠀⠙⠊⠍⠔⠊⠩⠰⠞⠀⠔⠀⠮<br>⠀⠏⠕⠏⠥⠇⠁⠰⠝⠀⠷⠀⠠⠑⠥⠗⠕⠏⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠙⠑⠞⠁⠊⠇⠎⠀⠙⠕⠑⠎⠀⠠⠠⠝⠀⠒⠞⠗⠊⠃⠥⠞⠑<br>⠀⠞⠕⠀⠮⠀⠊⠙⠑⠁⠀⠷⠀⠓⠪⠀⠮⠀⠏⠇⠁⠛⠥⠑⠀⠎⠏⠗⠂⠙⠲</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠮⠀⠏⠇⠁⠛⠥⠑⠀⠊⠎⠀⠎⠏⠗⠂⠙⠀⠃⠽⠀⠏⠀⠱⠕⠀⠜⠑<br>⠀⠙⠊⠖⠻⠢⠞⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠮⠀⠏⠇⠁⠛⠥⠑⠀⠉⠀⠇⠊⠧⠑⠀⠔⠀⠋⠇⠂⠎⠲</label><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠋⠇⠂⠎⠀⠇⠊⠧⠑⠀⠕⠝⠀⠗⠁⠞⠎⠀⠱⠀⠍⠥⠇⠞⠊⠏⠇⠽⠀⠔<br>⠀⠥⠝⠉⠇⠂⠝⠀⠜⠂⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠗⠁⠞⠎⠀⠌⠪⠀⠁⠺⠁⠽⠀⠕⠝⠀⠩⠊⠏⠎⠲</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠙⠊⠙⠀⠹⠀⠁⠥⠹⠕⠗⠀⠔⠞⠗⠕⠙⠥⠉⠑⠀⠮⠀⠕⠗⠊⠛⠔⠎⠀⠷⠀⠮<br>⠀⠏⠇⠁⠛⠥⠑⠀⠯⠀⠑⠭⠏⠇⠁⠔⠀⠓⠪⠀⠭⠀⠎⠏⠗⠂⠙⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠑⠭⠏⠇⠁⠔⠎⠀⠞⠀⠭⠀⠉⠕⠍⠑⠎⠀⠋<br>⠀⠋⠇⠂⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠩⠪⠎⠀⠞⠀⠮⠀⠏⠇⠁⠛⠥⠑⠀⠎⠏⠗⠂⠙⠎<br>⠀⠱⠢⠀⠎⠊⠉⠅⠀⠗⠁⠞⠎⠀⠛⠑⠞⠀⠕⠝⠀⠩⠊⠏⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠋⠌⠀⠛⠁⠧⠑⠀⠓⠊⠌⠕⠗⠊⠉⠁⠇<br>⠀⠑⠭⠁⠍⠏⠇⠑⠎⠀⠷⠀⠐⠱⠀⠮⠀⠋⠌⠀⠙⠂⠹⠎⠀⠷<br>⠀⠏⠇⠁⠛⠥⠑⠀⠕⠒⠥⠗⠗⠫⠂⠀⠮⠝⠀⠩⠪⠎⠀⠞⠀⠋⠇⠂⠎⠀⠋<br>⠀⠹⠀⠎⠁⠍⠑⠀⠜⠑⠁⠀⠉⠙⠀⠓⠀⠔⠋⠑⠉⠞⠫⠀⠗⠁⠞⠎⠀⠯<br>⠀⠎⠏⠗⠂⠙⠀⠕⠝⠀⠩⠊⠏⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠎⠊⠞⠑⠎⠀⠁⠥⠹⠕⠗⠎⠀⠋⠀⠠⠑⠥⠗⠕⠏⠑<br>⠀⠱⠕⠀⠙⠑⠎⠉⠗⠊⠃⠫⠀⠮⠀⠑⠖⠑⠉⠞⠎⠀⠷⠀⠮<br>⠀⠏⠇⠁⠛⠥⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠐⠹⠳⠞⠀⠮⠀⠑⠎⠎⠁⠽⠀⠮⠀⠁⠥⠹⠕⠗⠀⠥⠎⠑⠎⠀⠏⠓⠗⠁⠎⠑⠎⠀⠎⠡<br>⠀⠵⠀⠦⠀⠠⠮⠀⠠⠃⠇⠁⠉⠅⠀⠠⠙⠂⠹⠀⠊⠎⠀⠹⠐⠳⠀⠞⠕⠀⠓<br>⠀⠕⠗⠊⠛⠔⠁⠞⠫⠴⠀⠕⠗⠀⠦⠁⠒⠨⠞⠎⠀⠷⠀⠎⠽⠍⠏⠞⠕⠍⠎⠀⠷⠀⠮<br>⠀⠏⠇⠁⠛⠥⠑⠀⠜⠑⠀⠷⠞⠢⠀⠧⠜⠊⠫⠀⠕⠗⠀⠊⠍⠏⠗⠑⠉⠊⠎⠑⠴⠀⠠⠱⠽⠂⠀⠯<br>⠀⠱⠁⠞⠀⠞⠐⠕⠀⠙⠕⠑⠎⠀⠭⠀⠎⠑⠞⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠙⠕⠑⠎⠀⠝⠀⠐⠅⠀⠱⠁⠞⠀⠓⠑⠀⠊⠎<br>⠀⠺⠗⠊⠞⠬⠀⠁⠃⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠮⠀⠗⠑⠎⠑⠜⠡⠻⠎⠀⠙⠕⠝⠄⠞⠀⠐⠅⠀⠱⠁⠞⠀⠮⠽⠄⠗⠑<br>⠀⠙⠕⠬⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠊⠎⠀⠹⠐⠳⠰⠇⠀⠯⠀⠉⠗⠂⠞⠊⠧⠑⠲</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠹⠀⠗⠑⠎⠑⠜⠡⠀⠊⠎⠀⠃⠁⠎⠫⠀⠕⠝⠀⠸⠍<br>⠀⠓⠊⠌⠕⠗⠊⠉⠁⠇⠀⠙⠕⠉⠥⠰⠞⠎⠀⠔⠀⠮⠀⠍⠫⠊⠉⠁⠇<br>⠀⠋⠊⠑⠇⠙⠀⠱⠀⠴⠀⠝⠀⠺⠑⠇⠇⠀⠙⠑⠧⠑⠇⠕⠏⠫⠀⠯<br>⠀⠃⠊⠕⠇⠕⠛⠊⠉⠁⠇⠀⠑⠧⠊⠙⠰⠑⠀⠊⠎⠀⠝⠀⠁⠧⠁⠊⠇⠁⠃⠇⠑<br>⠀⠁⠝⠽⠀⠍⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠗⠕⠇⠇⠀⠷⠀⠧⠀⠕⠇⠙⠀⠙⠕⠉⠥⠰⠞⠎⠀⠔⠀⠹<br>⠀⠗⠑⠎⠑⠜⠡⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠕⠇⠙⠀⠙⠕⠉⠥⠰⠞⠎⠀⠉⠀⠆⠀⠺⠗⠰⠛⠲</label><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠕⠇⠙⠀⠙⠕⠉⠥⠰⠞⠎⠀⠉⠀⠆⠀⠍⠊⠎⠇⠂⠙⠬⠲</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠗⠑⠎⠑⠜⠡⠻⠎⠀⠗⠑⠇⠽⠀⠕⠝⠀⠕⠇⠙⠀⠙⠕⠉⠥⠰⠞⠎⠀⠞⠕<br>⠀⠙⠑⠎⠉⠗⠊⠃⠑⠀⠮⠀⠊⠇⠇⠰⠎⠀⠯⠀⠛⠊⠧⠑⠀⠐⠞⠎⠀⠯<br>⠀⠏⠇⠁⠉⠑⠎⠀⠷⠀⠳⠞⠃⠗⠂⠅⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠏⠑⠕⠏⠇⠑⠎⠀⠕⠇⠙⠀⠇⠗⠎⠀⠯⠀⠙⠊⠜⠊⠑⠎⠀⠜⠑⠀⠝<br>⠀⠺⠕⠗⠹⠀⠅⠑⠑⠏⠬⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

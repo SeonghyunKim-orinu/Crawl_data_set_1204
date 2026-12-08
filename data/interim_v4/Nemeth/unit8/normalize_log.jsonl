@@ -1,0 +1,1 @@
+{"line": 26, "field": "print", "before": "$8C.=\\frac{1}{2}Gal.$", "after": "8C.=\\frac{1}{2}Gal.", "reason": "math_marks_removed"}

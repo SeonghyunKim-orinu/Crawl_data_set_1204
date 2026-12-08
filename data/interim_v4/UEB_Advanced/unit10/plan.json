@@ -1,0 +1,36 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "10",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit10",
+      "type": "lesson",
+      "section": "Unit 10 Set Notation",
+      "site_grade": 2,
+      "expected_count": 18,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=29, uncontracted표시=False",
+      "notes": "표 없음. 주제=집합 표기(Set Notation). 비축약 표시 없음 -> site_grade 2. 쌍 18개. v3(20)와 달라진 점: 스크립트 서체 기호(⠈⠆, UEB 9.2)가 든 'Q = rational numbers'와 'Set of integers Z'는 영문에 \\mathbb가 없어 v4 규칙(스크립트 서체 쌍 버림, 2026-12-08)으로 제외"
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/10a",
+      "type": "practice",
+      "section": "Unit 10 Practice: Set Notation",
+      "site_grade": 2,
+      "expected_count": 3,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=30, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 6문항 중 정답 확인된 쌍 포함; v3는 skip(사용자 지시), v4는 3쌍. 정답 확인 문항: Q3(7∈D), Q5(12∉A), Q9(P\\Q) = 3 (모두 보기 3개 중 정확히 1개 Correct, 체크 확인). Yes/No Q2(Yes 정답이나 스크립트 ⠈⠆가 든데 영문에 \\mathbb 없어 제외), Q6·Q10은 정답 No라 제외. Q4·Q7·Q8은 점자->영문 또는 영문 보기라 대상 아님. 영문에 문구('transcribed correctly') 포함 없음"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "v3 대비: lesson 20->18, practice skip(0)->3, 전체 20->21. 규정: UEB 9.2(스크립트 서체), UEB 7.1(역슬래시 ⠸⠡), UEB 6.10.5.",
+  "issues": []
+}

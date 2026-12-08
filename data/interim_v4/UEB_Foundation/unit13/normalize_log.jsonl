@@ -1,0 +1,2 @@
+{"line": 10, "field": "print", "before": "He drove by the sign that said ONE WAY ONLY! He didn't see the oncoming cars.", "after": "He drove by the sign that said ONE WAY ONLY!\nHe didn't see the oncoming cars.", "reason": "sentence_split"}
+{"line": 10, "field": "braille", "before": "⠠⠓⠑⠀⠙⠗⠕⠧⠑⠀⠃⠽⠀⠮⠀⠎⠊⠛⠝⠀⠞⠀⠎⠙⠀⠠⠠⠠⠐⠕⠀⠺⠁⠽⠀⠕⠝⠇⠽⠖⠠⠄⠀⠠⠓⠑⠀⠙⠊⠙⠝⠄⠞⠀⠎⠑⠑⠀⠮⠀⠕⠝⠉⠕⠍⠬⠀⠉⠜⠎⠲", "after": "⠠⠓⠑⠀⠙⠗⠕⠧⠑⠀⠃⠽⠀⠮⠀⠎⠊⠛⠝⠀⠞⠀⠎⠙⠀⠠⠠⠠⠐⠕⠀⠺⠁⠽⠀⠕⠝⠇⠽⠖⠠⠄\n⠠⠓⠑⠀⠙⠊⠙⠝⠄⠞⠀⠎⠑⠑⠀⠮⠀⠕⠝⠉⠕⠍⠬⠀⠉⠜⠎⠲", "reason": "sentence_split"}

@@ -1,0 +1,267 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjk3ODM2NjM5MzA4MjczMDglMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMDVfbHBfYXNzZXNzbWVudF9oX2FjY2lkZW50YWxpbnZlbnRpb25zJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="mwvneYR4Rc2H1tRrcDWrAjanIKFaPjdsCYQ3LtEa">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"mwvneYR4Rc2H1tRrcDWrAjanIKFaPjdsCYQ3LtEa"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="44874ade-a036-4341-b949-a0b7ab59dc15">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="44874ade-a036-4341-b949-a0b7ab59dc15";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Accidental Inventions ATOS 5.6</h1>
+
+<p>Word Count: 315</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠁⠒⠊⠙⠢⠞⠁⠇⠀⠠⠔⠧⠢⠰⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠱⠁⠞⠀⠙⠀⠮⠀⠠⠏⠕⠏⠎⠊⠉⠇⠑⠘⠗⠂⠀⠡⠕⠉⠕⠇⠁⠞⠑⠀⠡⠊⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠕⠅⠊⠑⠎⠂⠀⠯⠀⠮⠀⠠⠎⠇⠔⠅⠽⠘⠗⠀⠓⠀⠔⠀⠉⠕⠍⠍⠕⠝⠦⠀⠠⠮⠽⠀⠶<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠇⠀⠍⠊⠌⠁⠅⠑⠎⠀⠞⠀⠐⠺⠫⠲⠀⠠⠸⠍⠀⠷⠀⠘⠮⠀⠏⠗⠕⠙⠥⠉⠞⠎⠀⠶<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠗⠂⠞⠫⠀⠃⠽⠀⠏⠀⠱⠕⠀⠶⠀⠞⠗⠽⠬⠀⠞⠕⠀⠙⠑⠧⠑⠇⠕⠏⠀⠐⠎⠹⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠇⠎⠑⠲⠀⠠⠯⠀⠔⠀⠐⠎⠀⠉⠁⠎⠑⠎⠀⠮⠽⠀⠶⠀⠎⠊⠍⠏⠇⠽⠀⠁⠀⠃⠊⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠕⠏⠎⠖⠀⠠⠞⠁⠅⠑⠀⠮⠀⠠⠏⠕⠏⠎⠊⠉⠇⠑⠘⠗⠀⠔⠧⠢⠞⠫⠀⠃⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠁⠤⠽⠑⠜⠀⠕⠇⠙⠀⠠⠋⠗⠁⠝⠅⠀⠠⠑⠏⠏⠻⠎⠕⠝⠀⠔⠀⠼⠁⠊⠚⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠋⠗⠁⠝⠅⠀⠸⠓⠀⠃⠑⠢⠀⠃⠥⠎⠽⠀⠑⠭⠏⠻⠊⠰⠞⠬⠀⠕⠝⠀⠦⠀⠏⠕⠗⠡⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠪⠙⠻⠫⠀⠎⠕⠙⠁⠀⠯⠀⠺⠁⠞⠻⠀⠱⠀⠓⠑⠀⠅⠑⠏⠞⠀⠌⠊⠗⠗⠬⠀⠞⠛⠗⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠌⠊⠉⠅⠲⠀⠠⠓⠑⠀⠿⠛⠕⠞⠀⠁⠃⠀⠦⠀⠑⠭⠏⠻⠊⠰⠞⠀⠯⠀⠇⠑⠋⠞⠀⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠳⠞⠎⠊⠙⠑⠀⠕⠧⠻⠝⠊⠣⠞⠲⠀⠠⠮⠀⠝⠑⠭⠞⠀⠍⠕⠗⠝⠬⠀⠓⠑⠀⠴⠀⠁⠍⠁⠵⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠋⠔⠙⠀⠞⠀⠭⠀⠸⠓⠀⠋⠗⠕⠵⠢⠲⠀⠠⠓⠑⠀⠉⠁⠇⠇⠫⠀⠦⠀⠋⠗⠕⠵⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠂⠞⠀⠁⠝⠀⠠⠑⠏⠎⠊⠉⠇⠑⠀⠃⠀⠇⠁⠞⠻⠀⠮⠀⠐⠝⠀⠴⠀⠡⠁⠝⠛⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠏⠕⠏⠎⠊⠉⠇⠑⠘⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠡⠕⠉⠕⠇⠁⠞⠑⠀⠡⠊⠏⠀⠉⠕⠕⠅⠊⠑⠎⠀⠜⠑⠀⠁⠀⠋⠁⠧⠕⠗⠊⠞⠑⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠍⠀⠇⠥⠝⠡⠑⠎⠲⠀⠠⠔⠀⠮⠀⠼⠁⠊⠉⠚⠎⠂⠀⠝⠕⠀⠐⠕⠀⠸⠓⠀⠐⠑⠀⠓⠑⠜⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠹⠀⠉⠕⠕⠅⠊⠑⠀⠥⠝⠞⠊⠇⠀⠠⠗⠥⠹⠀⠠⠛⠗⠁⠧⠑⠎⠀⠠⠺⠁⠅⠑⠋⠊⠑⠇⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠙⠑⠀⠮⠍⠲⠀⠠⠗⠥⠹⠀⠴⠀⠮⠀⠪⠝⠻⠀⠷⠀⠮⠀⠠⠞⠕⠇⠇⠀⠠⠓⠳⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠔⠝⠀⠔⠀⠠⠍⠁⠎⠎⠁⠡⠥⠎⠑⠞⠞⠎⠲⠀⠠⠐⠕⠀⠐⠙⠀⠩⠑⠀⠺⠁⠝⠞⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠅⠑⠀⠉⠕⠕⠅⠊⠑⠎⠀⠃⠀⠩⠑⠀⠸⠓⠀⠗⠥⠝⠀⠳⠀⠷⠀⠃⠁⠅⠻⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠕⠉⠕⠇⠁⠞⠑⠲⠀⠠⠗⠥⠹⠀⠙⠑⠉⠊⠙⠫⠀⠞⠕⠀⠉⠥⠞⠀⠥⠏⠀⠁⠀⠗⠑⠛⠥⠇⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠕⠉⠕⠇⠁⠞⠑⠀⠃⠜⠀⠯⠀⠁⠙⠙⠀⠭⠀⠞⠕⠀⠮⠀⠙⠳⠣⠲⠀⠠⠱⠢⠀⠩⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠕⠅⠀⠮⠀⠉⠕⠕⠅⠊⠑⠎⠀⠳⠀⠷⠀⠮⠀⠕⠧⠢⠀⠩⠑⠀⠲⠉⠕⠧⠻⠫⠀⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠕⠉⠕⠇⠁⠞⠑⠀⠃⠊⠞⠎⠀⠶⠀⠮⠀⠎⠁⠍⠑⠀⠩⠁⠏⠑⠀⠵⠀⠱⠢⠀⠩⠑⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠞⠀⠮⠍⠀⠔⠀⠮⠀⠕⠧⠢⠂⠀⠕⠝⠇⠽⠀⠁⠀⠃⠊⠞⠀⠎⠷⠞⠻⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠡⠕⠉⠕⠇⠁⠞⠑⠀⠍⠁⠅⠻⠀⠠⠝⠑⠌⠇⠑⠀⠆⠛⠁⠝⠀⠏⠗⠔⠞⠬⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠉⠊⠏⠑⠀⠕⠝⠀⠸⠮⠀⠏⠁⠉⠅⠁⠛⠬⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠼⠁⠊⠙⠉⠂⠀⠁⠀⠠⠠⠥⠎⠀⠝⠁⠧⠁⠇⠀⠢⠛⠔⠑⠻⠀⠴⠀⠞⠗⠽⠬⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠧⠑⠇⠕⠏⠀⠁⠀⠎⠏⠗⠬⠲⠀⠠⠮⠀⠎⠏⠗⠬⠀⠺⠙⠀⠆⠀⠥⠎⠫⠀⠕⠝⠀⠩⠊⠏⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠌⠁⠃⠊⠇⠊⠵⠑⠀⠑⠟⠥⠊⠏⠰⠞⠲⠀⠠⠮⠀⠢⠛⠔⠑⠻⠄⠎⠀⠐⠝⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠗⠊⠡⠜⠙⠀⠠⠚⠁⠍⠑⠎⠲⠀⠠⠐⠕⠀⠷⠀⠦⠀⠎⠏⠗⠬⠎⠀⠋⠑⠇⠇⠀⠷⠋⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠺⠀⠎⠏⠁⠉⠑⠲⠀⠠⠭⠀⠅⠑⠏⠞⠀⠍⠕⠧⠬⠲⠀⠠⠚⠁⠍⠑⠎⠀⠹⠐⠳⠀⠭⠀⠺⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠅⠑⠀⠁⠝⠀⠑⠭⠉⠑⠇⠇⠢⠞⠀⠞⠕⠽⠲⠀⠠⠮⠀⠞⠕⠽⠀⠙⠑⠃⠥⠞⠫⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠊⠙⠑⠂⠀⠠⠚⠁⠍⠑⠎⠀⠉⠁⠇⠇⠫⠀⠭⠀⠮⠀⠠⠦⠎⠇⠔⠅⠽⠠⠴⠲⠀⠠⠓⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠇⠙⠀⠕⠧⠻⠀⠼⠙⠚⠚⠀⠔⠀⠼⠊⠚⠀⠍⠔⠥⠞⠑⠎⠲⠀⠠⠊⠋⠀⠽⠀⠺⠁⠝⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠔⠧⠢⠞⠀⠐⠎⠹⠬⠂⠀⠋⠌⠀⠹⠔⠅⠀⠷⠀⠁⠀⠏⠗⠕⠃⠇⠑⠍⠲⠀⠠⠮⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠗⠊⠞⠑⠀⠙⠪⠝⠀⠺⠁⠽⠎⠀⠽⠀⠉⠀⠎⠕⠇⠧⠑⠀⠭⠲⠀⠠⠽⠗⠀⠏⠗⠕⠃⠇⠑⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠙⠀⠇⠂⠙⠀⠞⠕⠀⠁⠝⠀⠔⠉⠗⠫⠊⠃⠇⠑⠀⠔⠧⠢⠰⠝⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(315)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('05_lp_assessment_h_accidentalinventions.brl', ',a3id5tal ,9v5;ns~  ,:at d ! ,popsicle^r1 *ocolate *ip~cookies1 &amp; ! ,sl9ky^r h 9 common8 ,!y 7~all mi/akes t &quot;w$4 ,_m ( ^! products 7~cr1t$ by p :o 7 try+ to develop &quot;s?+~else4 ,&amp; 9 &quot;s cases !y 7 simply a big~oops6 ,take ! ,popsicle^r 9v5t$ by~#aa-ye&gt; old ,frank ,epp]son 9 #aije4~,frank _h be5 busy exp]i;t+ on 8 por* )~p[d]$ soda &amp; wat] : he kept /irr+ tgr )~a /ick4 ,he =got ab 8 exp]i;t &amp; left x~\\tside ov]ni&lt;t4 ,! next morn+ he 0 amaz$~to f9d t x _h froz54 ,he call$ 8 froz5~tr1t an ,epsicle b lat] ! &quot;n 0 *ang$ to~,popsicle^r4~  ,*ocolate *ip cookies &gt;e a favorite 9~_m lun*es4 ,9 ! #aicjs1 no &quot;o _h &quot;e he&gt;d~( ? cookie until ,ru? ,graves ,wakefield~made !m4 ,ru? 0 ! [n] ( ! ,toll ,h\\se~,9n 9 ,massa*usetts4 ,&quot;o &quot;d %e want$ to~make cookies b %e _h run \\ ( bak]\'s~*ocolate4 ,ru? decid$ to cut up a regul&gt;~*ocolate b&gt; &amp; add x to ! d\\&lt;4 ,:5 %e~took ! cookies \\ ( ! ov5 %e 4cov]$ t !~*ocolate bits 7 ! same %ape z :5 %e ~put !m 9 ! ov51 only a bit s(t]4~,*ocolate mak] ,ne/le 2gan pr9t+ h]~recipe on _! packag+4~  ,9 #aidc1 a ,,us naval 5g9e] 0 try+ to~develop a spr+4 ,! spr+ wd 2 us$ on %ips~to /abilize equip;t4 ,! 5g9e]\'s &quot;n 0~,ri*&gt;d ,james4 ,&quot;o ( 8 spr+s fell (f 8~&quot;w space4 ,x kept mov+4 ,james ?&quot;\\ x wd~make an excell5t toy4 ,! toy debut$ 9~#aide1 ,james call$ x ! ,8sl9ky,04 ,he~sold ov] #djj 9 #ij m9utes4 ,if y want~to 9v5t &quot;s?+1 f/ ?9k ( a problem4 ,!n~write d[n ways y c solve x4 ,yr problem~cd l1d to an 9cr$ible 9v5;n4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('05_lp_assessment_h_accidentalinventions.txt', 'Accidental Inventions~  What do the Popsicle®, chocolate chip cookies, and the Slinky® have in common? They were all mistakes that worked. Many of these products were created by people who were trying to develop something else. And in some cases they were simply a big oops! Take the Popsicle® invented by 11-year old Frank Epperson in 1905. Frank had been busy experimenting on his porch with powdered soda and water which he kept stirring together with a stick. He forgot about his experiment and left it outside overnight. The next morning he was amazed to find that it had frozen. He called his frozen treat an Epsicle but later the name was changed to Popsicle®.~  Chocolate chip cookies are a favorite in many lunches. In the 1930s, no one had ever heard of this cookie until Ruth Graves Wakefield made them. Ruth was the owner of the Toll House Inn in Massachusetts. One day she wanted to make cookies but she had run out of baker\'s chocolate. Ruth decided to cut up a regular chocolate bar and add it to the dough. When she took the cookies out of the oven she discovered that the chocolate bits were the same shape as when she put them in the oven, only a bit softer. Chocolate maker Nestle began printing her recipe on their packaging.~  In 1943, a US naval engineer was trying to develop a spring. The spring would be used on ships to stabilize equipment. The engineer\'s name was Richard James. One of his springs fell off his work space. It kept moving. James thought it would make an excellent toy. The toy debuted in 1945, James called it the &quot;slinky&quot;. He sold over 400 in 90 minutes. If you want to invent something, first think of a problem. Then write down ways you can solve it. Your problem could lead to an incredible invention.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>Accidental Inventions</p><p style="text-indent: 1.5em;">  What do the Popsicle®, chocolate chip cookies, and the Slinky® have in common? They were all mistakes that worked. Many of these products were created by people who were trying to develop something else. And in some cases they were simply a big oops! Take the Popsicle® invented by 11-year old Frank Epperson in 1905. Frank had been busy experimenting on his porch with powdered soda and water which he kept stirring together with a stick. He forgot about his experiment and left it outside overnight. The next morning he was amazed to find that it had frozen. He called his frozen treat an Epsicle but later the name was changed to Popsicle®.</p><p style="text-indent: 1.5em;">  Chocolate chip cookies are a favorite in many lunches. In the 1930s, no one had ever heard of this cookie until Ruth Graves Wakefield made them. Ruth was the owner of the Toll House Inn in Massachusetts. One day she wanted to make cookies but she had run out of baker's chocolate. Ruth decided to cut up a regular chocolate bar and add it to the dough. When she took the cookies out of the oven she discovered that the chocolate bits were the same shape as when she put them in the oven, only a bit softer. Chocolate maker Nestle began printing her recipe on their packaging.</p><p style="text-indent: 1.5em;">  In 1943, a US naval engineer was trying to develop a spring. The spring would be used on ships to stabilize equipment. The engineer's name was Richard James. One of his springs fell off his work space. It kept moving. James thought it would make an excellent toy. The toy debuted in 1945, James called it the "slinky". He sold over 400 in 90 minutes. If you want to invent something, first think of a problem. Then write down ways you can solve it. Your problem could lead to an incredible invention.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/05_lp_assessment_h_accidentalinventions">
+    <input type="hidden" name="_token" value="mwvneYR4Rc2H1tRrcDWrAjanIKFaPjdsCYQ3LtEa" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/05_lp_assessment_h_accidentalinventions";
+    var resetURL="/uebfa/practice/05_lp_assessment_h_accidentalinventions";
+    window.onload = userScore;</script>
+
+
+<h2>Accidental Inventions ATOS 5.6 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠊⠙⠀⠠⠋⠗⠁⠝⠅⠀⠠⠑⠏⠏⠻⠎⠕⠝⠀⠥⠎⠑⠀⠔⠀⠦<br>⠀⠑⠭⠏⠻⠊⠰⠞⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠎⠕⠙⠁⠀⠏⠕⠏</label><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠏⠪⠙⠻⠫⠀⠎⠕⠙⠁⠀⠯⠀⠺⠁⠞⠻</label><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠏⠪⠙⠻⠫⠀⠎⠥⠛⠜⠀⠯⠀⠎⠕⠙⠁</label><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠺⠁⠞⠻⠀⠯⠀⠏⠕⠏</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠕⠇⠙⠀⠴⠀⠠⠋⠗⠁⠝⠅⠀⠱⠢⠀⠓⠑⠀⠔⠧⠢⠞⠫⠀⠮<br>⠀⠠⠏⠕⠏⠎⠊⠉⠇⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠝⠔⠑</label><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠞⠢</label><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠑⠇⠑⠧⠢</label><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠞⠺⠑⠇⠧⠑</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠊⠙⠀⠝⠀⠍⠑⠇⠞⠀⠔⠀⠠⠗⠥⠹⠄⠎⠀⠉⠕⠕⠅⠊⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠮⠀⠃⠥⠞⠞⠻</label><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠮⠀⠎⠥⠛⠜</label><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠮⠀⠡⠕⠉⠕⠇⠁⠞⠑</label><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠮⠀⠋⠇⠳⠗</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠁⠝⠕⠮⠗⠀⠘⠺⠀⠿⠀⠦⠎⠕⠇⠧⠑⠦⠴</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠥⠝⠙⠕</label><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠑⠭⠏⠇⠁⠔</label><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠞⠊⠑</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠅⠑⠽</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠊⠋⠀⠽⠀⠺⠁⠝⠞⠀⠞⠕⠀⠔⠧⠢⠞⠂⠀⠽⠀⠍⠌⠀⠋⠌⠀⠹⠔⠅⠀⠷⠀⠁⠀⠨⠤⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠁⠝⠎⠺⠻</label><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠚⠕⠅⠑</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠏⠗⠕⠃⠇⠑⠍</label><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠁⠝⠀⠔⠧⠢⠞⠕⠗</label><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

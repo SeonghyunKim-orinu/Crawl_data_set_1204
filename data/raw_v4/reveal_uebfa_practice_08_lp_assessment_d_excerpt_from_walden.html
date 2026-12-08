@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjQ2NjgzNTc2OTQ3NzM5OTclMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMDhfbHBfYXNzZXNzbWVudF9kX2V4Y2VycHRfZnJvbV93YWxkZW4lMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="QDJLNlDbpb0lXwSnki6UBigIgq2FmdIPUmbBcuCg">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"QDJLNlDbpb0lXwSnki6UBigIgq2FmdIPUmbBcuCg"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="54fcd46c-8e31-4448-a348-7adcb2e619c6">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="54fcd46c-8e31-4448-a348-7adcb2e619c6";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Excerpt from WALDEN
+
+ATOS 8.26</h1>
+
+<p>Word Count: 373</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠑⠭⠉⠻⠏⠞⠀⠋⠀⠠⠠⠺⠁⠇⠙⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠃⠽⠀⠠⠓⠢⠗⠽⠀⠠⠙⠁⠧⠊⠙⠀⠠⠹⠕⠗⠂⠥<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠝⠕⠞⠑⠒⠀⠠⠹⠕⠗⠂⠥⠀⠺⠗⠕⠞⠑⠀⠘⠮⠀⠘⠺⠎⠀⠵⠀⠁⠀⠒⠉⠇⠥⠨⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠦⠀⠽⠑⠜⠤⠇⠰⠛⠀⠐⠥⠞⠁⠅⠬⠀⠷⠀⠇⠊⠧⠬⠀⠔⠀⠎⠑⠉⠇⠥⠨⠝⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠕⠕⠙⠎⠀⠝⠑⠜⠀⠠⠺⠁⠇⠙⠢⠀⠠⠏⠕⠝⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠀⠠⠊⠀⠇⠑⠋⠞⠀⠮⠀⠺⠕⠕⠙⠎⠀⠿⠀⠵⠀⠛⠙⠀⠁⠀⠗⠂⠎⠕⠝⠀⠵⠀⠠⠊<br>
+⠺⠢⠞⠀⠐⠮⠲⠀⠠⠏⠻⠓⠀⠭⠀⠎⠑⠑⠍⠫⠀⠞⠕⠀⠍⠑⠀⠞⠀⠠⠊⠀⠸⠓⠀⠎⠐⠑⠁⠇<br>
+⠍⠀⠇⠊⠧⠑⠎⠀⠞⠕⠀⠇⠊⠧⠑⠂⠀⠯⠀⠉⠙⠀⠝⠀⠎⠏⠜⠑⠀⠁⠝⠽⠀⠍⠀⠐⠞⠀⠿<br>
+⠞⠀⠐⠕⠲⠀⠠⠭⠀⠊⠎⠀⠗⠑⠍⠜⠅⠁⠃⠇⠑⠀⠓⠪⠀⠑⠁⠎⠊⠇⠽⠀⠯<br>
+⠔⠎⠢⠎⠊⠃⠇⠽⠀⠺⠑⠀⠋⠁⠇⠇⠀⠔⠞⠕⠀⠁⠀⠐⠏⠊⠉⠥⠇⠜⠀⠗⠳⠞⠑⠂⠀⠯<br>
+⠍⠁⠅⠑⠀⠁⠀⠃⠂⠞⠢⠀⠞⠗⠁⠉⠅⠀⠿⠀⠳⠗⠧⠎⠲⠀⠠⠊⠀⠸⠓⠀⠝⠀⠇⠊⠧⠫<br>
+⠐⠮⠀⠁⠀⠺⠑⠑⠅⠀⠆⠋⠀⠍⠽⠀⠋⠑⠑⠞⠀⠺⠕⠗⠑⠀⠁⠀⠏⠁⠹⠀⠋⠀⠍⠽<br>
+⠙⠕⠕⠗⠀⠞⠕⠀⠮⠀⠏⠕⠝⠙⠤⠎⠊⠙⠑⠆⠀⠯⠀⠹⠳⠣⠀⠭⠀⠊⠎⠀⠋⠊⠧⠑⠀⠕⠗<br>
+⠎⠊⠭⠀⠽⠑⠜⠎⠀⠎⠔⠉⠑⠀⠠⠊⠀⠞⠗⠕⠙⠀⠭⠂⠀⠭⠀⠊⠎⠀⠌⠀⠟⠀⠲⠞⠔⠉⠞⠲<br>
+⠠⠭⠀⠊⠎⠀⠞⠗⠥⠑⠂⠀⠠⠊⠀⠋⠑⠜⠂⠀⠞⠀⠕⠮⠗⠎⠀⠍⠁⠽⠀⠓⠀⠋⠁⠇⠇⠢<br>
+⠔⠞⠕⠀⠭⠂⠀⠯⠀⠎⠀⠓⠑⠇⠏⠫⠀⠞⠕⠀⠅⠑⠑⠏⠀⠭⠀⠕⠏⠢⠲⠀⠠⠮<br>
+⠎⠥⠗⠋⠁⠉⠑⠀⠷⠀⠮⠀⠑⠜⠹⠀⠊⠎⠀⠎⠷⠞⠀⠯⠀⠊⠍⠏⠗⠑⠎⠎⠊⠃⠇⠑⠀⠃⠽<br>
+⠮⠀⠋⠑⠑⠞⠀⠷⠀⠍⠢⠆⠀⠯⠀⠎⠀⠾⠀⠮⠀⠏⠁⠹⠎⠀⠱⠀⠮⠀⠍⠔⠙<br>
+⠞⠗⠁⠧⠑⠇⠎⠲⠀⠠⠓⠪⠀⠺⠕⠗⠝⠀⠯⠀⠙⠥⠌⠽⠂⠀⠮⠝⠂⠀⠍⠌⠀⠆⠀⠮<br>
+⠓⠊⠣⠺⠁⠽⠎⠀⠷⠀⠮⠀⠸⠺⠂⠀⠓⠪⠀⠙⠑⠑⠏⠀⠮⠀⠗⠥⠞⠎⠀⠷⠀⠞⠗⠁⠙⠊⠰⠝<br>
+⠯⠀⠒⠿⠍⠰⠽⠖⠀⠠⠊⠀⠙⠊⠙⠀⠝⠀⠺⠊⠩⠀⠞⠕⠀⠞⠁⠅⠑⠀⠁⠀⠉⠁⠃⠔<br>
+⠏⠁⠎⠎⠁⠛⠑⠂⠀⠃⠀⠗⠀⠞⠕⠀⠛⠀⠆⠋⠀⠮⠀⠍⠁⠌⠀⠯⠀⠕⠝⠀⠮⠀⠙⠑⠉⠅⠀⠷<br>
+⠮⠀⠸⠺⠂⠀⠿⠀⠐⠮⠀⠠⠊⠀⠉⠙⠀⠃⠑⠌⠀⠎⠑⠑⠀⠮⠀⠍⠕⠕⠝⠇⠊⠣⠞⠀⠁⠍⠊⠙<br>
+⠮⠀⠍⠨⠞⠁⠔⠎⠲⠀⠠⠊⠀⠙⠀⠝⠀⠺⠊⠩⠀⠞⠕⠀⠛⠀⠆⠇⠀⠝⠪⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠀⠠⠊⠀⠇⠑⠜⠝⠫⠀⠹⠂⠀⠁⠞⠀⠇⠂⠌⠂⠀⠃⠽⠀⠍⠽⠀⠑⠭⠏⠻⠊⠰⠞⠒⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠋⠀⠐⠕⠀⠁⠙⠧⠨⠑⠎⠀⠒⠋⠊⠙⠢⠞⠇⠽⠀⠔⠀⠮⠀⠙⠊⠗⠑⠉⠰⠝⠀⠷⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠗⠂⠍⠎⠂⠀⠯⠀⠢⠙⠂⠧⠕⠗⠎⠀⠞⠕⠀⠇⠊⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠱⠀⠓⠑⠀⠓⠁⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠁⠛⠔⠫⠂⠀⠓⠑⠀⠺⠀⠍⠑⠑⠞⠀⠾⠀⠁⠀⠎⠥⠒⠑⠎⠎⠀⠥⠝⠑⠭⠏⠑⠉⠞⠫⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠍⠕⠝⠀⠓⠳⠗⠎⠲⠀⠠⠓⠑⠀⠺⠀⠏⠥⠞⠀⠐⠎⠀⠹⠬⠎⠀⠆⠓⠂⠀⠺⠀⠏⠁⠎⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠀⠔⠧⠊⠎⠊⠃⠇⠑⠀⠃⠨⠙⠜⠽⠆⠀⠝⠑⠺⠂⠀⠥⠝⠊⠧⠻⠎⠁⠇⠂⠀⠯⠀⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠃⠻⠁⠇⠀⠇⠁⠺⠎⠀⠺⠀⠆⠛⠔⠀⠞⠕⠀⠑⠌⠁⠃⠇⠊⠩⠀⠮⠍⠧⠎⠀⠜⠨⠙⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠔⠀⠓⠍⠆⠀⠕⠗⠀⠮⠀⠕⠇⠙⠀⠇⠁⠺⠎⠀⠆⠀⠑⠭⠏⠯⠫⠂⠀⠯⠀⠔⠞⠻⠏⠗⠑⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠦⠀⠋⠁⠧⠕⠗⠀⠔⠀⠁⠀⠍⠀⠇⠊⠃⠻⠁⠇⠀⠎⠢⠎⠑⠂⠀⠯⠀⠓⠑⠀⠺⠀⠇⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠀⠮⠀⠇⠊⠉⠢⠎⠑⠀⠷⠀⠁⠀⠓⠊⠣⠻⠀⠕⠗⠙⠻⠀⠷⠀⠆⠬⠎⠲⠀⠠⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠏⠕⠗⠰⠝⠀⠵⠀⠓⠑⠀⠎⠊⠍⠏⠇⠊⠋⠊⠑⠎⠀⠦⠀⠇⠊⠋⠑⠂⠀⠮⠀⠇⠁⠺⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠥⠝⠊⠧⠻⠎⠑⠀⠺⠀⠁⠏⠏⠑⠜⠀⠇⠑⠎⠎⠀⠉⠕⠍⠏⠇⠑⠭⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠇⠊⠞⠥⠙⠑⠀⠺⠀⠝⠀⠆⠀⠎⠕⠇⠊⠞⠥⠙⠑⠂⠀⠝⠕⠗⠀⠏⠕⠧⠻⠞⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠧⠻⠞⠽⠂⠀⠝⠕⠗⠀⠺⠂⠅⠰⠎⠀⠺⠂⠅⠰⠎⠲⠀⠠⠊⠋⠀⠽⠀⠓⠀⠃⠥⠊⠇⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠌⠇⠑⠎⠀⠔⠀⠮⠀⠁⠊⠗⠂⠀⠽⠗⠀⠐⠺⠀⠝⠑⠫⠀⠝⠀⠆⠀⠇⠕⠌⠆⠀⠞⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠱⠀⠮⠽⠀⠩⠙⠀⠃⠑⠲⠀⠠⠝⠪⠀⠏⠥⠞⠀⠮⠀⠋⠨⠙⠁⠰⠝⠎⠀⠐⠥⠀⠮⠍⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(373)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('08_lp_assessment_d_excerpt_from_walden.brl', ',exc]pt f ,,wald5~  by ,h5ry ,david ,?or1u~  ,note3 ,?or1u wrote ^! ^ws z a 3clu.n~to 8 ye&gt;-l;g &quot;utak+ ( liv+ 9 seclu.n 9 !~woods ne&gt; ,wald5 ,pond4~   ,i left ! woods = z gd a r1son z ,i w5t &quot;!4 ,p]h x seem$ to me t ,i _h s&quot;eal m lives to live1 &amp; cd n sp&gt;e any m &quot;t = t &quot;o4 ,x is rem&gt;kable h[ easily &amp; 9s5sibly we fall 9to a &quot;picul&gt; r\\te1 &amp; make a b1t5 track = \\rvs4 ,i _h n liv$ &quot;! a week 2f my feet wore a pa? f my door to ! pond-side2 &amp; ?\\&lt; x is five or six ye&gt;s s9ce ,i trod x1 x is / q 4t9ct4 ,x is true1 ,i fe&gt;1 t o!rs may h fall5 9to x1 &amp; s help$ to keep x op54 ,! surface ( ! e&gt;? is s(t &amp; impressible by ! feet ( m52 &amp; s ) ! pa?s : ! m9d travels4 ,h[ worn &amp; du/y1 !n1 m/ 2 ! hi&lt;ways ( ! _w1 h[ deep ! ruts ( tradi;n &amp; 3=m;y6 ,i did n wi% to take a cab9 passage1 b r to g 2f ! ma/ &amp; on ! deck ( ! _w1 = &quot;! ,i cd be/ see ! moonli&lt;t amid ! m.ta9s4 ,i d n wi% to g 2l n[4~   ,i le&gt;n$ ?1 at l1/1 by my exp]i;t3 t~if &quot;o adv.es 3fid5tly 9 ! direc;n ( 8~dr1ms1 &amp; 5d1vors to live ! life : he has~imag9$1 he w meet ) a su3ess unexpect$ 9~common h\\rs4 ,he w put &quot;s ?+s 2h1 w pass~an 9visible b.d&gt;y2 new1 univ]sal1 &amp; m~lib]al laws w 2g9 to e/abli% !mvs &gt;.d &amp;~)9 hm2 or ! old laws 2 exp&amp;$1 &amp; 9t]pret$~9 8 favor 9 a m lib]al s5se1 &amp; he w live~) ! lic5se ( a hi&lt;] ord] ( 2+s4 ,9~propor;n z he simplifies 8 life1 ! laws~( ! univ]se w appe&gt; less complex1 &amp;~solitude w n 2 solitude1 nor pov]ty~pov]ty1 nor w1k;s w1k;s4 ,if y h built~ca/les 9 ! air1 yr &quot;w ne$ n 2 lo/2 t is~&quot;: !y %d be4 ,n[ put ! f.da;ns &quot;u !m4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('08_lp_assessment_d_excerpt_from_walden.txt', 'Excerpt from WALDEN~  by Henry David Thoreau~  Note: Thoreau wrote these words as a conclusion to his year-long undertaking of living in seclusion in the woods near Walden Pond.~  I left the woods for as good a reason as I went there. Perhaps it seemed to me that I had several more lives to live, and could not spare any more time for that one. It is remarkable how easily and insensibly we fall into a particular route, and make a beaten track for ourselves. I had not lived there a week before my feet wore a path from my door to the pond-side; and though it is five or six years since I trod it, it is still quite distinct. It is true, I fear, that others may have fallen into it, and so helped to keep it open. The surface of the earth is soft and impressible by the feet of men; and so with the paths which the mind travels. How worn and dusty, then, must be the highways of the world, how deep the ruts of tradition and conformity! I did not wish to take a cabin passage, but rather to go before the mast and on the deck of the world, for there I could best see the moonlight amid the mountains. I do not wish to go below now.~  I learned this, at least, by my experiment: that if one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours. He will put some things behind, will pass an invisible boundary; new, universal, and more liberal laws will begin to establish themselves around and within him; or the old laws be expanded, and interpreted in his favor in a more liberal sense, and he will live with the license of a higher order of beings. In proportion as he simplifies his life, the laws of the universe will appear less complex, and solitude will not be solitude, nor poverty poverty, nor weakness weakness. If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible active">Answers</button>
+<div class="colcontent" style="display: block;">
+<p>Excerpt from WALDEN</p><p style="text-indent: 1.5em;">  by Henry David Thoreau</p><p style="text-indent: 1.5em;">  <em>Note: Thoreau wrote these words as a conclusion to his year-long undertaking of living in seclusion in the woods near Walden Pond.</em></p><p style="text-indent: 1.5em;">  I left the woods for as good a reason as I went there. Perhaps it seemed to me that I had several more lives to live, and could not spare any more time for that one. It is remarkable how easily and insensibly we fall into a particular route, and make a beaten track for ourselves. I had not lived there a week before my feet wore a path from my door to the pond-side; and though it is five or six years since I trod it, it is still quite distinct. It is true, I fear, that others may have fallen into it, and so helped to keep it open. The surface of the earth is soft and impressible by the feet of men; and so with the paths which the mind travels. How worn and dusty, then, must be the highways of the world, how deep the ruts of tradition and conformity! I did not wish to take a cabin passage, but rather to go before the mast and on the deck of the world, for there I could best see the moonlight amid the mountains. I do not wish to go below now.</p><p style="text-indent: 1.5em;">  I learned this, at least, by my experiment: that if one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours. He will put some things behind, will pass an invisible boundary; new, universal, and more liberal laws will begin to establish themselves around and within him; or the old laws be expanded, and interpreted in his favor in a more liberal sense, and he will live with the license of a higher order of beings. In proportion as he simplifies his life, the laws of the universe will appear less complex, and solitude will not be solitude, nor poverty poverty, nor weakness weakness. If you have built castles in the air, your work need not be lost; that is where they should be. Now put the foundations under them.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/08_lp_assessment_d_excerpt_from_walden">
+    <input type="hidden" name="_token" value="QDJLNlDbpb0lXwSnki6UBigIgq2FmdIPUmbBcuCg" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/08_lp_assessment_d_excerpt_from_walden";
+    var resetURL="/uebfa/practice/08_lp_assessment_d_excerpt_from_walden";
+    window.onload = userScore;</script>
+
+
+<h2>Excerpt from WALDEN
+
+ATOS 8.26 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠽⠀⠙⠊⠙⠀⠠⠹⠕⠗⠂⠥⠀⠛⠀⠞⠕⠀⠮⠀⠺⠕⠕⠙⠎⠀⠔⠀⠮⠀⠋⠌<br>⠀⠏⠇⠁⠉⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠞⠕⠀⠇⠑⠜⠝⠀⠎⠥⠗⠧⠊⠧⠁⠇⠀⠎⠅⠊⠇⠇⠎⠀⠓⠑⠀⠍⠊⠣⠞<br>⠀⠝⠑⠫⠀⠊⠋⠀⠺⠜⠀⠉⠁⠍⠑⠀⠞⠕⠀⠦⠀⠉⠨⠞⠗⠽</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠞⠕⠀⠋⠔⠙⠀⠏⠂⠉⠑⠀⠁⠺⠁⠽⠀⠋⠀⠦⠀⠔⠟⠥⠊⠎⠊⠞⠊⠧⠑<br>⠀⠝⠑⠊⠣⠃⠕⠗⠎⠀⠯⠀⠏⠥⠃⠇⠊⠉⠀⠷⠋⠊⠉⠊⠁⠇⠎</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠞⠕⠀⠓⠑⠫⠀⠦⠀⠔⠝⠻⠀⠉⠁⠇⠇⠀⠞⠕⠀⠁⠀⠝⠑⠺⠀⠇⠊⠋⠑<br>⠀⠯⠀⠑⠭⠏⠻⠊⠰⠑⠎</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠞⠕⠀⠍⠑⠑⠞⠀⠾⠀⠇⠕⠉⠁⠇⠀⠠⠔⠙⠊⠁⠝⠀⠞⠗⠊⠃⠑⠎⠀⠯<br>⠀⠇⠑⠜⠝⠀⠸⠮⠀⠇⠕⠗⠑</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠞⠽⠏⠑⠀⠷⠀⠋⠊⠛⠥⠗⠁⠞⠊⠧⠑⠀⠇⠁⠝⠛⠥⠁⠛⠑⠀⠙⠕⠑⠎<br>⠀⠠⠹⠕⠗⠂⠥⠀⠑⠍⠏⠇⠕⠽⠀⠱⠢⠀⠓⠑⠀⠎⠁⠽⠎⠀⠓⠑⠀⠺⠙⠀⠗⠀⠦⠛⠀⠆⠋⠀⠮<br>⠀⠍⠁⠌⠀⠯⠀⠕⠝⠀⠮⠀⠙⠑⠉⠅⠀⠷⠀⠮⠀⠸⠺⠴⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠕⠝⠕⠍⠁⠞⠕⠏⠕⠑⠊⠁</label><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠍⠑⠞⠁⠏⠓⠕⠗</label><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠁⠇⠇⠊⠞⠻⠁⠰⠝</label><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠓⠽⠏⠻⠃⠕⠇⠑</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠁⠥⠹⠕⠗⠰⠽⠀⠙⠕⠑⠎⠀⠠⠹⠕⠗⠂⠥⠀⠁⠇⠇⠥⠙⠑⠀⠞⠕⠀⠔⠀⠹<br>⠀⠏⠁⠎⠎⠁⠛⠑⠀⠞⠕⠀⠍⠁⠅⠑⠀⠦⠀⠏⠕⠔⠞⠎⠀⠍⠀⠒⠧⠔⠉⠬⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠮⠀⠝⠁⠞⠥⠗⠁⠇⠀⠓⠊⠌⠕⠗⠽⠀⠷⠀⠮⠀⠠⠁⠍⠻⠊⠉⠁⠝<br>⠀⠒⠞⠔⠢⠞</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠮⠀⠛⠗⠞⠀⠏⠓⠊⠇⠕⠎⠕⠏⠓⠻⠎⠀⠷⠀⠁⠝⠉⠊⠢⠞<br>⠀⠠⠛⠗⠑⠑⠉⠑⠀⠯⠀⠠⠗⠕⠍⠑</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠮⠀⠌⠗⠢⠛⠹⠀⠷⠀⠒⠎⠊⠌⠢⠞⠀⠇⠕⠛⠊⠉⠁⠇⠀⠹⠔⠅⠬</label><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠦⠀⠪⠝⠀⠑⠭⠏⠻⠊⠰⠑⠎⠀⠯⠀⠮⠀⠏⠻⠎⠕⠝⠁⠇<br>⠀⠗⠑⠎⠥⠇⠞⠎⠀⠷⠀⠦⠀⠑⠭⠏⠻⠊⠰⠞</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠌⠗⠰⠛⠇⠽⠀⠠⠁⠍⠻⠊⠉⠁⠝⠀⠞⠗⠁⠊⠞⠀⠊⠎<br>⠀⠑⠭⠑⠍⠏⠇⠊⠋⠊⠫⠀⠔⠀⠹⠀⠎⠑⠇⠑⠉⠰⠝⠀⠷⠀⠼⠁⠊⠞⠓⠀⠉⠢⠞⠥⠗⠽<br>⠀⠺⠗⠊⠞⠬⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠁⠀⠌⠗⠰⠛⠀⠎⠢⠎⠑⠀⠷⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠰⠽⠀⠯<br>⠀⠋⠕⠉⠥⠎⠀⠕⠝⠀⠏⠻⠎⠕⠝⠁⠇⠀⠑⠭⠏⠻⠊⠰⠑</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠁⠀⠝⠑⠫⠀⠞⠕⠀⠑⠭⠏⠯⠀⠐⠕⠄⠎⠀⠓⠕⠗⠊⠵⠕⠝⠎⠀⠃⠽<br>⠀⠞⠗⠁⠧⠑⠇⠬⠀⠁⠉⠗⠀⠮⠀⠉⠨⠞⠗⠽</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠮⠀⠝⠕⠰⠝⠀⠷⠀⠇⠊⠃⠻⠞⠽⠀⠵⠀⠿⠑⠍⠕⠌⠀⠁⠍⠰⠛⠀⠁⠇⠇<br>⠀⠐⠗⠎</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠞⠁⠅⠬⠀⠏⠥⠗⠑⠀⠚⠕⠽⠀⠔⠀⠮⠀⠃⠂⠥⠞⠽⠀⠯⠀⠺⠊⠇⠙⠰⠎<br>⠀⠷⠀⠮⠀⠝⠁⠞⠥⠗⠁⠇⠀⠸⠺</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠛⠢⠗⠑⠀⠷⠀⠺⠗⠊⠞⠬⠀⠙⠕⠑⠎⠀⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠋⠊⠞<br>⠀⠃⠑⠌⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠃⠊⠕⠛⠗⠁⠏⠓⠽</label><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠁⠥⠞⠕⠃⠊⠕⠛⠗⠁⠏⠓⠽</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠍⠑⠍⠕⠊⠗</label><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠞⠗⠁⠧⠑⠇⠕⠛⠥⠑</label><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

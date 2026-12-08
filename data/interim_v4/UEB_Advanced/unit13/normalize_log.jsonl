@@ -1,0 +1,22 @@
+{"line": 1, "field": "print", "before": "$A = lw$", "after": "A = lw", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$A\\ = \\ \\ \\frac{1}{2}bh$", "after": "A\\ = \\ \\ \\frac{1}{2}bh", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$A = \\pi r^{2}$", "after": "A = π r²", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$C = 2\\pi r$", "after": "C = 2πr", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$a(b + c)\\ = \\ ab + ac$", "after": "a(b + c)\\ = \\ ab + ac", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$a^{2} + b^{2}\\ = {\\ c}^{2}$", "after": "a² + b²\\ = {\\ c}²", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$(x - y)(x + y)\\ = {\\ x}^{2} - y^{2}$", "after": "(x - y)(x + y)\\ = {\\ x}² - y²", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$a^{n}a^{m}\\ = {\\ a}^{n + m}$", "after": "aⁿa^{m}\\ = {\\ a}^{n + m}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$(ab)^{n}\\ = {\\ a}^{n}b^{n}$", "after": "(ab)ⁿ\\ = {\\ a}ⁿbⁿ", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$\\frac{a}{b} + \\frac{c}{d}\\ = \\ \\frac{ad + bc}{bd}$", "after": "\\frac{a}{b} + \\frac{c}{d}\\ = \\ \\frac{ad + bc}{bd}", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$\\frac{a}{b} \\times \\frac{c}{d}\\ \\ = \\ \\ \\frac{ac}{bd}$", "after": "\\frac{a}{b} × \\frac{c}{d}\\ \\ = \\ \\ \\frac{ac}{bd}", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$a^{\\frac{1}{n}}\\ = \\ \\sqrt[n]{a}$", "after": "a^{\\frac{1}{n}}\\ = \\ \\sqrt[n]{a}", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$a^{- n}\\ = \\ \\frac{1}{a^{n}}$", "after": "a⁻ⁿ\\ = \\ \\frac{1}{aⁿ}", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "$\\left( a^{n} \\right)^{m}\\ = \\ a^{nm}$", "after": "\\left( aⁿ \\right)^{m}\\ = \\ a^{nm}", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$\\left( \\frac{a}{b} \\right)^{n}\\ = \\ \\frac{a^{n}}{b^{n}}$", "after": "\\left( \\frac{a}{b} \\right)ⁿ\\ = \\ \\frac{aⁿ}{bⁿ}", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "$m\\ = \\ \\ \\ \\frac{y_{2} - y_{1}}{x_{2} - x_{1}}$", "after": "m\\ = \\ \\ \\ \\frac{y₂ - y₁}{x₂ - x₁}", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$m\\ = \\ \\ \\frac{\\mathrm{\\Delta}y}{\\mathrm{\\Delta}x}$", "after": "m\\ = \\ \\ \\frac{\\mathrm{Δ}y}{\\mathrm{Δ}x}", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$y\\ = \\ \\ mx + b$", "after": "y\\ = \\ \\ mx + b", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$\\overrightarrow{F}\\ = \\ m\\overrightarrow{a}$", "after": "\\overrightarrow{F}\\ = \\ m\\overrightarrow{a}", "reason": "math_marks_removed"}
+{"line": 20, "field": "print", "before": "$A\\ \\ = \\ \\ \\ P\\left. \\ \\left( 1 + \\ \\frac{r}{n} \\right.\\ \\right)^{nt}$", "after": "A\\ \\ = \\ \\ \\ P\\left. \\ \\left( 1 + \\ \\frac{r}{n} \\right.\\ \\right)^{nt}", "reason": "math_marks_removed"}
+{"line": 21, "field": "print", "before": "$x\\ = \\ \\ \\frac{- b \\pm \\sqrt{b^{2} - 4ac}}{2a}$", "after": "x\\ = \\ \\ \\frac{- b ± \\sqrt{b² - 4ac}}{2a}", "reason": "math_marks_removed"}
+{"line": 22, "field": "print", "before": "$\\tan\\theta\\ = \\ \\ \\frac{\\sin\\theta}{\\cos\\theta}$", "after": "\\tanθ\\ = \\ \\ \\frac{\\sinθ}{\\cosθ}", "reason": "math_marks_removed"}

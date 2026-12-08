@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjE3NjE2MDMwNDg5MjU0MjMlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMDdfbHBfYXNzZXNzbWVudF9jX3RvX2J1aWxkX2FfZmlyZSUyMiUyQyUyMnIlMjIlM0ElMjIlMjIlMkMlMjJrJTIyJTNBMjQlMkMlMjJuJTIyJTNBJTIyVVRGLTglMjIlMkMlMjJvJTIyJTNBLTU0MCUyQyUyMnElMjIlM0ElNUIlNUQlN0Q="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="66mCIwzDeJAeL5LfPulmYx5qGZqqQLc8frXAqPQH">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"66mCIwzDeJAeL5LfPulmYx5qGZqqQLc8frXAqPQH"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="56e52678-d0e7-4aae-8ff7-6c73a7e5e01c">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="56e52678-d0e7-4aae-8ff7-6c73a7e5e01c";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>To Build a Fire
+
+ATOS 7.27</h1>
+
+<p>Word Count: 797</p>
+
+<p>Publisher: www.gutenberg.org</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠞⠕⠀⠠⠃⠥⠊⠇⠙⠀⠁⠀⠠⠋⠊⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠃⠽⠀⠠⠚⠁⠉⠅⠀⠠⠇⠕⠝⠙⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠙⠀⠸⠓⠀⠃⠗⠕⠅⠢⠀⠉⠕⠇⠙⠀⠯⠀⠛⠗⠑⠽⠂⠀⠑⠭⠉⠑⠫⠬⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠇⠙⠀⠯⠀⠛⠗⠑⠽⠂⠀⠱⠢⠀⠮⠀⠍⠁⠝⠀⠞⠥⠗⠝⠫⠀⠁⠎⠊⠙⠑⠀⠋⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠔⠀⠠⠽⠥⠅⠕⠝⠀⠞⠗⠁⠊⠇⠀⠯⠀⠉⠇⠊⠍⠃⠫⠀⠮⠀⠓⠊⠣⠀⠑⠜⠹⠤<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠝⠅⠂⠀⠐⠱⠀⠁⠀⠙⠊⠍⠀⠯⠀⠇⠇⠤⠞⠗⠁⠧⠑⠇⠇⠫⠀⠞⠗⠁⠊⠇⠀⠇⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠁⠌⠺⠜⠙⠀⠐⠹⠀⠮⠀⠋⠁⠞⠀⠎⠏⠗⠥⠉⠑⠀⠞⠊⠍⠃⠻⠇⠯⠲⠀⠠⠭⠀⠴⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠑⠑⠏⠀⠃⠁⠝⠅⠂⠀⠯⠀⠓⠑⠀⠏⠁⠥⠎⠫⠀⠿⠀⠃⠗⠂⠹⠀⠁⠞⠀⠮⠀⠞⠕⠏⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠉⠥⠎⠬⠀⠮⠀⠁⠉⠞⠀⠞⠕⠀⠓⠍⠋⠀⠃⠽⠀⠇⠕⠕⠅⠬⠀⠁⠞⠀⠦⠀⠺⠁⠞⠡⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠭⠀⠴⠀⠝⠔⠑⠀⠕⠄⠉⠇⠕⠉⠅⠲⠀⠠⠐⠮⠀⠴⠀⠝⠕⠀⠎⠥⠝⠀⠝⠕⠗⠀⠓⠔⠞⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠝⠂⠀⠹⠳⠣⠀⠐⠮⠀⠴⠀⠝⠀⠁⠀⠉⠇⠳⠙⠀⠔⠀⠮⠀⠎⠅⠽⠲⠀⠠⠭⠀⠴⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠇⠑⠜⠀⠐⠙⠂⠀⠯⠀⠽⠑⠞⠀⠐⠮⠀⠎⠑⠑⠍⠫⠀⠁⠝⠀⠔⠞⠁⠝⠛⠊⠃⠇⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠇⠇⠀⠕⠧⠻⠀⠮⠀⠋⠁⠉⠑⠀⠷⠀⠹⠬⠎⠂⠀⠁⠀⠎⠥⠃⠞⠇⠑⠀⠛⠇⠕⠕⠍⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠙⠑⠀⠮⠀⠐⠙⠀⠙⠜⠅⠂⠀⠯⠀⠞⠀⠴⠀⠙⠥⠑⠀⠞⠕⠀⠮⠀⠁⠃⠎⠰⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠝⠲⠀⠠⠹⠀⠋⠁⠉⠞⠀⠙⠊⠙⠀⠝⠀⠺⠕⠗⠗⠽⠀⠮⠀⠍⠁⠝⠲⠀⠠⠓⠑⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠎⠫⠀⠞⠕⠀⠮⠀⠇⠁⠉⠅⠀⠷⠀⠎⠥⠝⠲⠀⠠⠭⠀⠸⠓⠀⠃⠑⠢⠀⠐⠙⠎⠀⠎⠔⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠀⠸⠓⠀⠎⠑⠢⠀⠮⠀⠎⠥⠝⠂⠀⠯⠀⠓⠑⠀⠅⠝⠑⠺⠀⠞⠀⠁⠀⠋⠑⠺⠀⠍⠀⠐⠙⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠌⠀⠏⠁⠎⠎⠀⠆⠋⠀⠞⠀⠡⠑⠻⠰⠇⠀⠕⠗⠃⠂⠀⠙⠥⠑⠀⠎⠳⠹⠂⠀⠺⠙⠀⠚<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠑⠑⠏⠀⠁⠃⠧⠀⠮⠀⠎⠅⠽⠇⠔⠑⠀⠯⠀⠙⠊⠏⠀⠊⠍⠍⠇⠽⠀⠋⠀⠧⠊⠑⠺⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠍⠁⠝⠀⠋⠇⠥⠝⠛⠀⠁⠀⠇⠕⠕⠅⠀⠃⠁⠉⠅⠀⠁⠇⠰⠛⠀⠮⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠽⠀⠓⠑⠀⠸⠓⠀⠉⠕⠍⠑⠲⠀⠠⠮⠀⠠⠽⠥⠅⠕⠝⠀⠇⠁⠽⠀⠁⠀⠍⠊⠇⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠊⠙⠑⠀⠯⠀⠓⠊⠙⠙⠢⠀⠐⠥⠀⠹⠗⠑⠑⠀⠋⠑⠑⠞⠀⠷⠀⠊⠉⠑⠲⠀⠠⠕⠝⠀⠞⠕⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠹⠀⠊⠉⠑⠀⠶⠀⠵⠀⠸⠍⠀⠋⠑⠑⠞⠀⠷⠀⠎⠝⠪⠲⠀⠠⠭⠀⠴⠀⠁⠇⠇⠀⠏⠥⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠊⠞⠑⠂⠀⠗⠕⠇⠇⠬⠀⠔⠀⠛⠢⠞⠇⠑⠀⠥⠝⠙⠥⠇⠁⠰⠝⠎⠀⠐⠱⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠉⠑⠤⠚⠁⠍⠎⠀⠷⠀⠮⠀⠋⠗⠑⠑⠵⠑⠤⠥⠏⠀⠸⠓⠀⠿⠍⠫⠲⠀⠠⠝⠕⠗⠹⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠳⠹⠂⠀⠵⠀⠋⠜⠀⠵⠀⠦⠀⠑⠽⠑⠀⠉⠙⠀⠎⠑⠑⠂⠀⠭⠀⠴⠀⠥⠝⠃⠗⠕⠅⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠊⠞⠑⠂⠀⠎⠁⠧⠑⠀⠿⠀⠁⠀⠙⠜⠅⠀⠓⠁⠊⠗⠤⠇⠔⠑⠀⠞⠀⠉⠥⠗⠧⠫⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠺⠊⠌⠫⠀⠋⠀⠜⠨⠙⠀⠮⠀⠎⠏⠗⠥⠉⠑⠤⠉⠕⠧⠻⠫⠀⠊⠎⠇⠯⠀⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠳⠹⠂⠀⠯⠀⠞⠀⠉⠥⠗⠧⠫⠀⠯⠀⠞⠺⠊⠌⠫⠀⠁⠺⠁⠽⠀⠔⠞⠕⠀⠮⠀⠝⠕⠗⠹⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠱⠀⠭⠀⠲⠁⠏⠏⠑⠜⠫⠀⠆⠓⠀⠁⠝⠕⠮⠗⠀⠎⠏⠗⠥⠉⠑⠤⠉⠕⠧⠻⠫⠀⠊⠎⠇⠯⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠹⠀⠙⠜⠅⠀⠓⠁⠊⠗⠤⠇⠔⠑⠀⠴⠀⠮⠀⠞⠗⠁⠊⠇⠠⠤⠮⠀⠍⠁⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠁⠊⠇⠠⠤⠞⠀⠇⠫⠀⠎⠳⠹⠀⠋⠊⠧⠑⠀⠓⠥⠝⠙⠗⠫⠀⠍⠊⠇⠑⠎⠀⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠡⠊⠇⠉⠕⠕⠞⠀⠠⠏⠁⠎⠎⠂⠀⠠⠙⠽⠑⠁⠂⠀⠯⠀⠎⠁⠇⠞⠀⠺⠁⠞⠻⠆⠀⠯⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠫⠀⠝⠕⠗⠹⠀⠎⠑⠧⠢⠞⠽⠀⠍⠊⠇⠑⠎⠀⠞⠕⠀⠠⠙⠁⠺⠎⠕⠝⠂⠀⠯⠀⠌⠀⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠮⠀⠝⠕⠗⠹⠀⠁⠀⠹⠳⠎⠯⠀⠍⠊⠇⠑⠎⠀⠞⠕⠀⠠⠝⠥⠇⠁⠞⠕⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠔⠁⠇⠇⠽⠀⠞⠕⠀⠠⠎⠞⠲⠀⠠⠍⠊⠡⠁⠑⠇⠀⠕⠝⠀⠠⠃⠻⠬⠀⠠⠎⠑⠁⠂⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠳⠎⠯⠀⠍⠊⠇⠑⠎⠀⠯⠀⠓⠁⠇⠋⠀⠁⠀⠹⠳⠎⠯⠀⠍⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠀⠁⠇⠇⠀⠹⠠⠤⠮⠀⠍⠽⠌⠻⠊⠳⠎⠂⠀⠋⠜⠤⠗⠂⠡⠬⠀⠓⠁⠊⠗⠇⠔⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠁⠊⠇⠂⠀⠮⠀⠁⠃⠎⠰⠑⠀⠷⠀⠎⠥⠝⠀⠋⠀⠮⠀⠎⠅⠽⠂⠀⠮⠀⠞⠗⠑⠍⠢⠙⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠇⠙⠂⠀⠯⠀⠮⠀⠌⠗⠁⠝⠛⠑⠰⠎⠀⠯⠀⠺⠑⠊⠗⠙⠰⠎⠀⠷⠀⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠇⠠⠤⠍⠁⠙⠑⠀⠝⠕⠀⠊⠍⠏⠗⠑⠎⠨⠝⠀⠕⠝⠀⠮⠀⠍⠁⠝⠲⠀⠠⠭⠀⠴⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠉⠀⠓⠑⠀⠴⠀⠇⠰⠛⠀⠥⠎⠫⠀⠞⠕⠀⠭⠲⠀⠠⠓⠑⠀⠴⠀⠁⠀⠝⠑⠺⠤⠉⠕⠍⠻⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠇⠯⠂⠀⠁⠀⠡⠑⠡⠁⠟⠥⠕⠂⠀⠯⠀⠹⠀⠴⠀⠦⠀⠋⠌⠀⠺⠔⠞⠻⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠳⠃⠇⠑⠀⠾⠀⠓⠍⠀⠴⠀⠞⠀⠓⠑⠀⠴⠀⠾⠳⠞⠀⠊⠍⠁⠛⠔⠁⠰⠝⠲⠀⠠⠓⠑⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠟⠅⠀⠯⠀⠁⠇⠻⠞⠀⠔⠀⠮⠀⠹⠬⠎⠀⠷⠀⠇⠊⠋⠑⠂⠀⠃⠀⠕⠝⠇⠽⠀⠔⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠹⠬⠎⠂⠀⠯⠀⠝⠀⠔⠀⠮⠀⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠎⠲⠀⠠⠋⠊⠋⠞⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠛⠗⠑⠑⠎⠀⠆⠇⠀⠵⠻⠕⠀⠍⠂⠝⠞⠀⠑⠊⠣⠞⠽⠀⠕⠙⠙⠀⠙⠑⠛⠗⠑⠑⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠗⠕⠌⠲⠀⠠⠎⠡⠀⠋⠁⠉⠞⠀⠊⠍⠏⠗⠑⠎⠎⠫⠀⠓⠍⠀⠵⠀⠆⠬⠀⠉⠕⠇⠙⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠉⠕⠍⠿⠞⠁⠃⠇⠑⠂⠀⠯⠀⠞⠀⠴⠀⠁⠇⠇⠲⠀⠠⠭⠀⠙⠊⠙⠀⠝⠀⠇⠂⠙⠀⠓⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠍⠫⠊⠞⠁⠞⠑⠀⠘⠥⠀⠦⠀⠋⠗⠁⠊⠇⠞⠽⠀⠵⠀⠁⠀⠉⠗⠂⠞⠥⠗⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠑⠍⠏⠻⠁⠞⠥⠗⠑⠂⠀⠯⠀⠘⠥⠀⠍⠁⠝⠄⠎⠀⠋⠗⠁⠊⠇⠞⠽⠀⠔⠀⠛⠢⠻⠁⠇⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠇⠑⠀⠕⠝⠇⠽⠀⠞⠕⠀⠇⠊⠧⠑⠀⠾⠔⠀⠉⠻⠞⠁⠔⠀⠝⠜⠗⠪⠀⠇⠊⠍⠊⠞⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠂⠞⠀⠯⠀⠉⠕⠇⠙⠆⠀⠯⠀⠋⠀⠐⠮⠀⠕⠝⠀⠭⠀⠙⠊⠙⠀⠝⠀⠇⠂⠙⠀⠓⠍⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠒⠚⠑⠉⠞⠥⠗⠁⠇⠀⠋⠊⠑⠇⠙⠀⠷⠀⠊⠍⠍⠕⠗⠞⠁⠇⠰⠽⠀⠯⠀⠍⠁⠝⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠇⠁⠉⠑⠀⠔⠀⠮⠀⠥⠝⠊⠧⠻⠎⠑⠲⠀⠠⠋⠊⠋⠞⠽⠀⠙⠑⠛⠗⠑⠑⠎⠀⠆⠇⠀⠵⠻⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠕⠕⠙⠀⠿⠀⠁⠀⠃⠊⠞⠑⠀⠷⠀⠋⠗⠕⠌⠀⠞⠀⠓⠥⠗⠞⠀⠯⠀⠞⠀⠍⠌⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠥⠜⠙⠫⠀⠁⠛⠌⠀⠃⠽⠀⠮⠀⠥⠎⠑⠀⠷⠀⠍⠊⠞⠞⠢⠎⠂⠀⠑⠜⠤⠋⠇⠁⠏⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠜⠍⠀⠍⠕⠒⠁⠎⠔⠎⠂⠀⠯⠀⠹⠊⠉⠅⠀⠎⠕⠉⠅⠎⠲⠀⠠⠋⠊⠋⠞⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠛⠗⠑⠑⠎⠀⠆⠇⠀⠵⠻⠕⠀⠴⠀⠞⠕⠀⠓⠍⠀⠚⠀⠏⠗⠑⠉⠊⠎⠑⠇⠽⠀⠋⠊⠋⠞⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠛⠗⠑⠑⠎⠀⠆⠇⠀⠵⠻⠕⠲⠀⠠⠞⠀⠐⠮⠀⠩⠙⠀⠆⠀⠁⠝⠽⠹⠬⠀⠍⠀⠞⠕⠀⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠁⠝⠀⠞⠀⠴⠀⠁⠀⠹⠐⠳⠀⠞⠀⠝⠐⠑⠀⠢⠞⠻⠫⠀⠦⠀⠓⠂⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠵⠀⠓⠑⠀⠞⠥⠗⠝⠫⠀⠞⠕⠀⠛⠀⠕⠝⠂⠀⠓⠑⠀⠎⠏⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠉⠥⠇⠁⠞⠊⠧⠑⠇⠽⠲⠀⠠⠐⠮⠀⠴⠀⠁⠀⠩⠜⠏⠂⠀⠑⠭⠏⠇⠕⠎⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠗⠁⠉⠅⠇⠑⠀⠞⠀⠌⠜⠞⠇⠫⠀⠓⠍⠲⠀⠠⠓⠑⠀⠎⠏⠁⠞⠀⠁⠛⠲⠀⠠⠯⠀⠁⠛⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠮⠀⠁⠊⠗⠂⠀⠆⠋⠀⠭⠀⠉⠙⠀⠋⠁⠇⠇⠀⠞⠕⠀⠮⠀⠎⠝⠪⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠊⠞⠞⠇⠑⠀⠉⠗⠁⠉⠅⠇⠫⠲⠀⠠⠓⠑⠀⠅⠝⠑⠺⠀⠞⠀⠁⠞⠀⠋⠊⠋⠞⠽⠀⠆⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠊⠞⠞⠇⠑⠀⠉⠗⠁⠉⠅⠇⠫⠀⠕⠝⠀⠮⠀⠎⠝⠪⠂⠀⠃⠀⠹⠀⠎⠏⠊⠞⠞⠇⠑⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠗⠁⠉⠅⠇⠫⠀⠔⠀⠮⠀⠁⠊⠗⠲⠀⠠⠥⠝⠙⠳⠃⠞⠫⠇⠽⠀⠭⠀⠴⠀⠉⠕⠇⠙⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠁⠝⠀⠋⠊⠋⠞⠽⠀⠆⠇⠠⠤⠓⠪⠀⠍⠡⠀⠉⠕⠇⠙⠻⠀⠓⠑⠀⠙⠊⠙⠀⠝⠀⠐⠅⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠀⠮⠀⠞⠑⠍⠏⠻⠁⠞⠥⠗⠑⠀⠙⠊⠙⠀⠝⠀⠍⠁⠞⠞⠻⠲⠀⠠⠓⠑⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠨⠙⠀⠿⠀⠮⠀⠕⠇⠙⠀⠉⠇⠁⠊⠍⠀⠕⠝⠀⠮⠀⠇⠑⠋⠞⠀⠿⠅⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠓⠢⠙⠻⠎⠕⠝⠀⠠⠉⠗⠑⠑⠅⠂⠀⠐⠱⠀⠮⠀⠃⠕⠽⠎⠀⠶⠀⠁⠇⠗⠲⠀⠠⠮⠽⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠑⠀⠕⠧⠻⠀⠁⠉⠗⠀⠮⠀⠙⠊⠧⠊⠙⠑⠀⠋⠀⠮⠀⠠⠔⠙⠊⠁⠝⠀⠠⠉⠗⠑⠑⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠨⠞⠗⠽⠂⠀⠱⠊⠇⠑⠀⠓⠑⠀⠸⠓⠀⠉⠕⠍⠑⠀⠮⠀⠗⠨⠙⠁⠃⠀⠺⠁⠽⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠁⠅⠑⠀⠁⠀⠇⠕⠕⠅⠀⠁⠞⠀⠮⠀⠏⠕⠎⠎⠊⠃⠊⠇⠊⠞⠊⠑⠎⠀⠷⠀⠛⠑⠞⠞⠬⠀⠳<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠛⠎⠀⠔⠀⠮⠀⠎⠏⠗⠬⠀⠋⠀⠮⠀⠊⠎⠇⠯⠎⠀⠔⠀⠮⠀⠠⠽⠥⠅⠕⠝⠲⠀⠠⠓⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠙⠀⠆⠀⠔⠀⠞⠕⠀⠉⠁⠍⠏⠀⠃⠽⠀⠎⠊⠭⠀⠕⠄⠉⠇⠕⠉⠅⠆⠀⠁⠀⠃⠊⠞⠀⠁⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠜⠅⠂⠀⠭⠀⠴⠀⠞⠗⠥⠑⠂⠀⠃⠀⠮⠀⠃⠕⠽⠎⠀⠺⠙⠀⠆⠀⠐⠮⠂⠀⠁⠀⠋⠊⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠙⠀⠆⠀⠛⠕⠬⠂⠀⠯⠀⠁⠀⠓⠕⠞⠀⠎⠥⠏⠏⠻⠀⠺⠙⠀⠆⠀⠗⠂⠙⠽⠲⠀⠠⠵⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠥⠝⠡⠂⠀⠓⠑⠀⠏⠗⠑⠎⠎⠫⠀⠦⠀⠓⠯⠀⠁⠛⠌⠀⠮⠀⠏⠗⠕⠞⠗⠥⠙⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠥⠝⠙⠇⠑⠀⠐⠥⠀⠦⠀⠚⠁⠉⠅⠑⠞⠲⠀⠠⠭⠀⠴⠀⠁⠇⠀⠐⠥⠀⠦⠀⠩⠊⠗⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠗⠁⠏⠏⠫⠀⠥⠏⠀⠔⠀⠁⠀⠓⠯⠅⠻⠡⠊⠑⠋⠀⠯⠀⠇⠽⠬⠀⠁⠛⠌⠀⠮⠀⠝⠁⠅⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠅⠔⠲⠀⠠⠭⠀⠴⠀⠮⠀⠕⠝⠇⠽⠀⠺⠁⠽⠀⠞⠕⠀⠅⠑⠑⠏⠀⠮⠀⠃⠊⠎⠉⠥⠊⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠀⠋⠗⠑⠑⠵⠬⠲⠀⠠⠓⠑⠀⠎⠍⠊⠇⠫⠀⠁⠛⠗⠑⠂⠃⠇⠽⠀⠞⠕⠀⠓⠍⠋⠀⠵⠀⠓⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠐⠳⠀⠷⠀⠘⠹⠀⠃⠊⠎⠉⠥⠊⠞⠎⠂⠀⠑⠁⠡⠀⠉⠥⠞⠀⠕⠏⠢⠀⠯⠀⠎⠕⠏⠏⠫⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠉⠕⠝⠀⠛⠗⠂⠎⠑⠂⠀⠯⠀⠑⠁⠡⠀⠢⠉⠇⠕⠎⠬⠀⠁⠀⠛⠢⠻⠳⠎⠀⠎⠇⠊⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠋⠗⠊⠫⠀⠃⠁⠉⠕⠝⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(797)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_c_to_build_a_fire.brl', ',to ,build a ,fire~  by ,jack ,london~  ,&quot;d _h brok5 cold &amp; grey1 exce$+ly~cold &amp; grey1 :5 ! man turn$ aside f !~ma9 ,yukon trail &amp; climb$ ! hi&lt; e&gt;?-~bank1 &quot;: a dim &amp; ll-travell$ trail l$~ea/w&gt;d &quot;? ! fat spruce timb]l&amp;4 ,x 0 a~/eep bank1 &amp; he paus$ = br1? at ! top1~excus+ ! act to hmf by look+ at 8 wat*4~,x 0 n9e o\'clock4 ,&quot;! 0 no sun nor h9t (~sun1 ?\\&lt; &quot;! 0 n a cl\\d 9 ! sky4 ,x 0 a~cle&gt; &quot;d1 &amp; yet &quot;! seem$ an 9tangible~pall ov] ! face ( ?+s1 a subtle gloom t~made ! &quot;d d&gt;k1 &amp; t 0 due to ! abs;e (~sun4 ,? fact did n worry ! man4 ,he 0~us$ to ! lack ( sun4 ,x _h be5 &quot;ds s9ce~he _h se5 ! sun1 &amp; he knew t a few m &quot;ds~m/ pass 2f t *e];l orb1 due s\\?1 wd j~peep abv ! skyl9e &amp; dip immly f view4~  ,! man flung a look back al;g ! ~way he _h come4 ,! ,yukon lay a mile~wide &amp; hidd5 &quot;u ?ree feet ( ice4 ,on top~( ? ice 7 z _m feet ( sn[4 ,x 0 all pure~:ite1 roll+ 9 g5tle undula;ns &quot;: !~ice-jams ( ! freeze-up _h =m$4 ,nor? &amp;~s\\?1 z f&gt; z 8 eye cd see1 x 0 unbrok5~:ite1 save = a d&gt;k hair-l9e t curv$ &amp;~twi/$ f &gt;.d ! spruce-cov]$ isl&amp; to !~s\\?1 &amp; t curv$ &amp; twi/$ away 9to ! nor?1~&quot;: x 4appe&gt;$ 2h ano!r spruce-cov]$ isl&amp;4~,? d&gt;k hair-l9e 0 ! trail,-! ma9~trail,-t l$ s\\? five hundr$ miles to !~,*ilcoot ,pass1 ,dyea1 &amp; salt wat]2 &amp; t~l$ nor? sev5ty miles to ,dawson1 &amp; / on~to ! nor? a ?\\s&amp; miles to ,nulato1 &amp;~f9ally to ,st4 ,mi*ael on ,b]+ ,sea1 a~?\\s&amp; miles &amp; half a ?\\s&amp; m4~  ,b all ?,-! my/]i\\s1 f&gt;-r1*+ hairl9e~trail1 ! abs;e ( sun f ! sky1 ! trem5d\\s~cold1 &amp; ! /range;s &amp; weird;s ( x~all,-made no impres.n on ! man4 ,x 0 n~2c he 0 l;g us$ to x4 ,he 0 a new-com] 9~! l&amp;1 a *e*aquo1 &amp; ? 0 8 f/ w9t]4 ,!~tr\\ble ) hm 0 t he 0 )\\t imag9a;n4 ,he 0~qk &amp; al]t 9 ! ?+s ( life1 b only 9 ~! ?+s1 &amp; n 9 ! signific.es4 ,fifty~degrees 2l z]o m1nt ei&lt;ty odd degrees (~fro/4 ,s* fact impress$ hm z 2+ cold &amp;~uncom=table1 &amp; t 0 all4 ,x did n l1d hm~to m$itate ^u 8 frailty z a cr1ture (~temp]ature1 &amp; ^u man\'s frailty 9 g5]al1~able only to live )9 c]ta9 n&gt;r[ limits (~h1t &amp; cold2 &amp; f &quot;! on x did n l1d hm to~! 3jectural field ( immortal;y &amp; man\'s~place 9 ! univ]se4 ,fifty degrees 2l z]o~/ood = a bite ( fro/ t hurt &amp; t m/ 2~gu&gt;d$ ag/ by ! use ( mitt5s1 e&gt;-flaps1~w&gt;m mo3as9s1 &amp; ?ick socks4 ,fifty~degrees 2l z]o 0 to hm j precisely fifty~degrees 2l z]o4 ,t &quot;! %d 2 any?+ m to x~?an t 0 a ?&quot;\\ t n&quot;e 5t]$ 8 h1d4~  ,z he turn$ to g on1 he spat~speculatively4 ,&quot;! 0 a %&gt;p1 explosive~crackle t /&gt;tl$ hm4 ,he spat ag4 ,&amp; ag1~9 ! air1 2f x cd fall to ! sn[1 !~spittle crackl$4 ,he knew t at fifty 2l~spittle crackl$ on ! sn[1 b ? spittle _h~crackl$ 9 ! air4 ,und\\bt$ly x 0 cold]~?an fifty 2l,-h[ m* cold] he did n &quot;k4~,b ! temp]ature did n matt]4 ,he 0~b.d = ! old claim on ! left =k (~,h5d]son ,creek1 &quot;: ! boys 7 alr4 ,!y _h~come ov] acr ! divide f ! ,9dian ,creek~c.try1 :ile he _h come ! r.dab way to~take a look at ! possibilities ( gett+ \\~logs 9 ! spr+ f ! isl&amp;s 9 ! ,yukon4 ,he~wd 2 9 to camp by six o\'clock2 a bit af~d&gt;k1 x 0 true1 b ! boys wd 2 &quot;!1 a fire~wd 2 go+1 &amp; a hot supp] wd 2 r1dy4 ,z =~lun*1 he press$ 8 h&amp; ag/ ! protrud+~bundle &quot;u 8 jacket4 ,x 0 al &quot;u 8 %irt1~wrapp$ up 9 a h&amp;k]*ief &amp; ly+ ag/ ! nak$~sk94 ,x 0 ! only way to keep ! biscuits~f freez+4 ,he smil$ agre1bly to hmf z he~?&quot;\\ ( ^? biscuits1 ea* cut op5 &amp; sopp$ 9~bacon gr1se1 &amp; ea* 5clos+ a g5]\\s slice~( fri$ bacon4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_c_to_build_a_fire.txt', 'To Build a Fire~Publisher: www.gutenberg.org~  by Jack London~  Day had broken cold and grey, exceedingly cold and grey, when the man turned aside from the main Yukon trail and climbed the high earth-bank, where a dim and little-travelled trail led eastward through the fat spruce timberland. It was a steep bank, and he paused for breath at the top, excusing the act to himself by looking at his watch. It was nine o\'clock. There was no sun nor hint of sun, though there was not a cloud in the sky. It was a clear day, and yet there seemed an intangible pall over the face of things, a subtle gloom that made the day dark, and that was due to the absence of sun. This fact did not worry the man. He was used to the lack of sun. It had been days since he had seen the sun, and he knew that a few more days must pass before that cheerful orb, due south, would just peep above the skyline and dip immediately from view. ~  The man flung a look back along the way he had come. The Yukon lay a mile wide and hidden under three feet of ice. On top of this ice were as many feet of snow. It was all pure white, rolling in gentle undulations where the ice-jams of the freeze-up had formed. North and south, as far as his eye could see, it was unbroken white, save for a dark hair-line that curved and twisted from around the spruce-covered island to the south, and that curved and twisted away into the north, where it disappeared behind another spruce-covered island. This dark hair-line was the trail—the main trail—that led south five hundred miles to the Chilcoot Pass, Dyea, and salt water; and that led north seventy miles to Dawson, and still on to the north a thousand miles to Nulato, and finally to St. Michael on Bering Sea, a thousand miles and half a thousand more. ~  But all this—the mysterious, far-reaching hairline trail, the absence of sun from the sky, the tremendous cold, and the strangeness and weirdness of it all—made no impression on the man. It was not because he was long used to it. He was a new-comer in the land, a chechaquo, and this was his first winter. The trouble with him was that he was without imagination. He was quick and alert in the things of life, but only in the things, and not in the significances. Fifty degrees below zero meant eighty odd degrees of frost. Such fact impressed him as being cold and uncomfortable, and that was all. It did not lead him to meditate upon his frailty as a creature of temperature, and upon man\'s frailty in general, able only to live within certain narrow limits of heat and cold; and from there on it did not lead him to the conjectural field of immortality and man\'s place in the universe. Fifty degrees below zero stood for a bite of frost that hurt and that must be guarded against by the use of mittens, ear-flaps, warm moccasins, and thick socks. Fifty degrees below zero was to him just precisely fifty degrees below zero. That there should be anything more to it than that was a thought that never entered his head.~  As he turned to go on, he spat speculatively. There was a sharp, explosive crackle that startled him. He spat again. And again, in the air, before it could fall to the snow, the spittle crackled. He knew that at fifty below spittle crackled on the snow, but this spittle had crackled in the air. Undoubtedly it was colder than fifty below—how much colder he did not know. But the temperature did not matter. He was bound for the old claim on the left fork of Henderson Creek, where the boys were already. They had come over across the divide from the Indian Creek country, while he had come the roundabout way to take a look at the possibilities of getting out logs in the spring from the islands in the Yukon. He would be in to camp by six o\'clock; a bit after dark, it was true, but the boys would be there, a fire would be going, and a hot supper would be ready. As for lunch, he pressed his hand against the protruding bundle under his jacket. It was also under his shirt, wrapped up in a handkerchief and lying against the naked skin. It was the only way to keep the biscuits from freezing. He smiled agreeably to himself as he thought of those biscuits, each cut open and sopped in bacon grease, and each enclosing a generous slice of fried bacon.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>To Build a Fire</p><p style="text-indent: 1.5em;">Publisher: www.gutenberg.org</p><p style="text-indent: 1.5em;">  by Jack London</p><p style="text-indent: 1.5em;">  Day had broken cold and grey, exceedingly cold and grey, when the man turned aside from the main Yukon trail and climbed the high earth-bank, where a dim and little-travelled trail led eastward through the fat spruce timberland. It was a steep bank, and he paused for breath at the top, excusing the act to himself by looking at his watch. It was nine o'clock. There was no sun nor hint of sun, though there was not a cloud in the sky. It was a clear day, and yet there seemed an intangible pall over the face of things, a subtle gloom that made the day dark, and that was due to the absence of sun. This fact did not worry the man. He was used to the lack of sun. It had been days since he had seen the sun, and he knew that a few more days must pass before that cheerful orb, due south, would just peep above the skyline and dip immediately from view. </p><p style="text-indent: 1.5em;">  The man flung a look back along the way he had come. The Yukon lay a mile wide and hidden under three feet of ice. On top of this ice were as many feet of snow. It was all pure white, rolling in gentle undulations where the ice-jams of the freeze-up had formed. North and south, as far as his eye could see, it was unbroken white, save for a dark hair-line that curved and twisted from around the spruce-covered island to the south, and that curved and twisted away into the north, where it disappeared behind another spruce-covered island. This dark hair-line was the trail—the main trail—that led south five hundred miles to the Chilcoot Pass, Dyea, and salt water; and that led north seventy miles to Dawson, and still on to the north a thousand miles to Nulato, and finally to St. Michael on Bering Sea, a thousand miles and half a thousand more. </p><p style="text-indent: 1.5em;">  But all this—the mysterious, far-reaching hairline trail, the absence of sun from the sky, the tremendous cold, and the strangeness and weirdness of it all—made no impression on the man. It was not because he was long used to it. He was a new-comer in the land, a chechaquo, and this was his first winter. The trouble with him was that he was without imagination. He was quick and alert in the things of life, but only in the things, and not in the significances. Fifty degrees below zero meant eighty odd degrees of frost. Such fact impressed him as being cold and uncomfortable, and that was all. It did not lead him to meditate upon his frailty as a creature of temperature, and upon man's frailty in general, able only to live within certain narrow limits of heat and cold; and from there on it did not lead him to the conjectural field of immortality and man's place in the universe. Fifty degrees below zero stood for a bite of frost that hurt and that must be guarded against by the use of mittens, ear-flaps, warm moccasins, and thick socks. Fifty degrees below zero was to him just precisely fifty degrees below zero. That there should be anything more to it than that was a thought that never entered his head.</p><p style="text-indent: 1.5em;">  As he turned to go on, he spat speculatively. There was a sharp, explosive crackle that startled him. He spat again. And again, in the air, before it could fall to the snow, the spittle crackled. He knew that at fifty below spittle crackled on the snow, but this spittle had crackled in the air. Undoubtedly it was colder than fifty below—how much colder he did not know. But the temperature did not matter. He was bound for the old claim on the left fork of Henderson Creek, where the boys were already. They had come over across the divide from the Indian Creek country, while he had come the roundabout way to take a look at the possibilities of getting out logs in the spring from the islands in the Yukon. He would be in to camp by six o'clock; a bit after dark, it was true, but the boys would be there, a fire would be going, and a hot supper would be ready. As for lunch, he pressed his hand against the protruding bundle under his jacket. It was also under his shirt, wrapped up in a handkerchief and lying against the naked skin. It was the only way to keep the biscuits from freezing. He smiled agreeably to himself as he thought of those biscuits, each cut open and sopped in bacon grease, and each enclosing a generous slice of fried bacon.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/07_lp_assessment_c_to_build_a_fire">
+    <input type="hidden" name="_token" value="66mCIwzDeJAeL5LfPulmYx5qGZqqQLc8frXAqPQH" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/07_lp_assessment_c_to_build_a_fire";
+    var resetURL="/uebfa/practice/07_lp_assessment_c_to_build_a_fire";
+    window.onload = userScore;</script>
+
+
+<h2>To Build a Fire
+
+ATOS 7.27 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠊⠎⠀⠝⠀⠞⠗⠥⠑⠀⠁⠃⠀⠮⠀⠍⠁⠔⠀⠐⠡⠲</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠓⠑⠀⠊⠎⠀⠔⠧⠕⠇⠧⠫⠀⠔⠀⠮⠀⠇⠕⠶⠬⠀⠔⠙⠥⠌⠗⠽⠲</label><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠓⠑⠀⠊⠎⠀⠧⠀⠕⠃⠎⠻⠧⠁⠝⠞⠲</label><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠓⠑⠀⠊⠎⠀⠧⠀⠹⠐⠳⠰⠇⠲</label><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠓⠑⠀⠐⠅⠎⠀⠮⠀⠃⠁⠉⠅⠀⠉⠨⠞⠗⠽⠀⠔⠀⠠⠁⠇⠁⠎⠅⠁⠲</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠎⠁⠽⠎⠀⠭⠀⠊⠎⠀⠉⠕⠇⠙⠲⠀⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬<br>⠀⠊⠎⠀⠝⠀⠁⠀⠙⠑⠞⠁⠊⠇⠀⠛⠊⠧⠢⠀⠱⠀⠏⠗⠕⠧⠑⠎⠀⠭⠀⠴⠀⠉⠕⠇⠙⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠎⠏⠊⠞⠀⠋⠗⠑⠑⠵⠑⠎⠀⠁⠞⠀⠼⠑⠚⠀⠙⠑⠛⠗⠑⠑⠎⠀⠆⠇<br>⠀⠵⠻⠕⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠐⠮⠀⠶⠀⠇⠁⠽⠻⠎⠀⠷⠀⠊⠉⠑⠀⠯⠀⠎⠝⠪⠀⠕⠝⠀⠮<br>⠀⠛⠗⠨⠙⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠮⠀⠮⠗⠍⠕⠍⠑⠞⠻⠀⠓⠑⠀⠉⠜⠗⠊⠫⠀⠗⠑⠛⠊⠌⠻⠫<br>⠀⠼⠑⠚⠀⠙⠑⠛⠗⠑⠑⠎⠀⠆⠇⠀⠵⠻⠕⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠓⠑⠀⠏⠥⠞⠀⠮⠀⠃⠊⠎⠉⠥⠊⠞⠎⠀⠝⠑⠜⠀⠦⠀⠎⠅⠔⠀⠞⠕<br>⠀⠅⠑⠑⠏⠀⠮⠍⠀⠋⠀⠋⠗⠑⠑⠵⠬⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠜⠑⠀⠮⠀⠍⠁⠝⠄⠎⠀⠍⠕⠞⠊⠧⠁⠰⠝⠎⠦⠀⠠⠓⠪⠀⠍⠊⠣⠞⠀⠮⠽<br>⠀⠁⠖⠑⠉⠞⠀⠮⠀⠌⠕⠗⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠮⠀⠍⠁⠝⠀⠊⠎⠀⠁⠝⠀⠁⠙⠧⠢⠞⠥⠗⠻⠀⠓⠑⠀⠊⠎⠀⠳<br>⠀⠞⠕⠀⠞⠑⠌⠀⠮⠀⠇⠊⠍⠊⠞⠎⠀⠷⠀⠦⠀⠃⠕⠙⠽⠀⠯<br>⠀⠉⠕⠍⠏⠑⠞⠑⠀⠵⠀⠁⠀⠗⠁⠉⠻⠲⠀⠠⠓⠑⠀⠺⠀⠺⠔⠀⠮<br>⠀⠗⠁⠉⠑⠀⠆⠉⠀⠕⠮⠗⠎⠀⠺⠀⠝⠀⠆⠀⠏⠗⠑⠏⠜⠫⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠮⠀⠍⠁⠝⠀⠊⠎⠀⠍⠕⠞⠊⠧⠁⠞⠫⠀⠃⠽⠀⠑⠉⠕⠝⠕⠍⠊⠉<br>⠀⠛⠁⠔⠲⠀⠠⠮⠀⠏⠕⠎⠎⠊⠃⠊⠇⠰⠽⠀⠷⠀⠇⠕⠛⠎⠀⠔⠀⠮<br>⠀⠎⠏⠗⠬⠀⠃⠗⠬⠎⠀⠓⠍⠀⠳⠀⠔⠀⠮⠀⠉⠕⠇⠙⠂⠀⠃⠀⠹<br>⠀⠍⠊⠣⠞⠀⠅⠊⠇⠇⠀⠓⠍⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠮⠀⠍⠁⠝⠀⠊⠎⠀⠍⠕⠞⠊⠧⠁⠞⠫⠀⠃⠽⠀⠓⠥⠍⠁⠝<br>⠀⠅⠔⠙⠰⠎⠲⠀⠠⠊⠋⠀⠓⠑⠀⠙⠕⠑⠎⠀⠝⠀⠗⠂⠡⠀⠮⠀⠕⠇⠙<br>⠀⠉⠇⠁⠊⠍⠀⠕⠝⠀⠮⠀⠇⠑⠋⠞⠀⠿⠅⠀⠷⠀⠠⠓⠢⠙⠻⠎⠕⠝<br>⠀⠠⠉⠗⠑⠑⠅⠀⠮⠀⠃⠕⠽⠎⠀⠉⠙⠀⠙⠊⠑⠀⠷⠀⠉⠕⠇⠙⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠮⠀⠍⠁⠝⠀⠊⠎⠀⠔⠎⠁⠝⠑⠲</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠑⠖⠑⠉⠞⠀⠊⠎⠀⠍⠂⠝⠞⠀⠃⠽⠀⠮⠀⠗⠑⠏⠑⠞⠊⠰⠝⠀⠷⠀⠮⠀⠘⠺<br>⠀⠉⠕⠇⠙⠀⠯⠀⠮⠀⠏⠓⠗⠁⠎⠑⠂⠀⠦⠋⠊⠋⠞⠽⠀⠙⠑⠛⠗⠑⠑⠎⠀⠆⠇⠀⠵⠻⠕⠦⠴</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠭⠀⠊⠎⠀⠍⠂⠝⠞⠀⠞⠕⠀⠩⠪⠀⠞⠀⠭⠀⠊⠎⠀⠉⠕⠇⠙⠂⠀⠃<br>⠀⠎⠑⠞⠀⠁⠀⠉⠕⠇⠙⠀⠞⠐⠕⠀⠿⠑⠩⠁⠙⠪⠬⠀⠐⠎⠹⠬⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠭⠀⠊⠎⠀⠍⠂⠝⠞⠀⠞⠕⠀⠩⠪⠀⠞⠀⠭⠀⠊⠎⠀⠉⠕⠇⠙⠂⠀⠚<br>⠀⠔⠀⠉⠁⠎⠑⠀⠮⠀⠗⠂⠙⠻⠀⠊⠎⠀⠝⠀⠏⠁⠽⠬⠀⠁⠞⠞⠢⠰⠝⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠭⠀⠊⠎⠀⠍⠂⠝⠞⠀⠞⠕⠀⠌⠁⠞⠑⠀⠁⠀⠎⠉⠊⠢⠞⠊⠋⠊⠉<br>⠀⠞⠗⠥⠹⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠭⠀⠊⠎⠀⠍⠂⠝⠞⠀⠞⠕⠀⠙⠑⠍⠕⠝⠌⠗⠁⠞⠑⠀⠓⠪⠀⠉⠕⠇⠙<br>⠀⠭⠀⠉⠀⠆⠀⠔⠀⠮⠀⠠⠽⠥⠅⠕⠝⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠙⠕⠑⠎⠀⠹⠀⠍⠁⠝⠄⠎⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠓⠑⠇⠏⠀⠓⠍⠦<br>⠀⠠⠱⠁⠞⠀⠊⠎⠀⠓⠑⠀⠍⠊⠎⠎⠬⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠦⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠇⠑⠞⠎⠀⠓⠍⠀⠎⠑⠑⠀⠿<br>⠀⠍⠊⠇⠑⠎⠀⠙⠪⠝⠀⠮⠀⠠⠽⠥⠅⠕⠝⠀⠃⠀⠓⠑⠀⠊⠎⠀⠍⠊⠎⠎⠬<br>⠀⠃⠔⠕⠉⠥⠇⠜⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠹⠀⠍⠁⠝⠄⠎⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠁⠇⠇⠪⠎⠀⠓⠍⠀⠞⠕<br>⠀⠐⠥⠌⠯⠀⠮⠀⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠀⠷⠀⠎⠏⠊⠞⠀⠋⠗⠑⠑⠵⠬<br>⠀⠔⠀⠍⠊⠙⠁⠊⠗⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠹⠀⠍⠁⠝⠄⠎⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠓⠑⠇⠏⠎⠀⠓⠍<br>⠀⠐⠥⠌⠯⠀⠱⠁⠞⠀⠋⠗⠑⠑⠵⠬⠀⠎⠏⠊⠞⠀⠍⠂⠝⠎⠂⠀⠃⠀⠓⠑<br>⠀⠊⠎⠀⠍⠊⠎⠎⠬⠀⠮⠀⠊⠍⠁⠛⠔⠁⠰⠝⠀⠞⠕⠀⠐⠅⠀⠓⠪⠀⠭<br>⠀⠉⠙⠀⠁⠖⠑⠉⠞⠀⠓⠍⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠹⠀⠍⠁⠝⠄⠎⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠓⠑⠇⠏⠎⠀⠓⠍<br>⠀⠐⠥⠌⠯⠀⠮⠀⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠀⠷⠀⠛⠙⠀⠎⠕⠇⠊⠙<br>⠀⠞⠗⠑⠑⠎⠀⠿⠀⠮⠀⠇⠕⠶⠬⠀⠔⠙⠥⠌⠗⠽⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

@@ -1,0 +1,39 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "6",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit6",
+      "type": "lesson",
+      "section": "Unit 6 Angles and Arrows and Greek Letters",
+      "site_grade": 2,
+      "expected_count": 18,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=21, uncontracted표시=True",
+      "notes": "점자 전용 <p> 21개 중 18쌍. 제외 3개: MathML ∡(알 수 없는 기호) 2쌍(∡A=60°, ∡A+∡B=⦝C), ⇀x 1쌍(대응표 밖 기호; 3장 수식 관련 추가 규칙). 표(기호 이름표, 화살표 축, 그리스 문자 표)는 기호·이름표라 수집 안 함. site_grade 2: 'uncontracted mode' 문구는 grade 1 기호 설명이며 페이지가 비축약 표시가 아님(본문 점자에 축약 있음, UEB 5.4.3). 각도 기호 ⠸⠪·⠨⠸⠪·⠼⠸⠪는 기술 지침 9.8과 일치. ∠5 ↔ ⠸⠪⠀⠼⠑는 점자에 공백이 있으나 인쇄 공백이 불명확해 UEB 3.23.1·11.2.2상 명백한 오류 아님."
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/6a",
+      "type": "practice",
+      "section": "Unit 6 Practice: Angles and Arrows and Greek Letters",
+      "site_grade": 2,
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "exclude": [
+        "⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠭⠽⠵⠲"
+      ],
+      "signals": "form=True, Question입력=23, label.braille=9, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"). 정답 확인된 객관식 2문항(Q3 Yes·Q8 보기0) 중 Q3 제외, Q8 `$\u0007ngle \u0007lpha \\geq \u0007ngle \beta$` 1쌍 채택. Q3 제외 사유(사용자 결정, decisions.md): 영문 `Measure ∠XYZ`에 마침표가 없는데 점자 `⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠭⠽⠵⠲`는 ⠲로 끝나 1:1 쌍이 아님(0장). Q5(ρ)·Q7(∡) 대응표 밖 기호로 제외, Q2·Q6 점자→영문 방향이라 대상 아님, Q1·Q4 짝짓기. 정답 확인 문항 수 2(채택 1)."
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "v3 대비: 페이지 1 lesson 18 동일. 페이지 2 v3는 skip(0), v4는 expected 1(이전 시도의 2에서 Q3 제외로 감소).",
+  "issues": []
+}

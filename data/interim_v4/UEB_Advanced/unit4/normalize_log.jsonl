@@ -1,0 +1,17 @@
+{"line": 1, "field": "print", "before": "$2\\sqrt{64}$", "after": "2\\sqrt{64}", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$- \\sqrt{12} + 2$", "after": "- \\sqrt{12} + 2", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$\\sqrt{x + y}$", "after": "\\sqrt{x + y}", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$\\sqrt{x} + y$", "after": "\\sqrt{x} + y", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$\\sqrt[3]{5x}$", "after": "\\sqrt[3]{5x}", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$\\sqrt[5]{3}y$", "after": "\\sqrt[5]{3}y", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$5\\sqrt{3y^{2}}$", "after": "5\\sqrt{3y²}", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$x^{\\sqrt{5}}$", "after": "x^{\\sqrt{5}}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$\\sqrt{a^{2} + b^{2}}$", "after": "\\sqrt{a² + b²}", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$\\sqrt{\\frac{4}{5}}$", "after": "\\sqrt{\\frac{4}{5}}", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$\\frac{4}{\\sqrt{32x}}$", "after": "\\frac{4}{\\sqrt{32x}}", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$\\frac{\\sqrt{x}}{\\sqrt{y}}\\ = \\ \\sqrt{\\frac{x}{y}}$", "after": "\\frac{\\sqrt{x}}{\\sqrt{y}}\\ = \\ \\sqrt{\\frac{x}{y}}", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$\\sqrt{\\sqrt[4]{81} + 19}$", "after": "\\sqrt{\\sqrt[4]{81} + 19}", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "$\\frac{1}{\\sqrt{3.4}}$", "after": "\\frac{1}{\\sqrt{3.4}}", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$\\sqrt{\\frac{1}{2}}$", "after": "\\sqrt{\\frac{1}{2}}", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$\\sqrt{x+y}$", "after": "\\sqrt{x+y}", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$\\sqrt{(y-{x}^{2})}$", "after": "\\sqrt{(y-x²)}", "reason": "math_marks_removed"}

@@ -1,0 +1,110 @@
+"""v4 writer: LaTeX 표기(1장 "LaTeX 표기"), 지문 문장 행 분리, M38."""
+
+import pytest
+
+from scraper.write import build_rows, plain_math, to_latex
+
+
+@pytest.mark.parametrize("marked, latex", [
+    # CLAUDE.md 1장 표 그대로. 원문 띄어쓰기를 따른다(UEB 11.2.2)
+    ("9÷3 = 3", r"$9\div3 = 3$"),
+    ("It is 90° outside.", r"It is $90^\circ$ outside."),
+    ("1¼ cups", r"$1\frac{1}{4}$ cups"),
+    ("C = 2πr", r"$C = 2\pi r$"),
+    ("$H_{2}O$", r"$H_{2}O$"),
+    (r"$7\cdot 8$", r"$7\cdot 8$"),
+    ("Is 5 > 3?", r"Is $5 > 3$?"),
+    # 연산자로 이은 숫자 낱말도 비교 기호 사이에서는 수식 범위에 든다(Foundation 4 practice)
+    ("27-15 > 10", r"$27-15 > 10$"),
+    ("7 = 11-4", r"$7 = 11-4$"),
+    ("8x4 = 32", r"$8x4 = 32$"),
+])
+def test_latex_ok(marked, latex):
+    assert to_latex(marked) == (latex, "ok")
+
+
+@pytest.mark.parametrize("marked, status", [
+    ("floor 18", "no_math"), ("Pages 12-15", "no_math"), ("100x52", "no_math"), ("10-2", "no_math"), (r"\$500 prize", "no_math"),
+    (r"\$5.00 × 3", "latex_currency_conflict"), ("7∙8", "latex_unsupported"), ("√196", "latex_unsupported"),
+    ("A ∪ B = {1, 2}", "latex_unsupported"),
+    # 서체 태그는 수식이 아니다(Foundation 13a): <i>Love의 i>L을 비교식으로 보지 않는다
+    ("<i>Love the life you live.</i>", "no_math"), ("I will <b>not</b> go", "no_math"),  # 범위 끝에 연산자가 걸려 범위를 확정할 수 없다
+])
+def test_latex_none(marked, status):
+    assert to_latex(marked) == ("", status)
+
+
+def test_m38_degree_braces():
+    assert plain_math(r"$30{^\circ}$") == "30°"
+
+
+ITEM = {"section": "S", "source_url": "/u", "type": "reading", "site_grade": 2}
+
+
+def test_reading_split_rows():
+    rows = build_rows(ITEM, "I ran. You sat.", "⠠⠊⠀⠗⠁⠝⠲⠀⠠⠽⠀⠎⠁⠞⠲", "UEB_Foundation")
+    assert [(r["print"], r["braille"], r["split"]) for r in rows] == [
+        ("I ran.", "⠠⠊⠀⠗⠁⠝⠲", "split"), ("You sat.", "⠠⠽⠀⠎⠁⠞⠲", "split")]
+
+
+def test_reading_unsplit_keeps_paragraph():
+    # 점자 문장 끝이 영문과 다르면 나누지 않고 문단 전체 한 행(결정 2026-12-08)
+    rows = build_rows(ITEM, "I ran. You sat.", "⠠⠊⠀⠗⠁⠝⠂⠀⠠⠽⠀⠎⠁⠞⠲", "UEB_Foundation")
+    assert len(rows) == 1 and rows[0]["split"] == "unsplit" and "\n" not in rows[0]["print"]
+
+
+def test_non_reading_cell_newline_and_grade1():
+    item = {**ITEM, "type": "practice"}
+    rows = build_rows(item, "Can you call me? I will wait for you.",
+                      "⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦⠀⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲", "UEB_Foundation")
+    assert rows[0]["print"] == "Can you call me?\nI will wait for you."
+    assert rows[0]["grade1"] == "⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦\n⠠⠊⠀⠺⠊⠇⠇⠀⠺⠁⠊⠞⠀⠋⠕⠗⠀⠽⠕⠥⠲"
+    assert rows[0]["grade1_status"] == "candidate" and rows[0]["latex_status"] == "no_math"
+
+
+def test_site_grade1():
+    rows = build_rows({**ITEM, "type": "lesson", "site_grade": 1}, "cat", "⠉⠁⠞", "UEB_Foundation")
+    assert rows[0]["grade1"] == "⠉⠁⠞" and rows[0]["grade1_status"] == "site"
+
+
+def test_table_cell_edge_space_not_doubled():
+    from scraper.pages import join_sentence_cells
+    cells = [("I", "⠠⠊"), ("brought", "⠀⠃⠗⠐⠳"), (".", "⠲")]
+    assert join_sentence_cells(cells) == ("I brought.", "⠠⠊⠀⠃⠗⠐⠳⠲")
+
+
+@pytest.mark.parametrize("print_, braille", [("10-2", "⠼⠁⠚⠐⠤⠼⠃"), ("100x52", "⠼⠁⠚⠚⠐⠦⠼⠑⠃"),
+                                            ("2. phone \"", "⠼⠃⠲⠀⠏⠓⠐⠕⠀⠀⠀⠀⠀⠐⠂")])
+def test_grade1_dropped_when_operation_sign_differs(print_, braille):
+    # 사이트 점자의 빼기·곱하기 기호(UEB 3.17)·반복 기호(UEB 3.12)를 붙임표·글자·따옴표로 옮긴 후보는 만들지 않는다(사용자 결정 2026-12-08)
+    from scraper.write import grade1_for
+    assert grade1_for(print_, print_, braille, "UEB_Foundation", 2) == ("", "g1_unsupported")
+
+
+def test_grade1_kept_when_operation_signs_same():
+    from scraper.write import grade1_for
+    g, st = grade1_for("floor 18", "floor 18", "⠋⠇⠕⠕⠗⠀⠼⠁⠓", "UEB_Foundation", 2)
+    assert st == "candidate" and g == "⠋⠇⠕⠕⠗⠀⠼⠁⠓"
+
+
+def test_print_and_braille_in_one_paragraph():
+    # 한 <p> 안에 영문 줄과 점자 줄이 <br>로 나뉜 배치(사용자 결정 2026-12-08, Foundation 5a·4)
+    from bs4 import BeautifulSoup
+    from scraper.pages import extract_lesson
+    html = ('<div id="content"><p>Bob makes a pass<span class="brlemphasis"><strong>;</strong></span> we score.<br>\n'
+            '<span class="braille">⠠⠃⠕⠃⠀⠍⠁⠅⠑⠎⠀⠁⠀⠏⠁⠎⠎</span><span class="brlemphasis"><strong><span class="braille">⠆</span>'
+            '</strong></span><span class="braille">⠀⠺⠑⠀⠎⠉⠕⠗⠑⠲</span></p>'
+            '<p>A tally mark is a line.<br>see <span class="braille">⠸</span></p></div>')
+    content = BeautifulSoup(html, "lxml").select_one("#content")
+    assert extract_lesson(content) == [("Bob makes a pass; we score.", "⠠⠃⠕⠃⠀⠍⠁⠅⠑⠎⠀⠁⠀⠏⠁⠎⠎⠆⠀⠺⠑⠀⠎⠉⠕⠗⠑⠲")]
+
+
+@pytest.mark.parametrize("prompt, want", [
+    ("Is this number brailled correctly for 1,345?", "1,345"),
+    ("Is this sentence brailled correctly for: Typical sight is 20/20.", "Typical sight is 20/20."),
+    ("Is this math expression transcribed correctly? $\\frac{1}{\\sqrt{3.4}}$", "$\\frac{1}{\\sqrt{3.4}}$"),
+    ("Is this formula transcribed correctly? Glucose = $C_{6}H_{12}O_{6}$", "Glucose = $C_{6}H_{12}O_{6}$"),
+])
+def test_yesno_print(prompt, want):
+    from scraper.pages import _yesno_print
+    assert _yesno_print(prompt) == want

@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjM4MzkzNTA4NDc5OTY1NzQzJTJDJTIydyUyMiUzQTEyODAlMkMlMjJoJTIyJTNBNzIwJTJDJTIyaiUyMiUzQTcyMCUyQyUyMmUlMjIlM0ExMjgwJTJDJTIybCUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGYnJhaWxsZWJyYWluLmFwaHRlY2gub3JnJTJGdWViZmElMkZwcmFjdGljZSUyRjEyX2xwX2Fzc2Vzc21lbnRfZV90aGVfc2NhcmxldF9sZXR0ZXIlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="h8RdK0YntyCtMSPBy27UN8RxGdBouJ1kd239IvoN">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"h8RdK0YntyCtMSPBy27UN8RxGdBouJ1kd239IvoN"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="159ee328-e8ae-47df-a76a-5d274fcb4c78">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="159ee328-e8ae-47df-a76a-5d274fcb4c78";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>The Scarlet Letter
+
+ATOS 12.21</h1>
+
+<p>Word Count: 642</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠑⠭⠉⠻⠏⠞⠀⠋⠀⠠⠮⠀⠠⠎⠉⠜⠇⠑⠞⠀⠠⠇⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠽⠒⠀⠠⠝⠁⠹⠁⠝⠊⠑⠇⠀⠠⠓⠁⠺⠹⠕⠗⠝⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠠⠠⠊⠭⠲⠀⠮⠀⠇⠑⠑⠡⠠⠄<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠥⠀⠮⠀⠁⠏⠏⠑⠇⠇⠁⠰⠝⠀⠷⠀⠠⠗⠕⠛⠻⠀⠠⠡⠊⠇⠇⠬⠺⠕⠗⠹⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠂⠙⠻⠀⠺⠀⠗⠑⠍⠑⠍⠃⠻⠂⠀⠴⠀⠓⠊⠙⠙⠢⠀⠁⠝⠕⠮⠗⠀⠐⠝⠂⠀⠱⠀⠭⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠍⠻⠀⠺⠑⠜⠻⠀⠸⠓⠀⠗⠑⠎⠕⠇⠧⠫⠀⠩⠙⠀⠝⠐⠑⠀⠍⠀⠆⠀⠎⠏⠕⠅⠢⠲⠀⠠⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠁⠎⠀⠃⠑⠢⠀⠗⠑⠇⠁⠞⠫⠂⠀⠓⠪⠂⠀⠔⠀⠮⠀⠉⠗⠪⠙⠀⠞⠀⠺⠊⠞⠰⠎⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠓⠑⠌⠻⠀⠠⠏⠗⠽⠝⠝⠑⠄⠎⠀⠊⠛⠝⠕⠍⠔⠊⠳⠎⠀⠑⠭⠏⠕⠎⠥⠗⠑⠂⠀⠌⠕⠕⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠍⠁⠝⠂⠀⠑⠇⠙⠻⠇⠽⠂⠀⠞⠗⠁⠧⠑⠇⠤⠺⠕⠗⠝⠂⠀⠱⠕⠂⠀⠚⠀⠑⠍⠻⠛⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠀⠮⠀⠏⠻⠊⠇⠳⠎⠀⠺⠊⠇⠙⠻⠰⠎⠂⠀⠆⠓⠑⠇⠙⠀⠮⠀⠺⠕⠍⠁⠝⠂⠀⠔⠀⠱⠕⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠀⠓⠕⠏⠫⠀⠞⠕⠀⠋⠔⠙⠀⠑⠍⠃⠕⠙⠊⠫⠀⠮⠀⠺⠜⠍⠹⠀⠯⠀⠡⠑⠻⠰⠇⠰⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠓⠕⠍⠑⠂⠀⠎⠑⠞⠀⠥⠏⠀⠵⠀⠁⠀⠞⠽⠏⠑⠀⠷⠀⠎⠔⠀⠆⠋⠀⠮⠀⠏⠲⠀⠠⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠞⠗⠕⠝⠇⠽⠀⠋⠁⠍⠑⠀⠴⠀⠞⠗⠕⠙⠙⠢⠀⠐⠥⠀⠁⠇⠇⠀⠍⠢⠄⠎⠀⠋⠑⠑⠞⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠔⠋⠁⠍⠽⠀⠴⠀⠃⠁⠆⠇⠬⠀⠜⠨⠙⠀⠓⠻⠀⠔⠀⠮⠀⠏⠥⠃⠇⠊⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠜⠅⠑⠞⠤⠏⠇⠁⠉⠑⠲⠀⠠⠿⠀⠓⠻⠀⠅⠔⠙⠗⠫⠂⠀⠩⠙⠀⠮⠀⠞⠊⠙⠬⠎⠀⠐⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠂⠡⠀⠮⠍⠂⠀⠯⠀⠿⠀⠮⠀⠉⠕⠍⠏⠁⠝⠊⠕⠝⠎⠀⠷⠀⠓⠻⠀⠥⠝⠎⠏⠕⠞⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠋⠑⠂⠀⠐⠮⠀⠗⠑⠍⠁⠔⠫⠀⠝⠕⠹⠬⠀⠃⠀⠮⠀⠒⠞⠁⠛⠊⠕⠝⠀⠷⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠓⠕⠝⠕⠗⠆⠀⠱⠀⠺⠙⠀⠝⠀⠋⠁⠊⠇⠀⠞⠕⠀⠆⠀⠲⠞⠗⠊⠃⠥⠞⠫⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠗⠊⠉⠞⠀⠁⠒⠕⠗⠙⠨⠑⠀⠯⠀⠏⠗⠕⠏⠕⠗⠰⠝⠀⠾⠀⠮⠀⠔⠞⠊⠍⠁⠉⠽⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠉⠗⠫⠰⠎⠀⠷⠀⠸⠮⠀⠏⠗⠑⠧⠊⠳⠎⠀⠗⠑⠇⠁⠰⠝⠩⠊⠏⠲⠀⠠⠮⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠽⠐⠠⠤⠎⠔⠉⠑⠀⠮⠀⠡⠕⠊⠉⠑⠀⠴⠀⠾⠀⠓⠍⠋⠐⠠⠤⠩⠙⠀⠮⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠙⠊⠧⠊⠙⠥⠁⠇⠂⠀⠘⠱⠀⠒⠝⠑⠉⠰⠝⠀⠾⠀⠮⠀⠋⠁⠇⠇⠢⠀⠺⠕⠍⠁⠝⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠑⠢⠀⠮⠀⠍⠕⠌⠀⠔⠞⠊⠍⠁⠞⠑⠀⠯⠀⠎⠁⠉⠗⠫⠀⠷⠀⠮⠍⠀⠁⠇⠇⠂⠀⠉⠕⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠺⠜⠙⠀⠞⠕⠀⠧⠔⠙⠊⠉⠁⠞⠑⠀⠦⠀⠉⠇⠁⠊⠍⠀⠞⠕⠀⠁⠝⠀⠔⠓⠻⠊⠞⠨⠑⠀⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠇⠀⠙⠑⠎⠊⠗⠁⠃⠇⠑⠦⠀⠠⠓⠑⠀⠗⠑⠎⠕⠇⠧⠫⠀⠝⠀⠞⠕⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠊⠇⠇⠕⠗⠊⠫⠀⠆⠎⠀⠓⠻⠀⠕⠝⠀⠓⠻⠀⠏⠫⠑⠌⠁⠇⠀⠷⠀⠩⠁⠍⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠥⠝⠐⠅⠝⠀⠞⠕⠀⠁⠇⠇⠀⠃⠀⠠⠓⠑⠌⠻⠀⠠⠏⠗⠽⠝⠝⠑⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠎⠎⠑⠎⠎⠬⠀⠮⠀⠇⠕⠉⠅⠀⠯⠀⠅⠑⠽⠀⠷⠀⠓⠻⠀⠎⠊⠇⠰⠑⠂⠀⠓⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠕⠎⠑⠀⠞⠕⠀⠾⠙⠗⠁⠺⠀⠦⠀⠐⠝⠀⠋⠀⠮⠀⠗⠕⠇⠇⠀⠷⠀⠍⠁⠝⠅⠔⠙⠂⠀⠯⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠗⠑⠛⠜⠙⠫⠀⠦⠀⠿⠍⠻⠀⠞⠊⠑⠎⠀⠯⠀⠔⠞⠻⠑⠌⠂⠀⠞⠕⠀⠧⠁⠝⠊⠩⠀⠳<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠇⠊⠋⠑⠀⠵⠀⠉⠕⠍⠏⠇⠑⠞⠑⠇⠽⠀⠵⠀⠊⠋⠀⠓⠑⠀⠔⠙⠑⠫⠀⠇⠁⠽⠀⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠃⠕⠞⠞⠕⠍⠀⠷⠀⠮⠀⠕⠉⠂⠝⠂⠀⠱⠊⠮⠗⠀⠗⠥⠍⠕⠗⠀⠸⠓⠀⠇⠰⠛⠀⠁⠛⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠎⠊⠛⠝⠫⠀⠓⠍⠲⠀⠠⠹⠀⠏⠥⠗⠏⠕⠎⠑⠀⠕⠝⠉⠑⠀⠑⠖⠑⠉⠞⠫⠂⠀⠝⠑⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠻⠑⠌⠎⠀⠺⠙⠀⠊⠍⠍⠇⠽⠀⠎⠏⠗⠬⠀⠥⠏⠂⠀⠯⠀⠇⠊⠅⠑⠺⠊⠎⠑⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠑⠺⠀⠏⠥⠗⠏⠕⠎⠑⠆⠀⠙⠜⠅⠂⠀⠭⠀⠊⠎⠀⠞⠗⠥⠑⠂⠀⠊⠋⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠥⠊⠇⠞⠽⠂⠀⠃⠀⠷⠀⠿⠉⠑⠀⠢⠀⠞⠕⠀⠢⠛⠁⠛⠑⠀⠮⠀⠋⠥⠇⠇⠀⠌⠗⠢⠛⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠦⠀⠋⠁⠉⠥⠇⠞⠊⠑⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠏⠥⠗⠎⠥⠨⠑⠀⠷⠀⠹⠀⠗⠑⠎⠕⠇⠧⠑⠂⠀⠓⠑⠀⠞⠕⠕⠅⠀⠥⠏⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠊⠙⠰⠑⠀⠔⠀⠮⠀⠠⠏⠥⠗⠊⠞⠁⠝⠀⠞⠪⠝⠀⠵⠀⠠⠗⠕⠛⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠡⠊⠇⠇⠬⠺⠕⠗⠹⠂⠀⠾⠳⠞⠀⠕⠮⠗⠀⠔⠞⠗⠕⠙⠥⠉⠰⠝⠀⠹⠁⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠑⠜⠝⠬⠀⠯⠀⠔⠞⠑⠇⠇⠊⠛⠰⠑⠀⠷⠀⠱⠀⠓⠑⠀⠏⠕⠎⠎⠑⠎⠎⠫⠀⠍⠀⠹⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠉⠕⠍⠍⠕⠝⠀⠍⠂⠎⠥⠗⠑⠲⠀⠠⠵⠀⠦⠀⠌⠥⠙⠊⠑⠎⠂⠀⠁⠞⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠧⠊⠳⠎⠀⠏⠻⠊⠕⠙⠀⠷⠀⠦⠀⠇⠊⠋⠑⠂⠀⠸⠓⠀⠍⠁⠙⠑⠀⠓⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠞⠢⠎⠊⠧⠑⠇⠽⠀⠁⠉⠟⠥⠁⠔⠞⠫⠀⠾⠀⠮⠀⠍⠫⠊⠉⠁⠇⠀⠎⠉⠊⠰⠑⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠙⠂⠀⠭⠀⠴⠀⠵⠀⠁⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝⠀⠞⠀⠓⠑⠀⠏⠗⠑⠎⠢⠞⠫⠀⠓⠍⠋⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠎⠡⠀⠴⠀⠉⠕⠗⠙⠊⠁⠇⠇⠽⠀⠗⠉⠧⠙⠲⠀⠠⠎⠅⠊⠇⠇⠰⠇⠀⠍⠢⠂⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠍⠫⠊⠉⠁⠇⠀⠯⠀⠡⠊⠗⠥⠗⠛⠊⠉⠁⠇⠀⠏⠗⠷⠑⠎⠨⠝⠂⠀⠶⠀⠷⠀⠗⠜⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠒⠥⠗⠗⠰⠑⠀⠔⠀⠮⠀⠉⠕⠇⠕⠝⠽⠲⠀⠠⠮⠽⠀⠎⠑⠇⠙⠕⠍⠂⠀⠭⠀⠺⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠏⠏⠑⠜⠂⠀⠐⠏⠕⠕⠅⠀⠷⠀⠮⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠵⠂⠇⠀⠞⠀⠃⠗⠐⠳⠀⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠍⠊⠛⠗⠁⠝⠞⠎⠀⠁⠉⠗⠀⠮⠀⠠⠁⠞⠇⠁⠝⠞⠊⠉⠲⠀⠠⠔⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠑⠜⠡⠑⠎⠀⠔⠞⠕⠀⠮⠀⠓⠥⠍⠁⠝⠀⠋⠗⠁⠍⠑⠂⠀⠭⠀⠍⠁⠽⠀⠆⠀⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠊⠣⠻⠀⠯⠀⠍⠀⠎⠥⠃⠞⠇⠑⠀⠋⠁⠉⠥⠇⠞⠊⠑⠎⠀⠷⠀⠎⠡⠀⠍⠢⠀⠶<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠞⠻⠊⠁⠇⠊⠵⠫⠂⠀⠯⠀⠞⠀⠮⠽⠀⠇⠕⠌⠀⠮⠀⠸⠎⠥⠁⠇⠀⠧⠊⠑⠺⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠊⠌⠰⠑⠀⠁⠍⠊⠙⠀⠮⠀⠔⠞⠗⠊⠉⠁⠉⠊⠑⠎⠀⠷⠀⠞⠀⠺⠕⠝⠙⠗⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠑⠡⠁⠝⠊⠎⠍⠂⠀⠱⠀⠎⠑⠑⠍⠫⠀⠞⠕⠀⠔⠧⠕⠇⠧⠑⠀⠜⠞⠀⠢⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠏⠗⠊⠎⠑⠀⠁⠇⠇⠀⠷⠀⠇⠊⠋⠑⠀⠾⠔⠀⠭⠋⠲⠀⠠⠁⠞⠀⠁⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠧⠢⠞⠎⠂⠀⠮⠀⠓⠂⠇⠹⠀⠷⠀⠮⠀⠛⠙⠀⠞⠪⠝⠀⠷⠀⠠⠃⠕⠌⠕⠝⠂⠀⠎⠀⠋⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠍⠫⠊⠉⠔⠑⠀⠸⠓⠀⠐⠳⠀⠞⠕⠀⠙⠀⠾⠀⠭⠂⠀⠸⠓⠀⠓⠊⠮⠗⠞⠕⠀⠇⠁⠔⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠛⠥⠜⠙⠊⠁⠝⠩⠊⠏⠀⠷⠀⠁⠝⠀⠁⠛⠫⠀⠙⠂⠉⠕⠝⠀⠯⠀⠁⠏⠕⠮⠉⠜⠽⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠘⠱⠀⠏⠊⠑⠞⠽⠀⠯⠀⠛⠕⠙⠇⠽⠀⠙⠑⠏⠕⠗⠞⠰⠞⠀⠶⠀⠌⠗⠰⠛⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠑⠌⠊⠍⠕⠝⠊⠁⠇⠎⠀⠔⠀⠦⠀⠋⠁⠧⠕⠗⠀⠹⠁⠝⠀⠁⠝⠽⠀⠞⠀⠓⠑⠀⠉⠙⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠙⠥⠉⠫⠀⠔⠀⠮⠀⠩⠁⠏⠑⠀⠷⠀⠁⠀⠙⠊⠏⠇⠕⠍⠁⠲⠀⠠⠮⠀⠕⠝⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠗⠛⠑⠕⠝⠀⠴⠀⠐⠕⠀⠱⠕⠀⠉⠕⠍⠃⠔⠫⠀⠮⠀⠕⠒⠁⠨⠝⠁⠇⠀⠑⠭⠻⠉⠊⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠞⠀⠝⠕⠃⠇⠑⠀⠜⠞⠀⠾⠀⠮⠀⠙⠁⠊⠇⠽⠀⠯⠀⠓⠁⠃⠊⠞⠥⠁⠇⠀⠋⠇⠳⠗⠊⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠁⠀⠗⠁⠵⠕⠗⠲⠀⠠⠞⠕⠀⠎⠡⠀⠁⠀⠏⠗⠷⠑⠎⠨⠝⠁⠇⠀⠃⠕⠙⠽⠀⠠⠗⠕⠛⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠡⠊⠇⠇⠬⠺⠕⠗⠹⠀⠴⠀⠁⠀⠃⠗⠊⠇⠇⠊⠁⠝⠞⠀⠁⠉⠟⠥⠊⠎⠊⠰⠝⠲⠀⠠⠓⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠕⠝⠀⠍⠁⠝⠊⠋⠑⠌⠫⠀⠦⠀⠋⠁⠍⠊⠇⠊⠜⠰⠽⠀⠾⠀⠮⠀⠏⠕⠝⠙⠻⠳⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠕⠎⠬⠀⠍⠁⠡⠔⠻⠽⠀⠷⠀⠁⠝⠞⠊⠟⠥⠑⠀⠏⠓⠽⠎⠊⠉⠆⠀⠔⠀⠱⠀⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠍⠫⠽⠀⠒⠞⠁⠔⠫⠀⠁⠀⠍⠥⠇⠞⠊⠞⠥⠙⠑⠀⠷⠀⠋⠜⠤⠋⠑⠞⠡⠫⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠞⠻⠕⠛⠢⠑⠳⠎⠀⠔⠛⠗⠫⠊⠢⠞⠎⠂⠀⠵⠀⠑⠇⠁⠃⠕⠗⠁⠞⠑⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠏⠨⠙⠫⠀⠵⠀⠊⠋⠀⠮⠀⠏⠗⠕⠏⠕⠎⠫⠀⠗⠑⠎⠥⠇⠞⠀⠸⠓⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠑⠢⠀⠮⠀⠠⠑⠇⠊⠭⠊⠗⠀⠷⠀⠠⠇⠊⠋⠑⠲⠀⠠⠔⠀⠦⠀⠠⠔⠙⠊⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠏⠞⠊⠧⠰⠽⠂⠀⠍⠕⠗⠑⠕⠧⠻⠂⠀⠓⠑⠀⠸⠓⠀⠛⠁⠔⠫⠀⠍⠡⠀⠅⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠏⠻⠞⠊⠑⠎⠀⠷⠀⠝⠁⠞⠊⠧⠑⠀⠓⠻⠃⠎⠀⠯⠀⠗⠕⠕⠞⠎⠆⠀⠝⠕⠗⠀⠙⠊⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠀⠒⠉⠂⠇⠀⠋⠀⠦⠀⠏⠁⠞⠊⠢⠞⠎⠀⠞⠀⠘⠮⠀⠎⠊⠍⠏⠇⠑⠀⠍⠫⠊⠉⠔⠑⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠝⠁⠞⠥⠗⠑⠄⠎⠀⠃⠕⠕⠝⠀⠞⠕⠀⠮⠀⠥⠝⠞⠥⠞⠕⠗⠫⠀⠎⠁⠧⠁⠛⠑⠂⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠟⠀⠵⠀⠇⠜⠛⠑⠀⠁⠀⠩⠜⠑⠀⠷⠀⠦⠀⠪⠝⠀⠒⠋⠊⠙⠰⠑⠀⠵⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠑⠥⠗⠕⠏⠂⠝⠀⠠⠏⠓⠜⠍⠁⠉⠕⠏⠕⠑⠊⠁⠂⠀⠱⠀⠎⠀⠸⠍⠀⠇⠑⠜⠝⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠕⠉⠞⠕⠗⠎⠀⠸⠓⠀⠎⠏⠢⠞⠀⠉⠢⠞⠥⠗⠊⠑⠎⠀⠔⠀⠑⠇⠁⠃⠕⠗⠁⠞⠬⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(642)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_e_the_scarlet_letter.brl', ',exc]pt f ,! ,sc&gt;let ,lr~  ,by3 ,na?aniel ,haw?orne~  ,,,ix4 ! lee*,\'~  ,&quot;u ! appella;n ( ,rog] ,*ill+wor?1 !~r1d] w rememb]1 0 hidd5 ano!r &quot;n1 : xs~=m] we&gt;] _h resolv$ %d n&quot;e m 2 spok54 ,x~has be5 relat$1 h[1 9 ! cr[d t wit;s$~,he/] ,prynne\'s ignom9i\\s exposure1 /ood~a man1 eld]ly1 travel-worn1 :o1 j em]g+~f ! p]il\\s wild];s1 2held ! woman1 9 :om~he hop$ to f9d embodi$ ! w&gt;m? &amp; *e];l;s~( home1 set up z a type ( s9 2f ! p4 ,h]~matronly fame 0 trodd5 &quot;u all m5\'s feet4~,9famy 0 ba2l+ &gt;.d h] 9 ! public~m&gt;ket-place4 ,= h] k9dr$1 %d ! tid+s &quot;e~r1* !m1 &amp; = ! companions ( h] unspott$~life1 &quot;! rema9$ no?+ b ! 3tagion ( h]~4honor2 : wd n fail to 2 4tribut$ 9~/rict a3ord.e &amp; propor;n ) ! 9timacy &amp;~sacr$;s ( _! previ\\s rela;n%ip4 ,!n~:y&quot;,-s9ce ! *oice 0 ) hmf&quot;,-%d !      ~9dividual1 ^: 3nec;n ) ! fall5 woman _h~be5 ! mo/ 9timate &amp; sacr$ ( !m all1 come~=w&gt;d to v9dicate 8 claim to an 9h]it.e s~ll desirable8 ,he resolv$ n to 2~pillori$ 2s h] on h] p$e/al ( %ame4~,un&quot;kn to all b ,he/] ,prynne1 &amp;~possess+ ! lock &amp; key ( h] sil;e1 he~*ose to )draw 8 &quot;n f ! roll ( mank9d1 &amp;1~z reg&gt;d$ 8 =m] ties &amp; 9t]e/1 to vani% \\~( life z completely z if he 9de$ lay at~! bottom ( ! oc1n1 :i!r rumor _h l;g ago~3sign$ hm4 ,? purpose once e6ect$1 new~9t]e/s wd immly spr+ up1 &amp; likewise a~new purpose2 d&gt;k1 x is true1 if n~guilty1 b ( =ce 5 to 5gage ! full /r5g?~( 8 faculties4~  ,9 pursu.e ( ? resolve1 he took up 8~resid;e 9 ! ,puritan t[n z ,rog]~,*ill+wor?1 )\\t o!r 9troduc;n ?an !~le&gt;n+ &amp; 9tellig;e ( : he possess$ m ?an~a common m1sure4 ,z 8 /udies1 at a~previ\\s p]iod ( 8 life1 _h made hm~ext5sively acqua9t$ ) ! m$ical sci;e ( !~&quot;d1 x 0 z a physician t he pres5t$ hmf &amp;~z s* 0 cordially rcvd4 ,skill;l m51   ~( ! m$ical &amp; *irurgical pr(es.n1 7 ( r&gt;e~o3urr;e 9 ! colony4 ,!y seldom1 x wd~appe&gt;1 &quot;pook ( ! religi\\s z1l t br&quot;\\ o!r~emigrants acr ! ,atlantic4 ,9 _!~rese&gt;*es 9to ! human frame1 x may 2 t !~hi&lt;] &amp; m subtle faculties ( s* m5 7~mat]ializ$1 &amp; t !y lo/ ! _sual view (~exi/;e amid ! 9tricacies ( t wondr\\s~me*anism1 : seem$ to 9volve &gt;t 5 to~comprise all ( life )9 xf4 ,at all~ev5ts1 ! h1l? ( ! gd t[n ( ,bo/on1 s f&gt;~z m$ic9e _h &quot;\\ to d ) x1 _h hi!rto la9 9~! gu&gt;dian%ip ( an ag$ d1con &amp; apo!c&gt;y1~^: piety &amp; godly deport;t 7 /r;g]~te/imonials 9 8 favor ?an any t he cd h~produc$ 9 ! %ape ( a diploma4 ,! only~surgeon 0 &quot;o :o comb9$ ! o3a.nal ex]cise~( t noble &gt;t ) ! daily &amp; habitual fl\\ri%~( a razor4 ,to s* a pr(es.nal body ,rog]~,*ill+wor? 0 a brilliant acquisi;n4 ,he~soon manife/$ 8 famili&gt;;y ) ! pond]\\s &amp;~impos+ ma*9]y ( antique physic2 9 : e~rem$y 3ta9$ a multitude ( f&gt;-fet*$ &amp;~het]og5e\\s 9gr$i5ts1 z elaborately~comp.d$ z if ! propos$ result _h     ~be5 ! ,elixir ( ,life4 ,9 8 ,9dian~captiv;y1 moreov]1 he _h ga9$ m* k ( !~prop]ties ( native h]bs &amp; roots2 nor did~he 3c1l f 8 pati5ts t ^! simple m$ic9es1~,nature\'s boon to ! untutor$ savage1 _h~q z l&gt;ge a %&gt;e ( 8 [n 3fid;e z !~,europ1n ,ph&gt;macopoeia1 : s _m le&gt;n$~doctors _h sp5t c5turies 9 elaborat+4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_e_the_scarlet_letter.txt', 'The Scarlet Letter~  By: Nathaniel Hawthorne~  IX. THE LEECH~  Under the appellation of Roger Chillingworth, the reader will remember, was hidden another name, which its former wearer had resolved should never more be spoken. It has been related, how, in the crowd that witnessed Hester Prynne\'s ignominious exposure, stood a man, elderly, travel-worn, who, just emerging from the perilous wilderness, beheld the woman, in whom he hoped to find embodied the warmth and cheerfulness of home, set up as a type of sin before the people. Her matronly fame was trodden under all men\'s feet. Infamy was babbling around her in the public market-place. For her kindred, should the tidings ever reach them, and for the companions of her unspotted life, there remained nothing but the contagion of her dishonor; which would not fail to be distributed in strict accordance and proportion with the intimacy and sacredness of their previous relationship. Then why—since the choice was with himself—should the individual, whose connection with the fallen woman had been the most intimate and sacred of them all, come forward to vindicate his claim to an inheritance so little desirable? He resolved not to be pilloried beside her on her pedestal of shame. Unknown to all but Hester Prynne, and possessing the lock and key of her silence, he chose to withdraw his name from the roll of mankind, and, as regarded his former ties and interest, to vanish out of life as completely as if he indeed lay at the bottom of the ocean, whither rumor had long ago consigned him. This purpose once effected, new interests would immediately spring up, and likewise a new purpose; dark, it is true, if not guilty, but of force enough to engage the full strength of his faculties.~  In pursuance of this resolve, he took up his residence in the Puritan town as Roger Chillingworth, without other introduction than the learning and intelligence of which he possessed more than a common measure. As his studies, at a previous period of his life, had made him extensively acquainted with the medical science of the day, it was as a physician that he presented himself and as such was cordially received. Skillful men, of the medical and chirurgical profession, were of rare occurrence in the colony. They seldom, it would appear, partook of the religious zeal that brought other emigrants across the Atlantic. In their researches into the human frame, it may be that the higher and more subtle faculties of such men were materialized, and that they lost the spiritual view of existence amid the intricacies of that wondrous mechanism, which seemed to involve art enough to comprise all of life within itself. At all events, the health of the good town of Boston, so far as medicine had ought to do with it, had hitherto lain in the guardianship of an aged deacon and apothecary, whose piety and godly deportment were stronger testimonials in his favor than any that he could have produced in the shape of a diploma. The only surgeon was one who combined the occasional exercise of that noble art with the daily and habitual flourish of a razor. To such a professional body Roger Chillingworth was a brilliant acquisition. He soon manifested his familiarity with the ponderous and imposing machinery of antique physic; in which every remedy contained a multitude of far-fetched and heterogeneous ingredients, as elaborately compounded as if the proposed result had been the Elixir of Life. In his Indian captivity, moreover, he had gained much knowledge of the properties of native herbs and roots; nor did he conceal from his patients that these simple medicines, Nature\'s boon to the untutored savage, had quite as large a share of his own confidence as the European Pharmacopoeia, which so many learned doctors had spent centuries in elaborating.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>The Scarlet Letter</p><p style="text-indent: 1.5em;">  By: Nathaniel Hawthorne</p><p style="text-indent: 1.5em;">  IX. THE LEECH</p><p style="text-indent: 1.5em;">  Under the appellation of Roger Chillingworth, the reader will remember, was hidden another name, which its former wearer had resolved should never more be spoken. It has been related, how, in the crowd that witnessed Hester Prynne's ignominious exposure, stood a man, elderly, travel-worn, who, just emerging from the perilous wilderness, beheld the woman, in whom he hoped to find embodied the warmth and cheerfulness of home, set up as a type of sin before the people. Her matronly fame was trodden under all men's feet. Infamy was babbling around her in the public market-place. For her kindred, should the tidings ever reach them, and for the companions of her unspotted life, there remained nothing but the contagion of her dishonor; which would not fail to be distributed in strict accordance and proportion with the intimacy and sacredness of their previous relationship. Then why—since the choice was with himself—should the individual, whose connection with the fallen woman had been the most intimate and sacred of them all, come forward to vindicate his claim to an inheritance so little desirable? He resolved not to be pilloried beside her on her pedestal of shame. Unknown to all but Hester Prynne, and possessing the lock and key of her silence, he chose to withdraw his name from the roll of mankind, and, as regarded his former ties and interest, to vanish out of life as completely as if he indeed lay at the bottom of the ocean, whither rumor had long ago consigned him. This purpose once effected, new interests would immediately spring up, and likewise a new purpose; dark, it is true, if not guilty, but of force enough to engage the full strength of his faculties.</p><p style="text-indent: 1.5em;">  In pursuance of this resolve, he took up his residence in the Puritan town as Roger Chillingworth, without other introduction than the learning and intelligence of which he possessed more than a common measure. As his studies, at a previous period of his life, had made him extensively acquainted with the medical science of the day, it was as a physician that he presented himself and as such was cordially received. Skillful men, of the medical and chirurgical profession, were of rare occurrence in the colony. They seldom, it would appear, partook of the religious zeal that brought other emigrants across the Atlantic. In their researches into the human frame, it may be that the higher and more subtle faculties of such men were materialized, and that they lost the spiritual view of existence amid the intricacies of that wondrous mechanism, which seemed to involve art enough to comprise all of life within itself. At all events, the health of the good town of Boston, so far as medicine had ought to do with it, had hitherto lain in the guardianship of an aged deacon and apothecary, whose piety and godly deportment were stronger testimonials in his favor than any that he could have produced in the shape of a diploma. The only surgeon was one who combined the occasional exercise of that noble art with the daily and habitual flourish of a razor. To such a professional body Roger Chillingworth was a brilliant acquisition. He soon manifested his familiarity with the ponderous and imposing machinery of antique physic; in which every remedy contained a multitude of far-fetched and heterogeneous ingredients, as elaborately compounded as if the proposed result had been the Elixir of Life. In his Indian captivity, moreover, he had gained much knowledge of the properties of native herbs and roots; nor did he conceal from his patients that these simple medicines, Nature's boon to the untutored savage, had quite as large a share of his own confidence as the European Pharmacopoeia, which so many learned doctors had spent centuries in elaborating.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/12_lp_assessment_e_the_scarlet_letter">
+    <input type="hidden" name="_token" value="h8RdK0YntyCtMSPBy27UN8RxGdBouJ1kd239IvoN" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/12_lp_assessment_e_the_scarlet_letter";
+    var resetURL="/uebfa/practice/12_lp_assessment_e_the_scarlet_letter";
+    window.onload = userScore;</script>
+
+
+<h2>The Scarlet Letter
+
+ATOS 12.21 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠃⠁⠎⠫⠀⠕⠝⠀⠠⠓⠁⠺⠹⠕⠗⠝⠑⠄⠎⠀⠙⠑⠎⠉⠗⠊⠏⠰⠝⠀⠷⠀⠠⠗⠕⠛⠻<br>⠀⠠⠡⠊⠇⠇⠬⠺⠕⠗⠹⠀⠵⠀⠉⠕⠍⠏⠜⠫⠀⠞⠕⠀⠮⠀⠿⠍⠻⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝<br>⠀⠷⠀⠮⠀⠞⠪⠝⠂⠀⠱⠁⠞⠀⠍⠊⠣⠞⠀⠮⠀⠁⠥⠹⠕⠗⠀⠆⠀⠎⠁⠽⠬⠀⠁⠃⠀⠮<br>⠀⠞⠪⠝⠎⠏⠑⠕⠏⠇⠑⠄⠎⠀⠧⠊⠑⠺⠀⠷⠀⠏⠗⠕⠏⠻⠀⠍⠫⠊⠉⠁⠇⠀⠞⠗⠁⠔⠬⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠮⠽⠀⠺⠁⠝⠞⠫⠀⠕⠝⠇⠽⠀⠮⠀⠃⠑⠌⠀⠷<br>⠀⠥⠝⠊⠧⠻⠎⠰⠽⠤⠞⠗⠁⠔⠫⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝⠎⠀⠐⠺⠬<br>⠀⠔⠀⠸⠮⠀⠞⠪⠝⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠮⠽⠀⠹⠐⠳⠀⠞⠀⠠⠑⠥⠗⠕⠏⠂⠝⠀⠍⠫⠊⠉⠔⠑⠀⠴<br>⠀⠎⠥⠏⠻⠊⠕⠗⠀⠞⠕⠀⠝⠁⠞⠥⠗⠁⠇⠀⠗⠑⠍⠫⠊⠑⠎⠀⠋⠨⠙<br>⠀⠔⠀⠮⠀⠉⠕⠇⠕⠝⠊⠑⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠮⠽⠀⠒⠎⠊⠙⠻⠫⠀⠑⠭⠞⠢⠎⠊⠧⠑⠀⠞⠗⠁⠔⠬⠀⠔<br>⠀⠍⠫⠊⠉⠁⠇⠀⠎⠉⠊⠰⠑⠀⠞⠕⠀⠆⠀⠎⠥⠎⠏⠊⠉⠊⠳⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠮⠽⠀⠶⠀⠍⠀⠒⠉⠻⠝⠫⠀⠾⠀⠁⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝⠄⠎<br>⠀⠸⠎⠥⠁⠇⠰⠽⠀⠹⠁⠝⠀⠦⠀⠫⠥⠉⠁⠰⠝⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠙⠕⠑⠎⠀⠠⠗⠕⠛⠻⠀⠠⠡⠊⠇⠇⠬⠺⠕⠗⠹⠀⠔⠛⠗⠁⠞⠊⠁⠞⠑⠀⠓⠍⠋<br>⠀⠞⠕⠀⠮⠀⠏⠀⠷⠀⠠⠎⠁⠇⠑⠍⠀⠉⠕⠇⠕⠝⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠓⠑⠀⠓⠊⠙⠑⠎⠀⠦⠀⠿⠍⠻⠀⠊⠙⠢⠞⠰⠽⠀⠯⠀⠙⠁⠵⠵⠇⠑⠎<br>⠀⠮⠍⠀⠾⠀⠦⠀⠅⠀⠷⠀⠉⠥⠗⠑⠎⠀⠿⠀⠊⠇⠇⠰⠎⠑⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠓⠑⠀⠏⠗⠑⠞⠢⠙⠎⠀⠞⠕⠀⠗⠑⠎⠏⠑⠉⠞⠀⠮⠀⠇⠁⠺⠎<br>⠀⠱⠊⠇⠑⠀⠎⠑⠉⠗⠑⠞⠇⠽⠀⠃⠗⠂⠅⠬⠀⠮⠍⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠓⠑⠀⠏⠻⠿⠍⠎⠀⠋⠁⠇⠎⠑⠀⠍⠊⠗⠁⠉⠇⠑⠎⠀⠞⠕<br>⠀⠒⠧⠔⠉⠑⠀⠮⠀⠺⠂⠅⠤⠍⠔⠙⠫⠀⠁⠍⠰⠛⠀⠮⠍⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠓⠑⠀⠲⠏⠇⠁⠽⠎⠀⠦⠀⠙⠊⠏⠇⠕⠍⠁⠀⠋⠀⠁⠀⠋⠁⠍⠳⠎<br>⠀⠍⠫⠊⠉⠁⠇⠀⠎⠡⠕⠕⠇⠀⠞⠕⠀⠮⠀⠢⠞⠊⠗⠑⠀⠞⠪⠝<br>⠀⠛⠕⠧⠻⠝⠰⠞⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠑⠇⠑⠰⠞⠎⠀⠷⠀⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠜⠑⠀⠥⠝⠊⠟⠥⠑⠀⠞⠕⠀⠭⠎<br>⠀⠎⠑⠞⠞⠬⠀⠔⠀⠮⠀⠠⠁⠍⠻⠊⠉⠁⠝⠀⠉⠕⠇⠕⠝⠊⠑⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠮⠀⠏⠇⠁⠉⠑⠀⠷⠀⠮⠀⠡⠥⠗⠡⠀⠔⠀⠙⠁⠊⠇⠽⠀⠇⠊⠋⠑⠀⠴<br>⠀⠛⠗⠞⠑⠌⠀⠔⠀⠞⠀⠐⠞⠀⠏⠻⠊⠕⠙⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠡⠊⠇⠇⠬⠺⠕⠗⠹⠄⠎⠀⠉⠁⠏⠞⠊⠧⠰⠽⠀⠃⠽⠀⠠⠔⠙⠊⠁⠝⠎<br>⠀⠇⠂⠙⠎⠀⠞⠕⠀⠦⠀⠁⠉⠟⠥⠊⠎⠊⠰⠝⠀⠷⠀⠓⠊⠙⠙⠢<br>⠀⠍⠫⠊⠉⠁⠇⠀⠜⠞⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠮⠀⠦⠠⠑⠇⠊⠭⠊⠗⠀⠷⠀⠠⠇⠊⠋⠑⠴⠀⠍⠢⠰⠝⠫<br>⠀⠁⠇⠇⠥⠙⠑⠎⠀⠞⠕⠀⠮⠀⠟⠥⠑⠌⠀⠿⠀⠮⠀⠠⠋⠨⠞⠁⠔⠀⠷<br>⠀⠠⠽⠳⠹⠀⠔⠀⠠⠉⠁⠇⠊⠿⠝⠊⠁⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠮⠀⠉⠗⠊⠍⠑⠀⠷⠀⠁⠙⠥⠇⠞⠻⠽⠀⠴⠀⠕⠝⠇⠽<br>⠀⠒⠎⠊⠙⠻⠫⠀⠁⠀⠎⠔⠀⠔⠀⠉⠕⠇⠕⠝⠊⠁⠇⠀⠠⠁⠍⠻⠊⠉⠁⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠔⠀⠮⠀⠏⠁⠎⠎⠁⠛⠑⠂⠀⠱⠁⠞⠀⠙⠕⠑⠎⠀⠦⠁⠝⠞⠊⠟⠥⠑⠀⠏⠓⠽⠎⠊⠉⠴<br>⠀⠍⠂⠝⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠕⠇⠙⠀⠞⠑⠇⠑⠎⠉⠕⠏⠑⠎⠀⠥⠎⠫⠀⠔⠀⠌⠜⠛⠁⠵⠬</label><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠁⠀⠧⠊⠑⠺⠀⠷⠀⠎⠉⠊⠰⠑⠀⠞⠀⠏⠇⠁⠉⠑⠎⠀⠠⠑⠜⠹⠀⠁⠞<br>⠀⠮⠀⠉⠢⠞⠻⠀⠷⠀⠮⠀⠥⠝⠊⠧⠻⠎⠑</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠗⠕⠛⠻⠀⠠⠡⠊⠇⠇⠬⠺⠕⠗⠹⠄⠎⠀⠁⠛⠫⠀⠃⠕⠙⠽</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠍⠫⠊⠉⠁⠇⠀⠔⠌⠗⠥⠰⠞⠎⠀⠾⠀⠁⠀⠇⠰⠛⠀⠓⠊⠌⠕⠗⠽⠀⠷<br>⠀⠥⠎⠑</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠃⠁⠎⠫⠀⠕⠝⠀⠹⠀⠙⠑⠎⠉⠗⠊⠏⠰⠝⠂⠀⠱⠁⠞⠀⠙⠕⠑⠎⠀⠮<br>⠀⠝⠜⠗⠁⠞⠕⠗⠀⠹⠔⠅⠀⠷⠀⠮⠀⠍⠁⠝⠀⠐⠅⠝⠀⠵⠀⠠⠗⠕⠛⠻<br>⠀⠠⠡⠊⠇⠇⠬⠺⠕⠗⠹⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠓⠑⠀⠊⠎⠀⠁⠀⠃⠗⠊⠇⠇⠊⠁⠝⠞⠀⠍⠁⠝⠀⠷⠀⠎⠉⠊⠰⠑<br>⠀⠱⠕⠀⠊⠎⠀⠺⠕⠗⠹⠽⠀⠷⠀⠮⠀⠞⠪⠝⠎⠏⠑⠕⠏⠇⠑⠄⠎<br>⠀⠁⠒⠇⠁⠊⠍⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠓⠑⠀⠊⠎⠀⠁⠀⠙⠑⠉⠑⠏⠞⠊⠧⠑⠀⠛⠢⠊⠥⠎⠀⠎⠑⠑⠅⠬<br>⠀⠞⠕⠀⠁⠡⠊⠑⠧⠑⠀⠦⠀⠪⠝⠀⠙⠜⠅⠀⠛⠕⠁⠇⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠓⠑⠀⠊⠎⠀⠁⠝⠀⠁⠙⠙⠇⠑⠤⠃⠗⠁⠔⠫⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝<br>⠀⠱⠕⠀⠺⠀⠏⠗⠕⠃⠁⠃⠇⠽⠀⠅⠊⠇⠇⠀⠍⠕⠌⠀⠷⠀⠦<br>⠀⠏⠁⠞⠊⠢⠞⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠓⠑⠀⠊⠎⠀⠁⠀⠎⠏⠽⠀⠿⠀⠮⠀⠠⠔⠙⠊⠁⠝⠎⠀⠱⠕<br>⠀⠓⠕⠏⠑⠎⠀⠞⠕⠀⠙⠗⠊⠧⠑⠀⠮⠀⠉⠕⠇⠕⠝⠊⠌⠎⠀⠁⠺⠁⠽<br>⠀⠐⠹⠀⠋⠑⠜⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

@@ -1,0 +1,490 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyME5lbWV0aCUyMCUyMiUyQyUyMnglMjIlM0EwLjg1MzE3MDMzNzIxODcxNDYlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZuZW1ldGglMkZ1bml0MTVhJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="NM5CyihMsQv40GdrMPWF1A9Uft8Wa7JqypHFncf4">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"NM5CyihMsQv40GdrMPWF1A9Uft8Wa7JqypHFncf4"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="3a3644f7-94d6-42d1-9c2a-a86e30fd063d">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="3a3644f7-94d6-42d1-9c2a-a86e30fd063d";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1>Unit 15 Lines, Arrows, and Modifiers</h1>
+</header>
+
+<h1 id="lines-and-arrows">Lines and Arrows</h1>
+<p>Mathematical expressions are commonly modified with graphics of arrows, bars, or lines appearing within, directly over, or directly under a character(s). Nemeth Code uses the shape symbol and other modifiers to express these graphics.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 68%">
+<col style="width: 31%">
+</colgroup>
+
+<tbody><tr>
+<td>Right Pointing Arrow →</td>
+<td><span class="braille">⠫⠒⠒⠕</span></td>
+</tr>
+
+
+<tr>
+<td>Right Arrow (Contracted) →</td>
+<td><span class="braille">⠫⠕</span></td>
+</tr>
+<tr>
+<td>Left Pointing Arrow ←</td>
+<td><span class="braille">⠫⠪⠒⠒</span></td>
+</tr>
+<tr>
+<td>Two-way Pointing Arrow ↔︎</td>
+<td><span class="braille">⠫⠪⠒⠒⠕</span></td>
+</tr>
+<tr>
+<td>Parallel to ∥</td>
+<td><span class="braille">⠫⠇</span></td>
+</tr>
+<tr>
+<td>Perpendicular to ⟂</td>
+<td><span class="braille">⠫⠏</span></td>
+</tr>
+
+</tbody></table>
+
+<br><h1 id="section"> </h1>
+<h1 id="examples">Examples:     </h1>
+<p>q  → r</p>
+<p><span class="braille">⠟⠀</span><span class="brlemphasis"><span class="braille">⠫⠕</span></span><span class="braille">⠀⠗</span></p>
+
+<p>a' ∥ b</p>
+<p><span class="braille">⠁⠄⠀</span><span class="brlemphasis"><span class="braille">⠫⠇</span></span><span class="braille">⠀⠃</span></p>
+
+<p>s ↔︎ t</p>
+<p><span class="braille">⠎⠀</span><span class="brlemphasis"><span class="braille">⠫⠪⠒⠒⠕</span></span><span class="braille">⠀⠞</span></p>
+<p>* Notice that these three examples use the shape as a sign of comparison and, therefore, a space is left between the sign of comparison and the numbers or letters.</p>
+
+<h1 id="nemeth-code-switch-indicators">Nemeth Code Switch Indicators</h1>
+<p>All lines, arrows, and modifications are written within Nemeth Code switch indicators.</p>
+<h1 id="examples-1">Examples:</h1>
+<p>Is DE ∥ FG?</p>
+<p><span class="braille">⠠⠊⠎⠀</span><span class="brlemphasis"><span class="braille">⠸⠩</span></span><span class="braille">⠀⠠⠙⠠⠑⠀⠫⠇⠀⠠⠋⠠⠛⠀</span><span class="brlemphasis"><span class="braille">⠸⠱</span></span><span class="braille">⠦</span></p>
+
+<p>line ae ⟂ line bc</p>
+<p><span class="brlemphasis"><span class="braille">⠸⠩</span></span><span class="braille">⠀⠇⠊⠝⠑⠀⠁⠑⠀⠫⠏⠀⠇⠊⠝⠑⠀⠃⠉⠀</span><span class="brlemphasis"><span class="braille">⠸⠱</span></span><span class="braille"></span></p>
+
+<p><em>Note: Examples in this lesson that are not embedded in UEB have omitted the Nemeth Code switch indicators.</em></p>
+
+<h1 id="modification-indicators">Modification Indicators</h1>
+<p>When these shapes are used as modifiers written directly over or directly under a number(s), letter(s), or an expression, modification indicators are used to identify the character(s) that are affected by the modification.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 73%">
+<col style="width: 26%">
+</colgroup>
+
+<tbody><tr>
+<td>Multipurpose Indicator</td>
+<td><span class="braille">⠐</span></td>
+</tr>
+
+
+<tr>
+<td>Directly Over Indicator</td>
+<td><span class="braille">⠣</span> </td>
+</tr>
+<tr>
+<td>Directly Under Indicator</td>
+<td><span class="braille">⠩</span></td>
+</tr>
+<tr>
+<td>Terminator</td>
+<td><span class="braille">⠻</span></td>
+</tr>
+
+</tbody></table>
+
+<br>
+<p><strong>Formula for Modification for Directly Over or Under</strong> </p>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 21%">
+<col style="width: 16%">
+<col style="width: 30%">
+<col style="width: 13%">
+<col style="width: 18%">
+</colgroup>
+
+<tbody><tr>
+<td>Multipurpose Indicator</td>
+<td>Expression to be modified</td>
+<td>Directly over/under Indicator</td>
+<td>Modifier</td>
+<td> Termination Indicator</td>
+</tr>
+
+
+<tr>
+<td><span class="braille">⠐</span></td>
+<td><span class="braille"></span></td>
+<td><span class="braille">⠣</span> or <span class="braille">⠩</span></td>
+<td><span class="braille"></span></td>
+<td><span class="braille">⠻</span></td>
+</tr>
+
+</tbody></table>
+
+<br>
+<p>The (1) multipurpose indicator signals that a modification will be made to the (2) expression. The (3) directly over/under indicator plus the (4) modifier is placed directly after the character(s) it modifies. The (5) termination indicator signals an end to the modification.</p>
+
+<h1 id="examples-for-directly-over">Examples for Directly Over:</h1>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mover accent="true">
+<mrow>
+<mi>E</mi>
+<mo>⁣</mo>
+<mi>F</mi>
+</mrow>
+<mi mathvariant="normal">→</mi>
+</mover>
+</math>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 26%">
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 16%">
+</colgroup>
+
+<tbody><tr>
+<td>1</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>5</td>
+</tr>
+
+
+<tr>
+<td><span class="brlemphasis"><span class="braille">⠐</span></span></td>
+<td><span class="braille">⠠⠑⠠⠋</span></td>
+<td><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille"></span></td>
+<td><span class="braille">⠫⠕</span></td>
+<td><span class="brlemphasis"><span class="braille">⠻</span></span></td>
+</tr>
+
+</tbody></table>
+
+<br><p> <span class="braille"></span><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠠⠑⠠⠋</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠫⠕</span><span class="brlemphasis"><span class="braille">⠻</span></span></p>
+
+<p>(1) The multipurpose indicator signals the beginning of the modified expression</p>
+<p>(2) The expression to be modified is EF</p>
+<p>(3) Modification is to be Directly Over</p>
+<p>(4) Modifier is (Right Arrow [Contracted] →)</p>
+<p>(5) Termination indicator signals the end</p>
+
+<p><strong>More Examples:</strong></p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mover accent="true">
+<mi>n</mi>
+<mi mathvariant="normal">←</mi>
+</mover>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠝</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠫⠪⠒⠒</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille"></span></p>
+<p>* The letter "n" is modified with the left pointing arrow.</p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mover accent="true">
+<mrow>
+<mi>C</mi>
+<mo>⁣</mo>
+<mi>D</mi>
+</mrow>
+<mi mathvariant="normal">↔</mi>
+</mover>
+<mo>║</mo>
+<mover accent="true">
+<mrow>
+<mi>A</mi>
+<mo>⁣</mo>
+<mi>B</mi>
+</mrow>
+<mi mathvariant="normal">↔</mi>
+</mover>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠠⠉⠠⠙</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠫⠪⠒⠒⠕</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠀⠫⠇⠀</span><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠠⠁⠠⠃</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠫⠪⠒⠒⠕</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille"></span></p>
+<h1 id="other-common-modifiers">Other Common Modifiers:</h1>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 66%">
+<col style="width: 33%">
+</colgroup>
+
+<tbody><tr>
+<td>Arc ⌒</td>
+<td><span class="braille">⠫⠁</span></td>
+</tr>
+
+
+<tr>
+<td>Dot <sub>˙</sub></td>
+<td><span class="braille">⠡</span></td>
+</tr>
+<tr>
+<td>Hollow Dot <sub>˚</sub></td>
+<td><span class="braille">⠨⠡</span></td>
+</tr>
+<tr>
+<td>Delta ∆</td>
+<td><span class="braille">⠨⠠⠙</span></td>
+</tr>
+<tr>
+<td>Horizontal Bar ―</td>
+<td><span class="braille">⠱</span></td>
+</tr>
+<tr>
+<td>Math Caret (hat) <sup>^</sup></td>
+<td><span class="braille">⠸⠣</span></td>
+</tr>
+
+</tbody></table>
+
+<br><p> <strong>Examples:</strong></p>
+<p>ẋ(t)</p>
+<p><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠭</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠡</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠷⠞⠾</span></p>
+
+
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mover><mrow><mi>x</mi><mo>+</mo><mi>y</mi></mrow><mo accent="true">¯</mo></mover><annotation encoding="application/x-tex">\overline{x + y}</annotation></semantics></math>
+<p><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠭⠬⠽</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠱</span><span class="brlemphasis"><span class="braille">⠻</span></span></p>
+
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<munder accentunder="true">
+<mi mathvariant="normal">Δ</mi>
+<mi mathvariant="normal">→</mi>
+</munder>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠫⠕</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠨⠠⠙</span><span class="brlemphasis"><span class="braille">⠻</span></span></p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mover accent="true">
+<mrow>
+<mi>X</mi>
+<mo>⁣</mo>
+<mi>Y</mi>
+</mrow>
+<mi mathvariant="normal">⌒</mi>
+</mover>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠠⠭⠠⠽</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠫⠁</span><span class="brlemphasis"><span class="braille">⠻</span></span></p>
+
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mover accent="true">
+<mi>y</mi>
+<mo>^</mo>
+</mover>
+<mo>=</mo>
+<mi>d</mi>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠽</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠸⠣</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠀⠨⠅⠀⠙</span></p>
+
+<h1 id="examples-for-directly-under">Examples for Directly Under:</h1>
+<p> ṃ</p>
+<p><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠍</span><span class="brlemphasis"><span class="braille">⠩</span></span><span class="braille">⠡</span><span class="brlemphasis"><span class="braille">⠻</span></span></p>
+
+<p>5<u>89</u></p>
+<p><span class="braille">⠼⠢</span><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠦⠔</span><span class="brlemphasis"><span class="braille">⠩</span></span><span class="braille">⠱</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille"></span></p>
+<p>* Note: There is no typeform for underline. The directly under modification is used instead.</p>
+
+<p><u>58</u>9</p>
+<p><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠢⠦</span><span class="brlemphasis"><span class="braille">⠩</span></span><span class="braille">⠱</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠔</span></p>
+<p> * Notice: Because the number 5 is not preceded by a space, a numeric indicator is not used. Also, notice that the modification ends before the number 9 is written.  <strong> </strong></p>
+
+<h1 id="horizontal-bar-exception-for-directly-over">Horizontal Bar Exception for Directly Over:</h1>
+<p>When a horizontal bar appears directly over a single digit or letter, it is expressed by the horizontal bar symbol (<span class="braille">⠱</span>) placed unspaced after the character it modifies. No other indicators are used.</p>
+<h1 id="examples-2">Examples:</h1>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mover accent="true">
+<mi>x</mi>
+<mo>_</mo>
+</mover>
+</math>
+<p><span class="braille">⠭</span><span class="brlemphasis"><span class="braille">⠱</span></span><span class="braille"></span></p>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mover accent="true">
+<mi>x</mi>
+<mo>_</mo>
+</mover>
+<mo>⁢</mo>
+<mi>y</mi>
+</math>
+<p><span class="braille">⠭</span><span class="brlemphasis"><span class="braille">⠱</span></span><span class="braille">⠽</span></p>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mi mathvariant="normal">e</mi>
+<mo>⁢</mo>
+<mover accent="true">
+<mi mathvariant="normal">f</mi>
+<mo>_</mo>
+</mover>
+<mo>⁢</mo>
+<mi mathvariant="normal">g</mi>
+</math>
+<p><span class="braille">⠑⠋</span><span class="brlemphasis"><span class="braille">⠱</span></span><span class="braille">⠛</span></p>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true">
+<mfrac>
+<mn>1</mn>
+<mn>3</mn>
+</mfrac>
+</mstyle>
+<mo>=</mo>
+<mn>0.333333</mn>
+<mtext>…</mtext>
+<mo>=</mo>
+<mover accent="true">
+<mn>0.3</mn>
+<mrow>
+<mphantom>
+<mn>0.</mn>
+</mphantom>
+<mo>_</mo>
+</mrow>
+</mover>
+</math>
+<p><strong><span class="braille">⠹⠂⠌⠒⠼⠀⠨⠅⠀⠼⠴⠨⠒⠒⠒⠒⠒⠒⠀⠄⠄⠄⠀⠨⠅⠀⠼⠴⠨⠒</span><span class="brlemphasis"><span class="braille">⠱</span></span></strong></p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mover accent="true">
+<mi>x</mi>
+<mo>_</mo>
+</mover>
+<mo>+</mo>
+<mover accent="true">
+<mi>y</mi>
+<mo>_</mo>
+</mover>
+</math>
+<p><span class="braille">⠭</span><span class="brlemphasis"><span class="braille">⠱</span></span><span class="braille">⠬⠽</span><span class="brlemphasis"><span class="braille">⠱</span></span></p>
+
+<h1 id="horizontal-bar-exception-for-directly-under">Horizontal Bar Exception for Directly Under</h1>
+<p>When a horizontal bar appears directly under a single digit or letter, it is expressed by the "directly under" indicator (<span class="braille">⠩</span>) followed by the horizontal bar symbol (<span class="braille">⠱</span>) placed unspaced after the character it modifies. No other indicators are used.</p>
+<p><strong>Examples:</strong></p>
+<p>5<u>8</u>9</p>
+<p><span class="braille">⠼⠢⠦</span><span class="brlemphasis"><span class="braille">⠩⠱</span></span><span class="braille">⠔</span></p>
+
+<p>xy<u>z</u></p>
+<p><span class="braille">⠭⠽⠵</span><span class="brlemphasis"><span class="braille">⠩⠱</span></span><span class="braille"></span></p>
+<p>Ṉ<sub>2</sub></p>
+<p><span class="braille">⠠⠝</span><span class="brlemphasis"><span class="braille">⠩⠱</span></span><span class="braille">⠆</span></p>
+
+    <br><br><div><a href="/nemeth/practice/14">Previous</a> - <a href="/nemeth/practice/15">Next</a></div>
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

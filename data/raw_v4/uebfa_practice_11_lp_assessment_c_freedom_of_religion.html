@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjk3MDY4Njg0MDM5NDE3NzclMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMTFfbHBfYXNzZXNzbWVudF9jX2ZyZWVkb21fb2ZfcmVsaWdpb24lMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="iruO1knNpoaooITb4GeLGOiP1zSNEevaGvqLopfp">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"iruO1knNpoaooITb4GeLGOiP1zSNEevaGvqLopfp"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="e930de7e-4b15-4b72-94ce-475ba405f402">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="e930de7e-4b15-4b72-94ce-475ba405f402";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Freedom of Religion
+
+ATOS 11.63</h1>
+
+<p>Word Count: 439</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠋⠗⠑⠫⠕⠍⠀⠷⠀⠠⠗⠑⠇⠊⠛⠊⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠱⠢⠀⠳⠗⠀⠋⠨⠙⠬⠀⠐⠋⠎⠀⠯⠀⠐⠍⠎⠀⠉⠁⠍⠑⠀⠞⠕⠀⠹⠀⠝⠑⠺⠀⠇⠯<br>
+⠇⠁⠞⠻⠀⠞⠕⠀⠆⠀⠉⠁⠇⠇⠫⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠂⠀⠐⠕⠀⠷⠀⠸⠮<br>
+⠍⠁⠔⠀⠗⠂⠎⠕⠝⠎⠀⠴⠀⠞⠕⠀⠑⠎⠉⠁⠏⠑⠀⠒⠞⠗⠕⠇⠀⠷⠀⠮⠀⠡⠥⠗⠡⠀⠷<br>
+⠠⠢⠛⠇⠯⠲⠀⠠⠎⠂⠀⠭⠀⠊⠎⠀⠝⠕⠀⠎⠥⠗⠏⠗⠊⠎⠑⠀⠞⠂⠀⠑⠧⠢⠀⠁⠋⠀⠮<br>
+⠠⠒⠌⠊⠞⠥⠰⠝⠀⠴⠀⠺⠗⠊⠞⠞⠢⠂⠀⠐⠎⠀⠇⠂⠙⠻⠎⠀⠋⠑⠇⠞⠀⠞⠀⠺⠑⠀⠮<br>
+⠏⠀⠝⠑⠫⠫⠀⠁⠀⠃⠊⠇⠇⠀⠷⠀⠐⠗⠎⠀⠞⠕⠀⠏⠗⠕⠞⠑⠉⠞⠀⠎⠏⠑⠉⠊⠋⠊⠉<br>
+⠋⠗⠑⠫⠕⠍⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠋⠌⠀⠷⠀⠘⠮⠀⠐⠗⠎⠂⠀⠕⠗⠀⠁⠍⠢⠙⠰⠞⠎⠀⠞⠕⠀⠮<br>
+⠠⠒⠌⠊⠞⠥⠰⠝⠀⠒⠞⠁⠔⠎⠀⠳⠗⠀⠋⠗⠑⠫⠕⠍⠀⠷⠀⠗⠑⠇⠊⠛⠊⠕⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠒⠛⠗⠑⠎⠎⠀⠩⠀⠍⠁⠅⠑⠀⠝⠕⠀⠇⠁⠺⠀⠗⠑⠎⠏⠑⠉⠞⠬⠀⠁⠝<br>
+⠑⠌⠁⠃⠇⠊⠩⠰⠞⠀⠷⠀⠗⠑⠇⠊⠛⠊⠕⠝⠂⠀⠕⠗⠀⠏⠗⠕⠓⠊⠃⠊⠞⠬⠀⠮<br>
+⠋⠗⠑⠑⠀⠑⠭⠻⠉⠊⠎⠑⠀⠐⠮⠷⠆⠀⠕⠗⠀⠁⠃⠗⠊⠙⠛⠬⠀⠮⠀⠋⠗⠑⠫⠕⠍⠀⠷<br>
+⠎⠏⠑⠑⠡⠂⠀⠕⠗⠀⠷⠀⠮⠀⠏⠗⠑⠎⠎⠆⠀⠕⠗⠀⠮⠀⠐⠗⠀⠷⠀⠮⠀⠏<br>
+⠏⠂⠉⠂⠃⠇⠽⠀⠞⠕⠀⠁⠎⠎⠑⠍⠃⠇⠑⠂⠀⠯⠀⠞⠕⠀⠏⠑⠞⠊⠰⠝⠀⠮<br>
+⠠⠛⠕⠧⠻⠝⠰⠞⠀⠿⠀⠁⠀⠗⠫⠗⠑⠎⠎⠀⠷⠀⠛⠗⠊⠑⠧⠨⠑⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠂⠀⠱⠁⠞⠀⠙⠕⠑⠎⠀⠹⠀⠍⠂⠝⠦⠀⠠⠐⠮⠀⠜⠑⠀⠐⠎<br>
+⠊⠍⠏⠕⠗⠞⠁⠝⠞⠀⠘⠺⠎⠀⠔⠀⠐⠮⠲⠀⠠⠒⠛⠗⠑⠎⠎⠀⠩⠀⠍⠁⠅⠑⠀⠝⠕<br>
+⠇⠁⠺⠀⠗⠑⠎⠏⠑⠉⠞⠬⠀⠁⠝⠀⠠⠠⠑⠌⠁⠃⠇⠊⠩⠰⠞⠀⠷⠀⠗⠑⠇⠊⠛⠊⠕⠝⠂<br>
+⠕⠗⠀⠠⠠⠏⠗⠕⠓⠊⠃⠊⠞⠬⠀⠮⠀⠋⠗⠑⠑⠀⠑⠭⠻⠉⠊⠎⠑⠀⠐⠮⠷⠲⠀⠠⠔<br>
+⠕⠮⠗⠀⠘⠺⠎⠂⠀⠒⠛⠗⠑⠎⠎⠀⠸⠉⠀⠍⠁⠅⠑⠀⠁⠀⠇⠁⠺⠀⠱<br>
+⠦⠑⠌⠁⠃⠇⠊⠩⠑⠎⠴⠀⠁⠀⠗⠑⠇⠊⠛⠊⠕⠝⠀⠏⠇⠁⠉⠬⠀⠭⠀⠁⠃⠧<br>
+⠁⠝⠕⠮⠗⠂⠀⠕⠗⠀⠝⠐⠕⠀⠁⠞⠀⠁⠇⠇⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠮⠀⠉⠁⠎⠑⠀⠷⠀⠮⠀⠠⠃⠕⠜⠙⠀⠷⠀⠠⠫⠥⠉⠁⠰⠝⠀⠷<br>
+⠠⠅⠊⠗⠽⠁⠎⠀⠠⠚⠕⠑⠇⠀⠠⠧⠊⠇⠇⠁⠛⠑⠀⠠⠎⠡⠕⠕⠇⠀⠠⠲⠞⠗⠊⠉⠞<br>
+⠰⠧⠲⠀⠠⠛⠗⠥⠍⠑⠞⠀⠐⠣⠼⠁⠊⠊⠙⠐⠜⠂⠀⠠⠚⠥⠌⠊⠉⠑⠀⠠⠙⠁⠧⠊⠙<br>
+⠠⠎⠳⠞⠻⠂⠀⠺⠗⠊⠞⠬⠀⠿⠀⠮⠀⠍⠁⠚⠕⠗⠰⠽⠂⠀⠒⠉⠇⠥⠙⠫⠀⠞<br>
+⠦⠛⠕⠧⠻⠝⠰⠞⠀⠩⠙⠀⠝⠀⠏⠗⠑⠋⠻⠀⠐⠕⠀⠗⠑⠇⠊⠛⠊⠕⠝⠀⠞⠕<br>
+⠁⠝⠕⠮⠗⠂⠀⠕⠗⠀⠗⠑⠇⠊⠛⠊⠕⠝⠀⠞⠕⠀⠊⠗⠗⠑⠇⠊⠛⠊⠕⠝⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠮⠀⠜⠑⠀⠐⠎⠀⠏⠂⠀⠐⠅⠝⠀⠵⠀⠎⠑⠏⠜⠁⠰⠝⠊⠌⠎⠂⠀⠎⠡⠀⠵<br>
+⠠⠹⠕⠍⠁⠎⠀⠠⠚⠑⠖⠻⠎⠕⠝⠂⠀⠱⠕⠀⠆⠇⠊⠑⠧⠑⠀⠞⠀⠐⠮⠀⠍⠌⠀⠆⠀⠁<br>
+⠦⠺⠁⠇⠇⠀⠷⠀⠎⠑⠏⠜⠁⠰⠝⠴⠀⠏⠗⠕⠞⠑⠉⠞⠬⠀⠘⠹⠀⠾⠀⠗⠑⠇⠊⠛⠊⠳⠎<br>
+⠆⠇⠊⠑⠋⠎⠲⠀⠠⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠓⠁⠎⠀⠷⠞⠢⠀⠥⠎⠫⠀⠮<br>
+⠋⠕⠇⠇⠪⠬⠀⠹⠗⠑⠑⠀⠏⠗⠔⠉⠊⠏⠇⠑⠎⠀⠞⠕⠀⠙⠑⠉⠊⠙⠑⠀⠊⠋⠀⠹<br>
+⠺⠁⠇⠇⠀⠓⠁⠎⠀⠃⠑⠢⠀⠉⠗⠕⠎⠎⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠁⠲⠀⠮⠀⠌⠁⠞⠥⠞⠑⠀⠐⠣⠕⠗⠀⠏⠗⠁⠉⠞⠊⠉⠑⠐⠜⠀⠓⠁⠎⠀⠁<br>
+⠎⠑⠉⠥⠇⠜⠀⠏⠥⠗⠏⠕⠎⠑⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠃⠲⠀⠭⠎⠀⠏⠗⠔⠉⠊⠏⠇⠑⠀⠕⠗⠀⠏⠗⠊⠍⠜⠽⠀⠑⠖⠑⠉⠞⠀⠝⠑⠊<br>
+⠁⠙⠧⠨⠑⠎⠀⠝⠕⠗⠀⠔⠓⠊⠃⠊⠞⠎⠀⠗⠑⠇⠊⠛⠊⠕⠝⠆⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠉⠲⠀⠭⠀⠙⠕⠑⠎⠀⠝⠀⠋⠕⠌⠻⠀⠁⠝⠀⠑⠭⠉⠑⠎⠎⠊⠧⠑⠀⠛⠕⠧⠻⠝⠰⠞<br>
+⠢⠞⠁⠝⠛⠇⠑⠰⠞⠀⠾⠀⠗⠑⠇⠊⠛⠊⠕⠝⠲⠀⠠⠔⠀⠋⠥⠗⠮⠗⠀⠉⠁⠎⠑⠎⠂⠀⠮<br>
+⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠓⠁⠎⠀⠔⠙⠊⠉⠁⠞⠫⠀⠞⠀⠮⠀⠎⠑⠏⠜⠁⠰⠝<br>
+⠉⠙⠀⠝⠐⠑⠀⠆⠀⠉⠕⠍⠏⠇⠑⠞⠑⠀⠆⠉⠀⠐⠮⠀⠺⠀⠁⠇⠺⠀⠆⠀⠐⠎<br>
+⠗⠑⠇⠁⠰⠝⠩⠊⠏⠀⠆⠞⠀⠮⠀⠌⠁⠞⠑⠀⠯⠀⠗⠑⠇⠊⠛⠊⠕⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠮⠀⠜⠑⠀⠕⠮⠗⠎⠂⠀⠉⠁⠇⠇⠫⠀⠁⠒⠕⠍⠍⠕⠙⠁⠰⠝⠊⠌⠎⠀⠱⠕<br>
+⠜⠛⠥⠑⠀⠞⠀⠺⠑⠀⠜⠑⠀⠁⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠉⠨⠞⠗⠽⠀⠃⠁⠎⠫⠀⠕⠝⠀⠮<br>
+⠋⠁⠉⠞⠀⠞⠀⠺⠑⠀⠁⠎⠎⠥⠍⠑⠀⠐⠮⠀⠊⠎⠀⠁⠀⠦⠎⠥⠏⠗⠑⠍⠑⠀⠆⠬⠲⠴⠀⠿<br>
+⠸⠍⠀⠒⠎⠻⠧⠁⠞⠊⠧⠑⠎⠂⠀⠮⠀⠠⠑⠌⠁⠃⠇⠊⠩⠰⠞⠀⠠⠉⠇⠁⠥⠎⠑<br>
+⠎⠕⠇⠑⠇⠽⠀⠏⠗⠑⠧⠢⠞⠎⠀⠮⠀⠑⠌⠁⠃⠇⠊⠩⠰⠞⠀⠷⠀⠁⠀⠌⠁⠞⠑<br>
+⠡⠥⠗⠡⠂⠀⠝⠀⠏⠥⠃⠇⠊⠉⠀⠁⠉⠐⠅⠇⠫⠛⠰⠞⠎⠀⠷⠀⠠⠛⠕⠙⠀⠝⠕⠗<br>
+⠦⠙⠑⠧⠑⠇⠕⠏⠬⠀⠏⠕⠇⠊⠉⠊⠑⠎⠀⠞⠀⠢⠉⠳⠗⠁⠛⠑⠀⠛⠢⠻⠁⠇<br>
+⠗⠑⠇⠊⠛⠊⠳⠎⠀⠆⠇⠊⠑⠋⠎⠀⠞⠀⠙⠀⠝⠀⠋⠁⠧⠕⠗⠀⠁⠀⠐⠏⠊⠉⠥⠇⠜<br>
+⠎⠑⠉⠞⠀⠯⠀⠜⠑⠀⠒⠎⠊⠌⠢⠞⠀⠾⠀⠮⠀⠎⠑⠉⠥⠇⠜⠀⠛⠕⠧⠻⠝⠰⠞⠄⠎<br>
+⠛⠕⠁⠇⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠋⠗⠑⠫⠕⠍⠀⠷⠀⠗⠑⠇⠊⠛⠊⠕⠝⠀⠍⠂⠝⠎⠀⠋⠗⠑⠫⠕⠍⠀⠞⠕<br>
+⠓⠕⠇⠙⠀⠁⠝⠀⠕⠏⠔⠊⠕⠝⠀⠕⠗⠀⠆⠇⠊⠑⠋⠂⠀⠃⠀⠝⠀⠞⠕⠀⠞⠁⠅⠑<br>
+⠁⠉⠰⠝⠀⠔⠀⠧⠊⠕⠇⠁⠰⠝⠀⠷⠀⠎⠕⠉⠊⠁⠇⠀⠙⠥⠞⠊⠑⠎⠀⠕⠗<br>
+⠎⠥⠃⠧⠻⠎⠊⠧⠑⠀⠞⠕⠀⠛⠙⠀⠕⠗⠙⠻⠂⠴⠀⠠⠡⠊⠑⠋⠀⠠⠚⠥⠌⠊⠉⠑<br>
+⠠⠺⠁⠊⠞⠑⠀⠺⠗⠕⠞⠑⠀⠔⠀⠠⠗⠑⠽⠝⠕⠇⠙⠎⠀⠰⠧⠲⠀⠠⠥⠝⠊⠞⠫<br>
+⠠⠌⠁⠞⠑⠎⠀⠐⠣⠼⠁⠓⠛⠓⠐⠜⠲⠀⠠⠮⠀⠠⠥⠲⠠⠎⠲⠀⠠⠉⠳⠗⠞⠀⠋⠨⠙⠀⠞<br>
+⠱⠊⠇⠑⠀⠇⠁⠺⠎⠀⠸⠉⠀⠔⠞⠻⠋⠻⠑⠀⠾⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠆⠇⠊⠑⠋⠀⠯<br>
+⠕⠏⠔⠊⠕⠝⠎⠂⠀⠇⠁⠺⠎⠀⠉⠀⠆⠀⠍⠁⠙⠑⠀⠞⠕⠀⠗⠑⠛⠥⠇⠁⠞⠑⠀⠐⠎<br>
+⠗⠑⠇⠊⠛⠊⠳⠎⠀⠏⠗⠁⠉⠞⠊⠉⠑⠎⠂⠀⠿⠀⠑⠭⠁⠍⠏⠇⠑⠀⠓⠥⠍⠁⠝<br>
+⠎⠁⠉⠗⠊⠋⠊⠉⠑⠎⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(439)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_c_freedom_of_religion.brl', ',fre$om ( ,religion~  ,s\\rce3 ,wikip$ia~  ,:5 \\r f.d+ &quot;fs &amp; &quot;ms came to ? new l&amp; lat] to 2 call$ ! ,unit$ ,/ates1 &quot;o ( _! ma9 r1sons 0 to escape 3trol ( ! *ur* ( ,5gl&amp;4 ,s1 x is no surprise t1 ev5 af ! ,3/itu;n 0 writt51 &quot;s l1d]s felt t we ! p ne$$ a bill ( &quot;rs to protect specific fre$oms4~  ,! f/ ( ^! &quot;rs1 or am5d;ts to ! ,3/itu;n 3ta9s \\r fre$om ( religion4~  8,3gress % make no law respect+ an e/abli%;t ( religion1 or prohibit+ ! free ex]cise &quot;!(2 or abridg+ ! fre$om ( spee*1 or ( ! press2 or ! &quot;r ( ! p p1c1bly to assemble1 &amp; to peti;n ! ,gov]n;t = a r$ress ( griev.es40~  ,b1 :at does ? m1n8 ,&quot;! &gt;e &quot;s important ^ws 9 &quot;!4 ,3gress % make no law respect+ an ,,e/abli%;t ( religion1 or ,,prohibit+ ! free ex]cise &quot;!(4 ,9 o!r ^ws1 3gress _c make a law : 8e/abli%es0 a religion plac+ x abv ano!r1 or n&quot;o at all4~  ,9 ! case ( ! ,bo&gt;d ( ,$uca;n ( ,kiryas ,joel ,village ,s*ool ,4trict ;v4 ,grumet &quot;&lt;#aiid&quot;&gt;1 ,ju/ice ,david ,s\\t]1 writ+ = ! major;y1 3clud$ t 8gov]n;t %d n pref] &quot;o religion to ano!r1 or religion to irreligion40~  ,&quot;! &gt;e &quot;s p1 &quot;kn z sep&gt;a;ni/s1 s* z ,?omas ,je6]son1 :o 2lieve t &quot;! m/ 2 a 8wall ( sep&gt;a;n0 protect+ ^? ) religi\\s 2liefs4 ,! ,supreme ,c\\rt has (t5 us$ ! foll[+ ?ree pr9ciples to decide if ? wall has be5 cross$4~  #a4 ! /atute &quot;&lt;or practice&quot;&gt; has a secul&gt; purpose2~  #b4 xs pr9ciple or prim&gt;y e6ect nei adv.es nor 9hibits religion2 &amp;~  #c4 x does n fo/] an excessive gov]n;t 5tangle;t ) religion4 ,9 fur!r cases1 ! ,supreme ,c\\rt has 9dicat$ t ! sep&gt;a;n cd n&quot;e 2 complete 2c &quot;! w alw 2 &quot;s rela;n%ip 2t ! /ate &amp; religion4~  ,&quot;! &gt;e o!rs1 call$ a3ommoda;ni/s :o &gt;gue t we &gt;e a religi\\s c.try bas$ on ! fact t we assume &quot;! is a 8supreme 2+40 = _m 3s]vatives1 ! ,e/abli%;t ,clause solely prev5ts ! e/abli%;t ( a /ate *ur*1 n public ac&quot;kl$g;ts ( ,god nor 8develop+ policies t 5c\\rage g5]al religi\\s 2liefs t d n favor a &quot;picul&gt; sect &amp; &gt;e 3si/5t ) ! secul&gt; gov]n;t\'s goals40~  8,fre$om ( religion m1ns fre$om to hold an op9ion or 2lief1 b n to take ac;n 9 viola;n ( social duties or subv]sive to gd ord]10 ,*ief ,ju/ice ,waite wrote 9 ,reynolds ;v4 ,unit$ ,/ates &quot;&lt;#ahgh&quot;&gt;4 ,! ,u4,s4 ,c\\rt f.d t :ile laws _c 9t]f]e ) religi\\s 2lief &amp; op9ions1 laws c 2 made to regulate &quot;s religi\\s practices1 = example human sacrifices4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_c_freedom_of_religion.txt', 'Freedom of Religion~  Source: Wikipedia~  When our founding fathers and mothers came to this new land later to be called the United States, one of their main reasons was to escape control of the church of England. So, it is no surprise that, even after the Constitution was written, some leaders felt that we the people needed a bill of rights to protect specific freedoms.~  The first of these rights, or amendments to the Constitution contains our freedom of religion.~  &quot;Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.&quot;~  But, what does this mean? There are some important words in there. Congress shall make no law respecting an ESTABLISHMENT of religion, or PROHIBITING the free exercise thereof. In other words, congress cannot make a law which &quot;establishes&quot; a religion placing it above another, or none at all.~  In the case of the Board of Education of Kiryas Joel Village School District v. Grumet (1994), Justice David Souter, writing for the majority, concluded that &quot;government should not prefer one religion to another, or religion to irreligion.&quot;~  There are some people, known as separationists, such as Thomas Jefferson, who believe that there must be a &quot;wall of separation&quot; protecting those with religious beliefs. The Supreme Court has often used the following three principles to decide if this wall has been crossed.~  1. the statute (or practice) has a secular purpose;~  2. its principle or primary effect neither advances nor inhibits religion; and~  3. it does not foster an excessive government entanglement with religion. In further cases, the Supreme Court has indicated that the separation could never be complete because there will always be some relationship between the state and religion.~  There are others, called accommodationists who argue that we are a religious country based on the fact that we assume there is a &quot;supreme being.&quot; for many conservatives, the Establishment Clause solely prevents the establishment of a state church, not public acknowledgments of God nor &quot;developing policies that encourage general religious beliefs that do not favor a particular sect and are consistent with the secular government\'s goals.&quot;~  &quot;Freedom of religion means freedom to hold an opinion or belief, but not to take action in violation of social duties or subversive to good order,&quot; Chief Justice Waite wrote in Reynolds v. United States (1878). The U.S. Court found that while laws cannot interfere with religious belief and opinions, laws can be made to regulate some religious practices, for example human sacrifices.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>Freedom of Religion</p><p style="text-indent: 1.5em;">  Source: Wikipedia</p><p style="text-indent: 1.5em;">  When our founding fathers and mothers came to this new land later to be called the United States, one of their main reasons was to escape control of the church of England. So, it is no surprise that, even after the Constitution was written, some leaders felt that we the people needed a bill of rights to protect specific freedoms.</p><p style="text-indent: 1.5em;">  The first of these rights, or amendments to the Constitution contains our freedom of religion.</p><p style="text-indent: 1.5em;">  "Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances."</p><p style="text-indent: 1.5em;">  But, what does this mean? There are some important words in there. Congress shall make no law respecting an ESTABLISHMENT of religion, or PROHIBITING the free exercise thereof. In other words, congress cannot make a law which "establishes" a religion placing it above another, or none at all.</p><p style="text-indent: 1.5em;">  In the case of the Board of Education of Kiryas Joel Village School District v. Grumet (1994), Justice David Souter, writing for the majority, concluded that "government should not prefer one religion to another, or religion to irreligion."</p><p style="text-indent: 1.5em;">  There are some people, known as separationists, such as Thomas Jefferson, who believe that there must be a "wall of separation" protecting those with religious beliefs. The Supreme Court has often used the following three principles to decide if this wall has been crossed.</p><p style="text-indent: 1.5em;">  1. the statute (or practice) has a secular purpose;</p><p style="text-indent: 1.5em;">  2. its principle or primary effect neither advances nor inhibits religion; and</p><p style="text-indent: 1.5em;">  3. it does not foster an excessive government entanglement with religion. In further cases, the Supreme Court has indicated that the separation could never be complete because there will always be some relationship between the state and religion.</p><p style="text-indent: 1.5em;">  There are others, called accommodationists who argue that we are a religious country based on the fact that we assume there is a "supreme being." for many conservatives, the Establishment Clause solely prevents the establishment of a state church, not public acknowledgments of God nor "developing policies that encourage general religious beliefs that do not favor a particular sect and are consistent with the secular government's goals."</p><p style="text-indent: 1.5em;">  "Freedom of religion means freedom to hold an opinion or belief, but not to take action in violation of social duties or subversive to good order," Chief Justice Waite wrote in Reynolds v. United States (1878). The U.S. Court found that while laws cannot interfere with religious belief and opinions, laws can be made to regulate some religious practices, for example human sacrifices.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/11_lp_assessment_c_freedom_of_religion">
+    <input type="hidden" name="_token" value="iruO1knNpoaooITb4GeLGOiP1zSNEevaGvqLopfp" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/11_lp_assessment_c_freedom_of_religion";
+    var resetURL="/uebfa/practice/11_lp_assessment_c_freedom_of_religion";
+    window.onload = userScore;</script>
+
+
+<h2>Freedom of Religion
+
+ATOS 11.63 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠙⠑⠍⠕⠝⠌⠗⠁⠞⠑⠎⠀⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠁⠝⠽⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠕⠗⠛⠁⠝⠊⠵⠁⠰⠝⠀⠓⠁⠎⠀⠮<br>⠀⠐⠗⠀⠞⠕⠀⠏⠗⠁⠉⠞⠊⠉⠑⠀⠮⠀⠺⠁⠽⠀⠮⠽⠀⠆⠇⠊⠑⠧⠑⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠮⠀⠛⠕⠧⠻⠝⠰⠞⠀⠉⠀⠗⠑⠛⠥⠇⠁⠞⠑⠀⠗⠑⠇⠊⠛⠊⠕⠝⠲</label><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠐⠮⠀⠊⠎⠀⠝⠕⠀⠜⠛⠥⠰⠞⠀⠞⠀⠛⠕⠧⠻⠝⠰⠞⠀⠸⠉<br>⠀⠑⠌⠁⠃⠇⠊⠩⠀⠁⠀⠗⠑⠇⠊⠛⠊⠕⠝⠂⠀⠃⠀⠐⠎⠀⠁⠇<br>⠀⠆⠇⠊⠑⠧⠑⠀⠞⠀⠛⠕⠧⠻⠝⠰⠞⠀⠩⠙⠀⠆⠀⠁⠃⠇⠑⠀⠞⠕<br>⠀⠗⠑⠛⠥⠇⠁⠞⠑⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠏⠗⠁⠉⠞⠊⠉⠑⠎⠂<br>⠀⠕⠮⠗⠎⠀⠹⠔⠅⠀⠐⠮⠀⠩⠙⠀⠆⠀⠁⠀⠺⠁⠇⠇⠀⠷<br>⠀⠎⠑⠏⠜⠁⠰⠝⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠛⠊⠧⠑⠎⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎<br>⠀⠋⠗⠑⠫⠕⠍⠀⠦⠋⠴⠀⠗⠑⠇⠊⠛⠊⠕⠝⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠩⠪⠎⠀⠓⠪⠀⠎⠑⠏⠜⠁⠰⠝⠊⠌⠎⠀⠯<br>⠀⠁⠒⠕⠍⠍⠕⠙⠁⠰⠝⠊⠌⠎⠀⠲⠁⠛⠗⠑⠑⠲</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠎⠑⠏⠜⠁⠰⠝⠊⠌⠎⠀⠆⠇⠊⠑⠧⠑⠀⠞⠀⠮⠀⠺⠁⠇⠇⠀⠆⠞<br>⠀⠡⠥⠗⠡⠀⠯⠀⠌⠁⠞⠑⠀⠩⠙⠀⠆⠀⠵⠀⠌⠗⠰⠛⠀⠵<br>⠀⠏⠕⠎⠎⠊⠃⠇⠑⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠃⠕⠹⠀⠎⠑⠏⠜⠁⠰⠝⠊⠌⠎⠀⠯⠀⠁⠒⠕⠍⠍⠕⠙⠁⠰⠝⠊⠌⠎<br>⠀⠆⠇⠊⠑⠧⠑⠀⠞⠀⠮⠀⠛⠕⠧⠻⠝⠰⠞⠀⠸⠉⠀⠉⠗⠂⠞⠑⠀⠁<br>⠀⠗⠑⠇⠊⠛⠊⠕⠝⠀⠯⠀⠮⠽⠀⠃⠕⠹⠀⠁⠛⠗⠑⠑⠀⠞<br>⠀⠛⠕⠧⠻⠝⠰⠞⠀⠍⠌⠀⠏⠗⠕⠞⠑⠉⠞⠀⠮⠀⠐⠗⠎⠀⠷<br>⠀⠗⠑⠇⠊⠛⠊⠕⠝⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠮⠀⠙⠊⠖⠻⠰⠑⠀⠊⠎⠀⠞⠀⠁⠒⠕⠍⠍⠕⠙⠁⠰⠝⠊⠌⠎<br>⠀⠆⠇⠊⠑⠧⠑⠀⠔⠀⠍⠁⠅⠬⠀⠮⠀⠺⠁⠇⠇⠀⠵⠀⠌⠗⠰⠛⠀⠵<br>⠀⠏⠕⠎⠎⠊⠃⠇⠑⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠮⠀⠙⠊⠖⠻⠰⠑⠀⠊⠎⠀⠞⠀⠁⠒⠕⠍⠍⠕⠙⠁⠰⠝⠊⠌⠎<br>⠀⠆⠇⠊⠑⠧⠑⠀⠞⠀⠛⠕⠧⠻⠝⠰⠞⠀⠩⠙⠀⠎⠥⠏⠏⠕⠗⠞<br>⠀⠗⠑⠇⠊⠛⠊⠕⠝⠀⠯⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠔<br>⠀⠛⠢⠻⠁⠇⠂⠀⠯⠀⠎⠑⠏⠜⠁⠰⠝⠊⠌⠎⠀⠙⠀⠝⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠙⠊⠙⠀⠮⠀⠊⠙⠑⠁⠀⠷⠀⠋⠗⠑⠫⠕⠍⠀⠷⠀⠗⠑⠇⠊⠛⠊⠕⠝⠂<br>⠀⠎⠏⠑⠉⠊⠋⠊⠉⠁⠇⠇⠽⠀⠮⠀⠊⠙⠑⠁⠀⠞⠀⠛⠕⠧⠻⠝⠰⠞⠀⠩⠙⠀⠝<br>⠀⠑⠌⠁⠃⠇⠊⠩⠀⠁⠀⠗⠑⠇⠊⠛⠊⠕⠝⠂⠀⠉⠕⠍⠑⠀⠁⠃⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠮⠀⠋⠗⠁⠍⠻⠎⠀⠷⠀⠳⠗⠀⠝⠑⠺⠀⠝⠁⠰⠝⠀⠋⠑⠇⠞<br>⠀⠥⠝⠁⠃⠇⠑⠀⠞⠕⠀⠏⠗⠁⠉⠞⠊⠉⠑⠀⠸⠮⠀⠪⠝⠀⠆⠇⠊⠑⠋⠎<br>⠀⠔⠀⠠⠢⠛⠇⠯⠀⠎⠀⠮⠽⠀⠺⠁⠝⠞⠫⠀⠞⠕⠀⠉⠗⠂⠞⠑⠀⠁<br>⠀⠏⠇⠁⠉⠑⠀⠐⠱⠀⠮⠽⠀⠉⠙⠀⠆⠀⠋⠗⠑⠑⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠐⠮⠀⠶⠀⠐⠎⠀⠑⠜⠇⠽⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎⠀⠱⠕<br>⠀⠆⠇⠊⠑⠧⠫⠀⠔⠀⠓⠥⠍⠁⠝⠀⠎⠁⠉⠗⠊⠋⠊⠉⠑⠂⠀⠎⠀⠮⠽<br>⠀⠉⠗⠂⠞⠫⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠞⠕⠀⠏⠗⠕⠞⠑⠉⠞<br>⠀⠮⠍⠧⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠐⠮⠀⠶⠀⠐⠎⠀⠑⠜⠇⠽⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎⠀⠱⠕⠀⠙⠊⠙<br>⠀⠝⠀⠆⠇⠊⠑⠧⠑⠀⠔⠀⠠⠛⠕⠙⠂⠀⠎⠀⠮⠽⠀⠺⠁⠝⠞⠫⠀⠞⠕<br>⠀⠆⠀⠏⠗⠕⠞⠑⠉⠞⠫⠀⠁⠛⠌⠀⠓⠁⠧⠬⠀⠞⠕⠀⠆⠇⠊⠑⠧⠑⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠐⠮⠀⠶⠀⠐⠎⠀⠑⠜⠇⠽⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎⠀⠱⠕⠀⠙⠊⠙<br>⠀⠝⠀⠇⠀⠮⠀⠊⠙⠑⠁⠀⠷⠀⠮⠀⠠⠞⠢⠀⠠⠉⠕⠍⠍⠯⠰⠞⠎⠀⠆⠬<br>⠀⠏⠕⠌⠫⠀⠔⠀⠁⠀⠉⠳⠗⠞⠀⠗⠕⠕⠍⠂⠀⠎⠀⠮⠽⠀⠺⠗⠕⠞⠑<br>⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠊⠎⠀⠠⠠⠝⠀⠁⠀⠗⠂⠎⠕⠝⠀⠿⠀⠔⠉⠇⠥⠙⠬⠀⠁<br>⠀⠟⠥⠕⠞⠁⠰⠝⠀⠷⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠵⠀⠮⠀⠎⠑⠉⠕⠝⠙<br>⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠔⠀⠹⠀⠩⠕⠗⠞⠀⠑⠎⠎⠁⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠮⠀⠋⠌⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠌⠁⠞⠑⠎⠀⠮⠀⠏⠥⠗⠏⠕⠎⠑⠀⠿<br>⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠸⠍⠀⠏⠀⠓⠀⠝⠀⠗⠂⠙⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠲</label><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠭⠀⠊⠎⠀⠙⠊⠖⠊⠉⠥⠇⠞⠀⠞⠕⠀⠋⠔⠙⠀⠠⠮⠀⠠⠋⠌<br>⠀⠠⠁⠍⠢⠙⠰⠞⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠍⠌⠀⠆⠀⠗⠂⠙⠀⠞⠕⠀⠐⠥⠌⠯<br>⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠜⠛⠥⠰⠞⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠁⠥⠹⠕⠗⠄⠎⠀⠏⠥⠗⠏⠕⠎⠑⠀⠿⠀⠔⠉⠇⠥⠙⠬<br>⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠉⠁⠎⠑⠎⠀⠯⠀⠋⠔⠙⠬⠎⠀⠔⠀⠹⠀⠑⠎⠎⠁⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠔⠿⠍⠁⠰⠝⠀⠋⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠊⠎<br>⠀⠥⠎⠑⠰⠇⠀⠔⠀⠐⠥⠌⠯⠬⠀⠓⠪⠀⠒⠌⠊⠞⠥⠰⠝⠁⠇<br>⠀⠑⠭⠏⠻⠞⠎⠀⠔⠞⠻⠏⠗⠑⠞⠀⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠔⠀⠮<br>⠀⠇⠊⠣⠞⠀⠷⠀⠍⠕⠙⠻⠝⠀⠑⠧⠢⠞⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠚⠥⠌⠊⠉⠑⠎⠀⠚<br>⠀⠑⠭⠏⠇⠁⠔⠀⠹⠬⠎⠀⠃⠑⠞⠞⠻⠀⠹⠁⠝⠀⠮⠀⠺⠗⠊⠞⠻⠎⠀⠷<br>⠀⠮⠀⠃⠊⠇⠇⠀⠷⠀⠐⠗⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠮⠀⠕⠝⠇⠽⠀⠗⠂⠎⠕⠝⠀⠞⠕⠀⠔⠉⠇⠥⠙⠑⠀⠎⠳⠗⠉⠑⠎<br>⠀⠋⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠊⠎⠀⠞⠕⠀⠍⠁⠅⠑⠀⠮<br>⠀⠑⠎⠎⠁⠽⠀⠇⠰⠛⠻⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠭⠀⠴⠀⠊⠍⠏⠕⠗⠞⠁⠝⠞⠀⠿⠀⠮⠀⠁⠥⠹⠕⠗⠀⠞⠕<br>⠀⠔⠉⠇⠥⠙⠑⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠉⠁⠎⠑⠎⠀⠞⠕<br>⠀⠁⠙⠙⠀⠧⠁⠇⠊⠙⠰⠽⠀⠞⠕⠀⠦⠀⠜⠛⠥⠰⠞⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

@@ -6,10 +6,12 @@ requires-python = ">=3.14"
 dependencies = [
     "beautifulsoup4>=4.15.0",
     "lxml>=6.2.1",
+    "matplotlib>=3.11.2",
     "playwright>=1.65.3",
     "requests>=2.34.2",
     "scrapy>=2.20.0",
     "scrapy-playwright>=0.0.48",
+    "seaborn>=0.13.2",
     "ueb-braille",
 ]
 

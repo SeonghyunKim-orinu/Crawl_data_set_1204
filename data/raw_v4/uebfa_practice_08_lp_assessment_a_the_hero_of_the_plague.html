@@ -1,0 +1,500 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjQxMzU3NDI3NDA4NjA2MzA3JTJDJTIydyUyMiUzQTEyODAlMkMlMjJoJTIyJTNBNzIwJTJDJTIyaiUyMiUzQTcyMCUyQyUyMmUlMjIlM0ExMjgwJTJDJTIybCUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGYnJhaWxsZWJyYWluLmFwaHRlY2gub3JnJTJGdWViZmElMkZwcmFjdGljZSUyRjA4X2xwX2Fzc2Vzc21lbnRfYV90aGVfaGVyb19vZl90aGVfcGxhZ3VlJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="jckodvUvc84z4mfMQIAskUZwn2E6WyLMFdigUfWJ">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"jckodvUvc84z4mfMQIAskUZwn2E6WyLMFdigUfWJ"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="6f1d3fa3-4200-4356-93f6-3e343e384346">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="6f1d3fa3-4200-4356-93f6-3e343e384346";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>The Hero of the Plague (<em>excerpt</em>)
+
+ATOS 8.01</h1>
+
+<p>Word Count: 1249</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠮⠀⠠⠓⠻⠕⠀⠷⠀⠮⠀⠠⠏⠇⠁⠛⠥⠑⠀⠐⠣⠑⠭⠉⠻⠏⠞⠐⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠽⠀⠰⠠⠠⠠⠺⠲⠀⠰⠉⠲⠀⠍⠕⠗⠗⠪⠠⠄<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠁⠅⠻⠀⠸⠓⠀⠐⠥⠛⠐⠕⠀⠁⠀⠛⠗⠞⠀⠡⠁⠝⠛⠑⠀⠾⠔⠀⠮⠀⠞⠺⠕<br>
+⠍⠕⠝⠹⠎⠀⠞⠀⠸⠓⠀⠏⠁⠎⠎⠫⠀⠕⠧⠻⠀⠓⠍⠀⠁⠞⠀⠮⠀⠓⠕⠞⠑⠇⠲<br>
+⠠⠅⠔⠙⠰⠎⠀⠸⠓⠀⠙⠗⠊⠧⠢⠀⠁⠺⠁⠽⠀⠮⠀⠧⠁⠉⠁⠝⠞⠀⠇⠕⠕⠅⠀⠔⠀⠦<br>
+⠑⠽⠑⠎⠀⠯⠀⠦⠀⠍⠔⠙⠀⠴⠀⠌⠗⠰⠛⠻⠲⠀⠠⠓⠑⠀⠸⠓⠀⠋⠨⠙⠀⠞⠀⠿⠀⠱⠀⠦<br>
+⠍⠂⠛⠗⠑⠀⠎⠳⠇⠀⠸⠓⠀⠽⠑⠜⠝⠫⠠⠤⠁⠀⠎⠽⠍⠏⠁⠹⠊⠵⠬⠀⠓⠑⠜⠞⠀⠯⠀⠁<br>
+⠋⠗⠲⠀⠠⠓⠑⠀⠴⠀⠋⠁⠞⠂⠀⠎⠇⠑⠑⠅⠂⠀⠯⠀⠌⠗⠰⠛⠲⠀⠠⠦⠀⠕⠇⠙<br>
+⠃⠕⠕⠞⠎⠠⠤⠮⠀⠎⠁⠍⠑⠀⠵⠀⠷⠀⠽⠕⠗⠑⠂⠀⠿⠀⠓⠑⠀⠺⠙⠀⠝⠀⠁⠃⠯⠕⠝<br>
+⠮⠍⠠⠤⠇⠕⠕⠅⠫⠀⠇⠑⠎⠎⠀⠋⠕⠕⠇⠊⠩⠀⠯⠀⠎⠑⠑⠍⠫⠀⠁⠇⠍⠀⠡⠑⠻⠰⠇⠲<br>
+⠠⠶⠀⠮⠽⠀⠝⠀⠁⠇⠺⠀⠔⠀⠁⠝⠀⠁⠞⠍⠕⠎⠏⠐⠓⠀⠷⠀⠛⠢⠞⠇⠑⠰⠎⠀⠯<br>
+⠗⠑⠋⠔⠑⠰⠞⠂⠀⠯⠀⠙⠊⠙⠀⠮⠽⠀⠝⠀⠙⠁⠊⠇⠽⠀⠞⠗⠂⠙⠀⠮⠀⠧⠀⠛⠗⠨⠙<br>
+⠏⠗⠑⠎⠎⠫⠀⠃⠽⠀⠮⠀⠃⠗⠁⠧⠑⠌⠀⠯⠀⠗⠊⠡⠑⠌⠀⠃⠕⠕⠞⠎⠀⠔⠀⠮⠀⠇⠯⠦<br>
+⠠⠭⠀⠊⠎⠀⠞⠗⠥⠑⠀⠞⠀⠮⠽⠀⠶⠀⠷⠞⠢⠀⠉⠕⠧⠻⠫⠀⠾⠀⠎⠇⠕⠏⠎⠀⠯<br>
+⠡⠊⠉⠅⠢⠎⠄⠀⠋⠂⠮⠗⠎⠂⠀⠃⠀⠹⠀⠎⠻⠧⠫⠀⠕⠝⠇⠽⠀⠞⠕⠀⠃⠗⠬⠀⠳⠀⠔<br>
+⠃⠕⠇⠙⠻⠀⠗⠑⠇⠊⠑⠋⠀⠮⠀⠑⠇⠑⠧⠁⠞⠬⠀⠔⠋⠇⠥⠰⠑⠎⠀⠷⠀⠁⠀⠓⠂⠇⠹⠽<br>
+⠍⠕⠗⠁⠇⠰⠽⠀⠯⠀⠁⠀⠛⠢⠻⠳⠎⠀⠏⠗⠕⠎⠏⠻⠰⠽⠀⠞⠀⠢⠧⠊⠗⠕⠝⠫⠀⠮⠍⠲<br>
+⠠⠐⠮⠀⠜⠑⠀⠸⠍⠀⠃⠕⠕⠞⠎⠀⠞⠀⠺⠙⠀⠓⠀⠃⠑⠢⠀⠎⠏⠕⠊⠇⠫⠀⠃⠽⠀⠎<br>
+⠎⠥⠙⠙⠢⠀⠁⠝⠀⠑⠇⠑⠧⠁⠰⠝⠀⠔⠞⠕⠀⠁⠀⠓⠊⠣⠻⠀⠎⠏⠐⠓⠀⠷⠀⠇⠊⠋⠑⠆<br>
+⠃⠀⠮⠀⠛⠙⠀⠞⠗⠁⠊⠞⠎⠀⠷⠀⠠⠃⠁⠅⠻⠄⠎⠀⠃⠕⠕⠞⠎⠀⠶⠀⠌⠗⠢⠛⠮⠝⠫<br>
+⠝⠀⠕⠝⠇⠽⠀⠃⠽⠀⠁⠀⠗⠕⠕⠞⠬⠀⠥⠏⠀⠷⠀⠉⠻⠞⠁⠔⠀⠺⠂⠅⠰⠎⠑⠎⠂⠀⠃<br>
+⠁⠇⠀⠃⠽⠀⠮⠀⠛⠁⠔⠬⠀⠷⠀⠸⠍⠀⠛⠙⠀⠟⠥⠁⠇⠊⠞⠊⠑⠎⠀⠱⠀⠏⠗⠕⠧⠫<br>
+⠃⠢⠑⠋⠊⠉⠊⠁⠇⠆⠀⠯⠀⠞⠕⠀⠮⠀⠋⠥⠇⠇⠀⠑⠭⠞⠢⠞⠀⠷⠀⠸⠮⠀⠇⠊⠍⠊⠞⠫<br>
+⠉⠁⠏⠁⠃⠊⠇⠰⠽⠀⠙⠊⠙⠀⠮⠽⠀⠁⠏⠏⠗⠑⠉⠊⠁⠞⠑⠀⠮⠀⠁⠙⠧⠁⠝⠞⠁⠛⠑⠎<br>
+⠱⠀⠸⠮⠀⠎⠥⠗⠗⠨⠙⠬⠎⠀⠁⠋⠿⠙⠫⠂⠀⠯⠀⠇⠕⠕⠅⠫⠀⠥⠏⠀⠾⠀⠓⠥⠍⠃⠇⠑<br>
+⠛⠗⠁⠞⠊⠞⠥⠙⠑⠀⠱⠢⠐⠑⠀⠮⠽⠀⠺⠙⠀⠍⠑⠑⠞⠀⠁⠀⠋⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠮⠀⠶⠀⠎⠊⠭⠀⠓⠥⠝⠙⠗⠫⠀⠛⠥⠑⠌⠎⠀⠁⠞⠀⠮⠀⠓⠕⠞⠑⠇⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠽⠀⠁⠇⠇⠀⠅⠝⠑⠺⠀⠠⠃⠁⠅⠻⠀⠯⠀⠸⠓⠀⠁⠀⠅⠔⠙⠀⠘⠺⠀⠞⠕⠀⠛⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠍⠲⠀⠠⠃⠀⠮⠽⠀⠉⠙⠀⠝⠐⠑⠀⠇⠑⠜⠝⠀⠁⠝⠽⠹⠬⠀⠁⠃⠀⠓⠍⠀⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠁⠝⠀⠞⠀⠦⠀⠐⠝⠀⠴⠀⠠⠃⠁⠅⠻⠠⠤⠦⠠⠚⠑⠎⠎⠀⠠⠃⠁⠅⠻⠂⠀⠞⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠇⠴⠠⠤⠯⠀⠞⠀⠓⠑⠀⠉⠁⠍⠑⠀⠋⠀⠠⠛⠑⠕⠗⠛⠊⠁⠠⠤⠦⠠⠚⠑⠎⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠑⠕⠗⠛⠽⠲⠴⠀⠠⠕⠒⠁⠨⠝⠁⠇⠇⠽⠀⠁⠀⠌⠗⠁⠝⠛⠻⠀⠺⠙⠀⠁⠎⠅⠀⠓⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠀⠥⠗⠛⠢⠞⠀⠐⠏⠊⠉⠥⠇⠜⠰⠽⠀⠒⠉⠻⠝⠬⠀⠦⠀⠏⠁⠌⠀⠓⠊⠌⠕⠗⠽⠂⠀⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠀⠮⠝⠀⠺⠙⠀⠍⠻⠑⠇⠽⠀⠇⠕⠕⠅⠀⠓⠑⠇⠏⠨⠎⠀⠯⠀⠏⠥⠵⠵⠇⠫⠀⠯⠀⠺⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠽⠀⠝⠕⠹⠬⠲⠀⠠⠵⠀⠞⠕⠀⠦⠀⠐⠝⠂⠀⠭⠀⠴⠀⠦⠠⠚⠑⠎⠎⠀⠠⠃⠁⠅⠻⠆⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠀⠕⠝⠀⠗⠜⠑⠀⠕⠒⠁⠨⠝⠎⠂⠀⠱⠢⠀⠏⠗⠑⠎⠎⠫⠀⠾⠀⠓⠜⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠗⠥⠑⠇⠞⠽⠂⠀⠦⠀⠇⠊⠏⠎⠀⠉⠙⠀⠆⠀⠎⠑⠢⠀⠞⠕⠀⠿⠍⠀⠮⠀⠘⠺⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠠⠓⠐⠥⠄⠙⠄⠝⠀⠠⠐⠕⠂⠴⠀⠵⠀⠹⠳⠣⠀⠺⠕⠝⠙⠻⠬⠀⠓⠪⠀⠮⠽⠀⠺⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠨⠙⠀⠊⠋⠀⠓⠑⠀⠩⠙⠀⠥⠞⠞⠻⠀⠮⠍⠂⠀⠯⠀⠮⠝⠀⠮⠀⠕⠇⠙⠀⠃⠇⠁⠝⠅⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠖⠻⠬⠀⠇⠕⠕⠅⠀⠺⠙⠀⠉⠕⠍⠑⠀⠔⠞⠕⠀⠦⠀⠋⠁⠉⠑⠲⠀⠠⠭⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠉⠕⠍⠑⠀⠟⠀⠎⠑⠇⠙⠕⠍⠀⠞⠀⠓⠑⠀⠙⠕⠙⠛⠫⠀⠁⠝⠀⠊⠍⠁⠛⠔⠜⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠇⠪⠂⠀⠯⠀⠮⠀⠍⠑⠍⠕⠗⠽⠀⠷⠀⠮⠀⠃⠁⠇⠇⠀⠯⠀⠡⠁⠔⠀⠴⠀⠃⠥⠗⠊⠫⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠮⠗⠀⠃⠊⠞⠞⠻⠀⠗⠑⠉⠕⠇⠇⠑⠉⠰⠝⠎⠀⠷⠀⠮⠀⠏⠁⠌⠲⠀⠠⠓⠑⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠗⠑⠑⠀⠁⠒⠑⠎⠎⠀⠞⠕⠀⠑⠀⠐⠏⠀⠷⠀⠮⠀⠓⠳⠎⠑⠂⠀⠯⠀⠴⠀⠲⠉⠗⠑⠑⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠇⠊⠛⠢⠞⠂⠀⠋⠁⠊⠹⠰⠇⠂⠀⠯⠀⠓⠐⠕⠌⠲⠀⠠⠐⠎⠐⠞⠎⠀⠮⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠗⠞⠻⠎⠀⠺⠙⠀⠊⠍⠏⠕⠎⠑⠀⠘⠥⠀⠦⠀⠥⠝⠋⠁⠊⠇⠬⠀⠺⠊⠇⠇⠬⠰⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠞⠀⠌⠗⠢⠛⠹⠀⠃⠽⠀⠍⠁⠅⠬⠀⠓⠍⠀⠉⠜⠗⠽⠀⠮⠀⠓⠂⠧⠊⠑⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠥⠝⠅⠎⠀⠥⠏⠀⠹⠗⠑⠑⠀⠕⠗⠀⠋⠳⠗⠀⠋⠇⠊⠣⠞⠎⠀⠷⠀⠌⠁⠊⠗⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠕⠀⠐⠙⠀⠮⠀⠩⠁⠙⠪⠀⠷⠀⠙⠂⠹⠀⠞⠀⠴⠀⠌⠂⠇⠬⠀⠎⠳⠹⠺⠜⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠎⠎⠫⠀⠕⠧⠻⠀⠮⠀⠓⠳⠎⠑⠀⠒⠞⠁⠔⠬⠀⠎⠀⠍⠡⠀⠇⠊⠋⠑⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠁⠏⠏⠊⠰⠎⠂⠀⠯⠀⠺⠂⠇⠹⠂⠀⠯⠀⠃⠂⠥⠞⠽⠲⠀⠠⠮⠀⠞⠗⠁⠔⠀⠏⠁⠎⠎⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠥⠎⠥⠁⠇⠂⠀⠯⠀⠁⠍⠰⠛⠀⠮⠀⠏⠁⠎⠎⠢⠛⠻⠎⠀⠱⠕⠀⠁⠇⠊⠣⠞⠫⠀⠴⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠝⠀⠱⠕⠀⠺⠁⠇⠅⠫⠀⠞⠕⠀⠮⠀⠉⠨⠞⠻⠀⠔⠀⠁⠀⠺⠑⠜⠽⠂⠀⠥⠝⠉⠻⠞⠁⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠝⠝⠻⠲⠀⠠⠐⠕⠀⠕⠗⠀⠞⠺⠕⠀⠏⠻⠎⠕⠝⠎⠀⠶⠀⠏⠗⠑⠎⠢⠞⠀⠱⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠅⠝⠑⠺⠀⠓⠍⠂⠀⠯⠀⠘⠥⠀⠛⠗⠁⠎⠏⠬⠀⠦⠀⠓⠯⠀⠮⠽⠀⠋⠨⠙⠀⠞⠀⠭⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠇⠙⠲⠀⠠⠹⠀⠴⠀⠌⠗⠁⠝⠛⠑⠂⠀⠿⠀⠮⠀⠐⠙⠀⠴⠀⠧⠀⠓⠕⠞⠲⠀⠠⠔⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠽⠑⠎⠀⠴⠀⠁⠀⠇⠕⠕⠅⠀⠷⠀⠗⠑⠌⠨⠎⠰⠎⠀⠯⠀⠁⠝⠭⠊⠑⠞⠽⠂⠀⠃⠀⠓⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠙⠀⠞⠀⠓⠑⠀⠸⠓⠀⠕⠝⠇⠽⠀⠁⠀⠏⠁⠔⠀⠁⠉⠗⠀⠮⠀⠿⠑⠓⠂⠙⠂⠀⠯⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠋⠀⠝⠑⠫⠫⠀⠗⠑⠌⠀⠭⠀⠺⠙⠀⠏⠁⠎⠎⠀⠁⠺⠁⠽⠲⠀⠠⠓⠑⠀⠴⠀⠒⠙⠥⠉⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠁⠀⠗⠕⠕⠍⠂⠀⠯⠀⠐⠮⠀⠓⠑⠀⠋⠑⠇⠇⠀⠁⠉⠗⠀⠮⠀⠃⠫⠂⠀⠟⠀⠺⠕⠗⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠳⠂⠀⠓⠑⠀⠎⠙⠲⠀⠠⠓⠑⠀⠉⠕⠍⠏⠇⠁⠔⠫⠀⠷⠀⠎⠇⠊⠣⠞⠀⠉⠗⠁⠍⠏⠎⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠇⠑⠛⠎⠀⠯⠀⠹⠐⠳⠀⠞⠀⠮⠽⠀⠸⠓⠀⠃⠑⠢⠀⠉⠁⠥⠎⠫⠀⠃⠽⠀⠉⠇⠊⠍⠃⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠌⠁⠊⠗⠎⠲⠀⠠⠁⠋⠀⠁⠀⠓⠁⠇⠋⠤⠓⠳⠗⠀⠸⠓⠀⠏⠁⠎⠎⠫⠀⠓⠑⠀⠗⠁⠝⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠀⠃⠑⠇⠇⠀⠧⠊⠕⠇⠢⠞⠇⠽⠀⠯⠀⠎⠢⠞⠀⠿⠀⠮⠀⠗⠑⠎⠊⠙⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠓⠽⠎⠊⠉⠊⠁⠝⠲⠀⠠⠞⠀⠛⠢⠞⠇⠑⠍⠁⠝⠀⠺⠢⠞⠀⠞⠕⠀⠎⠑⠑⠀⠓⠍⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠋⠀⠗⠑⠍⠁⠔⠬⠀⠁⠀⠋⠑⠺⠀⠍⠔⠥⠞⠑⠎⠀⠺⠢⠞⠀⠞⠕⠀⠮⠀⠷⠋⠊⠉⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠕⠅⠬⠀⠁⠝⠭⠊⠳⠎⠀⠯⠀⠏⠁⠇⠑⠲⠀⠠⠓⠑⠀⠴⠀⠁⠀⠞⠁⠇⠇⠂⠀⠟⠥⠊⠑⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠝⠂⠀⠾⠀⠱⠊⠞⠑⠀⠓⠁⠊⠗⠲⠀⠠⠓⠑⠀⠁⠎⠅⠫⠀⠿⠀⠠⠍⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠇⠁⠽⠞⠕⠝⠂⠀⠃⠀⠱⠢⠀⠓⠑⠀⠴⠀⠔⠿⠍⠫⠀⠞⠀⠞⠀⠛⠢⠞⠇⠑⠍⠁⠝⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠑⠍⠏⠕⠗⠜⠊⠇⠽⠀⠁⠃⠎⠢⠞⠀⠓⠑⠀⠁⠎⠅⠫⠀⠿⠀⠠⠃⠁⠅⠻⠲⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠊⠎⠀⠽⠗⠀⠏⠁⠞⠊⠢⠞⠀⠧⠀⠊⠇⠇⠂⠀⠙⠕⠉⠞⠕⠗⠦⠴⠀⠔⠟⠥⠊⠗⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠉⠁⠩⠊⠻⠂⠀⠏⠗⠊⠧⠁⠞⠑⠇⠽⠀⠯⠀⠾⠀⠁⠀⠉⠻⠞⠁⠔⠀⠙⠗⠂⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠊⠀⠺⠁⠝⠞⠀⠠⠃⠁⠅⠻⠂⠴⠀⠎⠙⠀⠮⠀⠙⠕⠉⠞⠕⠗⠂⠀⠐⠎⠱⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠕⠗⠞⠇⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠝⠕⠹⠬⠀⠎⠻⠊⠳⠎⠂⠀⠠⠊⠀⠓⠕⠏⠑⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠎⠢⠙⠀⠍⠑⠀⠠⠃⠁⠅⠻⠀⠔⠌⠁⠝⠞⠇⠽⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝⠀⠸⠓⠀⠁⠀⠎⠑⠉⠗⠑⠞⠀⠷⠀⠇⠊⠋⠑⠀⠯⠀⠙⠂⠹⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠞⠕⠀⠞⠗⠂⠞⠀⠭⠀⠺⠊⠎⠑⠇⠽⠀⠓⠑⠀⠗⠑⠟⠥⠊⠗⠫⠀⠒⠋⠊⠙⠁⠝⠞⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠳⠗⠁⠛⠑⠂⠀⠎⠁⠛⠁⠉⠰⠽⠂⠀⠏⠁⠞⠊⠰⠑⠂⠀⠞⠁⠉⠞⠂⠀⠯⠀⠏⠗⠕⠍⠏⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠉⠰⠝⠲⠀⠠⠐⠮⠀⠶⠀⠕⠝⠇⠽⠀⠞⠺⠕⠀⠞⠕⠀⠱⠕⠍⠀⠓⠑⠀⠩⠙⠀⠊⠍⠐⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠭⠂⠠⠤⠐⠕⠀⠴⠀⠮⠀⠏⠗⠕⠏⠗⠊⠑⠞⠕⠗⠀⠯⠀⠮⠀⠕⠮⠗⠀⠮⠀⠍⠁⠝⠀⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠑⠕⠗⠛⠊⠁⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠱⠢⠀⠠⠃⠁⠅⠻⠀⠸⠓⠀⠉⠕⠍⠑⠀⠮⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝⠀⠇⠫⠀⠓⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠏⠤⠌⠁⠊⠗⠎⠀⠞⠕⠀⠮⠀⠋⠇⠕⠕⠗⠀⠱⠀⠓⠑⠇⠙⠀⠮⠀⠏⠁⠞⠊⠢⠞⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠕⠕⠍⠂⠀⠃⠗⠐⠳⠀⠓⠍⠀⠞⠕⠀⠮⠀⠺⠔⠙⠪⠀⠁⠞⠀⠮⠀⠢⠙⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠗⠗⠊⠙⠕⠗⠀⠯⠀⠞⠥⠗⠝⠫⠀⠓⠍⠀⠎⠀⠞⠀⠮⠀⠇⠊⠣⠞⠀⠋⠑⠇⠇⠀⠋⠥⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠘⠥⠀⠦⠀⠋⠁⠉⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠃⠁⠅⠻⠂⠀⠉⠀⠽⠀⠅⠑⠑⠏⠀⠁⠀⠎⠑⠉⠗⠑⠞⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠍⠑⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠽⠑⠎⠆⠀⠉⠀⠽⠀⠅⠑⠑⠏⠀⠁⠀⠎⠑⠉⠗⠑⠞⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠺⠑⠇⠇⠂⠀⠇⠑⠞⠀⠍⠑⠀⠞⠑⠇⠇⠀⠽⠀⠁⠃⠀⠭⠆⠀⠠⠊⠀⠙⠕⠝⠄⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠅⠆⠀⠍⠑⠆⠑⠀⠠⠊⠀⠉⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠓⠀⠽⠀⠐⠑⠀⠎⠑⠢⠀⠏⠀⠙⠊⠑⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠕⠓⠂⠀⠽⠑⠎⠂⠀⠎⠊⠗⠖⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠁⠀⠛⠗⠞⠀⠸⠍⠀⠔⠀⠮⠀⠎⠁⠍⠑⠀⠓⠳⠎⠑⠦⠴⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠽⠑⠎⠂⠀⠎⠊⠗⠆⠀⠽⠑⠎⠂⠀⠎⠊⠗⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠃⠁⠅⠻⠂⠴⠀⠎⠙⠀⠮⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝⠂⠀⠏⠇⠁⠉⠬⠀⠦⠀⠓⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠢⠞⠇⠽⠀⠕⠝⠀⠮⠀⠃⠗⠕⠁⠙⠀⠩⠳⠇⠙⠻⠀⠆⠋⠀⠓⠍⠂⠀⠯⠀⠇⠕⠕⠅⠬⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠝⠀⠑⠜⠝⠑⠌⠇⠽⠀⠔⠀⠮⠀⠑⠽⠑⠎⠂⠀⠯⠀⠎⠏⠂⠅⠬⠀⠧<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠗⠑⠎⠎⠊⠧⠑⠇⠽⠠⠤⠦⠠⠃⠁⠅⠻⠂⠀⠜⠑⠀⠽⠀⠁⠋⠗⠁⠊⠙⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠑⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠍⠑⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠽⠑⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠙⠊⠑⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠽⠑⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠮⠀⠴⠀⠝⠕⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠱⠁⠞⠐⠑⠀⠘⠥⠀⠦⠀⠏⠁⠞⠊⠢⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠢⠞⠇⠑⠀⠋⠁⠉⠑⠲⠀⠠⠓⠑⠀⠛⠁⠵⠫⠀⠏⠁⠌⠀⠮⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝⠀⠐⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠺⠔⠙⠪⠀⠯⠀⠍⠁⠙⠑⠀⠝⠕⠀⠗⠑⠏⠇⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠜⠑⠀⠽⠀⠁⠋⠗⠁⠊⠙⠀⠷⠀⠙⠂⠹⠂⠀⠠⠃⠁⠅⠻⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠱⠕⠦⠀⠠⠍⠑⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠽⠑⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠮⠀⠴⠀⠝⠕⠀⠎⠊⠛⠝⠀⠞⠀⠓⠑⠀⠺⠙⠀⠁⠝⠎⠺⠻⠀⠮⠀⠐⠟⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠧⠢⠀⠞⠀⠓⠑⠀⠉⠕⠍⠏⠗⠑⠓⠢⠙⠫⠀⠭⠲⠀⠠⠓⠑⠀⠩⠊⠋⠞⠫⠀⠦⠀⠛⠁⠵⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠦⠀⠥⠏⠞⠥⠗⠝⠫⠀⠃⠕⠕⠞⠤⠞⠕⠑⠎⠀⠯⠀⠉⠕⠍⠍⠥⠝⠫⠀⠾⠀⠮⠍⠂⠀⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠀⠅⠑⠏⠞⠀⠎⠊⠇⠰⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠐⠮⠀⠊⠎⠀⠁⠀⠍⠁⠝⠀⠐⠓⠂⠀⠠⠃⠁⠅⠻⠂⠀⠱⠕⠀⠊⠎⠀⠧⠀⠊⠇⠇⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠠⠊⠀⠹⠔⠅⠀⠞⠀⠓⠑⠀⠺⠀⠙⠊⠑⠲⠀⠠⠊⠀⠺⠁⠝⠞⠀⠐⠎⠀⠐⠕⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠇⠏⠀⠍⠑⠀⠞⠁⠅⠑⠀⠉⠜⠑⠀⠷⠀⠓⠍⠲⠀⠠⠊⠋⠀⠽⠀⠛⠀⠔⠞⠕⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠕⠕⠍⠂⠀⠏⠻⠓⠀⠽⠂⠀⠞⠕⠕⠂⠀⠺⠀⠙⠊⠑⠲⠀⠠⠜⠑⠀⠽⠀⠁⠋⠗⠁⠊⠙⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠦⠴⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠺⠁⠎⠀⠽⠀⠁⠤⠞⠁⠇⠅⠔⠄⠀⠄⠃⠳⠞⠀⠺⠁⠝⠞⠔⠄⠀⠍⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠊⠞⠀⠕⠝⠀⠓⠍⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠽⠑⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠀⠃⠐⠗⠻⠀⠇⠕⠕⠅⠀⠉⠁⠍⠑⠀⠔⠞⠕⠀⠠⠃⠁⠅⠻⠄⠎⠀⠋⠁⠉⠑⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠀⠎⠙⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠕⠓⠂⠀⠝⠪⠂⠀⠠⠊⠄⠇⠇⠀⠞⠑⠇⠇⠀⠽⠆⠀⠠⠊⠄⠇⠇⠀⠛⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠽⠀⠢⠞⠻⠫⠀⠮⠀⠌⠗⠁⠝⠛⠻⠄⠎⠀⠗⠕⠕⠍⠀⠯⠀⠋⠨⠙⠀⠓⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠖⠻⠬⠀⠞⠻⠗⠊⠃⠇⠽⠲⠀⠠⠮⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝⠀⠁⠇⠗⠀⠸⠓⠀⠏⠥⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠍⠀⠐⠥⠀⠧⠊⠛⠕⠗⠳⠎⠀⠞⠗⠂⠞⠰⠞⠂⠀⠃⠀⠓⠑⠀⠴⠀⠗⠁⠏⠊⠙⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠪⠬⠀⠺⠕⠗⠎⠑⠲⠀⠠⠃⠁⠅⠻⠀⠗⠑⠛⠜⠙⠫⠀⠓⠍⠀⠁⠞⠞⠢⠞⠊⠧⠑⠇⠽⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠕⠰⠞⠂⠀⠯⠀⠮⠝⠀⠋⠑⠇⠞⠀⠦⠀⠏⠥⠇⠎⠑⠀⠯⠀⠏⠥⠞⠀⠦⠀⠓⠯⠀⠕⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠖⠻⠻⠄⠎⠀⠿⠑⠓⠂⠙⠲⠀⠠⠁⠀⠇⠕⠕⠅⠀⠷⠀⠔⠞⠑⠇⠇⠊⠛⠰⠑⠀⠉⠁⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠕⠀⠦⠀⠎⠁⠙⠂⠀⠑⠜⠝⠑⠌⠀⠋⠁⠉⠑⠂⠀⠃⠀⠐⠮⠀⠴⠀⠝⠀⠁⠀⠞⠗⠁⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠏⠁⠇⠇⠕⠗⠀⠕⠗⠀⠋⠑⠜⠲⠀⠠⠓⠑⠀⠃⠑⠉⠅⠕⠝⠫⠀⠮⠀⠏⠓⠽⠎⠊⠉⠊⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠋⠕⠇⠇⠪⠀⠓⠍⠀⠳⠀⠞⠕⠀⠮⠀⠏⠁⠎⠎⠁⠛⠑⠂⠀⠯⠀⠮⠀⠞⠺⠕⠀⠺⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠎⠊⠙⠑⠂⠀⠉⠇⠕⠎⠬⠀⠮⠀⠙⠕⠕⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠓⠑⠄⠎⠀⠁⠤⠛⠕⠔⠄⠀⠞⠕⠀⠙⠊⠑⠂⠴⠀⠎⠙⠀⠠⠃⠁⠅⠻⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠍⠏⠇⠽⠀⠯⠀⠟⠥⠊⠑⠞⠇⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠽⠑⠎⠆⠀⠃⠀⠓⠪⠀⠙⠀⠽⠀⠐⠅⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠺⠑⠇⠇⠂⠀⠠⠊⠄⠇⠇⠀⠞⠑⠇⠇⠀⠽⠀⠁⠃⠀⠞⠆⠀⠠⠊⠀⠐⠅⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠓⠀⠽⠀⠎⠑⠢⠀⠭⠀⠆⠋⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠓⠐⠥⠙⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠜⠑⠀⠽⠀⠁⠋⠗⠁⠊⠙⠀⠷⠀⠭⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠍⠑⠦⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠽⠑⠎⠲⠴⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠕⠓⠂⠀⠺⠑⠇⠇⠂⠀⠮⠽⠀⠁⠇⠇⠀⠐⠳⠀⠞⠕⠀⠐⠅⠀⠭⠂⠴⠀⠓⠑⠀⠎⠙⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠀⠁⠀⠎⠺⠑⠑⠏⠀⠷⠀⠦⠀⠓⠯⠀⠞⠪⠜⠙⠎⠀⠮⠀⠉⠕⠗⠗⠊⠙⠕⠗⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠓⠥⠗⠗⠽⠀⠯⠀⠋⠔⠙⠀⠠⠍⠗⠲⠀⠠⠉⠇⠁⠽⠞⠕⠝⠀⠋⠌⠀⠯⠀⠃⠗⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠍⠀⠞⠕⠀⠍⠑⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠁⠅⠻⠀⠍⠑⠞⠀⠠⠍⠗⠲⠀⠠⠉⠇⠁⠽⠞⠕⠝⠀⠁⠞⠀⠮⠀⠍⠁⠔⠀⠢⠞⠗⠨⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠇⠀⠯⠀⠃⠑⠉⠅⠕⠝⠫⠀⠓⠍⠀⠞⠕⠀⠋⠕⠇⠇⠪⠲⠀⠠⠓⠑⠀⠇⠫⠀⠮⠀⠺⠁⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠕⠀⠁⠀⠙⠜⠅⠀⠗⠕⠕⠍⠀⠌⠕⠗⠫⠀⠾⠀⠃⠕⠭⠑⠎⠀⠯⠀⠮⠝⠀⠔⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠜⠮⠗⠀⠉⠕⠗⠝⠻⠀⠷⠀⠭⠲⠀⠠⠐⠮⠀⠓⠑⠀⠌⠕⠕⠙⠀⠠⠍⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠇⠁⠽⠞⠕⠝⠀⠾⠀⠦⠀⠃⠁⠉⠅⠀⠁⠛⠌⠀⠮⠀⠺⠁⠇⠇⠀⠯⠀⠇⠕⠕⠅⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠗⠁⠊⠣⠞⠀⠔⠞⠕⠀⠦⠀⠋⠁⠉⠑⠲⠀⠠⠦⠀⠍⠁⠝⠝⠻⠀⠴⠀⠎⠀⠍⠽⠌⠻⠊⠳⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠐⠮⠀⠴⠀⠎⠀⠌⠗⠁⠝⠛⠑⠀⠁⠝⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠔⠀⠦⠀⠋⠁⠉⠑⠂⠠⠤⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠅⠔⠙⠀⠷⠀⠑⠍⠏⠞⠽⠀⠑⠭⠁⠇⠞⠁⠰⠝⠀⠭⠀⠎⠑⠑⠍⠫⠂⠠⠤⠯⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠍⠊⠇⠊⠜⠰⠽⠀⠔⠀⠞⠳⠡⠬⠀⠠⠍⠗⠲⠀⠠⠉⠇⠁⠽⠞⠕⠝⠄⠎⠀⠏⠻⠎⠕⠝⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠀⠑⠭⠞⠗⠁⠕⠗⠙⠔⠜⠽⠂⠀⠞⠀⠞⠀⠛⠢⠞⠇⠑⠍⠁⠝⠀⠴⠀⠁⠇⠜⠍⠫⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠁⠅⠻⠄⠎⠀⠎⠁⠝⠰⠽⠲⠀⠠⠮⠝⠀⠠⠃⠁⠅⠻⠀⠇⠂⠝⠫⠀⠿⠺⠜⠙⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠊⠎⠏⠻⠫⠀⠐⠕⠀⠞⠻⠗⠊⠃⠇⠑⠀⠘⠺⠂⠠⠤<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠦⠠⠡⠕⠇⠻⠽⠖⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠡⠕⠇⠻⠁⠖⠀⠠⠛⠗⠞⠀⠠⠛⠕⠙⠖⠀⠠⠝⠕⠀⠺⠕⠝⠙⠻⠀⠞⠀⠠⠍⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠇⠁⠽⠞⠕⠝⠀⠞⠥⠗⠝⠫⠀⠙⠂⠹⠇⠽⠀⠏⠁⠇⠑⠀⠯⠀⠇⠂⠝⠫⠀⠓⠂⠧⠊⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠛⠌⠀⠮⠀⠺⠁⠇⠇⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(1249)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('08_lp_assessment_a_the_hero_of_the_plague.brl', ',! ,h]o ( ! ,plague &quot;&lt;exc]pt&quot;&gt;~  ,by ;,,,w4 ;c4 morr[,\'~  ,bak] _h &quot;ug&quot;o a grt *ange )9 ! two mon?s t _h pass$ ov] hm at ! hotel4 ,k9d;s _h driv5 away ! vacant look 9 8 eyes &amp; 8 m9d 0 /r;g]4 ,he _h f.d t = : 8 m1gre s\\l _h ye&gt;n$,-a sympa?iz+ he&gt;t &amp; a fr4 ,he 0 fat1 sleek1 &amp; /r;g4 ,8 old boots,-! same z ( yore1 = he wd n ab&amp;on !m,-look$ less fooli% &amp; seem$ alm *e];l4 ,7 !y n alw 9 an atmosp&quot;h ( g5tle;s &amp; ref9e;t1 &amp; did !y n daily tr1d ! v gr.d press$ by ! brave/ &amp; ri*e/ boots 9 ! l&amp;8 ,x is true t !y 7 (t5 cov]$ ) slops &amp; *ick5s\' f1!rs1 b ? s]v$ only to br+ \\ 9 bold] relief ! elevat+ 9flu;es ( a h1l?y moral;y &amp; a g5]\\s prosp];y t 5viron$ !m4 ,&quot;! &gt;e _m boots t wd h be5 spoil$ by s sudd5 an eleva;n 9to a hi&lt;] sp&quot;h ( life2 b ! gd traits ( ,bak]\'s boots 7 /r5g!n$ n only by a root+ up ( c]ta9 w1k;ses1 b al by ! ga9+ ( _m gd qualities : prov$ b5eficial2 &amp; to ! full ext5t ( _! limit$ capabil;y did !y appreciate ! advantages : _! surr.d+s af=d$1 &amp; look$ up ) humble gratitude :5&quot;e !y wd meet a fr4~  ,&quot;! 7 six hundr$ gue/s at ! hotel1 &amp;~!y all knew ,bak] &amp; _h a k9d ^w to give~hm4 ,b !y cd n&quot;e le&gt;n any?+ ab hm o!r~?an t 8 &quot;n 0 ,bak],-8,jess ,bak]1 t\'s~all0,-&amp; t he came f ,georgia,-8,jess~,georgy40 ,o3a.nally a /rang] wd ask hm~) urg5t &quot;picul&gt;;y 3c]n+ 8 pa/ hi/ory1 b~he !n wd m]ely look help.s &amp; puzzl$ &amp; wd~say no?+4 ,z to 8 &quot;n1 x 0 8,jess ,bak]20~b on r&gt;e o3a.ns1 :5 press$ ) h&gt;d~cruelty1 8 lips cd 2 se5 to =m ! ^ws1~8,h&quot;u\'d\'n ,&quot;o10 z ?\\&lt; wond]+ h[ !y wd~s.d if he %d utt] !m1 &amp; !n ! old blank1~su6]+ look wd come 9to 8 face4 ,x _h~2come q seldom t he dodg$ an imag9&gt;y~bl[1 &amp; ! memory ( ! ball &amp; *a9 0 buri$ )~o!r bitt] recollec;ns ( ! pa/4 ,he _h~free a3ess to e &quot;p ( ! h\\se1 &amp; 0 4creet1~dilig5t1 fai?;l1 &amp; h&quot;o/4 ,&quot;s&quot;ts ! ~port]s wd impose ^u 8 unfail+ will+;s &amp;~grt /r5g? by mak+ hm c&gt;ry ! h1vie/~trunks up ?ree or f\\r fli&lt;ts ( /airs4~  ,&quot;o &quot;d ! %ad[ ( d1? t 0 /1l+ s\\?w&gt;d~pass$ ov] ! h\\se 3ta9+ s m* life1 &amp;~happi;s1 &amp; w1l?1 &amp; b1uty4 ,! tra9 pass$~z usual1 &amp; am;g ! pass5g]s :o ali&lt;t$ 0 a~man :o walk$ to ! c.t] 9 a we&gt;y1 unc]ta9~mann]4 ,&quot;o or two p]sons 7 pres5t :o~knew hm1 &amp; ^u grasp+ 8 h&amp; !y f.d t x 0~cold4 ,? 0 /range1 = ! &quot;d 0 v hot4 ,9 8~eyes 0 a look ( re/.s;s &amp; anxiety1 b he~sd t he _h only a pa9 acr ! =eh1d1 &amp; t~af ne$$ re/ x wd pass away4 ,he 0 3duct$~to a room1 &amp; &quot;! he fell acr ! b$1 q worn~\\1 he sd4 ,he compla9$ ( sli&lt;t cramps 9~! legs &amp; ?&quot;\\ t !y _h be5 caus$ by climb+~! /airs4 ,af a half-h\\r _h pass$ he rang~8 bell viol5tly &amp; s5t = ! resid5t~physician4 ,t g5tleman w5t to see hm1 &amp;~af rema9+ a few m9utes w5t to ! (fice1~look+ anxi\\s &amp; pale4 ,he 0 a tall1 quiet~man1 ) :ite hair4 ,he ask$ = ,mr4~,clayton1 b :5 he 0 9=m$ t t g5tleman 0~tempor&gt;ily abs5t he ask$ = ,bak]4 ~  8,is yr pati5t v ill1 doctor80 9quir$~! ca%i]1 privately &amp; ) a c]ta9 dr1d4~  8,i want ,bak]10 sd ! doctor1 &quot;s:at~%ortly4~  8,no?+ s]i\\s1 ,i hope40~  8,s5d me ,bak] 9/antly40~  ,! physician _h a secret ( life &amp; d1?4~,to tr1t x wisely he requir$ 3fidants (~c\\rage1 sagac;y1 pati;e1 tact1 &amp; prompt~ac;n4 ,&quot;! 7 only two to :om he %d im&quot;p~x1,-&quot;o 0 ! proprietor &amp; ! o!r ! man f~,georgia4~  ,:5 ,bak] _h come ! physician l$ hm~up-/airs to ! floor : held ! pati5t\'s~room1 br&quot;\\ hm to ! w9d[ at ! 5d ( !~corridor &amp; turn$ hm s t ! li&lt;t fell full~^u 8 face4~  8,bak]1 c y keep a secret80~  8,me80~  8,yes2 c y keep a secret80~  8,well1 let me tell y ab x2 ,i don\'t~&quot;k2 me2e ,i c40~  8,h y &quot;e se5 p die80~  8,oh1 yes1 sir60~  8,a grt _m 9 ! same h\\se80  ~  8,yes1 sir2 yes1 sir40~  8,bak]10 sd ! physician1 plac+ 8 h&amp;~g5tly on ! broad %\\ld] 2f hm1 &amp; look+ !~man e&gt;ne/ly 9 ! eyes1 &amp; sp1k+ v~impressively,-8,bak]1 &gt;e y afraid to~die80~  8,me80~  8,yes40~  8,die80~  8,yes40~  ,&quot;! 0 no expres.n :at&quot;e ^u 8 pati5t1~g5tle face4 ,he gaz$ pa/ ! physician &quot;?~! w9d[ &amp; made no reply4~  8,&gt;e y afraid ( d1?1 ,bak]80~  8,:o8 ,me80~  8,yes40~  ,&quot;! 0 no sign t he wd answ] ! &quot;q or~ev5 t he compreh5d$ x4 ,he %ift$ 8 gaze~to 8 upturn$ boot-toes &amp; commun$ ) !m1 b~/ kept sil;e4~  8,&quot;! is a man &quot;h1 ,bak]1 :o is v ill1~&amp; ,i ?9k t he w die4 ,i want &quot;s &quot;o to~help me take c&gt;e ( hm4 ,if y g 9to 8~room1 p]h y1 too1 w die4 ,&gt;e y afraid to~g80  ~  8,was y a-talk9\' \'b\\t want9\' me to~wait on hm80~  8,yes40~  ,a b&quot;r] look came 9to ,bak]\'s face &amp;~he sd3~  8,oh1 n[1 ,i\'ll tell y2 ,i\'ll g40~  ,!y 5t]$ ! /rang]\'s room &amp; f.d hm~su6]+ t]ribly4 ,! physician alr _h put~hm &quot;u vigor\\s tr1t;t1 b he 0 rapidly~gr[+ worse4 ,bak] reg&gt;d$ hm att5tively a~mo;t1 &amp; !n felt 8 pulse &amp; put 8 h&amp; on !~su6]]\'s =eh1d4 ,a look ( 9tellig;e came~9to 8 sad1 e&gt;ne/ face1 b &quot;! 0 n a trace~( pallor or fe&gt;4 ,he beckon$ ! physician~to foll[ hm \\ to ! passage1 &amp; ! two w5t~aside1 clos+ ! door4~  8,he\'s a-go9\' to die10 sd ,bak]1~simply &amp; quietly4~  8,yes2 b h[ d y &quot;k80~  8,well1 ,i\'ll tell y ab t2 ,i &quot;k40~  8,h y se5 x 2f80~  8,h&quot;uds40~  8,&gt;e y afraid ( x80~  8,me80~  8,yes40     ~  8,oh1 well1 !y all &quot;\\ to &quot;k x10 he sd1~) a sweep ( 8 h&amp; t[&gt;ds ! corridors4~  8,hurry &amp; f9d ,mr4 ,clayton f/ &amp; br+~hm to me40~  ,bak] met ,mr4 ,clayton at ! ma9 5tr.e~2l &amp; beckon$ hm to foll[4 ,he l$ ! way~9to a d&gt;k room /or$ ) boxes &amp; !n 9to !~f&gt;!r corn] ( x4 ,&quot;! he /ood ,mr4~,clayton ) 8 back ag/ ! wall &amp; look$~/rai&lt;t 9to 8 face4 ,8 mann] 0 s my/]i\\s1~&amp; &quot;! 0 s /range an expres.n 9 8 face1,-a~k9d ( empty exalta;n x seem$1,-&amp; 8~famili&gt;;y 9 t\\*+ ,mr4 ,clayton\'s p]son 0~s extraord9&gt;y1 t t g5tleman 0 al&gt;m$ =~,bak]\'s san;y4 ,!n ,bak] l1n$ =w&gt;d &amp;~:isp]$ &quot;o t]rible ^w1,-~  8,*ol]y60~  ,*ol]a6 ,grt ,god6 ,no wond] t ,mr4~,clayton turn$ d1?ly pale &amp; l1n$ h1vily~ag/ ! wall4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('08_lp_assessment_a_the_hero_of_the_plague.txt', 'The Hero of the Plague (excerpt)~  By W. C. MORROW~  Baker had undergone a great change within the two months that had passed over him at the hotel. Kindness had driven away the vacant look in his eyes and his mind was stronger. He had found that for which his meagre soul had yearned—a sympathizing heart and a friend. He was fat, sleek, and strong. His old boots—the same as of yore, for he would not abandon them—looked less foolish and seemed almost cheerful. Were they not always in an atmosphere of gentleness and refinement, and did they not daily tread the very ground pressed by the bravest and richest boots in the land? It is true that they were often covered with slops and chickens\' feathers, but this served only to bring out in bolder relief the elevating influences of a healthy morality and a generous prosperity that environed them. There are many boots that would have been spoiled by so sudden an elevation into a higher sphere of life; but the good traits of Baker\'s boots were strengthened not only by a rooting up of certain weaknesses, but also by the gaining of many good qualities which proved beneficial; and to the full extent of their limited capability did they appreciate the advantages which their surroundings afforded, and looked up with humble gratitude whenever they would meet a friend.~  There were six hundred guests at the hotel, and they all knew Baker and had a kind word to give him. But they could never learn anything about him other than that his name was Baker—&quot;Jess Baker, that\'s all&quot;—and that he came from Georgia—&quot;Jess Georgy.&quot; Occasionally a stranger would ask him with urgent particularity concerning his past history, but he then would merely look helpless and puzzled and would say nothing. As to his name, it was &quot;Jess Baker;&quot; but on rare occasions, when pressed with hard cruelty, his lips could be seen to form the words, &quot;Hunder\'d\'n One,&quot; as though wondering how they would sound if he should utter them, and then the old blank, suffering look would come into his face. It had become quite seldom that he dodged an imaginary blow, and the memory of the ball and chain was buried with other bitter recollections of the past. He had free access to every part of the house, and was discreet, diligent, faithful, and honest. Sometimes the porters would impose upon his unfailing willingness and great strength by making him carry the heaviest trunks up three or four flights of stairs.~  One day the shadow of death that was stealing southward passed over the house containing so much life, and happiness, and wealth, and beauty. The train passed as usual, and among the passengers who alighted was a man who walked to the counter in a weary, uncertain manner. One or two persons were present who knew him, and upon grasping his hand they found that it was cold. This was strange, for the day was very hot. In his eyes was a look of restlessness and anxiety, but he said that he had only a pain across the forehead, and that after needed rest it would pass away. He was conducted to a room, and there he fell across the bed, quite worn out, he said. He complained of slight cramps in the legs and thought that they had been caused by climbing the stairs. After a half-hour had passed he rang his bell violently and sent for the resident physician. That gentleman went to see him, and after remaining a few minutes went to the office, looking anxious and pale. He was a tall, quiet man, with white hair. He asked for Mr. Clayton, but when he was informed that that gentleman was temporarily absent he asked for Baker.~  &quot;Is your patient very ill, doctor?&quot; inquired the cashier, privately and with a certain dread.~  &quot;I want Baker,&quot; said the doctor, somewhat shortly.~  &quot;Nothing serious, I hope.&quot;~  &quot;Send me Baker instantly.&quot;~  The physician had a secret of life and death. To treat it wisely he required confidants of courage, sagacity, patience, tact, and prompt action. There were only two to whom he should impart it,—one was the proprietor and the other the man from Georgia.~  When Baker had come the physician led him up-stairs to the floor which held the patient\'s room, brought him to the window at the end of the corridor and turned him so that the light fell full upon his face.~  &quot;Baker, can you keep a secret?&quot;~  &quot;Me?&quot;~  &quot;Yes; can you keep a secret?&quot;~  &quot;Well, let me tell you about it; I don\'t know; mebbe I can.&quot;~  &quot;Have you ever seen people die?&quot;~  &quot;Oh, yes, sir!&quot;~  &quot;A great many in the same house?&quot;~  &quot;Yes, sir; yes, sir.&quot;~  &quot;Baker,&quot; said the physician, placing his hand gently on the broad shoulder before him, and looking the man earnestly in the eyes, and speaking very impressively—&quot;Baker, are you afraid to die?&quot;~  &quot;Me?&quot;~  &quot;Yes.&quot;~  &quot;Die?&quot;~  &quot;Yes.&quot;~  There was no expression whatever upon his patient, gentle face. He gazed past the physician through the window and made no reply.~  &quot;Are you afraid of death, Baker?&quot;~  &quot;Who? Me?&quot;~  &quot;Yes.&quot;~  There was no sign that he would answer the question or even that he comprehended it. He shifted his gaze to his upturned boot-toes and communed with them, but still kept silence.~  &quot;There is a man here, Baker, who is very ill, and I think that he will die. I want some one to help me take care of him. If you go into his room, perhaps you, too, will die. Are you afraid to go?&quot;~  &quot;Was you a-talkin\' \'bout wantin\' me to wait on him?&quot;~  &quot;Yes.&quot;~  A brighter look came into Baker\'s face and he said:~  &quot;Oh, now, I\'ll tell you; I\'ll go.&quot;~  They entered the stranger\'s room and found him suffering terribly. The physician already had put him under vigorous treatment, but he was rapidly growing worse. Baker regarded him attentively a moment, and then felt his pulse and put his hand on the sufferer\'s forehead. A look of intelligence came into his sad, earnest face, but there was not a trace of pallor or fear. He beckoned the physician to follow him out to the passage, and the two went aside, closing the door.~  &quot;He\'s a-goin\' to die,&quot; said Baker, simply and quietly.~  &quot;Yes; but how do you know?&quot;~  &quot;Well, I\'ll tell you about that; I know.&quot;~  &quot;Have you seen it before?&quot;~  &quot;Hunderds.&quot;~  &quot;Are you afraid of it?&quot;~  &quot;Me?&quot;~  &quot;Yes.&quot;~  &quot;Oh, well, they all ought to know it,&quot; he said, with a sweep of his hand towards the corridors.~  &quot;Hurry and find Mr. Clayton first and bring him to me.&quot;~  Baker met Mr. Clayton at the main entrance below and beckoned him to follow. He led the way into a dark room stored with boxes and then into the farther corner of it. There he stood Mr. Clayton with his back against the wall and looked straight into his face. His manner was so mysterious, and there was so strange an expression in his face,—a kind of empty exaltation it seemed,—and his familiarity in touching Mr. Clayton\'s person was so extraordinary, that that gentleman was alarmed for Baker\'s sanity. Then Baker leaned forward and whispered one terrible word,—~  &quot;Cholery!&quot;~  Cholera! Great God! No wonder that Mr. Clayton turned deathly pale and leaned heavily against the wall.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>The Hero of the Plague (<em>excerpt</em>)</p><p style="text-indent: 1.5em;">  By W. C. MORROW</p><p style="text-indent: 1.5em;">  Baker had undergone a great change within the two months that had passed over him at the hotel. Kindness had driven away the vacant look in his eyes and his mind was stronger. He had found that for which his meagre soul had yearned—a sympathizing heart and a friend. He was fat, sleek, and strong. His old boots—the same as of yore, for he would not abandon them—looked less foolish and seemed almost cheerful. Were they not always in an atmosphere of gentleness and refinement, and did they not daily tread the very ground pressed by the bravest and richest boots in the land? It is true that they were often covered with slops and chickens' feathers, but this served only to bring out in bolder relief the elevating influences of a healthy morality and a generous prosperity that environed them. There are many boots that would have been spoiled by so sudden an elevation into a higher sphere of life; but the good traits of Baker's boots were strengthened not only by a rooting up of certain weaknesses, but also by the gaining of many good qualities which proved beneficial; and to the full extent of their limited capability did they appreciate the advantages which their surroundings afforded, and looked up with humble gratitude whenever they would meet a friend.</p><p style="text-indent: 1.5em;">  There were six hundred guests at the hotel, and they all knew Baker and had a kind word to give him. But they could never learn anything about him other than that his name was Baker—"Jess Baker, that's all"—and that he came from Georgia—"Jess Georgy." Occasionally a stranger would ask him with urgent particularity concerning his past history, but he then would merely look helpless and puzzled and would say nothing. As to his name, it was "Jess Baker;" but on rare occasions, when pressed with hard cruelty, his lips could be seen to form the words, "Hunder'd'n One," as though wondering how they would sound if he should utter them, and then the old blank, suffering look would come into his face. It had become quite seldom that he dodged an imaginary blow, and the memory of the ball and chain was buried with other bitter recollections of the past. He had free access to every part of the house, and was discreet, diligent, faithful, and honest. Sometimes the porters would impose upon his unfailing willingness and great strength by making him carry the heaviest trunks up three or four flights of stairs.</p><p style="text-indent: 1.5em;">  One day the shadow of death that was stealing southward passed over the house containing so much life, and happiness, and wealth, and beauty. The train passed as usual, and among the passengers who alighted was a man who walked to the counter in a weary, uncertain manner. One or two persons were present who knew him, and upon grasping his hand they found that it was cold. This was strange, for the day was very hot. In his eyes was a look of restlessness and anxiety, but he said that he had only a pain across the forehead, and that after needed rest it would pass away. He was conducted to a room, and there he fell across the bed, quite worn out, he said. He complained of slight cramps in the legs and thought that they had been caused by climbing the stairs. After a half-hour had passed he rang his bell violently and sent for the resident physician. That gentleman went to see him, and after remaining a few minutes went to the office, looking anxious and pale. He was a tall, quiet man, with white hair. He asked for Mr. Clayton, but when he was informed that that gentleman was temporarily absent he asked for Baker.</p><p style="text-indent: 1.5em;">  "Is your patient very ill, doctor?" inquired the cashier, privately and with a certain dread.</p><p style="text-indent: 1.5em;">  "I want Baker," said the doctor, somewhat shortly.</p><p style="text-indent: 1.5em;">  "Nothing serious, I hope."</p><p style="text-indent: 1.5em;">  "Send me Baker instantly."</p><p style="text-indent: 1.5em;">  The physician had a secret of life and death. To treat it wisely he required confidants of courage, sagacity, patience, tact, and prompt action. There were only two to whom he should impart it,—one was the proprietor and the other the man from Georgia.</p><p style="text-indent: 1.5em;">  When Baker had come the physician led him up-stairs to the floor which held the patient's room, brought him to the window at the end of the corridor and turned him so that the light fell full upon his face.</p><p style="text-indent: 1.5em;">  "Baker, can you keep a secret?"</p><p style="text-indent: 1.5em;">  "Me?"</p><p style="text-indent: 1.5em;">  "Yes; can you keep a secret?"</p><p style="text-indent: 1.5em;">  "Well, let me tell you about it; I don't know; mebbe I can."</p><p style="text-indent: 1.5em;">  "Have you ever seen people die?"</p><p style="text-indent: 1.5em;">  "Oh, yes, sir!"</p><p style="text-indent: 1.5em;">  "A great many in the same house?"</p><p style="text-indent: 1.5em;">  "Yes, sir; yes, sir."</p><p style="text-indent: 1.5em;">  "Baker," said the physician, placing his hand gently on the broad shoulder before him, and looking the man earnestly in the eyes, and speaking very impressively—"Baker, are you afraid to die?"</p><p style="text-indent: 1.5em;">  "Me?"</p><p style="text-indent: 1.5em;">  "Yes."</p><p style="text-indent: 1.5em;">  "Die?"</p><p style="text-indent: 1.5em;">  "Yes."</p><p style="text-indent: 1.5em;">  There was no expression whatever upon his patient, gentle face. He gazed past the physician through the window and made no reply.</p><p style="text-indent: 1.5em;">  "Are you afraid of death, Baker?"</p><p style="text-indent: 1.5em;">  "Who? Me?"</p><p style="text-indent: 1.5em;">  "Yes."</p><p style="text-indent: 1.5em;">  There was no sign that he would answer the question or even that he comprehended it. He shifted his gaze to his upturned boot-toes and communed with them, but still kept silence.</p><p style="text-indent: 1.5em;">  "There is a man here, Baker, who is very ill, and I think that he will die. I want some one to help me take care of him. If you go into his room, perhaps you, too, will die. Are you afraid to go?"</p><p style="text-indent: 1.5em;">  "Was you a-talkin' 'bout wantin' me to wait on him?"</p><p style="text-indent: 1.5em;">  "Yes."</p><p style="text-indent: 1.5em;">  A brighter look came into Baker's face and he said:</p><p style="text-indent: 1.5em;">  "Oh, now, I'll tell you; I'll go."</p><p style="text-indent: 1.5em;">  They entered the stranger's room and found him suffering terribly. The physician already had put him under vigorous treatment, but he was rapidly growing worse. Baker regarded him attentively a moment, and then felt his pulse and put his hand on the sufferer's forehead. A look of intelligence came into his sad, earnest face, but there was not a trace of pallor or fear. He beckoned the physician to follow him out to the passage, and the two went aside, closing the door.</p><p style="text-indent: 1.5em;">  "He's a-goin' to die," said Baker, simply and quietly.</p><p style="text-indent: 1.5em;">  "Yes; but how do you know?"</p><p style="text-indent: 1.5em;">  "Well, I'll tell you about that; I know."</p><p style="text-indent: 1.5em;">  "Have you seen it before?"</p><p style="text-indent: 1.5em;">  "Hunderds."</p><p style="text-indent: 1.5em;">  "Are you afraid of it?"</p><p style="text-indent: 1.5em;">  "Me?"</p><p style="text-indent: 1.5em;">  "Yes."</p><p style="text-indent: 1.5em;">  "Oh, well, they all ought to know it," he said, with a sweep of his hand towards the corridors.</p><p style="text-indent: 1.5em;">  "Hurry and find Mr. Clayton first and bring him to me."</p><p style="text-indent: 1.5em;">  Baker met Mr. Clayton at the main entrance below and beckoned him to follow. He led the way into a dark room stored with boxes and then into the farther corner of it. There he stood Mr. Clayton with his back against the wall and looked straight into his face. His manner was so mysterious, and there was so strange an expression in his face,—a kind of empty exaltation it seemed,—and his familiarity in touching Mr. Clayton's person was so extraordinary, that that gentleman was alarmed for Baker's sanity. Then Baker leaned forward and whispered one terrible word,—</p><p style="text-indent: 1.5em;">  "Cholery!"</p><p style="text-indent: 1.5em;">  Cholera! Great God! No wonder that Mr. Clayton turned deathly pale and leaned heavily against the wall.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/08_lp_assessment_a_the_hero_of_the_plague">
+    <input type="hidden" name="_token" value="jckodvUvc84z4mfMQIAskUZwn2E6WyLMFdigUfWJ" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/08_lp_assessment_a_the_hero_of_the_plague";
+    var resetURL="/uebfa/practice/08_lp_assessment_a_the_hero_of_the_plague";
+    window.onload = userScore;</script>
+
+
+<h2>The Hero of the Plague (<em>excerpt</em>)
+
+ATOS 8.01 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠙⠕⠑⠎⠝⠄⠞⠀⠎⠁⠽⠀⠭⠂⠀⠃⠀⠱⠁⠞⠀⠉⠀⠺⠑<br>⠀⠇⠑⠜⠝⠀⠋⠀⠭⠀⠁⠃⠀⠮⠀⠊⠇⠇⠰⠎⠀⠮⠀⠍⠁⠝⠀⠓⠁⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠭⠀⠊⠎⠀⠉⠥⠗⠁⠃⠇⠑⠲</label><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠭⠀⠊⠎⠀⠝⠀⠁⠝⠀⠊⠇⠇⠰⠎⠆⠀⠓⠑⠀⠊⠎⠀⠐⠥⠀⠁<br>⠀⠉⠥⠗⠎⠑⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠃⠁⠅⠻⠀⠓⠁⠎⠀⠎⠥⠖⠻⠫⠀⠹⠀⠊⠇⠇⠰⠎⠀⠎⠀⠓⠑<br>⠀⠐⠅⠎⠀⠓⠪⠀⠞⠕⠀⠉⠥⠗⠑⠀⠭⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠭⠀⠊⠎⠀⠙⠂⠙⠇⠽⠀⠯⠀⠁⠝⠽⠀⠐⠕⠀⠝⠑⠜⠀⠮⠀⠍⠁⠝<br>⠀⠉⠙⠀⠙⠊⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠮⠍⠑⠀⠷⠀⠹⠀⠏⠁⠎⠎⠁⠛⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠡⠕⠇⠻⠁</label><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠋⠗⠑⠫⠕⠍⠀⠋⠀⠕⠏⠏⠗⠑⠎⠨⠝</label><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠺⠊⠇⠇⠬⠰⠎⠀⠞⠕⠀⠎⠻⠧⠑⠀⠕⠮⠗⠎</label><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠋⠗⠁⠊⠇⠞⠽⠀⠷⠀⠍⠁⠝</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠁⠃⠀⠠⠃⠁⠅⠻⠂⠀⠮⠀⠁⠥⠹⠕⠗⠀⠺⠗⠊⠞⠑⠎⠒⠀⠦⠠⠅⠔⠙⠰⠎⠀⠸⠓<br>⠀⠙⠗⠊⠧⠢⠀⠁⠺⠁⠽⠀⠮⠀⠧⠁⠉⠁⠝⠞⠀⠇⠕⠕⠅⠀⠔⠀⠦⠀⠑⠽⠑⠎⠀⠯⠀⠦<br>⠀⠍⠔⠙⠀⠴⠀⠌⠗⠰⠛⠻⠲⠴⠀⠠⠓⠪⠀⠙⠕⠑⠎⠀⠹⠀⠁⠖⠑⠉⠞⠀⠮⠀⠗⠑⠌⠀⠷⠀⠹<br>⠀⠏⠁⠎⠎⠁⠛⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠃⠁⠅⠻⠀⠥⠎⠫⠀⠞⠕⠀⠆⠀⠁⠀⠎⠇⠁⠧⠑⠲</label><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠅⠔⠙⠰⠎⠂⠀⠗⠑⠎⠏⠑⠉⠞⠂⠀⠯⠀⠦⠀⠏⠁⠌⠀⠍⠁⠅⠑⠎<br>⠀⠠⠃⠁⠅⠻⠀⠺⠊⠇⠇⠬⠀⠯⠀⠁⠃⠇⠑⠀⠞⠕⠀⠓⠑⠇⠏⠀⠮<br>⠀⠙⠕⠉⠞⠕⠗⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠭⠀⠙⠕⠑⠎⠝⠄⠞⠀⠍⠁⠞⠞⠻⠀⠊⠋⠀⠃⠁⠅⠻⠀⠙⠊⠑⠎⠲</label><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠃⠁⠅⠻⠀⠓⠁⠎⠀⠮⠀⠃⠑⠌⠀⠃⠕⠕⠞⠎⠀⠿⠀⠞⠗⠂⠞⠬⠀⠁<br>⠀⠎⠊⠉⠅⠀⠍⠁⠝⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠘⠺⠎⠀⠎⠑⠞⠀⠮⠀⠞⠐⠕⠀⠔⠀⠹⠀⠏⠁⠎⠎⠁⠛⠑<br>⠀⠯⠀⠱⠁⠞⠀⠞⠐⠕⠀⠊⠎⠀⠎⠑⠞⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠁⠀⠓⠁⠏⠏⠽⠀⠞⠐⠕⠀⠊⠎⠀⠎⠑⠞⠀⠃⠽⠀⠮⠀⠘⠺<br>⠀⠅⠔⠙⠰⠎⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠁⠀⠒⠋⠥⠎⠬⠀⠞⠐⠕⠀⠊⠎⠀⠎⠑⠞⠀⠃⠽⠀⠮⠀⠘⠺<br>⠀⠎⠁⠛⠁⠉⠰⠽⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠁⠀⠎⠕⠍⠃⠻⠀⠕⠗⠀⠕⠍⠔⠳⠎⠀⠞⠐⠕⠀⠊⠎⠀⠎⠑⠞<br>⠀⠃⠽⠀⠮⠀⠥⠎⠑⠀⠷⠀⠮⠀⠘⠺⠀⠦⠙⠂⠹⠴⠀⠯⠀⠦⠙⠽⠬⠲⠴</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠮⠀⠞⠐⠕⠀⠷⠀⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠊⠎⠀⠙⠊⠖⠊⠉⠥⠇⠞<br>⠀⠞⠕⠀⠙⠑⠞⠻⠍⠔⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠠⠃⠁⠅⠻⠄⠎⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠦⠀⠠⠓⠪⠀⠙⠕⠑⠎⠀⠭<br>⠀⠓⠑⠇⠏⠀⠓⠍⠀⠯⠀⠮⠀⠌⠕⠗⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠦⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠊⠎⠀⠋⠀⠑⠭⠏⠻⠊⠰⠑⠲<br>⠀⠠⠐⠎⠹⠬⠀⠔⠀⠦⠀⠏⠁⠌⠀⠉⠁⠥⠎⠫⠀⠓⠍⠀⠞⠕⠀⠎⠑⠑<br>⠀⠍⠡⠀⠙⠂⠹⠀⠯⠀⠹⠀⠓⠑⠇⠏⠎⠀⠓⠍⠀⠗⠑⠉⠕⠛⠝⠊⠵⠑⠀⠭<br>⠀⠯⠀⠓⠑⠇⠏⠀⠕⠮⠗⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠦⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠊⠎⠀⠫⠥⠉⠁⠞⠫⠲⠀⠠⠓⠑<br>⠀⠊⠎⠀⠁⠃⠇⠑⠀⠞⠕⠀⠗⠑⠉⠕⠛⠝⠊⠵⠑⠀⠸⠍⠀⠅⠔⠙⠎⠀⠷<br>⠀⠲⠂⠎⠑⠀⠯⠀⠐⠮⠿⠑⠀⠎⠁⠧⠑⠀⠮⠀⠊⠇⠇⠀⠍⠁⠝⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠦⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠊⠎⠀⠋⠀⠎⠥⠖⠻⠬⠲<br>⠀⠠⠁⠝⠽⠐⠕⠀⠉⠀⠆⠀⠓⠁⠏⠏⠽⠀⠁⠋⠀⠎⠥⠖⠻⠬⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠦⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠊⠎⠀⠋⠀⠮⠀⠃⠕⠞⠞⠕⠍⠲</label><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjgxOTM2MDcxNTkyMTI4MTElMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMTJfbHBfYXNzZXNzbWVudF9jX21pdG9zaXMlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="LFfQxnU4r1ZdUEnVyNHPCfl55NmUSqCFL3wqjnWo">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"LFfQxnU4r1ZdUEnVyNHPCfl55NmUSqCFL3wqjnWo"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="58e9cb4a-8d65-480b-b775-5f5cb4152c65">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="58e9cb4a-8d65-480b-b775-5f5cb4152c65";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Mitosis  
+
+ATOS 12.12</h1>
+
+<p>Word Count: 389</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠍⠊⠞⠕⠎⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠍⠊⠞⠕⠎⠊⠎⠀⠊⠎⠀⠮⠀⠏⠗⠕⠉⠑⠎⠎⠂⠀⠔⠀⠮⠀⠉⠑⠇⠇⠀⠉⠽⠉⠇⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠽⠀⠱⠀⠁⠀⠉⠑⠇⠇⠀⠙⠥⠏⠇⠊⠉⠁⠞⠑⠎⠀⠔⠞⠕⠀⠞⠺⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠢⠑⠞⠊⠉⠁⠇⠇⠽⠀⠊⠙⠢⠞⠊⠉⠁⠇⠀⠙⠁⠥⠣⠞⠻⠀⠉⠑⠇⠇⠎⠲⠀⠠⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠞⠕⠎⠊⠎⠂⠀⠡⠗⠕⠍⠕⠐⠎⠎⠀⠔⠀⠮⠀⠉⠑⠇⠇⠀⠝⠥⠉⠇⠑⠥⠎⠀⠜⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠏⠜⠁⠞⠫⠀⠔⠞⠕⠀⠞⠺⠕⠀⠊⠙⠢⠞⠊⠉⠁⠇⠀⠎⠑⠞⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠗⠕⠍⠕⠐⠎⠎⠂⠀⠑⠁⠡⠀⠔⠀⠭⠎⠀⠪⠝⠀⠝⠥⠉⠇⠑⠥⠎⠲⠀⠠⠔⠀⠛⠢⠻⠁⠇⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠞⠕⠎⠊⠎⠀⠊⠎⠀⠋⠕⠇⠇⠪⠫⠀⠊⠍⠍⠇⠽⠀⠃⠽⠀⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠂⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠧⠊⠙⠑⠎⠀⠮⠀⠉⠽⠞⠕⠏⠇⠁⠎⠍⠂⠀⠕⠗⠛⠁⠝⠑⠇⠇⠑⠎⠂⠀⠯⠀⠉⠑⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠑⠍⠃⠗⠁⠝⠑⠂⠀⠯⠀⠇⠁⠞⠻⠀⠅⠜⠽⠕⠅⠔⠑⠎⠊⠎⠂⠀⠱⠀⠙⠊⠧⠊⠙⠑⠎⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠥⠉⠇⠑⠥⠎⠂⠀⠙⠊⠧⠊⠙⠬⠀⠮⠀⠉⠑⠇⠇⠀⠔⠞⠕⠀⠞⠺⠕⠀⠝⠑⠺⠀⠉⠑⠇⠇⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠞⠁⠔⠬⠀⠗⠳⠣⠇⠽⠀⠑⠟⠥⠁⠇⠀⠩⠜⠑⠎⠀⠷⠀⠘⠮⠀⠉⠑⠇⠇⠥⠇⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠏⠕⠝⠢⠞⠎⠲⠀⠠⠍⠊⠞⠕⠎⠊⠎⠀⠯⠀⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠀⠞⠛⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠋⠔⠑⠀⠮⠀⠍⠊⠞⠕⠞⠊⠉⠀⠐⠣⠰⠠⠍⠐⠜⠀⠏⠓⠁⠎⠑⠀⠷⠀⠮⠀⠉⠑⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠽⠉⠇⠑⠠⠤⠮⠀⠙⠊⠧⠊⠨⠝⠀⠷⠀⠮⠀⠐⠍⠀⠉⠑⠇⠇⠀⠔⠞⠕⠀⠞⠺⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠁⠥⠣⠞⠻⠀⠉⠑⠇⠇⠎⠂⠀⠛⠢⠑⠞⠊⠉⠁⠇⠇⠽⠀⠊⠙⠢⠞⠊⠉⠁⠇⠀⠞⠕⠀⠑⠁⠡<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠮⠗⠀⠯⠀⠞⠕⠀⠸⠮⠀⠏⠜⠢⠞⠀⠉⠑⠇⠇⠲⠀⠠⠹⠀⠁⠒⠨⠞⠎⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠏⠏⠗⠕⠭⠊⠍⠁⠞⠑⠇⠽⠀⠼⠃⠚⠨⠴⠀⠷⠀⠮⠀⠉⠑⠇⠇⠀⠉⠽⠉⠇⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠍⠊⠞⠕⠎⠊⠎⠀⠕⠒⠥⠗⠎⠀⠕⠝⠇⠽⠀⠔⠀⠑⠥⠅⠜⠽⠕⠞⠊⠉⠀⠉⠑⠇⠇⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠮⠀⠏⠗⠕⠉⠑⠎⠎⠀⠧⠜⠊⠑⠎⠀⠔⠀⠙⠊⠖⠻⠢⠞⠀⠛⠗⠳⠏⠎⠲⠀⠠⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠁⠍⠏⠇⠑⠂⠀⠁⠝⠊⠍⠁⠇⠎⠀⠐⠥⠛⠕⠀⠁⠝⠀⠦⠕⠏⠢⠴⠀⠍⠊⠞⠕⠎⠊⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠱⠀⠮⠀⠝⠥⠉⠇⠑⠜⠀⠢⠧⠑⠇⠕⠏⠑⠀⠃⠗⠂⠅⠎⠀⠙⠪⠝⠀⠆⠋⠀⠮⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠗⠕⠍⠕⠐⠎⠎⠀⠎⠑⠏⠜⠁⠞⠑⠂⠀⠱⠊⠇⠑⠀⠋⠥⠝⠛⠊⠀⠎⠡⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠎⠏⠻⠛⠊⠇⠇⠥⠎⠀⠝⠊⠙⠥⠇⠁⠝⠎⠀⠯⠀⠠⠎⠁⠒⠓⠜⠕⠍⠽⠉⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠻⠑⠧⠊⠎⠊⠁⠑⠀⠐⠣⠽⠂⠌⠐⠜⠀⠐⠥⠛⠕⠀⠁⠀⠦⠉⠇⠕⠎⠫⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠞⠕⠎⠊⠎⠂⠀⠐⠱⠀⠡⠗⠕⠍⠕⠐⠎⠎⠀⠙⠊⠧⠊⠙⠑⠀⠾⠔⠀⠁⠝⠀⠔⠞⠁⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠑⠇⠇⠀⠝⠥⠉⠇⠑⠥⠎⠲⠀⠠⠏⠗⠕⠅⠜⠽⠕⠞⠊⠉⠀⠉⠑⠇⠇⠎⠂⠀⠱⠀⠇⠁⠉⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠝⠥⠉⠇⠑⠥⠎⠂⠀⠙⠊⠧⠊⠙⠑⠀⠃⠽⠀⠁⠀⠏⠗⠕⠉⠑⠎⠎⠀⠉⠁⠇⠇⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠔⠜⠽⠀⠋⠊⠎⠨⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠏⠗⠕⠉⠑⠎⠎⠀⠷⠀⠍⠊⠞⠕⠎⠊⠎⠀⠊⠎⠀⠋⠁⠌⠀⠯⠀⠓⠊⠣⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠏⠇⠑⠭⠲⠀⠠⠮⠀⠎⠑⠟⠥⠰⠑⠀⠷⠀⠑⠧⠢⠞⠎⠀⠊⠎⠀⠙⠊⠧⠊⠙⠫⠀⠔⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠁⠛⠑⠎⠀⠉⠕⠗⠗⠑⠎⠏⠕⠝⠙⠬⠀⠞⠕⠀⠮⠀⠉⠕⠍⠏⠇⠑⠰⠝⠀⠷⠀⠐⠕⠀⠎⠑⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠁⠉⠞⠊⠧⠊⠞⠊⠑⠎⠀⠯⠀⠮⠀⠌⠜⠞⠀⠷⠀⠮⠀⠝⠑⠭⠞⠲⠀⠠⠘⠮⠀⠌⠁⠛⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠏⠗⠕⠏⠓⠁⠎⠑⠂⠀⠏⠗⠕⠍⠑⠞⠁⠏⠓⠁⠎⠑⠂⠀⠍⠑⠞⠁⠏⠓⠁⠎⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠁⠏⠓⠁⠎⠑⠂⠀⠯⠀⠞⠑⠇⠕⠏⠓⠁⠎⠑⠲⠀⠠⠙⠥⠗⠬⠀⠍⠊⠞⠕⠎⠊⠎⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠊⠗⠎⠀⠷⠀⠡⠗⠕⠍⠁⠞⠊⠙⠎⠀⠒⠙⠢⠎⠑⠀⠯⠀⠁⠞⠞⠁⠡⠀⠞⠕⠀⠋⠊⠃⠻⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠀⠏⠥⠇⠇⠀⠮⠀⠎⠊⠌⠻⠀⠡⠗⠕⠍⠁⠞⠊⠙⠎⠀⠞⠕⠀⠕⠏⠏⠕⠎⠊⠞⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠙⠑⠎⠀⠷⠀⠮⠀⠉⠑⠇⠇⠲⠀⠠⠮⠀⠉⠑⠇⠇⠀⠮⠝⠀⠙⠊⠧⠊⠙⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠂⠀⠞⠕⠀⠏⠗⠕⠙⠥⠉⠑⠀⠞⠺⠕⠀⠙⠁⠥⠣⠞⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠑⠇⠇⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠆⠉⠀⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠀⠷⠞⠢⠀⠕⠒⠥⠗⠎⠀⠔⠀⠒⠚⠥⠝⠉⠰⠝⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠞⠕⠎⠊⠎⠂⠀⠦⠍⠊⠞⠕⠎⠊⠎⠴⠀⠊⠎⠀⠷⠞⠢⠀⠥⠎⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠻⠡⠁⠝⠛⠂⠃⠇⠽⠀⠾⠀⠦⠍⠊⠞⠕⠞⠊⠉⠀⠏⠓⠁⠎⠑⠴⠲⠀⠠⠓⠪⠐⠑⠂⠀⠐⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠸⠍⠀⠉⠑⠇⠇⠎⠀⠐⠱⠀⠍⠊⠞⠕⠎⠊⠎⠀⠯⠀⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠀⠕⠒⠥⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠏⠜⠁⠞⠑⠇⠽⠂⠀⠿⠍⠬⠀⠎⠬⠇⠑⠀⠉⠑⠇⠇⠎⠀⠾⠀⠍⠥⠇⠞⠊⠏⠇⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠥⠉⠇⠑⠊⠲⠀⠠⠮⠀⠍⠕⠌⠀⠝⠕⠞⠁⠃⠇⠑⠀⠕⠒⠥⠗⠗⠰⠑⠀⠷⠀⠹⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠍⠰⠛⠀⠮⠀⠋⠥⠝⠛⠊⠀⠯⠀⠎⠇⠊⠍⠑⠀⠍⠕⠇⠙⠎⠂⠀⠃⠀⠊⠎⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠨⠙⠀⠔⠀⠧⠜⠊⠳⠎⠀⠛⠗⠳⠏⠎⠲⠀⠠⠑⠧⠢⠀⠔⠀⠁⠝⠊⠍⠁⠇⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠀⠯⠀⠍⠊⠞⠕⠎⠊⠎⠀⠍⠁⠽⠀⠕⠒⠥⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠙⠑⠏⠢⠙⠢⠞⠇⠽⠂⠀⠿⠀⠔⠌⠨⠑⠀⠙⠥⠗⠬⠀⠉⠻⠞⠁⠔⠀⠌⠁⠛⠑⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠗⠥⠊⠞⠀⠋⠇⠽⠀⠑⠍⠃⠗⠽⠕⠝⠊⠉⠀⠙⠑⠧⠑⠇⠕⠏⠰⠞⠲⠀⠠⠻⠗⠕⠗⠎⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠞⠕⠎⠊⠎⠀⠉⠀⠑⠊⠀⠅⠊⠇⠇⠀⠁⠀⠉⠑⠇⠇⠀⠐⠹⠀⠁⠏⠕⠏⠞⠕⠎⠊⠎⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠥⠎⠑⠀⠍⠥⠞⠁⠰⠝⠎⠲⠀⠠⠉⠻⠞⠁⠔⠀⠞⠽⠏⠑⠎⠀⠷⠀⠉⠨⠑⠗⠀⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠊⠎⠑⠀⠋⠀⠎⠡⠀⠍⠥⠞⠁⠰⠝⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠍⠊⠞⠕⠎⠊⠎⠀⠴⠀⠲⠉⠕⠧⠻⠫⠀⠔⠀⠋⠗⠕⠛⠂⠀⠗⠁⠆⠊⠞⠂⠀⠯⠀⠉⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠗⠝⠑⠁⠀⠉⠑⠇⠇⠎⠀⠔⠀⠼⠁⠓⠛⠉⠀⠯⠀⠙⠑⠎⠉⠗⠊⠃⠫⠀⠿⠀⠮⠀⠋⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠞⠀⠃⠽⠀⠮⠀⠠⠏⠕⠇⠊⠩⠀⠓⠊⠌⠕⠇⠕⠛⠊⠌⠀⠠⠺⠁⠉⠈⠡⠇⠁⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠁⠽⠵⠑⠇⠀⠔⠀⠼⠁⠓⠛⠑⠲⠀⠠⠮⠀⠞⠻⠍⠀⠊⠎⠀⠙⠻⠊⠧⠫⠀⠋⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠗⠑⠑⠅⠀⠘⠺⠀⠍⠊⠞⠕⠎⠀⠦⠺⠜⠏⠀⠹⠗⠂⠙⠲⠴<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(389)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_c_mitosis.brl', ',mitosis~  ,s\\rce3 ,wikip$ia~  ,mitosis is ! process1 9 ! cell cycle1~by : a cell duplicates 9to two~g5etically id5tical dau&lt;t] cells4 ,9~mitosis1 *romo&quot;ss 9 ! cell nucleus &gt;e~sep&gt;at$ 9to two id5tical sets (~*romo&quot;ss1 ea* 9 xs [n nucleus4 ,9 g5]al1~mitosis is foll[$ immly by cytok9esis1 :~divides ! cytoplasm1 organelles1 &amp; cell~membrane1 &amp; lat] k&gt;yok9esis1 : divides !~nucleus1 divid+ ! cell 9to two new cells~3ta9+ r\\&lt;ly equal %&gt;es ( ^! cellul&gt;~compon5ts4 ,mitosis &amp; cytok9esis tgr~def9e ! mitotic &quot;&lt;;,m&quot;&gt; phase ( ! cell~cycle,-! divi.n ( ! &quot;m cell 9to two~dau&lt;t] cells1 g5etically id5tical to ea*~o!r &amp; to _! p&gt;5t cell4 ,? a3.ts =~approximately #bj.0 ( ! cell cycle4~  ,mitosis o3urs only 9 euk&gt;yotic cells~&amp; ! process v&gt;ies 9 di6]5t gr\\ps4 ,=~example1 animals &quot;ugo an 8op50 mitosis1~&quot;: ! nucle&gt; 5velope br1ks d[n 2f !    ~*romo&quot;ss sep&gt;ate1 :ile fungi s* z~,asp]gillus nidulans &amp; ,sa3h&gt;omyces~c]evisiae &quot;&lt;y1/&quot;&gt; &quot;ugo a 8clos$0~mitosis1 &quot;: *romo&quot;ss divide )9 an 9tact~cell nucleus4 ,prok&gt;yotic cells1 : lack~a nucleus1 divide by a process call$~b9&gt;y fis.n4~  ,! process ( mitosis is fa/ &amp; hi&lt;ly~complex4 ,! sequ;e ( ev5ts is divid$ 9to~/ages correspond+ to ! comple;n ( &quot;o set~( activities &amp; ! /&gt;t ( ! next4 ,^! /ages~&gt;e prophase1 prometaphase1 metaphase1~anaphase1 &amp; telophase4 ,dur+ mitosis1 !~pairs ( *romatids 3d5se &amp; atta* to fib]s~t pull ! si/] *romatids to opposite~sides ( ! cell4 ,! cell !n divides~9cytok9esis1 to produce two dau&lt;t]~cells4~  ,2c cytok9esis (t5 o3urs 9 3junc;n )~mitosis1 8mitosis0 is (t5 us$~9t]*ang1bly ) 8mitotic phase04 ,h[&quot;e1 &quot;!~&gt;e _m cells &quot;: mitosis &amp; cytok9esis o3ur~sep&gt;ately1 =m+ s+le cells ) multiple~nuclei4 ,! mo/ notable o3urr;e ( ? is~am;g ! fungi &amp; slime molds1 b is      ~f.d 9 v&gt;i\\s gr\\ps4 ,ev5 9 animals1~cytok9esis &amp; mitosis may o3ur~9dep5d5tly1 = 9/.e dur+ c]ta9 /ages (~fruit fly embryonic develop;t4 ,]rors 9~mitosis c ei kill a cell &quot;? apoptosis or~cause muta;ns4 ,c]ta9 types ( c.er c~&gt;ise f s* muta;ns4~  ,mitosis 0 4cov]$ 9 frog1 ra2it1 &amp; cat~cornea cells 9 #ahgc &amp; describ$ = ! f/~&quot;t by ! ,poli% hi/ologi/ ,wac@*law~,mayzel 9 #ahge4 ,! t]m is d]iv$ f !~,greek ^w mitos 8w&gt;p ?r1d40')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_c_mitosis.txt', 'Mitosis~  Source: Wikipedia~  Mitosis is the process, in the cell cycle, by which a cell duplicates into two genetically identical daughter cells. In mitosis, chromosomes in the cell nucleus are separated into two identical sets of chromosomes, each in its own nucleus. In general, mitosis is followed immediately by cytokinesis, which divides the cytoplasm, organelles, and cell membrane, and later karyokinesis, which divides the nucleus, dividing the cell into two new cells containing roughly equal shares of these cellular components. Mitosis and cytokinesis together define the mitotic (M) phase of the cell cycle—the division of the mother cell into two daughter cells, genetically identical to each other and to their parent cell. This accounts for approximately 20% of the cell cycle.~  Mitosis occurs only in eukaryotic cells and the process varies in different groups. For example, animals undergo an &quot;open&quot; mitosis, where the nuclear envelope breaks down before the chromosomes separate, while fungi such as Aspergillus nidulans and Saccharomyces cerevisiae (yeast) undergo a &quot;closed&quot; mitosis, where chromosomes divide within an intact cell nucleus. Prokaryotic cells, which lack a nucleus, divide by a process called binary fission.~  The process of mitosis is fast and highly complex. The sequence of events is divided into stages corresponding to the completion of one set of activities and the start of the next. These stages are prophase, prometaphase, metaphase, anaphase, and telophase. During mitosis, the pairs of chromatids condense and attach to fibers that pull the sister chromatids to opposite sides of the cell. The cell then divides incytokinesis, to produce two daughter cells.~  Because cytokinesis often occurs in conjunction with mitosis, &quot;mitosis&quot; is often used interchangeably with &quot;mitotic phase&quot;. However, there are many cells where mitosis and cytokinesis occur separately, forming single cells with multiple nuclei. The most notable occurrence of this is among the fungi and slime molds, but is found in various groups. Even in animals, cytokinesis and mitosis may occur independently, for instance during certain stages of fruit fly embryonic development. Errors in mitosis can either kill a cell through apoptosis or cause mutations. Certain types of cancer can arise from such mutations.~  Mitosis was discovered in frog, rabbit, and cat cornea cells in 1873 and described for the first time by the Polish histologist Wacław Mayzel in 1875. The term is derived from the Greek word mitos &quot;warp thread.&quot;')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>Mitosis</p><p style="text-indent: 1.5em;">  Source: Wikipedia</p><p style="text-indent: 1.5em;">  Mitosis is the process, in the cell cycle, by which a cell duplicates into two genetically identical daughter cells. In mitosis, chromosomes in the cell nucleus are separated into two identical sets of chromosomes, each in its own nucleus. In general, mitosis is followed immediately by cytokinesis, which divides the cytoplasm, organelles, and cell membrane, and later karyokinesis, which divides the nucleus, dividing the cell into two new cells containing roughly equal shares of these cellular components. Mitosis and cytokinesis together define the mitotic (M) phase of the cell cycle—the division of the mother cell into two daughter cells, genetically identical to each other and to their parent cell. This accounts for approximately 20% of the cell cycle.</p><p style="text-indent: 1.5em;">  Mitosis occurs only in eukaryotic cells and the process varies in different groups. For example, animals undergo an "open" mitosis, where the nuclear envelope breaks down before the chromosomes separate, while fungi such as Aspergillus nidulans and Saccharomyces cerevisiae (yeast) undergo a "closed" mitosis, where chromosomes divide within an intact cell nucleus. Prokaryotic cells, which lack a nucleus, divide by a process called binary fission.</p><p style="text-indent: 1.5em;">  The process of mitosis is fast and highly complex. The sequence of events is divided into stages corresponding to the completion of one set of activities and the start of the next. These stages are prophase, prometaphase, metaphase, anaphase, and telophase. During mitosis, the pairs of chromatids condense and attach to fibers that pull the sister chromatids to opposite sides of the cell. The cell then divides incytokinesis, to produce two daughter cells.</p><p style="text-indent: 1.5em;">  Because cytokinesis often occurs in conjunction with mitosis, "mitosis" is often used interchangeably with "mitotic phase". However, there are many cells where mitosis and cytokinesis occur separately, forming single cells with multiple nuclei. The most notable occurrence of this is among the fungi and slime molds, but is found in various groups. Even in animals, cytokinesis and mitosis may occur independently, for instance during certain stages of fruit fly embryonic development. Errors in mitosis can either kill a cell through apoptosis or cause mutations. Certain types of cancer can arise from such mutations.</p><p style="text-indent: 1.5em;">  Mitosis was discovered in frog, rabbit, and cat cornea cells in 1873 and described for the first time by the Polish histologist Wacław Mayzel in 1875. The term is derived from the Greek word mitos "warp thread."</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/12_lp_assessment_c_mitosis">
+    <input type="hidden" name="_token" value="LFfQxnU4r1ZdUEnVyNHPCfl55NmUSqCFL3wqjnWo" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/12_lp_assessment_c_mitosis";
+    var resetURL="/uebfa/practice/12_lp_assessment_c_mitosis";
+    window.onload = userScore;</script>
+
+
+<h2>Mitosis  
+
+ATOS 12.12 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠁⠉⠀⠞⠕⠀⠮⠀⠏⠁⠎⠎⠁⠛⠑⠂⠀⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠊⠎⠀⠍⠕⠌<br>⠀⠞⠗⠥⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠍⠑⠊⠕⠎⠊⠎⠀⠊⠎⠀⠮⠀⠙⠊⠧⠊⠨⠝⠀⠷⠀⠝⠕⠗⠍⠁⠇<br>⠀⠉⠑⠇⠇⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠍⠊⠞⠕⠎⠊⠎⠀⠕⠒⠥⠗⠎⠀⠔⠀⠁⠇⠇⠀⠁⠝⠊⠍⠁⠇⠎⠲</label><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠍⠊⠞⠕⠎⠊⠎⠀⠊⠎⠀⠙⠁⠝⠛⠻⠳⠎⠀⠯⠀⠉⠁⠥⠎⠑⠎<br>⠀⠉⠨⠑⠗⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠍⠊⠞⠕⠎⠊⠎⠀⠕⠝⠇⠽⠀⠕⠒⠥⠗⠎⠀⠔⠀⠓⠂⠇⠹⠽<br>⠀⠕⠗⠛⠁⠝⠊⠎⠍⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠌⠁⠞⠑⠎⠀⠮⠀⠞⠺⠕⠀⠍⠁⠔⠀⠮⠍⠑⠎⠀⠷⠀⠹<br>⠀⠏⠁⠎⠎⠁⠛⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠍⠊⠞⠕⠎⠊⠎⠀⠓⠁⠏⠏⠢⠎⠀⠔⠀⠋⠗⠕⠛⠎⠲<br>⠀⠠⠍⠊⠞⠕⠎⠊⠎⠀⠓⠁⠏⠏⠢⠎⠀⠔⠀⠋⠗⠥⠊⠞⠀⠋⠇⠊⠑⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠍⠊⠞⠕⠎⠊⠎⠀⠓⠁⠏⠏⠢⠎⠀⠔⠀⠋⠊⠧⠑⠀⠌⠁⠛⠑⠎⠲<br>⠀⠠⠍⠑⠊⠕⠎⠊⠎⠀⠊⠎⠀⠮⠀⠙⠊⠧⠊⠨⠝⠀⠷⠀⠛⠁⠍⠑⠞⠑⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠍⠊⠞⠕⠎⠊⠎⠀⠊⠎⠀⠮⠀⠏⠗⠕⠉⠑⠎⠎⠀⠐⠱⠀⠐⠕<br>⠀⠉⠑⠇⠇⠀⠙⠊⠧⠊⠙⠑⠎⠀⠔⠀⠞⠕⠀⠞⠺⠕⠀⠊⠙⠢⠞⠊⠉⠁⠇<br>⠀⠙⠁⠥⠣⠞⠻⠀⠉⠑⠇⠇⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠍⠊⠞⠕⠎⠊⠎⠀⠴⠀⠋⠌⠀⠙⠑⠎⠉⠗⠊⠃⠫⠀⠃⠽<br>⠀⠓⠊⠌⠕⠇⠕⠛⠊⠌⠀⠠⠺⠁⠉⠈⠡⠇⠁⠺⠀⠠⠍⠁⠽⠵⠑⠇⠀⠔<br>⠀⠼⠁⠓⠛⠑⠲⠀⠠⠍⠊⠞⠕⠎⠊⠎⠀⠊⠎⠀⠮⠀⠏⠗⠕⠉⠑⠎⠎⠀⠷<br>⠀⠉⠑⠇⠇⠀⠙⠊⠧⠊⠨⠝⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠙⠀⠍⠊⠞⠕⠎⠊⠎⠀⠯⠀⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠀⠗⠑⠇⠁⠞⠑⠀⠞⠕⠀⠐⠕<br>⠀⠁⠝⠕⠮⠗⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠍⠊⠞⠕⠎⠊⠎⠀⠊⠎⠀⠮⠀⠋⠌⠀⠌⠑⠏⠀⠔⠀⠉⠑⠇⠇<br>⠀⠙⠊⠧⠊⠨⠝⠀⠱⠢⠀⠮⠀⠡⠗⠕⠍⠁⠞⠊⠙⠎⠀⠜⠑<br>⠀⠙⠊⠧⠊⠙⠫⠂⠀⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠀⠊⠎⠀⠮⠀⠎⠑⠉⠕⠝⠙<br>⠀⠌⠑⠏⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠀⠓⠁⠏⠏⠢⠎⠀⠆⠋⠀⠍⠊⠞⠕⠎⠊⠎⠲</label><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠀⠊⠎⠀⠮⠀⠌⠑⠏⠀⠔⠀⠱⠀⠮<br>⠀⠡⠗⠕⠍⠁⠞⠊⠙⠎⠀⠜⠑⠀⠙⠊⠧⠊⠙⠫⠀⠔⠀⠓⠁⠇⠋⠀⠯<br>⠀⠍⠊⠞⠕⠎⠊⠎⠀⠊⠎⠀⠮⠀⠌⠑⠏⠀⠔⠀⠱⠀⠮<br>⠀⠕⠗⠛⠁⠝⠑⠇⠇⠑⠎⠀⠜⠑⠀⠙⠊⠧⠊⠙⠫⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠍⠑⠊⠕⠎⠊⠎⠀⠊⠎⠀⠮⠀⠌⠑⠏⠀⠔⠀⠱⠀⠮<br>⠀⠡⠗⠕⠍⠕⠐⠎⠎⠀⠜⠑⠀⠙⠊⠧⠊⠙⠫⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠊⠍⠁⠛⠔⠑⠀⠞⠀⠁⠀⠙⠊⠁⠛⠗⠁⠍⠀⠊⠎⠀⠁⠙⠙⠫⠀⠞⠕⠀⠮<br>⠀⠏⠁⠎⠎⠁⠛⠑⠀⠁⠃⠧⠲⠀⠠⠓⠪⠀⠍⠊⠣⠞⠀⠁⠀⠙⠊⠁⠛⠗⠁⠍⠀⠓⠑⠇⠏⠀⠐⠕<br>⠀⠞⠕⠀⠃⠑⠞⠞⠻⠀⠐⠥⠌⠯⠀⠮⠀⠏⠗⠕⠉⠑⠎⠎⠀⠷⠀⠍⠊⠞⠕⠎⠊⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠭⠀⠊⠎⠀⠝⠀⠃⠑⠞⠞⠻⠲⠀⠠⠍⠽⠕⠎⠊⠎⠀⠊⠎⠀⠁<br>⠀⠙⠊⠖⠊⠉⠥⠇⠞⠀⠒⠉⠑⠏⠞⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠭⠀⠊⠎⠀⠃⠑⠞⠞⠻⠀⠆⠉⠀⠏⠊⠉⠞⠥⠗⠑⠎⠀⠜⠑⠀⠁⠇⠺<br>⠀⠃⠑⠞⠞⠻⠀⠹⠁⠝⠀⠗⠂⠙⠬⠀⠃⠗⠇⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠭⠀⠊⠎⠀⠃⠑⠞⠞⠻⠀⠆⠉⠀⠮⠀⠙⠊⠁⠛⠗⠁⠍⠀⠉⠀⠩⠪⠀⠮<br>⠀⠙⠊⠖⠻⠰⠑⠎⠀⠆⠞⠀⠌⠁⠛⠑⠎⠀⠯⠀⠮⠀⠗⠂⠙⠻⠀⠉<br>⠀⠔⠞⠻⠏⠗⠑⠞⠀⠓⠪⠀⠑⠁⠡⠀⠌⠁⠛⠑⠀⠷⠀⠠⠍⠊⠞⠕⠎⠊⠎<br>⠀⠑⠧⠕⠇⠧⠑⠎⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠭⠀⠊⠎⠀⠝⠀⠃⠑⠞⠞⠻⠲⠀⠠⠮⠀⠑⠎⠎⠁⠽⠀⠊⠎⠀⠧<br>⠀⠔⠿⠍⠁⠞⠊⠧⠑⠀⠯⠀⠁⠇⠇⠀⠺⠑⠀⠝⠑⠫⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠃⠑⠌⠀⠙⠑⠎⠉⠗⠊⠃⠑⠎⠀⠮⠀⠌⠗⠥⠉⠞⠥⠗⠑⠀⠷<br>⠀⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠯⠀⠮⠀⠃⠢⠑⠋⠊⠞⠎⠀⠷⠀⠹⠀⠌⠗⠥⠉⠞⠥⠗⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠓⠁⠎⠀⠁⠀⠇⠕⠛⠊⠉⠁⠇⠀⠕⠗⠙⠻⠂<br>⠀⠌⠜⠞⠬⠀⠋⠀⠮⠀⠲⠉⠕⠧⠻⠽⠀⠷⠀⠍⠊⠞⠕⠎⠊⠎⠂⠀⠮⠝<br>⠀⠑⠭⠏⠇⠁⠔⠬⠀⠍⠊⠞⠕⠎⠊⠎⠀⠯⠀⠭⠎⠀⠏⠓⠁⠎⠑⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠌⠜⠞⠎⠀⠾⠀⠁⠀⠃⠗⠊⠑⠋<br>⠀⠑⠭⠏⠇⠁⠝⠁⠰⠝⠀⠷⠀⠍⠊⠞⠕⠎⠊⠎⠀⠞⠕⠀⠔⠞⠗⠕⠙⠥⠉⠑<br>⠀⠮⠀⠗⠂⠙⠻⠂⠀⠮⠝⠀⠭⠀⠛⠊⠧⠑⠎⠀⠁⠀⠍⠀⠔⠀⠙⠑⠏⠹⠀⠯<br>⠀⠔⠿⠍⠁⠞⠊⠧⠑⠀⠑⠭⠏⠇⠁⠝⠁⠰⠝⠂⠀⠯⠀⠢⠙⠎⠀⠾⠀⠁<br>⠀⠃⠗⠊⠑⠋⠀⠝⠕⠞⠑⠀⠁⠃⠀⠭⠎⠀⠲⠉⠕⠧⠻⠽⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠓⠁⠎⠀⠁⠀⠞⠕⠏⠊⠉⠀⠎⠢⠞⠰⠑⠂<br>⠀⠹⠗⠑⠑⠀⠎⠥⠏⠏⠕⠗⠞⠬⠀⠏⠜⠁⠛⠗⠁⠏⠓⠎⠀⠯⠀⠁<br>⠀⠒⠉⠇⠥⠨⠝⠲⠀⠠⠭⠀⠋⠕⠇⠇⠪⠎⠀⠮⠀⠋⠊⠧⠑<br>⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠍⠑⠹⠕⠙⠀⠱⠀⠊⠎⠀⠧⠀⠔⠿⠍⠁⠞⠊⠧⠑⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠹⠀⠏⠁⠎⠎⠁⠛⠑⠀⠋⠕⠇⠇⠪⠎⠀⠮⠀⠌⠯⠜⠙<br>⠀⠚⠳⠗⠝⠁⠇⠊⠌⠊⠉⠀⠏⠽⠗⠁⠍⠊⠙⠀⠌⠗⠥⠉⠞⠥⠗⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

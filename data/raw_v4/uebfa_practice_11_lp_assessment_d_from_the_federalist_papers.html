@@ -1,0 +1,503 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjMwNDc2NTE5NDQ1MzUwNTM2JTJDJTIydyUyMiUzQTEyODAlMkMlMjJoJTIyJTNBNzIwJTJDJTIyaiUyMiUzQTcyMCUyQyUyMmUlMjIlM0ExMjgwJTJDJTIybCUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGYnJhaWxsZWJyYWluLmFwaHRlY2gub3JnJTJGdWViZmElMkZwcmFjdGljZSUyRjExX2xwX2Fzc2Vzc21lbnRfZF9mcm9tX3RoZV9mZWRlcmFsaXN0X3BhcGVycyUyMiUyQyUyMnIlMjIlM0ElMjIlMjIlMkMlMjJrJTIyJTNBMjQlMkMlMjJuJTIyJTNBJTIyVVRGLTglMjIlMkMlMjJvJTIyJTNBLTU0MCUyQyUyMnElMjIlM0ElNUIlNUQlN0Q="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="Dlfu85SiNgkclYrCfuTsamivMVlGfm7I8iSrcy7B">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"Dlfu85SiNgkclYrCfuTsamivMVlGfm7I8iSrcy7B"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="437e4dbd-d8ec-4c62-8595-20f0d9381853">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="437e4dbd-d8ec-4c62-8595-20f0d9381853";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>FEDERALIST No. 15. The Insufficiency of the Present Confederation to Preserve the Union
+
+ATOS 11.76</h1>
+
+<p>Word Count: 1220</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠠⠋⠫⠻⠁⠇⠊⠌⠀⠠⠝⠕⠲⠀⠼⠁⠑⠲⠀⠠⠮⠀⠠⠔⠎⠥⠖⠊⠉⠊⠢⠉⠽⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠏⠗⠑⠎⠢⠞⠀⠠⠒⠋⠫⠻⠁⠰⠝⠀⠞⠕⠀⠠⠏⠗⠑⠎⠻⠧⠑⠀⠮⠀⠠⠥⠝⠊⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠮⠀⠠⠔⠙⠑⠏⠢⠙⠢⠞⠀⠠⠚⠳⠗⠝⠁⠇⠲⠀⠠⠎⠁⠞⠥⠗⠐⠙⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠙⠑⠉⠑⠍⠃⠻⠀⠼⠁⠂⠀⠼⠁⠛⠓⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠽⠀⠠⠁⠇⠑⠭⠯⠻⠀⠠⠓⠁⠍⠊⠇⠞⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠞⠕⠀⠮⠀⠠⠏⠀⠷⠀⠮⠀⠠⠌⠁⠞⠑⠀⠷⠀⠠⠝⠑⠺⠀⠠⠽⠕⠗⠅⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠠⠔⠀⠠⠠⠮⠀⠉⠳⠗⠎⠑⠀⠷⠀⠮⠀⠏⠗⠑⠉⠫⠬⠀⠏⠁⠏⠻⠎⠂⠀⠠⠊⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠢⠙⠂⠧⠕⠗⠫⠂⠀⠍⠽⠀⠋⠑⠇⠇⠪⠀⠉⠊⠞⠊⠵⠢⠎⠂⠀⠞⠕⠀⠏⠇⠁⠉⠑⠀⠆⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠽⠂⠀⠔⠀⠁⠀⠉⠇⠑⠜⠀⠯⠀⠒⠧⠔⠉⠬⠀⠇⠊⠣⠞⠂⠀⠮⠀⠊⠍⠏⠕⠗⠞⠨⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠥⠝⠊⠕⠝⠀⠞⠕⠀⠽⠗⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇⠀⠎⠁⠋⠑⠞⠽⠀⠯⠀⠓⠁⠏⠏⠊⠰⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠓⠀⠥⠝⠋⠕⠇⠙⠫⠀⠞⠕⠀⠽⠀⠁⠀⠉⠕⠍⠏⠇⠊⠉⠁⠰⠝⠀⠷⠀⠙⠁⠝⠛⠻⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠱⠀⠽⠀⠺⠙⠀⠆⠀⠑⠭⠏⠕⠎⠫⠂⠀⠩⠙⠀⠽⠀⠏⠻⠍⠊⠞⠀⠞⠀⠎⠁⠉⠗⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠅⠝⠕⠞⠀⠱⠀⠃⠔⠙⠎⠀⠮⠀⠏⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠀⠞⠛⠗⠀⠆⠀⠎⠐⠑⠫⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠎⠕⠇⠧⠫⠀⠃⠽⠀⠁⠍⠃⠊⠰⠝⠀⠕⠗⠀⠃⠽⠀⠁⠧⠜⠊⠉⠑⠂⠀⠃⠽⠀⠚⠂⠇⠳⠎⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠀⠃⠽⠀⠍⠊⠎⠗⠑⠏⠗⠑⠎⠢⠞⠁⠰⠝⠲⠀⠠⠔⠀⠮⠀⠎⠑⠟⠥⠑⠇⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠟⠥⠊⠗⠽⠀⠐⠹⠀⠱⠀⠠⠊⠀⠏⠗⠕⠏⠕⠎⠑⠀⠞⠕⠀⠁⠒⠕⠍⠏⠁⠝⠽⠀⠽⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠥⠹⠎⠀⠔⠞⠢⠙⠫⠀⠞⠕⠀⠆⠀⠔⠉⠥⠇⠉⠁⠞⠫⠀⠺⠀⠗⠉⠧⠀⠋⠥⠗⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠋⠊⠗⠍⠁⠰⠝⠀⠋⠀⠋⠁⠉⠞⠎⠀⠯⠀⠜⠛⠥⠰⠞⠎⠀⠓⠊⠮⠗⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠝⠕⠞⠊⠉⠫⠲⠀⠠⠊⠋⠀⠮⠀⠗⠕⠁⠙⠀⠕⠧⠻⠀⠱⠀⠽⠀⠺⠀⠌⠀⠓⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠎⠎⠀⠩⠙⠀⠔⠀⠐⠎⠀⠏⠇⠁⠉⠑⠎⠀⠁⠏⠏⠑⠜⠀⠞⠕⠀⠽⠀⠞⠫⠊⠳⠎⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠗⠅⠐⠎⠂⠀⠽⠀⠺⠀⠗⠑⠉⠕⠇⠇⠑⠉⠞⠀⠞⠀⠽⠀⠜⠑⠀⠔⠀⠟⠥⠑⠌⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠿⠍⠁⠰⠝⠀⠕⠝⠀⠁⠀⠎⠥⠃⠚⠑⠉⠞⠀⠮⠀⠍⠕⠌⠀⠍⠕⠰⠞⠳⠎⠀⠱⠀⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠢⠛⠁⠛⠑⠀⠮⠀⠁⠞⠞⠢⠰⠝⠀⠷⠀⠁⠀⠋⠗⠑⠑⠀⠏⠂⠀⠞⠀⠮⠀⠋⠊⠑⠇⠙⠀⠐⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠀⠽⠀⠓⠀⠞⠕⠀⠞⠗⠁⠧⠑⠇⠀⠊⠎⠀⠔⠀⠭⠋⠀⠎⠏⠁⠉⠊⠳⠎⠂⠀⠯⠀⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠖⠊⠉⠥⠇⠞⠊⠑⠎⠀⠷⠀⠮⠀⠚⠳⠗⠝⠑⠽⠀⠓⠀⠃⠑⠢⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠝⠑⠉⠑⠎⠎⠜⠊⠇⠽⠀⠔⠉⠗⠂⠎⠫⠀⠃⠽⠀⠮⠀⠍⠁⠵⠑⠎⠀⠾⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠏⠓⠊⠌⠗⠽⠀⠓⠁⠎⠀⠆⠎⠑⠞⠀⠮⠀⠺⠁⠽⠲⠀⠠⠭⠀⠺⠀⠆⠀⠍⠽⠀⠁⠊⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠗⠑⠍⠕⠧⠑⠀⠮⠀⠕⠃⠌⠁⠉⠇⠑⠎⠀⠋⠀⠽⠗⠀⠏⠗⠕⠛⠗⠑⠎⠎⠀⠔⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠏⠢⠙⠊⠳⠎⠀⠁⠀⠍⠁⠝⠝⠻⠀⠵⠀⠭⠀⠉⠀⠆⠀⠙⠐⠕⠂⠀⠾⠳⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠉⠗⠊⠋⠊⠉⠬⠀⠥⠞⠊⠇⠰⠽⠀⠞⠕⠀⠙⠑⠎⠏⠁⠞⠡⠀⠲⠲⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠺⠑⠀⠍⠁⠽⠀⠔⠙⠑⠫⠀⠾⠀⠏⠗⠕⠏⠗⠊⠑⠞⠽⠀⠆⠀⠎⠙⠀⠞⠕⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠂⠡⠫⠀⠁⠇⠍⠀⠮⠀⠇⠁⠌⠀⠌⠁⠛⠑⠀⠷⠀⠝⠁⠰⠝⠁⠇⠀⠓⠥⠍⠊⠇⠊⠁⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠐⠮⠀⠊⠎⠀⠎⠉⠜⠉⠑⠇⠽⠀⠁⠝⠽⠹⠬⠀⠞⠀⠉⠀⠺⠨⠙⠀⠮⠀⠏⠗⠊⠙⠑⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠛⠗⠁⠙⠑⠀⠮⠀⠐⠡⠀⠷⠀⠁⠝⠀⠔⠙⠑⠏⠢⠙⠢⠞⠀⠝⠁⠰⠝⠀⠱⠀⠺⠑⠀⠙⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠻⠊⠰⠑⠲⠀⠠⠜⠑⠀⠐⠮⠀⠢⠛⠁⠛⠑⠰⠞⠎⠀⠞⠕⠀⠮⠀⠏⠻⠿⠍⠨⠑⠀⠷⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠑⠀⠜⠑⠀⠓⠑⠇⠙⠀⠃⠽⠀⠑⠀⠞⠊⠑⠀⠗⠑⠎⠏⠑⠉⠞⠁⠃⠇⠑⠀⠁⠍⠰⠛⠀⠍⠢⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠘⠮⠀⠜⠑⠀⠮⠀⠎⠥⠃⠚⠑⠉⠞⠎⠀⠷⠀⠒⠌⠁⠝⠞⠀⠯⠀⠥⠝⠃⠇⠥⠩⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠕⠇⠁⠰⠝⠲⠀⠠⠙⠀⠺⠑⠀⠪⠑⠀⠙⠑⠃⠞⠎⠀⠞⠕⠀⠿⠑⠊⠛⠝⠻⠎⠀⠯⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠳⠗⠀⠪⠝⠀⠉⠊⠞⠊⠵⠢⠎⠀⠒⠞⠗⠁⠉⠞⠫⠀⠔⠀⠁⠀⠐⠞⠀⠷⠀⠊⠍⠍⠔⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠻⠊⠇⠀⠿⠀⠮⠀⠏⠗⠑⠎⠻⠧⠁⠰⠝⠀⠷⠀⠳⠗⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠊⠌⠰⠑⠦⠀⠠⠘⠮⠀⠗⠑⠍⠁⠔⠀⠾⠳⠞⠀⠁⠝⠽⠀⠏⠗⠕⠏⠻⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠞⠊⠎⠋⠁⠉⠞⠕⠗⠽⠀⠏⠗⠕⠧⠊⠨⠝⠀⠿⠀⠸⠮⠀⠲⠡⠜⠛⠑⠲⠀⠠⠓⠀⠺⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠁⠇⠥⠁⠃⠇⠑⠀⠞⠻⠗⠊⠞⠕⠗⠊⠑⠎⠀⠯⠀⠊⠍⠏⠕⠗⠞⠁⠝⠞⠀⠏⠕⠌⠎⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠎⠎⠑⠎⠨⠝⠀⠷⠀⠁⠀⠿⠑⠊⠛⠝⠀⠏⠪⠻⠀⠱⠂⠀⠃⠽⠀⠑⠭⠏⠗⠑⠎⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠊⠏⠥⠇⠁⠰⠝⠎⠂⠀⠐⠳⠀⠇⠰⠛⠀⠎⠔⠉⠑⠀⠞⠕⠀⠓⠀⠃⠑⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠗⠗⠢⠙⠻⠫⠦⠀⠠⠘⠮⠀⠜⠑⠀⠌⠀⠗⠑⠞⠁⠔⠫⠂⠀⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠚⠥⠙⠊⠉⠑⠀⠷⠀⠳⠗⠀⠔⠞⠻⠑⠌⠎⠂⠀⠝⠀⠇⠑⠎⠎⠀⠹⠁⠝⠀⠷⠀⠳⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠗⠎⠲⠀⠠⠜⠑⠀⠺⠑⠀⠔⠀⠁⠀⠒⠙⠊⠰⠝⠀⠞⠕⠀⠗⠑⠎⠢⠞⠀⠕⠗⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠏⠑⠇⠀⠮⠀⠁⠶⠗⠑⠎⠨⠝⠦⠀⠠⠺⠑⠀⠓⠀⠝⠑⠊⠀⠞⠗⠕⠕⠏⠎⠂⠀⠝⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠂⠎⠥⠗⠽⠂⠀⠝⠕⠗⠀⠛⠕⠧⠻⠝⠰⠞⠲⠀⠠⠜⠑⠀⠺⠑⠀⠑⠧⠢⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠁⠀⠒⠙⠊⠰⠝⠀⠞⠕⠀⠗⠑⠍⠕⠝⠌⠗⠁⠞⠑⠀⠾⠀⠙⠊⠛⠝⠰⠽⠦⠀⠠⠮⠀⠚<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠥⠞⠁⠰⠝⠎⠀⠕⠝⠀⠳⠗⠀⠪⠝⠀⠋⠁⠊⠹⠂⠀⠔⠀⠗⠑⠎⠏⠑⠉⠞⠀⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠍⠑⠀⠞⠗⠂⠞⠽⠂⠀⠐⠳⠀⠋⠌⠀⠞⠕⠀⠆⠀⠗⠑⠍⠕⠧⠫⠲⠀⠠⠜⠑⠀⠺⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠢⠞⠊⠞⠇⠫⠀⠃⠽⠀⠝⠁⠞⠥⠗⠑⠀⠯⠀⠉⠕⠍⠏⠁⠉⠞⠀⠞⠕⠀⠁⠀⠋⠗⠑⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠏⠊⠉⠊⠏⠁⠰⠝⠀⠔⠀⠮⠀⠝⠁⠧⠊⠛⠁⠰⠝⠀⠷⠀⠮⠀⠠⠍⠊⠎⠎⠊⠎⠎⠊⠏⠏⠊⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠏⠁⠔⠀⠑⠭⠉⠇⠥⠙⠑⠎⠀⠥⠀⠋⠀⠭⠲⠀⠠⠊⠎⠀⠏⠥⠃⠇⠊⠉⠀⠉⠗⠫⠊⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠀⠔⠙⠊⠎⠏⠢⠎⠁⠃⠇⠑⠀⠗⠑⠎⠳⠗⠉⠑⠀⠔⠀⠐⠞⠀⠷⠀⠏⠥⠃⠇⠊⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠁⠝⠛⠻⠦⠀⠠⠺⠑⠀⠎⠑⠑⠍⠀⠞⠕⠀⠓⠀⠁⠃⠯⠕⠝⠫⠀⠭⠎⠀⠉⠁⠥⠎⠑⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠎⠏⠻⠁⠞⠑⠀⠯⠀⠊⠗⠗⠑⠞⠗⠊⠑⠧⠁⠃⠇⠑⠲⠀⠠⠊⠎⠀⠉⠕⠍⠍⠻⠉⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠕⠗⠞⠨⠑⠀⠞⠕⠀⠝⠁⠰⠝⠁⠇⠀⠺⠂⠇⠹⠦⠀⠠⠳⠗⠎⠀⠊⠎⠀⠁⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠪⠑⠌⠀⠏⠕⠔⠞⠀⠷⠀⠙⠑⠉⠇⠢⠨⠝⠲⠀⠠⠊⠎⠀⠗⠑⠎⠏⠑⠉⠞⠁⠃⠊⠇⠰⠽⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠑⠽⠑⠎⠀⠷⠀⠿⠑⠊⠛⠝⠀⠏⠪⠻⠎⠀⠁⠀⠎⠁⠋⠑⠛⠥⠜⠙⠀⠁⠛⠌⠀⠿⠑⠊⠛⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠢⠉⠗⠕⠁⠡⠰⠞⠎⠦⠀⠠⠮⠀⠊⠍⠃⠑⠉⠊⠇⠰⠽⠀⠷⠀⠳⠗⠀⠛⠕⠧⠻⠝⠰⠞⠀⠑⠧⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠃⠊⠙⠎⠀⠮⠍⠀⠞⠕⠀⠞⠗⠂⠞⠀⠾⠀⠥⠲⠀⠠⠳⠗⠀⠁⠍⠃⠁⠎⠎⠁⠙⠕⠗⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠗⠕⠁⠙⠀⠜⠑⠀⠮⠀⠍⠻⠑⠀⠏⠁⠛⠂⠝⠞⠎⠀⠷⠀⠍⠊⠍⠊⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠧⠻⠑⠊⠛⠝⠞⠽⠲⠀⠠⠊⠎⠀⠁⠀⠧⠊⠕⠇⠢⠞⠀⠯⠀⠥⠝⠝⠁⠞⠥⠗⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠉⠗⠂⠎⠑⠀⠔⠀⠮⠀⠧⠁⠇⠥⠑⠀⠷⠀⠇⠯⠀⠁⠀⠎⠽⠍⠏⠞⠕⠍⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠁⠰⠝⠁⠇⠀⠲⠞⠗⠑⠎⠎⠦⠀⠠⠮⠀⠏⠗⠊⠉⠑⠀⠷⠀⠊⠍⠏⠗⠕⠧⠫⠀⠇⠯⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠕⠌⠀⠐⠏⠎⠀⠷⠀⠮⠀⠉⠨⠞⠗⠽⠀⠊⠎⠀⠍⠡⠀⠇⠪⠻⠀⠹⠁⠝⠀⠉⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠒⠨⠞⠫⠀⠿⠀⠃⠽⠀⠮⠀⠟⠥⠁⠝⠞⠰⠽⠀⠷⠀⠺⠁⠌⠑⠀⠇⠯⠀⠁⠞⠀⠍⠜⠅⠑⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠉⠀⠕⠝⠇⠽⠀⠆⠀⠋⠥⠇⠇⠽⠀⠑⠭⠏⠇⠁⠔⠫⠀⠃⠽⠀⠞⠀⠺⠁⠝⠞⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠊⠧⠁⠞⠑⠀⠯⠀⠏⠥⠃⠇⠊⠉⠀⠒⠋⠊⠙⠰⠑⠂⠀⠱⠀⠜⠑⠀⠎⠀⠁⠇⠜⠍⠬⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠧⠁⠇⠢⠞⠀⠁⠍⠰⠛⠀⠁⠇⠇⠀⠗⠁⠝⠅⠎⠂⠀⠯⠀⠱⠀⠓⠀⠁⠀⠙⠊⠗⠑⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠢⠙⠢⠉⠽⠀⠞⠕⠀⠙⠑⠏⠗⠑⠉⠊⠁⠞⠑⠀⠏⠗⠕⠏⠻⠞⠽⠀⠷⠀⠑⠀⠅⠔⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠎⠀⠏⠗⠊⠧⠁⠞⠑⠀⠉⠗⠫⠊⠞⠀⠮⠀⠋⠗⠀⠯⠀⠏⠁⠞⠗⠕⠝⠀⠷⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠙⠥⠌⠗⠽⠦⠀⠠⠞⠀⠍⠕⠌⠀⠥⠎⠑⠰⠇⠀⠅⠔⠙⠀⠱⠀⠗⠑⠇⠁⠞⠑⠎⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠕⠗⠗⠪⠬⠀⠯⠀⠇⠢⠙⠬⠀⠊⠎⠀⠗⠫⠥⠉⠫⠀⠾⠔⠀⠮⠀⠝⠜⠗⠪⠑⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠍⠊⠞⠎⠂⠀⠯⠀⠹⠀⠌⠀⠍⠀⠋⠀⠁⠝⠀⠕⠏⠔⠊⠕⠝⠀⠷⠀⠔⠎⠑⠉⠥⠗⠰⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠁⠝⠀⠋⠀⠮⠀⠎⠉⠜⠉⠰⠽⠀⠷⠀⠍⠐⠕⠽⠲⠀⠠⠞⠕⠀⠩⠕⠗⠞⠢⠀⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠢⠥⠍⠻⠁⠰⠝⠀⠷⠀⠐⠏⠊⠉⠥⠇⠜⠎⠀⠱⠀⠉⠀⠁⠋⠿⠙⠀⠝⠑⠊⠀⠏⠇⠂⠎⠥⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠕⠗⠀⠔⠌⠗⠥⠉⠰⠝⠂⠀⠭⠀⠍⠁⠽⠀⠔⠀⠛⠢⠻⠁⠇⠀⠆⠀⠙⠑⠍⠯⠫⠂⠀⠱⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠙⠊⠉⠁⠰⠝⠀⠊⠎⠀⠐⠮⠀⠷⠀⠝⠁⠰⠝⠁⠇⠀⠲⠕⠗⠙⠻⠂⠀⠏⠕⠧⠻⠞⠽⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠀⠞⠀⠉⠙⠀⠆⠋⠁⠇⠇⠀⠁⠀⠉⠕⠍⠍⠥⠝⠰⠽⠀⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠑⠉⠥⠇⠊⠜⠇⠽⠀⠃⠨⠎⠫⠀⠾⠀⠝⠁⠞⠥⠗⠁⠇⠀⠁⠙⠧⠁⠝⠞⠁⠛⠑⠎⠀⠵⠀⠺⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠂⠀⠱⠀⠙⠕⠑⠎⠀⠝⠀⠿⠍⠀⠁⠀⠐⠏⠀⠷⠀⠮⠀⠙⠜⠅⠀⠉⠁⠞⠁⠇⠕⠛⠥⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠳⠗⠀⠏⠥⠃⠇⠊⠉⠀⠍⠊⠎⠿⠞⠥⠝⠑⠎⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠹⠀⠊⠎⠀⠮⠀⠍⠑⠇⠁⠝⠡⠕⠇⠽⠀⠎⠊⠞⠥⠁⠰⠝⠀⠞⠕⠀⠱⠀⠺⠑⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠑⠢⠀⠃⠗⠐⠳⠀⠃⠽⠀⠘⠹⠀⠧⠀⠍⠁⠭⠊⠍⠎⠀⠯⠀⠉⠳⠝⠉⠊⠇⠎⠀⠱⠀⠺⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠪⠀⠙⠑⠞⠻⠀⠥⠀⠋⠀⠁⠙⠕⠏⠞⠬⠀⠮⠀⠏⠗⠕⠏⠕⠎⠫⠀⠠⠒⠌⠊⠞⠥⠰⠝⠆⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠂⠀⠝⠀⠒⠞⠢⠞⠀⠾⠀⠓⠁⠧⠬⠀⠒⠙⠥⠉⠞⠫⠀⠥⠀⠞⠕⠀⠮⠀⠃⠗⠔⠅⠀⠷⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠉⠊⠏⠊⠉⠑⠂⠀⠎⠑⠑⠍⠀⠗⠑⠎⠕⠇⠧⠫⠀⠞⠕⠀⠏⠇⠥⠝⠛⠑⠀⠥⠀⠔⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠁⠃⠽⠎⠎⠀⠞⠀⠁⠺⠁⠊⠞⠎⠀⠥⠀⠆⠇⠲⠀⠠⠐⠓⠂⠀⠍⠽⠀⠉⠨⠞⠗⠽⠍⠢⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠑⠇⠇⠫⠀⠃⠽⠀⠑⠀⠍⠕⠞⠊⠧⠑⠀⠞⠀⠐⠳⠀⠞⠕⠀⠔⠋⠇⠥⠰⠑⠀⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠢⠇⠊⠣⠞⠢⠫⠀⠏⠂⠀⠇⠑⠞⠀⠥⠀⠍⠁⠅⠑⠀⠁⠀⠋⠊⠗⠍⠀⠌⠯⠀⠿⠀⠳⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠋⠑⠞⠽⠂⠀⠳⠗⠀⠞⠗⠁⠝⠟⠥⠊⠇⠇⠰⠽⠂⠀⠳⠗⠀⠙⠊⠛⠝⠰⠽⠂⠀⠳⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠏⠥⠞⠁⠰⠝⠲⠀⠠⠇⠑⠞⠀⠥⠀⠁⠞⠀⠇⠁⠌⠀⠃⠗⠂⠅⠀⠮⠀⠋⠁⠞⠁⠇⠀⠡⠜⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠀⠓⠁⠎⠀⠞⠕⠕⠀⠇⠰⠛⠀⠎⠫⠥⠉⠫⠀⠥⠀⠋⠀⠮⠀⠏⠁⠹⠎⠀⠷⠀⠋⠑⠇⠊⠉⠰⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠏⠗⠕⠎⠏⠻⠰⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠲⠲⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠛⠗⠞⠀⠯⠀⠗⠁⠙⠊⠉⠁⠇⠀⠧⠊⠉⠑⠀⠔⠀⠮⠀⠒⠌⠗⠥⠉⠰⠝⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠑⠭⠊⠌⠬⠀⠠⠒⠋⠫⠻⠁⠰⠝⠀⠊⠎⠀⠔⠀⠮⠀⠏⠗⠔⠉⠊⠏⠇⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠇⠑⠛⠊⠎⠇⠁⠰⠝⠀⠿⠀⠠⠠⠌⠁⠞⠑⠎⠀⠕⠗⠀⠠⠠⠛⠕⠧⠻⠝⠰⠞⠎⠂⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠠⠠⠉⠕⠗⠏⠕⠗⠁⠞⠑⠀⠕⠗⠀⠠⠠⠉⠕⠇⠇⠑⠉⠞⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠉⠁⠏⠁⠉⠊⠞⠊⠑⠎⠂⠀⠯⠀⠵⠀⠒⠞⠗⠁⠙⠊⠌⠬⠥⠊⠩⠫⠀⠋⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠔⠙⠊⠧⠊⠙⠥⠁⠇⠎⠀⠷⠀⠱⠀⠮⠽⠀⠒⠎⠊⠌⠲⠀⠠⠹⠳⠣⠀⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠔⠉⠊⠏⠇⠑⠀⠙⠕⠑⠎⠀⠝⠀⠗⠥⠝⠀⠐⠹⠀⠁⠇⠇⠀⠮⠀⠏⠪⠻⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠇⠑⠛⠁⠞⠫⠀⠞⠕⠀⠮⠀⠠⠥⠝⠊⠕⠝⠂⠀⠽⠑⠞⠀⠭⠀⠏⠻⠧⠁⠙⠑⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠕⠧⠻⠝⠎⠀⠘⠹⠀⠕⠝⠀⠱⠀⠮⠀⠑⠖⠊⠉⠁⠉⠽⠀⠷⠀⠮⠀⠗⠑⠌⠀⠙⠑⠏⠢⠙⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠑⠭⠉⠑⠏⠞⠀⠵⠀⠞⠕⠀⠮⠀⠗⠥⠇⠑⠀⠷⠀⠁⠏⠏⠕⠔⠞⠰⠞⠂⠀⠮⠀⠠⠥⠝⠊⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠌⠁⠞⠑⠎⠀⠓⠁⠎⠀⠁⠝⠀⠔⠙⠑⠋⠔⠊⠞⠑⠀⠲⠉⠗⠑⠰⠝⠀⠞⠕⠀⠍⠁⠅⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠟⠥⠊⠎⠊⠰⠝⠎⠀⠿⠀⠍⠢⠀⠯⠀⠍⠐⠕⠽⠆⠀⠃⠀⠮⠽⠀⠓⠀⠝⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠥⠹⠕⠗⠰⠽⠀⠞⠕⠀⠗⠁⠊⠎⠑⠀⠑⠊⠂⠀⠃⠽⠀⠗⠑⠛⠥⠇⠁⠰⠝⠎⠀⠑⠭⠞⠢⠙⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠮⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠀⠉⠊⠞⠊⠵⠢⠎⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠎⠑⠟⠥⠰⠑⠀⠷⠀⠹⠀⠊⠎⠂⠀⠞⠀⠹⠳⠣⠀⠔⠀⠮⠕⠗⠽⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠕⠇⠥⠰⠝⠎⠀⠒⠉⠻⠝⠬⠀⠘⠹⠀⠕⠃⠚⠑⠉⠞⠎⠀⠜⠑⠀⠇⠁⠺⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠌⠊⠞⠥⠰⠝⠁⠇⠇⠽⠀⠃⠔⠙⠬⠀⠕⠝⠀⠮⠀⠍⠑⠍⠃⠻⠎⠀⠷⠀⠮⠀⠠⠥⠝⠊⠕⠝⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠽⠑⠞⠀⠔⠀⠏⠗⠁⠉⠞⠊⠉⠑⠀⠮⠽⠀⠜⠑⠀⠍⠻⠑⠀⠗⠑⠉⠕⠍⠍⠢⠙⠁⠰⠝⠎⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠌⠁⠞⠑⠎⠀⠕⠃⠎⠻⠧⠑⠀⠕⠗⠀⠲⠗⠑⠛⠜⠙⠀⠁⠞⠀⠸⠮⠀⠕⠏⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠲⠲⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠳⠗⠀⠉⠁⠎⠑⠂⠀⠮⠀⠒⠉⠥⠗⠗⠰⠑⠀⠷⠀⠹⠊⠗⠞⠑⠢⠀⠲⠞⠔⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠧⠻⠑⠊⠛⠝⠀⠺⠊⠇⠇⠎⠀⠊⠎⠀⠗⠑⠟⠥⠊⠎⠊⠞⠑⠂⠀⠐⠥⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠒⠋⠫⠻⠁⠰⠝⠂⠀⠞⠕⠀⠮⠀⠉⠕⠍⠏⠇⠑⠞⠑⠀⠑⠭⠑⠉⠥⠰⠝⠀⠷⠀⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠕⠗⠞⠁⠝⠞⠀⠍⠂⠎⠥⠗⠑⠀⠞⠀⠏⠗⠕⠉⠑⠫⠎⠀⠋⠀⠮⠀⠠⠥⠝⠊⠕⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠭⠀⠓⠁⠎⠀⠓⠁⠏⠏⠢⠫⠀⠵⠀⠴⠀⠞⠕⠀⠓⠀⠃⠑⠢⠀⠿⠑⠎⠑⠢⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠂⠎⠥⠗⠑⠎⠀⠷⠀⠮⠀⠠⠥⠝⠊⠕⠝⠀⠓⠀⠝⠀⠃⠑⠢⠀⠑⠭⠑⠉⠥⠞⠫⠆⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠙⠑⠇⠔⠟⠥⠢⠉⠊⠑⠎⠀⠷⠀⠮⠀⠠⠌⠁⠞⠑⠎⠀⠓⠂⠀⠌⠑⠏⠀⠃⠽⠀⠌⠑⠏⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠞⠥⠗⠫⠀⠮⠍⠧⠎⠀⠞⠕⠀⠁⠝⠀⠑⠭⠞⠗⠑⠍⠑⠂⠀⠱⠀⠓⠁⠎⠂⠀⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠢⠛⠹⠂⠀⠜⠗⠑⠌⠫⠀⠁⠇⠇⠀⠮⠀⠱⠑⠑⠇⠎⠀⠷⠀⠮⠀⠝⠁⠰⠝⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠕⠧⠻⠝⠰⠞⠂⠀⠯⠀⠃⠗⠐⠳⠀⠮⠍⠀⠞⠕⠀⠁⠝⠀⠁⠺⠰⠇⠀⠌⠯⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠒⠛⠗⠑⠎⠎⠀⠁⠞⠀⠹⠀⠐⠞⠀⠎⠉⠜⠉⠑⠇⠽⠀⠏⠕⠎⠎⠑⠎⠎⠀⠮⠀⠍⠂⠝⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠅⠑⠑⠏⠬⠀⠥⠏⠀⠮⠀⠿⠍⠎⠀⠷⠀⠁⠙⠍⠔⠊⠌⠗⠁⠰⠝⠂⠀⠞⠊⠇⠇⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠌⠁⠞⠑⠎⠀⠉⠀⠓⠀⠐⠞⠀⠞⠕⠀⠁⠛⠗⠑⠑⠀⠘⠥⠀⠁⠀⠍⠀⠎⠥⠃⠌⠁⠝⠞⠊⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠃⠌⠊⠞⠥⠞⠑⠀⠿⠀⠮⠀⠏⠗⠑⠎⠢⠞⠀⠩⠁⠙⠪⠀⠷⠀⠁⠀⠋⠫⠻⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠕⠧⠻⠝⠰⠞⠲⠀⠠⠹⠬⠎⠀⠙⠊⠙⠀⠝⠀⠉⠕⠍⠑⠀⠞⠕⠀⠹⠀⠙⠑⠎⠏⠻⠁⠞⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠞⠗⠑⠍⠰⠽⠀⠁⠞⠀⠕⠝⠉⠑⠲⠀⠠⠮⠀⠉⠁⠥⠎⠑⠎⠀⠱⠀⠓⠀⠃⠑⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠉⠊⠋⠊⠫⠀⠏⠗⠕⠙⠥⠉⠫⠀⠁⠞⠀⠋⠌⠀⠕⠝⠇⠽⠀⠥⠝⠑⠟⠥⠁⠇⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠏⠗⠕⠏⠕⠗⠰⠝⠁⠞⠑⠀⠙⠑⠛⠗⠑⠑⠎⠀⠷⠀⠉⠕⠍⠏⠇⠊⠨⠑⠀⠾⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠟⠥⠊⠎⠊⠰⠝⠎⠀⠷⠀⠮⠀⠠⠥⠝⠊⠕⠝⠲⠀⠠⠮⠀⠛⠗⠞⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠋⠊⠉⠊⠢⠉⠊⠑⠎⠀⠷⠀⠐⠎⠀⠠⠌⠁⠞⠑⠎⠀⠋⠥⠗⠝⠊⠩⠫⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠞⠑⠭⠞⠀⠷⠀⠑⠭⠁⠍⠏⠇⠑⠀⠯⠀⠮⠀⠞⠑⠍⠏⠞⠁⠰⠝⠀⠷⠀⠔⠞⠻⠑⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠮⠀⠉⠕⠍⠏⠇⠽⠬⠂⠀⠕⠗⠀⠞⠕⠀⠮⠀⠇⠂⠌⠀⠙⠑⠇⠔⠟⠥⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠌⠁⠞⠑⠎⠲⠀⠠⠱⠽⠀⠩⠙⠀⠺⠑⠀⠙⠀⠍⠀⠔⠀⠏⠗⠕⠏⠕⠗⠰⠝⠀⠹⠁⠝⠀⠘⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠕⠀⠜⠑⠀⠑⠍⠃⠜⠅⠫⠀⠾⠀⠥⠀⠔⠀⠮⠀⠎⠁⠍⠑⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠕⠽⠁⠛⠑⠦⠀⠠⠱⠽⠀⠩⠙⠀⠺⠑⠀⠒⠎⠢⠞⠀⠞⠕⠀⠃⠑⠜⠀⠍⠀⠹⠁⠝⠀⠳⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠏⠻⠀⠩⠜⠑⠀⠷⠀⠮⠀⠉⠕⠍⠍⠕⠝⠀⠃⠥⠗⠙⠢⠦⠀⠠⠘⠮⠀⠶<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠶⠑⠎⠰⠝⠎⠀⠱⠀⠓⠥⠍⠁⠝⠀⠎⠑⠇⠋⠊⠩⠰⠎⠀⠉⠙⠀⠝⠀⠾⠌⠯⠂⠀⠯⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠧⠢⠀⠎⠏⠑⠉⠥⠇⠁⠞⠊⠧⠑⠀⠍⠢⠂⠀⠱⠕⠀⠇⠕⠕⠅⠫⠀⠿⠺⠜⠙⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠍⠕⠞⠑⠀⠒⠎⠑⠟⠥⠰⠑⠎⠂⠀⠉⠙⠀⠝⠂⠀⠾⠳⠞⠀⠓⠑⠎⠊⠞⠁⠰⠝⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠃⠁⠞⠲⠀⠠⠑⠁⠡⠀⠠⠌⠁⠞⠑⠂⠀⠽⠊⠑⠇⠙⠬⠀⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠻⠎⠥⠁⠎⠊⠧⠑⠀⠧⠕⠊⠉⠑⠀⠷⠀⠊⠍⠍⠀⠔⠞⠻⠑⠌⠀⠕⠗⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠧⠢⠊⠰⠑⠂⠀⠓⠁⠎⠀⠎⠥⠒⠑⠎⠎⠊⠧⠑⠇⠽⠀⠾⠙⠗⠁⠺⠝⠀⠭⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠏⠏⠕⠗⠞⠂⠀⠞⠊⠇⠇⠀⠮⠀⠋⠗⠁⠊⠇⠀⠯⠀⠞⠕⠞⠞⠻⠬⠀⠫⠊⠋⠊⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠑⠍⠎⠀⠗⠂⠙⠽⠀⠞⠕⠀⠋⠁⠇⠇⠀⠘⠥⠀⠳⠗⠀⠓⠂⠙⠎⠂⠀⠯⠀⠞⠕⠀⠉⠗⠥⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠀⠆⠝⠀⠭⠎⠀⠗⠥⠔⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠠⠏⠥⠃⠇⠊⠥⠎<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(1220)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_d_from_the_federalist_papers.brl', ',,f$]ali/ ,no4 #ae4 ,! ,9su6ici5cy ( !~,pres5t ,3f$]a;n to ,pres]ve ! ,union~  ,= ! ,9dep5d5t ,j\\rnal4 ,satur&quot;d1~,decemb] #a1 #aghg~  ,by ,alex&amp;] ,hamilton~  ,to ! ,p ( ! ,/ate ( ,new ,york4~  ,,9 ,,! c\\rse ( ! prec$+ pap]s1 ,i h~5d1vor$1 my fell[ citiz5s1 to place 2f~y1 9 a cle&gt; &amp; 3v9c+ li&lt;t1 ! import.e (~,union to yr political safety &amp; happi;s4~,i h unfold$ to y a complica;n ( dang]s~to : y wd 2 expos$1 %d y p]mit t sacr$~knot : b9ds ! p ( ,am]ica tgr 2 s&quot;e$ or~4solv$ by ambi;n or by av&gt;ice1 by j1l\\sy~or by misrepres5ta;n4 ,9 ! sequel ( !~9quiry &quot;? : ,i propose to a3ompany y1 !~tru?s 9t5d$ to 2 9culcat$ w rcv fur!r~3firma;n f facts &amp; &gt;gu;ts hi!rto~unnotic$4 ,if ! road ov] : y w / h to~pass %d 9 &quot;s places appe&gt; to y t$i\\s or~irk&quot;s1 y w recollect t y &gt;e 9 que/ (~9=ma;n on a subject ! mo/ mo;t\\s : c~5gage ! att5;n ( a free p1 t ! field &quot;?~: y h to travel is 9 xf spaci\\s1 &amp; t !~di6iculties ( ! j\\rney h be5          ~unnecess&gt;ily 9cr1s$ by ! mazes ) :~sophi/ry has 2set ! way4 ,x w 2 my aim~to remove ! ob/acles f yr progress 9 z~comp5di\\s a mann] z x c 2 d&quot;o1 )\\t~sacrific+ util;y to despat* 444~  ,we may 9de$ ) propriety 2 sd to h~r1*$ alm ! la/ /age ( na;nal humilia;n4~,&quot;! is sc&gt;cely any?+ t c w.d ! pride or~degrade ! &quot;* ( an 9dep5d5t na;n : we d n~exp]i;e4 ,&gt;e &quot;! 5gage;ts to ! p]=m.e ( :~we &gt;e held by e tie respectable am;g m58~,^! &gt;e ! subjects ( 3/ant &amp; unblu%+~viola;n4 ,d we [e debts to =eign]s &amp; to~\\r [n citiz5s 3tract$ 9 a &quot;t ( imm95t~p]il = ! pres]va;n ( \\r political~exi/;e8 ,^! rema9 )\\t any prop] or~satisfactory provi.n = _! 4*&gt;ge4 ,h we~valuable t]ritories &amp; important po/s 9 !~posses.n ( a =eign p[] :1 by express~/ipula;ns1 &quot;\\ l;g s9ce to h be5~surr5d]$8 ,^! &gt;e / reta9$1 to !~prejudice ( \\r 9t]e/s1 n less ?an ( \\r~&quot;rs4 ,&gt;e we 9 a 3di;n to res5t or to~repel ! a7res.n8 ,we h nei troops1 nor~tr1sury1 nor gov]n;t4 ,&gt;e we ev5    ~9 a 3di;n to remon/rate ) dign;y8 ,! j~imputa;ns on \\r [n fai?1 9 respect to !~same tr1ty1 &quot;\\ f/ to 2 remov$4 ,&gt;e we~5titl$ by nature &amp; compact to a free~&quot;picipa;n 9 ! naviga;n ( ! ,mississippi8~,spa9 excludes u f x4 ,is public cr$it~an 9disp5sable res\\rce 9 &quot;t ( public~dang]8 ,we seem to h ab&amp;on$ xs cause z~desp]ate &amp; irretrievable4 ,is comm]ce (~import.e to na;nal w1l?8 ,\\rs is at !~l[e/ po9t ( decl5.n4 ,is respectabil;y 9~! eyes ( =eign p[]s a safegu&gt;d ag/ =eign~5croa*;ts8 ,! imbecil;y ( \\r gov]n;t ev5~=bids !m to tr1t ) u4 ,\\r ambassadors~abroad &gt;e ! m]e pag1nts ( mimic~sov]eignty4 ,is a viol5t &amp; unnatural~decr1se 9 ! value ( l&amp; a symptom (~na;nal 4tress8 ,! price ( improv$ l&amp; 9~mo/ &quot;ps ( ! c.try is m* l[] ?an c 2~a3.t$ = by ! quant;y ( wa/e l&amp; at m&gt;ket1~&amp; c only 2 fully expla9$ by t want (~private &amp; public 3fid;e1 : &gt;e s al&gt;m+ly~preval5t am;g all ranks1 &amp; : h a direct~t5d5cy to depreciate prop]ty ( e k9d4~,is private cr$it ! fr &amp; patron (     ~9du/ry8 ,t mo/ use;l k9d : relates to~borr[+ &amp; l5d+ is r$uc$ )9 ! n&gt;r[e/~limits1 &amp; ? / m f an op9ion ( 9secur;y~?an f ! sc&gt;c;y ( m&quot;oy4 ,to %ort5 an~5um]a;n ( &quot;picul&gt;s : c af=d nei pl1sure~nor 9/ruc;n1 x may 9 g5]al 2 dem&amp;$1 :at~9dica;n is &quot;! ( na;nal 4ord]1 pov]ty1 &amp;~9signific.e t cd 2fall a commun;y s~peculi&gt;ly b.s$ ) natural advantages z we~&gt;e1 : does n =m a &quot;p ( ! d&gt;k catalogue (~\\r public mis=tunes8~  ,? is ! melan*oly situa;n to : we h~be5 br&quot;\\ by ^? v maxims &amp; c\\ncils : wd~n[ det] u f adopt+ ! propos$ ,3/itu;n2 &amp;~:1 n 3t5t ) hav+ 3duct$ u to ! br9k ( a~precipice1 seem resolv$ to plunge u 9to~! abyss t awaits u 2l4 ,&quot;h1 my c.trym51~impell$ by e motive t &quot;\\ to 9flu;e an~5li&lt;t5$ p1 let u make a firm /&amp; = \\r~safety1 \\r tranquill;y1 \\r dign;y1 \\r~reputa;n4 ,let u at la/ br1k ! fatal *&gt;m~: has too l;g s$uc$ u f ! pa?s ( felic;y~&amp; prosp];y4~  444~  ,! grt &amp; radical vice 9 ! 3/ruc;n   ~( ! exi/+ ,3f$]a;n is 9 ! pr9ciple (~,,legisla;n = ,,/ates or ,,gov]n;ts1 9~_! ,,corporate or ,,collective~,,capacities1 &amp; z 3tradi/+ui%$ f !~,,9dividuals ( : !y 3si/4 ,?\\&lt; ?~pr9ciple does n run &quot;? all ! p[]s~delegat$ to ! ,union1 yet x p]vades &amp;~gov]ns ^? on : ! e6icacy ( ! re/ dep5ds4~,except z to ! rule ( appo9t;t1 ! ,unit$~,/ates has an 9def9ite 4cre;n to make~requisi;ns = m5 &amp; m&quot;oy2 b !y h no~au?or;y to raise ei1 by regula;ns ext5d+~to ! 9dividual citiz5s ( ,am]ica4 ,!~3sequ;e ( ? is1 t ?\\&lt; 9 !ory _!~resolu;ns 3c]n+ ^? objects &gt;e laws1~3/itu;nally b9d+ on ! memb]s ( ! ,union1~yet 9 practice !y &gt;e m]e recomm5da;ns :~! ,/ates obs]ve or 4reg&gt;d at _! op;n4~  444~  ,9 \\r case1 ! 3curr;e ( ?irte5 4t9ct~sov]eign wills is requisite1 &quot;u !~,3f$]a;n1 to ! complete execu;n ( e~important m1sure t proce$s f ! ,union4~,x has happ5$ z 0 to h be5 =ese54 ,!~m1sures ( ! ,union h n be5 execut$2   ~! del9qu5cies ( ! ,/ates h1 /ep by /ep1~matur$ !mvs to an extreme1 : has1 at~l5g?1 &gt;re/$ all ! :eels ( ! na;nal~gov]n;t1 &amp; br&quot;\\ !m to an aw;l /&amp;4~,3gress at ? &quot;t sc&gt;cely possess ! m1ns (~keep+ up ! =ms ( adm9i/ra;n1 till !~,/ates c h &quot;t to agree ^u a m sub/antial~sub/itute = ! pres5t %ad[ ( a f$]al~gov]n;t4 ,?+s did n come to ? desp]ate~extrem;y at once4 ,! causes : h be5~specifi$ produc$ at f/ only unequal &amp;~4propor;nate degrees ( compli.e ) !~requisi;ns ( ! ,union4 ,! grt]~defici5cies ( &quot;s ,/ates furni%$ !~pretext ( example &amp; ! tempta;n ( 9t]e/~to ! comply+1 or to ! l1/ del9qu5t~,/ates4 ,:y %d we d m 9 propor;n ?an ^?~:o &gt;e emb&gt;k$ ) u 9 ! same political~voyage8 ,:y %d we 3s5t to be&gt; m ?an \\r~prop] %&gt;e ( ! common burd58 ,^! 7~su7es;ns : human selfi%;s cd n )/&amp;1 &amp; :~ev5 speculative m51 :o look$ =w&gt;d to~remote 3sequ;es1 cd n1 )\\t hesita;n1~combat4 ,ea* ,/ate1 yield+ to !~p]suasive voice ( imm 9t]e/ or        ~3v5i;e1 has su3essively )drawn xs~support1 till ! frail &amp; tott]+ $ifice~seems r1dy to fall ^u \\r h1ds1 &amp; to cru%~u 2n xs ru9s4~  ,,publius')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_d_from_the_federalist_papers.txt', 'FEDERALIST No. 15. The Insufficiency of the Present Confederation to Preserve the Union~  For the Independent Journal. Saturday, December 1, 1787~  By Alexander Hamilton~  To the People of the State of New York.~  IN THE course of the preceding papers, I have endeavored, my fellow citizens, to place before you, in a clear and convincing light, the importance of Union to your political safety and happiness. I have unfolded to you a complication of dangers to which you would be exposed, should you permit that sacred knot which binds the people of America together be severed or dissolved by ambition or by avarice, by jealousy or by misrepresentation. In the sequel of the inquiry through which I propose to accompany you, the truths intended to be inculcated will receive further confirmation from facts and arguments hitherto unnoticed. If the road over which you will still have to pass should in some places appear to you tedious or irksome, you will recollect that you are in quest of information on a subject the most momentous which can engage the attention of a free people, that the field through which you have to travel is in itself spacious, and that the difficulties of the journey have been unnecessarily increased by the mazes with which sophistry has beset the way. It will be my aim to remove the obstacles from your progress in as compendious a manner as it can be done, without sacrificing utility to despatch…~  We may indeed with propriety be said to have reached almost the last stage of national humiliation. There is scarcely anything that can wound the pride or degrade the character of an independent nation which we do not experience. Are there engagements to the performance of which we are held by every tie respectable among men? These are the subjects of constant and unblushing violation. Do we owe debts to foreigners and to our own citizens contracted in a time of imminent peril for the preservation of our political existence? These remain without any proper or satisfactory provision for their discharge. Have we valuable territories and important posts in the possession of a foreign power which, by express stipulations, ought long since to have been surrendered? These are still retained, to the prejudice of our interests, not less than of our rights. Are we in a condition to resent or to repel the aggression? We have neither troops, nor treasury, nor government. Are we even in a condition to remonstrate with dignity? The just imputations on our own faith, in respect to the same treaty, ought first to be removed. Are we entitled by nature and compact to a free participation in the navigation of the Mississippi? Spain excludes us from it. Is public credit an indispensable resource in time of public danger? We seem to have abandoned its cause as desperate and irretrievable. Is commerce of importance to national wealth? Ours is at the lowest point of declension. Is respectability in the eyes of foreign powers a safeguard against foreign encroachments? The imbecility of our government even forbids them to treat with us. Our ambassadors abroad are the mere pageants of mimic sovereignty. Is a violent and unnatural decrease in the value of land a symptom of national distress? The price of improved land in most parts of the country is much lower than can be accounted for by the quantity of waste land at market, and can only be fully explained by that want of private and public confidence, which are so alarmingly prevalent among all ranks, and which have a direct tendency to depreciate property of every kind. Is private credit the friend and patron of industry? That most useful kind which relates to borrowing and lending is reduced within the narrowest limits, and this still more from an opinion of insecurity than from the scarcity of money. To shorten an enumeration of particulars which can afford neither pleasure nor instruction, it may in general be demanded, what indication is there of national disorder, poverty, and insignificance that could befall a community so peculiarly blessed with natural advantages as we are, which does not form a part of the dark catalogue of our public misfortunes?~  This is the melancholy situation to which we have been brought by those very maxims and councils which would now deter us from adopting the proposed Constitution; and which, not content with having conducted us to the brink of a precipice, seem resolved to plunge us into the abyss that awaits us below. Here, my countrymen, impelled by every motive that ought to influence an enlightened people, let us make a firm stand for our safety, our tranquillity, our dignity, our reputation. Let us at last break the fatal charm which has too long seduced us from the paths of felicity and prosperity.~…~  The great and radical vice in the construction of the existing Confederation is in the principle of LEGISLATION for STATES or GOVERNMENTS, in their CORPORATE or COLLECTIVE CAPACITIES, and as contradistinguished from the INDIVIDUALS of which they consist. Though this principle does not run through all the powers delegated to the Union, yet it pervades and governs those on which the efficacy of the rest depends. Except as to the rule of appointment, the United States has an indefinite discretion to make requisitions for men and money; but they have no authority to raise either, by regulations extending to the individual citizens of America. The consequence of this is, that though in theory their resolutions concerning those objects are laws, constitutionally binding on the members of the Union, yet in practice they are mere recommendations which the States observe or disregard at their option.~…~  In our case, the concurrence of thirteen distinct sovereign wills is requisite, under the Confederation, to the complete execution of every important measure that proceeds from the Union. It has happened as was to have been foreseen. The measures of the Union have not been executed; the delinquencies of the States have, step by step, matured themselves to an extreme, which has, at length, arrested all the wheels of the national government, and brought them to an awful stand. Congress at this time scarcely possess the means of keeping up the forms of administration, till the States can have time to agree upon a more substantial substitute for the present shadow of a federal government. Things did not come to this desperate extremity at once. The causes which have been specified produced at first only unequal and disproportionate degrees of compliance with the requisitions of the Union. The greater deficiencies of some States furnished the pretext of example and the temptation of interest to the complying, or to the least delinquent States. Why should we do more in proportion than those who are embarked with us in the same political voyage? Why should we consent to bear more than our proper share of the common burden? These were suggestions which human selfishness could not withstand, and which even speculative men, who looked forward to remote consequences, could not, without hesitation, combat. Each State, yielding to the persuasive voice of immediate interest or convenience, has successively withdrawn its support, till the frail and tottering edifice seems ready to fall upon our heads, and to crush us beneath its ruins.~  PUBLIUS')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>FEDERALIST No. 15. The Insufficiency of the Present Confederation to Preserve the Union</p><p style="text-indent: 1.5em;">  For the Independent Journal. Saturday, December 1, 1787</p><p style="text-indent: 1.5em;">  By Alexander Hamilton</p><p style="text-indent: 1.5em;">  To the People of the State of New York.</p><p style="text-indent: 1.5em;">  IN THE course of the preceding papers, I have endeavored, my fellow citizens, to place before you, in a clear and convincing light, the importance of Union to your political safety and happiness. I have unfolded to you a complication of dangers to which you would be exposed, should you permit that sacred knot which binds the people of America together be severed or dissolved by ambition or by avarice, by jealousy or by misrepresentation. In the sequel of the inquiry through which I propose to accompany you, the truths intended to be inculcated will receive further confirmation from facts and arguments hitherto unnoticed. If the road over which you will still have to pass should in some places appear to you tedious or irksome, you will recollect that you are in quest of information on a subject the most momentous which can engage the attention of a free people, that the field through which you have to travel is in itself spacious, and that the difficulties of the journey have been unnecessarily increased by the mazes with which sophistry has beset the way. It will be my aim to remove the obstacles from your progress in as compendious a manner as it can be done, without sacrificing utility to despatch…</p><p style="text-indent: 1.5em;">  We may indeed with propriety be said to have reached almost the last stage of national humiliation. There is scarcely anything that can wound the pride or degrade the character of an independent nation which we do not experience. Are there engagements to the performance of which we are held by every tie respectable among men? These are the subjects of constant and unblushing violation. Do we owe debts to foreigners and to our own citizens contracted in a time of imminent peril for the preservation of our political existence? These remain without any proper or satisfactory provision for their discharge. Have we valuable territories and important posts in the possession of a foreign power which, by express stipulations, ought long since to have been surrendered? These are still retained, to the prejudice of our interests, not less than of our rights. Are we in a condition to resent or to repel the aggression? We have neither troops, nor treasury, nor government. Are we even in a condition to remonstrate with dignity? The just imputations on our own faith, in respect to the same treaty, ought first to be removed. Are we entitled by nature and compact to a free participation in the navigation of the Mississippi? Spain excludes us from it. Is public credit an indispensable resource in time of public danger? We seem to have abandoned its cause as desperate and irretrievable. Is commerce of importance to national wealth? Ours is at the lowest point of declension. Is respectability in the eyes of foreign powers a safeguard against foreign encroachments? The imbecility of our government even forbids them to treat with us. Our ambassadors abroad are the mere pageants of mimic sovereignty. Is a violent and unnatural decrease in the value of land a symptom of national distress? The price of improved land in most parts of the country is much lower than can be accounted for by the quantity of waste land at market, and can only be fully explained by that want of private and public confidence, which are so alarmingly prevalent among all ranks, and which have a direct tendency to depreciate property of every kind. Is private credit the friend and patron of industry? That most useful kind which relates to borrowing and lending is reduced within the narrowest limits, and this still more from an opinion of insecurity than from the scarcity of money. To shorten an enumeration of particulars which can afford neither pleasure nor instruction, it may in general be demanded, what indication is there of national disorder, poverty, and insignificance that could befall a community so peculiarly blessed with natural advantages as we are, which does not form a part of the dark catalogue of our public misfortunes?</p><p style="text-indent: 1.5em;">  This is the melancholy situation to which we have been brought by those very maxims and councils which would now deter us from adopting the proposed Constitution; and which, not content with having conducted us to the brink of a precipice, seem resolved to plunge us into the abyss that awaits us below. Here, my countrymen, impelled by every motive that ought to influence an enlightened people, let us make a firm stand for our safety, our tranquillity, our dignity, our reputation. Let us at last break the fatal charm which has too long seduced us from the paths of felicity and prosperity.</p><p style="text-indent: 1.5em;">…</p><p style="text-indent: 1.5em;">  The great and radical vice in the construction of the existing Confederation is in the principle of LEGISLATION for STATES or GOVERNMENTS, in their CORPORATE or COLLECTIVE CAPACITIES, and as contradistinguished from the INDIVIDUALS of which they consist. Though this principle does not run through all the powers delegated to the Union, yet it pervades and governs those on which the efficacy of the rest depends. Except as to the rule of appointment, the United States has an indefinite discretion to make requisitions for men and money; but they have no authority to raise either, by regulations extending to the individual citizens of America. The consequence of this is, that though in theory their resolutions concerning those objects are laws, constitutionally binding on the members of the Union, yet in practice they are mere recommendations which the States observe or disregard at their option.</p><p style="text-indent: 1.5em;">…</p><p style="text-indent: 1.5em;">  In our case, the concurrence of thirteen distinct sovereign wills is requisite, under the Confederation, to the complete execution of every important measure that proceeds from the Union. It has happened as was to have been foreseen. The measures of the Union have not been executed; the delinquencies of the States have, step by step, matured themselves to an extreme, which has, at length, arrested all the wheels of the national government, and brought them to an awful stand. Congress at this time scarcely possess the means of keeping up the forms of administration, till the States can have time to agree upon a more substantial substitute for the present shadow of a federal government. Things did not come to this desperate extremity at once. The causes which have been specified produced at first only unequal and disproportionate degrees of compliance with the requisitions of the Union. The greater deficiencies of some States furnished the pretext of example and the temptation of interest to the complying, or to the least delinquent States. Why should we do more in proportion than those who are embarked with us in the same political voyage? Why should we consent to bear more than our proper share of the common burden? These were suggestions which human selfishness could not withstand, and which even speculative men, who looked forward to remote consequences, could not, without hesitation, combat. Each State, yielding to the persuasive voice of immediate interest or convenience, has successively withdrawn its support, till the frail and tottering edifice seems ready to fall upon our heads, and to crush us beneath its ruins.</p><p style="text-indent: 1.5em;">  PUBLIUS</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/11_lp_assessment_d_from_the_federalist_papers">
+    <input type="hidden" name="_token" value="Dlfu85SiNgkclYrCfuTsamivMVlGfm7I8iSrcy7B" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/11_lp_assessment_d_from_the_federalist_papers";
+    var resetURL="/uebfa/practice/11_lp_assessment_d_from_the_federalist_papers";
+    window.onload = userScore;</script>
+
+
+<h2>FEDERALIST No. 15. The Insufficiency of the Present Confederation to Preserve the Union
+
+ATOS 11.76 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠏⠗⠊⠍⠜⠽⠀⠇⠔⠑⠀⠷⠀⠹⠔⠅⠬⠀⠙⠕⠑⠎⠀⠠⠓⠁⠍⠊⠇⠞⠕⠝<br>⠀⠞⠁⠅⠑⠀⠔⠀⠹⠀⠏⠁⠏⠻⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠮⠀⠌⠁⠞⠑⠎⠀⠷⠀⠮⠀⠠⠥⠝⠊⠕⠝⠀⠐⠺⠀⠃⠑⠌⠀⠱⠢<br>⠀⠛⠊⠧⠢⠀⠋⠗⠑⠫⠕⠍⠀⠞⠕⠀⠙⠀⠱⠁⠞⠀⠮⠽⠀⠡⠕⠕⠎⠑⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠢⠛⠇⠯⠀⠯⠀⠠⠎⠏⠁⠔⠀⠺⠊⠩⠀⠞⠕⠀⠒⠟⠥⠻⠀⠮<br>⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠑⠉⠕⠝⠕⠍⠊⠉⠁⠇⠇⠽⠀⠗<br>⠀⠹⠁⠝⠀⠍⠊⠇⠊⠞⠜⠊⠇⠽⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠮⠀⠑⠧⠊⠙⠰⠑⠀⠎⠥⠶⠑⠌⠎⠀⠞⠀⠍⠕⠌⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎<br>⠀⠜⠑⠀⠓⠁⠏⠏⠽⠀⠐⠥⠀⠸⠮⠀⠉⠥⠗⠗⠢⠞⠀⠛⠕⠧⠻⠝⠰⠞⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠮⠀⠔⠁⠃⠊⠇⠰⠽⠀⠞⠕⠀⠁⠉⠞⠀⠵⠀⠁⠀⠎⠬⠇⠑⠀⠢⠞⠰⠽<br>⠀⠺⠂⠅⠢⠎⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠄⠀⠏⠕⠎⠊⠰⠝⠀⠔<br>⠀⠮⠀⠸⠺⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠓⠁⠍⠊⠇⠞⠕⠝⠀⠍⠂⠝⠀⠃⠽⠀⠮⠀⠦⠎⠁⠉⠗⠫<br>⠀⠅⠝⠕⠞⠴⠀⠓⠑⠀⠍⠢⠰⠝⠎⠀⠔⠀⠮⠀⠋⠌⠀⠏⠜⠁⠛⠗⠁⠏⠓⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠮⠀⠓⠕⠇⠽⠀⠗⠊⠞⠑⠀⠷⠀⠍⠜⠗⠊⠁⠛⠑</label><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠮⠀⠎⠊⠍⠊⠇⠜⠰⠽⠀⠷⠀⠏⠥⠗⠏⠕⠎⠑⠀⠱⠀⠅⠑⠑⠏⠎⠀⠮<br>⠀⠌⠁⠞⠑⠎⠀⠥⠝⠊⠞⠫</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠮⠀⠏⠗⠑⠎⠻⠧⠫⠀⠞⠗⠑⠑⠀⠘⠥⠀⠱⠀⠮⠀⠋⠌<br>⠀⠠⠒⠌⠊⠞⠥⠰⠝⠁⠇⠀⠠⠒⠛⠗⠑⠎⠎⠀⠏⠕⠌⠫⠀⠭⠎<br>⠀⠙⠑⠉⠇⠜⠁⠰⠝⠎</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠮⠀⠢⠞⠁⠝⠛⠇⠑⠰⠞⠎⠀⠷⠀⠮⠀⠠⠡⠥⠗⠡⠀⠔⠀⠁⠖⠁⠊⠗⠎<br>⠀⠷⠀⠮⠀⠌⠁⠞⠑⠎</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠁⠉⠀⠮⠀⠏⠁⠎⠎⠁⠛⠑⠎⠀⠉⠊⠞⠫⠀⠁⠃⠧⠂⠀⠱⠁⠞⠀⠙⠕⠑⠎<br>⠀⠠⠓⠁⠍⠊⠇⠞⠕⠝⠀⠆⠇⠊⠑⠧⠑⠀⠞⠕⠀⠆⠀⠦⠀⠌⠗⠰⠛⠑⠌⠀⠜⠛⠥⠰⠞⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠌⠁⠞⠑⠎⠄⠀⠙⠑⠃⠞⠎⠀⠜⠑⠀⠁⠝⠀⠑⠍⠃⠜⠗⠁⠎⠎⠰⠞⠀⠞⠕<br>⠀⠮⠀⠉⠨⠞⠗⠽</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠮⠀⠝⠑⠫⠀⠿⠀⠏⠗⠊⠧⠁⠞⠑⠀⠍⠊⠇⠊⠞⠊⠁⠎⠀⠊⠎<br>⠀⠉⠇⠑⠜⠀⠋⠀⠮⠀⠌⠁⠞⠑⠀⠷⠀⠮⠀⠸⠺⠀⠔⠀⠛⠢⠻⠁⠇</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠊⠎⠀⠕⠝⠀⠮⠀⠃⠗⠔⠅⠀⠷<br>⠀⠑⠉⠕⠝⠕⠍⠊⠉⠀⠯⠀⠍⠕⠗⠁⠇⠀⠉⠕⠇⠇⠁⠏⠎⠑</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠇⠁⠉⠅⠀⠷⠀⠥⠝⠊⠋⠊⠫⠀⠏⠥⠗⠏⠕⠎⠑⠀⠁⠇⠇⠪⠎<br>⠀⠿⠑⠊⠛⠝⠀⠛⠕⠧⠻⠝⠰⠞⠎⠀⠞⠕⠀⠒⠌⠗⠁⠔⠀⠮<br>⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠁⠎⠎⠥⠍⠏⠰⠝⠀⠙⠕⠑⠎⠀⠠⠓⠁⠍⠊⠇⠞⠕⠝⠀⠑⠭⠏⠑⠉⠞⠀⠦<br>⠀⠗⠂⠙⠻⠎⠀⠞⠕⠀⠩⠜⠑⠀⠾⠀⠓⠍⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠔⠙⠊⠧⠊⠙⠥⠁⠇⠀⠋⠗⠑⠫⠕⠍⠀⠊⠎⠀⠁⠇⠺⠀⠍<br>⠀⠊⠍⠏⠕⠗⠞⠁⠝⠞⠀⠹⠁⠝⠀⠝⠁⠰⠝⠁⠇⠀⠥⠝⠰⠽</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠮⠀⠕⠝⠇⠽⠀⠺⠁⠽⠀⠞⠕⠀⠅⠑⠑⠏⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠎⠀⠔<br>⠀⠇⠔⠑⠀⠊⠎⠀⠐⠹⠀⠓⠜⠩⠀⠇⠑⠛⠊⠎⠇⠁⠰⠝</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠔⠙⠊⠧⠊⠙⠥⠁⠇⠎⠀⠞⠢⠙⠀⠞⠕⠀⠐⠺⠀⠿⠀⠸⠮⠀⠪⠝<br>⠀⠏⠥⠗⠏⠕⠎⠑⠎⠀⠗⠀⠹⠁⠝⠀⠿⠀⠮⠀⠛⠙⠀⠷⠀⠮<br>⠀⠉⠕⠍⠍⠥⠝⠰⠽</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠁⠀⠉⠢⠞⠗⠁⠇⠊⠵⠫⠀⠛⠕⠧⠻⠝⠰⠞⠀⠺⠀⠺⠗⠰⠛⠇⠽<br>⠀⠔⠋⠗⠬⠑⠀⠘⠥⠀⠮⠀⠐⠗⠎⠀⠷⠀⠮⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠠⠓⠁⠍⠊⠇⠞⠕⠝⠄⠎⠀⠏⠥⠗⠏⠕⠎⠑⠀⠔⠀⠺⠗⠊⠞⠬⠀⠹<br>⠀⠏⠁⠏⠻⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠞⠕⠀⠜⠛⠥⠑⠀⠿⠀⠁⠀⠌⠗⠰⠛⠻⠀⠉⠢⠞⠗⠁⠇⠊⠵⠫<br>⠀⠛⠕⠧⠻⠝⠰⠞⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠞⠕⠀⠥⠗⠛⠑⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠀⠌⠁⠞⠑⠎⠀⠞⠕⠀⠉⠕⠻⠉⠑<br>⠀⠑⠁⠡⠀⠕⠮⠗⠀⠔⠞⠕⠀⠏⠁⠽⠬⠀⠸⠮⠀⠙⠑⠃⠞⠎</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠞⠕⠀⠁⠏⠏⠇⠁⠥⠙⠀⠮⠀⠁⠃⠊⠇⠰⠽⠀⠷⠀⠮⠀⠹⠊⠗⠞⠑⠢<br>⠀⠌⠁⠞⠑⠎⠀⠞⠕⠀⠐⠺⠀⠞⠛⠗⠀⠿⠀⠁⠀⠥⠝⠊⠞⠫<br>⠀⠏⠥⠗⠏⠕⠎⠑</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠞⠕⠀⠜⠛⠥⠑⠀⠿⠀⠺⠑⠌⠺⠜⠙⠀⠑⠭⠏⠁⠝⠨⠝⠀⠕⠝⠀⠮<br>⠀⠐⠏⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

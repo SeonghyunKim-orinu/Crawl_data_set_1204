@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjIlMkMlMjJ4JTIyJTNBMC4zMjQzNjg5NzEzNzI0OTIlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJsaXRlcmFyeSUyRnVuaXQxNGIlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="ijJw4u2xUGyJKY89Xfj0207Iqk2r287zChh8dPni">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"ijJw4u2xUGyJKY89Xfj0207Iqk2r287zChh8dPni"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="bc263ca0-3d54-4b68-9dfe-53480a9a5326">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="bc263ca0-3d54-4b68-9dfe-53480a9a5326";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1><strong>Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9]</strong></h1>
+</header>
+
+<p>Shortforms words do not require any special braille symbol. They are simply shortened forms of common words. They follow the same guidelines as the previously taught shortform words.</p>
+<p>Guidelines:</p>
+<ul>
+<li><p>Shortform words can be used as both whole-word and part-words.</p></li>
+<li><p>Part-word usage is permitted for both compound and divided words.</p></li>
+<li><p>They can be used for proper names.</p></li>
+<li><p>Avoid using a shortform word if it would cause confusion in pronunciation.</p></li>
+</ul>
+
+<h2 id="low-bletter-t-first-letter-of-second-syllable-shortform-words">Low B/Letter T + First Letter of Second Syllable Shortform Words</h2>
+<p>The following group of shortform words are 2-cell signs. They are formed using the low "b" contraction or the letter "t" followed by the first letter of the second syllable.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 18%">
+<col style="width: 14%">
+<col style="width: 16%">
+<col style="width: 18%">
+<col style="width: 16%">
+</colgroup>
+
+<tbody><tr>
+<td><strong>Word</strong></td>
+<td><strong>Shortform</strong></td>
+<td><strong>Braille</strong></td>
+<td><strong>Word</strong></td>
+<td><strong>Shortform</strong></td>
+<td><strong>Braille</strong></td>
+</tr>
+
+
+<tr>
+<td>because</td>
+<td>(be)c</td>
+<td><span class="braille">⠆⠉</span></td>
+<td>today</td>
+<td>td</td>
+<td><span class="braille">⠞⠙</span></td>
+</tr>
+<tr>
+<td>before</td>
+<td>(be)f</td>
+<td><span class="braille">⠆⠋</span></td>
+<td>tomorrow</td>
+<td>tm</td>
+<td><span class="braille">⠞⠍</span></td>
+</tr>
+<tr>
+<td>behind</td>
+<td>(be)h</td>
+<td><span class="braille">⠆⠓</span></td>
+<td>tonight</td>
+<td>tn</td>
+<td><span class="braille">⠞⠝</span></td>
+</tr>
+<tr>
+<td>below</td>
+<td>(be)l</td>
+<td><span class="braille">⠆⠇</span></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>beneath</td>
+<td>(be)n</td>
+<td><span class="braille">⠆⠝</span></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>beside</td>
+<td>(be)s</td>
+<td><span class="braille">⠆⠎</span></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>between</td>
+<td>(be)t</td>
+<td><span class="braille">⠆⠞</span></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>beyond</td>
+<td>(be)y</td>
+<td><span class="braille">⠆⠽</span></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+
+</tbody></table>
+
+<br>
+<h2 id="examples">Examples:</h2>
+<p>Zander will arrive <span class="brlemphasis"><strong>before tomorrow</strong></span>.</p>
+<p><span class="braille">⠠⠵⠯⠻⠀⠺⠀⠜⠗⠊⠧⠑⠀</span><strong><span class="brlemphasis"><span class="braille">⠆⠋</span></span><span class="braille">⠀</span><span class="brlemphasis"><span class="braille">⠞⠍</span></span></strong><span class="braille">⠲</span></p>
+
+<p>Vegas was above and <span class="brlemphasis"><strong>beyond</strong></span>.</p>
+<p><span class="braille">⠠⠧⠑⠛⠁⠎⠀⠴⠀⠁⠃⠧⠀⠯⠀</span><span class="brlemphasis"><strong><span class="braille">⠆⠽</span></strong></span><span class="braille">⠲</span></p>
+
+<p>Sandra was <span class="brlemphasis"><strong>behind</strong></span> on the paper that was due <span class="brlemphasis"><strong>today</strong></span>.</p>
+<p><span class="braille">⠠⠁⠯⠗⠁⠀⠴⠀</span><span class="brlemphasis"><strong><span class="braille">⠆⠓</span></strong></span><span class="braille">⠀⠕⠝⠀⠮⠀⠏⠁⠏⠻⠀⠞⠀⠴⠀⠙⠥⠑⠀</span><span class="brlemphasis"><strong><span class="braille">⠞⠙</span></strong></span><span class="braille">⠲</span></p>
+
+<p>I can't go <span class="brlemphasis"><strong>tonight because</strong></span> I have to work.</p>
+<p><span class="braille">⠠⠊⠀⠉⠄⠞⠀⠛⠀</span><strong><span class="brlemphasis"><span class="braille">⠞⠝</span></span><span class="braille">⠀</span><span class="brlemphasis"><span class="braille">⠆⠉</span></span></strong><span class="braille">⠀⠠⠊⠀⠓⠀⠞⠕⠀⠐⠺⠲</span></p>
+
+<p><span class="brlemphasis"><strong>Between</strong></span> you and me, I'm bored.</p>
+<p><span class="braille">⠠</span><strong><span class="brlemphasis"><span class="braille">⠆⠞</span></span></strong><span class="braille">⠀⠽⠀⠯⠀⠍⠑⠂⠀⠠⠊⠄⠍⠀⠃⠕⠗⠫⠲</span></p>
+
+<p>Aren't <span class="brlemphasis"><strong>below</strong></span> and <span class="brlemphasis"><strong>beneath</strong></span> the same thing?</p>
+<p><span class="braille">⠠⠜⠑⠝⠄⠞⠀</span><span class="brlemphasis"><strong><span class="braille">⠆⠇</span></strong></span><span class="braille">⠀⠯⠀</span><span class="brlemphasis"><strong><span class="braille">⠆⠝</span></strong></span><span class="braille">⠀⠮⠀⠎⠁⠍⠑⠀⠹⠬⠦</span></p>
+
+<p>Look <span class="brlemphasis"><strong>beside</strong></span> the chair.</p>
+<p><span class="braille">⠠⠇⠕⠕⠅⠀</span><span class="brlemphasis"><strong><span class="braille">⠆⠎</span></strong></span><span class="braille">⠀⠮⠀⠡⠁⠊⠗⠲</span></p>
+
+<p>I have no other siblings <span class="brlemphasis"><strong>besides</strong></span> my brother.</p>
+<p><span class="braille">⠠⠊⠀⠓⠀⠝⠕⠀⠕⠮⠗⠀⠎⠊⠃⠇⠬⠎⠀</span><span class="brlemphasis"><strong><span class="braille">⠆⠎⠎</span></strong></span><span class="braille">⠀⠍⠽⠀⠃⠗⠕⠮⠗⠲</span></p>
+<p>NOTE: Notice that the shortform word <em>beside</em> (<span class="braille">⠆⠎</span>) can be used to form the word <em>besides</em> (<span class="braille">⠆⠎⠎</span>) by adding an extra letter "s."</p>
+
+    <br><br><div><a href="/uebliterary/practice/14a">Previous</a> - <a href="/uebliterary/practice/14b">Next</a></div>
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

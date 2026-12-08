@@ -1,0 +1,36 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "11",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit11",
+      "type": "lesson",
+      "section": "Unit 11 Chemistry",
+      "site_grade": 2,
+      "expected_count": 19,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=29, uncontracted표시=True",
+      "notes": "단어 수가 맞지 않아 제외 1건: 'Na + O + H = NaOH'↔⠠⠝⠁⠐⠖⠠⠕⠐⠖⠠⠓⠀⠐⠶⠀⠠⠝⠁⠠⠕ | 표 없음. site_grade 2: 본문의 'grade 1 indicators' 언급은 설명문이며 점자에 축약 사용(예: Sulfur ⠠⠎⠥⠇⠋⠥⠗, Chlorine ⠠⠡⠇⠕⠗⠔⠑의 ch·in groupsign). 화학 원소 글자는 비축약이라는 설명(UEB 5.7·화학 기술 지침)일 뿐 페이지 표시가 아님. 수식(MathML) 8쌍은 TeX로 추출."
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/11a",
+      "type": "practice",
+      "section": "Unit 11 Practice: Chemistry",
+      "site_grade": 2,
+      "expected_count": 5,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=27, label.braille=15, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 5문항 중 정답 확인된 쌍 포함 | 보기별 채점 화면 확인: choice0은 Question1~10 모두 Correct, choice1·answers(마지막 보기)는 모두 Incorrect -> 문항당 정확히 한 보기만 Correct(체크 확인). 영문→점자 객관식 Q2·Q4·Q6·Q8(정답 보기0)과 Yes/No Q7(정답 Yes)로 5쌍 확인. 쌍: Calcium: Ca / Iron (III) / $A\rightarrow B$ / Glucose = $C_{6}H_{12}O_{6}$ / $CO+{O}_{2}\rightarrow {CO}_{2}$. 질문 문구는 영문에 들어가지 않음. 스크립트 서체(UEB 9.2) 해당 없음."
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "v3 대비: lesson 19 동일(제외 1건 'Na + O + H = NaOH' 동일), practice/11a는 v3에서 skip(사용자 지시, 구 규칙)이었으나 v4는 정답 확인된 객관식 5쌍 수집(0 -> 5). 총 기대 항목 24(v3 19). Section 변화 없음.",
+  "issues": []
+}

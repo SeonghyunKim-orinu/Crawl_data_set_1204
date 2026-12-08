@@ -1,0 +1,39 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "2",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit2",
+      "type": "lesson",
+      "section": "Unit 2 Subscript and Superscript: Level Change Indicators",
+      "site_grade": 2,
+      "expected_count": 13,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=14, uncontracted표시=True",
+      "notes": "단어 수가 맞지 않아 제외 1건: 단일 수식 쌍 제외(점자가 여러 단어): '$_{6}^{14}C$'↔⠠⠉⠜⠃⠕⠝⠤⠼⠁⠙⠒⠀⠰⠢⠼⠋⠔⠼⠁⠙⠠⠉"
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/2a",
+      "type": "practice",
+      "section": "Unit 2 Practice: Level Change Indicators",
+      "site_grade": 2,
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "exclude": [
+        "⠰⠰⠭⠢⠣⠽⠔⠼⠃⠜"
+      ],
+      "signals": "form=True, Question입력=19, label.braille=9, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=True",
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 3문항 중 정답 확인된 쌍 포함; 사용자 결정으로 제외: ⠰⠰⠭⠢⠣⠽⠔⠼⠃⠜"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "v3 대비: lesson 13개로 동일(Carbon-14 단일 수식 쌍은 점자 여러 단어라 제외, $^{-}5+^{-}3$ 쌍 포함), practice/2a는 v3 skip(객관식만) -> v4 기대 2(옮겨 쓰기 Q2 x^{a+2}, Q4 x^{y^z}). 사이트 점자 grade: 'uncontracted'는 설명문(level change 해설)에만 나오고 페이지 비축약 표시가 아니므로 grade 2. practice/2a 제외 1건: 영문 legend x_{y^z}와 점자 위첨자 ⠼⠃(2)가 달라 영문·점자 내용 불일치(0장, decisions.md 기록).",
+  "issues": []
+}

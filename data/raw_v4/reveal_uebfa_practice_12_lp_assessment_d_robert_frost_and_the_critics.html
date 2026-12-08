@@ -1,0 +1,453 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjYyMDcwNTU0NDQ1MTgyNjYlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMTJfbHBfYXNzZXNzbWVudF9kX3JvYmVydF9mcm9zdF9hbmRfdGhlX2NyaXRpY3MlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="T1pPwC9ZrvM5KlFjvD34QzdyCE00v8ggWYgodtiZ">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"T1pPwC9ZrvM5KlFjvD34QzdyCE00v8ggWYgodtiZ"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="f8c2e172-0aaf-4c69-a3e3-7c386550d891">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="f8c2e172-0aaf-4c69-a3e3-7c386550d891";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Robert Frost and the Critics
+
+ATOS 12.18</h1>
+
+<p>Word Count: 919</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠗⠕⠃⠻⠞⠀⠠⠋⠗⠕⠌⠀⠯⠀⠮⠀⠠⠉⠗⠊⠞⠊⠉⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠁⠀⠠⠗⠕⠃⠻⠞⠀⠠⠇⠑⠑⠀⠠⠋⠗⠕⠌⠀⠐⠣⠠⠍⠜⠡⠀⠼⠃⠋⠂⠀⠼⠁⠓⠛⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠤⠀⠠⠚⠁⠝⠥⠜⠽⠀⠼⠃⠊⠂⠀⠼⠁⠊⠋⠉⠐⠜⠀⠴⠀⠁⠝⠀⠠⠁⠍⠻⠊⠉⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠑⠞⠲⠀⠠⠦⠀⠐⠺⠀⠴⠀⠔⠊⠞⠊⠁⠇⠇⠽⠀⠏⠥⠃⠇⠊⠩⠫⠀⠔⠀⠠⠢⠛⠇⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠋⠀⠭⠀⠴⠀⠏⠥⠃⠇⠊⠩⠫⠀⠔⠀⠠⠁⠍⠻⠊⠉⠁⠲⠀⠠⠓⠑⠀⠊⠎⠀⠓⠊⠣⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠛⠜⠙⠫⠀⠿⠀⠦⠀⠗⠂⠇⠊⠌⠊⠉⠀⠙⠑⠏⠊⠉⠰⠝⠎⠀⠷⠀⠗⠥⠗⠁⠇⠀⠇⠊⠋⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠦⠀⠉⠕⠍⠍⠯⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠝⠀⠉⠕⠇⠇⠕⠟⠥⠊⠁⠇⠀⠎⠏⠑⠑⠡⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠦⠀⠐⠺⠀⠋⠗⠑⠟⠥⠢⠞⠇⠽⠀⠑⠍⠏⠇⠕⠽⠫⠀⠎⠑⠞⠞⠬⠎⠀⠋⠀⠗⠥⠗⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠋⠑⠀⠔⠀⠠⠝⠑⠺⠀⠠⠢⠛⠇⠯⠀⠔⠀⠮⠀⠑⠜⠇⠽⠀⠞⠺⠢⠞⠊⠑⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠢⠞⠥⠗⠽⠂⠀⠥⠎⠬⠀⠮⠍⠀⠞⠕⠀⠑⠭⠁⠍⠔⠑⠀⠉⠕⠍⠏⠇⠑⠭⠀⠎⠕⠉⠊⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠏⠓⠊⠇⠕⠎⠕⠏⠓⠊⠉⠁⠇⠀⠮⠍⠑⠎⠲⠀⠠⠐⠕⠀⠷⠀⠮⠀⠍⠕⠌⠀⠏⠕⠏⠥⠇⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠉⠗⠊⠞⠊⠉⠁⠇⠇⠽⠀⠗⠑⠎⠏⠑⠉⠞⠫⠀⠠⠁⠍⠻⠊⠉⠁⠝⠀⠏⠕⠑⠞⠎⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠺⠢⠞⠊⠑⠹⠀⠉⠢⠞⠥⠗⠽⠂⠀⠠⠋⠗⠕⠌⠀⠴⠀⠓⠕⠝⠕⠗⠫⠀⠋⠗⠑⠟⠥⠢⠞⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠥⠗⠬⠀⠦⠀⠇⠊⠋⠑⠐⠞⠂⠀⠗⠉⠧⠛⠀⠋⠳⠗⠀⠠⠏⠥⠇⠊⠞⠵⠻⠀⠠⠏⠗⠊⠵⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠀⠠⠏⠕⠑⠞⠗⠽⠲⠀⠠⠓⠑⠀⠆⠉⠁⠍⠑⠀⠐⠕⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠄⠎⠀⠗⠜⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠏⠥⠃⠇⠊⠉⠀⠇⠊⠞⠻⠜⠽⠀⠋⠊⠛⠥⠗⠑⠎⠂⠀⠁⠇⠍⠀⠁⠝⠀⠜⠞⠊⠌⠊⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠌⠊⠞⠥⠰⠝⠲⠴⠀⠠⠓⠑⠀⠴⠀⠁⠺⠜⠙⠫⠀⠮⠀⠠⠒⠛⠗⠑⠎⠨⠝⠁⠇⠀⠠⠛⠕⠇⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠫⠁⠇⠀⠔⠀⠼⠁⠊⠋⠚⠀⠿⠀⠦⠀⠏⠕⠑⠞⠊⠉⠁⠇⠀⠐⠺⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠃⠀⠠⠮⠀⠏⠕⠑⠞⠸⠌⠉⠗⠊⠞⠊⠉⠀⠠⠗⠯⠁⠇⠇⠀⠠⠚⠜⠗⠑⠇⠇⠀⠷⠞⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠁⠊⠎⠫⠀⠠⠋⠗⠕⠌⠄⠎⠀⠏⠕⠑⠞⠗⠽⠀⠯⠀⠺⠗⠕⠞⠑⠂⠀⠦⠠⠗⠕⠃⠻⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠋⠗⠕⠌⠂⠀⠁⠇⠰⠛⠀⠾⠀⠠⠌⠑⠧⠢⠎⠀⠯⠀⠠⠑⠇⠊⠕⠞⠂⠀⠎⠑⠑⠍⠎⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠑⠀⠮⠀⠛⠗⠞⠑⠌⠀⠷⠀⠮⠀⠠⠁⠍⠻⠊⠉⠁⠝⠀⠏⠕⠑⠞⠎⠀⠷⠀⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠢⠞⠥⠗⠽⠲⠀⠠⠋⠗⠕⠌⠄⠎⠀⠧⠊⠗⠞⠥⠑⠎⠀⠜⠑⠀⠑⠭⠞⠗⠁⠕⠗⠙⠔⠜⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠝⠕⠀⠕⠮⠗⠀⠇⠊⠧⠬⠀⠏⠕⠑⠞⠀⠓⠁⠎⠀⠺⠗⠊⠞⠞⠢⠀⠎⠀⠺⠑⠇⠇⠀⠁⠃⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠉⠰⠝⠎⠀⠷⠀⠕⠗⠙⠔⠜⠽⠀⠍⠢⠆⠀⠦⠀⠺⠕⠝⠙⠻⠰⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠗⠁⠍⠁⠞⠊⠉⠀⠍⠕⠝⠕⠇⠕⠛⠥⠑⠎⠀⠕⠗⠀⠙⠗⠁⠍⠁⠞⠊⠉⠀⠎⠉⠢⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠑⠀⠳⠀⠷⠀⠁⠀⠅⠀⠷⠀⠏⠀⠞⠀⠋⠑⠺⠀⠏⠕⠑⠞⠎⠀⠓⠀⠸⠓⠂⠀⠯⠀⠮⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠺⠗⠊⠞⠞⠢⠀⠔⠀⠁⠀⠧⠻⠎⠑⠀⠞⠀⠥⠎⠑⠎⠂⠀⠐⠎⠐⠞⠎⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠎⠕⠇⠥⠞⠑⠀⠍⠁⠌⠻⠽⠂⠀⠮⠀⠗⠓⠽⠹⠍⠎⠀⠷⠀⠁⠉⠞⠥⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠑⠡⠲⠴⠀⠠⠓⠑⠀⠁⠇⠀⠏⠗⠁⠊⠎⠫⠀⠦⠠⠋⠗⠕⠌⠄⠎⠀⠎⠻⠊⠳⠎⠰⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠐⠕⠌⠽⠂⠴⠀⠌⠁⠞⠬⠀⠞⠀⠠⠋⠗⠕⠌⠀⠴⠀⠐⠏⠊⠉⠥⠇⠜⠇⠽⠀⠎⠅⠊⠇⠇⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠞⠀⠗⠑⠏⠗⠑⠎⠢⠞⠬⠀⠁⠀⠺⠊⠙⠑⠀⠗⠁⠝⠛⠑⠀⠷⠀⠓⠥⠍⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠻⠊⠰⠑⠀⠔⠀⠦⠀⠏⠕⠑⠍⠎⠲⠀⠠⠚⠜⠗⠑⠇⠇⠄⠎⠀⠝⠕⠞⠁⠃⠇⠑⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠋⠇⠥⠢⠞⠊⠁⠇⠀⠑⠎⠎⠁⠽⠎⠀⠕⠝⠀⠠⠋⠗⠕⠌⠀⠔⠉⠇⠥⠙⠑⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠎⠎⠁⠽⠎⠀⠦⠠⠗⠕⠃⠻⠞⠀⠠⠋⠗⠕⠌⠄⠎⠀⠠⠦⠠⠓⠕⠍⠑<br>
+⠠⠃⠥⠗⠊⠁⠇⠠⠴⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠼⠁⠊⠋⠃⠐⠜⠂⠀⠱⠀⠒⠎⠊⠌⠫⠀⠷⠀⠁⠝⠀⠑⠭⠞⠢⠙⠫⠀⠉⠇⠕⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠂⠙⠬⠀⠷⠀⠞⠀⠐⠏⠊⠉⠥⠇⠜⠀⠏⠕⠑⠍⠂⠀⠯⠀⠦⠠⠞⠕⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠁⠕⠙⠊⠉⠂⠝⠎⠴⠀⠐⠣⠼⠁⠊⠑⠃⠐⠜⠀⠔⠀⠱⠀⠠⠚⠜⠗⠑⠇⠇⠀⠙⠑⠋⠢⠙⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠋⠗⠕⠌⠀⠁⠛⠌⠀⠉⠗⠊⠞⠊⠉⠎⠀⠱⠕⠀⠸⠓⠀⠁⠒⠥⠎⠫⠀⠠⠋⠗⠕⠌⠀⠷⠀⠆⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠕⠀⠦⠞⠗⠁⠙⠊⠰⠝⠁⠇⠴⠀⠯⠀⠳⠀⠷⠀⠞⠳⠡⠀⠾⠀⠠⠍⠕⠙⠻⠝⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠕⠙⠻⠝⠊⠌⠀⠏⠕⠑⠞⠗⠽⠲⠀⠠⠔⠀⠠⠋⠗⠕⠌⠄⠎⠀⠙⠑⠋⠢⠎⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠚⠜⠗⠑⠇⠇⠀⠺⠗⠕⠞⠑⠀⠦⠮⠀⠗⠑⠛⠥⠇⠜⠀⠺⠁⠽⠎⠀⠷⠀⠇⠕⠕⠅⠬⠀⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠋⠗⠕⠌⠄⠎⠀⠏⠕⠑⠞⠗⠽⠀⠜⠑⠀⠛⠗⠕⠞⠑⠎⠟⠥⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠍⠏⠇⠊⠋⠊⠉⠁⠰⠝⠎⠂⠀⠲⠞⠕⠗⠰⠝⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠇⠎⠊⠋⠊⠉⠁⠰⠝⠎⠠⠤⠉⠕⠍⠬⠀⠞⠕⠀⠐⠅⠀⠦⠀⠏⠕⠑⠞⠗⠽⠀⠺⠑⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠳⠀⠞⠕⠀⠆⠀⠢⠳⠣⠂⠀⠔⠀⠭⠋⠂⠀⠞⠕⠀⠲⠏⠑⠇⠀⠁⠝⠽⠀⠷⠀⠮⠍⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠍⠁⠅⠑⠀⠏⠇⠁⠔⠀⠮⠀⠝⠑⠉⠑⠎⠎⠰⠽⠀⠷⠀⠋⠔⠙⠬⠀⠐⠎⠀⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠽⠀⠷⠀⠞⠁⠇⠅⠬⠀⠁⠃⠀⠦⠀⠐⠺⠲⠴⠀⠠⠯⠀⠠⠚⠜⠗⠑⠇⠇⠄⠎⠀⠉⠇⠕⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠂⠙⠬⠎⠀⠷⠀⠏⠕⠑⠍⠎⠀⠇⠀⠦⠠⠝⠑⠊⠀⠠⠳⠀⠠⠞⠕⠕⠀⠠⠋⠜⠀⠠⠝⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠔⠀⠠⠞⠕⠕⠀⠠⠙⠑⠑⠏⠴⠀⠇⠫⠀⠗⠂⠙⠻⠎⠀⠯⠀⠉⠗⠊⠞⠊⠉⠎⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠏⠻⠉⠧⠀⠍⠀⠷⠀⠮⠀⠉⠕⠍⠏⠇⠑⠭⠊⠞⠊⠑⠎⠀⠔⠀⠠⠋⠗⠕⠌⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠑⠞⠗⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠉⠀⠠⠔⠀⠁⠝⠀⠔⠞⠗⠕⠙⠥⠉⠰⠝⠀⠞⠕⠀⠠⠚⠜⠗⠑⠇⠇⠄⠎⠀⠃⠕⠕⠅⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠎⠎⠁⠽⠎⠂⠀⠠⠃⠗⠁⠙⠀⠠⠇⠑⠊⠹⠁⠥⠎⠻⠀⠝⠕⠞⠑⠎⠀⠞⠂⠀⠦⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠦⠕⠮⠗⠠⠴⠀⠠⠋⠗⠕⠌⠀⠞⠀⠠⠚⠜⠗⠑⠇⠇⠀⠲⠉⠻⠝⠫⠀⠆⠓⠀⠮<br>
+⠛⠢⠊⠁⠇⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠕⠍⠑⠎⠏⠥⠝⠀⠠⠝⠑⠺⠀⠠⠢⠛⠇⠯⠀⠗⠥⠌⠊⠉⠠⠤⠮⠀⠠⠦⠙⠜⠅⠠⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠋⠗⠕⠌⠀⠱⠕⠀⠴⠀⠙⠑⠎⠏⠻⠁⠞⠑⠂⠀⠋⠐⠗⠢⠫⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠁⠧⠑⠠⠤⠓⠁⠎⠀⠆⠉⠕⠍⠑⠀⠮⠀⠠⠋⠗⠕⠌⠀⠺⠑⠄⠧⠑⠀⠁⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠑⠜⠝⠫⠀⠞⠕⠀⠗⠑⠉⠕⠛⠝⠊⠵⠑⠂⠀⠯⠀⠮⠀⠇⠇⠤⠐⠅⠝⠀⠏⠕⠑⠍⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠚⠜⠗⠑⠇⠇⠀⠎⠬⠇⠫⠀⠳⠀⠵⠀⠉⠢⠞⠗⠁⠇⠀⠞⠕⠀⠮⠀⠠⠋⠗⠕⠌⠀⠉⠁⠝⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠝⠪⠀⠞⠕⠀⠆⠀⠋⠨⠙⠀⠔⠀⠍⠕⠌⠀⠁⠝⠹⠕⠇⠕⠛⠊⠑⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠙⠀⠠⠊⠝⠀⠼⠃⠚⠚⠉⠂⠀⠮⠀⠉⠗⠊⠞⠊⠉⠀⠠⠡⠜⠇⠑⠎⠀⠠⠍⠉⠠⠛⠗⠁⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠕⠞⠫⠀⠞⠀⠉⠗⠊⠞⠊⠉⠁⠇⠀⠧⠊⠑⠺⠎⠀⠕⠝⠀⠠⠋⠗⠕⠌⠄⠎⠀⠏⠕⠑⠞⠗⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠀⠡⠁⠝⠛⠫⠀⠕⠧⠻⠀⠮⠀⠽⠑⠜⠎⠀⠐⠣⠵⠀⠓⠁⠎⠀⠦⠀⠏⠥⠃⠇⠊⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠁⠛⠑⠐⠜⠲⠀⠠⠔⠀⠁⠝⠀⠜⠞⠊⠉⠇⠑⠀⠉⠁⠇⠇⠫⠀⠦⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠧⠊⠉⠊⠎⠎⠊⠞⠥⠙⠑⠎⠀⠷⠀⠠⠇⠊⠞⠻⠜⠽⠀⠠⠗⠑⠏⠥⠞⠁⠰⠝⠂⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠉⠠⠛⠗⠁⠹⠀⠺⠗⠕⠞⠑⠂⠀⠦⠠⠗⠕⠃⠻⠞⠀⠠⠋⠗⠕⠌⠀⠲⠲⠲⠀⠁⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠞⠀⠷⠀⠦⠀⠙⠂⠹⠀⠔⠀⠼⠁⠊⠋⠉⠀⠴⠀⠛⠢⠻⠁⠇⠇⠽⠀⠒⠎⠊⠙⠻⠫⠀⠞⠕⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠠⠝⠑⠺⠀⠠⠢⠛⠇⠯⠀⠋⠕⠇⠅⠊⠑⠀⠲⠲⠲⠀⠠⠔⠀⠼⠁⠊⠛⠛⠂⠀⠮⠀⠹⠊⠗⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠕⠇⠥⠍⠑⠀⠷⠀⠠⠇⠁⠺⠗⠨⠑⠀⠠⠹⠕⠍⠏⠎⠕⠝⠄⠎⠀⠃⠊⠕⠛⠗⠁⠏⠓⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠶⠑⠌⠫⠀⠞⠀⠠⠋⠗⠕⠌⠀⠴⠀⠁⠀⠍⠡⠀⠝⠁⠌⠊⠻⠀⠏⠊⠑⠉⠑⠀⠷⠀⠐⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠁⠝⠀⠁⠝⠽⠐⠕⠀⠸⠓⠀⠊⠍⠁⠛⠔⠫⠆⠀⠁⠀⠋⠑⠺⠀⠽⠑⠜⠎⠀⠇⠁⠞⠻⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠁⠝⠅⠎⠀⠞⠕⠀⠮⠀⠗⠑⠁⠏⠏⠗⠁⠊⠎⠁⠇⠀⠷⠀⠉⠗⠊⠞⠊⠉⠎⠀⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠺⠊⠇⠇⠊⠁⠍⠀⠰⠠⠓⠲⠀⠠⠏⠗⠊⠞⠡⠜⠙⠀⠯⠀⠠⠓⠜⠕⠇⠙⠀⠠⠃⠇⠕⠕⠍⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠐⠽⠻⠀⠏⠕⠑⠞⠎⠀⠇⠀⠠⠚⠕⠎⠑⠏⠓⠀⠠⠃⠗⠕⠙⠎⠅⠽⠂⠀⠓⠑⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠳⠝⠉⠫⠀⠃⠁⠉⠅⠀⠁⠛⠂⠀⠹⠀⠐⠞⠀⠵⠀⠁⠀⠃⠇⠂⠅⠀⠯⠀⠥⠝⠿⠛⠊⠧⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠕⠙⠻⠝⠊⠌⠲⠴⠀⠠⠔⠀⠠⠮⠀⠠⠝⠕⠗⠞⠕⠝⠀⠠⠁⠝⠹⠕⠇⠕⠛⠽⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠕⠙⠻⠝⠀⠠⠏⠕⠑⠞⠗⠽⠂⠀⠫⠊⠞⠕⠗⠎⠀⠠⠗⠊⠡⠜⠙⠀⠠⠑⠇⠇⠍⠁⠝⠝⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠗⠕⠃⠻⠞⠀⠠⠕⠄⠠⠉⠇⠁⠊⠗⠀⠉⠕⠍⠏⠜⠫⠀⠯⠀⠒⠞⠗⠁⠌⠫⠀⠠⠋⠗⠕⠌⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠊⠟⠥⠑⠀⠌⠽⠇⠑⠀⠞⠕⠀⠮⠀⠐⠺⠀⠷⠀⠮⠀⠏⠕⠑⠞⠀⠠⠫⠺⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠜⠇⠬⠞⠕⠝⠀⠠⠗⠕⠃⠔⠎⠕⠝⠀⠎⠔⠉⠑⠀⠮⠽⠀⠃⠕⠹⠀⠋⠗⠑⠟⠥⠢⠞⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠎⠫⠀⠠⠝⠑⠺⠀⠠⠢⠛⠇⠯⠀⠎⠑⠞⠞⠬⠎⠀⠿⠀⠸⠮⠀⠏⠕⠑⠍⠎⠲⠀⠠⠓⠪⠐⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠽⠀⠌⠁⠞⠑⠀⠞⠀⠠⠋⠗⠕⠌⠄⠎⠀⠏⠕⠑⠞⠗⠽⠀⠴⠀⠦⠇⠑⠎⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠨⠣⠒⠎⠉⠊⠳⠎⠇⠽⠨⠜⠀⠇⠊⠞⠻⠜⠽⠴⠀⠯⠀⠞⠀⠹⠀⠴⠀⠏⠕⠎⠎⠊⠃⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠥⠑⠀⠞⠕⠀⠮⠀⠔⠋⠇⠥⠰⠑⠀⠷⠀⠠⠢⠛⠇⠊⠩⠀⠯⠀⠠⠊⠗⠊⠩⠀⠺⠗⠊⠞⠻⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠀⠠⠹⠕⠍⠁⠎⠀⠠⠓⠜⠙⠽⠀⠯⠀⠠⠺⠲⠠⠃⠲⠀⠠⠽⠂⠞⠎⠲⠀⠠⠮⠽⠀⠝⠕⠞⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠀⠠⠋⠗⠕⠌⠄⠎⠀⠏⠕⠑⠍⠎⠀⠦⠩⠪⠀⠁⠀⠎⠥⠒⠑⠎⠎⠰⠇⠀⠌⠗⠊⠧⠬⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠞⠞⠻⠀⠉⠕⠇⠇⠕⠟⠥⠊⠁⠇⠊⠎⠍⠴⠀⠯⠀⠁⠇⠺⠀⠞⠗⠽⠀⠞⠕⠀⠗⠑⠍⠁⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠪⠝⠀⠞⠕⠀⠑⠜⠹⠂⠀⠱⠊⠇⠑⠀⠁⠞⠀⠮⠀⠎⠁⠍⠑⠀⠐⠞⠀⠥⠎⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠁⠙⠊⠰⠝⠁⠇⠀⠿⠍⠎⠀⠙⠑⠎⠏⠊⠞⠑⠀⠮⠀⠞⠗⠢⠙⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠑⠞⠗⠽⠀⠞⠪⠜⠙⠎⠀⠋⠗⠑⠑⠀⠧⠻⠎⠑⠀⠱⠀⠠⠋⠗⠕⠌⠀⠋⠁⠍⠳⠎⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠙⠀⠴⠀⠦⠠⠦⠇⠀⠏⠇⠁⠽⠬⠀⠞⠢⠝⠊⠎⠀⠾⠳⠞⠀⠁⠀⠝⠑⠞⠲⠠⠴⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠑⠀⠠⠔⠀⠏⠗⠕⠧⠊⠙⠬⠀⠁⠝⠀⠕⠧⠻⠧⠊⠑⠺⠀⠷⠀⠠⠋⠗⠕⠌⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠽⠇⠑⠂⠀⠮⠀⠠⠏⠕⠑⠞⠗⠽⠀⠠⠋⠨⠙⠁⠰⠝⠀⠍⠁⠅⠑⠎⠀⠮⠀⠎⠁⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠔⠞⠂⠀⠏⠇⠁⠉⠬⠀⠠⠋⠗⠕⠌⠄⠎⠀⠐⠺⠀⠦⠁⠞⠀⠮⠀⠉⠗⠕⠎⠎⠗⠕⠁⠙⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠝⠔⠑⠞⠑⠢⠹⠤⠉⠢⠞⠥⠗⠽⠀⠠⠁⠍⠻⠊⠉⠁⠝⠀⠏⠕⠑⠞⠗⠽⠀⠨⠣⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠛⠜⠙⠀⠞⠕⠀⠦⠀⠥⠎⠑⠀⠷⠀⠞⠗⠁⠙⠊⠰⠝⠁⠇⠀⠿⠍⠎⠨⠜⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠕⠙⠻⠝⠊⠎⠍⠀⠨⠣⠾⠀⠦⠀⠥⠎⠑⠀⠷⠀⠊⠙⠊⠕⠍⠁⠞⠊⠉⠀⠇⠁⠝⠛⠥⠁⠛⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠕⠗⠙⠔⠜⠽⠂⠀⠐⠑⠽⠐⠙⠀⠎⠥⠃⠚⠑⠉⠞⠀⠍⠁⠞⠞⠻⠨⠜⠲⠴⠀⠠⠮⠽⠀⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠕⠞⠑⠀⠞⠀⠠⠋⠗⠕⠌⠀⠆⠇⠊⠑⠧⠫⠀⠞⠀⠦⠮⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠇⠋⠤⠊⠍⠏⠕⠎⠫⠀⠗⠑⠌⠗⠊⠉⠰⠝⠎⠀⠷⠀⠍⠑⠞⠻⠀⠔⠀⠿⠍⠴⠀⠴⠀⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠇⠏⠰⠇⠀⠹⠁⠝⠀⠓⠜⠍⠰⠇⠀⠆⠉⠀⠓⠑⠀⠉⠙⠀⠋⠕⠉⠥⠎⠀⠕⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠞⠢⠞⠀⠷⠀⠦⠀⠏⠕⠑⠍⠎⠀⠔⠌⠂⠙⠀⠷⠀⠒⠉⠻⠝⠬⠀⠓⠍⠋⠀⠾⠀⠉⠗⠂⠞⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠔⠝⠕⠧⠁⠞⠊⠧⠑⠴⠀⠝⠑⠺⠀⠧⠻⠎⠑⠀⠿⠍⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠋⠀⠠⠔⠀⠠⠒⠞⠑⠍⠏⠕⠗⠜⠽⠀⠠⠇⠊⠞⠻⠜⠽⠀⠠⠉⠗⠊⠞⠊⠉⠊⠎⠍⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠫⠊⠞⠕⠗⠎⠀⠌⠁⠞⠑⠀⠞⠀⠦⠠⠋⠗⠕⠌⠄⠎⠀⠃⠑⠌⠀⠐⠺⠀⠑⠭⠏⠇⠕⠗⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠥⠝⠙⠁⠰⠞⠁⠇⠀⠐⠟⠎⠀⠷⠀⠑⠭⠊⠌⠰⠑⠂⠀⠙⠑⠏⠊⠉⠞⠬⠀⠾⠀⠡⠊⠇⠇⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠜⠅⠰⠎⠀⠮⠀⠇⠐⠕⠇⠊⠰⠎⠀⠷⠀⠮⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠀⠔⠀⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠙⠊⠖⠻⠢⠞⠀⠥⠝⠊⠧⠻⠎⠑⠲⠴⠀⠠⠮⠀⠉⠗⠊⠞⠊⠉⠀⠰⠠⠞⠲⠀⠰⠠⠅⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠱⠊⠏⠏⠇⠑⠀⠋⠕⠉⠥⠎⠫⠀⠔⠀⠕⠝⠀⠹⠀⠃⠇⠂⠅⠰⠎⠀⠔⠀⠠⠋⠗⠕⠌⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠺⠂⠀⠌⠁⠞⠬⠀⠞⠀⠦⠊⠝⠀⠍⠡⠀⠷⠀⠦⠀⠐⠺⠂⠀⠐⠏⠊⠉⠥⠇⠜⠇⠽⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠝⠕⠗⠹⠀⠷⠀⠠⠃⠕⠌⠕⠝⠂⠀⠦⠀⠓⠜⠩⠑⠌⠀⠃⠕⠕⠅⠂⠀⠓⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠍⠏⠓⠁⠎⠊⠵⠑⠎⠀⠮⠀⠙⠜⠅⠀⠃⠁⠉⠅⠛⠗⠨⠙⠀⠷⠀⠇⠊⠋⠑⠀⠔⠀⠗⠥⠗⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠝⠑⠺⠀⠠⠢⠛⠇⠯⠂⠀⠾⠀⠭⠎⠀⠙⠑⠛⠢⠻⠁⠰⠝⠀⠷⠞⠢⠀⠎⠔⠅⠬⠀⠔⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠞⠁⠇⠀⠍⠁⠙⠰⠎⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠼⠛⠀⠠⠔⠀⠩⠜⠏⠀⠒⠞⠗⠁⠌⠂⠀⠮⠀⠋⠨⠙⠬⠀⠏⠥⠃⠇⠊⠩⠻⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠫⠊⠞⠕⠗⠀⠷⠀⠠⠏⠕⠑⠞⠗⠽⠂⠀⠠⠓⠜⠗⠊⠑⠞⠀⠠⠍⠕⠝⠗⠕⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠍⠏⠓⠁⠎⠊⠵⠫⠀⠮⠀⠋⠕⠇⠅⠎⠽⠀⠠⠝⠑⠺⠀⠠⠢⠛⠇⠯⠀⠏⠻⠎⠕⠝⠁⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠡⠎⠀⠔⠀⠠⠋⠗⠕⠌⠄⠎⠀⠐⠺⠂⠀⠺⠗⠊⠞⠬⠀⠞⠀⠦⠏⠻⠓⠀⠝⠕⠀⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠑⠞⠀⠔⠀⠳⠗⠀⠓⠊⠌⠕⠗⠽⠀⠓⠁⠎⠀⠏⠥⠞⠀⠮⠀⠃⠑⠌⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠽⠁⠝⠅⠑⠑⠀⠸⠎⠀⠔⠞⠕⠀⠁⠀⠃⠕⠕⠅⠀⠎⠀⠉⠕⠍⠏⠇⠑⠞⠑⠇⠽⠲⠴⠀⠠⠩⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠕⠞⠑⠎⠀⠦⠀⠋⠗⠑⠟⠥⠢⠞⠀⠥⠎⠑⠀⠷⠀⠗⠥⠗⠁⠇⠀⠎⠑⠞⠞⠬⠎⠀⠯⠀⠋⠜⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠋⠑⠂⠀⠯⠀⠩⠑⠀⠇⠊⠅⠑⠎⠀⠞⠀⠔⠀⠘⠮⠀⠏⠕⠑⠍⠎⠂⠀⠠⠋⠗⠕⠌⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠕⠌⠀⠔⠞⠻⠑⠌⠫⠀⠔⠀⠦⠩⠪⠬⠀⠮⠀⠓⠥⠍⠁⠝⠀⠗⠑⠁⠉⠰⠝⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠁⠞⠥⠗⠑⠄⠎⠀⠏⠗⠕⠉⠑⠎⠎⠑⠎⠲⠴⠀⠠⠩⠑⠀⠁⠇⠀⠝⠕⠞⠑⠎⠀⠞⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠊⠇⠑⠀⠠⠋⠗⠕⠌⠄⠎⠀⠝⠜⠗⠁⠞⠊⠧⠑⠂⠀⠐⠡⠤⠃⠁⠎⠫⠀⠏⠕⠑⠍⠎⠀⠜⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠞⠢⠀⠎⠁⠞⠊⠗⠊⠉⠁⠇⠂⠀⠠⠋⠗⠕⠌⠀⠁⠇⠺⠀⠓⠁⠎⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠎⠽⠍⠏⠁⠮⠞⠊⠉⠀⠓⠥⠍⠕⠗⠴⠀⠞⠪⠜⠙⠎⠀⠦⠀⠎⠥⠃⠚⠑⠉⠞⠎⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(919)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_d_robert_frost_and_the_critics.brl', ',rob]t ,fro/ &amp; ! ,critics~  ,s\\rce3 ,wikip$ia~  #a ,rob]t ,lee ,fro/ &quot;&lt;,m&gt;* #bf1 #ahgd~,- ,janu&gt;y #bi1 #aifc&quot;&gt; 0 an ,am]ican~poet4 ,8 &quot;w 0 9itially publi%$ 9 ,5gl&amp;~2f x 0 publi%$ 9 ,am]ica4 ,he is hi&lt;ly~reg&gt;d$ = 8 r1li/ic depic;ns ( rural life~&amp; 8 comm&amp; ( ,am]ican colloquial spee*4~,8 &quot;w frequ5tly employ$ sett+s f rural~life 9 ,new ,5gl&amp; 9 ! e&gt;ly tw5tie?~c5tury1 us+ !m to exam9e complex social~&amp; philosophical !mes4 ,&quot;o ( ! mo/ popul&gt;~&amp; critically respect$ ,am]ican poets ( !~tw5tie? c5tury1 ,fro/ 0 honor$ frequ5tly~dur+ 8 life&quot;t1 rcvg f\\r ,pulitz] ,prizes~= ,poetry4 ,he 2came &quot;o ( ,am]ica\'s r&gt;e~8public lit]&gt;y figures1 alm an &gt;ti/ic~9/itu;n40 ,he 0 aw&gt;d$ ! ,3gres.nal ,gold~,m$al 9 #aifj = 8 poetical &quot;ws4~  #b ,! poet_/critic ,r&amp;all ,j&gt;rell (t5~prais$ ,fro/\'s poetry &amp; wrote1 8,rob]t~,fro/1 al;g ) ,/ev5s &amp; ,eliot1 seems to~me ! grte/ ( ! ,am]ican poets ( ?~c5tury4 ,fro/\'s virtues &gt;e extraord9&gt;y4~,no o!r liv+ poet has writt5 s well ab !~ac;ns ( ord9&gt;y m52 8 wond];l          ~dramatic monologues or dramatic sc5es~come \\ ( a k ( p t few poets h _h1 &amp; !y~&gt;e writt5 9 a v]se t uses1 &quot;s&quot;ts )~absolute ma/]y1 ! rhy?ms ( actual~spee*40 ,he al prais$ 8,fro/\'s s]i\\s;s &amp;~h&quot;o/y10 /at+ t ,fro/ 0 &quot;picul&gt;ly skill$~at repres5t+ a wide range ( human~exp]i;e 9 8 poems4 ,j&gt;rell\'s notable &amp;~9flu5tial essays on ,fro/ 9clude !~essays 8,rob]t ,fro/\'s ,8,home ,burial,00~&quot;&lt;#aifb&quot;&gt;1 : 3si/$ ( an ext5d$ close~r1d+ ( t &quot;picul&gt; poem1 &amp; 8,to ,!~,laodic1ns0 &quot;&lt;#aieb&quot;&gt; 9 : ,j&gt;rell def5d$~,fro/ ag/ critics :o _h a3us$ ,fro/ ( 2+~too 8tradi;nal0 &amp; \\ ( t\\* ) ,mod]n or~,mod]ni/ poetry4 ,9 ,fro/\'s def5se1~,j&gt;rell wrote 8! regul&gt; ways ( look+ at~,fro/\'s poetry &gt;e grotesque~simplifica;ns1 4tor;ns1~falsifica;ns,-com+ to &quot;k 8 poetry well~&quot;\\ to 2 5\\&lt;1 9 xf1 to 4pel any ( !m1 &amp;~to make pla9 ! necess;y ( f9d+ &quot;s o!r~way ( talk+ ab 8 &quot;w40 ,&amp; ,j&gt;rell\'s close~r1d+s ( poems l 8,nei ,\\ ,too ,f&gt; ,nor~,9 ,too ,deep0 l$ r1d]s &amp; critics     ~to p]cv m ( ! complexities 9 ,fro/\'s~poetry4~  #c ,9 an 9troduc;n to ,j&gt;rell\'s book (~essays1 ,brad ,lei?aus] notes t1 8!~,8o!r,0 ,fro/ t ,j&gt;rell 4c]n$ 2h ! g5ial1~homespun ,new ,5gl&amp; ru/ic,-! ,8d&gt;k,0~,fro/ :o 0 desp]ate1 f&quot;r5$1 &amp;~brave,-has 2come ! ,fro/ we\'ve all~le&gt;n$ to recognize1 &amp; ! ll-&quot;kn poems~,j&gt;rell s+l$ \\ z c5tral to ! ,fro/ canon~&gt;e n[ to 2 f.d 9 mo/ an?ologies40~  #d ,in #bjjc1 ! critic ,*&gt;les ,mc,gra?~not$ t critical views on ,fro/\'s poetry~h *ang$ ov] ! ye&gt;s &quot;&lt;z has 8 public~image&quot;&gt;4 ,9 an &gt;ticle call$ 8,!~,vicissitudes ( ,lit]&gt;y ,reputa;n10~,mc,gra? wrote1 8,rob]t ,fro/ 444 at !~&quot;t ( 8 d1? 9 #aifc 0 g5]ally 3sid]$ to 2~a ,new ,5gl&amp; folkie 444 ,9 #aigg1 ! ?ird~volume ( ,lawr.e ,?ompson\'s biography~su7e/$ t ,fro/ 0 a m* na/i] piece ( &quot;w~?an any&quot;o _h imag9$2 a few ye&gt;s lat]1~?anks to ! reappraisal ( critics l~,william ;,h4 ,prit*&gt;d &amp; ,h&gt;old ,bloom &amp;~( &quot;y] poets l ,joseph ,brodsky1 he    ~b\\nc$ back ag1 ? &quot;t z a bl1k &amp; un=giv+~mod]ni/40 ,9 ,! ,norton ,an?ology (~,mod]n ,poetry1 $itors ,ri*&gt;d ,ellmann &amp;~,rob]t ,o\',clair comp&gt;$ &amp; 3tra/$ ,fro/\'s~unique /yle to ! &quot;w ( ! poet ,$w9~,&gt;l+ton ,rob9son s9ce !y bo? frequ5tly~us$ ,new ,5gl&amp; sett+s = _! poems4 ,h[&quot;e1~!y /ate t ,fro/\'s poetry 0 8less~.&lt;3sci\\sly.&gt; lit]&gt;y0 &amp; t ? 0 possibly~due to ! 9flu;e ( ,5gli% &amp; ,iri% writ]s~l ,?omas ,h&gt;dy &amp; ,w4,b4 ,y1ts4 ,!y note~t ,fro/\'s poems 8%[ a su3ess;l /riv+ =~utt] colloquialism0 &amp; alw try to rema9~d[n to e&gt;?1 :ile at ! same &quot;t us+~tradi;nal =ms despite ! tr5d ( ,am]ican~poetry t[&gt;ds free v]se : ,fro/ fam\\sly~sd 0 8,8l play+ t5nis )\\t a net4,00~  #e ,9 provid+ an ov]view ( ,fro/\'s~/yle1 ! ,poetry ,f.da;n makes ! same~po9t1 plac+ ,fro/\'s &quot;w 8at ! crossroads~( n9ete5?-c5tury ,am]ican poetry .&lt;)~reg&gt;d to 8 use ( tradi;nal =ms.&gt; &amp;~mod]nism .&lt;) 8 use ( idiomatic language~&amp; ord9&gt;y1 &quot;ey&quot;d subject matt].&gt;40 ,!y al~note t ,fro/ 2liev$ t 8!              ~self-impos$ re/ric;ns ( met] 9 =m0 0 m~help;l ?an h&gt;m;l 2c he cd focus on !~3t5t ( 8 poems 9/1d ( 3c]n+ hmf ) cr1t+~89novative0 new v]se =ms4~  #f ,9 ,3tempor&gt;y ,lit]&gt;y ,criticism1 !~$itors /ate t 8,fro/\'s be/ &quot;w explores~funda;tal &quot;qs ( exi/;e1 depict+ ) *ill+~/&gt;k;s ! l&quot;oli;s ( ! 9dividual 9 an~9di6]5t univ]se40 ,! critic ;,t4 ;,k4~,:ipple focus$ 9 on ? bl1k;s 9 ,fro/\'s~&quot;w1 /at+ t 8in m* ( 8 &quot;w1 &quot;picul&gt;ly 9~,nor? ( ,bo/on1 8 h&gt;%e/ book1 he~emphasizes ! d&gt;k backgr.d ( life 9 rural~,new ,5gl&amp;1 ) xs deg5]a;n (t5 s9k+ 9to~total mad;s40~  #g ,9 %&gt;p 3tra/1 ! f.d+ publi%] &amp;~$itor ( ,poetry1 ,h&gt;riet ,monroe1~emphasiz$ ! folksy ,new ,5gl&amp; p]sona &amp;~&quot;*s 9 ,fro/\'s &quot;w1 writ+ t 8p]h no o!r~poet 9 \\r hi/ory has put ! be/ ( !~,yankee _s 9to a book s completely40 ,%e~notes 8 frequ5t use ( rural sett+s &amp; f&gt;m~life1 &amp; %e likes t 9 ^! poems1 ,fro/ is~mo/ 9t]e/$ 9 8%[+ ! human reac;n to~nature\'s processes40 ,%e al notes t   ~:ile ,fro/\'s n&gt;rative1 &quot;*-bas$ poems &gt;e~(t5 satirical1 ,fro/ alw has a~8sympa!tic humor0 t[&gt;ds 8 subjects4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_d_robert_frost_and_the_critics.txt', 'Robert Frost and the Critics~  Source: Wikipedia~  1 Robert Lee Frost (March 26, 1874 – January 29, 1963) was an American poet. His work was initially published in England before it was published in America. He is highly regarded for his realistic depictions of rural life and his command of American colloquial speech. His work frequently employed settings from rural life in New England in the early twentieth century, using them to examine complex social and philosophical themes. One of the most popular and critically respected American poets of the twentieth century, Frost was honored frequently during his lifetime, receiving four Pulitzer Prizes for Poetry. He became one of America\'s rare &quot;public literary figures, almost an artistic institution.&quot; He was awarded the Congressional Gold Medal in 1960 for his poetical works.~  2 The poet/critic Randall Jarrell often praised Frost\'s poetry and wrote, &quot;Robert Frost, along with Stevens and Eliot, seems to me the greatest of the American poets of this century. Frost\'s virtues are extraordinary. No other living poet has written so well about the actions of ordinary men; his wonderful dramatic monologues or dramatic scenes come out of a knowledge of people that few poets have had, and they are written in a verse that uses, sometimes with absolute mastery, the rhythms of actual speech.&quot; He also praised &quot;Frost\'s seriousness and honesty,&quot; stating that Frost was particularly skilled at representing a wide range of human experience in his poems. Jarrell\'s notable and influential essays on Frost include the essays &quot;Robert Frost\'s \'Home Burial\'&quot; (1962), which consisted of an extended close reading of that particular poem, and &quot;To The Laodiceans&quot; (1952) in which Jarrell defended Frost against critics who had accused Frost of being too &quot;traditional&quot; and out of touch with Modern or Modernist poetry. In Frost\'s defense, Jarrell wrote &quot;the regular ways of looking at Frost\'s poetry are grotesque simplifications, distortions, falsifications—coming to know his poetry well ought to be enough, in itself, to dispel any of them, and to make plain the necessity of finding some other way of talking about his work.&quot; And Jarrell\'s close readings of poems like &quot;Neither Out Too Far Nor In Too Deep&quot; led readers and critics to perceive more of the complexities in Frost\'s poetry.~  3 In an introduction to Jarrell\'s book of essays, Brad Leithauser notes that, &quot;the \'other\' Frost that Jarrell discerned behind the genial, homespun New England rustic—the \'dark\' Frost who was desperate, frightened, and brave—has become the Frost we\'ve all learned to recognize, and the little-known poems Jarrell singled out as central to the Frost canon are now to be found in most anthologies.&quot;~  4 In 2003, the critic Charles McGrath noted that critical views on Frost\'s poetry have changed over the years (as has his public image). In an article called &quot;The Vicissitudes of Literary Reputation,&quot; McGrath wrote, &quot;Robert Frost ... at the time of his death in 1963 was generally considered to be a New England folkie ... In 1977, the third volume of Lawrance Thompson\'s biography suggested that Frost was a much nastier piece of work than anyone had imagined; a few years later, thanks to the reappraisal of critics like William H. Pritchard and Harold Bloom and of younger poets like Joseph Brodsky, he bounced back again, this time as a bleak and unforgiving modernist.&quot; In The Norton Anthology of Modern Poetry, editors Richard Ellmann and Robert O\'Clair compared and contrasted Frost\'s unique style to the work of the poet Edwin Arlington Robinson since they both frequently used New England settings for their poems. However, they state that Frost\'s poetry was &quot;less [consciously] literary&quot; and that this was possibly due to the influence of English and Irish writers like Thomas Hardy and W.B. Yeats. They note that Frost\'s poems &quot;show a successful striving for utter colloquialism&quot; and always try to remain down to earth, while at the same time using traditional forms despite the trend of American poetry towards free verse which Frost famously said was &quot;\'like playing tennis without a net.\'&quot;~  5 In providing an overview of Frost\'s style, the Poetry Foundation makes the same point, placing Frost\'s work &quot;at the crossroads of nineteenth-century American poetry [with regard to his use of traditional forms] and modernism [with his use of idiomatic language and ordinary, everyday subject matter].&quot; They also note that Frost believed that &quot;the self-imposed restrictions of meter in form&quot; was more helpful than harmful because he could focus on the content of his poems instead of concerning himself with creating &quot;innovative&quot; new verse forms.~  6 In Contemporary Literary Criticism, the editors state that &quot;Frost\'s best work explores fundamental questions of existence, depicting with chilling starkness the loneliness of the individual in an indifferent universe.&quot; The critic T. K. Whipple focused in on this bleakness in Frost\'s work, stating that &quot;in much of his work, particularly in North of Boston, his harshest book, he emphasizes the dark background of life in rural New England, with its degeneration often sinking into total madness.&quot;~  7 In sharp contrast, the founding publisher and editor of Poetry, Harriet Monroe, emphasized the folksy New England persona and characters in Frost\'s work, writing that &quot;perhaps no other poet in our history has put the best of the Yankee spirit into a book so completely.&quot; She notes his frequent use of rural settings and farm life, and she likes that in these poems, Frost is most interested in &quot;showing the human reaction to nature\'s processes.&quot; She also notes that while Frost\'s narrative, character-based poems are often satirical, Frost always has a &quot;sympathetic humor&quot; towards his subjects.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible active">Answers</button>
+<div class="colcontent" style="display: block;">
+<p>Robert Frost and the Critics</p><p style="text-indent: 1.5em;">  Source: Wikipedia</p><p style="text-indent: 1.5em;">  1 Robert Lee Frost (March 26, 1874 – January 29, 1963) was an American poet. His work was initially published in England before it was published in America. He is highly regarded for his realistic depictions of rural life and his command of American colloquial speech. His work frequently employed settings from rural life in New England in the early twentieth century, using them to examine complex social and philosophical themes. One of the most popular and critically respected American poets of the twentieth century, Frost was honored frequently during his lifetime, receiving four Pulitzer Prizes for Poetry. He became one of America's rare "public literary figures, almost an artistic institution." He was awarded the Congressional Gold Medal in 1960 for his poetical works.</p><p style="text-indent: 1.5em;">  2 The poet/critic Randall Jarrell often praised Frost's poetry and wrote, "Robert Frost, along with Stevens and Eliot, seems to me the greatest of the American poets of this century. Frost's virtues are extraordinary. No other living poet has written so well about the actions of ordinary men; his wonderful dramatic monologues or dramatic scenes come out of a knowledge of people that few poets have had, and they are written in a verse that uses, sometimes with absolute mastery, the rhythms of actual speech." He also praised "Frost's seriousness and honesty," stating that Frost was particularly skilled at representing a wide range of human experience in his poems. Jarrell's notable and influential essays on Frost include the essays "Robert Frost's 'Home Burial'" (1962), which consisted of an extended close reading of that particular poem, and "To The Laodiceans" (1952) in which Jarrell defended Frost against critics who had accused Frost of being too "traditional" and out of touch with Modern or Modernist poetry. In Frost's defense, Jarrell wrote "the regular ways of looking at Frost's poetry are grotesque simplifications, distortions, falsifications—coming to know his poetry well ought to be enough, in itself, to dispel any of them, and to make plain the necessity of finding some other way of talking about his work." And Jarrell's close readings of poems like "Neither Out Too Far Nor In Too Deep" led readers and critics to perceive more of the complexities in Frost's poetry.</p><p style="text-indent: 1.5em;">  3 In an introduction to Jarrell's book of essays, Brad Leithauser notes that, "the 'other' Frost that Jarrell discerned behind the genial, homespun New England rustic—the 'dark' Frost who was desperate, frightened, and brave—has become the Frost we've all learned to recognize, and the little-known poems Jarrell singled out as central to the Frost canon are now to be found in most anthologies."</p><p style="text-indent: 1.5em;">  4 In 2003, the critic Charles McGrath noted that critical views on Frost's poetry have changed over the years (as has his public image). In an article called "The Vicissitudes of Literary Reputation," McGrath wrote, "Robert Frost ... at the time of his death in 1963 was generally considered to be a New England folkie ... In 1977, the third volume of Lawrance Thompson's biography suggested that Frost was a much nastier piece of work than anyone had imagined; a few years later, thanks to the reappraisal of critics like William H. Pritchard and Harold Bloom and of younger poets like Joseph Brodsky, he bounced back again, this time as a bleak and unforgiving modernist." In The Norton Anthology of Modern Poetry, editors Richard Ellmann and Robert O'Clair compared and contrasted Frost's unique style to the work of the poet Edwin Arlington Robinson since they both frequently used New England settings for their poems. However, they state that Frost's poetry was "less [consciously] literary" and that this was possibly due to the influence of English and Irish writers like Thomas Hardy and W.B. Yeats. They note that Frost's poems "show a successful striving for utter colloquialism" and always try to remain down to earth, while at the same time using traditional forms despite the trend of American poetry towards free verse which Frost famously said was "'like playing tennis without a net.'"</p><p style="text-indent: 1.5em;">  5 In providing an overview of Frost's style, the Poetry Foundation makes the same point, placing Frost's work "at the crossroads of nineteenth-century American poetry [with regard to his use of traditional forms] and modernism [with his use of idiomatic language and ordinary, everyday subject matter]." They also note that Frost believed that "the self-imposed restrictions of meter in form" was more helpful than harmful because he could focus on the content of his poems instead of concerning himself with creating "innovative" new verse forms.</p><p style="text-indent: 1.5em;">  6 In Contemporary Literary Criticism, the editors state that "Frost's best work explores fundamental questions of existence, depicting with chilling starkness the loneliness of the individual in an indifferent universe." The critic T. K. Whipple focused in on this bleakness in Frost's work, stating that "in much of his work, particularly in North of Boston, his harshest book, he emphasizes the dark background of life in rural New England, with its degeneration often sinking into total madness."</p><p style="text-indent: 1.5em;">  7 In sharp contrast, the founding publisher and editor of Poetry, Harriet Monroe, emphasized the folksy New England persona and characters in Frost's work, writing that "perhaps no other poet in our history has put the best of the Yankee spirit into a book so completely." She notes his frequent use of rural settings and farm life, and she likes that in these poems, Frost is most interested in "showing the human reaction to nature's processes." She also notes that while Frost's narrative, character-based poems are often satirical, Frost always has a "sympathetic humor" towards his subjects.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/12_lp_assessment_d_robert_frost_and_the_critics">
+    <input type="hidden" name="_token" value="T1pPwC9ZrvM5KlFjvD34QzdyCE00v8ggWYgodtiZ" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/12_lp_assessment_d_robert_frost_and_the_critics";
+    var resetURL="/uebfa/practice/12_lp_assessment_d_robert_frost_and_the_critics";
+    window.onload = userScore;</script>
+
+
+<h2>Robert Frost and the Critics
+
+ATOS 12.18 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠮⠀⠁⠥⠹⠕⠗⠎⠀⠥⠎⠑⠀⠷⠀⠘⠺⠎⠀⠎⠡⠀⠵⠀⠦⠒⠞⠗⠁⠌⠴⠀⠯<br>⠀⠦⠕⠧⠻⠧⠊⠑⠺⠴⠀⠎⠑⠞⠀⠱⠀⠞⠐⠕⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠑⠭⠉⠊⠞⠬</label><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠔⠿⠍⠁⠞⠊⠧⠑</label><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠇⠑⠛⠁⠇</label><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠎⠕⠍⠃⠻</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠁⠥⠹⠕⠗⠄⠎⠀⠏⠥⠗⠏⠕⠎⠑⠀⠿⠀⠺⠗⠊⠞⠬⠀⠹<br>⠀⠑⠎⠎⠁⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠄⠎⠀⠏⠥⠗⠏⠕⠎⠑⠀⠊⠎⠀⠞⠕⠀⠩⠪⠉⠁⠎⠑<br>⠀⠎⠐⠑⠁⠇⠀⠉⠗⠊⠞⠊⠉⠁⠇⠀⠧⠊⠑⠺⠎⠀⠷⠀⠮⠀⠏⠕⠑⠞<br>⠀⠠⠗⠕⠃⠻⠞⠀⠠⠋⠗⠕⠌⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠄⠎⠀⠏⠥⠗⠏⠕⠎⠑⠀⠊⠎⠀⠞⠕⠀⠁⠇⠇⠪<br>⠀⠕⠮⠗⠎⠀⠞⠕⠀⠙⠀⠦⠀⠹⠔⠅⠬⠀⠿⠀⠓⠍⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠄⠎⠀⠏⠥⠗⠏⠕⠎⠑⠀⠊⠎⠀⠞⠕⠀⠎⠏⠗⠂⠙<br>⠀⠥⠝⠅⠔⠙⠀⠕⠏⠔⠊⠕⠝⠎⠀⠁⠃⠀⠠⠗⠕⠃⠻⠞⠀⠠⠋⠗⠕⠌⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠮⠀⠏⠥⠗⠏⠕⠎⠑⠀⠷⠀⠮⠀⠁⠥⠹⠕⠗⠀⠊⠎⠀⠞⠕<br>⠀⠉⠗⠊⠞⠊⠉⠊⠵⠑⠀⠠⠗⠕⠃⠻⠞⠀⠠⠋⠗⠕⠌⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠜⠛⠥⠰⠞⠀⠱⠀⠮⠀⠁⠥⠹⠕⠗⠀⠍⠁⠅⠑⠎⠂⠀⠔⠀⠹<br>⠀⠑⠎⠎⠁⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠋⠗⠕⠌⠀⠊⠎⠀⠁⠀⠙⠜⠅⠀⠏⠕⠑⠞⠲</label><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠋⠗⠕⠌⠀⠊⠎⠀⠁⠀⠋⠕⠇⠅⠎⠽⠀⠏⠕⠑⠞⠲</label><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠋⠗⠕⠌⠀⠊⠎⠀⠝⠀⠁⠀⠛⠙⠀⠏⠕⠑⠞⠲</label><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠋⠗⠕⠌⠀⠊⠎⠀⠁⠀⠏⠕⠑⠞⠀⠗⠑⠎⠏⠑⠉⠞⠫⠀⠃⠽⠀⠸⠍<br>⠀⠕⠮⠗⠀⠺⠗⠊⠞⠻⠎⠀⠯⠀⠉⠗⠊⠞⠊⠉⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠊⠋⠀⠽⠀⠗⠂⠙⠀⠮⠀⠋⠌⠀⠋⠑⠺⠀⠎⠢⠞⠰⠑⠎⠀⠷⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠼⠙<br>⠀⠁⠛⠂⠀⠽⠄⠇⠇⠀⠎⠑⠑⠀⠞⠀⠹⠐⠳⠎⠀⠁⠃⠀⠠⠋⠗⠕⠌⠀⠓⠀⠡⠁⠝⠛⠫<br>⠀⠕⠧⠻⠀⠮⠀⠽⠑⠜⠎⠲⠀⠠⠱⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠋⠗⠕⠌⠀⠺⠗⠕⠞⠑⠀⠍⠀⠏⠕⠑⠍⠎⠀⠁⠋⠀⠦⠀⠪⠝⠀⠙⠂⠹⠖</label><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠗⠂⠙⠻⠎⠀⠍⠊⠣⠞⠀⠓⠀⠙⠊⠖⠻⠢⠞⠀⠕⠏⠔⠊⠕⠝⠎⠀⠕⠗<br>⠀⠐⠥⠌⠯⠬⠀⠷⠀⠱⠁⠞⠀⠮⠀⠏⠕⠑⠞⠀⠓⠁⠎⠀⠺⠗⠊⠞⠞⠢⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠐⠎⠀⠏⠀⠚⠀⠙⠊⠙⠝⠄⠞⠀⠇⠀⠏⠕⠑⠞⠗⠽⠲</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠏⠀⠓⠀⠮⠀⠐⠗⠀⠞⠕⠀⠡⠁⠝⠛⠑⠀⠸⠮⠀⠍⠔⠙⠎⠲</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠃⠁⠎⠫⠀⠕⠝⠀⠹⠀⠑⠎⠎⠁⠽⠂⠀⠱⠁⠞⠀⠙⠀⠮⠀⠘⠺⠎⠀⠦⠉⠗⠊⠞⠊⠉⠴<br>⠀⠕⠗⠀⠦⠉⠗⠊⠞⠊⠉⠁⠇⠴⠀⠍⠂⠝⠀⠔⠀⠹⠀⠒⠞⠑⠭⠞⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠓⠜⠩⠀⠕⠗⠀⠍⠂⠝</label><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠆⠇⠊⠞⠞⠇⠬⠀⠕⠗⠀⠙⠢⠊⠛⠗⠁⠞⠬</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠑⠧⠁⠇⠥⠁⠞⠬⠀⠕⠗⠀⠿⠀⠐⠥⠌⠯⠬</label><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠝⠑⠛⠁⠞⠊⠧⠑</label><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

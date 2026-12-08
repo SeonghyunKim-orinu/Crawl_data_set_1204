@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjY2OTEzMTI4NjcwOTIzOTIlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMDlfbHBfYXNzZXNzbWVudF9hX2Zyb21fc2VsZl9yZWxpYW5jZSUyMiUyQyUyMnIlMjIlM0ElMjIlMjIlMkMlMjJrJTIyJTNBMjQlMkMlMjJuJTIyJTNBJTIyVVRGLTglMjIlMkMlMjJvJTIyJTNBLTU0MCUyQyUyMnElMjIlM0ElNUIlNUQlN0Q="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="NWji9tprqjzJ17AcE36nqKbTZRqoBSgT6FPAGHxQ">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"NWji9tprqjzJ17AcE36nqKbTZRqoBSgT6FPAGHxQ"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="c051387e-eb8e-4c90-b611-b277c597f5b7">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="c051387e-eb8e-4c90-b611-b277c597f5b7";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>from “Self Reliance”
+
+ATOS 9.17</h1>
+
+<p>Word Count: 363</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠀⠀⠋⠀⠦⠠⠎⠑⠇⠋⠀⠠⠗⠑⠇⠊⠨⠑⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠃⠽⠀⠠⠗⠁⠇⠏⠓⠀⠠⠺⠁⠇⠙⠕⠀⠠⠑⠍⠻⠎⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠀⠀⠠⠮⠀⠝⠕⠝⠡⠁⠇⠨⠑⠀⠷⠀⠃⠕⠽⠎⠀⠱⠕⠀⠜⠑⠀⠎⠥⠗⠑⠀⠷⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠔⠝⠻⠂⠀⠯⠀⠺⠙⠀⠲⠙⠁⠔⠀⠵⠀⠍⠡⠀⠵⠀⠁⠀⠐⠇⠀⠞⠕⠀⠙⠀⠕⠗⠀⠎⠁⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠥⠣⠞⠀⠞⠕⠀⠒⠉⠊⠇⠊⠁⠞⠑⠀⠐⠕⠂⠀⠊⠎⠀⠮⠀⠓⠂⠇⠹⠽⠀⠁⠞⠞⠊⠞⠥⠙⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠓⠥⠍⠁⠝⠀⠝⠁⠞⠥⠗⠑⠲⠀⠠⠁⠀⠃⠕⠽⠀⠊⠎⠀⠔⠀⠮⠀⠏⠜⠇⠕⠗⠀⠱⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠏⠊⠞⠀⠊⠎⠀⠔⠀⠮⠀⠏⠇⠁⠽⠓⠳⠎⠑⠆⠀⠔⠙⠑⠏⠢⠙⠢⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠗⠗⠑⠎⠏⠕⠝⠎⠊⠃⠇⠑⠂⠀⠇⠕⠕⠅⠬⠀⠳⠀⠋⠀⠦⠀⠉⠕⠗⠝⠻⠀⠕⠝⠀⠎⠡⠀⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠋⠁⠉⠞⠎⠀⠵⠀⠏⠁⠎⠎⠀⠃⠽⠂⠀⠓⠑⠀⠞⠗⠊⠑⠎⠀⠯⠀⠎⠢⠞⠰⠑⠎⠀⠮⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠝⠀⠸⠮⠀⠍⠻⠊⠞⠎⠂⠀⠔⠀⠮⠀⠎⠺⠊⠋⠞⠂⠀⠎⠥⠍⠍⠜⠽⠀⠺⠁⠽⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠕⠽⠎⠂⠀⠵⠀⠛⠙⠂⠀⠃⠁⠙⠂⠀⠔⠞⠻⠑⠌⠬⠂⠀⠎⠊⠇⠇⠽⠂⠀⠑⠇⠕⠟⠥⠢⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠳⠃⠇⠑⠐⠎⠲⠀⠠⠓⠑⠀⠉⠥⠍⠃⠻⠎⠀⠓⠍⠋⠀⠝⠐⠑⠀⠁⠃⠀⠒⠎⠑⠟⠥⠰⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠀⠔⠞⠻⠑⠌⠎⠆⠀⠓⠑⠀⠛⠊⠧⠑⠎⠀⠁⠝⠀⠔⠙⠑⠏⠢⠙⠢⠞⠂⠀⠛⠢⠥⠔⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠻⠙⠊⠉⠞⠲⠀⠠⠽⠀⠍⠌⠀⠉⠳⠗⠞⠀⠓⠍⠒⠀⠓⠑⠀⠙⠕⠑⠎⠀⠝⠀⠉⠳⠗⠞⠀⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠀⠮⠀⠍⠁⠝⠀⠊⠎⠂⠀⠵⠀⠭⠀⠺⠻⠑⠂⠀⠉⠇⠁⠏⠏⠫⠀⠔⠞⠕⠀⠚⠁⠊⠇⠀⠃⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠀⠒⠎⠉⠊⠳⠎⠰⠎⠲⠀⠠⠵⠀⠎⠕⠕⠝⠀⠵⠀⠓⠑⠀⠓⠁⠎⠀⠕⠝⠉⠑⠀⠁⠉⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠀⠎⠏⠕⠅⠢⠀⠾⠀⠘⠌⠑⠉⠇⠁⠞⠀⠓⠑⠀⠊⠎⠀⠁⠀⠉⠕⠍⠍⠊⠞⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠻⠎⠕⠝⠂⠀⠺⠁⠞⠡⠫⠀⠃⠽⠀⠮⠀⠎⠽⠍⠏⠁⠹⠽⠀⠕⠗⠀⠮⠀⠓⠁⠞⠗⠫⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠥⠝⠙⠗⠫⠎⠂⠀⠘⠱⠀⠁⠖⠑⠉⠰⠝⠎⠀⠍⠌⠀⠝⠪⠀⠢⠞⠻⠀⠔⠞⠕⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠒⠨⠞⠲⠀⠠⠐⠮⠀⠊⠎⠀⠝⠕⠀⠠⠇⠑⠮⠀⠿⠀⠹⠲⠀⠠⠁⠓⠂⠀⠞⠀⠓⠑⠀⠉⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠎⠎⠀⠁⠛⠀⠔⠞⠕⠀⠦⠀⠝⠑⠥⠞⠗⠁⠇⠰⠽⠖⠀⠠⠱⠕⠀⠉⠀⠹⠥⠎⠀⠁⠧⠕⠊⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠇⠀⠏⠇⠫⠛⠑⠎⠂⠀⠯⠀⠓⠁⠧⠬⠀⠕⠃⠎⠻⠧⠫⠂⠀⠕⠃⠎⠻⠧⠑⠀⠁⠛⠀⠋⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠍⠑⠀⠥⠝⠁⠖⠑⠉⠞⠫⠂⠀⠥⠝⠃⠊⠁⠎⠫⠂⠀⠥⠝⠃⠗⠊⠃⠁⠃⠇⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠁⠖⠐⠗⠫⠀⠔⠝⠕⠉⠰⠑⠂⠀⠍⠌⠀⠁⠇⠺⠀⠆⠀⠿⠍⠊⠙⠁⠃⠇⠑⠲⠀⠠⠓⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠙⠀⠥⠞⠞⠻⠀⠕⠏⠔⠊⠕⠝⠎⠀⠕⠝⠀⠁⠇⠇⠀⠏⠁⠎⠎⠬⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠖⠁⠊⠗⠎⠂⠀⠱⠀⠆⠬⠀⠎⠑⠢⠀⠞⠕⠀⠆⠀⠝⠀⠏⠗⠊⠧⠁⠞⠑⠂⠀⠃⠀⠝⠑⠉⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠙⠀⠎⠔⠅⠀⠇⠀⠙⠜⠞⠎⠀⠔⠞⠕⠀⠮⠀⠑⠜⠀⠷⠀⠍⠢⠂⠀⠯⠀⠏⠥⠞⠀⠮⠍⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠑⠜⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠘⠮⠀⠜⠑⠀⠮⠀⠧⠕⠊⠉⠑⠎⠀⠱⠀⠺⠑⠀⠓⠑⠜⠀⠔⠀⠎⠕⠇⠊⠞⠥⠙⠑⠂⠀⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠽⠀⠛⠗⠪⠀⠋⠁⠔⠞⠀⠯⠀⠔⠁⠥⠙⠊⠃⠇⠑⠀⠵⠀⠺⠑⠀⠢⠞⠻⠀⠔⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠺⠲⠀⠠⠎⠕⠉⠊⠑⠞⠽⠀⠐⠑⠽⠐⠱⠀⠊⠎⠀⠔⠀⠒⠎⠏⠊⠗⠁⠉⠽⠀⠁⠛⠌⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠝⠓⠕⠕⠙⠀⠷⠀⠐⠑⠽⠐⠕⠀⠷⠀⠭⠎⠀⠍⠑⠍⠃⠻⠎⠲⠀⠠⠎⠕⠉⠊⠑⠞⠽⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠚⠕⠔⠞⠤⠌⠕⠉⠅⠀⠉⠕⠍⠏⠁⠝⠽⠂⠀⠔⠀⠱⠀⠮⠀⠍⠑⠍⠃⠻⠎⠀⠁⠛⠗⠑⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠀⠮⠀⠃⠑⠞⠞⠻⠀⠎⠑⠉⠥⠗⠬⠀⠷⠀⠦⠀⠃⠗⠂⠙⠀⠞⠕⠀⠑⠁⠡<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠜⠑⠓⠕⠇⠙⠻⠂⠀⠞⠕⠀⠎⠥⠗⠗⠢⠙⠻⠀⠮⠀⠇⠊⠃⠻⠞⠽⠀⠯⠀⠉⠥⠇⠞⠥⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠑⠁⠞⠻⠲⠀⠠⠮⠀⠧⠊⠗⠞⠥⠑⠀⠔⠀⠍⠕⠌⠀⠗⠑⠟⠥⠑⠌⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠿⠍⠰⠽⠲⠀⠠⠎⠑⠇⠋⠤⠗⠑⠇⠊⠨⠑⠀⠊⠎⠀⠭⠎⠀⠁⠧⠻⠨⠝⠲⠀⠠⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠧⠑⠎⠀⠝⠀⠗⠂⠇⠊⠞⠊⠑⠎⠀⠯⠀⠉⠗⠂⠞⠕⠗⠎⠂⠀⠃⠀⠐⠝⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠥⠌⠕⠍⠎⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(363)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_a_from_self_reliance.brl', '  f 8,self ,reli.e0~  by ,ralph ,waldo ,em]son~    ,! non*al.e ( boys :o &gt;e sure ( a~d9n]1 &amp; wd 4da9 z m* z a &quot;l to d or say~au&lt;t to 3ciliate &quot;o1 is ! h1l?y attitude~( human nature4 ,a boy is 9 ! p&gt;lor :at~! pit is 9 ! playh\\se2 9dep5d5t1~irresponsible1 look+ \\ f 8 corn] on s* p~&amp; facts z pass by1 he tries &amp; s5t;es !m~on _! m]its1 9 ! swift1 summ&gt;y way (~boys1 z gd1 bad1 9t]e/+1 silly1 eloqu5t1~tr\\ble&quot;s4 ,he cumb]s hmf n&quot;e ab 3sequ;es~ab 9t]e/s2 he gives an 9dep5d5t1 g5u9e~v]dict4 ,y m/ c\\rt hm3 he does n c\\rt y4~,b ! man is1 z x w]e1 clapp$ 9to jail by~8 3sci\\s;s4 ,z soon z he has once act$~or spok5 ) ^/eclat he is a committ$~p]son1 wat*$ by ! sympa?y or ! hatr$ (~hundr$s1 ^: a6ec;ns m/ n[ 5t] 9to 8~a3.t4 ,&quot;! is no ,le! = ?4 ,ah1 t he cd~pass ag 9to 8 neutral;y6 ,:o c ?us avoid~all pl$ges1 &amp; hav+ obs]v$1 obs]ve ag f !~same una6ect$1 unbias$1 unbribable1~una6&quot;r$ 9noc;e1 m/ alw 2 =midable4 ,he~wd utt] op9ions on all pass+         ~a6airs1 : 2+ se5 to 2 n private1 b nec1~wd s9k l d&gt;ts 9to ! e&gt; ( m51 &amp; put !m 9~fe&gt;4~  ,^! &gt;e ! voices : we he&gt; 9 solitude1 b~!y gr[ fa9t &amp; 9audible z we 5t] 9to !~_w4 ,society &quot;ey&quot;: is 9 3spiracy ag/ !~manhood ( &quot;ey&quot;o ( xs memb]s4 ,society is~a jo9t-/ock company1 9 : ! memb]s agree1~= ! bett] secur+ ( 8 br1d to ea*~%&gt;ehold]1 to surr5d] ! lib]ty &amp; culture~( ! eat]4 ,! virtue 9 mo/ reque/ is~3=m;y4 ,self-reli.e is xs av].n4 ,x~loves n r1lities &amp; cr1tors1 b &quot;ns &amp;~cu/oms4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_a_from_self_reliance.txt', 'from &quot;Self Reliance&quot;~   by Ralph Waldo Emerson~  The nonchalance of boys who are sure of a dinner, and would disdain as much as a lord to do or say aught to conciliate one, is the healthy attitude of human nature. A boy is in the parlor what the pit is in the playhouse; independent, irresponsible, looking out from his corner on such people and facts as pass by, he tries and sentences them on their merits, in the swift, summary way of boys, as good, bad, interesting, silly, eloquent, troublesome. He cumbers himself never about consequences about interests; he gives an independent, genuine verdict. You must court him: he does not court you. But the man is, as it were, clapped into jail by his consciousness. As soon as he has once acted or spoken with éclat he is a committed person, watched by the sympathy or the hatred of hundreds, whose affections must now enter into his account. There is no Lethe for this. Ah, that he could pass again into his neutrality! Who can thus avoid all pledges, and having observed, observe again from the same unaffected, unbiased, unbribable, unaffrighted innocence, must always be formidable. He would utter opinions on all passing affairs, which being seen to be not private, but necessary, would sink like darts into the ear of men, and put them in fear.~  These are the voices which we hear in solitude, but they grow faint and inaudible as we enter into the world. Society everywhere is in conspiracy against the manhood of everyone of its members. Society is a joint-stock company, in which the members agree, for the better securing of his bread to each shareholder, to surrender the liberty and culture of the eater. The virtue in most request is conformity. Self-reliance is its aversion. It loves not realities and creators, but names and customs.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>from "Self Reliance"</p><p style="text-indent: 1.5em;">   <em>by Ralph Waldo Emerson</em></p><p style="text-indent: 1.5em;">  The nonchalance of boys who are sure of a dinner, and would disdain as much as a lord to do or say aught to conciliate one, is the healthy attitude of human nature. A boy is in the parlor what the pit is in the playhouse; independent, irresponsible, looking out from his corner on such people and facts as pass by, he tries and sentences them on their merits, in the swift, summary way of boys, as good, bad, interesting, silly, eloquent, troublesome. He cumbers himself never about consequences about interests; he gives an independent, genuine verdict. You must court him: he does not court you. But the man is, as it were, clapped into jail by his consciousness. As soon as he has once acted or spoken with <em>éclat</em> he is a committed person, watched by the sympathy or the hatred of hundreds, whose affections must now enter into his account. There is no Lethe for this. Ah, that he could pass again into his neutrality! Who can thus avoid all pledges, and having observed, observe again from the same unaffected, unbiased, unbribable, unaffrighted innocence, must always be formidable. He would utter opinions on all passing affairs, which being seen to be not private, but necessary, would sink like darts into the ear of men, and put them in fear.</p><p style="text-indent: 1.5em;">  These are the voices which we hear in solitude, but they grow faint and inaudible as we enter into the world. Society everywhere is in conspiracy against the manhood of everyone of its members. Society is a joint-stock company, in which the members agree, for the better securing of his bread to each shareholder, to surrender the liberty and culture of the eater. The virtue in most request is conformity. Self-reliance is its aversion. It loves not realities and creators, but names and customs.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/09_lp_assessment_a_from_self_reliance">
+    <input type="hidden" name="_token" value="NWji9tprqjzJ17AcE36nqKbTZRqoBSgT6FPAGHxQ" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/09_lp_assessment_a_from_self_reliance";
+    var resetURL="/uebfa/practice/09_lp_assessment_a_from_self_reliance";
+    window.onload = userScore;</script>
+
+
+<h2>from “Self Reliance”
+
+ATOS 9.17 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠑⠍⠻⠎⠕⠝⠀⠆⠇⠊⠑⠧⠑⠀⠊⠎⠀⠮⠀⠃⠑⠌⠀⠌⠁⠞⠑<br>⠀⠷⠀⠓⠥⠍⠁⠝⠀⠝⠁⠞⠥⠗⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠞⠕⠀⠆⠀⠔⠝⠕⠉⠢⠞⠀⠵⠀⠝⠑⠺⠃⠕⠗⠝⠀⠃⠁⠃⠑⠎⠀⠾⠳⠞<br>⠀⠎⠔⠀⠕⠗⠀⠹⠐⠳⠀⠷⠀⠓⠜⠍⠀⠞⠕⠀⠕⠮⠗⠎</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠞⠕⠀⠆⠀⠇⠀⠁⠀⠐⠽⠀⠃⠕⠽⠀⠱⠕⠀⠍⠁⠅⠑⠎⠀⠝⠕<br>⠀⠲⠞⠔⠉⠰⠝⠀⠆⠞⠀⠐⠇⠎⠀⠯⠀⠉⠕⠍⠍⠕⠝⠻⠎</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠞⠕⠀⠗⠑⠚⠑⠉⠞⠀⠡⠊⠇⠙⠊⠩⠀⠏⠑⠞⠞⠊⠰⠎⠀⠯⠀⠛⠗⠑⠫<br>⠀⠁⠇⠰⠛⠀⠾⠀⠋⠑⠜⠎⠀⠷⠀⠙⠁⠊⠇⠽⠀⠍⠂⠇⠎⠀⠯⠀⠉⠇⠕⠹⠬</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠞⠕⠀⠁⠒⠑⠏⠞⠀⠮⠀⠚⠥⠙⠛⠰⠞⠀⠷⠀⠘⠹⠀⠜⠨⠙⠀⠥⠀⠵<br>⠀⠎⠥⠏⠻⠊⠕⠗⠀⠞⠕⠀⠳⠗⠀⠪⠝⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠀⠊⠙⠂⠎</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠑⠍⠻⠎⠕⠝⠀⠎⠑⠑⠀⠵⠀⠁⠀⠌⠗⠰⠛⠀⠒⠞⠗⠁⠌⠀⠞⠕<br>⠀⠁⠀⠏⠻⠎⠕⠝⠄⠎⠀⠎⠑⠇⠋⠤⠗⠑⠇⠊⠨⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠮⠀⠥⠝⠉⠻⠞⠁⠔⠞⠽⠀⠞⠀⠉⠕⠍⠑⠎⠀⠾⠀⠽⠳⠹⠀⠯<br>⠀⠔⠑⠭⠏⠻⠊⠰⠑</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠮⠀⠙⠑⠎⠊⠗⠑⠀⠿⠀⠉⠕⠍⠿⠞⠀⠯⠀⠎⠁⠋⠑⠞⠽⠀⠕⠧⠻⠀⠁<br>⠀⠙⠑⠎⠊⠗⠑⠀⠿⠀⠞⠗⠥⠹</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠮⠀⠁⠃⠊⠇⠰⠽⠀⠞⠕⠀⠎⠑⠑⠅⠀⠕⠮⠗⠎⠀⠳⠀⠯<br>⠀⠔⠌⠗⠥⠉⠞⠀⠮⠍⠀⠔⠀⠧⠊⠗⠞⠥⠳⠎⠀⠆⠓⠁⠧⠊⠕⠗</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠮⠀⠧⠕⠊⠉⠑⠎⠀⠷⠀⠎⠕⠉⠊⠑⠞⠽⠀⠞⠑⠇⠇⠬<br>⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠎⠀⠱⠁⠞⠀⠞⠕⠀⠙⠀⠯⠀⠹⠔⠅</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠑⠍⠻⠎⠕⠝⠀⠍⠂⠝⠀⠃⠽⠀⠦⠠⠎⠕⠉⠊⠑⠞⠽⠴⠀⠔⠀⠹<br>⠀⠏⠁⠎⠎⠁⠛⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠮⠀⠛⠕⠧⠻⠝⠰⠞⠀⠑⠌⠁⠃⠇⠊⠩⠫⠀⠃⠽⠀⠁<br>⠀⠎⠏⠑⠉⠊⠋⠊⠉⠀⠞⠪⠝⠀⠕⠗⠀⠉⠰⠽</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠮⠀⠥⠏⠏⠻⠀⠉⠇⠁⠎⠎⠀⠛⠁⠮⠗⠬⠎⠀⠿⠀⠐⠏⠊⠑⠎⠀⠯<br>⠀⠡⠜⠊⠞⠁⠃⠇⠑⠀⠑⠧⠢⠞⠎</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠏⠥⠃⠇⠊⠉⠀⠕⠏⠔⠊⠕⠝⠀⠉⠕⠍⠍⠕⠝⠇⠽⠀⠓⠑⠇⠙⠀⠯<br>⠀⠊⠍⠏⠕⠎⠫⠀⠘⠥⠀⠕⠮⠗⠎</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠎⠑⠉⠗⠑⠞⠀⠕⠗⠛⠁⠝⠊⠵⠁⠰⠝⠎⠀⠐⠺⠬⠀⠞⠕<br>⠀⠙⠑⠌⠁⠃⠊⠇⠊⠵⠑⠀⠮⠀⠑⠉⠕⠝⠕⠍⠽</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠗⠓⠑⠞⠕⠗⠊⠉⠁⠇⠀⠌⠗⠁⠞⠑⠛⠽⠀⠙⠕⠑⠎⠀⠠⠑⠍⠻⠎⠕⠝⠀⠥⠎⠑<br>⠀⠞⠕⠀⠙⠑⠍⠕⠝⠌⠗⠁⠞⠑⠀⠦⠀⠏⠕⠔⠞⠀⠁⠃⠀⠎⠑⠇⠋⠤⠗⠑⠇⠊⠨⠑⠀⠷<br>⠀⠹⠐⠳⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠮⠀⠁⠝⠁⠇⠕⠛⠽⠀⠷⠀⠁⠀⠐⠽⠀⠃⠕⠽⠀⠱⠕⠀⠁⠉⠞⠎⠀⠯<br>⠀⠹⠔⠅⠎⠀⠔⠙⠑⠏⠢⠙⠢⠞⠇⠽⠀⠷⠀⠕⠮⠗⠎⠀⠕⠏⠔⠊⠕⠝⠎</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠁⠝⠀⠁⠏⠏⠂⠇⠀⠞⠕⠀⠏⠁⠹⠕⠎⠀⠃⠽⠀⠺⠜⠝⠬⠀⠦<br>⠀⠗⠂⠙⠻⠎⠀⠝⠀⠞⠕⠀⠀⠇⠊⠌⠢⠀⠞⠕⠀⠮⠀⠧⠕⠊⠉⠑⠎⠀⠷<br>⠀⠎⠑⠇⠋⠤⠙⠳⠃⠞⠀⠱⠀⠕⠗⠊⠛⠔⠁⠞⠑⠀⠋⠀⠮⠀⠓⠥⠍⠁⠝<br>⠀⠓⠑⠜⠞</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠁⠀⠉⠗⠊⠞⠊⠉⠁⠇⠀⠜⠛⠥⠰⠞⠀⠔⠀⠱⠀⠓⠑⠀⠲⠍⠁⠝⠞⠇⠑⠎<br>⠀⠮⠀⠎⠥⠏⠏⠕⠎⠫⠀⠧⠊⠗⠞⠥⠑⠎⠀⠷⠀⠉⠕⠍⠍⠕⠝⠇⠽<br>⠀⠓⠑⠇⠙⠀⠆⠇⠊⠑⠋⠎</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠎⠕⠉⠗⠁⠞⠊⠉⠀⠙⠊⠁⠇⠕⠛⠥⠑⠀⠞⠕⠀⠁⠇⠇⠪⠀⠮<br>⠀⠗⠂⠙⠻⠀⠞⠕⠀⠉⠕⠍⠑⠀⠞⠕⠀⠦⠀⠪⠝⠀⠒⠉⠇⠥⠨⠝⠎⠀⠁⠃<br>⠀⠎⠑⠇⠋⠤⠗⠑⠇⠊⠨⠑</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠑⠍⠻⠎⠕⠝⠀⠍⠂⠝⠀⠱⠢⠀⠓⠑⠀⠎⠁⠽⠎<br>⠀⠦⠠⠎⠕⠉⠊⠑⠞⠽⠀⠊⠎⠀⠁⠀⠚⠕⠔⠞⠤⠌⠕⠉⠅⠀⠉⠕⠍⠏⠁⠝⠽⠂⠀⠔⠀⠱⠀⠮<br>⠀⠍⠑⠍⠃⠻⠎⠀⠁⠛⠗⠑⠑⠂⠀⠿⠀⠮⠀⠃⠑⠞⠞⠻⠀⠎⠑⠉⠥⠗⠬⠀⠷⠀⠦⠀⠃⠗⠂⠙<br>⠀⠞⠕⠀⠑⠁⠡⠀⠩⠜⠑⠓⠕⠇⠙⠻⠂⠀⠞⠕⠀⠎⠥⠗⠗⠢⠙⠻⠀⠮⠀⠇⠊⠃⠻⠞⠽⠀⠯<br>⠀⠉⠥⠇⠞⠥⠗⠑⠀⠷⠀⠮⠀⠑⠁⠞⠻⠦⠴</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠒⠞⠑⠍⠏⠕⠗⠜⠽⠀⠉⠥⠇⠞⠥⠗⠑⠀⠓⠁⠎⠀⠃⠑⠢⠀⠞⠁⠅⠢<br>⠀⠕⠧⠻⠀⠃⠽⠀⠃⠥⠎⠊⠰⠎⠑⠎⠀⠱⠕⠀⠥⠎⠑⠀⠁⠙⠧⠻⠞⠊⠎⠬<br>⠀⠞⠕⠀⠎⠺⠁⠽⠀⠏⠥⠃⠇⠊⠉⠀⠕⠏⠔⠊⠕⠝</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠮⠀⠏⠥⠃⠇⠊⠉⠀⠓⠁⠎⠀⠛⠊⠧⠢⠀⠥⠏⠀⠭⠎⠀⠋⠗⠑⠫⠕⠍<br>⠀⠷⠀⠁⠉⠰⠝⠀⠯⠀⠹⠐⠳⠀⠔⠀⠕⠮⠗⠎⠀⠞⠕⠀⠎⠑⠉⠥⠗⠑<br>⠀⠙⠁⠊⠇⠽⠀⠎⠑⠉⠥⠗⠰⠽</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠁⠀⠓⠊⠙⠙⠢⠀⠁⠛⠢⠞⠀⠊⠎⠀⠆⠓⠀⠮⠀⠎⠉⠢⠑⠎⠀⠷<br>⠀⠎⠕⠉⠊⠑⠞⠽⠀⠏⠥⠇⠇⠬⠀⠮⠀⠌⠗⠬⠎⠀⠯⠀⠩⠁⠏⠬⠀⠏⠄⠎<br>⠀⠹⠐⠳⠎</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠮⠀⠃⠑⠌⠀⠛⠥⠜⠁⠝⠞⠑⠑⠀⠷⠀⠋⠗⠑⠑⠤⠹⠔⠅⠬⠀⠊⠎⠀⠞⠕<br>⠀⠍⠁⠅⠑⠀⠁⠀⠉⠕⠍⠏⠁⠉⠞⠀⠞⠛⠗⠀⠵⠀⠁⠀⠎⠕⠉⠊⠑⠞⠽</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

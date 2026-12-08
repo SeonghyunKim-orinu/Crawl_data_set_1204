@@ -1,0 +1,109 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "7",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit7a",
+      "type": "lesson",
+      "section": "Unit 7 Strong Groupsigns (ar, ed, er, gh, ow, ing) [UEB §§ 10.3.1, 10.4, 10.4.3]",
+      "site_grade": 2,
+      "expected_count": 6,
+      "word_tables": [
+        1
+      ],
+      "sentence_tables": [],
+      "tables": [
+        {
+          "index": 0,
+          "text": "ar ed er gh ow ing",
+          "cells": 6,
+          "auto_sentence": false
+        },
+        {
+          "index": 1,
+          "text": "care edit tiger night now sing",
+          "cells": 6,
+          "auto_sentence": false
+        },
+        {
+          "index": 2,
+          "text": "p(ar)k(ed) m(ow)(ed) c(ar)v(er) hi(gh)(er) sn(ow)(ing)",
+          "cells": 5,
+          "auto_sentence": false
+        }
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "표 3개 이어 읽기(표 번호 0부터). #0 ar ed er gh ow ing = 축약어(강한 묶음 기호) 이름표, 수집 안 함. #1 care edit tiger night now sing = 축약이 든 실제 예시 단어 표(HTML: c<strong>ar</strong>e 형태, 텍스트 추출하면 care/⠉⠜⠑) → --word-table 지정, 6칸 6행, 모두 점자 2칸 이상(now ⠝⠪, sing ⠎⠬ 포함, 단어 하나 규칙 통과). #2 p(ar)k(ed) m(ow)(ed) c(ar)v(er) hi(gh)(er) sn(ow)(ing) = 축약 위치 괄호 표, 수집 안 함(점자에 괄호 기호 없음, 학습용 표시). 문단 쌍은 0개. 근거: UEB 10.3.1, 10.4(강한 묶음 기호). 비축약 표시 없음 → site_grade 2."
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/7a",
+      "type": "practice",
+      "section": "Unit 7 Strong Groupsigns Practice",
+      "site_grade": 2,
+      "expected_count": 7,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=29, label.braille=13, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 4문항(Q1,Q2,Q4,Q6) + 영문→점자 객관식 3문항(Q5,Q7,Q11, 문구 'Which sentence is transcribed correctly for:') = 7. 객관식 정답 확인 3/3(보기별 채점 화면 choice0·choice1·answers_ 대조, 각 문항 정확히 한 보기만 Correct이고 그 보기가 체크됨): Q5=보기3(index2), Q7=보기1(index0), Q11=보기2(index1). 제외: Q3·Q9 짝짓기, Q8·Q10 True/False(영문↔점자 쌍 아님)."
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit7b",
+      "type": "lesson",
+      "section": "Shortform Words (Three Letter)",
+      "site_grade": 2,
+      "expected_count": 8,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=10, uncontracted표시=False",
+      "notes": "h1이 비어 있어 목차 제목을 Section으로 사용. 문단 쌍 8개(제외 쌍 0). 참고: 둘째 쌍 점자에 ⠀⠀(연속 점자 공백)이 사이트 값에 있음 → writer 정제 대상 여부 확인 필요(사이트 원값 그대로 두는 규칙)."
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/practice/7b",
+      "type": "practice",
+      "section": "Unit 7 Shortform Words Practice",
+      "site_grade": 2,
+      "expected_count": 10,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=20, label.braille=20, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 5문항(Q2,Q7,Q8,Q9,Q10) + 영문→점자 객관식 5문항(Q1,Q3,Q4,Q5,Q6) = 10. 객관식 정답 확인 5/5: Q1=보기1(index0), Q3=보기3(index2), Q4=보기3(index2), Q5=보기2(index1), Q6=보기3(index2); 각 문항 정확히 한 보기만 Correct이고 체크됨. Q4 보기 점자는 두 줄로 나뉘어 있어 이어 붙임(영문은 두 문장, writer가 \n 처리)."
+    },
+    {
+      "order": 5,
+      "url": "/uebliterary/unit7reading",
+      "type": "reading",
+      "section": "Unit 7 Reading Workout ATOS 6.8",
+      "site_grade": 2,
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "단어 수 맞춤 방법 1(건너뛰기 없음)로 문단 1쌍(영문 100단어 = 점자 100단어). 점자 원문에 일반 공백(줄바꿈 접힘)이 섞여 있어 writer가 점자 공백으로 정제."
+    },
+    {
+      "order": 6,
+      "url": "/uebliterary/unit7writing",
+      "type": "skip",
+      "section": "Unit 7 Writing Workout",
+      "site_grade": 2,
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=True",
+      "notes": "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04); h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "v3 대비: 유형·Section·페이지 순서 동일. 기대 항목 수 v3 24 → v4 32. practice/7a 4→7(+3), practice/7b 5→10(+5): v3는 객관식 정답을 확인할 수 없어 제외했으나 v4는 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식을 포함. unit7a 6, unit7b 8, unit7reading 1, writing 0은 동일. 객관식 정답 확인 합계 8/8.",
+  "issues": []
+}

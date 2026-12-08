@@ -1,0 +1,505 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyME5lbWV0aCUyMCUyMiUyQyUyMnglMjIlM0EwLjM1Mzg5MjYwNTAwMTIyMTIlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZuZW1ldGglMkZ1bml0MTZhJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="5WdINuAIzu6CTnRLoLJBERqMdx6ckh0UYHX73Msx">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"5WdINuAIzu6CTnRLoLJBERqMdx6ckh0UYHX73Msx"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="b71cc628-504e-4b09-9a4c-140e916aeac2">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="b71cc628-504e-4b09-9a4c-140e916aeac2";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1>Unit 16 Spatial Arrangement:  Multiplication</h1>
+</header>
+
+<p>When multiplication problems or expressions appear vertically in print, Nemeth Code formatting for spatial representation is used.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 64%">
+<col style="width: 35%">
+</colgroup>
+
+<tbody><tr>
+<td>Separation Line for Spatial Math</td>
+<td><span class="braille">⠒⠒⠒⠒</span></td>
+</tr>
+
+
+
+</tbody></table>
+
+<br>
+<p>Like spatial arrangements for addition and subtraction, the equals sign is replaced by a separation line that extends one cell on either side of the expression, and the numeric indicator is generally not used. Unlike spatial arrangements for addition and subtraction, the multiplication symbol is placed directly in front of the multiplier rather than left of the widest number because multiplication problems are not lined up by place value.</p>
+<h1 id="example">Example:</h1>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mn>206</mn>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mstyle color="red">
+<mo form="infix">×</mo>
+</mstyle>
+<mn>7</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>1442</mn>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">⠼⠂⠸⠲⠀⠀⠀⠆⠴⠖</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠀⠀⠀</span><span class="brlemphasis"><span class="braille">⠈⠡</span></span><span class="braille">⠶</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠒⠒⠒⠒⠒⠒</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠀⠂⠲⠲⠆</span></p>
+
+
+<p> The multiplication problem should be lined up according to the print copy with commas, decimals, dollar signs and other symbols following print spacing.</p>
+<h1 id="example-1">Example:</h1>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mrow>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">$</mi>
+</mstyle>
+<mo>⁢</mo>
+<mn>5</mn>
+<mstyle color="red">
+<mn>.</mn>
+</mstyle>
+<mn>00</mn>
+</mrow>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>4</mn>
+<mstyle color="red">
+<mn>.</mn>
+</mstyle>
+<mn>5</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mstyle color="red">
+<mi class="MathML-Unit" mathvariant="normal">$</mi>
+</mstyle>
+<mo>⁢</mo>
+<mn>22.50</mn>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">⠼⠆⠸⠲⠀⠀⠀⠀</span><span class="brlemphasis"><span class="braille">⠈⠎</span></span><span class="braille">⠢</span><span class="brlemphasis"><span class="braille">⠨</span></span><span class="braille">⠴⠴</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠀⠀⠀⠈⠡⠲</span><span class="brlemphasis"><span class="braille">⠨</span></span><span class="braille">⠢</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠀⠒⠒⠒⠒⠒⠒⠒⠒⠒</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠀⠀</span><span class="brlemphasis"><span class="braille">⠈⠎</span></span><span class="braille">⠆⠆</span><span class="brlemphasis"><span class="braille">⠨</span></span><span class="braille">⠢⠴</span></p>
+
+<h1 id="multiplier-of-more-than-one-digit">Multiplier of More Than One Digit</h1>
+<p>When there is more than one digit in the multiplier, each digit of the multiplier performs the multiplication process and the partial product is written below the separation line. Then, just as in print, the partial products are added together to create the final product. The partial products are lined up by place value and a second separation line is placed between the partial product and the final product.</p>
+<h1 id="section"></h1>
+<h1 id="example-2">Example:</h1>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mrow>
+<mn>213</mn>
+</mrow>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mrow>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>23</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mrow>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mrow>
+<mn>639</mn>
+</mrow>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">⁤</mo>
+<mn>426</mn>
+<mphantom>
+<mn>0</mn>
+</mphantom>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>4899</mn>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">⠼⠒⠸⠲⠀⠀⠀⠆⠂⠒</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠀⠈⠡⠆⠒</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀</span><span class="brlemphasis"><span class="braille">⠒⠒⠒⠒⠒⠒</span></span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠀⠀⠖⠒⠔</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠀⠲⠆⠖</span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀</span><span class="brlemphasis"><span class="braille">⠒⠒⠒⠒⠒⠒</span></span></p>
+<p><span class="braille">⠀⠀⠀⠀⠀⠀⠲⠦⠔⠔</span></p>
+
+<h1 id="carried-numbers">Carried Numbers</h1>
+<p>When a multiplication problem is regrouped using carried numbers, a carried number line must be placed on the line above the original math problem. The carried numbers are written above the carried number line to separate them from the original problem. The carried number line should be the same length as the horizontal separation line.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 58%">
+<col style="width: 41%">
+</colgroup>
+
+<tbody><tr>
+<td>Carried Number Indicator</td>
+<td><span class="braille">⠶⠶⠶⠶</span></td>
+</tr>
+
+
+
+</tbody></table>
+
+<br><h1 id="section-1"> </h1>
+<h1 id="example-3"><sub>Example: </sub></h1>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mpadded width="0.75em" lspace="0.05em">
+<mover>
+<mn>6</mn>
+<mn>2</mn>
+</mover>
+</mpadded>
+<mpadded width="0.75em" lspace="0.05em">
+<mover>
+<mn>5</mn>
+<mn>3</mn>
+</mover>
+</mpadded>
+<mn>9</mn>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mphantom>
+<mn>0</mn>
+<mn>0</mn>
+</mphantom>
+<mn>4</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<mn>2636</mn>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">⠀⠀⠆⠒</span></p>
+<p><span class="brlemphasis"><span class="braille">⠶⠶⠶⠶⠶⠶</span></span></p>
+<p><span class="braille">⠀⠀⠖⠢⠔</span></p>
+<p><span class="braille">⠀⠀⠈⠡⠲</span></p>
+<p><span class="braille">⠒⠒⠒⠒⠒⠒</span></p>
+<p><span class="braille">⠀⠆⠖⠒⠖</span></p>
+
+<h1 id="nemeth-code-indicators-with-spatial-formatting"> Nemeth Code Indicators with Spatial Formatting</h1>
+<p>If a spatial math problem appears along with literary text, an opening Nemeth Code indicator is placed one space from the text on the same line (or the following line if there is not enough room). One line is skipped before the spatial formatting to set the Nemeth Code apart from the non-Nemeth text and one line is skipped after the spatial math formatting. A Nemeth Code terminator is then placed on the next line in cell one. One empty cell is left between separation lines horizontally when expressions appear on the same horizontal line.</p>
+
+<h1 id="example-4">Example:</h1>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mtable columnalign="right">
+<mtr>
+<mtd>
+<mn>3</mn>
+</mtd>
+<mtd>
+<mn>5</mn>
+</mtd>
+<mtd>
+<mn>12</mn>
+</mtd>
+<mtd>
+<mn>7</mn>
+</mtd>
+<mtd>
+<mn>10</mn>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>4</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>1</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>2</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>7</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>9</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+<mtr>
+<mphantom>
+<mn>0</mn>
+</mphantom>
+</mtr>
+<mtr>
+<mtd>
+<mn>6</mn>
+</mtd>
+<mtd>
+<mn>8</mn>
+</mtd>
+<mtd>
+<mn>15</mn>
+</mtd>
+<mtd>
+<mn>2</mn>
+</mtd>
+<mtd>
+<mn>11</mn>
+</mtd>
+</mtr>
+<mtr>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>4</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>8</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>2</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>9</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+<mtd>
+<munder accentunder="true">
+<mrow>
+<mo form="infix">×</mo>
+<mn>5</mn>
+</mrow>
+<mo stretchy="true">_</mo>
+</munder>
+</mtd>
+</mtr>
+</mtable>
+</math>
+<p></p>
+<p><span class="braille">⠠⠋⠔⠙⠀⠮⠀⠏⠗⠕⠙⠥⠉⠞⠲⠀</span><span class="brlemphasis"><span class="braille">⠸⠩</span></span></p>
+<p><span class="braille">⠀⠀⠀⠒⠀⠀⠀⠀⠀⠢⠀⠀⠀⠀⠂⠆⠀⠀⠀⠀⠀⠶⠀⠀⠀⠀⠂⠴</span></p>
+<p><span class="braille">⠀⠈⠡⠲⠀⠀⠀⠈⠡⠂⠀⠀⠀⠈⠡⠆⠀⠀⠀⠈⠡⠶⠀⠀⠀⠈⠡⠔</span></p>
+<p><span class="braille">⠒⠒⠒⠒⠒⠀⠒⠒⠒⠒⠒⠀⠒⠒⠒⠒⠒⠀⠒⠒⠒⠒⠒⠀⠒⠒⠒⠒⠒</span></p>
+<p><span class="braille">⠀⠀⠀⠖⠀⠀⠀⠀⠀⠦⠀⠀⠀⠀⠂⠢⠀⠀⠀⠀⠀⠆⠀⠀⠀⠀⠂⠂</span></p>
+<p><span class="braille">⠀⠈⠡⠲⠀⠀⠀⠈⠡⠦⠀⠀⠀⠈⠡⠰⠀⠀⠀⠈⠡⠔⠀⠀⠀⠈⠡⠢</span></p>
+<p><span class="braille">⠒⠒⠒⠒⠒⠀⠒⠒⠒⠒⠒⠀⠒⠒⠒⠒⠒⠀⠒⠒⠒⠒⠒⠀⠒⠒⠒⠒⠒</span></p>
+<p><span class="brlemphasis"><span class="braille">⠸⠱</span></span></p>
+
+    <br><br><div><a href="/nemeth/practice/15">Previous</a> - <a href="/nemeth/unit16b">Next</a></div>
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

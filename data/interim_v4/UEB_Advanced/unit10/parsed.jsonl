@@ -1,0 +1,21 @@
+{"section": "Unit 10 Set Notation", "print": "$Set\\ A = \\{ 1,\\ 2,\\ 3,\\ 4\\}$", "braille": "⠠⠎⠑⠞⠀⠠⠁⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠸⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$Set\\ B = \\{ 3,\\ 4,\\ 5\\}$", "braille": "⠠⠎⠑⠞⠀⠰⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$A\\cap B=\\{3,4\\}$", "braille": "⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$A\\cup B=\\{1,2,3,4,5\\}$", "braille": "⠠⠁⠨⠖⠠⠃⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$B \\cup D = \\{\\ \\}$", "braille": "⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$B \\cup D = \\ \\varnothing$", "braille": "⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$C\\subset B$", "braille": "⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$A\\supset C$", "braille": "⠠⠁⠀⠘⠜⠀⠰⠠⠉", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$5\\in B$", "braille": "⠼⠑⠀⠘⠑⠀⠰⠠⠃", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$4\\in {A}^{'}\\cap {B}^{'}$", "braille": "⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$\\{x|x<5\\}$", "braille": "⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$4\\notin A$", "braille": "⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$C\\neq 4$", "braille": "⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$\\frac{2}{5}\\mathbb{\\ \\notin \\ Z}$", "braille": "⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$(a,\\ b)$", "braille": "⠐⠣⠁⠂⠀⠰⠃⠐⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$\\lbrack 5,\\ \\infty)$", "braille": "⠨⠣⠼⠑⠂⠀⠼⠿⠐⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$( - \\infty,\\ a\\rbrack$", "braille": "⠐⠣⠐⠤⠼⠿⠂⠀⠁⠨⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$F = \\{ y^{2}:1\\ \\leq y\\ \\geq 10\\}$", "braille": "⠰⠰⠰⠠⠋⠀⠐⠶⠀⠸⠣⠽⠔⠼⠃⠒⠼⠁⠀⠸⠈⠣⠀⠽⠀⠸⠈⠜⠀⠼⠁⠚⠸⠜⠰⠄", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Practice: Set Notation", "print": "$7\\in D$", "braille": "⠼⠛⠀⠘⠑⠀⠰⠠⠙", "source_url": "/uebadvanced/practice/10a", "type": "practice", "site_grade": 2}
+{"section": "Unit 10 Practice: Set Notation", "print": "$12\\notin A$", "braille": "⠼⠁⠃⠀⠘⠑⠈⠱⠀⠠⠁", "source_url": "/uebadvanced/practice/10a", "type": "practice", "site_grade": 2}
+{"section": "Unit 10 Practice: Set Notation", "print": "P\\Q", "braille": "⠠⠏⠸⠡⠠⠟", "source_url": "/uebadvanced/practice/10a", "type": "practice", "site_grade": 2}

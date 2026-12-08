@@ -372,7 +372,14 @@ def _paragraph_pairs(content: Tag) -> dict[int, tuple[str, str]]:
     """
     pairs = {}
     for p in content.find_all("p"):
-        if not _is_braille_p(p) or p.find_parent("table"):
+        if p.find_parent("table"):
+            continue
+        if not _is_braille_p(p):
+            # 한 <p> 안에 영문 줄과 점자 줄이 <br>로 나뉜 배치(Foundation 5a `Bob makes a pass; we score.<br>⠠⠃⠕⠃…`,
+            # 4 `|||||   |||<br>⠸⠸⠸⠸⠸⠀⠸⠸⠸`)는 영문 바로 뒤에 점자가 붙은 쌍이다(사용자 결정 2026-12-08)
+            split = _split_print_braille(p)
+            if split is not None and (print_text := _check_pair(*split)):
+                pairs[id(p)] = (print_text, split[1])
             continue
         prev, nxt = p.find_previous_sibling(), p.find_next_sibling()
         if _is_braille_p(prev):
@@ -390,47 +397,89 @@ def _paragraph_pairs(content: Tag) -> dict[int, tuple[str, str]]:
             eng = pages_text_safe(prev) if prev is not None and prev.name == "p" and not prev.select(".braille") else ""
             if len(run) > 3 or not re.search(r"[a-z]{2,}", re.sub(r"(?<!\\)\$.*?(?<!\\)\$", "", eng)):
                 continue
-            braille = "⠀".join(text(x) for x in run)
-        try:
-            if prev is not None and _untagged_before_math(prev):
-                continue  # 수식 앞의 태그 없는 글(Carbon-14: <math>, Plus/minus<br><math>)은 점자에 있는지 알 수 없다
-            if prev is not None and prev.find("del"):
-                continue  # 취소선(tally mark의 다섯째 막대)은 영문 글자로 나타낼 수 없다(M31)
-            if prev is not None and _lost_underline(prev, braille):
-                continue  # 밑줄 위치가 뜻인데 점자에 UEB 밑줄 기호가 없어 <u> 태그로 남길 수 없다(M33, Nemeth 15 5<u>89</u>)
-            if prev is not None and (prev.name == "math" or (prev.name == "div" and _only_math(prev))):
-                print_text = text(prev)  # annotation의 TeX, 없으면 MathML 구조를 고정 규칙으로 LaTeX로
-            elif prev is not None and prev.name == "p" and not prev.select(".braille") and text(prev):
-                print_text = text(prev)
-                # 약자 단원은 '실제 문장 → 약자 설명 줄(점자 약자를 글자로 풀어 쓴 것) → 점자' 순서다.
-                # 바로 앞 줄이 그 앞 문장의 약자 표기면 실제 문장을 영문으로 쓴다.
-                # 예: "The first grade children wrote letters to him." / "The fst grade chn wrote lrs to hm."
-                prev2 = prev.find_previous_sibling()
-                if prev2 is not None and prev2.name == "p" and not prev2.select(".braille") and text(prev2):
-                    if is_abbreviation_of(print_text, text(prev2)):
-                        print_text = text(prev2)
-                    elif looks_like_variant(print_text, text(prev2)):
-                        continue  # 설명 줄인지 실제 문장인지 확정할 수 없다(예: "xs" ↔ "its"). 골든 원칙상 버린다
-            else:
-                continue
-        except ValueError:
-            continue  # 규칙 밖의 수식(모르는 기호, 세로셈 표)은 쌍으로 쓰지 않는다
-        if not print_text:
-            continue
-        if not same_word_count(print_text, braille):
-            continue  # 설명문이나 기호 이름(예: "Capital Letter" ⠠)은 전사 쌍이 아니다. excluded_pairs()가 보고한다
-        if _conjunction_mismatch(print_text, braille) or _single_math_mismatch(print_text, braille) \
-                or _braille_has_extra_words(print_text, braille):
-            continue  # 두 점자 예시 사이의 접속어(or), 점자에만 있는 글(x̄ is the mean of x, Solve … for z)
-        if TYPEFORM.search(braille) and prev is not None and prev.name == "p":
-            print_text = text_with_typeform(prev, braille) or print_text  # 서체 기호가 있으면 영문에 <b>·<i>·<u>(U13)
-            # Nemeth 서체가 영문 태그로 다 나타나지 않으면(사이트 강조 span 등, M36) 골든 원칙상 버린다.
-            # ⠨⠼는 # 기호이기도 하므로 영문의 # 수만큼 빼고 센다(x#y ↔ ⠭⠨⠼⠽)
-            nemeth_marks = len(NEMETH_TYPEFORM.findall(braille)) - print_text.count("#")
-            if nemeth_marks > 0 and nemeth_marks != len(re.findall(r"<[bi]>", print_text)):
-                continue
-        pairs[id(p)] = (print_text, braille)
+            # 줄 끝에 이미 점자 공백이 있으면 이음 공백과 겹쳐 ⠀⠀가 된다(7b `⠕⠗⠀` + `⠏⠻⠓`). 줄 사이는 공백 하나다
+            braille = "⠀".join(text(x).strip("⠀") for x in run)
+        print_text = _check_pair(prev, braille)
+        if print_text:
+            pairs[id(p)] = (print_text, braille)
     return pairs
+
+
+def _check_pair(prev, braille: str) -> str | None:
+    """점자 문단 앞 형제 prev(영문 <p> 또는 <math>)가 점자 braille과 1:1 쌍이면 영문, 아니면 None(3장 "본문 쌍 규칙")."""
+    try:
+        if prev is not None and _untagged_before_math(prev):
+            return None  # 수식 앞의 태그 없는 글(Carbon-14: <math>, Plus/minus<br><math>)은 점자에 있는지 알 수 없다
+        if prev is not None and prev.find("del"):
+            return None  # 취소선(tally mark의 다섯째 막대)은 영문 글자로 나타낼 수 없다(M31)
+        if prev is not None and _lost_underline(prev, braille):
+            return None  # 밑줄 위치가 뜻인데 점자에 UEB 밑줄 기호가 없어 <u> 태그로 남길 수 없다(M33, Nemeth 15 5<u>89</u>)
+        if prev is not None and (prev.name == "math" or (prev.name == "div" and _only_math(prev))):
+            print_text = text(prev)  # annotation의 TeX, 없으면 MathML 구조를 고정 규칙으로 LaTeX로
+        elif prev is not None and prev.name == "p" and not prev.select(".braille") and text(prev):
+            print_text = text(prev)
+            # 약자 단원은 '실제 문장 → 약자 설명 줄(점자 약자를 글자로 풀어 쓴 것) → 점자' 순서다.
+            # 바로 앞 줄이 그 앞 문장의 약자 표기면 실제 문장을 영문으로 쓴다.
+            # 예: "The first grade children wrote letters to him." / "The fst grade chn wrote lrs to hm."
+            prev2 = prev.find_previous_sibling()
+            if prev2 is not None and prev2.name == "p" and not prev2.select(".braille") and text(prev2):
+                if is_abbreviation_of(print_text, text(prev2)):
+                    print_text = text(prev2)
+                elif looks_like_variant(print_text, text(prev2)):
+                    return None  # 설명 줄인지 실제 문장인지 확정할 수 없다(예: "xs" ↔ "its"). 골든 원칙상 버린다
+        else:
+            return None
+    except ValueError:
+        return None  # 규칙 밖의 수식(모르는 기호, 세로셈 표)은 쌍으로 쓰지 않는다
+    if not print_text:
+        return None
+    if not same_word_count(print_text, braille):
+        return None  # 설명문이나 기호 이름(예: "Capital Letter" ⠠)은 전사 쌍이 아니다. excluded_pairs()가 보고한다
+    if _conjunction_mismatch(print_text, braille) or _single_math_mismatch(print_text, braille) \
+            or _braille_has_extra_words(print_text, braille):
+        return None  # 두 점자 예시 사이의 접속어(or), 점자에만 있는 글(x̄ is the mean of x, Solve … for z)
+    if TYPEFORM.search(braille) and prev is not None and prev.name == "p":
+        print_text = text_with_typeform(prev, braille) or print_text  # 서체 기호가 있으면 영문에 <b>·<i>·<u>(U13)
+        # Nemeth 서체가 영문 태그로 다 나타나지 않으면(사이트 강조 span 등, M36) 골든 원칙상 버린다.
+        # ⠨⠼는 # 기호이기도 하므로 영문의 # 수만큼 빼고 센다(x#y ↔ ⠭⠨⠼⠽)
+        nemeth_marks = len(NEMETH_TYPEFORM.findall(braille)) - print_text.count("#")
+        if nemeth_marks > 0 and nemeth_marks != len(re.findall(r"<[bi]>", print_text)):
+            return None
+    if _lost_script(print_text, braille):
+        return None
+    if is_cell_pattern(braille):
+        return None  # 셀 위치를 보여 주는 서식 예시 점자(⠿⠿⠿)는 영문 문장의 점자가 아니다(M39)
+    return print_text
+
+
+def _split_print_braille(p: Tag):
+    """<p>가 '영문 … <br> 점자 …' 한 쌍이면 (영문만 담은 임시 <p>, 점자 문자열), 아니면 None.
+    <br>은 하나이고, 앞쪽에는 점자가 없고 영문 글자가 있으며, 뒤쪽은 점자뿐이어야 한다."""
+    brs = p.find_all("br", recursive=False)
+    if len(brs) != 1:
+        return None
+    kids = list(p.children)
+    i = kids.index(brs[0])
+    before, after = kids[:i], kids[i + 1:]
+    after_text = "".join(k.get_text() if isinstance(k, Tag) else str(k) for k in after)
+    before_text = "".join(k.get_text() if isinstance(k, Tag) else str(k) for k in before)
+    if not after_text.strip() or not is_braille("".join(after_text.split())):
+        return None
+    if not before_text.strip() or re.search("[⠀-⣿]", before_text):
+        return None
+    fake = BeautifulSoup("<p></p>", "lxml").p
+    for k in before:
+        fake.append(copy.copy(k))
+    holder = BeautifulSoup("<p></p>", "lxml").p
+    for k in after:
+        holder.append(copy.copy(k))
+    return fake, text(holder)
+
+
+def is_cell_pattern(braille: str) -> bool:
+    """⠿만 있거나, 모든 단어가 같은 칸을 4번 이상 반복한 덩어리인 점자(서식 예시, M39)."""
+    ws = words(braille)
+    return bool(ws) and (all(set(w) == {"⠿"} for w in ws) or all(len(w) >= 4 and len(set(w)) == 1 for w in ws))
 
 
 def _block_pairs(first: Tag) -> dict[int, tuple[str, str]] | None:
@@ -452,7 +501,8 @@ def _block_pairs(first: Tag) -> dict[int, tuple[str, str]] | None:
     pairs = {}
     for e, b in zip(eng, run):
         pt, bt = text(e), text(b)
-        if not same_word_count(pt, bt) or e.find("del") or _lost_underline(e, bt) or _untagged_before_math(e):
+        if (not same_word_count(pt, bt) or e.find("del") or _lost_underline(e, bt) or _untagged_before_math(e)
+                or is_cell_pattern(bt)):
             return None
         pairs[id(b)] = (pt, bt)
     return pairs
@@ -516,6 +566,16 @@ def _lost_underline(el: Tag, braille: str) -> bool:
     return bool(el.find("u")) and not re.search(TYPEFORM_TAGS["u"][1], braille)
 
 
+# 스크립트 서체 기호(UEB 9.2: ⠈ + 글자 ⠆/단어 ⠂/구절 ⠶). 영문 태그 <b> <i> <u>로 나타낼 수 없다
+SCRIPT_TYPEFORM = re.compile("⠈[⠆⠂⠶]")
+
+
+def _lost_script(print_text: str, braille: str) -> bool:
+    """점자에 스크립트 서체 기호가 있는데 영문에 나타낼 수 없으면 True. 쌍을 버린다(사용자 결정 2026-12-08,
+    Foundation practice/13 Q6, Nemeth 서체 규칙 M36과 같은 원칙). 수식의 mathbb·mathcal 명령은 영문에 나타난 것으로 본다."""
+    return bool(SCRIPT_TYPEFORM.search(braille)) and not re.search(r"\\math(?:bb|cal)", print_text)
+
+
 def text_with_typeform(el: Tag, braille: str) -> str:
     """서체 태그를 <b>·<i>·<u>로 남긴 영문. 같은 행 점자에 그 서체 기호가 있는 종류만 남긴다(U13, Nemeth는 M36)."""
     el = copy.copy(el)
@@ -548,7 +608,14 @@ def same_word_count(print_text: str, braille: str) -> bool:
     braille_words = [w for w in words(braille) if not _is_nemeth_switch(w)]
     if "$" in print_text or (re.search(r"\d", print_text) and re.search(r"[=+×÷<>≤≥≠∙·−]", print_text)):
         return True  # 수식은 영문과 점자의 띄어쓰기 규칙이 달라(9=5+4 ↔ ⠼⠊⠀⠐⠶⠀…) 단어 수를 비교하지 않는다
-    return len(words(print_text)) == len(braille_words)
+    # 숫자 공백(UEB 6.6): 한 수 안의 공백은 ⠐+숫자로 적어 점자 단어가 나뉘지 않는다(432 567 4000 ↔ ⠼⠙⠉⠃⠐⠑⠋⠛⠐⠙⠚⠚⠚)
+    numeric_spaces = sum(len(NUMERIC_SPACE.findall(m.group(0))) for m in NUMBER_WITH_SPACES.finditer(braille))
+    return len(words(print_text)) == len(braille_words) + numeric_spaces
+
+
+_DIGIT = "⠁⠃⠉⠙⠑⠋⠛⠓⠊⠚"
+NUMERIC_SPACE = re.compile(f"⠐[{_DIGIT}]")
+NUMBER_WITH_SPACES = re.compile(f"⠼[{_DIGIT}⠂⠲]*(?:⠐[{_DIGIT}][{_DIGIT}⠂⠲]*)+")
 
 
 def looks_like_variant(line: str, before: str) -> bool:
@@ -729,6 +796,8 @@ def join_sentence_cells(cells: list[tuple[str, str]]) -> tuple[str, str]:
     """
     p_out, b_out = "", ""
     for p, b in cells:
+        # 칸 앞뒤의 점자 공백은 배치용이라 잇는 공백과 겹쳐 ⠀⠀가 된다(Foundation 9a #3 `⠀⠃⠗⠐⠳`). 칸 사이는 공백 하나다
+        b = b.strip(BRAILLE_SPACE)
         attach = bool(re.fullmatch(r"[.,?!:;…]+", p.strip())) and p_out
         p_out += ("" if attach or not p_out else " ") + p
         b_out += ("" if attach or not b_out else BRAILLE_SPACE) + b
@@ -765,7 +834,8 @@ def choice_questions(content: Tag) -> list[dict]:
     """영문↔점자 짝을 묻는 객관식 문항. 다른 형태(점자만, 짝짓기, 영문 보기)는 넣지 않는다.
 
     yesno: "Is this sentence brailled correctly for:" + 영문 문단 + legend.braille + 보기 Yes/No
-    braille_choice: "How would you braille …"/"brailled correctly for:" + legend(영문) + 점자 보기들
+    braille_choice: 영문→점자를 묻는 문구("How would you braille …", "brailled correctly for:", "Choose the braille sentence/phrase
+                    that matches …", "Choose the correct braille transcription for:" 등) + legend(영문) + 점자 보기들
     """
     out = []
     for fs in content.select("fieldset"):
@@ -778,6 +848,9 @@ def choice_questions(content: Tag) -> list[dict]:
     return out
 
 
+BRAILLE_TO_PRINT = re.compile(r"print transcription|print \w+ that matches this braille")
+
+
 def _choice_question(fs: Tag) -> dict | None:
     radios = fs.select('input[type="radio"]')
     if radios:
@@ -788,17 +861,68 @@ def _choice_question(fs: Tag) -> dict | None:
         choices = [text(lb) for lb in labels]
         legend = fs.find("legend")
         box = fs.find_parent("div") or fs
-        prompt = box.find_previous_sibling("p")
-        prompt2 = prompt.find_previous_sibling("p") if prompt is not None else None
+        # 빈 <p>는 건너뛴다: v4 캐시는 브라우저가 정리한 DOM이라 사이트의 중첩 <p>(… for: <p>영문</p></p>)가
+        # "<p>… for: </p><p>영문</p><p></p>"로 풀려 저장된다(2026-12-08 Foundation practice/10b)
+        def prev_p(tag):
+            q = tag.find_previous_sibling("p") if tag is not None else None
+            while q is not None and not text(q):
+                q = q.find_previous_sibling("p")
+            return q
+        prompt = prev_p(box)
+        prompt2 = prev_p(prompt)
         ask = " ".join(text(p) for p in (prompt2, prompt) if p is not None).lower()
-        if "brailled correctly" not in ask and "how would you braille" not in ask:
+        # 영문→점자를 묻는 문구면 모두 대상(3장 "객관식", 사용자 결정 2026-12-08): 문구에 braille(또는 transcribed correctly)가 있고 점자→영문 방향
+        # ("print transcription", "print … that matches this braille")이 아니다. 구조 검사(영문 legend + 점자 보기)는 아래에서 한다.
+        # "transcribed correctly"(문구에 braille 없음)도 대상(사용자 결정 2026-12-08, Foundation practice/4 Q12). 방향은 구조로 본다.
+        if not ("braille" in ask or "transcribed correctly" in ask) or BRAILLE_TO_PRINT.search(ask):
+            return None
+        if choices == ["Yes", "No"] and "brailled correctly" not in ask and "transcribed correctly" not in ask:
             return None
         if choices == ["Yes", "No"] and legend is not None and "braille" in legend.get("class", []) and prompt is not None:
-            return {"name": name, "kind": "yesno", "print": text(prompt), "braille": text(legend), "choices": choices}
+            return {"name": name, "kind": "yesno", "print": _yesno_print(text(prompt)), "print_el": prompt,
+                    "braille": text(legend), "choices": choices}
         if (legend is not None and "braille" not in legend.get("class", []) and text(legend)
                 and all("braille" in lb.get("class", []) for lb in labels)):
-            return {"name": name, "kind": "braille_choice", "print": text(legend), "choices": choices}
+            return {"name": name, "kind": "braille_choice", "print": text(legend), "print_el": legend, "choices": choices}
     return None
+
+
+def _yesno_print(eng: str) -> str:
+    """문구와 영문이 한 <p>에 있으면("Is this sentence brailled correctly for: Typical sight is 20/20.") 영문은 "for:" 뒤다
+    (Foundation practice/10a Q2). 문구가 따로 있는 <p>(… for: </p><p>영문</p>)는 그대로 영문이다."""
+    m = re.match(r"Is this .*?(?:brailled|transcribed) correctly for:\s*(\S.*)$", eng)
+    if m:
+        return m.group(1)
+    # 콜론 없이 문구 안에 영문이 든 경우("Is this number brailled correctly for 1,345?", Foundation practice/8 Q9):
+    # 끝의 ?는 문구의 물음표이므로 뗀다(사용자 결정 2026-12-08)
+    m = re.match(r"Is this .*?(?:brailled|transcribed) correctly for\s+(\S.*?)\?$", eng)
+    if m:
+        return m.group(1)
+    # 물음표로 끝난 문구 뒤에 영문(수식)이 같은 <p>에 이어지는 경우("Is this math expression transcribed correctly? <br><math>…",
+    # UEB_Advanced practice/4a Q5): 문구 뒤가 영문이다(위 Foundation practice/8 결정과 같은 경우, 2026-12-08)
+    m = re.match(r"Is this .*?(?:brailled|transcribed) correctly\?\s*(\S.*)$", eng)
+    return m.group(1) if m else eng
+
+
+def _choice_print(q: dict, braille: str) -> str | None:
+    """객관식 영문에 lesson 문단과 같은 서체 규칙을 적용한다(1장 "서체는 태그로 표시한다", UEB Section 9, Foundation practice/13).
+    밑줄이나 Nemeth 서체를 영문 태그로 다 나타낼 수 없으면 None(쌍을 버린다, M33·M36)."""
+    el, plain = q.get("print_el"), q["print"]
+    if el is None:
+        return plain
+    if _lost_underline(el, braille) or _lost_script(plain, braille):
+        return None
+    if not TYPEFORM.search(braille):
+        return plain
+    tagged = text_with_typeform(el, braille)
+    if not tagged:
+        return plain
+    if q["kind"] == "yesno":
+        tagged = _yesno_print(tagged)
+    nemeth_marks = len(NEMETH_TYPEFORM.findall(braille)) - tagged.count("#")
+    if nemeth_marks > 0 and nemeth_marks != len(re.findall(r"<[bi]>", tagged)):
+        return None
+    return tagged
 
 
 def choice_results(graded: Tag) -> dict[str, tuple[int | None, str]]:
@@ -816,7 +940,9 @@ def choice_results(graded: Tag) -> dict[str, tuple[int | None, str]]:
 
 
 def max_choices(content: Tag) -> int:
-    return max((len(fs.select('input[type="radio"]')) for fs in content.select("fieldset")), default=0)
+    """영문↔점자 객관식(choice_questions) 중 가장 많은 보기 수. 수집하지 않는 객관식(점자→영문 보기 등)의 보기 수는
+    세지 않는다(보기별 화면은 정답 확인에 필요한 만큼만 받는다, CLAUDE.md 4장 "캐시 규칙")."""
+    return max((len(q["choices"]) for q in choice_questions(content)), default=0)
 
 
 def extract_choices(content: Tag, graded: dict[int, Tag]) -> list[tuple[str, str, str]]:
@@ -838,10 +964,14 @@ def extract_choices(content: Tag, graded: dict[int, Tag]) -> list[tuple[str, str
         if q["kind"] == "yesno":
             if q["choices"][correct[0]] != "Yes":
                 continue  # 일부러 틀린 점자(정답 No)는 쌍이 아니다
-            pair = (q["print"], q["braille"])
+            braille = q["braille"]
         else:
-            pair = (q["print"], q["choices"][correct[0]])
-        if same_word_count(*pair):
+            braille = q["choices"][correct[0]]
+        print_text = _choice_print(q, braille)
+        if print_text is None:
+            continue
+        pair = (print_text, braille)
+        if same_word_count(q["print"], braille):
             rows.append((q["name"], *pair))
     return rows
 

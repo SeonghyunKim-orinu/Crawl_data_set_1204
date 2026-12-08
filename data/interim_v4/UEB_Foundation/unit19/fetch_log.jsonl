@@ -1,0 +1,6 @@
+{"url": "/uebliterary/unit19a", "action": "get", "file": "data/raw_v4/uebliterary_unit19a.html", "status": "ok", "time": "2026-12-08T12:56:02"}
+{"url": "/uebliterary/unit19b", "action": "get", "file": "data/raw_v4/uebliterary_unit19b.html", "status": "ok", "time": "2026-12-08T12:56:06"}
+{"url": "/uebliterary/practice/19", "action": "get", "file": "data/raw_v4/uebliterary_practice_19.html", "status": "ok", "time": "2026-12-08T12:56:11"}
+{"url": "/uebliterary/practice/19", "action": "answers", "file": "data/raw_v4/answers_uebliterary_practice_19.html", "status": "ok", "time": "2026-12-08T12:56:15"}
+{"url": "/uebliterary/practice/19", "action": "choice0", "file": "data/raw_v4/answers_uebliterary_practice_19_choice0.html", "status": "ok", "time": "2026-12-08T12:56:24"}
+{"url": "/uebliterary/practice/19", "action": "choice1", "file": "data/raw_v4/answers_uebliterary_practice_19_choice1.html", "status": "ok", "time": "2026-12-08T12:56:32"}

@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEFkdmFuY2VkJTIwJTIyJTJDJTIyeCUyMiUzQTAuNzUzMjc3NjY3NTc2Nzg1NiUyQyUyMnclMjIlM0ExMjgwJTJDJTIyaCUyMiUzQTcyMCUyQyUyMmolMjIlM0E3MjAlMkMlMjJlJTIyJTNBMTI4MCUyQyUyMmwlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmJyYWlsbGVicmFpbi5hcGh0ZWNoLm9yZyUyRnVlYmFkdmFuY2VkJTJGdW5pdDUlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="bosJr9bW7dvfN9aBAySa87zWkwUudQSWyivmlaTN">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Advanced </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"bosJr9bW7dvfN9aBAySa87zWkwUudQSWyivmlaTN"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="6839885f-5290-4150-99e2-a225617897d3">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="6839885f-5290-4150-99e2-a225617897d3";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center; background-color: #4169E1;">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebadvanced" style="margin-left: 0px;">
+      <img src="/img/UEB_Math.png" id="header-img" alt="Braille Brain Logo and UEB Advanced" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<h1 id="unit-5-shapes">Unit 5 Shapes</h1>
+
+<p>In braille, common shapes can be drawn with raised lines, or they can be represented by a shape indicator followed by a number or symbol that represents that shape. The effect of the shape indicator ends at the next empty space or is terminated by the shape terminator. The grade 1 indicator is required before the shaped indicator unless the expression is already in uncontracted mode.</p>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 63%">
+<col style="width: 36%">
+</colgroup>
+
+<tbody><tr>
+<td>Shape Indicator</td>
+<td><span class="braille">⠫</span></td>
+</tr>
+
+
+<tr>
+<td>Shape Terminator</td>
+<td><span class="braille">⠱</span></td>
+</tr>
+
+</tbody></table>
+
+<br><h2 id="section"></h2>
+<h2 id="common-shape-numbers-or-symbols">Common Shape Numbers or Symbols</h2>
+<p>Shapes are represented using a numeric indicator followed by a specific braille symbol corresponding to the shape. Most common polygons use a numeric indicator (⠼) followed by the braille numeral that corresponds to the number of sides in the shape.</p>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 63%">
+<col style="width: 36%">
+</colgroup>
+
+<tbody><tr>
+<td>Equilateral Triangle</td>
+<td><span class="braille">⠼⠉</span></td>
+</tr>
+
+
+<tr>
+<td>Square</td>
+<td><span class="braille">⠼⠙</span></td>
+</tr>
+<tr>
+<td>Pentagon</td>
+<td><span class="braille">⠼⠑</span></td>
+</tr>
+<tr>
+<td>Hexagon</td>
+<td><span class="braille">⠼⠋</span></td>
+</tr>
+<tr>
+<td>Octagon</td>
+<td><span class="braille">⠼⠓</span></td>
+</tr>
+<tr>
+<td>Decagon</td>
+<td><span class="braille">⠼⠁⠚</span></td>
+</tr>
+<tr>
+<td>Parallelogram</td>
+<td><span class="braille">⠈⠼⠙</span></td>
+</tr>
+<tr>
+<td>Circle</td>
+<td><span class="braille">⠿</span></td>
+</tr>
+
+</tbody></table>
+
+<br><h2 id="examples">Examples:</h2>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mn>4</mn>
+<mo>+</mo>
+<mn>4</mn>
+<mo>=</mo>
+<mrow mathsize="125%">
+<mo>◻</mo>
+</mrow>
+</mrow>
+</math>
+<p>▢ <span class="braille">⠰⠫⠼⠙</span></p>
+<p>Note: The grade 1 indicator is needed because the shape indicator has a contracted meaning (ed).</p>
+<p><span class="braille">⠼⠙⠐⠖⠼⠙⠀⠐⠶⠀</span><span class="brlemphasis"><span class="braille">⠰⠫⠼⠙</span></span></p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>52</mn><mspace width="0.222em"></mspace><mi>◯</mi><mspace width="0.222em"></mspace><mn>7</mn><mo>×</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">52\ ◯\ 7 \times 8</annotation></semantics></math>
+<p><span class="braille">⠼⠑⠃⠀</span><span class="brlemphasis"><span class="braille">⠰⠫⠿</span></span><span class="braille">⠀⠼⠛⠐⠦⠼⠓</span></p>
+<p>Note: The circle has a space before and after it because it is assumed that the missing sign will be a sign of comparison.</p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>△</mo><mi>x</mi><mi>y</mi><mi>z</mi></mrow><annotation encoding="application/x-tex">\bigtriangleup xyz</annotation></semantics></math>
+<p><span class="brlemphasis"><span class="braille">⠰⠫</span></span><span class="braille">⠼⠉</span><span class="brlemphasis"><span class="braille">⠱</span></span><span class="braille">⠭⠽⠵</span></p>
+<p>Note: The shape terminator is required in the above example because there is no space directly after the shape.</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mn>4</mn>
+<mo>◯</mo>
+<mn>4</mn>
+<mo>=</mo>
+<mn>8</mn>
+</mrow>
+</math>
+<p><span class="braille">⠼⠙</span><span class="brlemphasis"><span class="braille">⠫⠿⠱</span></span><span class="braille">⠼⠙⠀⠐⠶⠀⠼⠓</span></p>
+<p>Notice that the grade 1 indicator is not needed in the above example because the numeric indicator placed the expression in uncontracted mode.</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<mo>⬡</mo>
+<mo>=</mo>
+<mn>6</mn>
+</mrow>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠰⠫⠼⠋</span></span><span class="braille">⠀⠐⠶⠀⠼⠋</span></p>
+<h2 id="solid-or-shaded">Solid or Shaded </h2>
+<p>If a shape is solid or shaded (partially solid), a "solid" or "shaded" prefix is placed in front of the shape indicator. If a prefix is used, a grade 1 indicator is not needed.</p>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 63%">
+<col style="width: 36%">
+</colgroup>
+
+<tbody><tr>
+<td>Solid Shape prefix</td>
+<td><span class="braille">⠸</span></td>
+</tr>
+
+
+<tr>
+<td>Shaded Shape prefix</td>
+<td><span class="braille">⠨</span></td>
+</tr>
+
+</tbody></table>
+
+<br><p>■ and ▩</p>
+<p><span class="brlemphasis"><span class="braille">⠸⠫</span></span><span class="braille">⠼⠙⠀⠯⠀</span><span class="brlemphasis"><span class="braille">⠨⠫</span></span><span class="braille">⠼⠙</span></p>
+<p> <strong>⯃</strong> or ◍</p>
+<p><span class="brlemphasis"><span class="braille">⠸⠫</span></span><span class="braille">⠼⠓⠀⠕⠗⠀</span><span class="brlemphasis"><span class="braille">⠨⠫</span></span><span class="braille">⠿</span></p>
+<h2 id="non-defined-shapes">Non-defined shapes</h2>
+<p>If a shape that is not listed as a common shape appears in a text, the braille transcriber can define it either by a word in grade 1 braille, or by a previously assigned abbreviation listed in transcriber's notes. The solid or shaded prefix can be used as well.</p>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 63%">
+<col style="width: 36%">
+</colgroup>
+
+<tbody><tr>
+<td>Transcriber defined shape indicator</td>
+<td><span class="braille">⠈⠫</span></td>
+</tr>
+
+
+
+</tbody></table>
+
+<br><p><img alt="An outline of a cube." src="/img/ueb_adv_5_cube.png" style="width:0.58in;height:0.5in"></p>
+<p><span class="brlemphasis"><span class="braille">⠈⠫</span></span><span class="braille">⠉⠥⠃⠑</span></p>
+<p>Follow the ☼</p>
+<p><span class="braille">⠠⠋⠕⠇⠇⠪⠀⠮⠀</span><span class="brlemphasis"><span class="braille">⠈⠫</span></span><span class="braille">⠎⠥⠝</span></p>
+Use the <img alt="outline of a pencil" src="/img/ueb_adv_5_pencil.svg"> to fill in the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>◯</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">◯.</annotation></semantics></math>
+<p><span class="braille">⠠⠥⠎⠑⠀⠮⠀</span><span class="brlemphasis"><span class="braille">⠈⠫</span></span><span class="braille">⠏⠑⠝⠉⠊⠇⠀⠞⠕⠀⠋⠊⠇⠇⠀⠔⠀⠮⠀</span><span class="brlemphasis"><span class="braille">⠰⠫⠿⠱</span></span><span class="braille">⠲</span></p>
+<p>The transcriber defined shape indicator does not require a grade 1 indicator because it is already preceded by a dot 4 indicator. Also notice that the circle shape has to be terminated before period.</p>
+<h2 id="visible-space-indicator">Visible Space Indicator</h2>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 63%">
+<col style="width: 36%">
+</colgroup>
+
+<tbody><tr>
+<td>Visible Space</td>
+<td><span class="braille">⠬</span></td>
+</tr>
+
+
+
+</tbody></table>
+
+<br><p>Shapes are often used to represent an omission such as a blank or an empty space. There are times when an omission is simply an empty space in print. When it is necessary to identify this empty space in braille, a visible space indicator is used to represent the empty space in print.</p>
+<h2 id="examples-1">Examples:</h2>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mo>+</mo><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mspace width="0.222em"></mspace><mo>=</mo><mspace width="0.222em"></mspace><mi>▫</mi></mrow><annotation encoding="application/x-tex">4 + \ \ \ \ \ \  = \ \square</annotation></semantics></math>
+<p><span class="braille">⠼⠙⠐⠖</span><span class="brlemphasis"><span class="braille">⠬</span></span><span class="braille">⠀⠐⠶⠀⠰⠫⠼⠙</span></p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mfrac><mrow></mrow><mn>5</mn></mfrac></mrow><annotation encoding="application/x-tex">3\frac{}{5}</annotation></semantics></math>
+<p><span class="braille">⠼⠉⠷</span><span class="brlemphasis"><span class="braille">⠬</span></span><span class="braille">⠨⠌⠼⠑⠾</span></p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><msqrt><mrow></mrow></msqrt></mrow><annotation encoding="application/x-tex">3\sqrt{}</annotation></semantics></math>
+<p><span class="braille">⠼⠉⠩</span><span class="brlemphasis"><span class="braille">⠬</span></span><span class="braille">⠬</span></p>
+<p>You will notice that the radical closing symbol is the same as the visible space indicator. The symbol is used twice. Once for the visible space and again to close the radical.</p>
+<h2 id="brain-boost">Brain Boost</h2>
+<h3 id="shape-in-a-shape">Shape in a Shape</h3>
+<p>When a shape appears enclosed in another shape, the physical enclosure symbol can identify the object being enclosed. A grade 1 indicator is needed before the shape indicator if the expression is not already in uncontracted mode. The physical enclosure symbol is part of an arbitrary shape and is considered part of an "item" along with the shape indicator and shape so it does not require its own grade 1 indicator.</p>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 63%">
+<col style="width: 36%">
+</colgroup>
+
+<tbody><tr>
+<td>Physical enclosure symbol</td>
+<td><span class="braille">⠪</span></td>
+</tr>
+
+
+
+</tbody></table>
+
+<br><h3 id="examples-2">Examples: </h3>
+<p>⊜</p>
+<p><span class="braille">⠰⠫⠿</span><span class="brlemphasis"><span class="braille">⠪</span></span><span class="braille">⠐⠶</span></p>
+<p><img alt="a pentagon with a star inside it. Each point of the star touch an interior angle of the pentagon." src="/img/ueb_adv_5_pentagon_star.png" style="width:0.34in;height:0.3in"></p>
+<p><span class="braille">⠰⠫⠼⠑</span><span class="brlemphasis"><span class="braille">⠪</span></span><span class="braille">⠈⠫⠌⠜</span></p>
+
+    <br><br><div><a href="/uebadvanced/practice/4a">Previous</a> - <a href="/uebadvanced/practice/5a">Next</a></div>
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

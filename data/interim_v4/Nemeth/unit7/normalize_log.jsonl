@@ -1,0 +1,4 @@
+{"line": 11, "field": "print", "before": "$\\frac{x}{y}$", "after": "\\frac{x}{y}", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$r\\, = \\,\\frac{d}{t}$", "after": "r\\, = \\,\\frac{d}{t}", "reason": "math_marks_removed"}
+{"line": 33, "field": "print", "before": "$\\frac{q}{r}$", "after": "\\frac{q}{r}", "reason": "math_marks_removed"}
+{"line": 38, "field": "print", "before": "Solve $\\frac{y}{z}=x$ for $z$", "after": "Solve \\frac{y}{z}=x for z", "reason": "math_marks_removed"}

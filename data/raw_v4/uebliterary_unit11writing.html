@@ -1,0 +1,125 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjIlMkMlMjJ4JTIyJTNBMC40NjI0MTg0Mjc3NDM4NTI5JTJDJTIydyUyMiUzQTEyODAlMkMlMjJoJTIyJTNBNzIwJTJDJTIyaiUyMiUzQTcyMCUyQyUyMmUlMjIlM0ExMjgwJTJDJTIybCUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGYnJhaWxsZWJyYWluLmFwaHRlY2gub3JnJTJGdWVibGl0ZXJhcnklMkZ1bml0MTF3cml0aW5nJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="AEttbZkuGBQVqDYKh8tiI7vTwMA8QNy5cFSU3U35">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"AEttbZkuGBQVqDYKh8tiI7vTwMA8QNy5cFSU3U35"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="f49eb7e0-65bd-4576-8269-881ab69c74d5">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="f49eb7e0-65bd-4576-8269-881ab69c74d5";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+
+<p>Writing Workout #6 (Units 10-11)</p>
+<p>To complete this writing passage, use 6-key entry by clicking on the feature in the menu. Braille the following passage, including the title. After brailling the title, press enter and then begin brailling the passage. If you are using a braille display, be sure to set your device to uncontracted braille.</p><p>Word Count: 101</p>
+<p>ATOS Level:</p>
+<p>4.5</p>
+<p>RSVP</p>
+<p>You are all welcome at our annual get together. Each person should bring a gift of his/her choice to donate to the cause. I, myself, will host the party. It will start at about 3:00 on the afternoon of Dec. 24<sup>th</sup> (RSVP by 12-1-2020). As you arrive, you may help yourselves to some hot apple cider and cookies. We will have games for the young ones. Don't forget to bring your favorite holiday CD. Some of you already know the way. If you have a question or need a map, shoot me a quick note. See you soon.</p>
+
+<br>
+
+<label for="writing_workout">Braille Input Area:</label><br><textarea rows="5" cols="40" tabindex="1" onkeydown="getStartTime();" oninput="changeToBraille('writing_workout')" class="braille" type="text" autocomplete="off" id="writing_workout" name="writing_workout"></textarea><br><br><br><div id="we_writing_workout" role="region" aria-live="polite">-</div>
+<button onclick="CheckWritingWorkout('writing_workout', '⠠⠠⠗⠎⠧⠏⠠⠽⠀⠜⠑⠀⠁⠇⠇⠀⠺⠑⠇⠉⠕⠍⠑⠀⠁⠞⠀⠳⠗⠀⠁⠝⠝⠥⠁⠇⠀⠛⠑⠞⠀⠞⠛⠗⠲⠀⠠⠑⠁⠡⠀⠏⠻⠎⠕⠝⠀⠩⠙⠀⠃⠗⠬⠀⠁⠀⠛⠊⠋⠞⠀⠷⠀⠓⠊⠎⠸⠌⠓⠻⠀⠡⠕⠊⠉⠑⠀⠞⠕⠀⠙⠕⠝⠁⠞⠑⠀⠞⠕⠀⠮⠀⠉⠁⠥⠎⠑⠲⠀⠠⠊⠂⠀⠍⠽⠋⠂⠀⠺⠀⠓⠕⠌⠀⠮⠀⠐⠏⠽⠲⠀⠠⠭⠀⠺⠀⠌⠜⠞⠀⠁⠞⠀⠁⠃⠀⠼⠉⠒⠼⠚⠚⠀⠕⠝⠀⠮⠀⠁⠋⠝⠀⠷⠀⠠⠙⠑⠉⠲⠀⠼⠃⠙⠹⠀⠐⠣⠠⠠⠗⠎⠧⠏⠀⠃⠽⠀⠼⠁⠃⠤⠼⠁⠤⠼⠃⠚⠃⠚⠐⠜⠲⠀⠠⠵⠀⠽⠀⠜⠗⠊⠧⠑⠂⠀⠽⠀⠍⠁⠽⠀⠓⠑⠇⠏⠀⠽⠗⠧⠎⠀⠞⠕⠀⠐⠎⠀⠓⠕⠞⠀⠁⠏⠏⠇⠑⠀⠉⠊⠙⠻⠀⠯⠀⠉⠕⠕⠅⠊⠑⠎⠲⠀⠠⠺⠑⠀⠺⠀⠓⠀⠛⠁⠍⠑⠎⠀⠿⠀⠮⠀⠐⠽⠀⠐⠕⠎⠲⠀⠠⠙⠕⠝⠄⠞⠀⠿⠛⠑⠞⠀⠞⠕⠀⠃⠗⠬⠀⠽⠗⠀⠋⠁⠧⠕⠗⠊⠞⠑⠀⠓⠕⠇⠊⠐⠙⠀⠰⠠⠠⠉⠙⠲⠀⠠⠐⠎⠀⠷⠀⠽⠀⠁⠇⠗⠀⠐⠅⠀⠮⠀⠺⠁⠽⠲⠀⠠⠊⠋⠀⠽⠀⠓⠀⠁⠀⠐⠟⠀⠕⠗⠀⠝⠑⠫⠀⠁⠀⠍⠁⠏⠂⠀⠩⠕⠕⠞⠀⠍⠑⠀⠁⠀⠟⠅⠀⠝⠕⠞⠑⠲⠀⠠⠎⠑⠑⠀⠽⠀⠎⠕⠕⠝⠲', 'we_writing_workout'); getStopTime('101');">Submit</button><br><div id="displaytime"></div><p></p>
+
+<br><br><div><a href="/uebliterary/unit11reading">Previous</a> - <a href="/uebliterary/unit12a">Next</a></div>
+    <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

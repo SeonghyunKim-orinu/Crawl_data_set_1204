@@ -1,0 +1,14 @@
+{"line": 1, "field": "print", "before": "$\\overrightarrow{x}$", "after": "\\overrightarrow{x}", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$\\widetilde{x}$", "after": "\\widetilde{x}", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$ṃ$", "after": "ṃ", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$A\\overline{B}C$", "after": "A\\overline{B}C", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$\\widehat{a}\\ \\perp \\ \\widehat{b}$", "after": "\\widehat{a}\\ ⊥ \\ \\widehat{b}", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$\\underline{x} = \\{ x_{1},\\ x_{2},\\ldots,x_{n}\\}$", "after": "\\underline{x} = \\{ x₁,\\ x₂,…,x_{n}\\}", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$\\underline{a + b}$", "after": "\\underline{a + b}", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$\\overrightarrow{AB}$", "after": "\\overrightarrow{AB}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$Arc\\ \\widehat{GH}$", "after": "Arc\\ \\widehat{GH}", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$\\overset{yields}{\\rightarrow}$", "after": "\\overset{yields}{→}", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$\\frac{1}{3} = 0.\\overline{3}$", "after": "\\frac{1}{3} = 0.\\overline{3}", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$line\\ \\ \\overset{\\overleftrightarrow{}}{FG}\\ is\\ the\\ diameter\\ of\\ ◯A$", "after": "line\\ \\ \\overset{\\overleftrightarrow{}}{FG}\\ is\\ the\\ diameter\\ of\\ ◯A", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "$\\overset{⃑}{a}\\ \\ \\perp \\ \\ \\overset{⃑}{b}$", "after": "\\overset{⃑}{a}\\ \\ ⊥ \\ \\ \\overset{⃑}{b}", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$\\overset{\\mathrm{\\Delta}}{\\rightarrow}$", "after": "\\overset{\\mathrm{Δ}}{→}", "reason": "math_marks_removed"}

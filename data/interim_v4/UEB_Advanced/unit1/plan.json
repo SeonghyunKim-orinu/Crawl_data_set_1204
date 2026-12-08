@@ -1,0 +1,36 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "1",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit1",
+      "type": "lesson",
+      "section": "Unit 1 UEB Mode Review",
+      "site_grade": 2,
+      "expected_count": 13,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=14, uncontracted표시=True",
+      "notes": "단어 수가 맞지 않아 제외 1건: '¼ ̵ ½'↔⠼⠁⠌⠙⠤⠼⠁⠌⠃ | 표 3개(그레이드 1 표시자 이름표, 숫자 모드 비종료 기호 이름표, 숫자 모드 종료 기호 이름표)는 모두 기호 이름표라 수집하지 않음. site_grade 2: 단원 주제가 grade 1/숫자 표시자(UEB 5.2·5.5·5.6, 6.5)이고 점자 안의 ⠰·⠼는 내용이지 페이지 전체 비축약 표시가 아님(Remember: 'all symbols are read in contracted braille'). 쌍 13 = 2,243.56 / Room 24m / 24a / 24b-d / c-24 / 수식 5(b+b+b=3b, 5c=c×5, a=b, a:b, III IV V) / Y2K / 1room4you 2회(점자가 다름: ⠼⠁⠗⠕⠕⠍⠼⠙⠽⠕⠥ vs 터미네이터 ⠰⠄ 뒤 ⠽, UEB 5.5.1·6.5.1; 영문 중복은 보고만). 제외 '¼ ̵ ½'(U+0335 겹침 문자)는 점자 1단어↔영문 3토큰이라 규칙상 제외."
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/1a",
+      "type": "practice",
+      "section": "Unit 1 Practice: Mode Review",
+      "site_grade": 2,
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=19, label.braille=6, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 2문항 중 정답 확인된 쌍 포함 | 객관식 영문→점자 대상: Q4 (x, y), Q5 a + b = c. Q6은 print transcription이라 제외, Q1·2·7(True/False), Q3(문장 선택)는 대상 아님. 보기별 화면 확인: Q4·Q5 모두 choice0만 Correct(choice1·마지막 보기 Incorrect, 체크 확인) -> 정답 확인 2문항. 옮겨 쓰기 없음."
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "v3 대비: v3는 lesson 13(동일), practice는 skip(0, 정답 미공개)였으나 v4는 보기별 채점 화면으로 2건 확인되어 expected 13+2=15 (v3 13). Section 변화 없음.",
+  "issues": []
+}

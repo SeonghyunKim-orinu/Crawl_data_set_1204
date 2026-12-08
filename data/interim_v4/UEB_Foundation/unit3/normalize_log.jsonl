@@ -1,0 +1,2 @@
+{"line": 27, "field": "print", "before": "Can you call me? I will wait for you.", "after": "Can you call me?\nI will wait for you.", "reason": "sentence_split"}
+{"line": 27, "field": "braille", "before": "⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦⠀⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲", "after": "⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦\n⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲", "reason": "sentence_split"}

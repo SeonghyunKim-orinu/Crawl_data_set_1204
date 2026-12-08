@@ -1,0 +1,36 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "8",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit8",
+      "type": "lesson",
+      "section": "Unit 8 Directly Under/Directly Over",
+      "site_grade": 2,
+      "expected_count": 15,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=18, uncontracted표시=True",
+      "notes": "단어 수가 맞지 않아 제외 1건: 단일 수식 쌍 제외(점자가 여러 단어): '$\\\\overline{x}$'↔⠭⠰⠱⠀⠊⠎⠀⠮⠀⠍⠂⠝⠀⠷⠀⠰⠭ | 결정 반영 확인: (1) 단일 수식 `$\\overline{x}$` 쌍 제외(위), (2) TeX 앞뒤 공백 명령 제거(쌍 6·14 끝의 `\\ ` 없음, `\\$` 깨짐 없음). 표 2개: #1 악센트 이름·기호표, #2 지시자 이름표 -> 모두 이름표라 수집 안 함. site_grade 2(본문의 'uncontracted'는 설명문이며 페이지 비축약 표시 아님)."
+    },
+    {
+      "order": 2,
+      "url": "/uebadvanced/practice/8a",
+      "type": "skip",
+      "section": "Unit 8 Practice: Directly Over Directly Under",
+      "site_grade": 2,
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=31, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "수집 가능한 문항 0 (graded 화면 불필요). 문항 10개: Q1 짝짓기, Q5·8·9 print transcription(점자->영문, 대상 아님), Q2·4·6·7 영문(legend)->점자 객관식이지만 legend가 <mover>/<munder> MathML(TeX 주석 없음)이라 mathml_to_tex 미지원(3장 수식 규칙)으로 문항 제외, Q3·10 Yes/No 'transcribed correctly?' + MathML <mover>도 같은 이유로 제외. choice_questions()=[] 이므로 crawl.required_screens도 answers/choice 화면을 요구하지 않는다. 유형은 스크립트가 자동 처리한 choice_only(skip, expected 0)이며 --skip 지시 아님. (이전 notes의 '객관식만 있는 페이지' 사유를 정확히 고침)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 7과 다름: {'lesson': 1, 'practice': 1} -> {'lesson': 1, 'skip': 1} | v3 비교: v3도 lesson 15 + skip(practice/8a) 0, 합계 15로 동일. v3 `data/interim_v3/.../parsed.jsonl` 15행과 v4 추출 15쌍의 구성 동일(v4는 TeX 끝 공백 명령 제거).",
+  "issues": []
+}

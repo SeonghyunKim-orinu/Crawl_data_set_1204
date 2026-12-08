@@ -1,0 +1,368 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjI5NzA2NTg1MDg1ODc3MiUyQyUyMnclMjIlM0ExMjgwJTJDJTIyaCUyMiUzQTcyMCUyQyUyMmolMjIlM0E3MjAlMkMlMjJlJTIyJTNBMTI4MCUyQyUyMmwlMjIlM0ElMjJodHRwcyUzQSUyRiUyRmJyYWlsbGVicmFpbi5hcGh0ZWNoLm9yZyUyRnVlYmZhJTJGcHJhY3RpY2UlMkYwN19scF9hc3Nlc3NtZW50X2ZfaW5hdWd1cmFsX3NwZWVjaF9qYW51YXJ5XzE5NjFfamZrJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="9jCX6lESRIpXCuAluPercvL7cSgGSNxaK06IXxC6">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"9jCX6lESRIpXCuAluPercvL7cSgGSNxaK06IXxC6"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="f2be5fd2-127e-4825-9dca-c70bc8a5fe99">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="f2be5fd2-127e-4825-9dca-c70bc8a5fe99";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Inaugural Speech January 20, 1961	
+
+ATOS 7.58</h1>
+
+<p>Word Count: 1424</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠔⠁⠥⠛⠥⠗⠁⠇⠀⠠⠎⠏⠑⠑⠡⠀⠠⠚⠁⠝⠥⠜⠽⠀⠼⠃⠚⠂⠀⠼⠁⠊⠋⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠽⠒⠀⠠⠚⠕⠓⠝⠀⠰⠠⠋⠲⠀⠠⠅⠢⠝⠫⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠺⠑⠀⠕⠃⠎⠻⠧⠑⠀⠞⠙⠀⠝⠀⠁⠀⠧⠊⠉⠞⠕⠗⠽⠀⠷⠀⠐⠏⠽⠀⠃⠀⠁<br>
+⠉⠑⠇⠑⠃⠗⠁⠰⠝⠀⠷⠀⠋⠗⠑⠫⠕⠍⠀⠲⠲⠲⠀⠎⠽⠍⠃⠕⠇⠊⠵⠬⠀⠁⠝⠀⠢⠙⠀⠵<br>
+⠺⠑⠇⠇⠀⠵⠀⠁⠀⠆⠛⠔⠝⠬⠀⠲⠲⠲⠀⠎⠊⠛⠝⠊⠋⠽⠬⠀⠗⠢⠑⠺⠁⠇⠀⠵<br>
+⠺⠑⠇⠇⠀⠵⠀⠡⠁⠝⠛⠑⠀⠿⠀⠠⠊⠀⠓⠀⠎⠺⠕⠗⠝⠀⠆⠋⠀⠽⠀⠯<br>
+⠠⠁⠇⠍⠊⠣⠞⠽⠀⠠⠛⠕⠙⠀⠮⠀⠎⠁⠍⠑⠀⠎⠕⠇⠑⠍⠝⠀⠕⠁⠹⠀⠳⠗⠀⠿⠃⠑⠜⠎<br>
+⠏⠗⠑⠎⠉⠗⠊⠃⠫⠀⠝⠑⠜⠇⠽⠀⠁⠀⠉⠢⠞⠥⠗⠽⠀⠯⠀⠹⠗⠑⠑⠤⠟⠥⠜⠞⠻⠎<br>
+⠁⠛⠕⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠸⠺⠀⠊⠎⠀⠧⠀⠙⠊⠖⠻⠢⠞⠀⠝⠪⠂⠀⠿⠀⠍⠁⠝⠀⠓⠕⠇⠙⠎⠀⠔⠀⠦<br>
+⠍⠕⠗⠞⠁⠇⠀⠓⠯⠎⠀⠮⠀⠏⠪⠻⠀⠞⠕⠀⠁⠃⠕⠇⠊⠩⠀⠁⠇⠇⠀⠿⠍⠎⠀⠷<br>
+⠓⠥⠍⠁⠝⠀⠏⠕⠧⠻⠞⠽⠀⠯⠀⠁⠇⠇⠀⠿⠍⠎⠀⠷⠀⠓⠥⠍⠁⠝⠀⠇⠊⠋⠑⠲⠀⠠⠯<br>
+⠽⠑⠞⠀⠮⠀⠎⠁⠍⠑⠀⠗⠑⠧⠕⠇⠥⠰⠝⠜⠽⠀⠆⠇⠊⠑⠋⠎⠀⠿⠀⠱⠀⠳⠗<br>
+⠿⠃⠑⠜⠎⠀⠋⠐⠳⠀⠜⠑⠀⠌⠀⠁⠞⠀⠊⠎⠎⠥⠑⠀⠜⠨⠙⠀⠮⠀⠛⠇⠕⠃⠑⠀⠲⠲⠲<br>
+⠮⠀⠆⠇⠊⠑⠋⠀⠞⠀⠮⠀⠐⠗⠎⠀⠷⠀⠍⠁⠝⠀⠉⠕⠍⠑⠀⠝⠀⠋⠀⠮⠀⠛⠢⠻⠕⠎⠰⠽<br>
+⠷⠀⠮⠀⠌⠁⠞⠑⠀⠃⠀⠋⠀⠮⠀⠓⠯⠀⠷⠀⠠⠛⠕⠙⠲⠀⠠⠺⠑⠀⠙⠜⠑⠀⠝⠀⠿⠛⠑⠞<br>
+⠞⠙⠀⠞⠀⠺⠑⠀⠜⠑⠀⠮⠀⠓⠑⠊⠗⠎⠀⠷⠀⠞⠀⠋⠌⠀⠗⠑⠧⠕⠇⠥⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠇⠑⠞⠀⠮⠀⠘⠺⠀⠛⠀⠿⠹⠀⠋⠀⠹⠀⠐⠞⠀⠯⠀⠏⠇⠁⠉⠑⠀⠲⠲⠲⠀⠞⠕<br>
+⠋⠗⠀⠯⠀⠋⠕⠑⠀⠁⠇⠊⠅⠑⠀⠲⠲⠲⠀⠞⠀⠮⠀⠞⠕⠗⠡⠀⠓⠁⠎⠀⠃⠑⠢<br>
+⠏⠁⠎⠎⠫⠀⠞⠕⠀⠁⠀⠝⠑⠺⠀⠛⠢⠻⠁⠰⠝⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎⠀⠲⠲⠲<br>
+⠃⠕⠗⠝⠀⠔⠀⠹⠀⠉⠢⠞⠥⠗⠽⠂⠀⠞⠑⠍⠏⠻⠫⠀⠃⠽⠀⠺⠜⠂⠀⠲⠉⠊⠏⠇⠔⠫<br>
+⠃⠽⠀⠁⠀⠓⠜⠙⠀⠯⠀⠃⠊⠞⠞⠻⠀⠏⠂⠉⠑⠂⠀⠏⠗⠳⠙⠀⠷⠀⠳⠗⠀⠁⠝⠉⠊⠢⠞<br>
+⠓⠻⠊⠞⠁⠛⠑⠀⠲⠲⠲⠀⠯⠀⠥⠝⠺⠊⠇⠇⠬⠀⠞⠕⠀⠺⠊⠞⠰⠎⠀⠕⠗⠀⠏⠻⠍⠊⠞<br>
+⠮⠀⠎⠇⠪⠀⠥⠝⠙⠕⠬⠀⠷⠀⠘⠹⠀⠓⠥⠍⠁⠝⠀⠐⠗⠎⠀⠞⠕⠀⠱⠀⠹⠀⠝⠁⠰⠝<br>
+⠓⠁⠎⠀⠁⠇⠺⠀⠃⠑⠢⠀⠉⠕⠍⠍⠊⠞⠞⠫⠂⠀⠯⠀⠞⠕⠀⠱⠀⠺⠑⠀⠜⠑<br>
+⠉⠕⠍⠍⠊⠞⠞⠫⠀⠞⠙⠀⠲⠲⠲⠀⠁⠞⠀⠓⠕⠍⠑⠀⠯⠀⠜⠨⠙⠀⠮⠀⠸⠺⠲⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠇⠑⠞⠀⠑⠀⠝⠁⠰⠝⠀⠐⠅⠀⠲⠲⠲⠀⠱⠑⠮⠗⠀⠭⠀⠺⠊⠩⠑⠎⠀⠥⠀⠺⠑⠇⠇<br>
+⠕⠗⠀⠊⠇⠇⠀⠲⠲⠲⠀⠞⠀⠺⠑⠀⠩⠀⠏⠁⠽⠀⠁⠝⠽⠀⠏⠗⠊⠉⠑⠂⠀⠃⠑⠜⠀⠁⠝⠽<br>
+⠃⠥⠗⠙⠢⠂⠀⠍⠑⠑⠞⠀⠁⠝⠽⠀⠓⠜⠙⠩⠊⠏⠂⠀⠎⠥⠏⠏⠕⠗⠞⠀⠁⠝⠽⠀⠋⠗⠂<br>
+⠕⠏⠏⠕⠎⠑⠀⠁⠝⠽⠀⠋⠕⠑⠂⠀⠞⠕⠀⠁⠎⠎⠥⠗⠑⠀⠮⠀⠎⠥⠗⠧⠊⠧⠁⠇⠀⠯⠀⠮<br>
+⠎⠥⠒⠑⠎⠎⠀⠷⠀⠇⠊⠃⠻⠞⠽⠲⠀⠠⠹⠀⠍⠡⠀⠺⠑⠀⠏⠇⠫⠛⠑⠀⠲⠲⠲⠀⠯⠀⠍⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠞⠕⠀⠘⠹⠀⠕⠇⠙⠀⠁⠇⠇⠊⠑⠎⠀⠘⠱⠀⠉⠥⠇⠞⠥⠗⠁⠇⠀⠯⠀⠸⠎⠥⠁⠇<br>
+⠕⠗⠊⠛⠔⠎⠀⠺⠑⠀⠩⠜⠑⠒⠀⠺⠑⠀⠏⠇⠫⠛⠑⠀⠮⠀⠇⠕⠽⠁⠇⠞⠽⠀⠷<br>
+⠋⠁⠊⠹⠰⠇⠀⠋⠗⠎⠲⠀⠠⠥⠝⠊⠞⠫⠀⠲⠲⠲⠀⠮⠗⠑⠀⠊⠎⠀⠇⠇⠀⠺⠑⠀⠸⠉⠀⠙<br>
+⠔⠀⠁⠀⠓⠕⠌⠀⠷⠀⠉⠕⠤⠕⠏⠻⠁⠞⠊⠧⠑⠀⠧⠢⠞⠥⠗⠑⠎⠲⠀⠠⠙⠊⠧⠊⠙⠫<br>
+⠲⠲⠲⠀⠮⠗⠑⠀⠊⠎⠀⠇⠇⠀⠺⠑⠀⠉⠀⠙⠀⠲⠲⠲⠀⠿⠀⠺⠑⠀⠙⠜⠑⠀⠝⠀⠍⠑⠑⠞<br>
+⠁⠀⠏⠪⠻⠰⠇⠀⠡⠁⠇⠇⠢⠛⠑⠂⠀⠁⠞⠀⠕⠙⠙⠎⠂⠀⠯⠀⠎⠏⠇⠊⠞⠀⠁⠎⠐⠥⠲<br>
+⠠⠞⠕⠀⠘⠹⠀⠝⠑⠺⠀⠌⠁⠞⠑⠎⠀⠱⠕⠍⠀⠺⠑⠀⠺⠑⠇⠉⠕⠍⠑⠀⠞⠕⠀⠮<br>
+⠗⠁⠝⠅⠎⠀⠷⠀⠮⠀⠋⠗⠑⠑⠒⠀⠺⠑⠀⠏⠇⠫⠛⠑⠀⠳⠗⠀⠘⠺⠀⠞⠀⠐⠕⠀⠿⠍⠀⠷<br>
+⠉⠕⠇⠕⠝⠊⠁⠇⠀⠒⠞⠗⠕⠇⠀⠩⠀⠝⠀⠓⠀⠏⠁⠎⠎⠫⠀⠁⠺⠁⠽⠀⠍⠻⠑⠇⠽⠀⠞⠕<br>
+⠆⠀⠗⠑⠏⠇⠁⠉⠫⠀⠃⠽⠀⠁⠀⠋⠜⠀⠍⠀⠊⠗⠕⠝⠀⠞⠽⠗⠁⠝⠝⠽⠲⠀⠠⠺⠑⠀⠩<br>
+⠝⠀⠁⠇⠺⠀⠑⠭⠏⠑⠉⠞⠀⠞⠕⠀⠋⠔⠙⠀⠮⠍⠀⠎⠥⠏⠏⠕⠗⠞⠬⠀⠳⠗⠀⠧⠊⠑⠺⠲<br>
+⠠⠃⠀⠺⠑⠀⠩⠀⠁⠇⠺⠀⠓⠕⠏⠑⠀⠞⠕⠀⠋⠔⠙⠀⠮⠍⠀⠌⠗⠰⠛⠇⠽<br>
+⠎⠥⠏⠏⠕⠗⠞⠬⠀⠸⠮⠀⠪⠝⠀⠋⠗⠑⠫⠕⠍⠀⠲⠲⠲⠀⠯⠀⠞⠕⠀⠗⠑⠍⠑⠍⠃⠻⠀⠞<br>
+⠲⠲⠲⠀⠔⠀⠮⠀⠏⠁⠌⠀⠲⠲⠲⠀⠘⠹⠀⠱⠕⠀⠋⠕⠕⠇⠊⠩⠇⠽⠀⠎⠐⠳⠀⠏⠪⠻<br>
+⠃⠽⠀⠗⠊⠙⠬⠀⠮⠀⠃⠁⠉⠅⠀⠷⠀⠮⠀⠞⠊⠛⠻⠀⠢⠙⠫⠀⠥⠏⠀⠔⠎⠊⠙⠑⠲<br>
+⠠⠞⠕⠀⠘⠹⠀⠏⠀⠔⠀⠮⠀⠓⠥⠞⠎⠀⠯⠀⠧⠊⠇⠇⠁⠛⠑⠎⠀⠷⠀⠓⠁⠇⠋⠀⠮<br>
+⠛⠇⠕⠃⠑⠀⠌⠗⠥⠶⠇⠬⠀⠞⠕⠀⠃⠗⠂⠅⠀⠮⠀⠃⠕⠝⠙⠎⠀⠷⠀⠍⠁⠎⠎<br>
+⠍⠊⠎⠻⠽⠒⠀⠺⠑⠀⠏⠇⠫⠛⠑⠀⠳⠗⠀⠃⠑⠌⠀⠑⠋⠿⠞⠎⠀⠞⠕⠀⠓⠑⠇⠏⠀⠮⠍<br>
+⠓⠑⠇⠏⠀⠮⠍⠧⠎⠂⠀⠿⠀⠱⠁⠞⠐⠑⠀⠏⠻⠊⠕⠙⠀⠊⠎⠀⠗⠑⠟⠥⠊⠗⠫⠀⠲⠲⠲<br>
+⠝⠀⠆⠉⠀⠮⠀⠠⠉⠕⠍⠍⠥⠝⠊⠌⠎⠀⠍⠁⠽⠀⠆⠀⠙⠕⠬⠀⠭⠂⠀⠝⠀⠆⠉⠀⠺⠑<br>
+⠎⠑⠑⠅⠀⠸⠮⠀⠧⠕⠞⠑⠎⠂⠀⠃⠀⠆⠉⠀⠭⠀⠊⠎⠀⠐⠗⠲⠀⠠⠊⠋⠀⠁⠀⠋⠗⠑⠑<br>
+⠎⠕⠉⠊⠑⠞⠽⠀⠸⠉⠀⠓⠑⠇⠏⠀⠮⠀⠸⠍⠀⠱⠕⠀⠜⠑⠀⠏⠕⠕⠗⠂⠀⠭⠀⠸⠉<br>
+⠎⠁⠧⠑⠀⠮⠀⠋⠑⠺⠀⠱⠕⠀⠜⠑⠀⠗⠊⠡⠲⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠞⠕⠀⠳⠗⠀⠎⠊⠌⠻⠀⠗⠑⠏⠥⠃⠇⠊⠉⠎⠀⠎⠳⠹⠀⠷⠀⠳⠗⠀⠃⠕⠗⠙⠻⠒<br>
+⠺⠑⠀⠷⠋⠻⠀⠁⠀⠎⠏⠑⠉⠊⠁⠇⠀⠏⠇⠫⠛⠑⠀⠲⠲⠲⠀⠞⠕⠀⠒⠧⠻⠞⠀⠳⠗⠀⠛⠙<br>
+⠘⠺⠎⠀⠔⠞⠕⠀⠛⠙⠀⠙⠑⠫⠎⠀⠲⠲⠲⠀⠔⠀⠁⠀⠝⠑⠺⠀⠁⠇⠇⠊⠨⠑⠀⠿<br>
+⠏⠗⠕⠛⠗⠑⠎⠎⠀⠲⠲⠲⠀⠞⠕⠀⠁⠎⠎⠊⠌⠀⠋⠗⠑⠑⠀⠍⠢⠀⠯⠀⠋⠗⠑⠑<br>
+⠛⠕⠧⠻⠝⠰⠞⠎⠀⠔⠀⠉⠁⠌⠬⠀⠷⠋⠀⠮⠀⠡⠁⠔⠎⠀⠷⠀⠏⠕⠧⠻⠞⠽⠲⠀⠠⠃⠀⠹<br>
+⠏⠂⠉⠑⠰⠇⠀⠗⠑⠧⠕⠇⠥⠰⠝⠀⠷⠀⠓⠕⠏⠑⠀⠸⠉⠀⠆⠉⠕⠍⠑⠀⠮⠀⠏⠗⠑⠽⠀⠷<br>
+⠓⠕⠌⠊⠇⠑⠀⠏⠪⠻⠎⠲⠀⠠⠇⠑⠞⠀⠁⠇⠇⠀⠳⠗⠀⠝⠑⠊⠣⠃⠕⠗⠎⠀⠐⠅⠀⠞<br>
+⠺⠑⠀⠩⠀⠚⠕⠔⠀⠾⠀⠮⠍⠀⠞⠕⠀⠕⠏⠏⠕⠎⠑⠀⠁⠶⠗⠑⠎⠨⠝⠀⠕⠗<br>
+⠎⠥⠃⠧⠻⠨⠝⠀⠁⠝⠽⠐⠱⠀⠔⠀⠮⠀⠠⠁⠍⠻⠊⠉⠁⠎⠀⠲⠲⠲⠀⠯⠀⠇⠑⠞⠀⠑<br>
+⠕⠮⠗⠀⠏⠪⠻⠀⠐⠅⠀⠞⠀⠹⠀⠓⠑⠍⠊⠎⠏⠐⠓⠀⠔⠞⠢⠙⠎⠀⠞⠕⠀⠗⠑⠍⠁⠔⠀⠮<br>
+⠍⠁⠌⠻⠀⠷⠀⠭⠎⠀⠪⠝⠀⠓⠳⠎⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠞⠕⠀⠞⠀⠸⠺⠀⠁⠎⠎⠑⠍⠃⠇⠽⠀⠷⠀⠎⠕⠧⠻⠑⠊⠛⠝⠀⠌⠁⠞⠑⠎⠒⠀⠮<br>
+⠠⠥⠝⠊⠞⠫⠀⠠⠝⠁⠰⠝⠎⠀⠲⠲⠲⠀⠳⠗⠀⠇⠁⠌⠀⠃⠑⠌⠀⠓⠕⠏⠑⠀⠔⠀⠁⠝<br>
+⠁⠛⠑⠀⠐⠱⠀⠮⠀⠔⠌⠗⠥⠰⠞⠎⠀⠷⠀⠺⠜⠀⠓⠀⠋⠜⠀⠳⠞⠏⠁⠉⠫⠀⠮<br>
+⠔⠌⠗⠥⠰⠞⠎⠀⠷⠀⠏⠂⠉⠑⠂⠀⠺⠑⠀⠗⠢⠑⠺⠀⠳⠗⠀⠏⠇⠫⠛⠑⠀⠷<br>
+⠎⠥⠏⠏⠕⠗⠞⠀⠲⠲⠲⠀⠞⠕⠀⠏⠗⠑⠧⠢⠞⠀⠭⠀⠋⠀⠆⠉⠕⠍⠬⠀⠍⠻⠑⠇⠽⠀⠁<br>
+⠿⠥⠍⠀⠿⠀⠔⠧⠑⠉⠞⠊⠧⠑⠀⠲⠲⠲⠀⠞⠕⠀⠌⠗⠢⠛⠮⠝⠀⠭⠎⠀⠩⠊⠑⠇⠙⠀⠷<br>
+⠮⠀⠝⠑⠺⠀⠯⠀⠮⠀⠺⠂⠅⠀⠲⠲⠲⠀⠯⠀⠞⠕⠀⠢⠇⠜⠛⠑⠀⠮⠀⠜⠑⠁⠀⠔⠀⠱<br>
+⠭⠎⠀⠺⠗⠊⠞⠀⠍⠁⠽⠀⠗⠥⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠋⠔⠁⠇⠇⠽⠂⠀⠞⠕⠀⠘⠹⠀⠝⠁⠰⠝⠎⠀⠱⠕⠀⠺⠙⠀⠍⠁⠅⠑⠀⠮⠍⠧⠎<br>
+⠳⠗⠀⠁⠙⠧⠻⠎⠜⠊⠑⠎⠂⠀⠺⠑⠀⠷⠋⠻⠀⠝⠀⠁⠀⠏⠇⠫⠛⠑⠀⠃⠀⠁<br>
+⠗⠑⠟⠥⠑⠌⠒⠀⠞⠀⠃⠕⠹⠀⠎⠊⠙⠑⠎⠀⠆⠛⠔⠀⠁⠝⠑⠺⠀⠮⠀⠟⠥⠑⠌⠀⠿<br>
+⠏⠂⠉⠑⠆⠀⠆⠋⠀⠮⠀⠙⠜⠅⠀⠏⠪⠻⠎⠀⠷⠀⠙⠑⠌⠗⠥⠉⠰⠝⠀⠥⠝⠇⠂⠩⠫⠀⠃⠽<br>
+⠎⠉⠊⠰⠑⠀⠢⠛⠥⠇⠋⠀⠁⠇⠇⠀⠓⠥⠍⠁⠝⠰⠽⠀⠔⠀⠏⠇⠁⠝⠝⠫⠀⠕⠗<br>
+⠁⠒⠊⠙⠢⠞⠁⠇⠀⠎⠑⠇⠋⠤⠙⠑⠌⠗⠥⠉⠰⠝⠲⠀⠠⠺⠑⠀⠙⠜⠑⠀⠝⠀⠞⠑⠍⠏⠞<br>
+⠮⠍⠀⠾⠀⠺⠂⠅⠰⠎⠲⠀⠠⠿⠀⠕⠝⠇⠽⠀⠱⠢⠀⠳⠗⠀⠜⠍⠎⠀⠜⠑<br>
+⠎⠥⠖⠊⠉⠊⠢⠞⠀⠆⠽⠀⠙⠳⠃⠞⠀⠉⠀⠺⠑⠀⠆⠀⠉⠻⠞⠁⠔⠀⠆⠽⠀⠙⠳⠃⠞⠀⠞<br>
+⠮⠽⠀⠺⠀⠝⠐⠑⠀⠆⠀⠑⠍⠏⠇⠕⠽⠫⠲⠀⠠⠃⠀⠝⠑⠊⠀⠉⠀⠞⠺⠕⠀⠛⠗⠞⠀⠯<br>
+⠏⠪⠻⠰⠇⠀⠛⠗⠳⠏⠎⠀⠷⠀⠝⠁⠰⠝⠎⠀⠞⠁⠅⠑⠀⠉⠕⠍⠿⠞⠀⠋⠀⠳⠗<br>
+⠏⠗⠑⠎⠢⠞⠀⠉⠳⠗⠎⠑⠀⠲⠲⠲⠀⠃⠕⠹⠀⠎⠊⠙⠑⠎⠀⠕⠧⠻⠃⠥⠗⠙⠢⠫⠀⠃⠽<br>
+⠮⠀⠉⠕⠌⠀⠷⠀⠍⠕⠙⠻⠝⠀⠺⠂⠏⠕⠝⠎⠂⠀⠃⠕⠹⠀⠐⠗⠇⠽⠀⠁⠇⠜⠍⠫⠀⠃⠽<br>
+⠮⠀⠌⠂⠙⠽⠀⠎⠏⠗⠂⠙⠀⠷⠀⠮⠀⠙⠂⠙⠇⠽⠀⠁⠞⠕⠍⠂⠀⠽⠑⠞⠀⠃⠕⠹<br>
+⠗⠁⠉⠬⠀⠞⠕⠀⠁⠇⠞⠻⠀⠞⠀⠥⠝⠉⠻⠞⠁⠔⠀⠃⠁⠇⠨⠑⠀⠷⠀⠞⠻⠗⠕⠗⠀⠞<br>
+⠌⠁⠽⠎⠀⠮⠀⠓⠯⠀⠷⠀⠠⠍⠁⠝⠅⠔⠙⠄⠎⠀⠋⠔⠁⠇⠀⠺⠜⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠀⠇⠑⠞⠀⠥⠀⠆⠛⠔⠀⠁⠝⠑⠺⠀⠲⠲⠲⠀⠗⠑⠍⠑⠍⠃⠻⠬⠀⠕⠝⠀⠃⠕⠹<br>
+⠎⠊⠙⠑⠎⠀⠞⠀⠉⠊⠧⠊⠇⠰⠽⠀⠊⠎⠀⠝⠀⠁⠀⠎⠊⠛⠝⠀⠷⠀⠺⠂⠅⠰⠎⠂⠀⠯<br>
+⠎⠔⠉⠻⠰⠽⠀⠊⠎⠀⠁⠇⠺⠀⠎⠥⠃⠚⠑⠉⠞⠀⠞⠕⠀⠏⠗⠕⠷⠲⠀⠠⠇⠑⠞⠀⠥<br>
+⠝⠐⠑⠀⠝⠑⠛⠕⠞⠊⠁⠞⠑⠀⠳⠀⠷⠀⠋⠑⠜⠂⠀⠃⠀⠇⠑⠞⠀⠥⠀⠝⠐⠑⠀⠋⠑⠜<br>
+⠞⠕⠀⠝⠑⠛⠕⠞⠊⠁⠞⠑⠲⠀⠠⠇⠑⠞⠀⠃⠕⠹⠀⠎⠊⠙⠑⠎⠀⠑⠭⠏⠇⠕⠗⠑⠀⠱⠁⠞<br>
+⠏⠗⠕⠃⠇⠑⠍⠎⠀⠥⠝⠊⠞⠑⠀⠥⠀⠔⠌⠂⠙⠀⠷⠀⠆⠇⠁⠃⠕⠗⠬⠀⠘⠹<br>
+⠏⠗⠕⠃⠇⠑⠍⠎⠀⠱⠀⠙⠊⠧⠊⠙⠑⠀⠥⠲⠀⠠⠇⠑⠞⠀⠃⠕⠹⠀⠎⠊⠙⠑⠎⠂⠀⠿⠀⠮<br>
+⠋⠌⠀⠐⠞⠂⠀⠿⠍⠥⠇⠁⠞⠑⠀⠎⠻⠊⠳⠎⠀⠯⠀⠏⠗⠑⠉⠊⠎⠑⠀⠏⠗⠕⠏⠕⠎⠁⠇⠎<br>
+⠿⠀⠮⠀⠔⠎⠏⠑⠉⠰⠝⠀⠯⠀⠒⠞⠗⠕⠇⠀⠷⠀⠜⠍⠎⠀⠲⠲⠲⠀⠯⠀⠃⠗⠬⠀⠮<br>
+⠁⠃⠎⠕⠇⠥⠞⠑⠀⠏⠪⠻⠀⠞⠕⠀⠙⠑⠌⠗⠕⠽⠀⠕⠮⠗⠀⠝⠁⠰⠝⠎⠀⠐⠥⠀⠮<br>
+⠁⠃⠎⠕⠇⠥⠞⠑⠀⠒⠞⠗⠕⠇⠀⠷⠀⠁⠇⠇⠀⠝⠁⠰⠝⠎⠲⠀⠠⠇⠑⠞⠀⠃⠕⠹<br>
+⠎⠊⠙⠑⠎⠀⠎⠑⠑⠅⠀⠞⠕⠀⠔⠧⠕⠅⠑⠀⠮⠀⠺⠕⠝⠙⠻⠎⠀⠷⠀⠎⠉⠊⠰⠑<br>
+⠔⠌⠂⠙⠀⠷⠀⠭⠎⠀⠞⠻⠗⠕⠗⠎⠲⠀⠠⠞⠛⠗⠀⠇⠑⠞⠀⠥⠀⠑⠭⠏⠇⠕⠗⠑⠀⠮<br>
+⠌⠜⠎⠂⠀⠒⠟⠥⠻⠀⠮⠀⠙⠑⠎⠻⠞⠎⠂⠀⠻⠁⠙⠊⠉⠁⠞⠑⠀⠲⠂⠎⠑⠂⠀⠞⠁⠏⠀⠮<br>
+⠕⠉⠂⠝⠀⠙⠑⠏⠹⠎⠂⠀⠯⠀⠢⠉⠳⠗⠁⠛⠑⠀⠮⠀⠜⠞⠎⠀⠯⠀⠉⠕⠍⠍⠻⠉⠑⠲<br>
+⠠⠇⠑⠞⠀⠃⠕⠹⠀⠎⠊⠙⠑⠎⠀⠥⠝⠊⠞⠑⠀⠞⠕⠀⠓⠑⠫⠀⠔⠀⠁⠇⠇⠀⠉⠕⠗⠝⠻⠎<br>
+⠷⠀⠮⠀⠑⠜⠹⠀⠮⠀⠉⠕⠍⠍⠯⠀⠷⠀⠠⠊⠎⠁⠊⠁⠓⠀⠲⠲⠲⠀⠞⠕⠀⠦⠥⠝⠙⠕⠀⠮<br>
+⠓⠂⠧⠽⠀⠃⠥⠗⠙⠢⠎⠀⠲⠲⠲⠀⠇⠑⠞⠀⠮⠀⠕⠏⠏⠗⠑⠎⠎⠫⠀⠛⠀⠋⠗⠑⠑⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠯⠀⠊⠋⠀⠁⠀⠃⠂⠡⠓⠂⠙⠀⠷⠀⠉⠕⠤⠕⠏⠻⠁⠰⠝⠀⠍⠁⠽⠀⠏⠥⠩<br>
+⠃⠁⠉⠅⠀⠮⠀⠚⠥⠝⠛⠇⠑⠀⠷⠀⠎⠥⠎⠏⠊⠉⠊⠕⠝⠀⠲⠲⠲⠀⠇⠑⠞⠀⠃⠕⠹<br>
+⠎⠊⠙⠑⠎⠀⠚⠕⠔⠀⠔⠀⠉⠗⠂⠞⠬⠀⠝⠀⠁⠀⠝⠑⠺⠀⠃⠁⠇⠨⠑⠀⠷⠀⠏⠪⠻<br>
+⠲⠲⠲⠀⠃⠀⠁⠀⠝⠑⠺⠀⠸⠺⠀⠷⠀⠇⠁⠺⠀⠲⠲⠲⠀⠐⠱⠀⠮⠀⠌⠗⠰⠛⠀⠜⠑⠀⠚<br>
+⠲⠲⠲⠀⠯⠀⠮⠀⠺⠂⠅⠀⠎⠑⠉⠥⠗⠑⠀⠲⠲⠲⠀⠯⠀⠮⠀⠏⠂⠉⠑⠀⠏⠗⠑⠎⠻⠧⠫<br>
+⠲⠲⠲⠲⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠇⠇⠀⠹⠀⠺⠀⠝⠀⠆⠀⠋⠔⠊⠩⠫⠀⠔⠀⠮⠀⠋⠌⠀⠐⠕⠀⠓⠥⠝⠙⠗⠫<br>
+⠐⠙⠎⠲⠀⠠⠝⠕⠗⠀⠺⠀⠭⠀⠆⠀⠋⠔⠊⠩⠫⠀⠔⠀⠮⠀⠋⠌⠀⠐⠕⠀⠹⠳⠎⠯⠀⠐⠙⠎<br>
+⠲⠲⠲⠀⠝⠕⠗⠀⠔⠀⠮⠀⠇⠊⠋⠑⠀⠷⠀⠹⠀⠁⠙⠍⠔⠊⠌⠗⠁⠰⠝⠂⠀⠝⠕⠗⠀⠑⠧⠢<br>
+⠏⠻⠓⠀⠔⠀⠳⠗⠀⠇⠊⠋⠑⠐⠞⠀⠕⠝⠀⠹⠀⠏⠇⠁⠝⠑⠞⠲⠀⠠⠃⠀⠇⠑⠞⠀⠥<br>
+⠆⠛⠔⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠽⠗⠀⠓⠯⠎⠂⠀⠍⠽⠀⠋⠑⠇⠇⠪⠀⠉⠊⠞⠊⠵⠢⠎⠀⠲⠲⠲⠀⠍⠕⠗⠑<br>
+⠹⠁⠝⠀⠍⠔⠑⠀⠲⠲⠲⠀⠺⠊⠇⠇⠀⠗⠑⠌⠀⠮⠀⠋⠔⠁⠇⠀⠎⠥⠒⠑⠎⠎⠀⠕⠗<br>
+⠋⠁⠊⠇⠥⠗⠑⠀⠷⠀⠳⠗⠀⠉⠳⠗⠎⠑⠲⠀⠠⠎⠔⠉⠑⠀⠹⠀⠉⠨⠞⠗⠽⠀⠴<br>
+⠋⠨⠙⠫⠂⠀⠑⠁⠡⠀⠛⠢⠻⠁⠰⠝⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎⠀⠓⠁⠎⠀⠃⠑⠢<br>
+⠎⠥⠍⠍⠕⠝⠫⠀⠞⠕⠀⠛⠊⠧⠑⠀⠞⠑⠌⠊⠍⠕⠝⠽⠀⠞⠕⠀⠭⠎⠀⠝⠁⠰⠝⠁⠇<br>
+⠇⠕⠽⠁⠇⠞⠽⠲⠀⠠⠮⠀⠛⠗⠁⠧⠑⠎⠀⠷⠀⠐⠽⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎⠀⠱⠕<br>
+⠁⠝⠎⠺⠻⠫⠀⠮⠀⠉⠁⠇⠇⠀⠞⠕⠀⠎⠻⠧⠊⠉⠑⠀⠎⠥⠗⠗⠨⠙⠀⠮⠀⠛⠇⠕⠃⠑⠲<br>
+⠠⠝⠪⠀⠮⠀⠞⠗⠥⠍⠏⠑⠞⠀⠎⠥⠍⠍⠕⠝⠎⠀⠥⠀⠁⠛⠀⠲⠲⠲⠀⠝⠀⠵⠀⠁<br>
+⠉⠁⠇⠇⠀⠞⠕⠀⠃⠑⠜⠀⠜⠍⠎⠂⠀⠹⠳⠣⠀⠜⠍⠎⠀⠺⠑⠀⠝⠑⠫⠀⠲⠲⠲⠀⠝⠀⠵<br>
+⠁⠀⠉⠁⠇⠇⠀⠞⠕⠀⠃⠁⠞⠞⠇⠑⠀⠲⠲⠲⠀⠹⠳⠣⠀⠑⠍⠃⠁⠞⠞⠇⠫⠀⠺⠑⠀⠜⠑<br>
+⠲⠲⠲⠀⠃⠀⠁⠀⠉⠁⠇⠇⠀⠞⠕⠀⠃⠑⠜⠀⠮⠀⠃⠥⠗⠙⠢⠀⠷⠀⠁⠀⠇⠰⠛<br>
+⠞⠺⠊⠇⠊⠣⠞⠀⠌⠗⠥⠶⠇⠑⠀⠲⠲⠲⠀⠽⠑⠜⠀⠔⠀⠯⠀⠽⠑⠜⠀⠳⠂⠀⠗⠚⠉⠛⠀⠔<br>
+⠓⠕⠏⠑⠂⠀⠏⠁⠞⠊⠢⠞⠀⠔⠀⠞⠗⠊⠃⠥⠇⠁⠰⠝⠀⠲⠲⠲⠀⠁⠀⠌⠗⠥⠶⠇⠑<br>
+⠁⠛⠌⠀⠮⠀⠉⠕⠍⠍⠕⠝⠀⠢⠑⠍⠊⠑⠎⠀⠷⠀⠍⠁⠝⠒⠀⠞⠽⠗⠁⠝⠝⠽⠀⠲⠲⠲<br>
+⠏⠕⠧⠻⠞⠽⠀⠲⠲⠲⠀⠙⠊⠎⠂⠎⠑⠀⠲⠲⠲⠀⠯⠀⠺⠜⠀⠭⠋⠲⠀⠠⠉⠀⠺⠑⠀⠿⠛⠑<br>
+⠁⠛⠌⠀⠘⠮⠀⠢⠑⠍⠊⠑⠎⠀⠁⠀⠛⠗⠯⠀⠯⠀⠛⠇⠕⠃⠁⠇⠀⠁⠇⠇⠊⠨⠑⠀⠲⠲⠲<br>
+⠠⠝⠕⠗⠹⠀⠯⠀⠠⠎⠳⠹⠀⠲⠲⠲⠀⠠⠑⠁⠌⠀⠯⠀⠠⠺⠑⠌⠀⠲⠲⠲⠀⠞⠀⠉<br>
+⠁⠎⠎⠥⠗⠑⠀⠁⠀⠍⠀⠋⠗⠥⠊⠞⠰⠇⠀⠇⠊⠋⠑⠀⠿⠀⠁⠇⠇⠀⠍⠁⠝⠅⠔⠙⠦⠀⠠⠺<br>
+⠽⠀⠚⠕⠔⠀⠔⠀⠞⠀⠓⠊⠌⠕⠗⠊⠉⠀⠑⠋⠿⠞⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠮⠀⠇⠰⠛⠀⠓⠊⠌⠕⠗⠽⠀⠷⠀⠮⠀⠸⠺⠂⠀⠕⠝⠇⠽⠀⠁⠀⠋⠑⠺<br>
+⠛⠢⠻⠁⠰⠝⠎⠀⠓⠀⠃⠑⠢⠀⠛⠗⠁⠝⠞⠫⠀⠮⠀⠗⠕⠇⠑⠀⠷⠀⠙⠑⠋⠢⠙⠬<br>
+⠋⠗⠑⠫⠕⠍⠀⠔⠀⠭⠎⠀⠓⠳⠗⠀⠷⠀⠍⠁⠭⠊⠍⠥⠍⠀⠙⠁⠝⠛⠻⠆⠀⠠⠊⠀⠙⠀⠝<br>
+⠩⠗⠔⠅⠀⠋⠀⠹⠀⠗⠑⠎⠏⠕⠝⠎⠊⠃⠊⠇⠰⠽⠀⠲⠲⠲⠀⠠⠊⠀⠺⠑⠇⠉⠕⠍⠑⠀⠭⠲<br>
+⠠⠊⠀⠙⠀⠝⠀⠆⠇⠊⠑⠧⠑⠀⠞⠀⠁⠝⠽⠀⠷⠀⠥⠀⠺⠙⠀⠑⠭⠡⠁⠝⠛⠑<br>
+⠏⠇⠁⠉⠑⠎⠀⠾⠀⠁⠝⠽⠀⠕⠮⠗⠀⠏⠀⠕⠗⠀⠁⠝⠽⠀⠕⠮⠗⠀⠛⠢⠻⠁⠰⠝⠲⠀⠠⠮<br>
+⠢⠻⠛⠽⠂⠀⠮⠀⠋⠁⠊⠹⠂⠀⠮⠀⠙⠑⠧⠕⠰⠝⠀⠱⠀⠺⠑⠀⠃⠗⠬⠀⠞⠕⠀⠹<br>
+⠢⠙⠂⠧⠕⠗⠀⠺⠀⠇⠊⠣⠞⠀⠳⠗⠀⠉⠨⠞⠗⠽⠀⠯⠀⠁⠇⠇⠀⠱⠕⠀⠎⠻⠧⠑⠀⠭<br>
+⠲⠲⠲⠀⠯⠀⠮⠀⠛⠇⠪⠀⠋⠀⠞⠀⠋⠊⠗⠑⠀⠉⠀⠞⠗⠥⠇⠽⠀⠇⠊⠣⠞⠀⠮⠀⠸⠺⠲⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠯⠀⠎⠂⠀⠍⠽⠀⠋⠑⠇⠇⠪⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎⠀⠲⠲⠲⠀⠁⠎⠅⠀⠝⠀⠱⠁⠞<br>
+⠽⠗⠀⠉⠨⠞⠗⠽⠀⠉⠀⠙⠀⠿⠀⠽⠲⠀⠲⠀⠲⠀⠁⠎⠅⠀⠱⠁⠞⠀⠽⠀⠉⠀⠙⠀⠿⠀⠽⠗<br>
+⠉⠨⠞⠗⠽⠲⠀⠠⠍⠽⠀⠋⠑⠇⠇⠪⠀⠉⠊⠞⠊⠵⠢⠎⠀⠷⠀⠮⠀⠸⠺⠀⠲⠲⠲⠀⠁⠎⠅<br>
+⠝⠀⠱⠁⠞⠀⠠⠁⠍⠻⠊⠉⠁⠀⠺⠀⠙⠀⠿⠀⠽⠂⠀⠃⠀⠱⠁⠞⠀⠞⠛⠗⠀⠺⠑⠀⠉⠀⠙<br>
+⠿⠀⠮⠀⠠⠋⠗⠑⠫⠕⠍⠀⠷⠀⠠⠍⠁⠝⠲⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠋⠔⠁⠇⠇⠽⠂⠀⠱⠑⠮⠗⠀⠽⠀⠜⠑⠀⠉⠊⠞⠊⠵⠢⠎⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁<br>
+⠕⠗⠀⠉⠊⠞⠊⠵⠢⠎⠀⠷⠀⠮⠀⠸⠺⠂⠀⠁⠎⠅⠀⠷⠀⠥⠀⠐⠓⠀⠮⠀⠎⠁⠍⠑⠀⠓⠊⠣<br>
+⠌⠯⠜⠙⠎⠀⠷⠀⠌⠗⠢⠛⠹⠀⠯⠀⠎⠁⠉⠗⠊⠋⠊⠉⠑⠀⠱⠀⠺⠑⠀⠁⠎⠅⠀⠷⠀⠽⠲<br>
+⠠⠾⠀⠁⠀⠛⠙⠀⠒⠎⠉⠊⠰⠑⠀⠳⠗⠀⠕⠝⠇⠽⠀⠎⠥⠗⠑⠀⠗⠑⠺⠜⠙⠂⠀⠾<br>
+⠓⠊⠌⠕⠗⠽⠀⠮⠀⠋⠔⠁⠇⠀⠚⠥⠙⠛⠑⠀⠷⠀⠳⠗⠀⠙⠑⠫⠎⠆⠀⠇⠑⠞⠀⠥⠀⠛<br>
+⠿⠹⠀⠞⠕⠀⠇⠂⠙⠀⠮⠀⠇⠯⠀⠺⠑⠀⠇⠕⠧⠑⠂⠀⠁⠎⠅⠬⠀⠠⠦⠀⠃⠨⠎⠬⠀⠯<br>
+⠠⠦⠀⠓⠑⠇⠏⠂⠀⠃⠀⠐⠅⠬⠀⠞⠀⠐⠓⠀⠕⠝⠀⠑⠜⠹⠀⠠⠛⠕⠙⠄⠎⠀⠐⠺⠀⠍⠌<br>
+⠞⠗⠥⠇⠽⠀⠆⠀⠳⠗⠀⠪⠝⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(1424)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_f_inaugural_speech_january_1961_jfk.brl', ',9augural ,spee* ,janu&gt;y #bj1 #aifa~  ,by3 ,john ;,f4 ,k5n$y~  ,we obs]ve td n a victory ( &quot;py b a celebra;n ( fre$om 444 symboliz+ an 5d z well z a 2g9n+ 444 signify+ r5ewal z well z *ange = ,i h sworn 2f y &amp; ,almi&lt;ty ,god ! same solemn oa? \\r =be&gt;s prescrib$ ne&gt;ly a c5tury &amp; ?ree-qu&gt;t]s ago4~  ,! _w is v di6]5t n[1 = man holds 9 8 mortal h&amp;s ! p[] to aboli% all =ms ( human pov]ty &amp; all =ms ( human life4 ,&amp; yet ! same revolu;n&gt;y 2liefs = : \\r =be&gt;s f&quot;\\ &gt;e / at issue &gt;.d ! globe 444 ! 2lief t ! &quot;rs ( man come n f ! g5]os;y ( ! /ate b f ! h&amp; ( ,god4 ,we d&gt;e n =get td t we &gt;e ! heirs ( t f/ revolu;n4~  ,let ! ^w g =? f ? &quot;t &amp; place 444 to fr &amp; foe alike 444 t ! tor* has be5 pass$ to a new g5]a;n ( ,am]icans 444 born 9 ? c5tury1 temp]$ by w&gt;1 4cipl9$ by a h&gt;d &amp; bitt] p1ce1 pr\\d ( \\r anci5t h]itage 444 &amp; unwill+ to wit;s or p]mit ! sl[ undo+ ( ^? human &quot;rs to : ? na;n has alw be5 committ$1 &amp; to : we &gt;e committ$ td 444 at home &amp; &gt;.d ! _w4 ~  ,let e na;n &quot;k 444 :e!r x wi%es u well or ill 444 t we % pay any price1 be&gt; any burd51 meet any h&gt;d%ip1 support any fr1 oppose any foe1 to assure ! survival &amp; ! su3ess ( lib]ty4 ,? m* we pl$ge 444 &amp; m4~  ,to ^? old allies ^: cultural &amp; _sual orig9s we %&gt;e3 we pl$ge ! loyalty ( fai?;l frs4 ,unit$ 444 !re is ll we _c d 9 a ho/ ( co-op]ative v5tures4 ,divid$ 444 !re is ll we c d 444 = we d&gt;e n meet a p[];l *all5ge1 at odds1 &amp; split as&quot;u4 ,to ^? new /ates :om we welcome to ! ranks ( ! free3 we pl$ge \\r ^w t &quot;o =m ( colonial 3trol % n h pass$ away m]ely to 2 replac$ by a f&gt; m iron tyranny4 ,we % n alw expect to f9d !m support+ \\r view4 ,b we % alw hope to f9d !m /r;gly support+ _! [n fre$om 444 &amp; to rememb] t 444 9 ! pa/ 444 ^? :o fooli%ly s&quot;\\ p[] by rid+ ! back ( ! tig] 5d$ up 9side4 ,to ^? p 9 ! huts &amp; villages ( half ! globe /ru7l+ to br1k ! bonds ( mass mis]y3 we pl$ge \\r be/ ef=ts to help !m help !mvs1 = :at&quot;e p]iod is requir$ 444 n 2c ! ,communi/s may 2 do+ x1 n 2c we seek _! votes1 b 2c x is &quot;r4 ,if a free society _c help ! _m :o &gt;e poor1 x _c save ! few :o &gt;e ri*4 ~  ,to \\r si/] republics s\\? ( \\r bord]3 we (f] a special pl$ge 444 to 3v]t \\r gd ^ws 9to gd de$s 444 9 a new alli.e = progress 444 to assi/ free m5 &amp; free gov]n;ts 9 ca/+ (f ! *a9s ( pov]ty4 ,b ? p1ce;l revolu;n ( hope _c 2come ! prey ( ho/ile p[]s4 ,let all \\r nei&lt;bors &quot;k t we % jo9 ) !m to oppose a7res.n or subv].n any&quot;: 9 ! ,am]icas 444 &amp; let e o!r p[] &quot;k t ? hemisp&quot;h 9t5ds to rema9 ! ma/] ( xs [n h\\se4~  ,to t _w assembly ( sov]eign /ates3 ! ,unit$ ,na;ns 444 \\r la/ be/ hope 9 an age &quot;: ! 9/ru;ts ( w&gt; h f&gt; \\tpac$ ! 9/ru;ts ( p1ce1 we r5ew \\r pl$ge ( support 444 to prev5t x f 2com+ m]ely a =um = 9vective 444 to /r5g!n xs %ield ( ! new &amp; ! w1k 444 &amp; to 5l&gt;ge ! &gt;ea 9 : xs writ may run4~  ,f9ally1 to ^? na;ns :o wd make !mvs \\r adv]s&gt;ies1 we (f] n a pl$ge b a reque/3 t bo? sides 2g9 anew ! que/ = p1ce2 2f ! d&gt;k p[]s ( de/ruc;n unl1%$ by sci;e 5gulf all human;y 9 plann$ or a3id5tal self-de/ruc;n4 ,we d&gt;e n tempt !m ) w1k;s4 ,= only :5 \\r &gt;ms &gt;e su6ici5t 2y d\\bt c we 2 c]ta9 2y d\\bt t !y w n&quot;e 2 employ$4 ,b nei c two grt &amp; p[];l gr\\ps ( na;ns take com=t f \\r pres5t c\\rse 444 bo? sides ov]burd5$ by ! co/ ( mod]n w1pons1 bo? &quot;rly al&gt;m$ by ! /1dy spr1d ( ! d1dly atom1 yet bo? rac+ to alt] t unc]ta9 bal.e ( t]ror t /ays ! h&amp; ( ,mank9d\'s f9al w&gt;4~  ,s let u 2g9 anew 444 rememb]+ on bo? sides t civil;y is n a sign ( w1k;s1 &amp; s9c];y is alw subject to pro(4 ,let u n&quot;e negotiate \\ ( fe&gt;1 b let u n&quot;e fe&gt; to negotiate4 ,let bo? sides explore :at problems unite u 9/1d ( 2labor+ ^? problems : divide u4 ,let bo? sides1 = ! f/ &quot;t1 =mulate s]i\\s &amp; precise proposals = ! 9spec;n &amp; 3trol ( &gt;ms 444 &amp; br+ ! absolute p[] to de/roy o!r na;ns &quot;u ! absolute 3trol ( all na;ns4 ,let bo? sides seek to 9voke ! wond]s ( sci;e 9/1d ( xs t]rors4 ,tgr let u explore ! /&gt;s1 3qu] ! des]ts1 ]adicate 41se1 tap ! oc1n dep?s1 &amp; 5c\\rage ! &gt;ts &amp; comm]ce4 ,let bo? sides unite to he$ 9 all corn]s ( ! e&gt;? ! comm&amp; ( ,isaiah 444 to 8undo ! h1vy burd5s 444 let ! oppress$ g free40~  ,&amp; if a b1*h1d ( co-op]a;n may pu% back ! jungle ( suspicion 444 let bo? sides jo9 9 cr1t+ n a new bal.e ( p[] 444 b a new _w ( law 444 &quot;: ! /r;g &gt;e j 444 &amp; ! w1k secure 444 &amp; ! p1ce pres]v$ 4444 ~  ,all ? w n 2 f9i%$ 9 ! f/ &quot;o hundr$ &quot;ds4 ,nor w x 2 f9i%$ 9 ! f/ &quot;o ?\\s&amp; &quot;ds 444 nor 9 ! life ( ? adm9i/ra;n1 nor ev5 p]h 9 \\r life&quot;t on ? planet4 ,b let u 2g94~  ,9 yr h&amp;s1 my fell[ citiz5s 444 more ?an m9e 444 will re/ ! f9al su3ess or failure ( \\r c\\rse4 ,s9ce ? c.try 0 f.d$1 ea* g5]a;n ( ,am]icans has be5 summon$ to give te/imony to xs na;nal loyalty4 ,! graves ( &quot;y ,am]icans :o answ]$ ! call to s]vice surr.d ! globe4 ,n[ ! trumpet summons u ag 444 n z a call to be&gt; &gt;ms1 ?\\&lt; &gt;ms we ne$ 444 n z a call to battle 444 ?\\&lt; embattl$ we &gt;e 444 b a call to be&gt; ! burd5 ( a l;g twili&lt;t /ru7le 444 ye&gt; 9 &amp; ye&gt; \\1 rjcg 9 hope1 pati5t 9 tribula;n 444 a /ru7le ag/ ! common 5emies ( man3 tyranny 444 pov]ty 444 dis1se 444 &amp; w&gt; xf4 ,c we =ge ag/ ^! 5emies a gr&amp; &amp; global alli.e 444 ,nor? &amp; ,s\\? 444 ,ea/ &amp; ,we/ 444 t c assure a m fruit;l life = all mank9d8 ,w y jo9 9 t hi/oric ef=t8~  ,9 ! l;g hi/ory ( ! _w1 only a few g5]a;ns h be5 grant$ ! role ( def5d+ fre$om 9 xs h\\r ( maximum dang]2 ,i d n %r9k f ? responsibil;y 444 ,i welcome x4 ,i d n 2lieve t any ( u wd ex*ange places ) any o!r p or any o!r g5]a;n4 ,! 5]gy1 ! fai?1 ! devo;n : we br+ to ? 5d1vor w li&lt;t \\r c.try &amp; all :o s]ve x 444 &amp; ! gl[ f t fire c truly li&lt;t ! _w4 ~  ,&amp; s1 my fell[ ,am]icans 444 ask n :at yr c.try c d = y4 4 4 ask :at y c d = yr c.try4 ,my fell[ citiz5s ( ! _w 444 ask n :at ,am]ica w d = y1 b :at tgr we c d = ! ,fre$om ( ,man4  ~  ,f9ally1 :e!r y &gt;e citiz5s ( ,am]ica or citiz5s ( ! _w1 ask ( u &quot;h ! same hi&lt; /&amp;&gt;ds ( /r5g? &amp; sacrifice : we ask ( y4 ,) a gd 3sci;e \\r only sure rew&gt;d1 ) hi/ory ! f9al judge ( \\r de$s2 let u g =? to l1d ! l&amp; we love1 ask+ ,8 b.s+ &amp; ,8 help1 b &quot;k+ t &quot;h on e&gt;? ,god\'s &quot;w m/ truly 2 \\r [n4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('07_lp_assessment_f_inaugural_speech_january_1961_jfk.txt', 'Inaugural Speech January 20, 1961~  By: John F. Kennedy~  We observe today not a victory of party but a celebration of freedom. . . symbolizing an end as well as a beginning. . . signifying renewal as well as change for I have sworn before you and Almighty God the same solemn oath our forbears prescribed nearly a century and three-quarters ago.~  The world is very different now, for man holds in his mortal hands the power to abolish all forms of human poverty and all forms of human life. And yet the same revolutionary beliefs for which our forbears fought are still at issue around the globe. . . the belief that the rights of man come not from the generosity of the state but from the hand of God. We dare not forget today that we are the heirs of that first revolution.~  Let the word go forth from this time and place. . . to friend and foe alike. . . that the torch has been passed to a new generation of Americans. . . born in this century, tempered by war, disciplined by a hard and bitter peace, proud of our ancient heritage. . . and unwilling to witness or permit the slow undoing of those human rights to which this nation has always been committed, and to which we are committed today. . . at home and around the world.~  Let every nation know. . . whether it wishes us well or ill. . . that we shall pay any price, bear any burden, meet any hardship, support any friend, oppose any foe, to assure the survival and the success of liberty. This much we pledge. . . and more.~  To those old allies whose cultural and spiritual origins we share: we pledge the loyalty of faithful friends. United. . . there is little we cannot do in a host of co-operative ventures. Divided. . . there is little we can do. . . for we dare not meet a powerful challenge, at odds, and split asunder. To those new states whom we welcome to the ranks of the free: we pledge our word that one form of colonial control shall not have passed away merely to be replaced by a far more iron tyranny. We shall not always expect to find them supporting our view. But we shall always hope to find them strongly supporting their own freedom. . . and to remember that. . . in the past. . . those who foolishly sought power by riding the back of the tiger ended up inside. To those people in the huts and villages of half the globe struggling to break the bonds of mass misery: we pledge our best efforts to help them help themselves, for whatever period is required. . . not because the Communists may be doing it, not because we seek their votes, but because it is right. If a free society cannot help the many who are poor, it cannot save the few who are rich.~  To our sister republics south of our border: we offer a special pledge. . . to convert our good words into good deeds. . . in a new alliance for progress. . . to assist free men and free governments in casting off the chains of poverty. But this peaceful revolution of hope cannot become the prey of hostile powers. Let all our neighbors know that we shall join with them to oppose aggression or subversion anywhere in the Americas. . . and let every other power know that this hemisphere intends to remain the master of its own house.~  To that world assembly of sovereign states: the United Nations. . . our last best hope in an age where the instruments of war have far outpaced the instruments of peace, we renew our pledge of support. . . to prevent it from becoming merely a forum for invective. . . to strengthen its shield of the new and the weak. . . and to enlarge the area in which its writ may run.~  Finally, to those nations who would make themselves our adversaries, we offer not a pledge but a request: that both sides begin anew the quest for peace; before the dark powers of destruction unleashed by science engulf all humanity in planned or accidental self-destruction. We dare not tempt them with weakness. For only when our arms are sufficient beyond doubt can we be certain beyond doubt that they will never be employed. But neither can two great and powerful groups of nations take comfort from our present course. . . both sides overburdened by the cost of modern weapons, both rightly alarmed by the steady spread of the deadly atom, yet both racing to alter that uncertain balance of terror that stays the hand of Mankind\'s final war.~  So let us begin anew. . . remembering on both sides that civility is not a sign of weakness, and sincerity is always subject to proof. Let us never negotiate out of fear, but let us never fear to negotiate. Let both sides explore what problems unite us instead of belaboring those problems which divide us. Let both sides, for the first time, formulate serious and precise proposals for the inspection and control of arms. . . and bring the absolute power to destroy other nations under the absolute control of all nations. Let both sides seek to invoke the wonders of science instead of its terrors. Together let us explore the stars, conquer the deserts, eradicate disease, tap the ocean depths, and encourage the arts and commerce. Let both sides unite to heed in all corners of the earth the command of Isaiah. . . to &quot;undo the heavy burdens. . . let the oppressed go free.&quot;~  And if a beachhead of co-operation may push back the jungle of suspicion. . . let both sides join in creating not a new balance of power. . . but a new world of law. . . where the strong are just. . . and the weak secure. . . and the peace preserved. . . .~  All this will not be finished in the first one hundred days. Nor will it be finished in the first one thousand days. . . nor in the life of this administration, nor even perhaps in our lifetime on this planet. But let us begin.~  In your hands, my fellow citizens. . . more than mine. . . will rest the final success or failure of our course. Since this country was founded, each generation of Americans has been summoned to give testimony to its national loyalty. The graves of young Americans who answered the call to service surround the globe. Now the trumpet summons us again. . . not as a call to bear arms, though arms we need. . . not as a call to battle. . . though embattled we are. . . but a call to bear the burden of a long twilight struggle. . . year in and year out, rejoicing in hope, patient in tribulation. . . a struggle against the common enemies of man: tyranny. . . poverty. . . disease. . . and war itself. Can we forge against these enemies a grand and global alliance. . . North and South. . . East and West. . . that can assure a more fruitful life for all mankind? Will you join in that historic effort?~  In the long history of the world, only a few generations have been granted the role of defending freedom in its hour of maximum danger; I do not shrink from this responsibility. . . I welcome it. I do not believe that any of us would exchange places with any other people or any other generation. The energy, the faith, the devotion which we bring to this endeavor will light our country and all who serve it. . . and the glow from that fire can truly light the world.~  And so, my fellow Americans. . . ask not what your country can do for you. . . ask what you can do for your country. My fellow citizens of the world. . . ask not what America will do for you, but what together we can do for the Freedom of Man.~  Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you. With a good conscience our only sure reward, with history the final judge of our deeds; let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God\'s work must truly be our own.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible active">Answers</button>
+<div class="colcontent" style="display: block;">
+<p>Inaugural Speech January 20, 1961</p><p style="text-indent: 1.5em;">  By: John F. Kennedy</p><p style="text-indent: 1.5em;">  We observe today not a victory of party but a celebration of freedom. . . symbolizing an end as well as a beginning. . . signifying renewal as well as change for I have sworn before you and Almighty God the same solemn oath our forbears prescribed nearly a century and three-quarters ago.</p><p style="text-indent: 1.5em;">  The world is very different now, for man holds in his mortal hands the power to abolish all forms of human poverty and all forms of human life. And yet the same revolutionary beliefs for which our forbears fought are still at issue around the globe. . . the belief that the rights of man come not from the generosity of the state but from the hand of God. We dare not forget today that we are the heirs of that first revolution.</p><p style="text-indent: 1.5em;">  Let the word go forth from this time and place. . . to friend and foe alike. . . that the torch has been passed to a new generation of Americans. . . born in this century, tempered by war, disciplined by a hard and bitter peace, proud of our ancient heritage. . . and unwilling to witness or permit the slow undoing of those human rights to which this nation has always been committed, and to which we are committed today. . . at home and around the world.</p><p style="text-indent: 1.5em;">  Let every nation know. . . whether it wishes us well or ill. . . that we shall pay any price, bear any burden, meet any hardship, support any friend, oppose any foe, to assure the survival and the success of liberty. This much we pledge. . . and more.</p><p style="text-indent: 1.5em;">  To those old allies whose cultural and spiritual origins we share: we pledge the loyalty of faithful friends. United. . . there is little we cannot do in a host of co-operative ventures. Divided. . . there is little we can do. . . for we dare not meet a powerful challenge, at odds, and split asunder. To those new states whom we welcome to the ranks of the free: we pledge our word that one form of colonial control shall not have passed away merely to be replaced by a far more iron tyranny. We shall not always expect to find them supporting our view. But we shall always hope to find them strongly supporting their own freedom. . . and to remember that. . . in the past. . . those who foolishly sought power by riding the back of the tiger ended up inside. To those people in the huts and villages of half the globe struggling to break the bonds of mass misery: we pledge our best efforts to help them help themselves, for whatever period is required. . . not because the Communists may be doing it, not because we seek their votes, but because it is right. If a free society cannot help the many who are poor, it cannot save the few who are rich.</p><p style="text-indent: 1.5em;">  To our sister republics south of our border: we offer a special pledge. . . to convert our good words into good deeds. . . in a new alliance for progress. . . to assist free men and free governments in casting off the chains of poverty. But this peaceful revolution of hope cannot become the prey of hostile powers. Let all our neighbors know that we shall join with them to oppose aggression or subversion anywhere in the Americas. . . and let every other power know that this hemisphere intends to remain the master of its own house.</p><p style="text-indent: 1.5em;">  To that world assembly of sovereign states: the United Nations. . . our last best hope in an age where the instruments of war have far outpaced the instruments of peace, we renew our pledge of support. . . to prevent it from becoming merely a forum for invective. . . to strengthen its shield of the new and the weak. . . and to enlarge the area in which its writ may run.</p><p style="text-indent: 1.5em;">  Finally, to those nations who would make themselves our adversaries, we offer not a pledge but a request: that both sides begin anew the quest for peace; before the dark powers of destruction unleashed by science engulf all humanity in planned or accidental self-destruction. We dare not tempt them with weakness. For only when our arms are sufficient beyond doubt can we be certain beyond doubt that they will never be employed. But neither can two great and powerful groups of nations take comfort from our present course. . . both sides overburdened by the cost of modern weapons, both rightly alarmed by the steady spread of the deadly atom, yet both racing to alter that uncertain balance of terror that stays the hand of Mankind's final war.</p><p style="text-indent: 1.5em;">  So let us begin anew. . . remembering on both sides that civility is not a sign of weakness, and sincerity is always subject to proof. Let us never negotiate out of fear, but let us never fear to negotiate. Let both sides explore what problems unite us instead of belaboring those problems which divide us. Let both sides, for the first time, formulate serious and precise proposals for the inspection and control of arms. . . and bring the absolute power to destroy other nations under the absolute control of all nations. Let both sides seek to invoke the wonders of science instead of its terrors. Together let us explore the stars, conquer the deserts, eradicate disease, tap the ocean depths, and encourage the arts and commerce. Let both sides unite to heed in all corners of the earth the command of Isaiah. . . to "undo the heavy burdens. . . let the oppressed go free."</p><p style="text-indent: 1.5em;">  And if a beachhead of co-operation may push back the jungle of suspicion. . . let both sides join in creating not a new balance of power. . . but a new world of law. . . where the strong are just. . . and the weak secure. . . and the peace preserved. . . .</p><p style="text-indent: 1.5em;">  All this will not be finished in the first one hundred days. Nor will it be finished in the first one thousand days. . . nor in the life of this administration, nor even perhaps in our lifetime on this planet. But let us begin.</p><p style="text-indent: 1.5em;">  In your hands, my fellow citizens. . . more than mine. . . will rest the final success or failure of our course. Since this country was founded, each generation of Americans has been summoned to give testimony to its national loyalty. The graves of young Americans who answered the call to service surround the globe. Now the trumpet summons us again. . . not as a call to bear arms, though arms we need. . . not as a call to battle. . . though embattled we are. . . but a call to bear the burden of a long twilight struggle. . . year in and year out, rejoicing in hope, patient in tribulation. . . a struggle against the common enemies of man: tyranny. . . poverty. . . disease. . . and war itself. Can we forge against these enemies a grand and global alliance. . . North and South. . . East and West. . . that can assure a more fruitful life for all mankind? Will you join in that historic effort?</p><p style="text-indent: 1.5em;">  In the long history of the world, only a few generations have been granted the role of defending freedom in its hour of maximum danger; I do not shrink from this responsibility. . . I welcome it. I do not believe that any of us would exchange places with any other people or any other generation. The energy, the faith, the devotion which we bring to this endeavor will light our country and all who serve it. . . and the glow from that fire can truly light the world.</p><p style="text-indent: 1.5em;">  And so, my fellow Americans. . . ask not what your country can do for you. . . ask what you can do for your country. My fellow citizens of the world. . . ask not what America will do for you, but what together we can do for the Freedom of Man.</p><p style="text-indent: 1.5em;">  Finally, whether you are citizens of America or citizens of the world, ask of us here the same high standards of strength and sacrifice which we ask of you. With a good conscience our only sure reward, with history the final judge of our deeds; let us go forth to lead the land we love, asking His blessing and His help, but knowing that here on earth God's work must truly be our own.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/07_lp_assessment_f_inaugural_speech_january_1961_jfk">
+    <input type="hidden" name="_token" value="9jCX6lESRIpXCuAluPercvL7cSgGSNxaK06IXxC6" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/07_lp_assessment_f_inaugural_speech_january_1961_jfk";
+    var resetURL="/uebfa/practice/07_lp_assessment_f_inaugural_speech_january_1961_jfk";
+    window.onload = userScore;</script>
+
+
+<h2>Inaugural Speech January 20, 1961	
+
+ATOS 7.58 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠦⠋⠌⠀⠗⠑⠧⠕⠇⠥⠰⠝⠴⠀⠠⠅⠢⠝⠫⠽⠀⠍⠢⠰⠝⠎⠀⠔<br>⠀⠦⠀⠋⠌⠀⠏⠜⠁⠛⠗⠁⠏⠓⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠮⠀⠕⠗⠊⠛⠔⠁⠇⠀⠎⠔⠀⠷⠀⠠⠁⠙⠁⠍⠀⠯⠀⠠⠑⠧⠑⠀⠔⠀⠮<br>⠀⠠⠛⠜⠙⠢⠀⠷⠀⠠⠫⠢</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠮⠀⠎⠕⠉⠊⠁⠇⠀⠗⠑⠧⠕⠇⠥⠰⠝⠀⠷⠀⠮⠀⠇⠁⠞⠑<br>⠀⠼⠁⠊⠋⠚⠎⠀⠯⠀⠑⠜⠇⠽⠀⠼⠁⠊⠛⠚⠎</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠮⠀⠠⠁⠍⠻⠊⠉⠁⠝⠀⠠⠗⠑⠧⠕⠇⠥⠰⠝⠀⠁⠛⠌⠀⠠⠢⠛⠇⠯</label><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠮⠀⠠⠋⠗⠢⠡⠀⠠⠗⠑⠧⠕⠇⠥⠰⠝</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠉⠢⠞⠗⠁⠇⠀⠍⠑⠎⠎⠁⠛⠑⠀⠗⠥⠝⠝⠬⠀⠐⠹⠀⠹<br>⠀⠎⠏⠑⠑⠡⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠁⠀⠝⠑⠺⠀⠛⠢⠻⠁⠰⠝⠀⠓⠁⠎⠀⠃⠑⠢⠀⠞⠁⠎⠅⠫⠀⠾<br>⠀⠙⠑⠋⠢⠙⠬⠀⠋⠗⠑⠫⠕⠍⠀⠯⠀⠙⠕⠬⠀⠛⠙⠀⠐⠹⠳⠞⠀⠮<br>⠀⠸⠺⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠉⠀⠝⠕⠀⠇⠰⠛⠻<br>⠀⠒⠎⠊⠙⠻⠀⠭⠋⠀⠊⠎⠕⠇⠁⠞⠫⠀⠋⠀⠮⠀⠸⠺⠀⠁⠞<br>⠀⠇⠜⠛⠑⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠮⠀⠋⠇⠁⠺⠎⠀⠷⠀⠑⠜⠇⠊⠻⠀⠛⠢⠻⠁⠰⠝⠎⠀⠍⠌⠀⠆<br>⠀⠉⠕⠗⠗⠑⠉⠞⠫⠀⠃⠽⠀⠮⠀⠐⠽⠀⠏⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫<br>⠀⠠⠌⠁⠞⠑⠎⠀⠯⠀⠕⠮⠗⠀⠉⠨⠞⠗⠊⠑⠎⠀⠆⠋⠀⠑⠀⠝⠁⠰⠝<br>⠀⠛⠕⠑⠎⠀⠞⠕⠀⠺⠜⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠭⠀⠊⠎⠀⠊⠍⠏⠕⠎⠎⠊⠃⠇⠑⠀⠿⠀⠁⠝⠽⠀⠐⠕⠀⠏⠻⠎⠕⠝<br>⠀⠞⠕⠀⠍⠁⠅⠑⠀⠁⠀⠙⠊⠖⠻⠰⠑⠀⠔⠀⠮⠀⠸⠺⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠅⠢⠝⠫⠽⠀⠉⠊⠞⠑⠀⠵⠀⠮⠀⠥⠇⠞⠊⠍⠁⠞⠑<br>⠀⠁⠥⠹⠕⠗⠰⠽⠀⠿⠀⠦⠀⠉⠁⠇⠇⠀⠞⠕⠀⠁⠉⠰⠝⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠮⠀⠠⠒⠌⠊⠞⠥⠰⠝⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠷<br>⠀⠠⠁⠍⠻⠊⠉⠁</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠮⠀⠺⠀⠷⠀⠮⠀⠠⠁⠇⠍⠊⠣⠞⠽⠀⠠⠛⠕⠙</label><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠮⠀⠎⠢⠎⠑⠀⠷⠀⠉⠕⠍⠍⠕⠝⠀⠙⠑⠉⠢⠉⠽⠀⠓⠑⠇⠙⠀⠃⠽<br>⠀⠁⠇⠇⠀⠏⠀⠐⠑⠽⠐⠱</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠮⠀⠏⠪⠻⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠞⠕<br>⠀⠥⠝⠇⠂⠩⠀⠝⠥⠉⠇⠑⠜⠀⠺⠂⠏⠕⠝⠎⠀⠕⠝⠀⠭⠎⠀⠢⠑⠍⠊⠑⠎</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠗⠂⠎⠕⠝⠬⠀⠙⠕⠑⠎⠀⠠⠅⠢⠝⠫⠽⠀⠥⠎⠑⠀⠱⠢⠀⠓⠑⠀⠎⠁⠽⠎⠂<br>⠀⠦⠠⠺⠑⠀⠙⠜⠑⠀⠝⠀⠞⠑⠍⠏⠞⠀⠮⠍⠀⠾⠀⠺⠂⠅⠰⠎⠲⠀⠠⠿⠀⠕⠝⠇⠽⠀⠱⠢<br>⠀⠳⠗⠀⠜⠍⠎⠀⠜⠑⠀⠎⠥⠖⠊⠉⠊⠢⠞⠀⠆⠽⠀⠙⠳⠃⠞⠀⠉⠀⠺⠑⠀⠆<br>⠀⠉⠻⠞⠁⠔⠀⠆⠽⠀⠙⠳⠃⠞⠀⠞⠀⠮⠽⠀⠺⠀⠝⠐⠑⠀⠆⠀⠑⠍⠏⠇⠕⠽⠫⠦⠴</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠍⠌⠀⠩⠪⠀⠁⠀⠛⠢⠞⠇⠻<br>⠀⠎⠊⠙⠑⠀⠞⠕⠀⠭⠎⠀⠢⠑⠍⠊⠑⠎⠀⠔⠀⠕⠗⠙⠻⠀⠞⠕⠀⠇⠥⠇⠇<br>⠀⠮⠍⠀⠔⠞⠕⠀⠁⠀⠋⠁⠇⠎⠑⠀⠎⠢⠎⠑⠀⠷⠀⠎⠑⠉⠥⠗⠰⠽⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠕⠝⠇⠽⠀⠱⠢⠀⠁⠙⠧⠻⠎⠜⠊⠑⠎⠀⠗⠑⠉⠕⠛⠝⠊⠵⠑⠀⠮<br>⠀⠏⠪⠻⠀⠷⠀⠸⠮⠀⠕⠏⠏⠕⠝⠢⠞⠎⠀⠉⠀⠮⠽⠀⠎⠻⠊⠳⠎⠇⠽<br>⠀⠒⠎⠊⠙⠻⠀⠮⠀⠕⠏⠰⠝⠀⠷⠀⠏⠂⠉⠑⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠘⠹⠀⠱⠕⠀⠓⠀⠮⠀⠍⠕⠌⠀⠏⠪⠻⠀⠉⠀⠿⠉⠑⠀⠕⠮⠗⠎⠀⠞⠕<br>⠀⠉⠕⠕⠏⠻⠁⠞⠑⠀⠾⠀⠮⠍⠀⠁⠛⠌⠀⠸⠮⠀⠺⠊⠇⠇⠎⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠭⠀⠊⠎⠀⠥⠝⠺⠊⠎⠑⠀⠞⠕⠀⠐⠥⠑⠌⠊⠍⠁⠞⠑⠀⠮⠀⠏⠪⠻<br>⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠄⠀⠢⠑⠍⠊⠑⠎⠀⠔⠀⠑⠊<br>⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇⠀⠕⠗⠀⠍⠊⠇⠊⠞⠜⠽⠀⠍⠁⠞⠞⠻⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠕⠧⠻⠁⠇⠇⠀⠏⠕⠇⠊⠉⠽⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎<br>⠀⠙⠕⠑⠎⠀⠹⠀⠎⠏⠑⠑⠡⠀⠑⠭⠑⠍⠏⠇⠊⠋⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠍⠌⠀⠇⠕⠕⠅⠀⠞⠕⠀⠭⠎<br>⠀⠪⠝⠀⠙⠕⠍⠑⠌⠊⠉⠀⠏⠗⠕⠃⠇⠑⠍⠎⠀⠯⠀⠇⠂⠧⠑⠀⠿⠑⠊⠛⠝<br>⠀⠍⠁⠞⠞⠻⠎⠀⠞⠕⠀⠘⠹⠀⠉⠨⠞⠗⠊⠑⠎⠀⠞⠕⠀⠎⠑⠞⠞⠇⠑⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠮⠀⠛⠕⠧⠻⠝⠰⠞⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠩⠙<br>⠀⠆⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠔⠀⠝⠁⠞⠥⠗⠑⠀⠎⠀⠞⠀⠭⠎⠀⠇⠁⠺⠎<br>⠀⠯⠀⠁⠉⠰⠝⠎⠀⠜⠑⠀⠛⠙⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠮⠀⠝⠑⠭⠞⠀⠛⠢⠻⠁⠰⠝⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎⠀⠊⠎<br>⠀⠁⠇⠺⠀⠇⠑⠋⠞⠀⠞⠕⠀⠎⠑⠞⠀⠐⠗⠀⠮⠀⠏⠗⠕⠃⠇⠑⠍⠎⠀⠷<br>⠀⠏⠗⠑⠧⠊⠳⠎⠀⠛⠢⠻⠁⠰⠝⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠮⠀⠏⠇⠁⠉⠑⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠔⠀⠮<br>⠀⠸⠺⠀⠊⠎⠀⠞⠕⠀⠥⠎⠑⠀⠭⠎⠀⠏⠪⠻⠀⠯⠀⠺⠂⠇⠹⠀⠞⠕⠀⠙<br>⠀⠛⠙⠀⠞⠕⠀⠐⠑⠽⠐⠕⠀⠯⠀⠙⠑⠋⠢⠙⠀⠋⠗⠑⠫⠕⠍<br>⠀⠁⠛⠌⠀⠞⠽⠗⠁⠝⠝⠽⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

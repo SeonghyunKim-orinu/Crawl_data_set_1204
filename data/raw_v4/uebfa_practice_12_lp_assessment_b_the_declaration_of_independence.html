@@ -1,0 +1,557 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjkzMjc2Mzc2OTgxOTMzMDElMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMTJfbHBfYXNzZXNzbWVudF9iX3RoZV9kZWNsYXJhdGlvbl9vZl9pbmRlcGVuZGVuY2UlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="CcEOXQlVMfieLZdl2sgufs2FksmYP9ypd2mKW2no">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"CcEOXQlVMfieLZdl2sgufs2FksmYP9ypd2mKW2no"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="7f42799d-f36c-4517-9bb4-33c180324420">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="7f42799d-f36c-4517-9bb4-33c180324420";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>The Declaration of Independence
+
+ATOS 12.11</h1>
+
+<p>Word Count: 1330</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠮⠀⠠⠙⠑⠉⠇⠜⠁⠰⠝⠀⠷⠀⠠⠔⠙⠑⠏⠢⠙⠰⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠽⠒⠀⠀⠠⠹⠕⠍⠁⠎⠀⠠⠚⠑⠖⠻⠎⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠱⠢⠀⠔⠀⠮⠀⠠⠉⠳⠗⠎⠑⠀⠷⠀⠓⠥⠍⠁⠝⠀⠑⠧⠢⠞⠎⠂⠀⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠉⠕⠍⠑⠎⠀⠝⠑⠉⠀⠿⠀⠐⠕⠀⠏⠀⠞⠕⠀⠲⠎⠕⠇⠧⠑⠀⠮⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠯⠎⠀⠱⠀⠓⠀⠒⠝⠑⠉⠞⠫⠀⠮⠍⠀⠾⠀⠁⠝⠕⠮⠗⠂⠀⠯⠀⠞⠕⠀⠁⠎⠎⠥⠍⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠍⠰⠛⠀⠮⠀⠠⠏⠪⠻⠎⠀⠷⠀⠮⠀⠑⠜⠹⠂⠀⠮⠀⠎⠑⠏⠜⠁⠞⠑⠀⠯⠀⠑⠟⠥⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠁⠰⠝⠀⠞⠕⠀⠱⠀⠮⠀⠠⠇⠁⠺⠎⠀⠷⠀⠠⠝⠁⠞⠥⠗⠑⠀⠯⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠝⠁⠞⠥⠗⠑⠄⠎⠀⠠⠛⠕⠙⠀⠢⠞⠊⠞⠇⠑⠀⠮⠍⠂⠀⠁⠀⠙⠑⠉⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠏⠑⠉⠞⠀⠞⠕⠀⠮⠀⠕⠏⠔⠊⠕⠝⠎⠀⠷⠀⠍⠁⠝⠅⠔⠙⠀⠗⠑⠟⠥⠊⠗⠑⠎⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠽⠀⠩⠙⠀⠙⠉⠇⠀⠮⠀⠉⠁⠥⠎⠑⠎⠀⠱⠀⠊⠍⠏⠑⠇⠀⠮⠍⠀⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠏⠜⠁⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠺⠑⠀⠓⠕⠇⠙⠀⠘⠮⠀⠞⠗⠥⠹⠎⠀⠞⠕⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠇⠋⠤⠑⠧⠊⠙⠢⠞⠂⠀⠞⠀⠁⠇⠇⠀⠍⠢⠀⠜⠑⠀⠉⠗⠂⠞⠫⠀⠑⠟⠥⠁⠇⠂⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠽⠀⠜⠑⠀⠢⠙⠪⠫⠀⠃⠽⠀⠸⠮⠀⠠⠉⠗⠂⠞⠕⠗⠀⠾⠀⠉⠻⠞⠁⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠁⠇⠊⠢⠁⠃⠇⠑⠀⠠⠐⠗⠎⠂⠀⠞⠀⠁⠍⠰⠛⠀⠘⠮⠀⠜⠑⠀⠠⠇⠊⠋⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠊⠃⠻⠞⠽⠂⠀⠯⠀⠮⠀⠏⠥⠗⠎⠥⠊⠞⠀⠷⠀⠠⠓⠁⠏⠏⠊⠰⠎⠲⠀⠠⠞⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠉⠥⠗⠑⠀⠘⠮⠀⠐⠗⠎⠂⠀⠠⠛⠕⠧⠻⠝⠰⠞⠎⠀⠜⠑⠀⠔⠌⠊⠞⠥⠞⠫⠀⠁⠍⠰⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠢⠂⠀⠙⠻⠊⠧⠬⠀⠸⠮⠀⠚⠀⠏⠪⠻⠎⠀⠋⠀⠮⠀⠒⠎⠢⠞⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠕⠧⠻⠝⠫⠂⠀⠠⠞⠀⠱⠢⠐⠑⠀⠁⠝⠽⠀⠠⠿⠍⠀⠷⠀⠠⠛⠕⠧⠻⠝⠰⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠉⠕⠍⠑⠎⠀⠙⠑⠌⠗⠥⠉⠞⠊⠧⠑⠀⠷⠀⠘⠮⠀⠢⠙⠎⠂⠀⠭⠀⠊⠎⠀⠮⠀⠠⠐⠗⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠏⠀⠞⠕⠀⠁⠇⠞⠻⠀⠕⠗⠀⠞⠕⠀⠁⠃⠕⠇⠊⠩⠀⠭⠂⠀⠯⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠌⠊⠞⠥⠞⠑⠀⠝⠑⠺⠀⠠⠛⠕⠧⠻⠝⠰⠞⠂⠀⠇⠁⠽⠬⠀⠭⠎⠀⠋⠨⠙⠁⠰⠝⠀⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠀⠏⠗⠔⠉⠊⠏⠇⠑⠎⠀⠯⠀⠕⠗⠛⠁⠝⠊⠵⠬⠀⠭⠎⠀⠏⠪⠻⠎⠀⠔⠀⠎⠡⠀⠿⠍⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠞⠕⠀⠮⠍⠀⠩⠀⠎⠑⠑⠍⠀⠍⠕⠌⠀⠇⠊⠅⠑⠇⠽⠀⠞⠕⠀⠑⠖⠑⠉⠞⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠁⠋⠑⠞⠽⠀⠯⠀⠠⠓⠁⠏⠏⠊⠰⠎⠲⠀⠠⠏⠗⠥⠙⠰⠑⠂⠀⠔⠙⠑⠫⠂⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠀⠙⠊⠉⠞⠁⠞⠑⠀⠞⠀⠠⠛⠕⠧⠻⠝⠰⠞⠎⠀⠇⠰⠛⠀⠑⠌⠁⠃⠇⠊⠩⠫⠀⠩⠙⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠀⠡⠁⠝⠛⠫⠀⠿⠀⠇⠊⠣⠞⠀⠯⠀⠞⠗⠁⠝⠎⠊⠢⠞⠀⠉⠁⠥⠎⠑⠎⠆⠀⠯⠀⠁⠉⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠇⠀⠑⠭⠏⠻⠊⠰⠑⠀⠓⠁⠹⠀⠩⠪⠝⠂⠀⠞⠀⠍⠁⠝⠅⠔⠙⠀⠜⠑⠀⠍⠀⠲⠏⠕⠎⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠎⠥⠖⠻⠂⠀⠱⠊⠇⠑⠀⠑⠧⠊⠇⠎⠀⠜⠑⠀⠎⠥⠖⠻⠁⠃⠇⠑⠂⠀⠹⠁⠝⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠗⠀⠮⠍⠧⠎⠀⠃⠽⠀⠁⠃⠕⠇⠊⠩⠬⠀⠮⠀⠿⠍⠎⠀⠞⠕⠀⠱⠀⠮⠽⠀⠜⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠒⠥⠌⠕⠍⠫⠲⠀⠠⠃⠀⠱⠢⠀⠁⠀⠇⠰⠛⠀⠞⠗⠁⠔⠀⠷⠀⠁⠃⠥⠎⠑⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠎⠥⠗⠏⠁⠰⠝⠎⠂⠀⠏⠥⠗⠎⠥⠬⠀⠔⠧⠜⠊⠁⠃⠇⠽⠀⠮⠀⠎⠁⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠕⠃⠚⠑⠉⠞⠀⠑⠧⠔⠉⠑⠎⠀⠁⠀⠙⠑⠎⠊⠛⠝⠀⠞⠕⠀⠗⠫⠥⠉⠑⠀⠮⠍⠀⠐⠥<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠎⠕⠇⠥⠞⠑⠀⠠⠙⠑⠎⠏⠕⠞⠊⠎⠍⠂⠀⠭⠀⠊⠎⠀⠸⠮⠀⠐⠗⠂⠀⠭⠀⠊⠎⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠥⠞⠽⠂⠀⠞⠕⠀⠹⠗⠪⠀⠷⠋⠀⠎⠡⠀⠠⠛⠕⠧⠻⠝⠰⠞⠂⠀⠯⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠧⠊⠙⠑⠀⠝⠑⠺⠀⠠⠛⠥⠜⠙⠎⠀⠿⠀⠸⠮⠀⠋⠥⠞⠥⠗⠑⠀⠎⠑⠉⠥⠗⠰⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠤⠠⠎⠡⠀⠓⠁⠎⠀⠃⠑⠢⠀⠮⠀⠏⠁⠞⠊⠢⠞⠀⠎⠥⠖⠻⠨⠑⠀⠷⠀⠘⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠕⠇⠕⠝⠊⠑⠎⠆⠀⠯⠀⠎⠡⠀⠊⠎⠀⠝⠪⠀⠮⠀⠝⠑⠉⠑⠎⠎⠰⠽⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠌⠗⠁⠔⠎⠀⠮⠍⠀⠞⠕⠀⠁⠇⠞⠻⠀⠸⠮⠀⠿⠍⠻⠀⠠⠎⠽⠌⠑⠍⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠕⠧⠻⠝⠰⠞⠲⠀⠠⠮⠀⠓⠊⠌⠕⠗⠽⠀⠷⠀⠮⠀⠏⠗⠑⠎⠢⠞⠀⠠⠅⠬⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠛⠗⠞⠀⠠⠃⠗⠊⠞⠁⠔⠀⠊⠎⠀⠁⠀⠓⠊⠌⠕⠗⠽⠀⠷⠀⠗⠑⠏⠂⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠚⠥⠗⠊⠑⠎⠀⠯⠀⠥⠎⠥⠗⠏⠁⠰⠝⠎⠂⠀⠁⠇⠇⠀⠓⠁⠧⠬⠀⠔⠀⠙⠊⠗⠑⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠃⠚⠑⠉⠞⠀⠮⠀⠑⠌⠁⠃⠇⠊⠩⠰⠞⠀⠷⠀⠁⠝⠀⠁⠃⠎⠕⠇⠥⠞⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠞⠽⠗⠁⠝⠝⠽⠀⠕⠧⠻⠀⠘⠮⠀⠠⠌⠁⠞⠑⠎⠲⠀⠠⠞⠕⠀⠏⠗⠕⠧⠑⠀⠹⠂⠀⠇⠑⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠋⠁⠉⠞⠎⠀⠆⠀⠎⠥⠃⠍⠊⠞⠞⠫⠀⠞⠕⠀⠁⠀⠉⠯⠊⠙⠀⠸⠺⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠗⠑⠋⠥⠎⠫⠀⠦⠀⠠⠁⠎⠎⠢⠞⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠁⠺⠎⠂⠀⠮⠀⠍⠕⠌⠀⠱⠕⠇⠑⠐⠎⠀⠯⠀⠝⠑⠉⠀⠿⠀⠮⠀⠏⠥⠃⠇⠊⠉⠀⠛⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠿⠃⠊⠙⠙⠢⠀⠦⠀⠠⠛⠕⠧⠻⠝⠕⠗⠎⠀⠞⠕⠀⠏⠁⠎⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠁⠺⠎⠀⠷⠀⠊⠍⠍⠀⠯⠀⠏⠗⠑⠎⠎⠬⠀⠊⠍⠏⠕⠗⠞⠨⠑⠂⠀⠥⠝⠨⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠎⠏⠢⠙⠫⠀⠔⠀⠸⠮⠀⠕⠏⠻⠁⠰⠝⠀⠞⠊⠇⠇⠀⠦⠀⠠⠁⠎⠎⠢⠞⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠙⠀⠆⠀⠕⠃⠞⠁⠔⠫⠆⠀⠯⠀⠱⠢⠀⠎⠀⠎⠥⠎⠏⠢⠙⠫⠂⠀⠓⠑⠀⠓⠁⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠞⠞⠻⠇⠽⠀⠝⠑⠛⠇⠑⠉⠞⠫⠀⠞⠕⠀⠁⠞⠞⠢⠙⠀⠞⠕⠀⠮⠍⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠗⠑⠋⠥⠎⠫⠀⠞⠕⠀⠏⠁⠎⠎⠀⠕⠮⠗⠀⠠⠇⠁⠺⠎⠀⠿⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠒⠕⠍⠍⠕⠙⠁⠰⠝⠀⠷⠀⠇⠜⠛⠑⠀⠲⠞⠗⠊⠉⠞⠎⠀⠷⠀⠏⠂⠀⠥⠝⠨⠎⠀⠘⠹⠀⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠙⠀⠗⠑⠇⠔⠟⠥⠊⠩⠀⠮⠀⠐⠗⠀⠷⠀⠠⠗⠑⠏⠗⠑⠎⠢⠞⠁⠰⠝⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠑⠛⠊⠎⠇⠁⠞⠥⠗⠑⠂⠀⠁⠀⠐⠗⠀⠔⠑⠌⠊⠍⠁⠃⠇⠑⠀⠞⠕⠀⠮⠍⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠍⠊⠙⠁⠃⠇⠑⠀⠞⠕⠀⠞⠽⠗⠁⠝⠞⠎⠀⠕⠝⠇⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠉⠁⠇⠇⠫⠀⠞⠛⠗⠀⠇⠑⠛⠊⠎⠇⠁⠞⠊⠧⠑⠀⠃⠕⠙⠊⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠞⠀⠏⠇⠁⠉⠑⠎⠀⠥⠝⠥⠎⠥⠁⠇⠂⠀⠥⠝⠉⠕⠍⠿⠞⠁⠃⠇⠑⠂⠀⠯⠀⠲⠞⠁⠝⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠀⠮⠀⠙⠑⠏⠕⠎⠊⠞⠕⠗⠽⠀⠷⠀⠸⠮⠀⠠⠏⠥⠃⠇⠊⠉⠀⠠⠗⠑⠉⠕⠗⠙⠎⠂⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠎⠕⠇⠑⠀⠏⠥⠗⠏⠕⠎⠑⠀⠷⠀⠋⠁⠞⠊⠛⠥⠬⠀⠮⠍⠀⠔⠞⠕⠀⠉⠕⠍⠏⠇⠊⠨⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠀⠦⠀⠍⠂⠎⠥⠗⠑⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠲⠎⠕⠇⠧⠫⠀⠠⠗⠑⠏⠗⠑⠎⠢⠞⠁⠞⠊⠧⠑⠀⠠⠓⠳⠎⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠏⠂⠞⠫⠇⠽⠂⠀⠿⠀⠕⠏⠏⠕⠎⠬⠀⠾⠀⠍⠁⠝⠇⠽⠀⠋⠊⠗⠍⠰⠎⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠧⠁⠨⠝⠎⠀⠕⠝⠀⠮⠀⠐⠗⠎⠀⠷⠀⠮⠀⠏⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠗⠑⠋⠥⠎⠫⠀⠿⠀⠁⠀⠇⠰⠛⠀⠐⠞⠂⠀⠁⠋⠀⠎⠡<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠎⠕⠇⠥⠰⠝⠎⠂⠀⠞⠕⠀⠉⠁⠥⠎⠑⠀⠕⠮⠗⠎⠀⠞⠕⠀⠆⠀⠑⠇⠑⠉⠞⠫⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠱⠃⠽⠀⠮⠀⠠⠇⠑⠛⠊⠎⠇⠁⠞⠊⠧⠑⠀⠠⠏⠪⠻⠎⠂⠀⠔⠉⠁⠏⠁⠃⠇⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠝⠝⠊⠓⠊⠇⠁⠰⠝⠂⠀⠓⠀⠗⠑⠞⠥⠗⠝⠫⠀⠞⠕⠀⠮⠀⠠⠏⠀⠁⠞⠀⠇⠜⠛⠑⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠑⠭⠻⠉⠊⠎⠑⠆⠀⠮⠀⠠⠌⠁⠞⠑⠀⠗⠑⠍⠁⠔⠬⠀⠔⠀⠮⠀⠍⠂⠝⠐⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠕⠎⠫⠀⠞⠕⠀⠁⠇⠇⠀⠮⠀⠙⠁⠝⠛⠻⠎⠀⠷⠀⠔⠧⠁⠨⠝⠀⠋⠀⠾⠳⠞⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠧⠥⠇⠨⠝⠎⠀⠾⠔⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠢⠙⠂⠧⠕⠗⠫⠀⠞⠕⠀⠏⠗⠑⠧⠢⠞⠀⠮⠀⠏⠕⠏⠥⠇⠁⠰⠝⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠘⠮⠀⠠⠌⠁⠞⠑⠎⠆⠀⠿⠀⠞⠀⠏⠥⠗⠏⠕⠎⠑⠀⠕⠃⠌⠗⠥⠉⠞⠬⠀⠮⠀⠠⠇⠁⠺⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠠⠝⠁⠞⠥⠗⠁⠇⠊⠵⠁⠰⠝⠀⠷⠀⠠⠿⠑⠊⠛⠝⠻⠎⠆⠀⠗⠑⠋⠥⠎⠬⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠏⠁⠎⠎⠀⠕⠮⠗⠎⠀⠞⠕⠀⠢⠉⠳⠗⠁⠛⠑⠀⠸⠮⠀⠍⠊⠛⠗⠁⠰⠝⠀⠓⠊⠮⠗⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠗⠁⠊⠎⠬⠀⠮⠀⠒⠙⠊⠰⠝⠎⠀⠷⠀⠝⠑⠺⠀⠠⠁⠏⠏⠗⠕⠏⠗⠊⠁⠰⠝⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠯⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠕⠃⠌⠗⠥⠉⠞⠫⠀⠮⠀⠠⠁⠙⠍⠔⠊⠌⠗⠁⠰⠝⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠚⠥⠌⠊⠉⠑⠂⠀⠃⠽⠀⠗⠑⠋⠥⠎⠬⠀⠦⠀⠠⠁⠎⠎⠢⠞⠀⠞⠕⠀⠠⠇⠁⠺⠎⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠌⠁⠃⠇⠊⠩⠬⠀⠠⠚⠥⠙⠊⠉⠊⠜⠽⠀⠠⠏⠪⠻⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠍⠁⠙⠑⠀⠚⠥⠙⠛⠑⠎⠀⠙⠑⠏⠢⠙⠢⠞⠀⠕⠝⠀⠦⠀⠠⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠇⠐⠕⠂⠀⠿⠀⠮⠀⠞⠢⠥⠗⠑⠀⠷⠀⠸⠮⠀⠷⠋⠊⠉⠑⠎⠂⠀⠯⠀⠮⠀⠁⠍⠨⠞⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠽⠰⠞⠀⠷⠀⠸⠮⠀⠎⠁⠇⠜⠊⠑⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠻⠑⠉⠞⠫⠀⠁⠀⠍⠥⠇⠞⠊⠞⠥⠙⠑⠀⠷⠀⠠⠝⠑⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠷⠋⠊⠉⠑⠎⠂⠀⠯⠀⠎⠢⠞⠀⠓⠊⠮⠗⠀⠎⠺⠜⠍⠎⠀⠷⠀⠠⠷⠋⠊⠉⠻⠎⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠜⠁⠎⠎⠀⠳⠗⠀⠠⠏⠂⠀⠯⠀⠑⠁⠞⠀⠳⠀⠸⠮⠀⠎⠥⠃⠌⠨⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠅⠑⠏⠞⠀⠁⠍⠰⠛⠀⠥⠂⠀⠔⠀⠐⠞⠎⠀⠷⠀⠏⠂⠉⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠌⠯⠬⠀⠠⠜⠍⠊⠑⠎⠀⠾⠳⠞⠀⠮⠀⠠⠒⠎⠢⠞⠀⠷⠀⠳⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠑⠛⠊⠎⠇⠁⠞⠥⠗⠑⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠁⠖⠑⠉⠞⠫⠀⠞⠕⠀⠗⠢⠙⠻⠀⠮⠀⠠⠍⠊⠇⠊⠞⠜⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠙⠑⠏⠢⠙⠢⠞⠀⠷⠀⠯⠀⠎⠥⠏⠻⠊⠕⠗⠀⠞⠕⠀⠮⠀⠠⠉⠊⠧⠊⠇⠀⠠⠏⠪⠻⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠉⠕⠍⠃⠔⠫⠀⠾⠀⠕⠮⠗⠎⠀⠞⠕⠀⠎⠥⠃⠚⠑⠉⠞⠀⠥⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠚⠥⠗⠊⠎⠙⠊⠉⠰⠝⠀⠿⠑⠊⠛⠝⠀⠞⠕⠀⠳⠗⠀⠒⠌⠊⠞⠥⠰⠝⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠁⠉⠐⠅⠇⠫⠛⠫⠀⠃⠽⠀⠳⠗⠀⠇⠁⠺⠎⠆⠀⠛⠊⠧⠬⠀⠦⠀⠠⠁⠎⠎⠢⠞⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠠⠁⠉⠞⠎⠀⠷⠀⠏⠗⠑⠞⠢⠙⠫⠀⠇⠑⠛⠊⠎⠇⠁⠰⠝⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠟⠥⠜⠞⠻⠬⠀⠇⠜⠛⠑⠀⠃⠕⠙⠊⠑⠎⠀⠷⠀⠜⠍⠫⠀⠞⠗⠕⠕⠏⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠍⠰⠛⠀⠥⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠏⠗⠕⠞⠑⠉⠞⠬⠀⠮⠍⠂⠀⠃⠽⠀⠁⠀⠍⠕⠉⠅⠀⠠⠞⠗⠊⠁⠇⠂⠀⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠏⠥⠝⠊⠩⠰⠞⠀⠿⠀⠁⠝⠽⠀⠠⠍⠥⠗⠙⠻⠎⠀⠱⠀⠮⠽⠀⠩⠙⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠍⠊⠞⠀⠕⠝⠀⠮⠀⠠⠔⠓⠁⠃⠊⠞⠁⠝⠞⠎⠀⠷⠀⠘⠮⠀⠠⠌⠁⠞⠑⠎⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠉⠥⠞⠞⠬⠀⠷⠋⠀⠳⠗⠀⠠⠞⠗⠁⠙⠑⠀⠾⠀⠁⠇⠇⠀⠐⠏⠎⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠺⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠊⠍⠏⠕⠎⠬⠀⠞⠁⠭⠑⠎⠀⠕⠝⠀⠥⠀⠾⠳⠞⠀⠳⠗⠀⠠⠒⠎⠢⠞⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠙⠑⠏⠗⠊⠧⠬⠀⠥⠂⠀⠔⠀⠸⠍⠀⠉⠁⠎⠑⠎⠂⠀⠷⠀⠮⠀⠃⠢⠑⠋⠊⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠠⠞⠗⠊⠁⠇⠀⠃⠽⠀⠠⠚⠥⠗⠽⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠞⠗⠁⠝⠎⠏⠕⠗⠞⠬⠀⠥⠀⠆⠽⠀⠠⠎⠂⠎⠀⠞⠕⠀⠆⠀⠞⠗⠊⠫⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠞⠢⠙⠫⠀⠷⠋⠰⠑⠎⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠁⠃⠕⠇⠊⠩⠬⠀⠮⠀⠋⠗⠑⠑⠀⠠⠎⠽⠌⠑⠍⠀⠷⠀⠠⠢⠛⠇⠊⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠇⠁⠺⠎⠀⠔⠀⠁⠀⠝⠑⠊⠣⠃⠕⠗⠬⠀⠠⠏⠗⠕⠧⠔⠉⠑⠂⠀⠑⠌⠁⠃⠇⠊⠩⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠮⠔⠀⠁⠝⠀⠠⠜⠃⠊⠞⠗⠜⠽⠀⠛⠕⠧⠻⠝⠰⠞⠂⠀⠯⠀⠢⠇⠜⠛⠬⠀⠭⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠨⠙⠜⠊⠑⠎⠀⠎⠀⠵⠀⠞⠕⠀⠗⠢⠙⠻⠀⠭⠀⠁⠞⠀⠕⠝⠉⠑⠀⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠁⠍⠏⠇⠑⠀⠯⠀⠋⠊⠞⠀⠔⠌⠗⠥⠰⠞⠀⠿⠀⠔⠞⠗⠕⠙⠥⠉⠬⠀⠮⠀⠎⠁⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠃⠎⠕⠇⠥⠞⠑⠀⠗⠥⠇⠑⠀⠔⠞⠕⠀⠘⠮⠀⠠⠉⠕⠇⠕⠝⠊⠑⠎⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠞⠁⠅⠬⠀⠁⠺⠁⠽⠀⠳⠗⠀⠠⠡⠜⠞⠻⠎⠂⠀⠁⠃⠕⠇⠊⠩⠬⠀⠳⠗⠀⠍⠕⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠁⠇⠥⠁⠃⠇⠑⠀⠠⠇⠁⠺⠎⠂⠀⠯⠀⠁⠇⠞⠻⠬⠀⠋⠥⠝⠙⠁⠰⠞⠁⠇⠇⠽⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠿⠍⠎⠀⠷⠀⠳⠗⠀⠠⠛⠕⠧⠻⠝⠰⠞⠎⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠎⠥⠎⠏⠢⠙⠬⠀⠳⠗⠀⠪⠝⠀⠠⠇⠑⠛⠊⠎⠇⠁⠞⠥⠗⠑⠎⠂⠀⠯⠀⠙⠉⠇⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠍⠧⠎⠀⠔⠧⠑⠌⠫⠀⠾⠀⠠⠏⠪⠻⠀⠞⠕⠀⠇⠑⠛⠊⠎⠇⠁⠞⠑⠀⠿⠀⠥⠀⠔⠀⠁⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠎⠑⠎⠀⠱⠁⠞⠎⠕⠐⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠁⠃⠙⠊⠉⠁⠞⠫⠀⠠⠛⠕⠧⠻⠝⠰⠞⠀⠐⠓⠂⠀⠃⠽⠀⠙⠉⠇⠛<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠀⠳⠀⠷⠀⠦⠀⠠⠏⠗⠕⠞⠑⠉⠰⠝⠀⠯⠀⠺⠁⠛⠬⠀⠠⠺⠜⠀⠁⠛⠌⠀⠥⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠏⠇⠐⠥⠫⠀⠳⠗⠀⠎⠂⠎⠂⠀⠗⠁⠧⠁⠛⠫⠀⠳⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠕⠁⠌⠎⠂⠀⠃⠥⠗⠝⠞⠀⠳⠗⠀⠞⠪⠝⠎⠂⠀⠯⠀⠙⠑⠌⠗⠕⠽⠫⠀⠮⠀⠇⠊⠧⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠳⠗⠀⠏⠲⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠊⠎⠀⠁⠞⠀⠹⠀⠐⠞⠀⠞⠗⠁⠝⠎⠏⠕⠗⠞⠬⠀⠇⠜⠛⠑⠀⠜⠍⠊⠑⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠑⠊⠛⠝⠀⠍⠻⠉⠢⠜⠊⠑⠎⠀⠞⠕⠀⠉⠕⠍⠏⠇⠑⠞⠑⠀⠮⠀⠐⠺⠎⠀⠷⠀⠙⠂⠹⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠎⠕⠇⠁⠰⠝⠀⠯⠀⠞⠽⠗⠁⠝⠝⠽⠂⠀⠁⠇⠗⠀⠆⠛⠥⠝⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠊⠗⠉⠥⠍⠌⠨⠑⠎⠀⠷⠀⠠⠉⠗⠥⠑⠇⠞⠽⠀⠈⠯⠀⠏⠻⠋⠊⠙⠽⠀⠎⠉⠜⠉⠑⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠜⠁⠇⠇⠑⠇⠫⠀⠔⠀⠮⠀⠍⠕⠌⠀⠃⠜⠃⠜⠳⠎⠀⠁⠛⠑⠎⠂⠀⠯⠀⠞⠕⠞⠁⠇⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠺⠕⠗⠹⠽⠀⠷⠀⠮⠀⠠⠓⠂⠙⠀⠷⠀⠁⠀⠉⠊⠧⠊⠇⠊⠵⠫⠀⠝⠁⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠒⠌⠗⠁⠔⠫⠀⠳⠗⠀⠋⠑⠇⠇⠪⠀⠠⠉⠊⠞⠊⠵⠢⠎⠀⠞⠁⠅⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠁⠏⠞⠊⠧⠑⠀⠕⠝⠀⠮⠀⠓⠊⠣⠀⠠⠎⠂⠎⠀⠞⠕⠀⠃⠑⠜⠀⠠⠜⠍⠎⠀⠁⠛⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠠⠉⠨⠞⠗⠽⠂⠀⠞⠕⠀⠆⠉⠕⠍⠑⠀⠮⠀⠑⠭⠑⠉⠥⠰⠝⠻⠎⠀⠷⠀⠸⠮⠀⠋⠗⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠠⠃⠗⠑⠹⠗⠢⠂⠀⠕⠗⠀⠞⠕⠀⠋⠁⠇⠇⠀⠮⠍⠧⠎⠀⠃⠽⠀⠸⠮⠀⠠⠓⠯⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠓⠑⠀⠓⠁⠎⠀⠑⠭⠉⠊⠞⠫⠀⠙⠕⠍⠑⠌⠊⠉⠀⠔⠎⠥⠗⠗⠑⠉⠰⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠍⠰⠛⠌⠀⠥⠂⠀⠯⠀⠓⠁⠎⠀⠢⠙⠂⠧⠕⠗⠫⠀⠞⠕⠀⠃⠗⠬⠀⠕⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠓⠁⠃⠊⠞⠁⠝⠞⠎⠀⠷⠀⠳⠗⠀⠋⠗⠕⠝⠞⠊⠻⠎⠂⠀⠮⠀⠍⠻⠉⠊⠨⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠔⠙⠊⠁⠝⠀⠠⠎⠁⠧⠁⠛⠑⠎⠂⠀⠘⠱⠀⠐⠅⠝⠀⠗⠥⠇⠑⠀⠷⠀⠺⠜⠋⠜⠑⠂⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠀⠥⠝⠙⠊⠌⠬⠥⠊⠩⠫⠀⠙⠑⠌⠗⠥⠉⠰⠝⠀⠷⠀⠁⠇⠇⠀⠁⠛⠑⠎⠂⠀⠎⠑⠭⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠒⠙⠊⠰⠝⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠑⠀⠌⠁⠛⠑⠀⠷⠀⠘⠮⠀⠠⠕⠏⠏⠗⠑⠎⠨⠝⠎⠀⠠⠺⠑⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠏⠑⠞⠊⠰⠝⠫⠀⠿⠀⠠⠗⠫⠗⠑⠎⠎⠀⠔⠀⠮⠀⠍⠕⠌⠀⠓⠥⠍⠃⠇⠑⠀⠞⠻⠍⠎⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠳⠗⠀⠗⠑⠏⠂⠞⠫⠀⠠⠏⠑⠞⠊⠰⠝⠎⠀⠓⠀⠃⠑⠢⠀⠁⠝⠎⠺⠻⠫⠀⠕⠝⠇⠽⠀⠃⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠏⠂⠞⠫⠀⠔⠚⠥⠗⠽⠲⠀⠠⠁⠀⠠⠏⠗⠔⠉⠑⠂⠀⠘⠱⠀⠐⠡⠀⠊⠎⠀⠹⠥⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠜⠅⠫⠀⠃⠽⠀⠑⠀⠁⠉⠞⠀⠱⠀⠍⠁⠽⠀⠙⠑⠋⠔⠑⠀⠁⠀⠠⠞⠽⠗⠁⠝⠞⠂⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠋⠊⠞⠀⠞⠕⠀⠆⠀⠮⠀⠗⠥⠇⠻⠀⠷⠀⠁⠀⠋⠗⠑⠑⠀⠠⠏⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠝⠕⠗⠀⠓⠀⠠⠺⠑⠀⠃⠑⠢⠀⠺⠁⠝⠞⠬⠀⠔⠀⠁⠞⠞⠢⠰⠝⠀⠞⠕⠀⠳⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠃⠗⠊⠞⠊⠩⠀⠃⠗⠑⠹⠗⠢⠲⠀⠠⠺⠑⠀⠓⠀⠺⠜⠝⠫⠀⠮⠍⠀⠋⠀⠐⠞⠀⠞⠕⠀⠐⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠁⠞⠞⠑⠍⠏⠞⠎⠀⠃⠽⠀⠸⠮⠀⠇⠑⠛⠊⠎⠇⠁⠞⠥⠗⠑⠀⠞⠕⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠞⠢⠙⠀⠁⠝⠀⠥⠝⠺⠜⠗⠁⠝⠞⠁⠃⠇⠑⠀⠚⠥⠗⠊⠎⠙⠊⠉⠰⠝⠀⠕⠧⠻⠀⠥⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠺⠑⠀⠓⠀⠗⠑⠍⠔⠙⠫⠀⠮⠍⠀⠷⠀⠮⠀⠉⠊⠗⠉⠥⠍⠌⠨⠑⠎⠀⠷⠀⠳⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠍⠊⠛⠗⠁⠰⠝⠀⠯⠀⠎⠑⠞⠞⠇⠑⠰⠞⠀⠐⠓⠲⠀⠠⠺⠑⠀⠓⠀⠁⠏⠏⠂⠇⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠝⠁⠞⠊⠧⠑⠀⠚⠥⠌⠊⠉⠑⠀⠯⠀⠍⠁⠛⠝⠁⠝⠊⠍⠰⠽⠂⠀⠯⠀⠺⠑⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠚⠥⠗⠫⠀⠮⠍⠀⠃⠽⠀⠮⠀⠞⠊⠑⠎⠀⠷⠀⠳⠗⠀⠉⠕⠍⠍⠕⠝⠀⠅⠔⠙⠗⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠁⠧⠪⠀⠘⠮⠀⠥⠎⠥⠗⠏⠁⠰⠝⠎⠂⠀⠱⠀⠺⠙⠀⠔⠑⠧⠊⠞⠁⠃⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠻⠗⠥⠏⠞⠀⠳⠗⠀⠒⠝⠑⠉⠰⠝⠎⠀⠯⠀⠉⠕⠗⠗⠑⠎⠏⠕⠝⠙⠰⠑⠲⠀⠠⠮⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠕⠀⠓⠀⠃⠑⠢⠀⠙⠂⠋⠀⠞⠕⠀⠮⠀⠧⠕⠊⠉⠑⠀⠷⠀⠚⠥⠌⠊⠉⠑⠀⠯⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠎⠁⠝⠛⠥⠔⠰⠽⠲⠀⠠⠺⠑⠀⠍⠌⠂⠀⠐⠮⠿⠑⠂⠀⠁⠉⠟⠥⠊⠑⠎⠉⠑⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠑⠉⠑⠎⠎⠰⠽⠂⠀⠱⠀⠙⠢⠳⠝⠉⠑⠎⠀⠳⠗⠀⠠⠎⠑⠏⠜⠁⠰⠝⠂⠀⠯⠀⠓⠕⠇⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠍⠂⠀⠵⠀⠺⠑⠀⠓⠕⠇⠙⠀⠮⠀⠗⠑⠌⠀⠷⠀⠍⠁⠝⠅⠔⠙⠂⠀⠠⠢⠑⠍⠊⠑⠎⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠺⠜⠂⠀⠔⠀⠠⠏⠂⠉⠑⠀⠠⠋⠗⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠺⠑⠂⠀⠐⠮⠿⠑⠂⠀⠮⠀⠠⠗⠑⠏⠗⠑⠎⠢⠞⠁⠞⠊⠧⠑⠎⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠥⠝⠊⠞⠫⠀⠠⠌⠁⠞⠑⠎⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠂⠀⠔⠀⠠⠛⠢⠻⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠒⠛⠗⠑⠎⠎⠂⠀⠠⠁⠎⠎⠑⠍⠃⠇⠫⠂⠀⠁⠏⠏⠂⠇⠬⠀⠞⠕⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠚⠥⠙⠛⠑⠀⠷⠀⠮⠀⠸⠺⠀⠿⠀⠮⠀⠗⠑⠉⠞⠊⠞⠥⠙⠑⠀⠷⠀⠳⠗⠀⠔⠞⠢⠰⠝⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠂⠀⠔⠀⠮⠀⠠⠐⠝⠂⠀⠯⠀⠃⠽⠀⠮⠀⠠⠁⠥⠹⠕⠗⠰⠽⠀⠷⠀⠮⠀⠛⠙⠀⠠⠏⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠘⠮⠀⠠⠉⠕⠇⠕⠝⠊⠑⠎⠂⠀⠎⠕⠇⠑⠍⠝⠇⠽⠀⠏⠥⠃⠇⠊⠩⠀⠯⠀⠙⠉⠇⠂⠀⠠⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠘⠮⠀⠠⠥⠝⠊⠞⠫⠀⠠⠉⠕⠇⠕⠝⠊⠑⠎⠀⠜⠑⠂⠀⠯⠀⠷⠀⠠⠐⠗⠀⠐⠳⠀⠞⠕⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠋⠗⠑⠑⠀⠯⠀⠠⠔⠙⠑⠏⠢⠙⠢⠞⠀⠠⠌⠁⠞⠑⠎⠆⠀⠞⠀⠮⠽⠀⠜⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠃⠎⠕⠇⠧⠫⠀⠋⠀⠁⠇⠇⠀⠠⠁⠇⠇⠑⠛⠊⠨⠑⠀⠞⠕⠀⠮⠀⠠⠃⠗⠊⠞⠊⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠗⠪⠝⠂⠀⠯⠀⠞⠀⠁⠇⠇⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇⠀⠒⠝⠑⠉⠰⠝⠀⠆⠞⠀⠮⠍⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠌⠁⠞⠑⠀⠷⠀⠠⠛⠗⠞⠀⠠⠃⠗⠊⠞⠁⠔⠂⠀⠊⠎⠀⠯⠀⠐⠳⠀⠞⠕⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠞⠁⠇⠇⠽⠀⠲⠎⠕⠇⠧⠫⠆⠀⠯⠀⠞⠀⠵⠀⠠⠋⠗⠑⠑⠀⠯⠀⠠⠔⠙⠑⠏⠢⠙⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠌⠁⠞⠑⠎⠂⠀⠮⠽⠀⠓⠀⠋⠥⠇⠇⠀⠠⠏⠪⠻⠀⠞⠕⠀⠇⠑⠧⠽⠀⠠⠺⠜⠂⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠉⠇⠥⠙⠑⠀⠠⠏⠂⠉⠑⠂⠀⠒⠞⠗⠁⠉⠞⠀⠠⠁⠇⠇⠊⠨⠑⠎⠂⠀⠑⠌⠁⠃⠇⠊⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠕⠍⠍⠻⠉⠑⠂⠀⠯⠀⠞⠕⠀⠙⠀⠁⠇⠇⠀⠕⠮⠗⠀⠠⠁⠉⠞⠎⠀⠯⠀⠠⠹⠬⠎⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠔⠙⠑⠏⠢⠙⠢⠞⠀⠠⠌⠁⠞⠑⠎⠀⠍⠁⠽⠀⠷⠀⠐⠗⠀⠙⠲⠀⠠⠯⠀⠿⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠏⠏⠕⠗⠞⠀⠷⠀⠹⠀⠠⠙⠑⠉⠇⠜⠁⠰⠝⠂⠀⠾⠀⠁⠀⠋⠊⠗⠍⠀⠗⠑⠇⠊⠨⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠝⠀⠮⠀⠠⠏⠗⠕⠞⠑⠉⠰⠝⠀⠷⠀⠠⠙⠊⠧⠔⠑⠀⠠⠏⠗⠕⠧⠊⠙⠰⠑⠂⠀⠺⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠥⠞⠥⠁⠇⠇⠽⠀⠏⠇⠫⠛⠑⠀⠞⠕⠀⠑⠁⠡⠀⠕⠮⠗⠀⠳⠗⠀⠠⠇⠊⠧⠑⠎⠂⠀⠳⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠿⠞⠥⠝⠑⠎⠀⠯⠀⠳⠗⠀⠎⠁⠉⠗⠫⠀⠠⠓⠕⠝⠕⠗⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(1330)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_b_the_declaration_of_independence.brl', ',! ,decl&gt;a;n ( ,9dep5d;e~  ,by3  ,?omas ,je6]son~  ,:5 9 ! ,c\\rse ( human ev5ts1 x~2comes nec = &quot;o p to 4solve ! political~b&amp;s : h 3nect$ !m ) ano!r1 &amp; to assume1~am;g ! ,p[]s ( ! e&gt;?1 ! sep&gt;ate &amp; equal~/a;n to : ! ,laws ( ,nature &amp; (~,nature\'s ,god 5title !m1 a dec5t~respect to ! op9ions ( mank9d requires t~!y %d dcl ! causes : impel !m to !~sep&gt;a;n4~  ,we hold ^! tru?s to 2~self-evid5t1 t all m5 &gt;e cr1t$ equal1 t~!y &gt;e 5d[$ by _! ,cr1tor ) c]ta9~unali5able ,&quot;rs1 t am;g ^! &gt;e ,life1~,lib]ty1 &amp; ! pursuit ( ,happi;s4 ,t to~secure ^! &quot;rs1 ,gov]n;ts &gt;e 9/itut$ am;g~,m51 d]iv+ _! j p[]s f ! 3s5t ( !~gov]n$1 ,t :5&quot;e any ,=m ( ,gov]n;t~2comes de/ructive ( ^! 5ds1 x is ! ,&quot;r (~! ,p to alt] or to aboli% x1 &amp; to~9/itute new ,gov]n;t1 lay+ xs f.da;n on~s* pr9ciples &amp; organiz+ xs p[]s 9 s* =m1~z to !m % seem mo/ likely to e6ect _!~,safety &amp; ,happi;s4 ,prud;e1 9de$1    ~w dictate t ,gov]n;ts l;g e/abli%$ %d n~2 *ang$ = li&lt;t &amp; transi5t causes2 &amp; acly~all exp]i;e ha? %[n1 t mank9d &gt;e m 4pos$~to su6]1 :ile evils &gt;e su6]able1 ?an to~&quot;r !mvs by aboli%+ ! =ms to : !y &gt;e~a3u/om$4 ,b :5 a l;g tra9 ( abuses &amp;~usurpa;ns1 pursu+ 9v&gt;iably ! same~,object ev9ces a design to r$uce !m &quot;u~absolute ,despotism1 x is _! &quot;r1 x is _!~duty1 to ?r[ (f s* ,gov]n;t1 &amp; to~provide new ,gu&gt;ds = _! future secur;y4~,-,s* has be5 ! pati5t su6].e ( ^!~,colonies2 &amp; s* is n[ ! necess;y :~3/ra9s !m to alt] _! =m] ,sy/ems (~,gov]n;t4 ,! hi/ory ( ! pres5t ,k+ (~,grt ,brita9 is a hi/ory ( rep1t$~9juries &amp; usurpa;ns1 all hav+ 9 direct~object ! e/abli%;t ( an absolute~,tyranny ov] ^! ,/ates4 ,to prove ?1 let~,facts 2 submitt$ to a c&amp;id _w4~  ,he has refus$ 8 ,ass5t to~,laws1 ! mo/ :ole&quot;s &amp; nec = ! public gd4~  ,he has =bidd5 8 ,gov]nors to pass~,laws ( imm &amp; press+ import.e1 un.s~susp5d$ 9 _! op]a;n till 8 ,ass5t     ~%d 2 obta9$2 &amp; :5 s susp5d$1 he has~utt]ly neglect$ to att5d to !m4~  ,he has refus$ to pass o!r ,laws = !~a3ommoda;n ( l&gt;ge 4tricts ( p1 un.s ^? p~wd rel9qui% ! &quot;r ( ,repres5ta;n 9 !~,legislature1 a &quot;r 9e/imable to !m &amp;~=midable to tyrants only4~  ,he has call$ tgr legislative bodies~at places unusual1 uncom=table1 &amp; 4tant~f ! depository ( _! ,public ,records1 =~! sole purpose ( fatigu+ !m 9to compli.e~) 8 m1sures4~  ,he has 4solv$ ,repres5tative ,h\\ses~rep1t$ly1 = oppos+ ) manly firm;s 8~9va.ns on ! &quot;rs ( ! p4~  ,he has refus$ = a l;g &quot;t1 af s*~4solu;ns1 to cause o!rs to 2 elect$2~&quot;:by ! ,legislative ,p[]s1 9capable (~,annihila;n1 h return$ to ! ,p at l&gt;ge =~_! ex]cise2 ! ,/ate rema9+ 9 ! m1n&quot;t~expos$ to all ! dang]s ( 9va.n f )\\t1 &amp;~3vul.ns )94~  ,he has 5d1vor$ to prev5t ! popula;n (~^! ,/ates2 = t purpose ob/ruct+ ! ,laws~( ,naturaliza;n ( ,=eign]s2 refus+    ~to pass o!rs to 5c\\rage _! migra;n hi!r1~&amp; rais+ ! 3di;ns ( new ,appropria;ns (~,l&amp;s4~  ,he has ob/ruct$ ! ,adm9i/ra;n (~,ju/ice1 by refus+ 8 ,ass5t to ,laws =~e/abli%+ ,judici&gt;y ,p[]s4~  ,he has made judges dep5d5t on 8 ,w~al&quot;o1 = ! t5ure ( _! (fices1 &amp; ! am.t &amp;~pay;t ( _! sal&gt;ies4~  ,he has ]ect$ a multitude ( ,new~,(fices1 &amp; s5t hi!r sw&gt;ms ( ,(fic]s to~h&gt;ass \\r ,p1 &amp; eat \\ _! sub/.e4~  ,he has kept am;g u1 9 &quot;ts ( p1ce1~,/&amp;+ ,&gt;mies )\\t ! ,3s5t ( \\r~legislatures4~  ,he has a6ect$ to r5d] ! ,milit&gt;y~9dep5d5t ( &amp; sup]ior to ! ,civil ,p[]4~  ,he has comb9$ ) o!rs to subject u to~a jurisdic;n =eign to \\r 3/itu;n1 &amp;~unac&quot;kl$g$ by \\r laws2 giv+ 8 ,ass5t to~_! ,acts ( pret5d$ legisla;n3~  ,= qu&gt;t]+ l&gt;ge bodies ( &gt;m$ troops~am;g u3~  ,= protect+ !m1 by a mock ,trial1 f~,puni%;t = any ,murd]s : !y %d        ~commit on ! ,9habitants ( ^! ,/ates3~  ,= cutt+ (f \\r ,trade ) all &quot;ps ( !~_w3~  ,= impos+ taxes on u )\\t \\r ,3s5t3~  ,= depriv+ u1 9 _m cases1 ( ! b5efits~( ,trial by ,jury3~  ,= transport+ u 2y ,s1s to 2 tri$ =~pret5d$ (f;es3~  ,= aboli%+ ! free ,sy/em ( ,5gli%~,laws 9 a nei&lt;bor+ ,prov9ce1 e/abli%+~&quot;!9 an ,&gt;bitr&gt;y gov]n;t1 &amp; 5l&gt;g+ xs~,b.d&gt;ies s z to r5d] x at once an~example &amp; fit 9/ru;t = 9troduc+ ! same~absolute rule 9to ^! ,colonies3~  ,= tak+ away \\r ,*&gt;t]s1 aboli%+ \\r mo/~valuable ,laws1 &amp; alt]+ funda;tally !~,=ms ( \\r ,gov]n;ts3~  ,= susp5d+ \\r [n ,legislatures1 &amp; dclg~!mvs 9ve/$ ) ,p[] to legislate = u 9 all~cases :atso&quot;e4~  ,he has abdicat$ ,gov]n;t &quot;h1 by dclg~u \\ ( 8 ,protec;n &amp; wag+ ,w&gt; ag/ u4~  ,he has pl&quot;u$ \\r s1s1 ravag$ \\r~,coa/s1 burnt \\r t[ns1 &amp; de/roy$ ! lives~( \\r p4                               ~  ,he is at ? &quot;t transport+ l&gt;ge &gt;mies (~=eign m]c5&gt;ies to complete ! &quot;ws ( d1?1~desola;n &amp; tyranny1 alr 2gun )~circum/.es ( ,cruelty @&amp; p]fidy sc&gt;cely~p&gt;allel$ 9 ! mo/ b&gt;b&gt;\\s ages1 &amp; totally~unwor?y ( ! ,h1d ( a civiliz$ na;n4~  ,he has 3/ra9$ \\r fell[ ,citiz5s tak5~,captive on ! hi&lt; ,s1s to be&gt; ,&gt;ms ag/~_! ,c.try1 to 2come ! execu;n]s ( _! frs~&amp; ,bre?r51 or to fall !mvs by _! ,h&amp;s4~  ,he has excit$ dome/ic 9surrec;ns~am;g/ u1 &amp; has 5d1vor$ to br+ on !~9habitants ( \\r fronti]s1 ! m]ci.s~,9dian ,savages1 ^: &quot;kn rule ( w&gt;f&gt;e1 is~an undi/+ui%$ de/ruc;n ( all ages1 sexes~&amp; 3di;ns4~  ,9 e /age ( ^! ,oppres.ns ,we h~,peti;n$ = ,r$ress 9 ! mo/ humble t]ms3~,\\r rep1t$ ,peti;ns h be5 answ]$ only by~rep1t$ 9jury4 ,a ,pr9ce1 ^: &quot;* is ?us~m&gt;k$ by e act : may def9e a ,tyrant1 is~unfit to 2 ! rul] ( a free ,p4~  ,nor h ,we be5 want+ 9 att5;n to \\r~,briti% bre?r54 ,we h w&gt;n$ !m f &quot;t to &quot;t~( attempts by _! legislature to       ~ext5d an unw&gt;rantable jurisdic;n ov] u4~,we h rem9d$ !m ( ! circum/.es ( \\r~emigra;n &amp; settle;t &quot;h4 ,we h app1l$ to~_! native ju/ice &amp; magnanim;y1 &amp; we h~3jur$ !m by ! ties ( \\r common k9dr$ to~4av[ ^! usurpa;ns1 : wd 9evitably~9t]rupt \\r 3nec;ns &amp; correspond;e4 ,!y~too h be5 d1f to ! voice ( ju/ice &amp; (~3sangu9;y4 ,we m/1 &quot;!=e1 acquiesce 9 !~necess;y1 : d5\\nces \\r ,sep&gt;a;n1 &amp; hold~!m1 z we hold ! re/ ( mank9d1 ,5emies 9~,w&gt;1 9 ,p1ce ,frs4~  ,we1 &quot;!=e1 ! ,repres5tatives ( !~,unit$ ,/ates ( ,am]ica1 9 ,g5]al~,3gress1 ,assembl$1 app1l+ to ! ,supreme~,judge ( ! _w = ! rectitude ( \\r 9t5;ns1~d1 9 ! ,&quot;n1 &amp; by ! ,au?or;y ( ! gd ,p (~^! ,colonies1 solemnly publi% &amp; dcl1 ,t~^! ,unit$ ,colonies &gt;e1 &amp; ( ,&quot;r &quot;\\ to 2~,free &amp; ,9dep5d5t ,/ates2 t !y &gt;e~,absolv$ f all ,allegi.e to ! ,briti%~,cr[n1 &amp; t all political 3nec;n 2t !m &amp;~! ,/ate ( ,grt ,brita91 is &amp; &quot;\\ to 2~totally 4solv$2 &amp; t z ,free &amp; ,9dep5d5t~,/ates1 !y h full ,p[] to levy ,w&gt;1   ~3clude ,p1ce1 3tract ,alli.es1 e/abli%~,comm]ce1 &amp; to d all o!r ,acts &amp; ,?+s :~,9dep5d5t ,/ates may ( &quot;r d4 ,&amp; = !~support ( ? ,decl&gt;a;n1 ) a firm reli.e~on ! ,protec;n ( ,div9e ,provid;e1 we~mutually pl$ge to ea* o!r \\r ,lives1 \\r~,=tunes &amp; \\r sacr$ ,honor4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_b_the_declaration_of_independence.txt', 'The Declaration of Independence~  By:  Thomas Jefferson~  When in the Course of human events, it becomes necessary for one people to dissolve the political bands which have connected them with another, and to assume, among the Powers of the earth, the separate and equal station to which the Laws of Nature and of Nature\'s God entitle them, a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation.~  We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness. That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed, That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it, and to institute new Government, laying its foundation on such principles and organizing its powers in such form, as to them shall seem most likely to effect their Safety and Happiness. Prudence, indeed, will dictate that Governments long established should not be changed for light and transient causes; and accordingly all experience hath shown, that mankind are more disposed to suffer, while evils are sufferable, than to right themselves by abolishing the forms to which they are accustomed. But when a long train of abuses and usurpations, pursuing invariably the same Object evinces a design to reduce them under absolute Despotism, it is their right, it is their duty, to throw off such Government, and to provide new Guards for their future security. —Such has been the patient sufferance of these Colonies; and such is now the necessity which constrains them to alter their former Systems of Government. The history of the present King of Great Britain is a history of repeated injuries and usurpations, all having in direct object the establishment of an absolute Tyranny over these States. To prove this, let Facts be submitted to a candid world.~  He has refused his Assent to Laws, the most wholesome and necessary for the public good.~  He has forbidden his Governors to pass Laws of immediate and pressing importance, unless suspended in their operation till his Assent should be obtained; and when so suspended, he has utterly neglected to attend to them.~  He has refused to pass other Laws for the accommodation of large districts of people, unless those people would relinquish the right of Representation in the Legislature, a right inestimable to them and formidable to tyrants only.~  He has called together legislative bodies at places unusual, uncomfortable, and distant from the depository of their Public Records, for the sole purpose of fatiguing them into compliance with his measures.~  He has dissolved Representative Houses repeatedly, for opposing with manly firmness his invasions on the rights of the people.~  He has refused for a long time, after such dissolutions, to cause others to be elected; whereby the Legislative Powers, incapable of Annihilation, have returned to the People at large for their exercise; the State remaining in the meantime exposed to all the dangers of invasion from without, and convulsions within.~  He has endeavored to prevent the population of these States; for that purpose obstructing the Laws of Naturalization of Foreigners; refusing to pass others to encourage their migration hither, and raising the conditions of new Appropriations of Lands.~  He has obstructed the Administration of Justice, by refusing his Assent to Laws for establishing Judiciary Powers.~  He has made judges dependent on his Will alone, for the tenure of their offices, and the amount and payment of their salaries.~  He has erected a multitude of New Offices, and sent hither swarms of Officers to harass our People, and eat out their substance.~  He has kept among us, in times of peace, Standing Armies without the Consent of our legislatures.~  He has affected to render the Military independent of and superior to the Civil Power.~  He has combined with others to subject us to a jurisdiction foreign to our constitution, and unacknowledged by our laws; giving his Assent to their Acts of pretended legislation:~  For quartering large bodies of armed troops among us:~  For protecting them, by a mock Trial, from Punishment for any Murders which they should commit on the Inhabitants of these States:~  For cutting off our Trade with all parts of the world:~  For imposing taxes on us without our Consent:~  For depriving us, in many cases, of the benefits of Trial by Jury:~  For transporting us beyond Seas to be tried for pretended offences:~  For abolishing the free System of English Laws in a neighboring Province, establishing therein an Arbitrary government, and enlarging its Boundaries so as to render it at once an example and fit instrument for introducing the same absolute rule into these Colonies:~  For taking away our Charters, abolishing our most valuable Laws, and altering fundamentally the Forms of our Governments:~  For suspending our own Legislatures, and declaring themselves invested with Power to legislate for us in all cases whatsoever.~  He has abdicated Government here, by declaring us out of his Protection and waging War against us.~  He has plundered our seas, ravaged our Coasts, burnt our towns, and destroyed the lives of our people.~  He is at this time transporting large armies of foreign mercenaries to complete the works of death, desolation and tyranny, already begun with circumstances of Cruelty &amp; perfidy scarcely paralleled in the most barbarous ages, and totally unworthy of the Head of a civilized nation.~  He has constrained our fellow Citizens taken Captive on the high Seas to bear Arms against their Country, to become the executioners of their friends and Brethren, or to fall themselves by their Hands.~  He has excited domestic insurrections amongst us, and has endeavored to bring on the inhabitants of our frontiers, the merciless Indian Savages, whose known rule of warfare, is an undistinguished destruction of all ages, sexes and conditions.~  In every stage of these Oppressions We have Petitioned for Redress in the most humble terms: Our repeated Petitions have been answered only by repeated injury. A Prince, whose character is thus marked by every act which may define a Tyrant, is unfit to be the ruler of a free People.~  Nor have We been wanting in attention to our British brethren. We have warned them from time to time of attempts by their legislature to extend an unwarrantable jurisdiction over us. We have reminded them of the circumstances of our emigration and settlement here. We have appealed to their native justice and magnanimity, and we have conjured them by the ties of our common kindred to disavow these usurpations, which would inevitably interrupt our connections and correspondence. They too have been deaf to the voice of justice and of consanguinity. We must, therefore, acquiesce in the necessity, which denounces our Separation, and hold them, as we hold the rest of mankind, Enemies in War, in Peace Friends.~  We, therefore, the Representatives of the United States of America, in General Congress, Assembled, appealing to the Supreme Judge of the world for the rectitude of our intentions, do, in the Name, and by the Authority of the good People of these Colonies, solemnly publish and declare, That these United Colonies are, and of Right ought to be Free and Independent States; that they are Absolved from all Allegiance to the British Crown, and that all political connection between them and the State of Great Britain, is and ought to be totally dissolved; and that as Free and Independent States, they have full Power to levy War, conclude Peace, contract Alliances, establish Commerce, and to do all other Acts and Things which Independent States may of right do. And for the support of this Declaration, with a firm reliance on the Protection of Divine Providence, we mutually pledge to each other our Lives, our Fortunes and our sacred Honor.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>The Declaration of Independence</p><p style="text-indent: 1.5em;">  By:  Thomas Jefferson</p><p style="text-indent: 1.5em;">  When in the Course of human events, it becomes necessary for one people to dissolve the political bands which have connected them with another, and to assume, among the Powers of the earth, the separate and equal station to which the Laws of Nature and of Nature's God entitle them, a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation.</p><p style="text-indent: 1.5em;">  We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness. That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed, That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it, and to institute new Government, laying its foundation on such principles and organizing its powers in such form, as to them shall seem most likely to effect their Safety and Happiness. Prudence, indeed, will dictate that Governments long established should not be changed for light and transient causes; and accordingly all experience hath shown, that mankind are more disposed to suffer, while evils are sufferable, than to right themselves by abolishing the forms to which they are accustomed. But when a long train of abuses and usurpations, pursuing invariably the same Object evinces a design to reduce them under absolute Despotism, it is their right, it is their duty, to throw off such Government, and to provide new Guards for their future security. —Such has been the patient sufferance of these Colonies; and such is now the necessity which constrains them to alter their former Systems of Government. The history of the present King of Great Britain is a history of repeated injuries and usurpations, all having in direct object the establishment of an absolute Tyranny over these States. To prove this, let Facts be submitted to a candid world.</p><p style="text-indent: 1.5em;">  He has refused his Assent to Laws, the most wholesome and necessary for the public good.</p><p style="text-indent: 1.5em;">  He has forbidden his Governors to pass Laws of immediate and pressing importance, unless suspended in their operation till his Assent should be obtained; and when so suspended, he has utterly neglected to attend to them.</p><p style="text-indent: 1.5em;">  He has refused to pass other Laws for the accommodation of large districts of people, unless those people would relinquish the right of Representation in the Legislature, a right inestimable to them and formidable to tyrants only.</p><p style="text-indent: 1.5em;">  He has called together legislative bodies at places unusual, uncomfortable, and distant from the depository of their Public Records, for the sole purpose of fatiguing them into compliance with his measures.</p><p style="text-indent: 1.5em;">  He has dissolved Representative Houses repeatedly, for opposing with manly firmness his invasions on the rights of the people.</p><p style="text-indent: 1.5em;">  He has refused for a long time, after such dissolutions, to cause others to be elected; whereby the Legislative Powers, incapable of Annihilation, have returned to the People at large for their exercise; the State remaining in the meantime exposed to all the dangers of invasion from without, and convulsions within.</p><p style="text-indent: 1.5em;">  He has endeavored to prevent the population of these States; for that purpose obstructing the Laws of Naturalization of Foreigners; refusing to pass others to encourage their migration hither, and raising the conditions of new Appropriations of Lands.</p><p style="text-indent: 1.5em;">  He has obstructed the Administration of Justice, by refusing his Assent to Laws for establishing Judiciary Powers.</p><p style="text-indent: 1.5em;">  He has made judges dependent on his Will alone, for the tenure of their offices, and the amount and payment of their salaries.</p><p style="text-indent: 1.5em;">  He has erected a multitude of New Offices, and sent hither swarms of Officers to harass our People, and eat out their substance.</p><p style="text-indent: 1.5em;">  He has kept among us, in times of peace, Standing Armies without the Consent of our legislatures.</p><p style="text-indent: 1.5em;">  He has affected to render the Military independent of and superior to the Civil Power.</p><p style="text-indent: 1.5em;">  He has combined with others to subject us to a jurisdiction foreign to our constitution, and unacknowledged by our laws; giving his Assent to their Acts of pretended legislation:</p><p style="text-indent: 1.5em;">  For quartering large bodies of armed troops among us:</p><p style="text-indent: 1.5em;">  For protecting them, by a mock Trial, from Punishment for any Murders which they should commit on the Inhabitants of these States:</p><p style="text-indent: 1.5em;">  For cutting off our Trade with all parts of the world:</p><p style="text-indent: 1.5em;">  For imposing taxes on us without our Consent:</p><p style="text-indent: 1.5em;">  For depriving us, in many cases, of the benefits of Trial by Jury:</p><p style="text-indent: 1.5em;">  For transporting us beyond Seas to be tried for pretended offences:</p><p style="text-indent: 1.5em;">  For abolishing the free System of English Laws in a neighboring Province, establishing therein an Arbitrary government, and enlarging its Boundaries so as to render it at once an example and fit instrument for introducing the same absolute rule into these Colonies:</p><p style="text-indent: 1.5em;">  For taking away our Charters, abolishing our most valuable Laws, and altering fundamentally the Forms of our Governments:</p><p style="text-indent: 1.5em;">  For suspending our own Legislatures, and declaring themselves invested with Power to legislate for us in all cases whatsoever.</p><p style="text-indent: 1.5em;">  He has abdicated Government here, by declaring us out of his Protection and waging War against us.</p><p style="text-indent: 1.5em;">  He has plundered our seas, ravaged our Coasts, burnt our towns, and destroyed the lives of our people.</p><p style="text-indent: 1.5em;">  He is at this time transporting large armies of foreign mercenaries to complete the works of death, desolation and tyranny, already begun with circumstances of Cruelty &amp; perfidy scarcely paralleled in the most barbarous ages, and totally unworthy of the Head of a civilized nation.</p><p style="text-indent: 1.5em;">  He has constrained our fellow Citizens taken Captive on the high Seas to bear Arms against their Country, to become the executioners of their friends and Brethren, or to fall themselves by their Hands.</p><p style="text-indent: 1.5em;">  He has excited domestic insurrections amongst us, and has endeavored to bring on the inhabitants of our frontiers, the merciless Indian Savages, whose known rule of warfare, is an undistinguished destruction of all ages, sexes and conditions.</p><p style="text-indent: 1.5em;">  In every stage of these Oppressions We have Petitioned for Redress in the most humble terms: Our repeated Petitions have been answered only by repeated injury. A Prince, whose character is thus marked by every act which may define a Tyrant, is unfit to be the ruler of a free People.</p><p style="text-indent: 1.5em;">  Nor have We been wanting in attention to our British brethren. We have warned them from time to time of attempts by their legislature to extend an unwarrantable jurisdiction over us. We have reminded them of the circumstances of our emigration and settlement here. We have appealed to their native justice and magnanimity, and we have conjured them by the ties of our common kindred to disavow these usurpations, which would inevitably interrupt our connections and correspondence. They too have been deaf to the voice of justice and of consanguinity. We must, therefore, acquiesce in the necessity, which denounces our Separation, and hold them, as we hold the rest of mankind, Enemies in War, in Peace Friends.</p><p style="text-indent: 1.5em;">  We, therefore, the Representatives of the United States of America, in General Congress, Assembled, appealing to the Supreme Judge of the world for the rectitude of our intentions, do, in the Name, and by the Authority of the good People of these Colonies, solemnly publish and declare, That these United Colonies are, and of Right ought to be Free and Independent States; that they are Absolved from all Allegiance to the British Crown, and that all political connection between them and the State of Great Britain, is and ought to be totally dissolved; and that as Free and Independent States, they have full Power to levy War, conclude Peace, contract Alliances, establish Commerce, and to do all other Acts and Things which Independent States may of right do. And for the support of this Declaration, with a firm reliance on the Protection of Divine Providence, we mutually pledge to each other our Lives, our Fortunes and our sacred Honor.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/12_lp_assessment_b_the_declaration_of_independence">
+    <input type="hidden" name="_token" value="CcEOXQlVMfieLZdl2sgufs2FksmYP9ypd2mKW2no" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/12_lp_assessment_b_the_declaration_of_independence";
+    var resetURL="/uebfa/practice/12_lp_assessment_b_the_declaration_of_independence";
+    window.onload = userScore;</script>
+
+
+<h2>The Declaration of Independence
+
+ATOS 12.11 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠉⠢⠞⠗⠁⠇⠀⠒⠉⠑⠏⠞⠀⠆⠓⠀⠮⠀⠠⠙⠑⠉⠇⠜⠁⠰⠝⠀⠷<br>⠀⠠⠔⠙⠑⠏⠢⠙⠰⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠮⠀⠐⠗⠀⠞⠕⠀⠇⠊⠋⠑⠂⠀⠇⠊⠃⠻⠞⠽⠂⠀⠯⠀⠏⠗⠕⠏⠻⠞⠽</label><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠒⠎⠢⠞⠀⠷⠀⠮⠀⠛⠕⠧⠻⠝⠫</label><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠮⠀⠑⠌⠁⠃⠇⠊⠩⠰⠞⠀⠷⠀⠁⠀⠉⠕⠇⠕⠝⠊⠁⠇⠀⠛⠕⠧⠻⠝⠰⠞</label><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠁⠀⠗⠑⠋⠥⠎⠁⠇⠀⠞⠕⠀⠏⠁⠽⠀⠞⠁⠭⠑⠎⠀⠞⠕⠀⠮<br>⠀⠠⠃⠗⠊⠞⠊⠩⠀⠛⠕⠧⠻⠝⠰⠞</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠚⠑⠖⠻⠎⠕⠝⠀⠛⠊⠧⠑⠀⠵⠀⠦⠀⠍⠁⠔⠀⠗⠂⠎⠕⠝⠀⠿<br>⠀⠺⠗⠊⠞⠬⠀⠹⠀⠠⠙⠑⠉⠇⠜⠁⠰⠝⠀⠔⠀⠮⠀⠋⠌⠀⠏⠜⠁⠛⠗⠁⠏⠓⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠞⠕⠀⠛⠊⠧⠑⠀⠗⠂⠎⠕⠝⠎⠀⠿⠀⠮⠀⠉⠕⠇⠕⠝⠊⠑⠎⠄<br>⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇⠀⠃⠗⠂⠅⠀⠾⠀⠠⠛⠗⠞⠀⠠⠃⠗⠊⠞⠁⠔</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠞⠕⠀⠇⠊⠌⠀⠮⠀⠷⠋⠰⠑⠎⠀⠁⠛⠌⠀⠮⠀⠉⠕⠇⠕⠝⠊⠌⠎⠀⠞<br>⠀⠓⠀⠃⠑⠢⠀⠉⠕⠍⠍⠊⠞⠞⠫⠀⠃⠽⠀⠠⠛⠗⠞⠀⠠⠃⠗⠊⠞⠁⠔</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠞⠕⠀⠑⠌⠁⠃⠇⠊⠩⠀⠁⠀⠝⠑⠺⠀⠿⠍⠀⠷⠀⠛⠕⠧⠻⠝⠰⠞⠀⠿<br>⠀⠮⠀⠉⠕⠇⠕⠝⠊⠑⠎</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠝⠐⠕⠀⠷⠀⠮⠀⠁⠃⠧</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠮⠀⠘⠺⠀⠦⠥⠝⠁⠇⠊⠢⠁⠃⠇⠑⠴⠀⠍⠂⠝⠀⠔⠀⠮<br>⠀⠎⠑⠉⠕⠝⠙⠀⠏⠜⠁⠛⠗⠁⠏⠓⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠉⠕⠍⠬⠀⠋⠀⠁⠝⠕⠮⠗⠀⠉⠨⠞⠗⠽</label><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠥⠝⠁⠃⠇⠑⠀⠞⠕⠀⠆⠀⠑⠭⠏⠕⠗⠞⠫⠀⠞⠕⠀⠕⠮⠗<br>⠀⠝⠁⠰⠝⠎</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠊⠍⠏⠕⠎⠎⠊⠃⠇⠑⠀⠞⠕⠀⠐⠥⠌⠯</label><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠔⠎⠑⠏⠜⠁⠃⠇⠑⠀⠋⠀⠐⠎⠐⠕⠀⠕⠗⠀⠐⠎⠹⠬</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠆⠛⠔⠝⠬⠀⠁⠋⠀⠮⠀⠎⠑⠉⠕⠝⠙⠀⠏⠜⠁⠛⠗⠁⠏⠓⠂⠀⠱⠁⠞<br>⠀⠗⠓⠑⠞⠕⠗⠊⠉⠁⠇⠀⠌⠗⠁⠞⠑⠛⠽⠀⠙⠕⠑⠎⠀⠠⠚⠑⠖⠻⠎⠕⠝⠀⠥⠎⠑⠀⠞⠕<br>⠀⠑⠍⠏⠓⠁⠎⠊⠵⠑⠀⠦⠀⠌⠁⠞⠑⠰⠞⠀⠷⠀⠠⠔⠙⠑⠏⠢⠙⠰⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠁⠀⠗⠑⠍⠔⠙⠻⠀⠷⠀⠮⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠋⠗⠑⠫⠕⠍⠎<br>⠀⠢⠚⠕⠽⠫⠀⠃⠽⠀⠠⠛⠗⠞⠀⠠⠃⠗⠊⠞⠁⠔⠀⠯⠀⠑⠭⠞⠢⠙⠫<br>⠀⠞⠕⠀⠮⠀⠉⠕⠇⠕⠝⠊⠑⠎</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠁⠝⠀⠁⠏⠏⠂⠇⠀⠞⠕⠀⠔⠞⠻⠝⠁⠰⠝⠁⠇⠀⠇⠁⠺⠀⠞⠕⠀⠙⠉⠇<br>⠀⠮⠀⠠⠁⠍⠻⠊⠉⠁⠝⠀⠉⠕⠇⠕⠝⠊⠑⠎⠀⠝⠕⠀⠇⠰⠛⠻<br>⠀⠙⠑⠏⠢⠙⠢⠞⠀⠘⠥⠀⠠⠛⠗⠞⠀⠠⠃⠗⠊⠞⠁⠔</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠁⠀⠇⠊⠌⠀⠑⠧⠊⠙⠰⠑⠀⠞⠀⠮⠀⠅⠬⠀⠙⠑⠎⠊⠗⠑⠎⠀⠞⠕<br>⠀⠗⠥⠇⠑⠀⠕⠧⠻⠀⠮⠀⠉⠕⠇⠕⠝⠊⠑⠎⠀⠵⠀⠁⠀⠞⠽⠗⠁⠝⠞</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠁⠀⠉⠇⠁⠊⠍⠀⠞⠀⠠⠃⠊⠃⠇⠊⠉⠁⠇⠀⠁⠥⠹⠕⠗⠰⠽<br>⠀⠕⠧⠻⠗⠊⠙⠑⠎⠀⠮⠀⠁⠥⠹⠕⠗⠰⠽⠀⠷⠀⠮⠀⠅⠬⠀⠷<br>⠀⠠⠢⠛⠇⠯</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠓⠊⠌⠕⠗⠊⠉⠁⠇⠀⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠀⠷⠀⠮<br>⠀⠠⠙⠑⠉⠇⠜⠁⠰⠝⠀⠷⠀⠠⠔⠙⠑⠏⠢⠙⠰⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠭⠀⠍⠜⠅⠎⠀⠮⠀⠆⠛⠔⠝⠬⠀⠷⠀⠮⠀⠠⠥⠝⠊⠞⠫<br>⠀⠠⠌⠁⠞⠑⠎⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠄⠎⠀⠑⠋⠿⠞⠎⠀⠞⠕⠀⠆<br>⠀⠞⠗⠂⠞⠫⠀⠵⠀⠁⠝⠀⠔⠙⠑⠏⠢⠙⠢⠞⠀⠝⠁⠰⠝⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠭⠀⠊⠎⠀⠮⠀⠕⠝⠇⠽⠀⠐⠺⠀⠷⠀⠠⠹⠕⠍⠁⠎<br>⠀⠠⠚⠑⠖⠻⠎⠕⠝⠀⠞⠕⠀⠎⠥⠗⠧⠊⠧⠑⠀⠮⠀⠏⠁⠌⠀⠞⠺⠕<br>⠀⠉⠢⠞⠥⠗⠊⠑⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠭⠀⠊⠎⠀⠁⠀⠘⠺⠤⠿⠤⠘⠺⠀⠉⠕⠏⠽⠀⠷⠀⠮⠀⠠⠃⠗⠊⠞⠊⠩<br>⠀⠠⠍⠁⠛⠝⠁⠀⠠⠉⠜⠞⠁⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠭⠀⠙⠑⠍⠕⠝⠌⠗⠁⠞⠑⠎⠀⠞⠀⠮⠀⠠⠥⠝⠊⠞⠫<br>⠀⠠⠌⠁⠞⠑⠎⠀⠷⠀⠠⠁⠍⠻⠊⠉⠁⠀⠴⠀⠋⠨⠙⠫⠀⠕⠝<br>⠀⠆⠇⠊⠑⠋⠎⠀⠔⠀⠕⠏⠏⠕⠎⠊⠰⠝⠀⠞⠕<br>⠀⠠⠚⠥⠙⠑⠕⠤⠠⠡⠗⠊⠌⠊⠁⠝⠀⠧⠊⠑⠺⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

@@ -1,14 +1,17 @@
 """targets.csv(사이트 목차)에 있는 Unit의 페이지들을 분석해 파싱 계획(plan.json)을 만든다.
 
-uv run python -m scraper.analyze --course C --unit N [--skip URL ...] [--sentence-table URL#i ...] [--word-table URL#i ...] [--exclude URL BRAILLE ...]
+uv run python -m scraper.analyze --course C --unit N [--skip URL ...] [--sentence-table URL#i ...] [--word-table URL#i ...] [--exclude URL BRAILLE ...] [--site-grade1 URL ...]
+
+v4: 네트워크를 쓰지 않고 data/raw_v4 캐시만 읽는다(paths.load). 캐시가 없으면 종료 코드 1(collector로 돌려보낸다).
 """
 
 import argparse
 import json
+import re
 import sys
 
 from scraper import pages, paths
-from scraper.fetch import ROOT, Blocked, FetchError, get
+from scraper.paths import ROOT, CacheMissing, load as get
 
 WRITING_NOTE = "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04)"
 WORD_TABLES_ONLY_NOTE = "축약어 표·단어 목록만 있어 수집할 문장이 없음(Unit 2 이후 축약어 단독 수집 안 함, 사용자 결정 2026-12-04). 문장 표가 있으면 --sentence-table로 지정"
@@ -17,7 +20,7 @@ CHOICE_NOTE ="객관식만 있는 페이지: 영문-점자 쌍이 공개되지 �
 
 
 def analyze(course: str, unit: str, skip: list[str], sentence_tables: list[str] = (), word_table_args: list[str] = (),
-            exclude: list[list[str]] = ()) -> dict:
+            exclude: list[list[str]] = (), site_grade1: list[str] = ()) -> dict:
     rows = [r for r in paths.targets(course) if r["unit"] == unit]
     urls = [r["url"] for r in rows]
     for ex_url, _ in exclude:
@@ -46,7 +49,7 @@ def analyze(course: str, unit: str, skip: list[str], sentence_tables: list[str] 
             excluded = pages.excluded_pairs(content)
             page_type, note = "skip", NO_PAIRS_NOTE + (f" 제외 내역: {' / '.join(excluded[:3])}" if excluded else "")
         elif page_type == "practice" and content.select('input[type="radio"]'):
-            note = "객관식 보기 문항은 정답이 공개되지 않아 제외, 옮겨 쓰기 문항만 추출"
+            note = "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외"
         elif page_type == "assessment":
             note = "지문만 추출, 객관식 문항은 정답이 공개되지 않아 제외"
         # 표 정책(사용자 결정 2026-12-07): 축약어 자체를 나열한 표는 수집하지 않는다. 축약이 든 실제 단어 예시 표는
@@ -62,16 +65,25 @@ def analyze(course: str, unit: str, skip: list[str], sentence_tables: list[str] 
             note = "; ".join(filter(None, [note, f"객관식·Yes/No {len(pages.choice_questions(content))}문항 중 정답 확인된 쌍 포함"]))
         tables = pages.table_candidates(content) if page_type == "lesson" else []
         ex_list = [b for u, b in exclude if u == url]
+        ex_sentences = []
         if ex_list:
             from scraper.parse import drop_excluded, extract_page
-            if page_type not in ("lesson", "reading", "assessment"):
-                raise ValueError(f"--exclude는 lesson/reading/assessment만 지원: {url} ({page_type})")
+            # 2장 "사용자 결정 반영" 3번(이 항목만 제외)은 유형을 가리지 않는다: 연습 객관식의 사이트 오류 한 쌍도 뺀다
+            # (2026-12-08 UEB_Advanced practice/2a Q5, 영문 x_{y^z} ↔ 점자 위첨자 ⠼⠃, CLAUDE.md 0장)
+            if page_type not in ("lesson", "reading", "assessment", "practice", "dictation"):
+                raise ValueError(f"--exclude는 lesson/reading/assessment/practice/dictation만 지원: {url} ({page_type})")
             rows_ = extract_page({"type": page_type, "url": url, "word_tables": word_tables, "sentence_tables": chosen}, content)
+            if page_type in ("reading", "assessment"):
+                # 지문 문단 안의 문장 하나만 사이트 오류일 때(사용자 결정 2026-12-08): 문단은 두고 writer가 문장을 나눈 뒤 그 문장만 뺀다
+                flat = [re.sub(r"[\s⠀]", "", r[1]) for r in rows_]
+                ex_sentences = [b for b in ex_list if all(b != r[1] for r in rows_)
+                                and any(re.sub(r"[\s⠀]", "", b) in f for f in flat)]
+                ex_list = [b for b in ex_list if b not in ex_sentences]
             missing = [b for b in ex_list if all(b != r[1] for r in rows_)]
             if missing:
                 raise ValueError(f"--exclude 점자가 {url} 추출 결과에 없음: {missing}")
             count -= len(rows_) - len(drop_excluded(rows_, ex_list))
-            note = "; ".join(filter(None, [note, "사용자 결정으로 제외: " + " / ".join(ex_list)]))
+            note = "; ".join(filter(None, [note, "사용자 결정으로 제외: " + " / ".join(ex_list + ex_sentences)]))
         if page_type == "lesson" and count == 0:
             # 축약어 표·단어 목록만 있는 본문(예: Foundation 3a, 7a). 문장 표가 있으면 --sentence-table로 지정한다
             page_type, note = "skip", WORD_TABLES_ONLY_NOTE
@@ -92,8 +104,11 @@ def analyze(course: str, unit: str, skip: list[str], sentence_tables: list[str] 
 
         plan_pages.append({
             "order": i + 1, "url": url, "type": page_type, "section": title,
+            # 사이트 점자가 처음부터 비축약인 페이지만 1(analyst가 --site-grade1로 지정, CLAUDE.md 1장 "Grade 행 규칙")
+            "site_grade": 1 if url in site_grade1 else 2,
             "expected_count": count, "word_tables": word_tables, "sentence_tables": chosen, "tables": tables,
             **({"exclude": ex_list} if ex_list else {}),
+            **({"exclude_sentences": ex_sentences} if ex_sentences else {}),
             "signals": _signals(content), "notes": "; ".join(n for n in (note, title_note) if n),
         })
 
@@ -116,7 +131,8 @@ def _signals(content) -> str:
         f"label.braille={len(content.select('label.braille'))}, "
         f"div.braille={len(content.select('div.braille'))}, "
         f".colcontent={len(content.select('.colcontent'))}, "
-        f"점자전용<p>={sum(pages.is_braille(''.join(p.get_text().split())) for p in content.find_all('p'))}"
+        f"점자전용<p>={sum(pages.is_braille(''.join(p.get_text().split())) for p in content.find_all('p'))}, "
+        f"uncontracted표시={bool(re.search(r'uncontracted|grade 1 braille', content.get_text(), re.I))}"
     )
 
 
@@ -150,14 +166,14 @@ def main() -> int:
                     help="사용자가 제외하라고 지시한 쌍(페이지 URL과 그 쌍의 점자). 여러 번 쓸 수 있다")
     ap.add_argument("--word-table", action="extend", nargs="+", default=[], dest="word_tables",
                     help="축약이 든 실제 단어 예시 표: URL#표번호. 축약어 자체를 나열한 표·기호 이름표는 지정하지 않는다")
+    ap.add_argument("--site-grade1", action="extend", nargs="+", default=[], dest="site_grade1",
+                    help="사이트 점자가 처음부터 비축약(grade 1)으로 표시된 페이지 URL")
     args = ap.parse_args()
     try:
-        plan = analyze(args.course, args.unit, args.skip, args.sentence_tables, args.word_tables, args.exclude)
-    except Blocked as e:
-        print(f"BLOCKED {e}")
-        return 3
-    except FetchError as e:
-        print(f"FETCH_ERROR {e}")
+        plan = analyze(args.course, args.unit, args.skip, args.sentence_tables, args.word_tables, args.exclude,
+                       args.site_grade1)
+    except CacheMissing as e:
+        print(f"CACHE_MISSING {e}")
         return 1
     except ValueError as e:
         print(f"ERROR {e}")

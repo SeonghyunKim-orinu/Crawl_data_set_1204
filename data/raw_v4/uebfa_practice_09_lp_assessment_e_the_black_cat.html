@@ -1,0 +1,554 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjU1MTU5NjkxNjczMjAyNDMlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMDlfbHBfYXNzZXNzbWVudF9lX3RoZV9ibGFja19jYXQlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="VOaGGXReJw4tsRze36KJN09XoIA0UlRawPDuXNy0">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"VOaGGXReJw4tsRze36KJN09XoIA0UlRawPDuXNy0"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="f12fd728-afd7-47a5-b6f8-d75fa3c81bd4">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="f12fd728-afd7-47a5-b6f8-d75fa3c81bd4";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Excerpt from “The Black Cat”
+
+ATOS 9.82</h1>
+
+<p>Word Count: 1737</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠑⠭⠉⠻⠏⠞⠀⠋⠀⠦⠠⠮⠀⠠⠃⠇⠁⠉⠅⠀⠠⠉⠁⠞⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠃⠽⠀⠠⠫⠛⠜⠀⠠⠁⠇⠇⠁⠝⠀⠠⠏⠕⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠿⠀⠮⠀⠍⠕⠌⠀⠺⠊⠇⠙⠂⠀⠽⠑⠞⠀⠍⠕⠌⠀⠓⠕⠍⠑⠇⠽⠀⠝⠜⠗⠁⠞⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠀⠠⠊⠀⠁⠍⠀⠁⠃⠀⠞⠕⠀⠏⠢⠂⠀⠠⠊⠀⠝⠑⠊⠀⠑⠭⠏⠑⠉⠞⠀⠝⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠇⠊⠉⠊⠞⠀⠆⠇⠊⠑⠋⠲⠀⠠⠍⠁⠙⠀⠔⠙⠑⠫⠀⠺⠙⠀⠠⠊⠀⠆⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠑⠉⠞⠀⠭⠂⠀⠔⠀⠁⠀⠉⠁⠎⠑⠀⠐⠱⠀⠍⠽⠀⠧⠀⠎⠢⠎⠑⠎⠀⠗⠑⠚⠑⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠪⠝⠀⠑⠧⠊⠙⠰⠑⠲⠀⠠⠽⠑⠞⠂⠀⠍⠁⠙⠀⠁⠍⠀⠠⠊⠀⠝⠠⠤⠯⠀⠧<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠗⠑⠇⠽⠀⠙⠀⠠⠊⠀⠝⠀⠙⠗⠂⠍⠲⠀⠠⠃⠀⠞⠕⠤⠍⠕⠗⠗⠪⠀⠠⠊⠀⠙⠊⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠞⠕⠤⠐⠙⠀⠠⠊⠀⠺⠙⠀⠥⠝⠃⠥⠗⠮⠝⠀⠍⠽⠀⠎⠳⠇⠲⠀⠠⠍⠽⠀⠊⠍⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠗⠏⠕⠎⠑⠀⠊⠎⠀⠞⠕⠀⠏⠇⠁⠉⠑⠀⠆⠋⠀⠮⠀⠸⠺⠂⠀⠏⠇⠁⠔⠇⠽⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠒⠔⠉⠞⠇⠽⠂⠀⠯⠀⠾⠳⠞⠀⠉⠕⠍⠰⠞⠂⠀⠁⠀⠎⠻⠊⠑⠎⠀⠷⠀⠍⠻⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠳⠎⠑⠓⠕⠇⠙⠀⠑⠧⠢⠞⠎⠲⠀⠠⠔⠀⠸⠮⠀⠒⠎⠑⠟⠥⠰⠑⠎⠂⠀⠘⠮⠀⠑⠧⠢⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠀⠞⠻⠗⠊⠋⠊⠫⠠⠤⠓⠀⠞⠕⠗⠞⠥⠗⠫⠠⠤⠓⠀⠙⠑⠌⠗⠕⠽⠫⠀⠍⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠽⠑⠞⠀⠠⠊⠀⠺⠀⠝⠀⠁⠞⠞⠑⠍⠏⠞⠀⠞⠕⠀⠑⠭⠏⠨⠙⠀⠮⠍⠲⠀⠠⠞⠕⠀⠍⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠽⠀⠓⠀⠏⠗⠑⠎⠢⠞⠫⠀⠇⠇⠀⠃⠀⠠⠓⠕⠗⠗⠕⠗⠠⠤⠞⠕⠀⠸⠍⠀⠮⠽⠀⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠑⠍⠀⠇⠑⠎⠎⠀⠞⠻⠗⠊⠃⠇⠑⠀⠹⠁⠝⠀⠃⠜⠗⠕⠟⠥⠑⠎⠲⠀⠠⠐⠓⠁⠋⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠻⠓⠂⠀⠐⠎⠀⠔⠞⠑⠇⠇⠑⠉⠞⠀⠍⠁⠽⠀⠆⠀⠋⠨⠙⠀⠱⠀⠺⠀⠗⠫⠥⠉⠑⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠓⠁⠝⠞⠁⠎⠍⠀⠞⠕⠀⠮⠀⠉⠕⠍⠍⠕⠝⠤⠏⠇⠁⠉⠑⠠⠤⠐⠎⠀⠔⠞⠑⠇⠇⠑⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠀⠉⠁⠇⠍⠂⠀⠍⠀⠇⠕⠛⠊⠉⠁⠇⠂⠀⠯⠀⠋⠜⠀⠇⠑⠎⠎⠀⠑⠭⠉⠊⠞⠁⠃⠇⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠁⠝⠀⠍⠽⠀⠪⠝⠂⠀⠱⠀⠺⠀⠏⠻⠉⠧⠂⠀⠔⠀⠮⠀⠉⠊⠗⠉⠥⠍⠌⠨⠑⠎⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠞⠁⠊⠇⠀⠾⠀⠁⠺⠑⠂⠀⠝⠕⠹⠬⠀⠍⠀⠹⠁⠝⠀⠁⠝⠀⠕⠗⠙⠔⠜⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠒⠑⠎⠨⠝⠀⠷⠀⠧⠀⠝⠁⠞⠥⠗⠁⠇⠀⠉⠁⠥⠎⠑⠎⠀⠯⠀⠑⠖⠑⠉⠞⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠋⠀⠍⠽⠀⠔⠋⠁⠝⠉⠽⠀⠠⠊⠀⠴⠀⠝⠕⠞⠫⠀⠿⠀⠮⠀⠙⠕⠉⠊⠇⠰⠽⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠥⠍⠁⠝⠰⠽⠀⠷⠀⠍⠽⠀⠲⠏⠕⠎⠊⠰⠝⠲⠀⠠⠍⠽⠀⠞⠢⠙⠻⠰⠎⠀⠷⠀⠓⠑⠜⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠴⠀⠑⠧⠢⠀⠎⠀⠒⠎⠏⠊⠉⠥⠳⠎⠀⠵⠀⠞⠕⠀⠍⠁⠅⠑⠀⠍⠑⠀⠮⠀⠚⠑⠌⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠍⠽⠀⠉⠕⠍⠏⠁⠝⠊⠕⠝⠎⠲⠀⠠⠊⠀⠴⠀⠑⠎⠏⠑⠉⠊⠁⠇⠇⠽⠀⠋⠕⠝⠙⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠊⠍⠁⠇⠎⠂⠀⠯⠀⠴⠀⠔⠙⠥⠇⠛⠫⠀⠃⠽⠀⠍⠽⠀⠏⠜⠢⠞⠎⠀⠾⠀⠁⠀⠛⠗⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠜⠊⠑⠞⠽⠀⠷⠀⠏⠑⠞⠎⠲⠀⠠⠾⠀⠘⠮⠀⠠⠊⠀⠎⠏⠢⠞⠀⠍⠕⠌⠀⠷⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠞⠂⠀⠯⠀⠝⠐⠑⠀⠴⠀⠎⠀⠓⠁⠏⠏⠽⠀⠵⠀⠱⠢⠀⠋⠑⠫⠬⠀⠯⠀⠉⠜⠑⠎⠎⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠍⠲⠀⠠⠹⠀⠏⠑⠉⠥⠇⠊⠜⠰⠽⠀⠷⠀⠐⠡⠀⠛⠗⠑⠺⠀⠾⠀⠍⠽⠀⠛⠗⠪⠹⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠍⠽⠀⠍⠁⠝⠓⠕⠕⠙⠂⠀⠠⠊⠀⠙⠻⠊⠧⠫⠀⠋⠀⠭⠀⠐⠕⠀⠷⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠔⠉⠊⠏⠁⠇⠀⠎⠳⠗⠉⠑⠎⠀⠷⠀⠏⠇⠂⠎⠥⠗⠑⠲⠀⠠⠞⠕⠀⠘⠹⠀⠱⠕⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠻⠊⠩⠫⠀⠁⠝⠀⠁⠖⠑⠉⠰⠝⠀⠿⠀⠁⠀⠋⠁⠊⠹⠰⠇⠀⠯⠀⠎⠁⠛⠁⠉⠊⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠕⠛⠂⠀⠠⠊⠀⠝⠑⠫⠀⠓⠜⠙⠇⠽⠀⠆⠀⠁⠞⠀⠮⠀⠞⠗⠳⠃⠇⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠇⠁⠔⠬⠀⠮⠀⠝⠁⠞⠥⠗⠑⠀⠕⠗⠀⠮⠀⠔⠞⠢⠎⠰⠽⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠁⠞⠊⠋⠊⠉⠁⠰⠝⠀⠹⠥⠎⠀⠙⠻⠊⠧⠁⠃⠇⠑⠲⠀⠠⠐⠮⠀⠊⠎⠀⠐⠎⠹⠬⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠥⠝⠎⠑⠇⠋⠊⠩⠀⠯⠀⠎⠑⠇⠋⠤⠎⠁⠉⠗⠊⠋⠊⠉⠬⠀⠇⠕⠧⠑⠀⠷⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠥⠞⠑⠂⠀⠱⠀⠛⠕⠑⠎⠀⠙⠊⠗⠑⠉⠞⠇⠽⠀⠞⠕⠀⠮⠀⠓⠑⠜⠞⠀⠷⠀⠓⠍⠀⠱⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠁⠎⠀⠸⠓⠀⠋⠗⠑⠟⠥⠢⠞⠀⠕⠒⠁⠨⠝⠀⠞⠕⠀⠞⠑⠌⠀⠮⠀⠏⠁⠇⠞⠗⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠗⠩⠊⠏⠀⠯⠀⠛⠕⠎⠎⠁⠍⠻⠀⠋⠊⠙⠑⠇⠰⠽⠀⠷⠀⠍⠻⠑⠀⠠⠍⠁⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠊⠀⠍⠜⠗⠊⠫⠀⠑⠜⠇⠽⠂⠀⠯⠀⠴⠀⠓⠁⠏⠏⠽⠀⠞⠕⠀⠋⠔⠙⠀⠔⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠊⠋⠑⠀⠁⠀⠲⠏⠕⠎⠊⠰⠝⠀⠝⠀⠥⠝⠉⠰⠛⠢⠊⠁⠇⠀⠾⠀⠍⠽⠀⠪⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠕⠃⠎⠻⠧⠬⠀⠍⠽⠀⠐⠏⠊⠁⠇⠰⠽⠀⠿⠀⠙⠕⠍⠑⠌⠊⠉⠀⠏⠑⠞⠎⠂⠀⠩⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠌⠀⠝⠕⠀⠕⠏⠏⠕⠗⠞⠥⠝⠰⠽⠀⠷⠀⠏⠗⠕⠉⠥⠗⠬⠀⠘⠹⠀⠷⠀⠮⠀⠍⠕⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠛⠗⠑⠂⠃⠇⠑⠀⠅⠔⠙⠲⠀⠠⠺⠑⠀⠸⠓⠀⠃⠊⠗⠙⠎⠂⠀⠛⠕⠇⠙⠤⠋⠊⠩⠂⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠔⠑⠀⠙⠕⠛⠂⠀⠗⠁⠆⠊⠞⠎⠂⠀⠁⠀⠎⠍⠁⠇⠇⠀⠍⠕⠝⠅⠑⠽⠂⠀⠯⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠞⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠹⠀⠇⠁⠞⠞⠻⠀⠴⠀⠁⠀⠗⠑⠍⠜⠅⠁⠃⠇⠽⠀⠇⠜⠛⠑⠀⠯⠀⠃⠂⠥⠞⠊⠰⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠊⠍⠁⠇⠂⠀⠢⠞⠊⠗⠑⠇⠽⠀⠃⠇⠁⠉⠅⠂⠀⠯⠀⠎⠁⠛⠁⠉⠊⠳⠎⠀⠞⠕⠀⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠌⠕⠝⠊⠩⠬⠀⠙⠑⠛⠗⠑⠑⠲⠀⠠⠔⠀⠎⠏⠂⠅⠬⠀⠷⠀⠦⠀⠔⠞⠑⠇⠇⠊⠛⠰⠑⠂<br>
+⠍⠽⠀⠺⠊⠋⠑⠂⠀⠱⠕⠀⠁⠞⠀⠓⠑⠜⠞⠀⠴⠀⠝⠀⠁⠀⠇⠇⠀⠞⠔⠉⠞⠥⠗⠫⠀⠾<br>
+⠎⠥⠏⠻⠌⠊⠰⠝⠂⠀⠍⠁⠙⠑⠀⠋⠗⠑⠟⠥⠢⠞⠀⠁⠇⠇⠥⠨⠝⠀⠞⠕⠀⠮<br>
+⠁⠝⠉⠊⠢⠞⠀⠏⠕⠏⠥⠇⠜⠀⠝⠕⠰⠝⠂⠀⠱⠀⠗⠑⠛⠜⠙⠫⠀⠁⠇⠇⠀⠃⠇⠁⠉⠅<br>
+⠉⠁⠞⠎⠀⠵⠀⠺⠊⠞⠡⠑⠎⠀⠔⠀⠲⠛⠥⠊⠎⠑⠲⠀⠠⠝⠀⠞⠀⠩⠑⠀⠴⠀⠐⠑<br>
+⠎⠻⠊⠳⠎⠀⠘⠥⠀⠹⠀⠏⠕⠔⠞⠠⠤⠯⠀⠠⠊⠀⠍⠢⠰⠝⠀⠮⠀⠍⠁⠞⠞⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠞⠀⠁⠇⠇⠀⠿⠀⠝⠕⠀⠃⠑⠞⠞⠻⠀⠗⠂⠎⠕⠝⠀⠹⠁⠝⠀⠞⠀⠭⠀⠓⠁⠏⠏⠢⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠚⠀⠝⠪⠂⠀⠞⠕⠀⠆⠀⠗⠑⠍⠑⠍⠃⠻⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠏⠇⠥⠞⠕⠠⠤⠹⠀⠴⠀⠮⠀⠉⠁⠞⠄⠎⠀⠐⠝⠠⠤⠺⠁⠎⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠧⠕⠗⠊⠞⠑⠀⠏⠑⠞⠀⠯⠀⠏⠇⠁⠽⠍⠁⠞⠑⠲⠀⠠⠊⠀⠁⠇⠐⠕⠀⠋⠫⠀⠓⠍⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠓⠑⠀⠁⠞⠞⠢⠙⠫⠀⠍⠑⠀⠱⠻⠐⠑⠀⠠⠊⠀⠺⠢⠞⠀⠁⠃⠀⠮⠀⠓⠳⠎⠑⠲⠀⠠⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠴⠀⠑⠧⠢⠀⠾⠀⠙⠊⠖⠊⠉⠥⠇⠞⠽⠀⠞⠀⠠⠊⠀⠉⠙⠀⠏⠗⠑⠧⠢⠞⠀⠓⠍⠀⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠕⠇⠇⠪⠬⠀⠍⠑⠀⠐⠹⠀⠮⠀⠌⠗⠑⠑⠞⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠳⠗⠀⠋⠗⠩⠊⠏⠀⠇⠁⠌⠫⠂⠀⠔⠀⠹⠀⠍⠁⠝⠝⠻⠂⠀⠿⠀⠎⠐⠑⠁⠇<br>
+⠽⠑⠜⠎⠂⠀⠙⠥⠗⠬⠀⠱⠀⠍⠽⠀⠛⠢⠻⠁⠇⠀⠞⠑⠍⠏⠻⠁⠰⠞⠀⠯⠀⠐⠡⠠⠤⠐⠹<br>
+⠮⠀⠔⠌⠗⠥⠰⠞⠁⠇⠰⠽⠀⠷⠀⠮⠀⠠⠋⠊⠢⠙⠀⠠⠔⠞⠑⠍⠏⠻⠨⠑⠠⠤⠸⠓<br>
+⠐⠣⠠⠊⠀⠃⠇⠥⠩⠀⠞⠕⠀⠒⠋⠑⠎⠎⠀⠭⠐⠜⠀⠑⠭⠏⠻⠊⠰⠑⠙⠀⠁<br>
+⠗⠁⠙⠊⠉⠁⠇⠀⠁⠇⠞⠻⠁⠰⠝⠀⠿⠀⠮⠀⠺⠕⠗⠎⠑⠲⠀⠠⠊⠀⠛⠗⠑⠺⠂⠀⠐⠙<br>
+⠃⠽⠀⠐⠙⠂⠀⠍⠀⠍⠕⠕⠙⠽⠂⠀⠍⠀⠊⠗⠗⠊⠞⠁⠃⠇⠑⠂⠀⠍⠀⠗⠑⠛⠜⠙⠨⠎⠀⠷<br>
+⠮⠀⠋⠑⠑⠇⠬⠎⠀⠷⠀⠕⠮⠗⠎⠲⠀⠠⠊⠀⠎⠥⠖⠻⠫⠀⠍⠽⠋⠀⠞⠕⠀⠥⠎⠑<br>
+⠔⠞⠑⠍⠏⠻⠁⠞⠑⠀⠇⠁⠝⠛⠥⠁⠛⠑⠀⠞⠕⠀⠍⠽⠀⠺⠊⠋⠑⠲⠀⠠⠁⠞⠀⠇⠢⠛⠹⠂<br>
+⠠⠊⠀⠑⠧⠢⠀⠷⠋⠻⠫⠀⠓⠻⠀⠏⠻⠎⠕⠝⠁⠇⠀⠧⠊⠕⠇⠰⠑⠲⠀⠠⠍⠽⠀⠏⠑⠞⠎⠂<br>
+⠷⠀⠉⠳⠗⠎⠑⠂⠀⠶⠀⠍⠁⠙⠑⠀⠞⠕⠀⠋⠑⠑⠇⠀⠮⠀⠡⠁⠝⠛⠑⠀⠔⠀⠍⠽<br>
+⠲⠏⠕⠎⠊⠰⠝⠲⠀⠠⠊⠀⠝⠀⠕⠝⠇⠽⠀⠝⠑⠛⠇⠑⠉⠞⠫⠂⠀⠃⠀⠊⠇⠇⠤⠥⠎⠫<br>
+⠮⠍⠲⠀⠠⠿⠀⠠⠏⠇⠥⠞⠕⠂⠀⠓⠪⠐⠑⠂⠀⠠⠊⠀⠌⠀⠗⠑⠞⠁⠔⠫<br>
+⠎⠥⠖⠊⠉⠊⠢⠞⠀⠗⠑⠛⠜⠙⠀⠞⠕⠀⠗⠑⠌⠗⠁⠔⠀⠍⠑⠀⠋⠀⠍⠁⠇⠞⠗⠂⠞⠬<br>
+⠓⠍⠂⠀⠵⠀⠠⠊⠀⠍⠁⠙⠑⠀⠝⠕⠀⠎⠉⠗⠥⠏⠇⠑⠀⠷⠀⠍⠁⠇⠞⠗⠂⠞⠬⠀⠮<br>
+⠗⠁⠆⠊⠞⠎⠂⠀⠮⠀⠍⠕⠝⠅⠑⠽⠂⠀⠕⠗⠀⠑⠧⠢⠀⠮⠀⠙⠕⠛⠂⠀⠱⠢⠀⠃⠽<br>
+⠁⠒⠊⠙⠢⠞⠂⠀⠕⠗⠀⠐⠹⠀⠁⠖⠑⠉⠰⠝⠂⠀⠮⠽⠀⠉⠁⠍⠑⠀⠔⠀⠍⠽⠀⠺⠁⠽⠲<br>
+⠠⠃⠀⠍⠽⠀⠲⠂⠎⠑⠀⠛⠗⠑⠺⠀⠘⠥⠀⠍⠑⠠⠤⠿⠀⠱⠁⠞⠀⠲⠂⠎⠑⠀⠊⠎⠀⠇<br>
+⠠⠁⠇⠉⠕⠓⠕⠇⠖⠠⠤⠯⠀⠁⠞⠀⠇⠢⠛⠹⠀⠑⠧⠢⠀⠠⠏⠇⠥⠞⠕⠂⠀⠱⠕⠀⠴⠀⠝⠪<br>
+⠆⠉⠕⠍⠬⠀⠕⠇⠙⠂⠀⠯⠀⠒⠎⠑⠟⠥⠢⠞⠇⠽⠀⠐⠎⠱⠁⠞⠀⠏⠑⠑⠧⠊⠩⠠⠤⠑⠧⠢<br>
+⠠⠏⠇⠥⠞⠕⠀⠆⠛⠁⠝⠀⠞⠕⠀⠑⠭⠏⠻⠊⠰⠑⠀⠮⠀⠑⠖⠑⠉⠞⠎⠀⠷⠀⠍⠽⠀⠊⠇⠇<br>
+⠞⠑⠍⠏⠻⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠕⠀⠝⠊⠣⠞⠂⠀⠗⠑⠞⠥⠗⠝⠬⠀⠓⠕⠍⠑⠂⠀⠍⠡⠀⠔⠞⠕⠭⠊⠉⠁⠞⠫⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠀⠐⠕⠀⠷⠀⠍⠽⠀⠓⠁⠥⠝⠞⠎⠀⠁⠃⠀⠞⠪⠝⠂⠀⠠⠊⠀⠋⠁⠝⠉⠊⠫⠀⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠞⠀⠁⠧⠕⠊⠙⠫⠀⠍⠽⠀⠏⠗⠑⠎⠰⠑⠲⠀⠠⠊⠀⠎⠑⠊⠵⠫⠀⠓⠍⠆⠀⠱⠢⠂⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠀⠋⠐⠗⠀⠁⠞⠀⠍⠽⠀⠧⠊⠕⠇⠰⠑⠂⠀⠓⠑⠀⠔⠋⠇⠊⠉⠞⠫⠀⠁⠀⠎⠇⠊⠣⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠨⠙⠀⠘⠥⠀⠍⠽⠀⠓⠯⠀⠾⠀⠦⠀⠞⠑⠑⠹⠲⠀⠠⠮⠀⠋⠥⠗⠽⠀⠷⠀⠁⠀⠙⠑⠍⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠌⠁⠝⠞⠇⠽⠀⠏⠕⠎⠎⠑⠎⠎⠫⠀⠍⠑⠲⠀⠠⠊⠀⠅⠝⠑⠺⠀⠍⠽⠋⠀⠝⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠰⠛⠻⠲⠀⠠⠍⠽⠀⠕⠗⠊⠛⠔⠁⠇⠀⠎⠳⠇⠀⠎⠑⠑⠍⠫⠂⠀⠁⠞⠀⠕⠝⠉⠑⠂⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠁⠅⠑⠀⠭⠎⠀⠋⠇⠊⠣⠞⠀⠋⠀⠍⠽⠀⠃⠕⠙⠽⠀⠯⠀⠁⠀⠍⠀⠹⠁⠝⠀⠋⠊⠢⠙⠊⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠇⠑⠧⠕⠇⠰⠑⠂⠀⠛⠔⠤⠝⠥⠗⠞⠥⠗⠫⠂⠀⠹⠗⠊⠇⠇⠫⠀⠑⠀⠋⠊⠃⠗⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠽⠀⠋⠗⠁⠍⠑⠲⠀⠠⠊⠀⠞⠕⠕⠅⠀⠋⠀⠍⠽⠀⠺⠁⠊⠌⠉⠕⠁⠞⠤⠏⠕⠉⠅⠑⠞⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠢⠤⠅⠝⠊⠋⠑⠂⠀⠕⠏⠢⠫⠀⠭⠂⠀⠛⠗⠁⠎⠏⠫⠀⠮⠀⠏⠕⠕⠗⠀⠃⠂⠌⠀⠃⠽⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠗⠕⠁⠞⠂⠀⠯⠀⠙⠑⠇⠊⠃⠻⠁⠞⠑⠇⠽⠀⠉⠥⠞⠀⠐⠕⠀⠷⠀⠭⠎⠀⠑⠽⠑⠎⠀⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠎⠕⠉⠅⠑⠞⠖⠀⠠⠊⠀⠃⠇⠥⠩⠂⠀⠠⠊⠀⠃⠥⠗⠝⠂⠀⠠⠊⠀⠩⠥⠙⠙⠻⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠊⠇⠑⠀⠠⠊⠀⠏⠢⠀⠮⠀⠙⠁⠍⠝⠁⠃⠇⠑⠀⠁⠞⠗⠕⠉⠰⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠱⠢⠀⠗⠂⠎⠕⠝⠀⠗⠑⠞⠥⠗⠝⠫⠀⠾⠀⠮⠀⠍⠕⠗⠝⠬⠠⠤⠱⠢⠀⠠⠊⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠇⠑⠏⠞⠀⠷⠋⠀⠮⠀⠋⠥⠍⠑⠎⠀⠷⠀⠮⠀⠝⠊⠣⠞⠄⠎⠀⠙⠑⠃⠁⠥⠡⠠⠤⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠻⠊⠰⠑⠙⠀⠁⠀⠎⠢⠞⠊⠰⠞⠀⠓⠁⠇⠋⠀⠷⠀⠓⠕⠗⠗⠕⠗⠂⠀⠓⠁⠇⠋⠀⠷<br>
+⠗⠑⠍⠕⠗⠎⠑⠂⠀⠿⠀⠮⠀⠉⠗⠊⠍⠑⠀⠷⠀⠱⠀⠠⠊⠀⠸⠓⠀⠃⠑⠢⠀⠛⠥⠊⠇⠞⠽⠆<br>
+⠃⠀⠭⠀⠺⠁⠎⠂⠀⠁⠞⠀⠃⠑⠌⠂⠀⠁⠀⠋⠑⠑⠃⠇⠑⠀⠯⠀⠑⠟⠥⠊⠧⠕⠉⠁⠇<br>
+⠋⠑⠑⠇⠬⠂⠀⠯⠀⠮⠀⠎⠳⠇⠀⠗⠑⠍⠁⠔⠫⠀⠥⠝⠞⠳⠡⠫⠲⠀⠠⠊⠀⠁⠛<br>
+⠏⠇⠥⠝⠛⠫⠀⠔⠞⠕⠀⠑⠭⠉⠑⠎⠎⠂⠀⠯⠀⠎⠕⠕⠝⠀⠙⠗⠪⠝⠫⠀⠔⠀⠺⠔⠑<br>
+⠁⠇⠇⠀⠍⠑⠍⠕⠗⠽⠀⠷⠀⠮⠀⠙⠑⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠮⠀⠍⠂⠝⠐⠞⠀⠮⠀⠉⠁⠞⠀⠎⠇⠪⠇⠽⠀⠗⠑⠉⠕⠧⠻⠫⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠉⠅⠑⠞⠀⠷⠀⠮⠀⠇⠕⠌⠀⠑⠽⠑⠀⠏⠗⠑⠎⠢⠞⠫⠂⠀⠭⠀⠊⠎⠀⠞⠗⠥⠑⠂⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠐⠗⠰⠇⠀⠁⠏⠏⠑⠜⠨⠑⠂⠀⠃⠀⠓⠑⠀⠝⠕⠀⠇⠰⠛⠻⠀⠁⠏⠏⠑⠜⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠖⠻⠀⠁⠝⠽⠀⠏⠁⠔⠲⠀⠠⠓⠑⠀⠺⠢⠞⠀⠁⠃⠀⠮⠀⠓⠳⠎⠑⠀⠵⠀⠥⠎⠥⠁⠇⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠂⠀⠵⠀⠍⠊⠣⠞⠀⠆⠀⠑⠭⠏⠑⠉⠞⠫⠂⠀⠋⠇⠫⠀⠔⠀⠑⠭⠞⠗⠑⠍⠑⠀⠞⠻⠗⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠞⠀⠍⠽⠀⠁⠏⠏⠗⠕⠁⠡⠲⠀⠠⠊⠀⠸⠓⠀⠎⠀⠍⠡⠀⠷⠀⠍⠽⠀⠕⠇⠙⠀⠓⠑⠜⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠑⠋⠞⠂⠀⠵⠀⠞⠕⠀⠆⠀⠁⠞⠀⠋⠌⠀⠛⠗⠊⠑⠧⠫⠀⠃⠽⠀⠹⠀⠑⠧⠊⠙⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠇⠊⠅⠑⠀⠕⠝⠀⠮⠀⠐⠏⠀⠷⠀⠁⠀⠉⠗⠂⠞⠥⠗⠑⠀⠱⠀⠸⠓⠀⠕⠝⠉⠑⠀⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠧⠫⠀⠍⠑⠲⠀⠠⠃⠀⠹⠀⠋⠑⠑⠇⠬⠀⠎⠕⠕⠝⠀⠛⠁⠧⠑⠀⠏⠇⠁⠉⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠗⠗⠊⠞⠁⠰⠝⠲⠀⠠⠯⠀⠮⠝⠀⠉⠁⠍⠑⠂⠀⠵⠀⠊⠋⠀⠞⠕⠀⠍⠽⠀⠋⠔⠁⠇⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠗⠗⠑⠧⠕⠉⠁⠃⠇⠑⠀⠕⠧⠻⠹⠗⠪⠂⠀⠮⠀⠸⠎⠀⠷⠀⠠⠠⠏⠻⠧⠻⠎⠑⠰⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠷⠀⠹⠀⠸⠎⠀⠏⠓⠊⠇⠕⠎⠕⠏⠓⠽⠀⠞⠁⠅⠑⠎⠀⠝⠕⠀⠁⠒⠨⠞⠲⠀⠠⠽⠑⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠁⠍⠀⠝⠀⠍⠀⠎⠥⠗⠑⠀⠞⠀⠍⠽⠀⠎⠳⠇⠀⠇⠊⠧⠑⠎⠂⠀⠹⠁⠝⠀⠠⠊⠀⠁⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠀⠏⠻⠧⠻⠎⠑⠰⠎⠀⠊⠎⠀⠐⠕⠀⠷⠀⠮⠀⠏⠗⠊⠍⠊⠞⠊⠧⠑⠀⠊⠍⠏⠥⠇⠎⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠓⠥⠍⠁⠝⠀⠓⠑⠜⠞⠠⠤⠐⠕⠀⠷⠀⠮⠀⠔⠙⠊⠧⠊⠎⠊⠃⠇⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠊⠍⠜⠽⠀⠋⠁⠉⠥⠇⠞⠊⠑⠎⠂⠀⠕⠗⠀⠎⠢⠞⠊⠰⠞⠎⠂⠀⠱⠀⠛⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠗⠑⠉⠰⠝⠀⠞⠕⠀⠮⠀⠐⠡⠀⠷⠀⠠⠍⠁⠝⠲⠀⠠⠱⠕⠀⠓⠁⠎⠀⠝⠂⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠥⠝⠙⠗⠫⠀⠐⠞⠎⠂⠀⠋⠨⠙⠀⠓⠍⠋⠀⠉⠕⠍⠍⠊⠞⠞⠬⠀⠁⠀⠧⠊⠇⠑⠀⠕⠗⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠇⠇⠽⠀⠁⠉⠰⠝⠂⠀⠿⠀⠝⠕⠀⠕⠮⠗⠀⠗⠂⠎⠕⠝⠀⠹⠁⠝⠀⠆⠉⠀⠓⠑⠀⠐⠅⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠀⠩⠙⠀⠝⠦⠀⠠⠓⠀⠺⠑⠀⠝⠀⠁⠀⠏⠻⠏⠑⠞⠥⠁⠇⠀⠔⠉⠇⠔⠁⠰⠝⠂⠀⠔⠀⠮<br>
+⠞⠑⠑⠹⠀⠷⠀⠳⠗⠀⠃⠑⠌⠀⠚⠥⠙⠛⠰⠞⠂⠀⠞⠕⠀⠧⠊⠕⠇⠁⠞⠑⠀⠞⠀⠱⠀⠊⠎<br>
+⠠⠇⠁⠺⠂⠀⠍⠻⠑⠇⠽⠀⠆⠉⠀⠺⠑⠀⠐⠥⠌⠯⠀⠭⠀⠞⠕⠀⠆⠀⠎⠡⠦⠀⠠⠹⠀⠸⠎<br>
+⠷⠀⠏⠻⠧⠻⠎⠑⠰⠎⠂⠀⠠⠊⠀⠎⠁⠽⠂⠀⠉⠁⠍⠑⠀⠞⠕⠀⠍⠽⠀⠋⠔⠁⠇<br>
+⠕⠧⠻⠹⠗⠪⠲⠀⠠⠭⠀⠴⠀⠹⠀⠥⠝⠋⠁⠹⠕⠍⠁⠃⠇⠑⠀⠇⠰⠛⠬⠀⠷⠀⠮⠀⠎⠳⠇<br>
+⠞⠕⠀⠧⠑⠭⠀⠭⠋⠠⠤⠞⠕⠀⠷⠋⠻⠀⠧⠊⠕⠇⠰⠑⠀⠞⠕⠀⠭⠎⠀⠪⠝<br>
+⠝⠁⠞⠥⠗⠑⠠⠤⠞⠕⠀⠙⠀⠺⠗⠰⠛⠀⠿⠀⠮⠀⠺⠗⠰⠛⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠁⠅⠑⠀⠕⠝⠇⠽⠠⠤⠞⠀⠥⠗⠛⠫⠀⠍⠑⠀⠞⠕⠀⠒⠞⠔⠥⠑⠀⠯⠀⠋⠔⠁⠇⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠒⠎⠥⠍⠍⠁⠞⠑⠀⠮⠀⠔⠚⠥⠗⠽⠀⠠⠊⠀⠸⠓⠀⠔⠋⠇⠊⠉⠞⠫⠀⠘⠥⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠷⠋⠢⠙⠬⠀⠃⠗⠥⠞⠑⠲⠀⠠⠐⠕⠀⠍⠕⠗⠝⠬⠂⠀⠔⠀⠉⠕⠕⠇⠀⠃⠇⠕⠕⠙⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠎⠇⠊⠏⠏⠫⠀⠁⠀⠝⠕⠕⠎⠑⠀⠁⠃⠀⠭⠎⠀⠝⠑⠉⠅⠀⠯⠀⠓⠥⠝⠛⠀⠭⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠇⠊⠍⠃⠀⠷⠀⠁⠀⠞⠗⠑⠑⠆⠠⠤⠓⠥⠝⠛⠀⠭⠀⠾⠀⠮⠀⠞⠑⠜⠎⠀⠌⠗⠂⠍⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠀⠍⠽⠀⠑⠽⠑⠎⠂⠀⠯⠀⠾⠀⠮⠀⠃⠊⠞⠞⠻⠑⠌⠀⠗⠑⠍⠕⠗⠎⠑⠀⠁⠞⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠜⠞⠆⠠⠤⠓⠥⠝⠛⠀⠭⠀⠆⠉⠀⠠⠊⠀⠅⠝⠑⠺⠀⠞⠀⠭⠀⠸⠓⠀⠇⠕⠧⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠑⠂⠀⠯⠀⠆⠉⠀⠠⠊⠀⠋⠑⠇⠞⠀⠭⠀⠸⠓⠀⠛⠊⠧⠢⠀⠍⠑⠀⠝⠕⠀⠗⠂⠎⠕⠝⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠋⠰⠑⠆⠠⠤⠓⠥⠝⠛⠀⠊⠞⠀⠆⠉⠀⠠⠊⠀⠅⠝⠑⠺⠀⠞⠀⠔⠀⠎⠀⠙⠕⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠴⠀⠉⠕⠍⠍⠊⠞⠞⠬⠀⠁⠀⠎⠔⠠⠤⠁⠀⠙⠂⠙⠇⠽⠀⠎⠔⠀⠞⠀⠺⠙⠀⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠚⠑⠕⠏⠜⠙⠊⠵⠑⠀⠍⠽⠀⠊⠍⠍⠕⠗⠞⠁⠇⠀⠎⠳⠇⠀⠵⠀⠞⠕⠀⠏⠇⠁⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠭⠠⠤⠊⠋⠀⠎⠡⠀⠁⠀⠹⠬⠀⠶⠀⠏⠕⠎⠎⠊⠃⠇⠑⠠⠤⠑⠧⠢⠀⠆⠽⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠂⠡⠀⠷⠀⠮⠀⠔⠋⠔⠊⠞⠑⠀⠍⠻⠉⠽⠀⠷⠀⠮⠀⠠⠍⠕⠌⠀⠠⠍⠻⠉⠊⠰⠇⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠕⠌⠀⠠⠞⠻⠗⠊⠃⠇⠑⠀⠠⠛⠕⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠕⠝⠀⠮⠀⠝⠊⠣⠞⠀⠷⠀⠮⠀⠐⠙⠀⠕⠝⠀⠱⠀⠹⠀⠉⠗⠥⠑⠇⠀⠙⠑⠫⠀⠴<br>
+⠙⠐⠕⠂⠀⠠⠊⠀⠴⠀⠜⠳⠎⠫⠀⠋⠀⠎⠇⠑⠑⠏⠀⠃⠽⠀⠮⠀⠉⠗⠽⠀⠷⠀⠋⠊⠗⠑⠲<br>
+⠠⠮⠀⠉⠥⠗⠞⠁⠔⠎⠀⠷⠀⠍⠽⠀⠃⠫⠀⠶⠀⠔⠀⠋⠇⠁⠍⠑⠎⠲⠀⠠⠮⠀⠱⠕⠇⠑<br>
+⠓⠳⠎⠑⠀⠴⠀⠃⠇⠁⠵⠬⠲⠀⠠⠭⠀⠴⠀⠾⠀⠛⠗⠞⠀⠙⠊⠖⠊⠉⠥⠇⠞⠽⠀⠞⠀⠍⠽<br>
+⠺⠊⠋⠑⠂⠀⠁⠀⠎⠻⠧⠁⠝⠞⠂⠀⠯⠀⠍⠽⠋⠂⠀⠍⠁⠙⠑⠀⠳⠗⠀⠑⠎⠉⠁⠏⠑⠀⠋<br>
+⠮⠀⠒⠋⠇⠁⠛⠗⠁⠰⠝⠲⠀⠠⠮⠀⠙⠑⠌⠗⠥⠉⠰⠝⠀⠴⠀⠉⠕⠍⠏⠇⠑⠞⠑⠲⠀⠠⠍⠽<br>
+⠢⠞⠊⠗⠑⠀⠸⠺⠇⠽⠀⠺⠂⠇⠹⠀⠴⠀⠎⠺⠁⠇⠇⠪⠫⠀⠥⠏⠂⠀⠯⠀⠠⠊<br>
+⠗⠑⠎⠊⠛⠝⠫⠀⠍⠽⠋⠀⠹⠰⠑⠿⠺⠜⠙⠀⠞⠕⠀⠙⠑⠎⠏⠁⠊⠗⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠊⠀⠁⠍⠀⠁⠃⠧⠀⠮⠀⠺⠂⠅⠰⠎⠀⠷⠀⠎⠑⠑⠅⠬⠀⠞⠕⠀⠑⠌⠁⠃⠇⠊⠩⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠟⠥⠰⠑⠀⠷⠀⠉⠁⠥⠎⠑⠀⠯⠀⠑⠖⠑⠉⠞⠂⠀⠆⠞⠀⠮⠀⠲⠁⠌⠻⠀⠯⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠞⠗⠕⠉⠰⠽⠲⠀⠠⠃⠀⠠⠊⠀⠁⠍⠀⠙⠑⠞⠁⠊⠇⠬⠀⠁⠀⠡⠁⠔⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠉⠞⠎⠠⠤⠯⠀⠺⠊⠩⠀⠝⠀⠞⠕⠀⠇⠂⠧⠑⠀⠑⠧⠢⠀⠁⠀⠏⠕⠎⠎⠊⠃⠇⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠔⠅⠀⠊⠍⠏⠻⠋⠑⠉⠞⠲⠀⠠⠕⠝⠀⠮⠀⠐⠙⠀⠎⠥⠒⠑⠫⠬⠀⠮⠀⠋⠊⠗⠑⠂⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠎⠊⠞⠫⠀⠮⠀⠗⠥⠔⠎⠲⠀⠠⠮⠀⠺⠁⠇⠇⠎⠂⠀⠾⠀⠐⠕⠀⠑⠭⠉⠑⠏⠰⠝⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠓⠀⠋⠁⠇⠇⠢⠀⠊⠝⠲⠀⠠⠹⠀⠑⠭⠉⠑⠏⠰⠝⠀⠴⠀⠋⠨⠙⠀⠔⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠐⠏⠰⠞⠀⠺⠁⠇⠇⠂⠀⠝⠀⠧⠀⠹⠊⠉⠅⠂⠀⠱⠀⠌⠕⠕⠙⠀⠁⠃⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠙⠙⠇⠑⠀⠷⠀⠮⠀⠓⠳⠎⠑⠂⠀⠯⠀⠁⠛⠌⠀⠱⠀⠸⠓⠀⠗⠑⠌⠫⠀⠮⠀⠓⠂⠙⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠽⠀⠃⠫⠲⠀⠠⠮⠀⠏⠇⠁⠌⠻⠬⠀⠸⠓⠀⠐⠓⠂⠀⠔⠀⠛⠗⠞⠀⠍⠂⠎⠥⠗⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠊⠌⠫⠀⠮⠀⠁⠉⠰⠝⠀⠷⠀⠮⠀⠋⠊⠗⠑⠠⠤⠁⠀⠋⠁⠉⠞⠀⠱⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠞⠞⠗⠊⠃⠥⠞⠫⠀⠞⠕⠀⠭⠎⠀⠓⠁⠧⠬⠀⠃⠑⠢⠀⠗⠑⠉⠢⠞⠇⠽⠀⠎⠏⠗⠂⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠃⠀⠹⠀⠺⠁⠇⠇⠀⠁⠀⠙⠢⠎⠑⠀⠉⠗⠪⠙⠀⠶⠀⠉⠕⠇⠇⠑⠉⠞⠫⠂⠀⠯⠀⠸⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠻⠎⠕⠝⠎⠀⠎⠑⠑⠍⠫⠀⠞⠕⠀⠆⠀⠑⠭⠁⠍⠔⠬⠀⠁⠀⠐⠏⠊⠉⠥⠇⠜⠀⠏⠕⠗⠰⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠭⠀⠾⠀⠧⠀⠍⠔⠥⠞⠑⠀⠯⠀⠑⠁⠛⠻⠀⠁⠞⠞⠢⠰⠝⠲⠀⠠⠮⠀⠘⠺⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠌⠗⠁⠝⠛⠑⠖⠴⠀⠦⠎⠬⠥⠇⠜⠖⠴⠀⠯⠀⠕⠮⠗⠀⠎⠊⠍⠊⠇⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠗⠑⠎⠨⠝⠎⠂⠀⠑⠭⠉⠊⠞⠫⠀⠍⠽⠀⠉⠥⠗⠊⠕⠎⠰⠽⠲⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠏⠏⠗⠕⠁⠡⠫⠀⠯⠀⠎⠁⠺⠂⠀⠵⠀⠊⠋⠀⠛⠗⠁⠧⠢⠀⠔⠀⠃⠁⠎⠀⠗⠑⠇⠊⠑⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠘⠥⠀⠮⠀⠱⠊⠞⠑⠀⠎⠥⠗⠋⠁⠉⠑⠂⠀⠮⠀⠋⠊⠛⠥⠗⠑⠀⠷⠀⠁⠀⠛⠊⠛⠁⠝⠞⠊⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠞⠲⠀⠠⠮⠀⠊⠍⠏⠗⠑⠎⠨⠝⠀⠴⠀⠛⠊⠧⠢⠀⠾⠀⠁⠝⠀⠁⠒⠥⠗⠁⠉⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠥⠇⠽⠀⠍⠜⠧⠑⠇⠇⠳⠎⠲⠀⠠⠐⠮⠀⠴⠀⠁⠀⠗⠕⠏⠑⠀⠁⠃⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠊⠍⠁⠇⠄⠎⠀⠝⠑⠉⠅⠲⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠱⠢⠀⠠⠊⠀⠋⠌⠀⠆⠓⠑⠇⠙⠀⠹⠀⠁⠏⠏⠜⠊⠰⠝⠠⠤⠿⠀⠠⠊⠀⠉⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠉⠜⠉⠑⠇⠽⠀⠗⠑⠛⠜⠙⠀⠭⠀⠵⠀⠇⠑⠎⠎⠠⠤⠍⠽⠀⠺⠕⠝⠙⠻⠀⠯⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠻⠗⠕⠗⠀⠶⠀⠑⠭⠞⠗⠑⠍⠑⠲⠀⠠⠃⠀⠁⠞⠀⠇⠢⠛⠹⠀⠗⠑⠋⠇⠑⠉⠰⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠍⠑⠀⠞⠕⠀⠍⠽⠀⠁⠊⠙⠲⠀⠠⠮⠀⠉⠁⠞⠂⠀⠠⠊⠀⠗⠑⠍⠑⠍⠃⠻⠫⠂⠀⠸⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠑⠢⠀⠓⠥⠝⠛⠀⠔⠀⠁⠀⠛⠜⠙⠢⠀⠁⠙⠚⠁⠉⠢⠞⠀⠞⠕⠀⠮⠀⠓⠳⠎⠑⠲⠀⠠⠘⠥<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠁⠇⠜⠍⠀⠷⠀⠋⠊⠗⠑⠂⠀⠹⠀⠛⠜⠙⠢⠀⠸⠓⠀⠃⠑⠢⠀⠊⠍⠍⠇⠽⠀⠋⠊⠇⠇⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠽⠀⠮⠀⠉⠗⠪⠙⠠⠤⠃⠽⠀⠐⠎⠀⠐⠕⠀⠷⠀⠱⠕⠍⠀⠮⠀⠁⠝⠊⠍⠁⠇⠀⠍⠌⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠑⠢⠀⠉⠥⠞⠀⠋⠀⠮⠀⠞⠗⠑⠑⠀⠯⠀⠹⠗⠪⠝⠂⠀⠐⠹⠀⠁⠝⠀⠕⠏⠢⠀⠺⠔⠙⠪⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠕⠀⠍⠽⠀⠡⠁⠍⠃⠻⠲⠀⠠⠹⠀⠸⠓⠀⠏⠗⠕⠃⠁⠃⠇⠽⠀⠃⠑⠢⠀⠙⠐⠕⠀⠾⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠑⠺⠀⠷⠀⠜⠳⠎⠬⠀⠍⠑⠀⠋⠀⠎⠇⠑⠑⠏⠲⠀⠠⠮⠀⠋⠁⠇⠇⠬⠀⠷⠀⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠇⠇⠎⠀⠸⠓⠀⠉⠕⠍⠏⠗⠑⠎⠎⠫⠀⠮⠀⠧⠊⠉⠞⠊⠍⠀⠷⠀⠍⠽⠀⠉⠗⠥⠑⠇⠞⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠕⠀⠮⠀⠎⠥⠃⠌⠨⠑⠀⠷⠀⠮⠀⠋⠗⠑⠩⠇⠽⠤⠎⠏⠗⠂⠙⠀⠏⠇⠁⠌⠻⠆⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠍⠑⠀⠷⠀⠱⠂⠀⠾⠀⠮⠀⠋⠇⠁⠍⠑⠎⠂⠀⠯⠀⠮⠀⠁⠍⠍⠕⠝⠊⠁⠀⠋⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠜⠉⠁⠎⠎⠂⠀⠸⠓⠀⠮⠝⠀⠁⠒⠕⠍⠏⠇⠊⠩⠫⠀⠮⠀⠏⠕⠗⠞⠗⠁⠊⠞⠥⠗⠑⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠎⠁⠺⠀⠭⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠇⠹⠀⠠⠊⠀⠹⠥⠎⠀⠗⠂⠙⠊⠇⠽⠀⠁⠒⠨⠞⠫⠀⠞⠕⠀⠍⠽⠀⠗⠂⠎⠕⠝⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠋⠀⠝⠀⠁⠇⠞⠀⠞⠕⠀⠍⠽⠀⠒⠎⠉⠊⠰⠑⠂⠀⠿⠀⠮⠀⠌⠜⠞⠇⠬⠀⠋⠁⠉⠞⠀⠚<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠞⠁⠊⠇⠫⠂⠀⠭⠀⠙⠊⠙⠀⠝⠀⠮⠀⠇⠑⠎⠎⠀⠋⠁⠊⠇⠀⠞⠕⠀⠍⠁⠅⠑⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠑⠏⠀⠊⠍⠏⠗⠑⠎⠨⠝⠀⠘⠥⠀⠍⠽⠀⠋⠁⠝⠉⠽⠲⠀⠠⠿⠀⠍⠕⠝⠹⠎⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠙⠀⠝⠀⠗⠊⠙⠀⠍⠽⠋⠀⠷⠀⠮⠀⠏⠓⠁⠝⠞⠁⠎⠍⠀⠷⠀⠮⠀⠉⠁⠞⠆⠀⠯⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠥⠗⠬⠀⠹⠀⠏⠻⠊⠕⠙⠂⠀⠐⠮⠀⠉⠁⠍⠑⠀⠃⠁⠉⠅⠀⠔⠞⠕⠀⠍⠽⠀⠸⠎⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠁⠇⠋⠤⠎⠢⠞⠊⠰⠞⠀⠞⠀⠎⠑⠑⠍⠫⠂⠀⠃⠀⠴⠀⠝⠂⠀⠗⠑⠍⠕⠗⠎⠑⠲⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠢⠞⠀⠎⠀⠋⠜⠀⠵⠀⠞⠕⠀⠗⠑⠛⠗⠑⠞⠀⠮⠀⠇⠕⠎⠎⠀⠷⠀⠮⠀⠁⠝⠊⠍⠁⠇⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠞⠕⠀⠇⠕⠕⠅⠀⠁⠃⠀⠍⠑⠂⠀⠁⠍⠰⠛⠀⠮⠀⠧⠊⠇⠑⠀⠓⠁⠥⠝⠞⠎⠀⠱⠀⠠⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠪⠀⠓⠁⠃⠊⠞⠥⠁⠇⠇⠽⠀⠋⠗⠑⠟⠥⠢⠞⠫⠂⠀⠿⠀⠁⠝⠕⠮⠗⠀⠏⠑⠞⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠎⠁⠍⠑⠀⠎⠏⠑⠉⠊⠑⠎⠂⠀⠯⠀⠷⠀⠐⠎⠱⠁⠞⠀⠎⠊⠍⠊⠇⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠏⠏⠑⠜⠨⠑⠂⠀⠾⠀⠱⠀⠞⠕⠀⠎⠥⠏⠏⠇⠽⠀⠭⠎⠀⠏⠇⠁⠉⠑⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(1737)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_e_the_black_cat.brl', ',exc]pt f 8,! ,black ,cat0~  by ,$g&gt; ,allan ,poe~  ,= ! mo/ wild1 yet mo/ homely n&gt;rative~: ,i am ab to p51 ,i nei expect nor~solicit 2lief4 ,mad 9de$ wd ,i 2 to~expect x1 9 a case &quot;: my v s5ses reject~_! [n evid;e4 ,yet1 mad am ,i n,-&amp; v~surely d ,i n dr1m4 ,b to-morr[ ,i die1~&amp; to-&quot;d ,i wd unbur!n my s\\l4 ,my imm~purpose is to place 2f ! _w1 pla9ly1~su39ctly1 &amp; )\\t com;t1 a s]ies ( m]e~h\\sehold ev5ts4 ,9 _! 3sequ;es1 ^! ev5ts~h t]rifi$,-h tortur$,-h de/roy$ me4~,yet ,i w n attempt to exp.d !m4 ,to me1~!y h pres5t$ ll b ,horror,-to _m !y w~seem less t]rible ?an b&gt;roques4 ,&quot;haf1~p]h1 &quot;s 9tellect may 2 f.d : w r$uce my~phantasm to ! common-place,-&quot;s 9tellect~m calm1 m logical1 &amp; f&gt; less excitable~?an my [n1 : w p]cv1 9 ! circum/.es ,i~detail ) awe1 no?+ m ?an an ord9&gt;y~su3es.n ( v natural causes &amp; e6ects4~  ,f my 9fancy ,i 0 not$ = ! docil;y &amp;~human;y ( my 4posi;n4 ,my t5d];s ( he&gt;t~0 ev5 s 3spicu\\s z to make me ! je/  ~( my companions4 ,i 0 especially fond (~animals1 &amp; 0 9dulg$ by my p&gt;5ts ) a grt~v&gt;iety ( pets4 ,) ^! ,i sp5t mo/ ( my~&quot;t1 &amp; n&quot;e 0 s happy z :5 fe$+ &amp; c&gt;ess+~!m4 ,? peculi&gt;;y ( &quot;* grew ) my gr[?1 &amp;~9 my manhood1 ,i d]iv$ f x &quot;o ( my~pr9cipal s\\rces ( pl1sure4 ,to ^? :o h~*]i%$ an a6ec;n = a fai?;l &amp; sagaci\\s~dog1 ,i ne$ h&gt;dly 2 at ! tr\\ble (~expla9+ ! nature or ! 9t5s;y ( !~gratifica;n ?us d]ivable4 ,&quot;! is &quot;s?+ 9~! unselfi% &amp; self-sacrific+ love ( a~brute1 : goes directly to ! he&gt;t ( hm :o~has _h frequ5t o3a.n to te/ ! paltry~fr%ip &amp; gossam] fidel;y ( m]e ,man4~  ,i m&gt;ri$ e&gt;ly1 &amp; 0 happy to f9d 9 my~wife a 4posi;n n unc;g5ial ) my [n4~,obs]v+ my &quot;pial;y = dome/ic pets1 %e~lo/ no opportun;y ( procur+ ^? ( ! mo/~agre1ble k9d4 ,we _h birds1 gold-fi%1 a~f9e dog1 ra2its1 a small monkey1 &amp; a~cat4~  ,? latt] 0 a rem&gt;kably l&gt;ge &amp; b1uti;l~animal1 5tirely black1 &amp; sagaci\\s to an~a/oni%+ degree4 ,9 sp1k+ ( 8 9tellig;e1 my wife1 :o at he&gt;t 0 n a ll t9ctur$ ) sup]/i;n1 made frequ5t allu.n to ! anci5t popul&gt; no;n1 : reg&gt;d$ all black cats z wit*es 9 4guise4 ,n t %e 0 &quot;e s]i\\s ^u ? po9t,-&amp; ,i m5;n ! matt]~at all = no bett] r1son ?an t x happ5s1~j n[1 to 2 rememb]$4~  ,pluto,-? 0 ! cat\'s &quot;n,-was my~favorite pet &amp; playmate4 ,i al&quot;o f$ hm1~&amp; he att5d$ me :]&quot;e ,i w5t ab ! h\\se4 ,x~0 ev5 ) di6iculty t ,i cd prev5t hm f~foll[+ me &quot;? ! /reets4~  ,\\r fr%ip la/$1 9 ? mann]1 = s&quot;eal ye&gt;s1 dur+ : my g5]al temp]a;t &amp; &quot;*,-&quot;? ! 9/ru;tal;y ( ! ,fi5d ,9temp].e,-_h &quot;&lt;,i blu% to 3fess x&quot;&gt; exp]i;ed a radical alt]a;n = ! worse4 ,i grew1 &quot;d by &quot;d1 m moody1 m irritable1 m reg&gt;d.s ( ! feel+s ( o!rs4 ,i su6]$ myf to use 9temp]ate language to my wife4 ,at l5g?1 ,i ev5 (f]$ h] p]sonal viol;e4 ,my pets1 ( c\\rse1 7 made to feel ! *ange 9 my 4posi;n4 ,i n only neglect$1 b ill-us$ !m4 ,= ,pluto1 h[&quot;e1 ,i / reta9$ su6ici5t reg&gt;d to re/ra9 me f maltr1t+ hm1 z ,i made no scruple ( maltr1t+ ! ra2its1 ! monkey1 or ev5 ! dog1 :5 by a3id5t1 or &quot;? a6ec;n1 !y came 9 my way4 ,b my 41se grew ^u me,-= :at 41se is l ,alcohol6,-&amp; at l5g? ev5 ,pluto1 :o 0 n[ 2com+ old1 &amp; 3sequ5tly &quot;s:at peevi%,-ev5 ,pluto 2gan to exp]i;e ! e6ects ( my ill temp]4~  ,&quot;o ni&lt;t1 return+ home1 m* 9toxicat$1~f &quot;o ( my haunts ab t[n1 ,i fanci$ t !~cat avoid$ my pres;e4 ,i seiz$ hm2 :51 9~8 f&quot;r at my viol;e1 he 9flict$ a sli&lt;t~w.d ^u my h&amp; ) 8 tee?4 ,! fury ( a demon~9/antly possess$ me4 ,i knew myf no~l;g]4 ,my orig9al s\\l seem$1 at once1 to~take xs fli&lt;t f my body &amp; a m ?an fi5di%~malevol;e1 g9-nurtur$1 ?rill$ e fibre (~my frame4 ,i took f my wai/coat-pocket a~p5-knife1 op5$ x1 grasp$ ! poor b1/ by !~?roat1 &amp; delib]ately cut &quot;o ( xs eyes f~! socket6 ,i blu%1 ,i burn1 ,i %udd]1~:ile ,i p5 ! damnable atroc;y4~  ,:5 r1son return$ ) ! morn+,-:5 ,i _h~slept (f ! fumes ( ! ni&lt;t\'s debau*,-,i~exp]i;ed a s5ti;t half ( horror1 half ( remorse1 = ! crime ( : ,i _h be5 guilty2 b x was1 at be/1 a feeble &amp; equivocal feel+1 &amp; ! s\\l rema9$ unt\\*$4 ,i ag plung$ 9to excess1 &amp; soon dr[n$ 9 w9e all memory ( ! de$4~  ,9 ! m1n&quot;t ! cat sl[ly recov]$4 ,!~socket ( ! lo/ eye pres5t$1 x is true1 a~f&quot;r;l appe&gt;.e1 b he no l;g] appe&gt;$ to~su6] any pa94 ,he w5t ab ! h\\se z usual1~b1 z mi&lt;t 2 expect$1 fl$ 9 extreme t]ror~at my approa*4 ,i _h s m* ( my old he&gt;t~left1 z to 2 at f/ griev$ by ? evid5t~4like on ! &quot;p ( a cr1ture : _h once s~lov$ me4 ,b ? feel+ soon gave place to~irrita;n4 ,&amp; !n came1 z if to my f9al &amp;~irrevocable ov]?r[1 ! _s ( ,,p]v]se;s4~,( ? _s philosophy takes no a3.t4 ,yet~,i am n m sure t my s\\l lives1 ?an ,i am~t p]v]se;s is &quot;o ( ! primitive impulses~( ! human he&gt;t,-&quot;o ( ! 9divisible~prim&gt;y faculties1 or s5ti;ts1 : give~direc;n to ! &quot;* ( ,man4 ,:o has n1 a~hundr$ &quot;ts1 f.d hmf committ+ a vile or a~silly ac;n1 = no o!r r1son ?an 2c he &quot;ks~he %d n8 ,h we n a p]petual 9cl9a;n1 9 ! tee? ( \\r be/ judg;t1 to violate t : is ,law1 m]ely 2c we &quot;u/&amp; x to 2 s*8 ,? _s ( p]v]se;s1 ,i say1 came to my f9al ov]?r[4 ,x 0 ? unfa?omable l;g+ ( ! s\\l to vex xf,-to (f] viol;e to xs [n nature,-to d wr;g = ! wr;g\'s~sake only,-t urg$ me to 3t9ue &amp; f9ally~to 3summate ! 9jury ,i _h 9flict$ ^u !~un(f5d+ brute4 ,&quot;o morn+1 9 cool blood1~,i slipp$ a noose ab xs neck &amp; hung x to~! limb ( a tree2,-hung x ) ! te&gt;s /r1m+~f my eyes1 &amp; ) ! bitt]e/ remorse at my~he&gt;t2,-hung x 2c ,i knew t x _h lov$~me1 &amp; 2c ,i felt x _h giv5 me no r1son (~(f;e2,-hung it 2c ,i knew t 9 s do+~,i 0 committ+ a s9,-a d1dly s9 t wd s~jeop&gt;dize my immortal s\\l z to place~x,-if s* a ?+ 7 possible,-ev5 2y !~r1* ( ! 9f9ite m]cy ( ! ,mo/ ,m]ci;l &amp;~,mo/ ,t]rible ,god4~  ,on ! ni&lt;t ( ! &quot;d on : ? cruel de$ 0 d&quot;o1 ,i 0 &gt;\\s$ f sleep by ! cry ( fire4 ,! curta9s ( my b$ 7 9 flames4 ,! :ole h\\se 0 blaz+4 ,x 0 ) grt di6iculty t my wife1 a s]vant1 &amp; myf1 made \\r escape f ! 3flagra;n4 ,! de/ruc;n 0 complete4 ,my 5tire _wly w1l? 0 swall[$ up1 &amp; ,i resign$ myf ?;e=w&gt;d to despair4~  ,i am abv ! w1k;s ( seek+ to e/abli% a~sequ;e ( cause &amp; e6ect1 2t ! 4a/] &amp; !~atroc;y4 ,b ,i am detail+ a *a9 (~facts,-&amp; wi% n to l1ve ev5 a possible~l9k imp]fect4 ,on ! &quot;d su3e$+ ! fire1 ,i~visit$ ! ru9s4 ,! walls1 ) &quot;o excep;n1~_h fall5 in4 ,? excep;n 0 f.d 9 a~com&quot;p;t wall1 n v ?ick1 : /ood ab !~middle ( ! h\\se1 &amp; ag/ : _h re/$ ! h1d (~my b$4 ,! pla/]+ _h &quot;h1 9 grt m1sure1~resi/$ ! ac;n ( ! fire,-a fact : ,i~attribut$ to xs hav+ be5 rec5tly spr1d4~,ab ? wall a d5se cr[d 7 collect$1 &amp; _m~p]sons seem$ to 2 exam9+ a &quot;picul&gt; por;n~( x ) v m9ute &amp; eag] att5;n4 ,! ^ws~8/range60 8s+ul&gt;60 &amp; o!r simil&gt;~expres.ns1 excit$ my curios;y4 ,i~approa*$ &amp; saw1 z if grav5 9 bas relief~^u ! :ite surface1 ! figure ( a gigantic~cat4 ,! impres.n 0 giv5 ) an a3uracy~truly m&gt;vell\\s4 ,&quot;! 0 a rope ab !~animal\'s neck4                        ~  ,:5 ,i f/ 2held ? app&gt;i;n,-= ,i cd~sc&gt;cely reg&gt;d x z less,-my wond] &amp; my~t]ror 7 extreme4 ,b at l5g? reflec;n~came to my aid4 ,! cat1 ,i rememb]$1 _h~be5 hung 9 a g&gt;d5 adjac5t to ! h\\se4 ,^u~! al&gt;m ( fire1 ? g&gt;d5 _h be5 immly fill$~by ! cr[d,-by &quot;s &quot;o ( :om ! animal m/ h~be5 cut f ! tree &amp; ?r[n1 &quot;? an op5 w9d[1~9to my *amb]4 ,? _h probably be5 d&quot;o ) !~view ( &gt;\\s+ me f sleep4 ,! fall+ ( o!r~walls _h compress$ ! victim ( my cruelty~9to ! sub/.e ( ! fre%ly-spr1d pla/]2 !~lime ( :1 ) ! flames1 &amp; ! ammonia f !~c&gt;cass1 _h !n a3ompli%$ ! portraiture z~,i saw x4~  ,al? ,i ?us r1dily a3.t$ to my r1son1~if n alt to my 3sci;e1 = ! /&gt;tl+ fact j~detail$1 x did n ! less fail to make a~deep impres.n ^u my fancy4 ,= mon?s ,i~cd n rid myf ( ! phantasm ( ! cat2 &amp;1~dur+ ? p]iod1 &quot;! came back 9to my _s a~half-s5ti;t t seem$1 b 0 n1 remorse4 ,i~w5t s f&gt; z to regret ! loss ( ! animal1~&amp; to look ab me1 am;g ! vile haunts : ,i~n[ habitually frequ5t$1 = ano!r pet  ~( ! same species1 &amp; ( &quot;s:at simil&gt;~appe&gt;.e1 ) : to supply xs place4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_e_the_black_cat.txt', 'Excerpt from &quot;The Black Cat&quot;~  by Edgar Allan Poe~  For the most wild, yet most homely narrative which I am about to pen, I neither expect nor solicit belief. Mad indeed would I be to expect it, in a case where my very senses reject their own evidence. Yet, mad am I not—and very surely do I not dream. But to-morrow I die, and to-day I would unburthen my soul. My immediate purpose is to place before the world, plainly, succinctly, and without comment, a series of mere household events. In their consequences, these events have terrified—have tortured—have destroyed me. Yet I will not attempt to expound them. To me, they have presented little but Horror—to many they will seem less terrible than barroques. Hereafter, perhaps, some intellect may be found which will reduce my phantasm to the common-place—some intellect more calm, more logical, and far less excitable than my own, which will perceive, in the circumstances I detail with awe, nothing more than an ordinary succession of very natural causes and effects.~  From my infancy I was noted for the docility and humanity of my disposition. My tenderness of heart was even so conspicuous as to make me the jest of my companions. I was especially fond of animals, and was indulged by my parents with a great variety of pets. With these I spent most of my time, and never was so happy as when feeding and caressing them. This peculiarity of character grew with my growth, and in my manhood, I derived from it one of my principal sources of pleasure. To those who have cherished an affection for a faithful and sagacious dog, I need hardly be at the trouble of explaining the nature or the intensity of the gratification thus derivable. There is something in the unselfish and self-sacrificing love of a brute, which goes directly to the heart of him who has had frequent occasion to test the paltry friendship and gossamer fidelity of mere Man.~  I married early, and was happy to find in my wife a disposition not uncongenial with my own. Observing my partiality for domestic pets, she lost no opportunity of procuring those of the most agreeable kind. We had birds, gold-fish, a fine dog, rabbits, a small monkey, and a cat.~  This latter was a remarkably large and beautiful animal, entirely black, and sagacious to an astonishing degree. In speaking of his intelligence, my wife, who at heart was not a little tinctured with superstition, made frequent allusion to the ancient popular notion, which regarded all black cats as witches in disguise. Not that she was ever serious upon this point—and I mention the matter at all for no better reason than that it happens, just now, to be remembered.~  Pluto—this was the cat\'s name—was my favorite pet and playmate. I alone fed him, and he attended me wherever I went about the house. It was even with difficulty that I could prevent him from following me through the streets.~  Our friendship lasted, in this manner, for several years, during which my general temperament and character—through the instrumentality of the Fiend Intemperance—had (I blush to confess it) experienced a radical alteration for the worse. I grew, day by day, more moody, more irritable, more regardless of the feelings of others. I suffered myself to use intemperate language to my wife. At length, I even offered her personal violence. My pets, of course, were made to feel the change in my disposition. I not only neglected, but ill-used them. For Pluto, however, I still retained sufficient regard to restrain me from maltreating him, as I made no scruple of maltreating the rabbits, the monkey, or even the dog, when by accident, or through affection, they came in my way. But my disease grew upon me—for what disease is like Alcohol!—and at length even Pluto, who was now becoming old, and consequently somewhat peevish—even Pluto began to experience the effects of my ill temper.~  One night, returning home, much intoxicated, from one of my haunts about town, I fancied that the cat avoided my presence. I seized him; when, in his fright at my violence, he inflicted a slight wound upon my hand with his teeth. The fury of a demon instantly possessed me. I knew myself no longer. My original soul seemed, at once, to take its flight from my body and a more than fiendish malevolence, gin-nurtured, thrilled every fibre of my frame. I took from my waistcoat-pocket a pen-knife, opened it, grasped the poor beast by the throat, and deliberately cut one of its eyes from the socket! I blush, I burn, I shudder, while I pen the damnable atrocity.~  When reason returned with the morning—when I had slept off the fumes of the night\'s debauch—I experienced a sentiment half of horror, half of remorse, for the crime of which I had been guilty; but it was, at best, a feeble and equivocal feeling, and the soul remained untouched. I again plunged into excess, and soon drowned in wine all memory of the deed.~  In the meantime the cat slowly recovered. The socket of the lost eye presented, it is true, a frightful appearance, but he no longer appeared to suffer any pain. He went about the house as usual, but, as might be expected, fled in extreme terror at my approach. I had so much of my old heart left, as to be at first grieved by this evident dislike on the part of a creature which had once so loved me. But this feeling soon gave place to irritation. And then came, as if to my final and irrevocable overthrow, the spirit of PERVERSENESS. Of this spirit philosophy takes no account. Yet I am not more sure that my soul lives, than I am that perverseness is one of the primitive impulses of the human heart—one of the indivisible primary faculties, or sentiments, which give direction to the character of Man. Who has not, a hundred times, found himself committing a vile or a silly action, for no other reason than because he knows he should not? Have we not a perpetual inclination, in the teeth of our best judgment, to violate that which is Law, merely because we understand it to be such? This spirit of perverseness, I say, came to my final overthrow. It was this unfathomable longing of the soul to vex itself—to offer violence to its own nature—to do wrong for the wrong\'s sake only—that urged me to continue and finally to consummate the injury I had inflicted upon the unoffending brute. One morning, in cool blood, I slipped a noose about its neck and hung it to the limb of a tree;—hung it with the tears streaming from my eyes, and with the bitterest remorse at my heart;—hung it because I knew that it had loved me, and because I felt it had given me no reason of offence;—hung it because I knew that in so doing I was committing a sin—a deadly sin that would so jeopardize my immortal soul as to place it—if such a thing were possible—even beyond the reach of the infinite mercy of the Most Merciful and Most Terrible God.~  On the night of the day on which this cruel deed was done, I was aroused from sleep by the cry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great difficulty that my wife, a servant, and myself, made our escape from the conflagration. The destruction was complete. My entire worldly wealth was swallowed up, and I resigned myself thenceforward to despair.~  I am above the weakness of seeking to establish a sequence of cause and effect, between the disaster and the atrocity. But I am detailing a chain of facts—and wish not to leave even a possible link imperfect. On the day succeeding the fire, I visited the ruins. The walls, with one exception, had fallen in. This exception was found in a compartment wall, not very thick, which stood about the middle of the house, and against which had rested the head of my bed. The plastering had here, in great measure, resisted the action of the fire—a fact which I attributed to its having been recently spread. About this wall a dense crowd were collected, and many persons seemed to be examining a particular portion of it with very minute and eager attention. The words &quot;strange!&quot; &quot;singular!&quot; and other similar expressions, excited my curiosity. I approached and saw, as if graven in bas relief upon the white surface, the figure of a gigantic cat. The impression was given with an accuracy truly marvellous. There was a rope about the animal\'s neck.~  When I first beheld this apparition—for I could scarcely regard it as less—my wonder and my terror were extreme. But at length reflection came to my aid. The cat, I remembered, had been hung in a garden adjacent to the house. Upon the alarm of fire, this garden had been immediately filled by the crowd—by some one of whom the animal must have been cut from the tree and thrown, through an open window, into my chamber. This had probably been done with the view of arousing me from sleep. The falling of other walls had compressed the victim of my cruelty into the substance of the freshly-spread plaster; the lime of which, with the flames, and the ammonia from the carcass, had then accomplished the portraiture as I saw it.~  Although I thus readily accounted to my reason, if not altogether to my conscience, for the startling fact just detailed, it did not the less fail to make a deep impression upon my fancy. For months I could not rid myself of the phantasm of the cat; and, during this period, there came back into my spirit a half-sentiment that seemed, but was not, remorse. I went so far as to regret the loss of the animal, and to look about me, among the vile haunts which I now habitually frequented, for another pet of the same species, and of somewhat similar appearance, with which to supply its place.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>Excerpt from "The Black Cat"</p><p style="text-indent: 1.5em;">  <em>by Edgar Allan Poe</em></p><p style="text-indent: 1.5em;">  For the most wild, yet most homely narrative which I am about to pen, I neither expect nor solicit belief. Mad indeed would I be to expect it, in a case where my very senses reject their own evidence. Yet, mad am I not—and very surely do I not dream. But to-morrow I die, and to-day I would unburthen my soul. My immediate purpose is to place before the world, plainly, succinctly, and without comment, a series of mere household events. In their consequences, these events have terrified—have tortured—have destroyed me. Yet I will not attempt to expound them. To me, they have presented little but Horror—to many they will seem less terrible than <em>barroques</em>. Hereafter, perhaps, some intellect may be found which will reduce my phantasm to the common-place—some intellect more calm, more logical, and far less excitable than my own, which will perceive, in the circumstances I detail with awe, nothing more than an ordinary succession of very natural causes and effects.</p><p style="text-indent: 1.5em;">  From my infancy I was noted for the docility and humanity of my disposition. My tenderness of heart was even so conspicuous as to make me the jest of my companions. I was especially fond of animals, and was indulged by my parents with a great variety of pets. With these I spent most of my time, and never was so happy as when feeding and caressing them. This peculiarity of character grew with my growth, and in my manhood, I derived from it one of my principal sources of pleasure. To those who have cherished an affection for a faithful and sagacious dog, I need hardly be at the trouble of explaining the nature or the intensity of the gratification thus derivable. There is something in the unselfish and self-sacrificing love of a brute, which goes directly to the heart of him who has had frequent occasion to test the paltry friendship and gossamer fidelity of mere <em>Man</em>.</p><p style="text-indent: 1.5em;">  I married early, and was happy to find in my wife a disposition not uncongenial with my own. Observing my partiality for domestic pets, she lost no opportunity of procuring those of the most agreeable kind. We had birds, gold-fish, a fine dog, rabbits, a small monkey, and <em>a cat</em>.</p><p style="text-indent: 1.5em;">  This latter was a remarkably large and beautiful animal, entirely black, and sagacious to an astonishing degree. In speaking of his intelligence, my wife, who at heart was not a little tinctured with superstition, made frequent allusion to the ancient popular notion, which regarded all black cats as witches in disguise. Not that she was ever <em>serious</em> upon this point—and I mention the matter at all for no better reason than that it happens, just now, to be remembered.</p><p style="text-indent: 1.5em;">  Pluto—this was the cat's name—was my favorite pet and playmate. I alone fed him, and he attended me wherever I went about the house. It was even with difficulty that I could prevent him from following me through the streets.</p><p style="text-indent: 1.5em;">  Our friendship lasted, in this manner, for several years, during which my general temperament and character—through the instrumentality of the Fiend Intemperance—had (I blush to confess it) experienced a radical alteration for the worse. I grew, day by day, more moody, more irritable, more regardless of the feelings of others. I suffered myself to use intemperate language to my wife. At length, I even offered her personal violence. My pets, of course, were made to feel the change in my disposition. I not only neglected, but ill-used them. For Pluto, however, I still retained sufficient regard to restrain me from maltreating him, as I made no scruple of maltreating the rabbits, the monkey, or even the dog, when by accident, or through affection, they came in my way. But my disease grew upon me—for what disease is like Alcohol!—and at length even Pluto, who was now becoming old, and consequently somewhat peevish—even Pluto began to experience the effects of my ill temper.</p><p style="text-indent: 1.5em;">  One night, returning home, much intoxicated, from one of my haunts about town, I fancied that the cat avoided my presence. I seized him; when, in his fright at my violence, he inflicted a slight wound upon my hand with his teeth. The fury of a demon instantly possessed me. I knew myself no longer. My original soul seemed, at once, to take its flight from my body and a more than fiendish malevolence, gin-nurtured, thrilled every fibre of my frame. I took from my waistcoat-pocket a pen-knife, opened it, grasped the poor beast by the throat, and deliberately cut one of its eyes from the socket! I blush, I burn, I shudder, while I pen the damnable atrocity.</p><p style="text-indent: 1.5em;">  When reason returned with the morning—when I had slept off the fumes of the night's debauch—I experienced a sentiment half of horror, half of remorse, for the crime of which I had been guilty; but it was, at best, a feeble and equivocal feeling, and the soul remained untouched. I again plunged into excess, and soon drowned in wine all memory of the deed.</p><p style="text-indent: 1.5em;">  In the meantime the cat slowly recovered. The socket of the lost eye presented, it is true, a frightful appearance, but he no longer appeared to suffer any pain. He went about the house as usual, but, as might be expected, fled in extreme terror at my approach. I had so much of my old heart left, as to be at first grieved by this evident dislike on the part of a creature which had once so loved me. But this feeling soon gave place to irritation. And then came, as if to my final and irrevocable overthrow, the spirit of PERVERSENESS. Of this spirit philosophy takes no account. Yet I am not more sure that my soul lives, than I am that perverseness is one of the primitive impulses of the human heart—one of the indivisible primary faculties, or sentiments, which give direction to the character of Man. Who has not, a hundred times, found himself committing a vile or a silly action, for no other reason than because he knows he should not? Have we not a perpetual inclination, in the teeth of our best judgment, to violate that which is <em>Law</em>, merely because we understand it to be such? This spirit of perverseness, I say, came to my final overthrow. It was this unfathomable longing of the soul <em>to vex itself</em>—to offer violence to its own nature—to do wrong for the wrong's sake only—that urged me to continue and finally to consummate the injury I had inflicted upon the unoffending brute. One morning, in cool blood, I slipped a noose about its neck and hung it to the limb of a tree;—hung it with the tears streaming from my eyes, and with the bitterest remorse at my heart;—hung it <em>because</em> I knew that it had loved me, and <em>because</em> I felt it had given me no reason of offence;—hung it <em>because</em> I knew that in so doing I was committing a sin—a deadly sin that would so jeopardize my immortal soul as to place it—if such a thing were possible—even beyond the reach of the infinite mercy of the Most Merciful and Most Terrible God.</p><p style="text-indent: 1.5em;">  On the night of the day on which this cruel deed was done, I was aroused from sleep by the cry of fire. The curtains of my bed were in flames. The whole house was blazing. It was with great difficulty that my wife, a servant, and myself, made our escape from the conflagration. The destruction was complete. My entire worldly wealth was swallowed up, and I resigned myself thenceforward to despair.</p><p style="text-indent: 1.5em;">  I am above the weakness of seeking to establish a sequence of cause and effect, between the disaster and the atrocity. But I am detailing a chain of facts—and wish not to leave even a possible link imperfect. On the day succeeding the fire, I visited the ruins. The walls, with one exception, had fallen in. This exception was found in a compartment wall, not very thick, which stood about the middle of the house, and against which had rested the head of my bed. The plastering had here, in great measure, resisted the action of the fire—a fact which I attributed to its having been recently spread. About this wall a dense crowd were collected, and many persons seemed to be examining a particular portion of it with very minute and eager attention. The words "strange!" "singular!" and other similar expressions, excited my curiosity. I approached and saw, as if graven in <em>bas relief</em> upon the white surface, the figure of a gigantic <em>cat</em>. The impression was given with an accuracy truly marvellous. There was a rope about the animal's neck.</p><p style="text-indent: 1.5em;">  When I first beheld this apparition—for I could scarcely regard it as less—my wonder and my terror were extreme. But at length reflection came to my aid. The cat, I remembered, had been hung in a garden adjacent to the house. Upon the alarm of fire, this garden had been immediately filled by the crowd—by some one of whom the animal must have been cut from the tree and thrown, through an open window, into my chamber. This had probably been done with the view of arousing me from sleep. The falling of other walls had compressed the victim of my cruelty into the substance of the freshly-spread plaster; the lime of which, with the flames, and the <em>ammonia</em> from the carcass, had then accomplished the portraiture as I saw it.</p><p style="text-indent: 1.5em;">  Although I thus readily accounted to my reason, if not altogether to my conscience, for the startling fact just detailed, it did not the less fail to make a deep impression upon my fancy. For months I could not rid myself of the phantasm of the cat; and, during this period, there came back into my spirit a half-sentiment that seemed, but was not, remorse. I went so far as to regret the loss of the animal, and to look about me, among the vile haunts which I now habitually frequented, for another pet of the same species, and of somewhat similar appearance, with which to supply its place.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/09_lp_assessment_e_the_black_cat">
+    <input type="hidden" name="_token" value="VOaGGXReJw4tsRze36KJN09XoIA0UlRawPDuXNy0" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/09_lp_assessment_e_the_black_cat";
+    var resetURL="/uebfa/practice/09_lp_assessment_e_the_black_cat";
+    window.onload = userScore;</script>
+
+
+<h2>Excerpt from “The Black Cat”
+
+ATOS 9.82 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠃⠁⠎⠫⠀⠘⠥⠀⠮⠀⠎⠏⠂⠅⠻⠄⠎⠀⠔⠞⠗⠕⠙⠥⠉⠰⠝⠀⠷⠀⠓⠍⠋⠀⠯⠀⠦<br>⠀⠆⠓⠁⠧⠊⠕⠗⠂⠀⠐⠱⠀⠩⠙⠀⠮⠀⠗⠂⠙⠻⠀⠑⠭⠏⠑⠉⠞⠀⠹⠀⠌⠕⠗⠽⠀⠞⠕<br>⠀⠑⠧⠢⠞⠥⠁⠇⠇⠽⠀⠇⠂⠙⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠮⠀⠝⠜⠗⠁⠞⠕⠗⠀⠺⠀⠏⠗⠕⠃⠁⠃⠇⠽⠀⠋⠔⠙⠀⠁<br>⠀⠩⠑⠇⠞⠻⠀⠿⠀⠺⠨⠙⠫⠀⠯⠀⠁⠃⠯⠕⠝⠫⠀⠁⠝⠊⠍⠁⠇⠎<br>⠀⠳⠀⠷⠀⠁⠀⠎⠢⠎⠑⠀⠷⠀⠗⠑⠎⠏⠕⠝⠎⠊⠃⠊⠇⠰⠽⠀⠞⠕<br>⠀⠉⠗⠂⠞⠥⠗⠑⠎⠀⠱⠕⠀⠸⠉⠀⠉⠜⠑⠀⠿⠀⠮⠍⠧⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠮⠀⠝⠜⠗⠁⠞⠕⠗⠀⠺⠀⠆⠀⠓⠕⠗⠗⠊⠋⠊⠫⠀⠱⠢⠀⠓⠑<br>⠀⠇⠑⠜⠝⠎⠀⠞⠀⠦⠀⠺⠊⠋⠑⠀⠙⠑⠎⠏⠊⠎⠑⠎⠀⠁⠇⠇<br>⠀⠁⠝⠊⠍⠁⠇⠎⠀⠯⠀⠓⠁⠎⠀⠃⠑⠢⠀⠎⠑⠉⠗⠑⠞⠇⠽⠀⠅⠊⠇⠇⠬<br>⠀⠦⠀⠏⠑⠞⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠮⠀⠝⠜⠗⠁⠞⠕⠗⠀⠺⠀⠇⠑⠜⠝⠀⠮⠀⠻⠗⠕⠗⠀⠷⠀⠦<br>⠀⠺⠁⠽⠎⠂⠀⠌⠕⠏⠀⠦⠀⠳⠀⠷⠀⠒⠞⠗⠕⠇⠀⠆⠓⠁⠧⠊⠕⠗⠂<br>⠀⠯⠀⠆⠉⠕⠍⠑⠀⠁⠀⠏⠗⠕⠙⠥⠉⠞⠊⠧⠑⠀⠍⠑⠍⠃⠻⠀⠷<br>⠀⠎⠕⠉⠊⠑⠞⠽⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠮⠀⠝⠜⠗⠁⠞⠕⠗⠀⠺⠀⠑⠎⠉⠁⠇⠁⠞⠑⠀⠔⠀⠦⠀⠧⠊⠕⠇⠢⠞<br>⠀⠆⠓⠁⠧⠊⠕⠗⠀⠯⠀⠉⠕⠍⠍⠊⠞⠀⠁⠀⠉⠗⠊⠍⠑⠀⠺⠕⠗⠹⠽⠀⠷<br>⠀⠮⠀⠙⠂⠹⠀⠏⠢⠁⠇⠞⠽⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠡⠕⠊⠉⠑⠀⠕⠝⠀⠮⠀⠐⠏⠀⠷⠀⠮⠀⠁⠥⠹⠕⠗⠀⠛⠊⠧⠑⠎⠀⠮<br>⠀⠗⠂⠙⠻⠀⠗⠂⠎⠕⠝⠎⠀⠞⠕⠀⠙⠳⠃⠞⠀⠮⠀⠋⠥⠇⠇⠀⠁⠒⠥⠗⠁⠉⠽⠀⠷⠀⠮<br>⠀⠝⠜⠗⠁⠞⠕⠗⠄⠎⠀⠞⠁⠇⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠮⠀⠡⠕⠊⠉⠑⠀⠞⠕⠀⠌⠜⠞⠀⠭⠀⠵⠀⠁⠀⠒⠋⠑⠎⠨⠝<br>⠀⠎⠥⠶⠑⠌⠎⠀⠮⠀⠝⠜⠗⠁⠞⠕⠗⠀⠊⠎⠀⠏⠗⠕⠃⠁⠃⠇⠽⠀⠇⠽⠬</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠮⠀⠥⠎⠑⠀⠷⠀⠁⠀⠋⠌⠤⠏⠻⠎⠕⠝⠀⠝⠜⠗⠁⠞⠕⠗⠀⠱⠕<br>⠀⠔⠎⠊⠌⠎⠀⠓⠑⠀⠊⠎⠀⠝⠀⠔⠎⠁⠝⠑⠀⠊⠍⠏⠇⠊⠑⠎⠀⠞⠀⠓⠑<br>⠀⠊⠎⠀⠒⠎⠊⠙⠻⠫⠀⠔⠎⠁⠝⠑⠀⠃⠽⠀⠕⠮⠗⠎⠀⠯⠀⠍⠁⠽⠀⠝<br>⠀⠆⠀⠮⠀⠃⠑⠌⠀⠚⠥⠙⠛⠑⠀⠷⠀⠦⠀⠪⠝⠀⠗⠂⠇⠰⠽⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠮⠀⠔⠿⠍⠁⠰⠝⠀⠁⠃⠀⠮⠀⠝⠜⠗⠁⠞⠕⠗⠄⠎⠀⠺⠊⠋⠑⠀⠊⠎<br>⠀⠎⠉⠁⠝⠞⠽⠀⠯⠀⠎⠥⠶⠑⠌⠎⠀⠞⠀⠓⠑⠀⠓⠁⠎⠀⠍⠁⠙⠑⠀⠓⠻<br>⠀⠥⠏⠀⠞⠕⠀⠉⠕⠧⠻⠀⠦⠀⠇⠐⠕⠇⠊⠰⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠮⠀⠝⠜⠗⠁⠞⠕⠗⠄⠎⠀⠇⠕⠧⠑⠀⠿⠀⠁⠝⠊⠍⠁⠇⠎<br>⠀⠑⠭⠞⠢⠙⠎⠀⠞⠕⠀⠉⠁⠞⠎⠀⠯⠀⠍⠕⠝⠅⠑⠽⠎⠂⠀⠱⠀⠇⠂⠙⠎<br>⠀⠮⠀⠗⠂⠙⠻⠀⠞⠕⠀⠎⠥⠎⠏⠑⠉⠞⠀⠓⠑⠀⠊⠎⠀⠝⠀⠞⠑⠇⠇⠬<br>⠀⠮⠀⠞⠗⠥⠹⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠔⠀⠮⠀⠒⠞⠑⠭⠞⠀⠷⠀⠮⠀⠋⠌⠀⠏⠜⠁⠛⠗⠁⠏⠓⠂⠀⠱⠁⠞⠀⠙⠕⠑⠎⠀⠮<br>⠀⠘⠺⠀⠦⠏⠓⠁⠝⠞⠁⠎⠍⠴⠀⠍⠂⠝⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠞⠻⠗⠊⠋⠽⠬⠀⠧⠊⠨⠝</label><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠓⠁⠇⠇⠥⠉⠔⠁⠰⠝⠀⠙⠥⠑⠀⠞⠕⠀⠁⠀⠍⠫⠊⠉⠁⠇<br>⠀⠒⠙⠊⠰⠝</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠑⠧⠊⠇⠀⠸⠎⠎⠀⠎⠑⠢⠀⠳⠀⠷⠀⠮⠀⠉⠕⠗⠝⠻⠀⠷<br>⠀⠐⠕⠄⠎⠀⠑⠽⠑</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠋⠐⠗⠢⠬⠤⠇⠕⠕⠅⠬⠀⠏⠕⠇⠊⠉⠑⠍⠁⠝</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠔⠞⠻⠑⠌⠀⠷⠀⠼⠁⠊⠞⠓⠀⠉⠢⠞⠥⠗⠽⠀⠠⠁⠍⠻⠊⠉⠁⠝<br>⠀⠗⠂⠙⠻⠩⠊⠏⠀⠺⠙⠀⠹⠀⠌⠕⠗⠽⠀⠁⠏⠏⠂⠇⠀⠞⠕⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠁⠀⠎⠔⠉⠻⠑⠀⠆⠇⠊⠑⠋⠀⠞⠀⠠⠛⠕⠙⠀⠺⠀⠝⠀⠁⠇⠇⠪<br>⠀⠃⠁⠙⠀⠹⠬⠎⠀⠞⠕⠀⠓⠁⠏⠏⠢⠀⠞⠕⠀⠛⠙⠀⠏</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠁⠀⠌⠗⠰⠛⠀⠋⠁⠊⠹⠀⠔⠀⠮⠀⠠⠏⠗⠕⠞⠑⠌⠁⠝⠞⠀⠐⠺<br>⠀⠑⠹⠊⠉⠀⠷⠀⠸⠮⠀⠿⠑⠐⠋⠎</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠁⠀⠛⠗⠪⠬⠀⠐⠥⠌⠯⠬⠀⠷⠀⠮⠀⠏⠎⠽⠡⠕⠇⠕⠛⠊⠉⠁⠇<br>⠀⠉⠁⠥⠎⠑⠎⠀⠷⠀⠉⠗⠊⠍⠔⠁⠇⠀⠆⠓⠁⠧⠊⠕⠗</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠁⠀⠝⠁⠰⠝⠁⠇⠊⠌⠊⠉⠀⠙⠗⠊⠧⠑⠀⠞⠪⠜⠙⠀⠺⠑⠌⠺⠜⠙<br>⠀⠑⠭⠏⠁⠝⠨⠝</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠮⠀⠝⠜⠗⠁⠞⠕⠗⠀⠍⠂⠝⠀⠱⠢⠀⠓⠑⠀⠎⠁⠽⠎⠀⠦⠠⠋<br>⠀⠍⠽⠀⠔⠋⠁⠝⠉⠽⠀⠠⠊⠀⠴⠀⠝⠕⠞⠫⠀⠿⠀⠮⠀⠙⠕⠉⠊⠇⠰⠽⠀⠯<br>⠀⠓⠥⠍⠁⠝⠰⠽⠀⠷⠀⠍⠽⠀⠲⠏⠕⠎⠊⠰⠝⠦⠴</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠓⠑⠀⠓⠁⠎⠀⠍⠁⠔⠞⠁⠔⠫⠀⠁⠀⠡⠊⠇⠙⠊⠩⠀⠯<br>⠀⠏⠑⠞⠞⠽⠀⠁⠞⠞⠊⠞⠥⠙⠑⠀⠐⠹⠳⠞⠀⠦<br>⠀⠁⠙⠥⠇⠞⠓⠕⠕⠙⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠓⠑⠀⠓⠁⠎⠀⠁⠇⠺⠀⠃⠑⠢⠀⠏⠻⠉⠧⠙⠀⠵⠀⠁⠀⠅⠔⠙⠀⠯<br>⠀⠎⠺⠑⠑⠞⠤⠞⠑⠍⠏⠻⠫⠀⠔⠙⠊⠧⠊⠙⠥⠁⠇⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠓⠑⠀⠓⠁⠎⠀⠝⠐⠑⠀⠇⠊⠅⠫⠀⠮⠀⠉⠕⠍⠏⠁⠝⠽⠀⠷⠀⠏<br>⠀⠆⠉⠀⠓⠑⠀⠏⠗⠑⠋⠻⠎⠀⠮⠀⠇⠕⠽⠁⠇⠞⠽⠀⠷<br>⠀⠁⠝⠊⠍⠁⠇⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠓⠑⠀⠓⠁⠎⠀⠸⠓⠀⠁⠀⠙⠊⠖⠊⠉⠥⠇⠞⠀⠡⠊⠇⠙⠓⠕⠕⠙⠀⠱<br>⠀⠓⠁⠎⠀⠉⠁⠥⠎⠫⠀⠦⠀⠉⠥⠗⠗⠢⠞⠀⠙⠑⠧⠊⠁⠝⠞<br>⠀⠆⠓⠁⠧⠊⠕⠗⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

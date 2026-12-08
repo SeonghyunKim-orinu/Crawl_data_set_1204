@@ -1,0 +1,5 @@
+{"url": "/nemeth/unit19a", "action": "get", "file": "data/raw_v4/nemeth_unit19a.html", "status": "ok", "time": "2026-12-08T17:59:34"}
+{"url": "/nemeth/practice/19", "action": "get", "file": "data/raw_v4/nemeth_practice_19.html", "status": "ok", "time": "2026-12-08T17:59:37"}
+{"url": "/nemeth/practice/19", "action": "answers", "file": "data/raw_v4/answers_nemeth_practice_19.html", "status": "ok", "time": "2026-12-08T17:59:41"}
+{"url": "/nemeth/practice/19", "action": "choice0", "file": "data/raw_v4/answers_nemeth_practice_19_choice0.html", "status": "ok", "time": "2026-12-08T17:59:49"}
+{"url": "/nemeth/practice/19", "action": "choice1", "file": "data/raw_v4/answers_nemeth_practice_19_choice1.html", "status": "ok", "time": "2026-12-08T17:59:56"}

@@ -1,0 +1,72 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "21",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit21a",
+      "type": "reading",
+      "section": "Brain Boost Reading Workout 1",
+      "site_grade": 2,
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "exclude_sentences": [
+        "⠠⠊⠀⠞⠕⠇⠙⠀⠓⠍⠂⠀⠦⠠⠏⠻⠓⠀⠺⠑⠀⠩⠙⠀⠒⠞⠔⠥⠑⠀⠞⠕⠀⠐⠺⠀⠕⠝⠀⠭⠀⠳⠗⠧⠎⠀⠯⠀⠛⠑⠞⠀⠁⠀⠃⠁⠎⠊⠉⠀⠅⠀⠷⠀⠮⠀⠋⠌⠀⠎⠑⠉⠰⠝⠀⠃⠽⠀⠞⠍⠲⠴"
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "사용자 결정으로 제외: ⠠⠊⠀⠞⠕⠇⠙⠀⠓⠍⠂⠀⠦⠠⠏⠻⠓⠀⠺⠑⠀⠩⠙⠀⠒⠞⠔⠥⠑⠀⠞⠕⠀⠐⠺⠀⠕⠝⠀⠭⠀⠳⠗⠧⠎⠀⠯⠀⠛⠑⠞⠀⠁⠀⠃⠁⠎⠊⠉⠀⠅⠀⠷⠀⠮⠀⠋⠌⠀⠎⠑⠉⠰⠝⠀⠃⠽⠀⠞⠍⠲⠴"
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/unit21b",
+      "type": "reading",
+      "section": "Brain Boost Reading Workout 2",
+      "site_grade": 2,
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "exclude_sentences": [
+        "⠠⠊⠀⠙⠑⠉⠊⠙⠫⠀⠞⠀⠠⠊⠀⠺⠙⠀⠗⠀⠍⠁⠅⠑⠀⠁⠀⠧⠊⠙⠑⠕⠀⠏⠗⠕⠙⠥⠉⠰⠝⠀⠾⠀⠓⠊⠌⠕⠗⠊⠉⠁⠇⠀⠐⠡⠎⠀⠙⠑⠎⠉⠗⠊⠃⠬⠀⠮⠀⠙⠕⠉⠥⠰⠞⠲",
+        "⠠⠭⠀⠞⠕⠕⠅⠀⠸⠍⠀⠞⠗⠊⠑⠎⠂⠀⠃⠀⠚⠀⠵⠀⠠⠊⠀⠴⠀⠁⠇⠍⠀⠋⠔⠊⠩⠫⠂⠀⠮⠀⠉⠕⠍⠏⠥⠞⠻⠀⠞⠥⠗⠝⠫⠀⠷⠋⠲"
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "사용자 결정으로 제외: ⠠⠊⠀⠙⠑⠉⠊⠙⠫⠀⠞⠀⠠⠊⠀⠺⠙⠀⠗⠀⠍⠁⠅⠑⠀⠁⠀⠧⠊⠙⠑⠕⠀⠏⠗⠕⠙⠥⠉⠰⠝⠀⠾⠀⠓⠊⠌⠕⠗⠊⠉⠁⠇⠀⠐⠡⠎⠀⠙⠑⠎⠉⠗⠊⠃⠬⠀⠮⠀⠙⠕⠉⠥⠰⠞⠲ / ⠠⠭⠀⠞⠕⠕⠅⠀⠸⠍⠀⠞⠗⠊⠑⠎⠂⠀⠃⠀⠚⠀⠵⠀⠠⠊⠀⠴⠀⠁⠇⠍⠀⠋⠔⠊⠩⠫⠂⠀⠮⠀⠉⠕⠍⠏⠥⠞⠻⠀⠞⠥⠗⠝⠫⠀⠷⠋⠲"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit21c",
+      "type": "reading",
+      "section": "Brain Boost UEB Reading Workout 3",
+      "site_grade": 2,
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "exclude_sentences": [
+        "⠠⠍⠽⠀⠸⠎⠎⠀⠶⠀⠇⠪⠆⠀⠐⠮⠀⠴⠀⠝⠕⠀⠐⠞⠀⠿⠀⠁⠀⠎⠑⠉⠕⠝⠙⠀⠡⠨⠑⠲"
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "사용자 결정으로 제외: ⠠⠍⠽⠀⠸⠎⠎⠀⠶⠀⠇⠪⠆⠀⠐⠮⠀⠴⠀⠝⠕⠀⠐⠞⠀⠿⠀⠁⠀⠎⠑⠉⠕⠝⠙⠀⠡⠨⠑⠲; h1이 비어 있어 목차 제목을 Section으로 사용"
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/unit21d",
+      "type": "skip",
+      "section": "Brain Boost",
+      "site_grade": 2,
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04)"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 20과 다름: {'skip': 2} -> {'reading': 3, 'skip': 1}",
+  "issues": []
+}

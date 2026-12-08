@@ -1,0 +1,495 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjEzNjgwMDY3MDE1ODA0NjUzJTJDJTIydyUyMiUzQTEyODAlMkMlMjJoJTIyJTNBNzIwJTJDJTIyaiUyMiUzQTcyMCUyQyUyMmUlMjIlM0ExMjgwJTJDJTIybCUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGYnJhaWxsZWJyYWluLmFwaHRlY2gub3JnJTJGdWViZmElMkZwcmFjdGljZSUyRjEwX2xwX2Fzc2Vzc21lbnRfYV9kYXBobmVfYW5kX3Bob2VidXMlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="YMN2qpfu4YzyVj7MDNLM2Qz5J98alaG9Lx2eFua9">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"YMN2qpfu4YzyVj7MDNLM2Qz5J98alaG9Lx2eFua9"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="2497fcb4-ea14-4556-9609-b635c76b762f">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="2497fcb4-ea14-4556-9609-b635c76b762f";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Daphne and Phoebus
+
+ATOS 10.04</h1>
+
+<p>Word Count: 1317</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠙⠁⠏⠓⠝⠑⠀⠯⠀⠠⠏⠓⠕⠑⠃⠥⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠽⠀⠀⠠⠕⠧⠊⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠙⠁⠏⠓⠝⠑⠂⠀⠮⠀⠙⠁⠥⠣⠞⠻⠀⠷⠀⠁⠀⠠⠗⠊⠧⠻⠀⠠⠛⠕⠙⠀⠴⠀⠋⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠇⠕⠧⠫⠀⠃⠽⠀⠠⠏⠓⠕⠑⠃⠥⠎⠂⠀⠮⠀⠛⠗⠞⠀⠠⠛⠕⠙⠀⠷⠀⠛⠇⠕⠗⠊⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠣⠞⠲⠀⠄⠠⠞⠺⠁⠎⠀⠝⠀⠁⠀⠉⠁⠥⠎⠑⠀⠷⠀⠡⠨⠑⠀⠃⠀⠳⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠥⠏⠊⠙⠄⠎⠀⠧⠢⠛⠑⠰⠇⠀⠎⠏⠊⠞⠑⠀⠞⠀⠩⠑⠀⠴⠀⠋⠁⠞⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠗⠰⠞⠀⠮⠀⠐⠇⠀⠷⠀⠇⠊⠣⠞⠲⠀⠠⠿⠀⠠⠏⠓⠕⠑⠃⠥⠎⠂⠀⠏⠗⠳⠙⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠏⠽⠹⠕⠝⠄⠎⠀⠙⠂⠹⠂⠀⠆⠓⠑⠇⠙⠀⠞⠀⠊⠍⠏⠊⠩⠀⠛⠕⠙⠀⠷⠀⠠⠇⠕⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠘⠥⠀⠁⠀⠐⠞⠀⠱⠢⠀⠓⠑⠀⠴⠀⠃⠢⠙⠬⠀⠦⠀⠙⠊⠍⠔⠊⠩⠫⠀⠃⠪⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠕⠊⠉⠬⠀⠦⠀⠒⠞⠑⠍⠏⠞⠀⠔⠀⠁⠝⠛⠻⠀⠎⠙⠆⠀⠦⠠⠱⠁⠞⠂⠀⠺⠁⠝⠞⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠕⠽⠂⠀⠜⠑⠀⠍⠊⠣⠞⠽⠀⠜⠍⠎⠀⠞⠕⠀⠮⠑⠂⠀⠛⠗⠞⠀⠺⠂⠏⠕⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠊⠞⠫⠀⠞⠕⠀⠮⠀⠝⠑⠫⠎⠀⠷⠀⠺⠜⠦⠀⠠⠮⠀⠃⠪⠀⠊⠎⠀⠕⠝⠇⠽⠀⠿⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠎⠑⠀⠷⠀⠘⠹⠀⠇⠜⠛⠑⠀⠙⠑⠊⠞⠊⠑⠎⠀⠷⠀⠓⠂⠧⠢⠀⠘⠱⠀⠌⠗⠢⠛⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠽⠀⠙⠂⠇⠀⠺⠨⠙⠎⠂⠀⠍⠕⠗⠞⠁⠇⠂⠀⠞⠕⠀⠮⠀⠎⠁⠧⠁⠛⠑⠀⠃⠂⠌⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠽⠆⠀⠯⠀⠱⠕⠀⠉⠳⠗⠁⠛⠑⠳⠎⠀⠕⠧⠻⠉⠕⠍⠑⠀⠸⠮⠀⠋⠕⠑⠎⠲⠠⠤⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠎⠀⠁⠀⠏⠗⠕⠏⠻⠀⠺⠂⠏⠕⠝⠀⠞⠕⠀⠮⠀⠥⠎⠑⠀⠷⠀⠎⠡⠀⠵⠀⠎⠇⠑⠺⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠗⠪⠎⠀⠠⠏⠽⠹⠕⠝⠂⠀⠓⠥⠛⠑⠂⠀⠘⠱⠀⠏⠑⠌⠊⠇⠢⠞⠊⠁⠇⠀⠉⠜⠉⠁⠎⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠁⠌⠀⠑⠭⠞⠢⠞⠀⠉⠕⠧⠻⠫⠲⠀⠠⠒⠞⠢⠞⠀⠮⠑⠀⠾⠀⠮⠀⠋⠇⠁⠍⠑⠎⠀⠹⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠗⠡⠀⠢⠅⠔⠙⠇⠑⠎⠀⠐⠣⠋⠊⠗⠑⠎⠀⠞⠕⠕⠀⠎⠥⠃⠞⠇⠑⠀⠿⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠐⠳⠐⠜⠀⠯⠀⠇⠂⠧⠑⠀⠞⠕⠀⠍⠑⠀⠮⠀⠛⠇⠕⠗⠽⠀⠞⠀⠊⠎⠀⠍⠔⠑⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠞⠕⠀⠓⠍⠂⠀⠥⠝⠙⠁⠥⠝⠞⠫⠂⠀⠠⠧⠢⠥⠎⠂⠀⠎⠕⠝⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠏⠇⠊⠫⠆⠀⠦⠠⠕⠀⠠⠏⠓⠕⠑⠃⠥⠎⠂⠀⠹⠳⠀⠉⠁⠝⠌⠀⠒⠟⠥⠻⠀⠁⠇⠇⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠺⠀⠾⠀⠹⠽⠀⠌⠗⠰⠛⠀⠃⠪⠀⠯⠀⠜⠗⠪⠎⠂⠀⠃⠀⠾⠀⠹⠀⠎⠍⠁⠇⠇⠀⠜⠗⠪<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠀⠩⠀⠏⠊⠻⠉⠑⠀⠹⠽⠀⠧⠁⠥⠝⠞⠬⠀⠃⠗⠂⠌⠖⠀⠠⠯⠀⠃⠽⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠂⠎⠥⠗⠑⠀⠞⠀⠹⠽⠀⠍⠊⠣⠞⠀⠑⠭⠉⠑⠫⠎⠀⠮⠀⠃⠗⠕⠅⠢⠀⠏⠪⠻⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠽⠀⠙⠑⠋⠂⠞⠫⠀⠋⠕⠑⠎⠂⠀⠎⠀⠊⠎⠀⠹⠽⠀⠛⠇⠕⠗⠽⠀⠇⠑⠎⠎⠀⠹⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠔⠑⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠝⠕⠀⠍⠀⠓⠑⠀⠎⠙⠂⠀⠃⠀⠾⠀⠦⠀⠺⠬⠎⠀⠑⠭⠏⠯⠫⠀⠹⠰⠑⠀⠋⠇⠑⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠣⠞⠇⠽⠀⠞⠕⠀⠠⠏⠜⠝⠁⠎⠎⠥⠎⠂⠀⠇⠷⠞⠽⠀⠏⠂⠅⠲⠀⠠⠐⠮⠂⠀⠋⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠟⠥⠊⠧⠻⠀⠓⠑⠀⠏⠇⠥⠉⠅⠫⠀⠜⠗⠪⠎⠀⠞⠺⠁⠔⠂⠀⠍⠕⠌⠀⠉⠥⠗⠊⠳⠎⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠗⠐⠳⠀⠷⠀⠙⠊⠖⠻⠢⠞⠀⠜⠞⠆⠀⠐⠕⠀⠇⠕⠧⠑⠀⠑⠭⠉⠊⠞⠬⠂⠀⠐⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠏⠑⠇⠇⠬⠀⠇⠕⠧⠑⠲⠀⠠⠮⠀⠙⠜⠞⠀⠷⠀⠇⠕⠧⠑⠀⠴⠀⠛⠇⠊⠞⠞⠻⠬⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠕⠇⠙⠀⠯⠀⠩⠜⠏⠂⠀⠮⠀⠕⠮⠗⠀⠸⠓⠀⠁⠀⠃⠇⠥⠝⠞⠫⠀⠞⠊⠏⠀⠷⠀⠇⠂⠙⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠾⠀⠞⠀⠙⠥⠇⠇⠀⠇⠂⠙⠀⠙⠜⠞⠀⠓⠑⠀⠩⠕⠞⠀⠮⠀⠠⠝⠽⠍⠏⠓⠂⠀⠃⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠅⠑⠢⠀⠏⠕⠔⠞⠀⠷⠀⠮⠀⠛⠕⠇⠙⠢⠀⠙⠜⠞⠀⠓⠑⠀⠏⠊⠻⠉⠫⠀⠮⠀⠃⠐⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠍⠜⠗⠪⠀⠷⠀⠮⠀⠠⠛⠕⠙⠲⠀⠠⠊⠍⠍⠇⠽⠀⠮⠀⠐⠕⠀⠾⠀⠇⠕⠧⠑⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠊⠇⠇⠫⠂⠀⠮⠀⠕⠮⠗⠂⠀⠎⠉⠳⠞⠬⠀⠁⠞⠀⠮⠀⠹⠐⠳⠀⠷⠀⠇⠕⠧⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠚⠉⠙⠀⠔⠀⠮⠀⠙⠑⠑⠏⠀⠩⠁⠙⠪⠀⠷⠀⠮⠀⠺⠕⠕⠙⠎⠂⠀⠯⠀⠵⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠗⠛⠔⠀⠠⠏⠓⠕⠑⠃⠑⠀⠐⠣⠱⠕⠀⠙⠢⠊⠑⠎⠀⠮⠀⠚⠕⠽⠎⠀⠷⠀⠇⠕⠧⠑⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠧⠑⠎⠀⠮⠀⠚⠕⠽⠎⠀⠷⠀⠡⠁⠎⠑⠐⠜⠀⠁⠀⠍⠁⠊⠙⠢⠄⠎⠀⠋⠊⠇⠇⠑⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠨⠙⠀⠓⠻⠀⠋⠇⠪⠬⠀⠓⠁⠊⠗⠂⠠⠤⠯⠀⠓⠻⠀⠏⠥⠗⠑⠀⠍⠔⠙⠀⠙⠢⠊⠫⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠧⠑⠀⠷⠀⠍⠁⠝⠲⠀⠠⠆⠇⠕⠧⠫⠀⠯⠀⠺⠕⠕⠫⠀⠩⠑⠀⠺⠯⠻⠫⠀⠎⠊⠇⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠹⠎⠂⠀⠿⠀⠝⠐⠑⠀⠉⠙⠀⠓⠻⠀⠍⠕⠙⠑⠌⠽⠀⠢⠙⠥⠗⠑⠀⠮⠀⠛⠇⠨⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠁⠝⠀⠕⠗⠀⠇⠊⠌⠢⠀⠞⠕⠀⠦⠀⠇⠕⠧⠑⠲⠀⠠⠓⠻⠀⠛⠗⠊⠑⠧⠬⠀⠐⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠕⠅⠑⠀⠞⠕⠀⠓⠻⠂⠀⠦⠠⠁⠇⠁⠎⠂⠀⠍⠽⠀⠙⠁⠥⠣⠞⠻⠂⠀⠠⠊⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠊⠩⠫⠀⠁⠀⠎⠕⠝⠀⠔⠀⠇⠁⠺⠂⠀⠯⠀⠝⠪⠀⠽⠀⠪⠑⠀⠁⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠯⠡⠊⠇⠙⠀⠞⠕⠀⠮⠀⠚⠕⠽⠀⠷⠀⠍⠽⠀⠕⠇⠙⠀⠁⠛⠑⠲⠴⠀⠠⠃<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠙⠁⠏⠓⠝⠑⠀⠕⠝⠇⠽⠀⠓⠥⠝⠛⠀⠓⠻⠀⠓⠂⠙⠀⠞⠕⠀⠓⠊⠙⠑⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠁⠍⠑⠲⠀⠠⠮⠀⠝⠥⠏⠞⠊⠁⠇⠀⠞⠕⠗⠡⠀⠎⠑⠑⠍⠫⠀⠉⠗⠊⠍⠔⠁⠇⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠻⠲⠀⠠⠩⠑⠀⠑⠧⠢⠀⠉⠇⠥⠝⠛⠂⠀⠉⠜⠑⠎⠎⠬⠂⠀⠾⠀⠓⠻⠀⠜⠍⠎⠀⠜⠨⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠦⠀⠝⠑⠉⠅⠂⠀⠯⠀⠏⠇⠫⠂⠀⠦⠠⠍⠽⠀⠙⠑⠜⠑⠌⠀⠐⠋⠀⠇⠑⠞⠀⠍⠑⠀⠇⠊⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠧⠊⠗⠛⠔⠀⠁⠇⠺⠂⠀⠿⠀⠗⠑⠍⠑⠍⠃⠻⠀⠠⠚⠕⠧⠑⠀⠙⠊⠙⠀⠛⠗⠁⠝⠞⠀⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠠⠙⠊⠁⠝⠁⠀⠁⠞⠀⠓⠻⠀⠃⠊⠗⠹⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠀⠹⠳⠣⠀⠓⠻⠀⠐⠋⠀⠏⠗⠕⠍⠊⠎⠫⠀⠓⠻⠀⠙⠑⠎⠊⠗⠑⠂⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠧⠑⠇⠊⠰⠎⠀⠏⠗⠑⠧⠁⠊⠇⠫⠀⠁⠛⠌⠀⠸⠮⠀⠺⠆⠀⠿⠂⠀⠠⠏⠓⠕⠑⠃⠥⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠢⠀⠓⠑⠀⠎⠁⠺⠀⠓⠻⠀⠺⠁⠭⠫⠀⠲⠞⠗⠁⠥⠣⠞⠂⠀⠯⠀⠋⠊⠇⠇⠫⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠕⠝⠙⠻⠀⠦⠀⠎⠊⠉⠅⠀⠋⠁⠝⠉⠽⠀⠗⠁⠊⠎⠫⠀⠙⠑⠇⠥⠎⠊⠧⠑⠀⠓⠕⠏⠑⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠦⠀⠪⠝⠀⠕⠗⠁⠉⠇⠑⠎⠀⠙⠉⠧⠙⠀⠓⠍⠲⠠⠤⠠⠵⠀⠮⠀⠌⠥⠆⠇⠑⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠊⠑⠇⠙⠀⠋⠇⠜⠑⠎⠀⠥⠏⠂⠀⠕⠗⠀⠵⠀⠮⠀⠌⠁⠉⠅⠫⠀⠱⠂⠞⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠎⠥⠍⠫⠀⠃⠽⠀⠋⠇⠁⠍⠑⠎⠂⠀⠢⠅⠔⠙⠇⠫⠀⠋⠀⠁⠀⠎⠏⠜⠅⠀⠕⠗⠀⠞⠕⠗⠡<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠡⠨⠑⠀⠏⠫⠑⠌⠗⠊⠁⠝⠀⠍⠁⠽⠀⠝⠑⠛⠇⠑⠉⠞⠀⠁⠞⠀⠙⠁⠺⠝⠆⠀⠎⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠃⠕⠎⠕⠍⠀⠷⠀⠮⠀⠛⠕⠙⠀⠒⠎⠥⠍⠫⠂⠀⠯⠀⠎⠀⠙⠑⠎⠊⠗⠑⠀⠋⠇⠁⠍⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠦⠀⠌⠗⠊⠉⠅⠢⠀⠓⠑⠜⠞⠲⠀⠠⠓⠑⠀⠎⠁⠺⠀⠓⠻⠀⠃⠐⠗⠀⠓⠁⠊⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠁⠧⠬⠀⠕⠝⠀⠓⠻⠀⠝⠑⠉⠅⠆⠠⠤⠦⠠⠓⠪⠀⠃⠂⠥⠞⠊⠰⠇⠀⠊⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠏⠻⠇⠽⠀⠜⠗⠁⠝⠛⠫⠖⠴⠀⠠⠓⠑⠀⠎⠁⠺⠀⠓⠻⠀⠑⠽⠑⠎⠀⠇⠀⠌⠜⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠎⠏⠜⠅⠇⠬⠀⠋⠊⠗⠑⠂⠀⠓⠻⠀⠇⠊⠏⠎⠀⠿⠀⠅⠊⠎⠎⠬⠀⠎⠺⠑⠑⠞⠑⠌⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠓⠻⠀⠓⠯⠎⠀⠯⠀⠋⠬⠻⠎⠀⠯⠀⠓⠻⠀⠜⠍⠎⠆⠀⠓⠻⠀⠩⠳⠇⠙⠻⠎⠀⠱⠊⠞⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠊⠧⠕⠗⠽⠆⠠⠤⠯⠀⠱⠁⠞⠐⠑⠀⠴⠀⠝⠀⠎⠑⠢⠀⠍⠀⠃⠂⠥⠞⠊⠰⠇⠀⠍⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠺⠊⠋⠞⠀⠵⠀⠮⠀⠺⠔⠙⠀⠋⠀⠦⠀⠏⠥⠗⠎⠥⠬⠀⠋⠑⠑⠞⠀⠮⠀⠧⠊⠗⠛⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠇⠫⠂⠀⠯⠀⠝⠑⠊⠀⠌⠕⠏⠏⠫⠀⠝⠕⠗⠀⠓⠑⠫⠫⠀⠵⠀⠓⠑⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠇⠇⠫⠆⠀⠦⠠⠕⠀⠠⠝⠽⠍⠏⠓⠖⠀⠠⠕⠀⠠⠙⠁⠏⠓⠝⠑⠖⠀⠠⠊⠀⠢⠞⠗⠂⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠑⠀⠌⠁⠽⠂⠀⠭⠀⠊⠎⠀⠝⠕⠀⠢⠑⠍⠽⠀⠞⠀⠋⠕⠇⠇⠪⠎⠀⠮⠑⠠⠤⠱⠽⠂⠀⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠇⠁⠍⠃⠀⠇⠂⠏⠎⠀⠋⠀⠮⠀⠗⠁⠛⠬⠀⠺⠕⠇⠋⠂⠀⠯⠀⠋⠀⠮⠀⠇⠊⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠥⠝⠎⠀⠮⠀⠞⠊⠍⠊⠙⠀⠋⠁⠥⠝⠂⠀⠯⠀⠋⠀⠮⠀⠑⠁⠛⠇⠑⠀⠋⠇⠊⠑⠎⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠑⠍⠃⠇⠬⠀⠙⠕⠧⠑⠂⠀⠁⠇⠇⠀⠓⠁⠌⠢⠀⠋⠀⠸⠮⠀⠝⠁⠞⠥⠗⠁⠇⠀⠢⠑⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠀⠠⠊⠀⠁⠇⠐⠕⠀⠏⠥⠗⠎⠥⠑⠀⠿⠀⠍⠽⠀⠙⠑⠜⠀⠇⠕⠧⠑⠲⠀⠠⠁⠇⠁⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠋⠀⠹⠳⠀⠩⠙⠌⠀⠋⠁⠇⠇⠀⠯⠀⠍⠜⠀⠹⠽⠀⠋⠁⠉⠑⠂⠀⠕⠗⠀⠞⠑⠜⠀⠘⠥⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠁⠍⠃⠇⠑⠀⠹⠽⠀⠎⠷⠞⠀⠹⠊⠣⠎⠂⠀⠕⠗⠀⠩⠙⠀⠠⠊⠀⠏⠗⠕⠧⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠺⠊⠇⠇⠬⠀⠉⠁⠥⠎⠑⠀⠷⠀⠏⠁⠔⠖⠀⠠⠮⠀⠺⠊⠇⠙⠻⠰⠎⠀⠊⠎⠀⠗⠳⠣⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠁⠝⠛⠻⠳⠎⠂⠀⠯⠀⠠⠊⠀⠆⠎⠑⠑⠡⠀⠮⠑⠀⠆⠀⠍⠀⠉⠜⠑⠰⠇⠠⠤⠠⠊⠀⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠕⠇⠇⠪⠀⠎⠇⠪⠇⠽⠲⠠⠤⠠⠁⠎⠅⠀⠷⠀⠱⠕⠍⠀⠹⠳⠀⠺⠊⠇⠞⠂⠀⠯⠀⠹⠳<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠁⠇⠞⠀⠇⠑⠜⠝⠀⠞⠀⠠⠊⠀⠁⠍⠀⠝⠀⠁⠀⠡⠥⠗⠇⠠⠤⠠⠊⠀⠁⠍⠀⠝⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠨⠞⠁⠔⠀⠙⠺⠑⠇⠇⠻⠀⠷⠀⠗⠥⠙⠑⠀⠉⠁⠧⠑⠎⠂⠀⠝⠕⠗⠀⠉⠇⠪⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠏⠑⠇⠇⠫⠀⠞⠕⠀⠺⠁⠞⠡⠀⠮⠀⠩⠑⠑⠏⠀⠯⠀⠛⠕⠁⠞⠎⠆⠀⠯⠀⠝⠑⠊<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠝⠌⠀⠹⠳⠀⠐⠅⠀⠋⠀⠱⠕⠍⠀⠹⠽⠀⠋⠑⠑⠞⠀⠋⠇⠽⠀⠋⠑⠜⠰⠇⠂⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠳⠀⠺⠙⠌⠀⠝⠀⠇⠂⠧⠑⠀⠍⠑⠀⠹⠥⠎⠲⠀⠠⠮⠀⠠⠙⠑⠇⠏⠓⠊⠉⠀⠠⠇⠯⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠏⠁⠞⠜⠁⠂⠝⠀⠠⠗⠂⠇⠍⠂⠀⠠⠉⠇⠜⠕⠎⠀⠯⠀⠠⠞⠢⠫⠕⠎⠀⠗⠑⠧⠻⠑⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠝⠂⠀⠯⠀⠍⠽⠀⠊⠍⠍⠕⠗⠞⠁⠇⠀⠎⠊⠗⠑⠀⠊⠎⠀⠠⠚⠥⠏⠊⠞⠻⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠎⠢⠞⠂⠀⠏⠁⠌⠀⠯⠀⠋⠥⠞⠥⠗⠑⠀⠜⠑⠀⠐⠹⠀⠍⠑⠀⠔⠀⠎⠁⠉⠗⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠁⠉⠇⠑⠎⠀⠗⠑⠧⠂⠇⠫⠀⠞⠕⠀⠍⠁⠝⠂⠀⠯⠀⠋⠀⠍⠽⠀⠓⠜⠏⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠜⠍⠕⠝⠊⠑⠎⠀⠷⠀⠎⠨⠙⠀⠜⠑⠀⠃⠕⠗⠗⠪⠫⠀⠃⠽⠀⠸⠮⠀⠃⠜⠙⠎⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠁⠊⠎⠑⠀⠮⠀⠠⠛⠕⠙⠎⠲⠀⠠⠍⠽⠀⠃⠪⠀⠊⠎⠀⠉⠻⠞⠁⠔⠂⠀⠃⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠇⠁⠍⠬⠀⠩⠁⠋⠞⠀⠎⠥⠗⠏⠁⠎⠎⠬⠀⠍⠔⠑⠀⠓⠁⠎⠀⠏⠊⠻⠉⠫⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠜⠞⠠⠤⠥⠝⠞⠳⠡⠫⠀⠆⠋⠲⠀⠠⠮⠀⠜⠞⠀⠷⠀⠍⠫⠊⠉⠔⠑⠀⠊⠎⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠧⠢⠰⠝⠂⠀⠯⠀⠮⠀⠏⠪⠻⠀⠷⠀⠓⠻⠃⠎⠆⠀⠃⠀⠹⠳⠣⠀⠮⠀⠸⠺⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠉⠇⠀⠍⠽⠀⠥⠎⠑⠰⠇⠀⠐⠺⠎⠀⠐⠮⠀⠊⠎⠀⠝⠕⠀⠓⠻⠃⠀⠞⠕⠀⠍⠫⠊⠉⠁⠞⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠽⠀⠺⠨⠙⠂⠀⠯⠀⠁⠇⠇⠀⠮⠀⠜⠞⠎⠀⠞⠀⠎⠁⠧⠑⠀⠓⠀⠋⠁⠊⠇⠫⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠇⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠀⠑⠧⠢⠀⠵⠀⠓⠑⠀⠍⠁⠙⠑⠀⠦⠀⠏⠇⠁⠔⠞⠂⠀⠮⠀⠠⠝⠽⠍⠏⠓⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠊⠍⠊⠙⠀⠋⠕⠕⠞⠌⠑⠏⠎⠀⠋⠇⠫⠀⠋⠀⠦⠀⠁⠏⠏⠗⠕⠁⠡⠂⠀⠯⠀⠇⠑⠋⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠍⠀⠞⠕⠀⠦⠀⠍⠥⠗⠍⠥⠗⠎⠀⠯⠀⠦⠀⠏⠁⠔⠲⠀⠠⠇⠕⠧⠑⠇⠽⠀⠮⠀⠧⠊⠗⠛⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠑⠍⠫⠀⠵⠀⠮⠀⠎⠷⠞⠀⠺⠔⠙⠀⠑⠭⠏⠕⠎⠫⠀⠓⠻⠀⠇⠊⠍⠃⠎⠂⠀⠯⠀⠵⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠑⠏⠓⠽⠗⠎⠀⠋⠕⠝⠙⠀⠋⠇⠥⠞⠞⠻⠫⠀⠁⠍⠊⠙⠀⠓⠻⠀⠛⠜⠰⠞⠎⠂⠀⠯⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠑⠑⠵⠑⠀⠋⠁⠝⠝⠫⠀⠇⠊⠣⠞⠇⠽⠀⠔⠀⠓⠻⠀⠋⠇⠪⠬⠀⠓⠁⠊⠗⠲⠀⠠⠩⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠑⠍⠫⠀⠍⠕⠌⠀⠇⠕⠧⠑⠇⠽⠀⠞⠕⠀⠦⠀⠋⠁⠝⠉⠽⠀⠔⠀⠓⠻⠀⠋⠇⠊⠣⠞⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠍⠁⠙⠀⠾⠀⠇⠕⠧⠑⠀⠓⠑⠀⠋⠕⠇⠇⠪⠫⠀⠔⠀⠓⠻⠀⠌⠑⠏⠎⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠇⠢⠞⠀⠓⠁⠌⠢⠫⠀⠦⠀⠔⠉⠗⠂⠎⠬⠀⠎⠏⠑⠫⠲⠀⠠⠵⠀⠱⠢⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠑⠽⠓⠨⠙⠀⠎⠑⠑⠎⠀⠮⠀⠋⠐⠗⠢⠫⠀⠓⠜⠑⠀⠋⠇⠊⠞⠀⠕⠧⠻⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠇⠁⠔⠒⠠⠤⠠⠾⠀⠑⠁⠛⠻⠀⠝⠕⠎⠑⠀⠳⠞⠌⠗⠑⠞⠡⠫⠂⠀⠊⠍⠏⠑⠞⠥⠳⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠑⠀⠗⠥⠩⠑⠎⠀⠕⠝⠀⠦⠀⠏⠗⠑⠽⠂⠀⠯⠀⠛⠁⠔⠎⠀⠘⠥⠀⠓⠻⠀⠞⠊⠇⠇⠀⠓⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠂⠙⠎⠀⠓⠻⠀⠋⠑⠑⠞⠂⠀⠯⠀⠁⠇⠍⠀⠋⠁⠌⠢⠎⠀⠔⠀⠓⠻⠀⠎⠊⠙⠑⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠝⠛⠎⠆⠀⠃⠀⠩⠑⠂⠀⠱⠊⠇⠌⠀⠙⠗⠂⠙⠬⠀⠞⠀⠓⠻⠀⠢⠙⠀⠊⠎⠀⠝⠑⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠎⠀⠎⠥⠙⠙⠢⠇⠽⠀⠙⠑⠇⠊⠧⠻⠫⠀⠋⠀⠓⠻⠀⠋⠐⠗⠆⠀⠎⠀⠴⠀⠭⠀⠾⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠕⠙⠀⠯⠀⠧⠊⠗⠛⠔⠒⠀⠐⠕⠀⠾⠀⠓⠕⠏⠑⠀⠏⠥⠗⠎⠥⠫⠂⠀⠮⠀⠕⠮⠗⠀⠋⠇⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠋⠑⠜⠆⠀⠯⠀⠓⠑⠀⠱⠕⠀⠋⠕⠇⠇⠪⠫⠂⠀⠃⠕⠗⠝⠑⠀⠕⠝⠀⠺⠬⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠕⠧⠑⠂⠀⠏⠻⠍⠊⠞⠞⠫⠀⠓⠻⠀⠝⠕⠀⠗⠑⠌⠀⠯⠀⠛⠁⠔⠫⠀⠕⠝⠀⠓⠻⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠞⠊⠇⠀⠦⠀⠺⠜⠍⠀⠃⠗⠂⠹⠀⠍⠬⠇⠫⠀⠔⠀⠓⠻⠀⠓⠁⠊⠗⠲⠀⠠⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠗⠢⠛⠹⠀⠎⠏⠢⠞⠂⠀⠏⠁⠇⠑⠀⠯⠀⠋⠁⠔⠞⠂⠀⠾⠀⠏⠇⠂⠙⠬⠀⠑⠽⠑⠎⠀⠩⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠁⠵⠫⠀⠘⠥⠀⠓⠻⠀⠐⠋⠄⠎⠀⠺⠁⠧⠑⠎⠀⠯⠀⠏⠗⠁⠽⠫⠂⠀⠦⠠⠓⠑⠇⠏⠀⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠽⠀⠐⠋⠂⠀⠊⠋⠀⠹⠽⠀⠋⠇⠪⠬⠀⠌⠗⠂⠍⠎⠀⠓⠀⠧⠊⠗⠞⠥⠑⠖⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠕⠧⠻⠀⠍⠑⠂⠀⠠⠕⠀⠐⠍⠀⠠⠑⠜⠹⠖⠀⠠⠙⠑⠌⠗⠕⠽⠀⠮⠀⠃⠂⠥⠞⠽⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠁⠎⠀⠔⠚⠥⠗⠫⠀⠍⠑⠂⠀⠕⠗⠀⠡⠁⠝⠛⠑⠀⠮⠀⠃⠕⠙⠽⠀⠞⠀⠙⠑⠌⠗⠕⠽⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠽⠀⠇⠊⠋⠑⠲⠴⠀⠠⠆⠋⠀⠓⠻⠀⠏⠗⠁⠽⠻⠀⠴⠀⠢⠙⠫⠂⠀⠞⠕⠗⠏⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠊⠵⠫⠀⠕⠝⠀⠁⠇⠇⠀⠓⠻⠀⠃⠕⠙⠽⠂⠀⠯⠀⠁⠀⠹⠔⠀⠃⠜⠅⠀⠉⠇⠕⠎⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠨⠙⠀⠓⠻⠀⠛⠢⠞⠇⠑⠀⠃⠕⠎⠕⠍⠂⠀⠯⠀⠓⠻⠀⠓⠁⠊⠗⠀⠆⠉⠁⠍⠑⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠕⠧⠬⠀⠇⠂⠧⠑⠎⠆⠀⠓⠻⠀⠜⠍⠎⠀⠶⠀⠡⠁⠝⠛⠫⠀⠞⠕⠀⠺⠁⠧⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠁⠝⠡⠑⠎⠂⠀⠯⠀⠓⠻⠀⠁⠉⠞⠊⠧⠑⠀⠋⠑⠑⠞⠀⠵⠀⠉⠇⠬⠬⠀⠗⠕⠕⠞⠎⠀⠶<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠁⠌⠢⠫⠀⠞⠕⠀⠮⠀⠛⠗⠨⠙⠀⠠⠤⠀⠓⠻⠀⠋⠁⠉⠑⠀⠴⠀⠓⠊⠙⠙⠢⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠢⠉⠊⠗⠉⠇⠬⠀⠇⠂⠧⠑⠎⠲⠠⠤<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠏⠓⠕⠑⠃⠥⠎⠀⠁⠙⠍⠊⠗⠫⠀⠯⠀⠇⠕⠧⠫⠀⠮⠀⠛⠗⠁⠉⠑⠰⠇⠀⠞⠗⠑⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠠⠿⠀⠌⠂⠀⠹⠳⠣⠀⠡⠁⠝⠛⠫⠂⠀⠓⠻⠀⠎⠇⠢⠙⠻⠀⠿⠍⠀⠗⠑⠍⠁⠔⠫⠐⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠾⠀⠦⠀⠐⠗⠀⠓⠯⠀⠇⠬⠻⠬⠀⠕⠝⠀⠮⠀⠞⠗⠥⠝⠅⠀⠓⠑⠀⠋⠑⠇⠞⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠕⠎⠕⠍⠀⠹⠗⠕⠆⠬⠀⠔⠀⠮⠀⠃⠜⠅⠲⠀⠠⠓⠑⠀⠉⠇⠥⠝⠛⠀⠞⠕⠀⠞⠗⠥⠝⠅<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠃⠗⠁⠝⠡⠀⠵⠀⠹⠳⠣⠀⠞⠕⠀⠞⠺⠔⠑⠲⠀⠠⠦⠀⠿⠍⠀⠾⠀⠓⠻⠎⠂⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠕⠝⠙⠇⠽⠀⠅⠊⠎⠎⠫⠀⠮⠀⠺⠕⠕⠙⠀⠞⠀⠩⠗⠁⠝⠅⠀⠋⠀⠑⠀⠅⠊⠎⠎⠲⠀⠠⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠥⠎⠀⠮⠀⠠⠛⠕⠙⠆⠀⠦⠠⠁⠇⠹⠀⠹⠳⠀⠉⠁⠝⠌⠀⠝⠀⠆⠀⠍⠽⠀⠃⠗⠊⠙⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠳⠀⠩⠁⠇⠞⠀⠆⠀⠉⠁⠇⠇⠫⠀⠍⠽⠀⠡⠕⠎⠢⠀⠞⠗⠑⠑⠂⠀⠯⠀⠹⠽⠀⠛⠗⠑⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠂⠧⠑⠎⠂⠀⠠⠕⠀⠠⠇⠁⠥⠗⠑⠇⠖⠀⠩⠀⠿⠐⠑⠀⠉⠗⠪⠝⠀⠍⠽⠀⠃⠗⠪⠎⠂⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠗⠂⠮⠙⠀⠜⠨⠙⠀⠍⠽⠀⠟⠥⠊⠧⠻⠀⠯⠀⠍⠽⠀⠇⠽⠗⠑⠆⠀⠮⠀⠠⠗⠕⠍⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠻⠕⠑⠎⠀⠩⠀⠆⠀⠉⠗⠪⠝⠫⠀⠾⠀⠮⠑⠂⠀⠵⠀⠇⠰⠛⠀⠏⠗⠕⠉⠑⠎⠨⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠇⠊⠍⠃⠀⠮⠀⠠⠉⠁⠏⠊⠞⠕⠇⠀⠯⠀⠡⠁⠝⠞⠬⠀⠹⠗⠰⠛⠎⠀⠏⠗⠕⠉⠇⠁⠊⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠧⠊⠉⠞⠕⠗⠊⠑⠎⠆⠀⠯⠀⠵⠀⠁⠀⠋⠁⠊⠹⠰⠇⠀⠺⠜⠙⠢⠀⠹⠳⠀⠩⠁⠇⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠥⠜⠙⠀⠮⠀⠉⠊⠧⠊⠉⠀⠉⠗⠪⠝⠀⠷⠀⠕⠁⠅⠀⠇⠂⠧⠑⠎⠀⠋⠊⠭⠫⠀⠆⠞⠀⠹⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠁⠝⠡⠑⠎⠂⠀⠯⠀⠆⠋⠀⠠⠁⠥⠛⠥⠌⠁⠝⠀⠛⠁⠞⠑⠎⠲⠀⠠⠯⠀⠵⠀⠍⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠽⠳⠹⠰⠇⠀⠓⠂⠙⠀⠊⠎⠀⠝⠐⠑⠀⠩⠕⠗⠝⠂⠀⠎⠂⠀⠁⠇⠂⠀⠩⠁⠇⠞⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠳⠀⠐⠑⠀⠃⠑⠜⠀⠹⠽⠀⠇⠂⠧⠑⠎⠀⠥⠝⠡⠁⠝⠛⠬⠀⠞⠕⠀⠹⠽⠀⠛⠇⠕⠗⠽⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠐⠓⠀⠮⠀⠠⠛⠕⠙⠂⠀⠠⠏⠓⠕⠑⠃⠥⠎⠀⠠⠁⠏⠕⠇⠇⠕⠂⠀⠢⠙⠫⠀⠦<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠁⠰⠞⠂⠀⠯⠀⠥⠝⠞⠕⠀⠓⠍⠀⠮⠀⠠⠇⠁⠥⠗⠑⠇⠀⠃⠢⠞⠀⠓⠻⠀⠃⠳⠣⠎⠂⠀⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠁⠞⠑⠇⠽⠀⠋⠁⠩⠊⠕⠝⠫⠆⠀⠯⠀⠭⠀⠎⠑⠑⠍⠫⠀⠞⠕⠀⠓⠍⠀⠓⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠁⠉⠑⠰⠇⠀⠝⠕⠙⠀⠛⠁⠧⠑⠀⠁⠝⠎⠺⠻⠀⠞⠕⠀⠦⠀⠇⠕⠧⠑⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(1317)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('10_lp_assessment_a_daphne_and_phoebus.brl', ',daphne &amp; ,phoebus~  ,by  ,ovid~  ,daphne1 ! dau&lt;t] ( a ,riv] ,god 0 f/~2lov$ by ,phoebus1 ! grt ,god ( glori\\s~li&lt;t4 \',twas n a cause ( *.e b \\ (~,cupid\'s v5ge;l spite t %e 0 fat$ to~tor;t ! &quot;l ( li&lt;t4 ,= ,phoebus1 pr\\d (~,py?on\'s d1?1 2held t impi% god ( ,love~^u a &quot;t :5 he 0 b5d+ 8 dim9i%$ b[1 &amp;~voic+ 8 3tempt 9 ang] sd2 8,:at1 wanton~boy1 &gt;e mi&lt;ty &gt;ms to !e1 grt w1pons~suit$ to ! ne$s ( w&gt;8 ,! b[ is only = !~use ( ^? l&gt;ge deities ( h1v5 ^: /r5g?~may d1l w.ds1 mortal1 to ! savage b1/s (~prey2 &amp; :o c\\rage\\s ov]come _! foes4,-x~is a prop] w1pon to ! use ( s* z slew )~&gt;r[s ,py?on1 huge1 ^: pe/il5tial c&gt;case~va/ ext5t cov]$4 ,3t5t !e ) ! flames ?y~tor* 5k9dles &quot;&lt;fires too subtle = my~?&quot;\\&quot;&gt; &amp; l1ve to me ! glory t is m9e40~,to hm1 undaunt$1 ,v5us1 son         ~repli$2 8,o ,phoebus1 ?\\ can/ 3qu] all !~_w ) ?y /r;g b[ &amp; &gt;r[s1 b ) ? small &gt;r[~,i % pi]ce ?y vaunt+ br1/6 ,&amp; by !~m1sure t ?y mi&lt;t exce$s ! brok5 p[]s (~?y def1t$ foes1 s is ?y glory less ?an~m9e40~  ,no m he sd1 b ) 8 w+s exp&amp;$ ?;e flew~li&lt;tly to ,p&gt;nassus1 l(ty p1k4 ,&quot;!1 f 8~quiv] he pluck$ &gt;r[s twa91 mo/ curi\\sly~wr&quot;\\ ( di6]5t &gt;t2 &quot;o love excit+1 &quot;o~repell+ love4 ,! d&gt;t ( love 0 glitt]+1~gold &amp; %&gt;p1 ! o!r _h a blunt$ tip ( l1d2~&amp; ) t dull l1d d&gt;t he %ot ! ,nymph1 b )~! ke5 po9t ( ! gold5 d&gt;t he pi]c$ ! b&quot;o~&amp; m&gt;r[ ( ! ,god4 ,immly ! &quot;o ) love 0~fill$1 ! o!r1 sc\\t+ at ! ?&quot;\\ ( love1~rjcd 9 ! deep %ad[ ( ! woods1 &amp; z !~virg9 ,phoebe &quot;&lt;:o d5ies ! joys ( love &amp;~loves ! joys ( *ase&quot;&gt; a maid5\'s fillet~b.d h] fl[+ hair1,-&amp; h] pure m9d d5i$ !~love ( man4 ,2lov$ &amp; woo$ %e w&amp;]$ sil5t~pa?s1 = n&quot;e cd h] mode/y 5dure ! gl.e (~man or li/5 to 8 love4 ,h] griev+ &quot;f~spoke to h]1 8,alas1 my dau&lt;t]1 ,i h~wi%$ a son 9 law1 &amp; n[ y [e a        ~gr&amp;*ild to ! joy ( my old age40 ,b~,daphne only hung h] h1d to hide h]~%ame4 ,! nuptial tor* seem$ crim9al to~h]4 ,%e ev5 clung1 c&gt;ess+1 ) h] &gt;ms &gt;.d~8 neck1 &amp; pl$1 8,my de&gt;e/ &quot;f let me live~a virg9 alw1 = rememb] ,jove did grant x~to ,diana at h] bir?40~  ,b ?\\&lt; h] &quot;f promis$ h] desire1 h]~loveli;s prevail$ ag/ _! w2 =1 ,phoebus~:5 he saw h] wax$ 4trau&lt;t1 &amp; fill$ )~wond] 8 sick fancy rais$ delusive hopes1~&amp; 8 [n oracles dcvd hm4,-,z ! /u2le 9 !~field fl&gt;es up1 or z ! /ack$ :1t is~3sum$ by flames1 5k9dl$ f a sp&gt;k or tor*~! *.e p$e/rian may neglect at dawn2 s 0~! bosom ( ! god 3sum$1 &amp; s desire flam$~9 8 /rick5 he&gt;t4 ,he saw h] b&quot;r hair~wav+ on h] neck2,-8,h[ b1uti;l if~prop]ly &gt;rang$60 ,he saw h] eyes l /&gt;s~( sp&gt;kl+ fire1 h] lips = kiss+ sweete/1~&amp; h] h&amp;s &amp; f+]s &amp; h] &gt;ms2 h] %\\ld]s :ite~z ivory2,-&amp; :at&quot;e 0 n se5 m b1uti;l m/~be4~  ,swift z ! w9d f 8 pursu+ feet ! virg9~fl$1 &amp; nei /opp$ nor he$$ z he      ~call$2 8,o ,nymph6 ,o ,daphne6 ,i 5tr1t~!e /ay1 x is no 5emy t foll[s !e,-:y1 s~! lamb l1ps f ! rag+ wolf1 &amp; f ! lion~runs ! timid faun1 &amp; f ! eagle flies !~trembl+ dove1 all ha/5 f _! natural 5emy~b ,i al&quot;o pursue = my de&gt; love4 ,alas1~if ?\\ %d/ fall &amp; m&gt; ?y face1 or te&gt; ^u !~bramble ?y s(t ?i&lt;s1 or %d ,i prove~unwill+ cause ( pa96 ,! wild];s is r\\&lt; &amp;~dang]\\s1 &amp; ,i 2see* !e 2 m c&gt;e;l,-,i w~foll[ sl[ly4,-,ask ( :om ?\\ wilt1 &amp; ?\\~%alt le&gt;n t ,i am n a *url,-,i am no~m.ta9 dwell] ( rude caves1 nor cl[n~compell$ to wat* ! %eep &amp; goats2 &amp; nei~can/ ?\\ &quot;k f :om ?y feet fly fe&gt;;l1 or~?\\ wd/ n l1ve me ?us4 ,! ,delphic ,l&amp;1 !~,pat&gt;a1n ,r1lm1 ,cl&gt;os &amp; ,t5$os rev]e my~&quot;n1 &amp; my immortal sire is ,jupit]4 ,!~pres5t1 pa/ &amp; future &gt;e &quot;? me 9 sacr$~oracles rev1l$ to man1 &amp; f my h&gt;p !~h&gt;monies ( s.d &gt;e borr[$ by _! b&gt;ds to~praise ! ,gods4 ,my b[ is c]ta91 b a~flam+ %aft surpass+ m9e has pi]c$ my~he&gt;t,-unt\\*$ 2f4 ,! &gt;t ( m$ic9e is my~9v5;n1 &amp; ! p[] ( h]bs2 b ?\\&lt; ! _w   ~dcl my use;l &quot;ws &quot;! is no h]b to m$icate~my w.d1 &amp; all ! &gt;ts t save h fail$ _!~&quot;l40~  ,b ev5 z he made 8 pla9t1 ! ,nymph )~timid foot/eps fl$ f 8 approa*1 &amp; left~hm to 8 murmurs &amp; 8 pa94 ,lovely ! virg9~seem$ z ! s(t w9d expos$ h] limbs1 &amp; z !~zephyrs fond flutt]$ amid h] g&gt;;ts1 &amp; !~breeze fann$ li&lt;tly 9 h] fl[+ hair4 ,%e~seem$ mo/ lovely to 8 fancy 9 h] fli&lt;t2~&amp; mad ) love he foll[$ 9 h] /eps1 &amp;~sil5t ha/5$ 8 9cr1s+ spe$4 ,z :5 !~greyh.d sees ! f&quot;r5$ h&gt;e flit ov] !~pla93,-,) eag] nose \\t/ret*$1 impetu\\s1~he ru%es on 8 prey1 &amp; ga9s ^u h] till he~tr1ds h] feet1 &amp; alm fa/5s 9 h] side 8~fangs2 b %e1 :il/ dr1d+ t h] 5d is ne&gt;1~is sudd5ly deliv]$ f h] f&quot;r2 s 0 x ) !~god &amp; virg93 &quot;o ) hope pursu$1 ! o!r fl$~9 fe&gt;2 &amp; he :o foll[$1 borne on w+s (~love1 p]mitt$ h] no re/ &amp; ga9$ on h]1~until 8 w&gt;m br1? m+l$ 9 h] hair4 ,h]~/r5g? sp5t1 pale &amp; fa9t1 ) pl1d+ eyes %e~gaz$ ^u h] &quot;f\'s waves &amp; pray$1 8,help me~my &quot;f1 if ?y fl[+ /r1ms h virtue6    ~,cov] me1 ,o &quot;m ,e&gt;?6 ,de/roy ! b1uty t~has 9jur$ me1 or *ange ! body t de/roys~my life40 ,2f h] pray] 0 5d$1 torpor~seiz$ on all h] body1 &amp; a ?9 b&gt;k clos$~&gt;.d h] g5tle bosom1 &amp; h] hair 2came z~mov+ l1ves2 h] &gt;ms 7 *ang$ to wav+~bran*es1 &amp; h] active feet z cl++ roots 7~fa/5$ to ! gr.d ,- h] face 0 hidd5 )~5circl+ l1ves4,-~  ,phoebus admir$ &amp; lov$ ! grace;l tree1~&quot;&lt;,= /1 ?\\&lt; *ang$1 h] sl5d] =m rema9$&quot;&gt;~&amp; ) 8 &quot;r h&amp; l+]+ on ! trunk he felt h]~bosom ?ro2+ 9 ! b&gt;k4 ,he clung to trunk~&amp; bran* z ?\\&lt; to tw9e4 ,8 =m ) h]s1 &amp;~fondly kiss$ ! wood t %rank f e kiss4 ,&amp;~?us ! ,god2 8,al? ?\\ can/ n 2 my bride1~?\\ %alt 2 call$ my *os5 tree1 &amp; ?y gre5~l1ves1 ,o ,laurel6 % =&quot;e cr[n my br[s1 2~wr1!d &gt;.d my quiv] &amp; my lyre2 ! ,roman~h]oes % 2 cr[n$ ) !e1 z l;g proces.ns~climb ! ,capitol &amp; *ant+ ?r;gs proclaim~_! victories2 &amp; z a fai?;l w&gt;d5 ?\\ %alt~gu&gt;d ! civic cr[n ( oak l1ves fix$ 2t ?y~bran*es1 &amp; 2f ,augu/an gates4 ,&amp; z my~y\\?;l h1d is n&quot;e %orn1 s1 al1 %alt    ~?\\ &quot;e be&gt; ?y l1ves un*ang+ to ?y glory40~,&quot;h ! ,god1 ,phoebus ,apollo1 5d$ 8~la;t1 &amp; unto hm ! ,laurel b5t h] b\\&lt;s1 s~lately fa%ion$2 &amp; x seem$ to hm h]~grace;l nod gave answ] to 8 love4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('10_lp_assessment_a_daphne_and_phoebus.txt', 'Daphne and Phoebus~  By  Ovid~  Daphne, the daughter of a River God was first beloved by Phoebus, the great God of glorious light. \'Twas not a cause of chance but out of Cupid\'s vengeful spite that she was fated to torment the lord of light. For Phoebus, proud of Python\'s death, beheld that impish god of Love upon a time when he was bending his diminished bow, and voicing his contempt in anger said; &quot;What, wanton boy, are mighty arms to thee, great weapons suited to the needs of war? The bow is only for the use of those large deities of heaven whose strength may deal wounds, mortal, to the savage beasts of prey; and who courageous overcome their foes.—it is a proper weapon to the use of such as slew with arrows Python, huge, whose pestilential carcase vast extent covered. Content thee with the flames thy torch enkindles (fires too subtle for my thought) and leave to me the glory that is mine.&quot; To him, undaunted, Venus, son replied; &quot;O Phoebus, thou canst conquer all the world with thy strong bow and arrows, but with this small arrow I shall pierce thy vaunting breast! And by the measure that thy might exceeds the broken powers of thy defeated foes, so is thy glory less than mine.&quot;~  No more he said, but with his wings expanded thence flew lightly to Parnassus, lofty peak. There, from his quiver he plucked arrows twain, most curiously wrought of different art; one love exciting, one repelling love. The dart of love was glittering, gold and sharp, the other had a blunted tip of lead; and with that dull lead dart he shot the Nymph, but with the keen point of the golden dart he pierced the bone and marrow of the God. Immediately the one with love was filled, the other, scouting at the thought of love, rejoiced in the deep shadow of the woods, and as the virgin Phoebe (who denies the joys of love and loves the joys of chase) a maiden\'s fillet bound her flowing hair,—and her pure mind denied the love of man. Beloved and wooed she wandered silent paths, for never could her modesty endure the glance of man or listen to his love. Her grieving father spoke to her, &quot;Alas, my daughter, I have wished a son in law, and now you owe a grandchild to the joy of my old age.&quot; But Daphne only hung her head to hide her shame. The nuptial torch seemed criminal to her. She even clung, caressing, with her arms around his neck, and pled, &quot;My dearest father let me live a virgin always, for remember Jove did grant it to Diana at her birth.&quot;~  But though her father promised her desire, her loveliness prevailed against their will; for, Phoebus when he saw her waxed distraught, and filled with wonder his sick fancy raised delusive hopes, and his own oracles deceived him.—As the stubble in the field flares up, or as the stacked wheat is consumed by flames, enkindled from a spark or torch the chance pedestrian may neglect at dawn; so was the bosom of the god consumed, and so desire flamed in his stricken heart. He saw her bright hair waving on her neck;—&quot;How beautiful if properly arranged!&quot; He saw her eyes like stars of sparkling fire, her lips for kissing sweetest, and her hands and fingers and her arms; her shoulders white as ivory;—and whatever was not seen more beautiful must be.~  Swift as the wind from his pursuing feet the virgin fled, and neither stopped nor heeded as he called; &quot;O Nymph! O Daphne! I entreat thee stay, it is no enemy that follows thee—why, so the lamb leaps from the raging wolf, and from the lion runs the timid faun, and from the eagle flies the trembling dove, all hasten from their natural enemy but I alone pursue for my dear love. Alas, if thou shouldst fall and mar thy face, or tear upon the bramble thy soft thighs, or should I prove unwilling cause of pain! The wilderness is rough and dangerous, and I beseech thee be more careful—I will follow slowly.—Ask of whom thou wilt, and thou shalt learn that I am not a churl—I am no mountain dweller of rude caves, nor clown compelled to watch the sheep and goats; and neither canst thou know from whom thy feet fly fearful, or thou wouldst not leave me thus. The Delphic Land, the Pataraean Realm, Claros and Tenedos revere my name, and my immortal sire is Jupiter. The present, past and future are through me in sacred oracles revealed to man, and from my harp the harmonies of sound are borrowed by their bards to praise the Gods. My bow is certain, but a flaming shaft surpassing mine has pierced my heart—untouched before. The art of medicine is my invention, and the power of herbs; but though the world declare my useful works there is no herb to medicate my wound, and all the arts that save have failed their lord.&quot;~  But even as he made his plaint, the Nymph with timid footsteps fled from his approach, and left him to his murmurs and his pain. Lovely the virgin seemed as the soft wind exposed her limbs, and as the zephyrs fond fluttered amid her garments, and the breeze fanned lightly in her flowing hair. She seemed most lovely to his fancy in her flight; and mad with love he followed in her steps, and silent hastened his increasing speed. As when the greyhound sees the frightened hare flit over the plain:—With eager nose outstretched, impetuous, he rushes on his prey, and gains upon her till he treads her feet, and almost fastens in her side his fangs; but she, whilst dreading that her end is near, is suddenly delivered from her fright; so was it with the god and virgin: one with hope pursued, the other fled in fear; and he who followed, borne on wings of love, permitted her no rest and gained on her, until his warm breath mingled in her hair. Her strength spent, pale and faint, with pleading eyes she gazed upon her father\'s waves and prayed, &quot;Help me my father, if thy flowing streams have virtue! Cover me, O mother Earth! Destroy the beauty that has injured me, or change the body that destroys my life.&quot; Before her prayer was ended, torpor seized on all her body, and a thin bark closed around her gentle bosom, and her hair became as moving leaves; her arms were changed to waving branches, and her active feet as clinging roots were fastened to the ground – her face was hidden with encircling leaves.—~  Phoebus admired and loved the graceful tree, (For still, though changed, her slender form remained) and with his right hand lingering on the trunk he felt her bosom throbbing in the bark. He clung to trunk and branch as though to twine. His form with hers, and fondly kissed the wood that shrank from every kiss. And thus the God; &quot;Although thou canst not be my bride, thou shalt be called my chosen tree, and thy green leaves, O Laurel! shall forever crown my brows, be wreathed around my quiver and my lyre; the Roman heroes shall be crowned with thee, as long processions climb the Capitol and chanting throngs proclaim their victories; and as a faithful warden thou shalt guard the civic crown of oak leaves fixed between thy branches, and before Augustan gates. And as my youthful head is never shorn, so, also, shalt thou ever bear thy leaves unchanging to thy glory.&quot; Here the God, Phoebus Apollo, ended his lament, and unto him the Laurel bent her boughs, so lately fashioned; and it seemed to him her graceful nod gave answer to his love.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible active">Answers</button>
+<div class="colcontent" style="display: block;">
+<p>Daphne and Phoebus</p><p style="text-indent: 1.5em;">  By  Ovid</p><p style="text-indent: 1.5em;">  Daphne, the daughter of a River God was first beloved by Phoebus, the great God of glorious light. 'Twas not a cause of chance but out of Cupid's vengeful spite that she was fated to torment the lord of light. For Phoebus, proud of Python's death, beheld that impish god of Love upon a time when he was bending his diminished bow, and voicing his contempt in anger said; "What, wanton boy, are mighty arms to thee, great weapons suited to the needs of war? The bow is only for the use of those large deities of heaven whose strength may deal wounds, mortal, to the savage beasts of prey; and who courageous overcome their foes.—it is a proper weapon to the use of such as slew with arrows Python, huge, whose pestilential carcase vast extent covered. Content thee with the flames thy torch enkindles (fires too subtle for my thought) and leave to me the glory that is mine." To him, undaunted, Venus, son replied; "O Phoebus, thou canst conquer all the world with thy strong bow and arrows, but with this small arrow I shall pierce thy vaunting breast! And by the measure that thy might exceeds the broken powers of thy defeated foes, so is thy glory less than mine."</p><p style="text-indent: 1.5em;">  No more he said, but with his wings expanded thence flew lightly to Parnassus, lofty peak. There, from his quiver he plucked arrows twain, most curiously wrought of different art; one love exciting, one repelling love. The dart of love was glittering, gold and sharp, the other had a blunted tip of lead; and with that dull lead dart he shot the Nymph, but with the keen point of the golden dart he pierced the bone and marrow of the God. Immediately the one with love was filled, the other, scouting at the thought of love, rejoiced in the deep shadow of the woods, and as the virgin Phoebe (who denies the joys of love and loves the joys of chase) a maiden's fillet bound her flowing hair,—and her pure mind denied the love of man. Beloved and wooed she wandered silent paths, for never could her modesty endure the glance of man or listen to his love. Her grieving father spoke to her, "Alas, my daughter, I have wished a son in law, and now you owe a grandchild to the joy of my old age." But Daphne only hung her head to hide her shame. The nuptial torch seemed criminal to her. She even clung, caressing, with her arms around his neck, and pled, "My dearest father let me live a virgin always, for remember Jove did grant it to Diana at her birth."</p><p style="text-indent: 1.5em;">  But though her father promised her desire, her loveliness prevailed against their will; for, Phoebus when he saw her waxed distraught, and filled with wonder his sick fancy raised delusive hopes, and his own oracles deceived him.—As the stubble in the field flares up, or as the stacked wheat is consumed by flames, enkindled from a spark or torch the chance pedestrian may neglect at dawn; so was the bosom of the god consumed, and so desire flamed in his stricken heart. He saw her bright hair waving on her neck;—"How beautiful if properly arranged!" He saw her eyes like stars of sparkling fire, her lips for kissing sweetest, and her hands and fingers and her arms; her shoulders white as ivory;—and whatever was not seen more beautiful must be.</p><p style="text-indent: 1.5em;">  Swift as the wind from his pursuing feet the virgin fled, and neither stopped nor heeded as he called; "O Nymph! O Daphne! I entreat thee stay, it is no enemy that follows thee—why, so the lamb leaps from the raging wolf, and from the lion runs the timid faun, and from the eagle flies the trembling dove, all hasten from their natural enemy but I alone pursue for my dear love. Alas, if thou shouldst fall and mar thy face, or tear upon the bramble thy soft thighs, or should I prove unwilling cause of pain! The wilderness is rough and dangerous, and I beseech thee be more careful—I will follow slowly.—Ask of whom thou wilt, and thou shalt learn that I am not a churl—I am no mountain dweller of rude caves, nor clown compelled to watch the sheep and goats; and neither canst thou know from whom thy feet fly fearful, or thou wouldst not leave me thus. The Delphic Land, the Pataraean Realm, Claros and Tenedos revere my name, and my immortal sire is Jupiter. The present, past and future are through me in sacred oracles revealed to man, and from my harp the harmonies of sound are borrowed by their bards to praise the Gods. My bow is certain, but a flaming shaft surpassing mine has pierced my heart—untouched before. The art of medicine is my invention, and the power of herbs; but though the world declare my useful works there is no herb to medicate my wound, and all the arts that save have failed their lord."</p><p style="text-indent: 1.5em;">  But even as he made his plaint, the Nymph with timid footsteps fled from his approach, and left him to his murmurs and his pain. Lovely the virgin seemed as the soft wind exposed her limbs, and as the zephyrs fond fluttered amid her garments, and the breeze fanned lightly in her flowing hair. She seemed most lovely to his fancy in her flight; and mad with love he followed in her steps, and silent hastened his increasing speed. As when the greyhound sees the frightened hare flit over the plain:—With eager nose outstretched, impetuous, he rushes on his prey, and gains upon her till he treads her feet, and almost fastens in her side his fangs; but she, whilst dreading that her end is near, is suddenly delivered from her fright; so was it with the god and virgin: one with hope pursued, the other fled in fear; and he who followed, borne on wings of love, permitted her no rest and gained on her, until his warm breath mingled in her hair. Her strength spent, pale and faint, with pleading eyes she gazed upon her father's waves and prayed, "Help me my father, if thy flowing streams have virtue! Cover me, O mother Earth! Destroy the beauty that has injured me, or change the body that destroys my life." Before her prayer was ended, torpor seized on all her body, and a thin bark closed around her gentle bosom, and her hair became as moving leaves; her arms were changed to waving branches, and her active feet as clinging roots were fastened to the ground – her face was hidden with encircling leaves.—</p><p style="text-indent: 1.5em;">  Phoebus admired and loved the graceful tree, (For still, though changed, her slender form remained) and with his right hand lingering on the trunk he felt her bosom throbbing in the bark. He clung to trunk and branch as though to twine. His form with hers, and fondly kissed the wood that shrank from every kiss. And thus the God; "Although thou canst not be my bride, thou shalt be called my chosen tree, and thy green leaves, O Laurel! shall forever crown my brows, be wreathed around my quiver and my lyre; the Roman heroes shall be crowned with thee, as long processions climb the Capitol and chanting throngs proclaim their victories; and as a faithful warden thou shalt guard the civic crown of oak leaves fixed between thy branches, and before Augustan gates. And as my youthful head is never shorn, so, also, shalt thou ever bear thy leaves unchanging to thy glory." Here the God, Phoebus Apollo, ended his lament, and unto him the Laurel bent her boughs, so lately fashioned; and it seemed to him her graceful nod gave answer to his love.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/10_lp_assessment_a_daphne_and_phoebus">
+    <input type="hidden" name="_token" value="YMN2qpfu4YzyVj7MDNLM2Qz5J98alaG9Lx2eFua9" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/10_lp_assessment_a_daphne_and_phoebus";
+    var resetURL="/uebfa/practice/10_lp_assessment_a_daphne_and_phoebus";
+    window.onload = userScore;</script>
+
+
+<h2>Daphne and Phoebus
+
+ATOS 10.04 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠴⠀⠝⠀⠐⠕⠀⠷⠀⠠⠏⠓⠕⠑⠃⠥⠎⠠⠴⠀⠜⠂⠎⠀⠷<br>⠀⠏⠪⠻⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠓⠂⠇⠬</label><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠍⠥⠎⠊⠉</label><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠕⠗⠁⠉⠇⠑⠎</label><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠇⠕⠧⠑</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠍⠁⠔⠀⠏⠥⠗⠏⠕⠎⠑⠀⠷⠀⠹⠀⠌⠕⠗⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠞⠕⠀⠩⠪⠀⠓⠪⠀⠇⠕⠧⠑⠀⠉⠀⠆⠀⠃⠇</label><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠞⠕⠀⠑⠭⠏⠇⠁⠔⠀⠮⠀⠊⠍⠏⠕⠗⠞⠨⠑⠀⠷⠀⠮⠀⠇⠁⠥⠗⠑⠇<br>⠀⠞⠗⠑⠑⠀⠞⠕⠀⠠⠗⠕⠍⠁⠝⠀⠉⠻⠑⠍⠕⠝⠊⠑⠎</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠞⠕⠀⠺⠜⠝⠀⠏⠜⠢⠞⠎⠀⠞⠕⠀⠺⠁⠞⠡⠀⠸⠮⠀⠙⠁⠥⠣⠞⠻⠎<br>⠀⠉⠜⠑⠰⠇⠇⠽</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠞⠕⠀⠋⠐⠗⠢⠀⠐⠽⠀⠡⠝⠀⠳⠀⠷⠀⠆⠬⠀⠲⠕⠃⠫⠊⠢⠞</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠽⠀⠙⠕⠑⠎⠀⠠⠉⠥⠏⠊⠙⠀⠋⠊⠗⠑⠀⠦⠀⠜⠗⠪⠎⠀⠔⠞⠕⠀⠠⠏⠓⠕⠑⠃⠥⠎<br>⠀⠯⠀⠠⠙⠁⠏⠓⠝⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠋⠁⠞⠑⠀⠓⠁⠎⠀⠕⠗⠙⠁⠔⠫⠀⠸⠮⠀⠌⠜⠤⠉⠗⠕⠎⠎⠫<br>⠀⠇⠕⠧⠑</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠞⠕⠀⠑⠧⠢⠞⠥⠁⠇⠇⠽⠀⠛⠊⠧⠑⠀⠃⠊⠗⠹⠀⠞⠕⠀⠮<br>⠀⠇⠁⠥⠗⠑⠇⠀⠞⠗⠑⠑</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠓⠑⠀⠁⠉⠞⠎⠀⠳⠀⠷⠀⠚⠂⠇⠳⠎⠽⠀⠯⠀⠎⠏⠊⠞⠑</label><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠓⠑⠀⠴⠀⠞⠊⠗⠫⠀⠷⠀⠠⠙⠁⠏⠓⠝⠑⠄⠎⠀⠇⠕⠧⠑⠀⠿<br>⠀⠓⠍⠋</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠠⠉⠇⠁⠎⠎⠊⠉⠁⠇⠀⠠⠗⠕⠍⠁⠝⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠊⠎<br>⠀⠗⠑⠋⠇⠑⠉⠞⠫⠀⠔⠀⠹⠀⠌⠕⠗⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠍⠽⠹⠎⠀⠓⠑⠇⠏⠀⠥⠀⠞⠕⠀⠐⠥⠌⠯⠀⠯<br>⠀⠁⠏⠏⠗⠑⠉⠊⠁⠞⠑⠀⠮⠀⠝⠁⠞⠥⠗⠁⠇⠀⠸⠺</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠇⠕⠧⠑⠀⠒⠟⠥⠻⠎⠀⠁⠇⠇⠀⠕⠃⠌⠁⠉⠇⠑⠎</label><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠮⠀⠛⠕⠙⠎⠀⠉⠀⠙⠀⠱⠁⠞⠐⠑⠀⠮⠽⠀⠺⠁⠝⠞⠀⠞⠕<br>⠀⠍⠕⠗⠞⠁⠇⠎⠀⠾⠳⠞⠀⠒⠎⠑⠟⠥⠰⠑</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠍⠢⠀⠜⠑⠀⠁⠇⠺⠀⠍⠀⠁⠶⠗⠑⠎⠎⠊⠧⠑⠀⠔⠀⠇⠕⠧⠑⠀⠹⠁⠝<br>⠀⠺⠕⠍⠢</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠽⠀⠙⠕⠑⠎⠀⠮⠀⠝⠜⠗⠁⠞⠕⠗⠀⠙⠑⠎⠉⠗⠊⠃⠑⠀⠠⠏⠕⠑⠃⠥⠎⠠⠴<br>⠀⠏⠥⠗⠎⠥⠊⠞⠀⠷⠀⠠⠙⠁⠏⠓⠝⠑⠀⠔⠀⠎⠡⠀⠙⠑⠞⠁⠊⠇⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠞⠕⠀⠁⠙⠙⠀⠁⠀⠎⠢⠎⠑⠀⠷⠀⠍⠽⠌⠻⠽⠀⠞⠕⠀⠮⠀⠌⠕⠗⠽</label><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠞⠕⠀⠩⠪⠀⠞⠀⠑⠧⠢⠀⠮⠀⠛⠕⠙⠎⠀⠉⠀⠆⠀⠙⠗⠊⠧⠢⠀⠃⠽<br>⠀⠇⠕⠧⠑</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠞⠕⠀⠑⠭⠏⠇⠁⠔⠀⠮⠀⠐⠺⠬⠎⠀⠷⠀⠮⠀⠎⠥⠝⠀⠯⠀⠮<br>⠀⠑⠜⠹</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠞⠕⠀⠒⠞⠗⠁⠌⠀⠓⠍⠀⠾⠀⠠⠉⠥⠏⠊⠙⠄⠎⠀⠃⠗⠊⠑⠋<br>⠀⠁⠏⠏⠑⠜⠨⠑</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

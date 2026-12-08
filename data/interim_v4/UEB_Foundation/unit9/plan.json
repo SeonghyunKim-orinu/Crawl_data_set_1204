@@ -1,0 +1,88 @@
+{
+  "course": "UEB_Foundation",
+  "unit": "9",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebliterary/unit9a",
+      "type": "lesson",
+      "section": "Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1]",
+      "site_grade": 2,
+      "expected_count": 8,
+      "word_tables": [],
+      "sentence_tables": [
+        1,
+        2,
+        3
+      ],
+      "tables": [
+        {
+          "index": 1,
+          "text": "Where did Mother and Father go all day ?",
+          "cells": 9,
+          "auto_sentence": true
+        },
+        {
+          "index": 2,
+          "text": "Sometimes there are questions I do not know .",
+          "cells": 9,
+          "auto_sentence": true
+        },
+        {
+          "index": 3,
+          "text": "Here is the one I brought .",
+          "cells": 7,
+          "auto_sentence": true
+        }
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=5, uncontracted표시=False",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebliterary/practice/9",
+      "type": "practice",
+      "section": "Unit 9 Initial Letter Contractions Practice",
+      "site_grade": 2,
+      "expected_count": 8,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=26, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 2문항 중 정답 확인된 쌍 포함"
+    },
+    {
+      "order": 3,
+      "url": "/uebliterary/unit9reading",
+      "type": "reading",
+      "section": "Unit 9 Reading Workout ATOS 5.6",
+      "site_grade": 2,
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "exclude_sentences": [
+        "⠠⠮⠀⠓⠳⠎⠑⠎⠀⠸⠓⠀⠋⠇⠁⠞⠀⠗⠕⠷⠎⠀⠎⠀⠞⠀⠏⠀⠉⠙⠀⠎⠇⠑⠑⠏⠀⠐⠗⠀⠳⠞⠎⠊⠙⠑⠀⠙⠥⠗⠬⠀⠮⠀⠓⠕⠞⠞⠑⠌⠀⠐⠙⠎⠲"
+      ],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "사용자 결정으로 제외: ⠠⠮⠀⠓⠳⠎⠑⠎⠀⠸⠓⠀⠋⠇⠁⠞⠀⠗⠕⠷⠎⠀⠎⠀⠞⠀⠏⠀⠉⠙⠀⠎⠇⠑⠑⠏⠀⠐⠗⠀⠳⠞⠎⠊⠙⠑⠀⠙⠥⠗⠬⠀⠮⠀⠓⠕⠞⠞⠑⠌⠀⠐⠙⠎⠲"
+    },
+    {
+      "order": 4,
+      "url": "/uebliterary/unit9writing",
+      "type": "skip",
+      "section": "Unit 9 Writing Workout",
+      "site_grade": 2,
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=True",
+      "notes": "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04); h1이 비어 있어 목차 제목을 Section으로 사용"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 8과 다름: {'lesson': 2, 'practice': 1} -> {'lesson': 1, 'practice': 1, 'reading': 1, 'skip': 1}",
+  "issues": []
+}

@@ -78,7 +78,8 @@ TEX_CHARS = {
     r"\mu": "μ", r"\pi": "π", r"\sigma": "σ", r"\phi": "φ", r"\omega": "ω", r"\Delta": "Δ", r"\Sigma": "Σ",
 }
 _TEX_CMD = re.compile(r"\\not\\subset(?![A-Za-z]) ?|(\\[A-Za-z]+)(?![A-Za-z]) ?")
-_DEGREE = re.compile(r"\^\{?\\circ\}?|\^\{\^\\circ\}")
+# {^\circ}를 먼저 본다. 뒤의 ^{?\circ}?가 {^\circ}의 닫는 }까지 지우면 중괄호가 깨진다(M38: 30{^\circ} → 30{°)
+_DEGREE = re.compile(r"\{\^\\circ\}|\^\{\^\\circ\}|\^\{\\circ\}|\^\\circ")
 
 
 def tex_symbols_to_chars(s: str) -> str:
@@ -152,7 +153,26 @@ def strip_contraction_marks(print_text: str) -> str:
 
 
 def normalize(item: dict, nemeth: bool = False) -> tuple[str, str, list[str]] | None:
-    """(print, braille, 바꾼 이유들). 문장 분리를 할 수 없으면 None."""
+    """(print, braille, 바꾼 이유들). v3 방식(셀 안 문장 분리 + 기호 표기). 문장 분리를 할 수 없으면 None."""
+    cleaned = clean(item, nemeth)
+    if cleaned is None:
+        return None
+    p, b, reasons = cleaned
+    split = split_sentences(p, b)
+    if split is None:
+        return None
+    if split != (p, b):
+        reasons.append("sentence_split")
+    p, b = split
+    plain = plain_math(p)
+    if plain != p:
+        reasons.append("math_marks_removed")
+    return plain, b, reasons
+
+
+def clean(item: dict, nemeth: bool = False) -> tuple[str, str, list[str]] | None:
+    """정제(1장 "데이터 정제 규칙", "영문은 실제 영어만")만 한 (내부 수식 표지가 남은 print, braille, 이유들).
+    문장 분리와 수식 표기는 하지 않는다. 받아쓰기 괄호를 판단할 수 없으면 None(사용자 확인)."""
     reasons = []
     p, b = item["print"].strip(), item["braille"].strip()
     if p != item["print"] or b != item["braille"]:
@@ -184,17 +204,218 @@ def normalize(item: dict, nemeth: bool = False) -> tuple[str, str, list[str]] | 
     if b != b.strip(BRAILLE_SPACE):  # 문단 들여쓰기 같은 배치용 점자 공백. 영문 쪽에는 없다
         b = b.strip(BRAILLE_SPACE)
         reasons.append("edge_braille_space")
-    split = split_sentences(p, b)
+    return p, b, reasons
+
+
+# ---- LaTeX 표기 (CLAUDE.md 1장 "LaTeX 표기", 사용자 결정 2026-12-07) ----
+# 평문 수식용 역대응표: 기호 하나에 명령 하나만 둔다(TEX_CHARS는 여러 명령이 한 기호로 모여 뒤집을 수 없다)
+LATEX_REV = {
+    "÷": r"\div", "×": r"\times", "·": r"\cdot", "±": r"\pm", "≤": r"\leq", "≥": r"\geq", "≠": r"\neq",
+    "≈": r"\approx", "∞": r"\infty", "π": r"\pi", "°": r"^\circ", "∠": r"\angle", "△": r"\triangle",
+    "◯": r"\bigcirc", "∪": r"\cup", "∩": r"\cap", "→": r"\rightarrow", "−": "-",
+}
+FRACTION_CHARS = {"¼": r"\frac{1}{4}", "½": r"\frac{1}{2}", "¾": r"\frac{3}{4}"}
+SUP_REV = {v: k for k, v in SUP.items() if k != "−"}
+SUB_REV = {v: k for k, v in SUB.items() if k != "−"}
+MATH_CHARS = set(LATEX_REV) | set(FRACTION_CHARS) | set(SUP_REV) | set(SUB_REV)
+# 수식 기호인데 역대응표에 없는 것: 있으면 LaTeX 행을 만들지 않는다(latex_unsupported). [ ] …는 평문에서도 쓰므로 뺀다
+UNSUPPORTED_MATH = (set(TEX_CHARS.values()) - MATH_CHARS - {"[", "]", "…"}) | {"∙", "√", "⟂", "¢"}
+OPERATORS = set("+-=<>") | {"−", "×", "÷", "·", "±", "≤", "≥", "≠", "≈", "→", "∪", "∩"}
+TRAIL = ".,?!;:"
+_MARK = re.compile(r"(?<!\\)\$(.+?)(?<!\\)\$")
+
+
+# 서체 태그(1장 "서체는 태그로 표시한다")는 수식이 아니다. 낱말을 판정할 때 떼고 본다(<i>Love의 i>L은 비교식이 아니다)
+TYPEFORM_TAG = re.compile(r"</?[biu]>")
+
+
+def _bare(tok: str) -> str:
+    return TYPEFORM_TAG.sub("", tok).rstrip(TRAIL)
+
+
+def _is_op(tok: str) -> bool:
+    return tok in OPERATORS
+
+
+_PART = r"(?:\d[\d.,]*|[A-Za-z])"
+# 숫자·변수 하나, 또는 연산자(- + − × ÷ ·, 숫자 사이의 x)로 이은 숫자·변수(27-15, 8x4). CLAUDE.md 1장 "수식 부분의 범위":
+# 수식 기호가 든 낱말과 "그 사이를 잇는 숫자·변수·연산자 낱말"을 묶는다. 이 낱말만으로는 수식이 아니다(Pages 12-15, 100x52).
+_OPERAND = re.compile(rf"\(?{_PART}(?:(?:[-+−×÷·]|(?<=\d)x(?=\d)){_PART})*\)?")
+
+
+def _is_operand(tok: str) -> bool:
+    return bool(_OPERAND.fullmatch(_bare(tok)))
+
+
+def _is_mathy(tok: str) -> bool:
+    """수식 기호(역대응표 기호·첨자·분수 문자, 숫자·글자 사이의 + = < >)가 든 낱말."""
+    t = _bare(tok)
+    return any(c in MATH_CHARS or c in UNSUPPORTED_MATH for c in t) or bool(
+        re.search(r"[0-9A-Za-z)][+=<>][0-9A-Za-z(]", t))
+
+
+def _plain_ranges(tokens: list[str]) -> list[tuple[int, int]]:
+    """평문 낱말 목록에서 수식 부분의 [시작, 끝] 낱말 범위들."""
+    n = len(tokens)
+    seeds = [i for i, t in enumerate(tokens) if _is_mathy(t) or (
+        _is_op(t) and 0 < i < n - 1 and _is_operand(tokens[i - 1]) and (_is_operand(tokens[i + 1]) or _is_mathy(tokens[i + 1])))]
+    ranges = []
+    for i in seeds:
+        a = b = i
+        while b + 1 < n and _bare(tokens[b]) == tokens[b]:
+            cur, nxt = tokens[b], tokens[b + 1]
+            if (_is_op(nxt) and b + 2 < n and (_is_operand(tokens[b + 2]) or _is_mathy(tokens[b + 2]))) or ((_is_op(cur) or cur[-1:] in OPERATORS) and (_is_operand(nxt) or _is_mathy(nxt))):
+                b += 1
+            else:
+                break
+        while a > 0 and _bare(tokens[a - 1]) == tokens[a - 1]:
+            prv, cur = tokens[a - 1], tokens[a]
+            if (_is_op(prv) and a >= 2 and (_is_operand(tokens[a - 2]) or _is_mathy(tokens[a - 2]))) or ((_is_op(cur) or cur[:1] in OPERATORS) and (_is_operand(prv) or _is_mathy(prv))):
+                a -= 1
+            else:
+                break
+        ranges.append((a, b))
+    # 겹치는 범위는 합친다
+    merged = []
+    for r in sorted(ranges):
+        if merged and r[0] <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(r[1], merged[-1][1]))
+        else:
+            merged.append(r)
+    return merged
+
+
+def plain_to_latex(math: str) -> str | None:
+    """평문 수식 부분 하나를 역대응표로 LaTeX 명령으로. 원문 띄어쓰기를 따르고(UEB 11.2.2), 명령 뒤에 글자가 오면
+    TeX 문법 공백 하나만 둔다(2\\pi r). 바꿀 수 없는 기호가 있으면 None."""
+    out, i = [], 0
+    while i < len(math):
+        c = math[i]
+        if c in UNSUPPORTED_MATH:
+            return None
+        if c in SUP_REV or c in SUB_REV:
+            table, mark = (SUP_REV, "^") if c in SUP_REV else (SUB_REV, "_")
+            j = i
+            while j < len(math) and math[j] in table:
+                j += 1
+            out.append(mark + "{" + "".join(table[x] for x in math[i:j]) + "}")
+            i = j
+            continue
+        cmd = LATEX_REV.get(c) or FRACTION_CHARS.get(c)
+        if cmd is None:
+            out.append(c)
+        else:
+            nxt = math[i + 1] if i + 1 < len(math) else ""
+            out.append(cmd + (" " if re.search(r"\\[A-Za-z]+$", cmd) and nxt.isalpha() else ""))
+        i += 1
+    return "".join(out)
+
+
+def to_latex(marked: str) -> tuple[str, str]:
+    """(LaTeX 표기, latex_status). 내부 표지가 든 정제된 print 한 줄을 받는다.
+    상태: ok / no_math / latex_unsupported / latex_currency_conflict."""
+    pieces = _MARK.split(marked)  # 짝수: 평문, 홀수: MathML·HTML 첨자의 원저자 TeX
+    has_marker = len(pieces) > 1
+    plain_tokens = " ".join(pieces[0::2]).split()
+    if r"\$" in marked and (has_marker or any(_is_mathy(t) or _is_op(t) for t in plain_tokens)):
+        return "", "latex_currency_conflict"  # 통화 $와 수식 구분자 $가 헷갈린다(수식이 함께 있을 때만)
+    out, has_math = [], has_marker
+    for k, piece in enumerate(pieces):
+        if k % 2:
+            out.append("$" + re.sub(r"\s+", " ", piece).strip() + "$")
+            continue
+        tokens = piece.split(" ")
+        ranges = _plain_ranges([t for t in tokens]) if piece.strip() else []
+        if any(TYPEFORM_TAG.search(t) for a_, b_ in ranges for t in tokens[a_:b_ + 1]):
+            return "", "latex_unsupported"  # 서체 태그가 걸친 수식은 $ 범위를 확실히 정할 수 없다
+        if ranges:
+            has_math = True
+        built, pos = [], 0
+        for a, b in ranges:
+            if _is_op(_bare(tokens[a])) or _is_op(_bare(tokens[b])) or (a > 0 and _is_op(tokens[a - 1])) or (
+                    b + 1 < len(tokens) and _is_op(_bare(tokens[b + 1]))):
+                return "", "latex_unsupported"  # 범위 끝에 연산자가 걸려 수식 범위를 확실히 정할 수 없다
+            built += tokens[pos:a]
+            text = " ".join(tokens[a:b + 1])
+            core = text.rstrip(TRAIL)
+            tail = text[len(core):]
+            if core.count("(") != core.count(")") or re.match(r"[\"'“‘]", core):
+                return "", "latex_unsupported"  # 범위를 확실히 정할 수 없다
+            latex = plain_to_latex(core)
+            if latex is None:
+                return "", "latex_unsupported"
+            built.append(f"${latex}${tail}")
+            pos = b + 1
+        built += tokens[pos:]
+        out.append(" ".join(built))
+    if not has_math:
+        return "", "no_math"
+    if r"\$" in marked:
+        return "", "latex_currency_conflict"  # 통화 $와 수식 구분자 $가 헷갈린다
+    if any(c in UNSUPPORTED_MATH for c in "".join(pieces[0::2])):
+        return "", "latex_unsupported"
+    return "".join(out), "ok"
+
+
+def latex_lines(marked: str) -> tuple[str, str]:
+    """셀 안 줄바꿈이 있으면 줄마다 바꾼다. 수식이 한 줄에도 없으면 no_math."""
+    results = [to_latex(l) for l in marked.split("\n")]
+    statuses = {s for _, s in results}
+    for bad in ("latex_currency_conflict", "latex_unsupported"):
+        if bad in statuses:
+            return "", bad
+    if statuses == {"no_math"}:
+        return "", "no_math"
+    lines = [lx if s == "ok" else plain_math(l) for (lx, s), l in zip(results, marked.split("\n"))]
+    return "\n".join(lines), "ok"
+
+
+# ---- v4 처리 (CLAUDE.md 1장, 2장 writer) ----
+READING = {"reading", "assessment"}
+
+
+def grade1_for(marked: str, symbol: str, braille: str, course: str, site_grade) -> tuple[str, str]:
+    from scraper import grade1
+    if str(site_grade) == "1":
+        return braille, "site"  # 사이트 점자가 처음부터 비축약인 페이지(1장 "Grade 행 규칙")
+    if course == "Nemeth":
+        g, status = grade1.nemeth_to_grade1(marked, braille)
+        return g or "", status
+    g = grade1.to_grade1(symbol)
+    if g is not None and any(braille.count(s) != g.count(s) for s in OPERATION_SIGNS):
+        # 사이트 점자의 연산·비교 기호(UEB 3.17)와 다르게 옮긴 후보(10-2의 빼기 ⠐⠤ → 붙임표 ⠤, 100x52의 곱하기 ⠐⠦ → 글자 x)는
+        # 사이트가 확인한 뜻과 어긋나므로 만들지 않는다(사용자 결정 2026-12-08)
+        # 반복 기호 ⠐⠂(UEB 3.12)도 같다: 사이트가 `"`를 반복 기호로 적었는데 후보가 따옴표 ⠦로 옮기면 뜻이 다르다
+        g = None
+    return (g, "candidate") if g is not None else ("", "g1_unsupported")
+
+
+# UEB 3.17 연산·비교 기호: + − × ÷ = < >, UEB 3.12 반복 기호(ditto) ⠐⠂
+OPERATION_SIGNS = ("⠐⠖", "⠐⠤", "⠐⠦", "⠐⠌", "⠐⠶", "⠈⠣", "⠈⠜", "⠐⠂")
+
+
+def build_rows(item: dict, marked: str, braille: str, course: str) -> list[dict]:
+    """항목 하나의 processed 행들(지문이 나뉘면 여러 개). 반환 행에는 아직 split_from이 없다."""
+    def row(m, b, split):
+        symbol = plain_math(m)
+        latex, lstatus = latex_lines(m)
+        g1, gstatus = grade1_for(m, symbol, b, course, item.get("site_grade", 2))
+        return {"section": item["section"], "print": symbol, "print_latex": latex, "latex_status": lstatus,
+                "braille": b, "grade1": g1, "grade1_status": gstatus, "source_url": item.get("source_url", ""),
+                "type": item.get("type", ""), "site_grade": item.get("site_grade", 2), "split": split}
+
+    if item.get("type") in READING:
+        # 지문은 문장 하나 한 행(1순위: 문장 끝 개수·종류가 순서대로 같을 때만). 안 되면 문단 전체 한 행(unsplit)
+        lines = sentences.split_lines(marked, braille)
+        if lines is None:
+            return [row(marked, braille, "unsplit")]
+        if len(lines[0]) == 1:
+            return [row(marked, braille, "single")]
+        return [row(m, b, "split") for m, b in zip(*lines)]
+    split = split_sentences(marked, braille)
     if split is None:
         return None
-    if split != (p, b):
-        reasons.append("sentence_split")
-    p, b = split
-    # 문장 분리(단어 위치 맞춤)를 먼저 하고, 수식 표지 $…$를 없앤다(평문 수식은 사이트 글자 그대로)
-    plain = plain_math(p)
-    if plain != p:
-        reasons.append("math_marks_removed")
-    return plain, b, reasons
+    return [row(split[0], split[1], "")]
 
 
 def main() -> int:
@@ -205,61 +426,103 @@ def main() -> int:
     args = ap.parse_args()
 
     unit_dir = paths.unit_dir(args.course, args.unit)
-    src, log_path = unit_dir / "parsed.jsonl", unit_dir / "normalize_log.jsonl"
-    out = paths.output_csv(args.course, args.unit)
+    src, out, log_path = unit_dir / "parsed.jsonl", unit_dir / "processed.jsonl", unit_dir / "normalize_log.jsonl"
+    out.unlink(missing_ok=True)  # 실패해도 이전 결과가 남지 않게 먼저 지운다
+    log_path.unlink(missing_ok=True)
     if not src.exists():
         print(f"FAIL parsed.jsonl 없음: {src.relative_to(ROOT)}")
         return 1
-    if src.stat().st_size == 0:  # 모든 페이지가 skip인 Unit(예: 공간 배치·점자 서식만 있는 단원)
-        print("OK in=0 수집할 항목이 없어 CSV를 만들지 않음")
+    items = [json.loads(line) for line in src.read_text(encoding="utf-8").splitlines() if line.strip()]
+    if not items:
+        print("OK in=0 수집할 항목이 없어 processed.jsonl을 만들지 않음")
         return 0
-    items = [json.loads(line) for line in src.read_text(encoding="utf-8").splitlines() if line]
 
-    rows, log, unsplittable = [], [], []
+    # 지문 문장 하나만 사이트 오류로 뺀 결정(plan의 exclude_sentences, 사용자 결정 2026-12-08)
+    plan_path = unit_dir / "plan.json"
+    plan_pages = json.loads(plan_path.read_text(encoding="utf-8"))["pages"] if plan_path.exists() else []
+    ex_sentences = {p["url"]: set(p.get("exclude_sentences", [])) for p in plan_pages}
+    ex_used = set()
+    rows, log, needs_user = [], [], []
     for line_no, item in enumerate(items, 1):
-        # 영단어 하나가 점자 1칸이면(you ↔ ⠽) 글자와 축약을 구분할 수 없어 수집하지 않는다. 2칸 이상이면 수집한다.
-        # 알파벳 글자 하나(a ↔ ⠁)는 예외로 수집한다(사용자 결정 2026-12-07)
+        # 영단어 하나가 점자 1칸이면(you ↔ ⠽) 글자와 축약을 구분할 수 없어 수집하지 않는다(1장). 알파벳 글자 하나는 예외
         cells = len(re.sub(r"[\s⠀]", "", item["braille"]))
         if (is_single_word(item["print"]) and cells <= 1
                 and not re.fullmatch(r"[A-Za-z]", item["print"].strip())):
             log.append({"line": line_no, "field": "row", "before": item["print"], "after": "",
                         "reason": "excluded_single_cell_word"})
             continue
-        result = normalize(item, nemeth=args.course == "Nemeth")
-        if result is None:
-            unsplittable.append(f"line {line_no}: {item['print']!r}")
+        cleaned = clean(item, nemeth=args.course == "Nemeth")
+        if cleaned is None:
+            needs_user.append(f"parsed {line_no}: 받아쓰기 괄호(실제 괄호와 낭독 표시)를 구분할 수 없음 - {item['print']!r} / {item['braille']}")
             continue
-        p, b, reasons = result
-        for field, before, after in (("print", item["print"], p), ("braille", item["braille"], b)):
-            if before != after:
-                log.append({"line": line_no, "field": field, "before": before, "after": after, "reason": ",".join(reasons)})
-        rows.append([item["section"], p, b])
+        marked, braille, reasons = cleaned
+        new = build_rows(item, marked, braille, args.course)
+        if new is None:
+            needs_user.append(f"parsed {line_no}: 문장 분리 위치를 점자와 맞출 수 없음 - {item['print']!r} / {item['braille']}")
+            continue
+        drop = ex_sentences.get(item.get("source_url"), set())
+        if drop and new[0]["split"] == "split":
+            kept = []
+            for k, r in enumerate(new):
+                if r["braille"] in drop:
+                    ex_used.add((item.get("source_url"), r["braille"]))
+                    log.append({"line": line_no, "field": "sentence", "index": k, "before": r["print"],
+                                "after": "", "braille": r["braille"], "reason": "user_excluded_sentence"})
+                else:
+                    kept.append(r)
+            new = kept
+            if not new:
+                continue
+        first = len(rows) + 1
+        for r in new:
+            r["split_from"] = line_no
+        rows += new
+        if new[0]["split"] == "split":
+            paragraph = plain_math(marked)
+            for field, before, after in (("print", item["print"], paragraph), ("braille", item["braille"], braille)):
+                if before != after:
+                    log.append({"line": first, "field": field, "before": before, "after": after, "reason": ",".join(reasons + (["math_marks_removed"] if field == "print" and paragraph != marked else []))})
+            for k, r in enumerate(new):
+                log.append({"line": first + k, "field": "print", "before": paragraph, "after": r["print"],
+                            "reason": "sentence_row_split"})
+        else:
+            r = new[0]
+            extra = []
+            if "\n" in r["print"]:
+                extra.append("sentence_split")
+            if r["print"].replace("\n", " ") != marked.replace("\n", " ") and plain_math(marked) != marked:
+                extra.append("math_marks_removed")
+            for field, before, after in (("print", item["print"], r["print"]), ("braille", item["braille"], r["braille"])):
+                if before != after:
+                    log.append({"line": first, "field": field, "before": before, "after": after, "reason": ",".join(reasons + extra) or "normalized"})
 
-    if unsplittable:
-        for u in unsplittable:
-            print(f"NEEDS_USER 문장 분리 위치를 점자와 맞출 수 없음 - {u}")
+    unused = [(u, b) for u, bs in ex_sentences.items() for b in bs if (u, b) not in ex_used]
+    if unused:
+        # 문단이 문장으로 나뉘지 않아 뺄 문장을 찾지 못했다(점자를 고쳐 맞추지 않는다)
+        for u, b in unused:
+            print(f"FAIL 제외할 지문 문장을 나눈 행에서 찾지 못함: {u} {b}")
+        return 1
+    if needs_user:
+        for u in needs_user:
+            print(f"NEEDS_USER {u}")
         return 2
 
+    keys = ["section", "print", "print_latex", "latex_status", "braille", "grade1", "grade1_status",
+            "source_url", "type", "site_grade", "split_from", "split"]
+    with open(out, "w", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps({k: r[k] for k in keys}, ensure_ascii=False) + "\n")
     with open(log_path, "w", encoding="utf-8") as f:
         for entry in log:
             f.write(json.dumps(entry, ensure_ascii=False) + "\n")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    # 탭 구분, 따옴표 처리 없음. 셀 안 문장 줄바꿈은 두 글자 \n으로 적어 한 행이 한 줄이 되게 한다(사용자 결정 2026-12-07)
-    for r in rows:
-        for v in r:
-            if "\t" in v or re.search(r"\\n", v):
-                print(f"FAIL 셀에 탭이나 \\n 글자가 있어 TSV로 쓸 수 없음 - {v[:80]!r}")
-                return 1
-    with open(out, "w", encoding="utf-8-sig", newline="") as f:
-        writer = csv.writer(f, delimiter="\t", quoting=csv.QUOTE_NONE, quotechar=None, escapechar=None)
-        writer.writerow(["Section", "Print", "Braille"])
-        writer.writerows([v.replace("\n", r"\n") for v in r] for r in rows)
 
-    by_reason = {}
-    for entry in log:
-        for r in entry["reason"].split(","):
-            by_reason[r] = by_reason.get(r, 0) + 1
-    print(f"OK in={len(items)} out={len(rows)} changed_cells={len(log)} {by_reason} -> {out.relative_to(ROOT)}")
+    from collections import Counter
+    g1 = Counter(r["grade1_status"] for r in rows)
+    lx = Counter(r["latex_status"] for r in rows)
+    sp = Counter(r["split"] for r in rows if r["split"])
+    excluded = sum(1 for e in log if e["field"] == "row")
+    print(f"OK in={len(items)} excluded={excluded} out={len(rows)} grade1={dict(g1)} latex={dict(lx)} "
+          f"split={dict(sp)} log={len(log)} -> {out.relative_to(ROOT)}")
     return 0
 
 

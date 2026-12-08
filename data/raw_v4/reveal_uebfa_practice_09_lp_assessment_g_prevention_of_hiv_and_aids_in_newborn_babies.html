@@ -1,0 +1,359 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjY0NzgyMTgwNjk2NzQ0MDUlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMDlfbHBfYXNzZXNzbWVudF9nX3ByZXZlbnRpb25fb2ZfaGl2X2FuZF9haWRzX2luX25ld2Jvcm5fYmFiaWVzJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="jIOeZEjyPPYjf5jHc3g6xzA6GuAMGDFoXuTDEiG7">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"jIOeZEjyPPYjf5jHc3g6xzA6GuAMGDFoXuTDEiG7"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="f317f79e-e09a-4fba-adb3-dcb35000fa5f">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="f317f79e-e09a-4fba-adb3-dcb35000fa5f";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Prevention of HIV and AIDS in newborn babies
+
+ATOS 9.97</h1>
+
+<p>Word Count: 620</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠏⠗⠑⠧⠢⠰⠝⠀⠷⠀⠠⠠⠓⠊⠧⠀⠯⠀⠠⠠⠁⠊⠙⠎⠀⠔⠀⠝⠑⠺⠃⠕⠗⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠃⠊⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠃⠽⠀⠠⠗⠥⠌⠽⠀⠠⠏⠻⠑⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠍⠕⠌⠀⠏⠀⠜⠑⠀⠁⠺⠜⠑⠀⠷⠀⠮⠀⠙⠁⠝⠛⠻⠎⠀⠷⠀⠮⠀⠠⠓⠥⠍⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠍⠍⠥⠝⠕⠙⠑⠋⠊⠉⠊⠢⠉⠽⠀⠠⠧⠊⠗⠥⠎⠀⠕⠗⠀⠠⠠⠓⠊⠧⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠁⠊⠙⠎⠂⠀⠠⠁⠉⠟⠥⠊⠗⠫⠀⠠⠊⠍⠍⠥⠝⠑⠀⠠⠙⠑⠋⠊⠉⠊⠢⠉⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠽⠝⠙⠗⠕⠍⠑⠲⠀⠠⠱⠢⠀⠭⠀⠴⠀⠝⠑⠺⠇⠽⠀⠲⠉⠕⠧⠻⠫⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠓⠊⠧⠸⠌⠠⠠⠁⠊⠙⠎⠀⠴⠀⠁⠀⠙⠂⠹⠀⠎⠢⠞⠰⠑⠀⠞⠕⠀⠁⠝⠽⠀⠐⠕⠀⠱⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠞⠗⠁⠉⠞⠫⠀⠭⠲⠀⠠⠝⠪⠂⠀⠭⠀⠊⠎⠀⠝⠀⠥⠝⠥⠎⠥⠁⠇⠀⠿⠀⠐⠎⠐⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠋⠑⠉⠞⠫⠀⠾⠀⠠⠠⠓⠊⠧⠀⠞⠕⠀⠇⠊⠧⠑⠀⠸⠍⠀⠽⠑⠜⠎⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠇⠁⠞⠊⠧⠑⠀⠓⠂⠇⠹⠂⠀⠃⠀⠮⠽⠀⠜⠑⠀⠌⠀⠔⠋⠑⠉⠞⠊⠳⠎⠀⠆⠉⠀⠐⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠎⠀⠝⠕⠀⠉⠥⠗⠑⠀⠿⠀⠠⠠⠓⠊⠧⠸⠌⠠⠠⠁⠊⠙⠎⠲⠀⠠⠭⠀⠍⠁⠽⠀⠆<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠗⠏⠗⠊⠎⠬⠀⠮⠝⠀⠞⠀⠁⠀⠡⠀⠃⠕⠗⠝⠀⠞⠕⠀⠁⠀⠐⠍⠀⠾⠀⠠⠠⠁⠊⠙⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠀⠆⠀⠥⠝⠔⠋⠑⠉⠞⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠺⠑⠀⠍⠌⠀⠋⠌⠀⠐⠥⠌⠯⠀⠁⠀⠃⠊⠞⠀⠁⠃⠀⠠⠠⠓⠊⠧⠸⠌⠠⠠⠁⠊⠙⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠓⠪⠀⠭⠀⠊⠎⠀⠞⠗⠁⠝⠎⠍⠊⠞⠞⠫⠲⠀⠠⠁⠉⠀⠞⠕⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠁⠊⠙⠎⠀⠊⠎⠀⠁⠀⠲⠂⠎⠑⠀⠱⠀⠉⠁⠥⠎⠑⠎⠀⠙⠑⠋⠊⠉⠊⠢⠉⠊⠑⠎⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠳⠗⠀⠊⠍⠍⠥⠝⠑⠀⠎⠽⠌⠑⠍⠲⠀⠠⠐⠕⠀⠊⠍⠏⠕⠗⠞⠁⠝⠞⠀⠉⠕⠍⠏⠕⠝⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠹⠀⠎⠽⠌⠑⠍⠀⠜⠑⠀⠠⠠⠉⠙⠼⠙⠐⠖⠀⠰⠠⠞⠀⠀⠉⠑⠇⠇⠎⠲⠀⠠⠘⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠑⠀⠁⠀⠎⠏⠑⠉⠊⠋⠊⠉⠀⠅⠔⠙⠀⠷⠀⠱⠊⠞⠑⠀⠃⠇⠕⠕⠙⠀⠉⠑⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠕⠗⠞⠁⠝⠞⠀⠔⠀⠳⠗⠀⠊⠍⠍⠥⠝⠑⠀⠗⠑⠎⠏⠕⠝⠎⠑⠲⠀⠠⠘⠮⠀⠜⠑⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠑⠇⠇⠎⠀⠱⠀⠙⠑⠞⠑⠉⠞⠀⠥⠝⠺⠁⠝⠞⠫⠀⠧⠊⠗⠥⠎⠑⠎⠀⠯⠀⠃⠁⠉⠞⠻⠊⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠞⠗⠊⠶⠻⠀⠮⠀⠃⠕⠙⠽⠄⠎⠀⠊⠍⠍⠥⠝⠰⠽⠲⠀⠠⠱⠢⠀⠮⠀⠠⠠⠓⠊⠧<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠗⠥⠎⠀⠁⠞⠞⠁⠉⠅⠎⠂⠀⠭⠀⠗⠫⠥⠉⠑⠎⠀⠮⠀⠝⠥⠍⠃⠻⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠉⠙⠼⠙⠐⠖⠀⠰⠠⠞⠀⠀⠉⠑⠇⠇⠎⠀⠐⠮⠿⠑⠀⠍⠁⠅⠬⠀⠭⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠖⠊⠉⠥⠇⠞⠀⠿⠀⠁⠝⠀⠔⠋⠑⠉⠞⠫⠀⠏⠻⠎⠕⠝⠀⠞⠕⠀⠋⠊⠣⠞⠀⠷⠋<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠮⠗⠀⠲⠂⠎⠑⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠀⠏⠻⠎⠕⠝⠀⠊⠎⠀⠙⠊⠁⠛⠝⠕⠎⠫⠀⠾⠀⠠⠠⠁⠊⠙⠎⠀⠱⠢⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠉⠙⠼⠙⠐⠖⠀⠰⠠⠞⠀⠀⠉⠑⠇⠇⠀⠉⠨⠞⠀⠊⠎⠀⠆⠇⠀⠼⠃⠚⠚⠲⠀⠠⠱⠢⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠻⠎⠕⠝⠀⠊⠎⠀⠔⠋⠑⠉⠞⠫⠂⠀⠭⠀⠍⠁⠽⠀⠞⠁⠅⠑⠀⠎⠐⠑⠁⠇⠀⠺⠑⠑⠅⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠀⠮⠀⠧⠊⠗⠥⠎⠀⠞⠕⠀⠗⠂⠡⠀⠙⠑⠞⠑⠉⠞⠁⠃⠇⠑⠀⠇⠑⠧⠑⠇⠎⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠗⠂⠞⠑⠀⠎⠽⠍⠏⠞⠕⠍⠎⠲⠀⠠⠁⠋⠀⠙⠑⠞⠑⠉⠰⠝⠂⠀⠁⠀⠏⠻⠎⠕⠝⠀⠉<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠧⠑⠀⠸⠍⠀⠽⠑⠜⠎⠀⠕⠝⠀⠁⠝⠞⠊⠀⠗⠑⠞⠗⠕⠧⠊⠗⠁⠇⠀⠍⠫⠊⠉⠁⠰⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠋⠀⠮⠽⠀⠉⠀⠅⠑⠑⠏⠀⠮⠀⠧⠊⠗⠁⠇⠀⠇⠕⠁⠙⠀⠇⠪⠀⠢⠳⠣⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠝⠐⠕⠮⠨⠎⠂⠀⠁⠀⠏⠻⠎⠕⠝⠀⠊⠎⠀⠌⠀⠔⠋⠑⠉⠞⠊⠳⠎⠲⠀⠠⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠁⠊⠙⠎⠀⠧⠊⠗⠥⠎⠀⠊⠎⠀⠞⠗⠁⠝⠎⠍⠊⠞⠞⠫⠀⠐⠹⠀⠁⠝⠀⠑⠭⠡⠁⠝⠛⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠍⠕⠌⠀⠃⠕⠙⠽⠀⠋⠇⠥⠊⠙⠎⠀⠔⠉⠇⠥⠙⠬⠀⠃⠇⠕⠕⠙⠀⠯⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠍⠏⠕⠗⠞⠁⠝⠞⠇⠽⠀⠞⠕⠀⠐⠍⠎⠂⠀⠃⠗⠂⠌⠀⠍⠊⠇⠅⠲⠀⠠⠵⠀⠁⠀⠏⠕⠔⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠔⠿⠍⠁⠰⠝⠂⠀⠠⠠⠓⠊⠧⠸⠌⠠⠠⠁⠊⠙⠎⠀⠸⠉⠀⠆⠀⠞⠗⠁⠝⠎⠍⠊⠞⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠹⠀⠎⠁⠇⠊⠧⠁⠂⠀⠞⠑⠜⠎⠂⠀⠕⠗⠀⠎⠺⠂⠞⠲⠀⠠⠎⠔⠉⠑⠀⠃⠇⠕⠕⠙⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠂⠌⠀⠍⠊⠇⠅⠀⠜⠑⠀⠔⠉⠇⠥⠙⠫⠀⠔⠀⠘⠹⠀⠋⠇⠥⠊⠙⠎⠀⠱⠀⠉⠜⠗⠽⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠁⠊⠙⠎⠀⠧⠊⠗⠥⠎⠂⠀⠭⠀⠊⠎⠀⠑⠧⠢⠀⠍⠀⠎⠥⠗⠏⠗⠊⠎⠬⠀⠞⠀⠁⠀⠡<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠀⠆⠀⠃⠕⠗⠝⠀⠥⠝⠔⠋⠑⠉⠞⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠉⠀⠞⠕⠀⠮⠀⠠⠝⠁⠰⠝⠁⠇⠀⠠⠔⠌⠊⠞⠥⠞⠑⠎⠀⠷⠀⠠⠓⠂⠇⠹⠂⠀⠱⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠭⠀⠊⠎⠀⠐⠅⠝⠀⠞⠀⠁⠀⠐⠍⠀⠉⠜⠗⠊⠑⠎⠀⠮⠀⠠⠠⠁⠊⠙⠎⠀⠧⠊⠗⠥⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠑⠀⠊⠎⠀⠏⠗⠑⠎⠉⠗⠊⠃⠫⠀⠠⠠⠁⠊⠙⠎⠀⠍⠫⠊⠉⠁⠰⠝⠎⠀⠉⠁⠇⠇⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠞⠊⠀⠗⠑⠞⠗⠕⠧⠊⠗⠁⠇⠀⠍⠫⠊⠉⠁⠰⠝⠎⠲⠀⠠⠘⠮⠀⠍⠫⠊⠉⠁⠰⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠺⠀⠞⠕⠀⠇⠪⠻⠀⠮⠀⠧⠊⠗⠁⠇⠀⠇⠕⠁⠙⠀⠔⠀⠮⠀⠐⠍⠲⠀⠠⠹⠀⠍⠂⠝⠎⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠁⠍⠨⠞⠀⠷⠀⠧⠊⠗⠥⠎⠀⠔⠀⠮⠀⠐⠍⠀⠊⠎⠀⠇⠪⠻⠀⠎⠀⠭⠀⠊⠎⠀⠇⠑⠎⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠊⠅⠑⠇⠽⠀⠞⠀⠮⠀⠧⠊⠗⠥⠎⠀⠺⠀⠆⠀⠞⠗⠁⠝⠎⠍⠊⠞⠞⠫⠀⠁⠉⠗⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠏⠇⠁⠉⠢⠞⠁⠲⠀⠠⠁⠙⠙⠊⠰⠝⠁⠇⠇⠽⠂⠀⠐⠎⠀⠷⠀⠮⠀⠍⠫⠊⠉⠁⠰⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠁⠎⠎⠑⠎⠀⠁⠉⠗⠀⠮⠀⠏⠇⠁⠉⠢⠞⠁⠀⠱⠀⠏⠗⠕⠞⠑⠉⠞⠎⠀⠮⠀⠥⠝⠃⠕⠗⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠃⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠔⠉⠑⠀⠐⠮⠀⠊⠎⠀⠁⠀⠇⠊⠅⠑⠇⠊⠓⠕⠕⠙⠀⠷⠀⠃⠇⠑⠫⠬⠀⠙⠥⠗⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠀⠝⠁⠞⠥⠗⠁⠇⠀⠕⠗⠀⠧⠁⠛⠔⠁⠇⠀⠡⠀⠃⠊⠗⠹⠂⠀⠙⠕⠉⠞⠕⠗⠎⠀⠷⠞⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠕⠕⠎⠑⠀⠞⠕⠀⠏⠻⠿⠍⠀⠁⠀⠉⠑⠎⠜⠂⠝⠀⠎⠑⠉⠰⠝⠂⠀⠃⠊⠗⠹⠬⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠃⠽⠀⠐⠹⠀⠎⠥⠗⠛⠻⠽⠀⠞⠕⠀⠙⠑⠇⠊⠧⠻⠀⠮⠀⠃⠁⠃⠽⠀⠔⠌⠂⠙⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠏⠞⠬⠀⠿⠀⠁⠀⠝⠁⠞⠥⠗⠁⠇⠀⠃⠊⠗⠹⠲⠀⠠⠹⠀⠉⠀⠁⠇⠇⠪⠀⠙⠕⠉⠞⠕⠗⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠒⠞⠗⠕⠇⠀⠒⠞⠁⠉⠞⠀⠾⠀⠃⠇⠕⠕⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠋⠀⠮⠀⠡⠀⠊⠎⠀⠃⠕⠗⠝⠂⠀⠔⠌⠂⠙⠀⠷⠀⠃⠗⠂⠌⠋⠑⠫⠬⠀⠓⠻⠀⠡⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠔⠉⠑⠀⠃⠗⠂⠌⠀⠍⠊⠇⠅⠀⠊⠎⠀⠐⠕⠀⠷⠀⠮⠀⠃⠕⠙⠽⠀⠋⠇⠥⠊⠙⠎⠀⠱<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠞⠁⠔⠎⠀⠮⠀⠠⠠⠁⠊⠙⠎⠀⠧⠊⠗⠥⠎⠂⠀⠁⠝⠀⠠⠠⠁⠊⠙⠎⠀⠔⠋⠑⠉⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠍⠀⠛⠊⠧⠑⠎⠀⠓⠻⠀⠡⠀⠃⠁⠃⠽⠀⠿⠍⠥⠇⠁⠲⠀⠠⠮⠀⠿⠍⠥⠇⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠕⠧⠊⠙⠑⠎⠀⠁⠀⠝⠥⠞⠗⠊⠞⠊⠳⠎⠀⠋⠕⠕⠙⠀⠎⠥⠏⠏⠇⠽⠀⠱⠊⠇⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠅⠑⠑⠏⠬⠀⠮⠀⠃⠁⠃⠽⠀⠋⠗⠑⠑⠀⠷⠀⠠⠠⠁⠊⠙⠎⠲⠀⠠⠔⠀⠁⠙⠙⠊⠰⠝⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠃⠽⠀⠊⠎⠀⠛⠊⠧⠢⠀⠠⠠⠁⠊⠙⠎⠀⠍⠫⠊⠉⠁⠰⠝⠎⠀⠿⠀⠮⠀⠋⠌⠀⠎⠊⠭<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠑⠑⠅⠎⠀⠷⠀⠇⠊⠋⠑⠀⠞⠕⠀⠏⠗⠕⠞⠑⠉⠞⠀⠓⠍⠀⠕⠗⠀⠓⠻⠀⠋⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠗⠥⠎⠲⠀⠠⠐⠍⠎⠀⠜⠑⠀⠁⠇⠀⠉⠁⠥⠰⠝⠫⠀⠝⠀⠞⠕⠀⠏⠗⠑⠤⠡⠑⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠕⠕⠙⠎⠀⠿⠀⠮⠀⠃⠁⠃⠽⠲⠀⠠⠭⠀⠓⠁⠎⠀⠃⠑⠢⠀⠲⠉⠕⠧⠻⠫⠀⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠁⠝⠎⠍⠊⠎⠨⠝⠀⠉⠀⠕⠒⠥⠗⠀⠊⠋⠀⠁⠝⠽⠀⠃⠇⠕⠕⠙⠀⠋⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠋⠑⠉⠞⠫⠀⠏⠻⠎⠕⠝⠎⠀⠍⠳⠹⠀⠛⠑⠞⠎⠀⠔⠀⠞⠕⠀⠮⠀⠋⠕⠕⠙⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠊⠋⠀⠁⠇⠇⠀⠷⠀⠘⠮⠀⠏⠗⠕⠉⠫⠥⠗⠑⠎⠀⠜⠑⠀⠋⠕⠇⠇⠪⠫⠂⠀⠁⠀⠐⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠋⠑⠉⠞⠫⠀⠾⠀⠮⠀⠠⠠⠁⠊⠙⠎⠀⠧⠊⠗⠥⠎⠀⠉⠀⠓⠀⠁⠀⠓⠂⠇⠹⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠝⠔⠋⠑⠉⠞⠫⠀⠡⠲⠀⠠⠁⠝⠞⠊⠀⠗⠑⠞⠗⠕⠧⠊⠗⠁⠇⠀⠍⠫⠊⠉⠁⠰⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠪⠻⠀⠮⠀⠡⠨⠑⠀⠷⠀⠞⠗⠁⠝⠎⠍⠊⠎⠨⠝⠀⠙⠥⠗⠬⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠛⠝⠁⠝⠉⠽⠀⠁⠉⠗⠀⠮⠀⠏⠇⠁⠉⠢⠞⠁⠲⠀⠠⠁⠀⠉⠑⠎⠜⠂⠝⠀⠃⠊⠗⠹<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠀⠏⠗⠕⠞⠑⠉⠞⠀⠮⠀⠡⠀⠋⠀⠃⠇⠕⠕⠙⠀⠒⠞⠁⠉⠞⠀⠙⠥⠗⠬⠀⠮⠀⠃⠊⠗⠹⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠯⠀⠋⠑⠫⠬⠀⠁⠀⠃⠁⠃⠽⠀⠿⠍⠥⠇⠁⠀⠔⠌⠂⠙⠀⠷⠀⠐⠍⠄⠎⠀⠃⠗⠂⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠇⠅⠀⠕⠗⠀⠏⠗⠑⠤⠡⠑⠺⠫⠀⠋⠕⠕⠙⠀⠉⠀⠏⠗⠑⠧⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠁⠝⠎⠍⠊⠎⠨⠝⠀⠁⠋⠀⠮⠀⠃⠊⠗⠹⠲⠀⠠⠐⠮⠿⠑⠂⠀⠹⠳⠣⠀⠭⠀⠍⠁⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠑⠍⠀⠥⠝⠃⠑⠇⠊⠑⠧⠁⠃⠇⠑⠂⠀⠁⠀⠐⠍⠀⠱⠕⠀⠉⠜⠗⠊⠑⠎⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠠⠁⠊⠙⠎⠀⠧⠊⠗⠥⠎⠀⠉⠀⠛⠊⠧⠑⠀⠃⠊⠗⠹⠀⠞⠕⠀⠁⠝⠀⠥⠝⠔⠋⠑⠉⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(620)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_g_prevention_of_hiv_and_aids_in_newborn_babies.brl', ',prev5;n ( ,,hiv &amp; ,,aids 9 newborn~babies~  ,by ,ru/y ,p]ez~  ,mo/ p &gt;e aw&gt;e ( ! dang]s ( ! ,human~,immunodefici5cy ,virus or ,,hiv &amp;~,,aids1 ,acquir$ ,immune ,defici5cy~,syndrome4 ,:5 x 0 newly 4cov]$1~,,hiv_/,,aids 0 a d1? s5t;e to any &quot;o :o~3tract$ x4 ,n[1 x is n unusual = &quot;s&quot;o~9fect$ ) ,,hiv to live _m ye&gt;s 9~relative h1l?1 b !y &gt;e / 9fecti\\s 2c &quot;!~is no cure = ,,hiv_/,,aids4 ,x may 2~surpris+ !n t a * born to a &quot;m ) ,,aids~c 2 un9fect$4~  ,we m/ f/ &quot;u/&amp; a bit ab ,,hiv_/,,aids~&amp; h[ x is transmitt$4 ,ac to ,wikip$ia1~,,aids is a 41se : causes defici5cies 9~\\r immune sy/em4 ,&quot;o important compon5t~9 ? sy/em &gt;e ,,cd#d&quot;6 ;,t  cells4 ,^!~&gt;e a specific k9d ( :ite blood cell~important 9 \\r immune response4 ,^! &gt;e !~cells : detect unwant$ viruses &amp; bact]ia~&amp; tri7] ! body\'s immun;y4 ,:5 ! ,,hiv~virus attacks1 x r$uces ! numb] (~,,cd#d&quot;6 ;,t  cells &quot;!=e mak+ x      ~di6icult = an 9fect$ p]son to fi&lt;t (f~o!r 41ses4~  ,a p]son is diagnos$ ) ,,aids :5 _!~,,cd#d&quot;6 ;,t  cell c.t is 2l #bjj4 ,:5 a~p]son is 9fect$1 x may take s&quot;eal weeks~= ! virus to r1* detectable levels &amp;~cr1te symptoms4 ,af detec;n1 a p]son c~live _m ye&gt;s on anti retroviral m$ica;ns~if !y c keep ! viral load l[ 5\\&lt;4~,n&quot;o!.s1 a p]son is / 9fecti\\s4 ,!~,,aids virus is transmitt$ &quot;? an ex*ange~( mo/ body fluids 9clud+ blood &amp;1~importantly to &quot;ms1 br1/ milk4 ,z a po9t~( 9=ma;n1 ,,hiv_/,,aids _c 2 transmitt$~&quot;? saliva1 te&gt;s1 or sw1t4 ,s9ce blood &amp;~br1/ milk &gt;e 9clud$ 9 ^? fluids : c&gt;ry !~,,aids virus1 x is ev5 m surpris+ t a *~c 2 born un9fect$4~  ,ac to ! ,na;nal ,9/itutes ( ,h1l?1 :5~x is &quot;kn t a &quot;m c&gt;ries ! ,,aids virus1~%e is prescrib$ ,,aids m$ica;ns call$~anti retroviral m$ica;ns4 ,^! m$ica;ns~&quot;w to l[] ! viral load 9 ! &quot;m4 ,? m1ns t~! am.t ( virus 9 ! &quot;m is l[] s x is less~likely t ! virus w 2 transmitt$ acr  ~! plac5ta4 ,addi;nally1 &quot;s ( ! m$ica;n~passes acr ! plac5ta : protects ! unborn~baby4~  ,s9ce &quot;! is a likelihood ( ble$+ dur+~a natural or vag9al * bir?1 doctors (t5~*oose to p]=m a ces&gt;1n sec;n1 bir?+ !~baby &quot;? surg]y to deliv] ! baby 9/1d (~opt+ = a natural bir?4 ,? c all[ doctors~to 3trol 3tact ) blood4~  ,af ! * is born1 9/1d ( br1/fe$+ h] *1~s9ce br1/ milk is &quot;o ( ! body fluids :~3ta9s ! ,,aids virus1 an ,,aids 9fect$~&quot;m gives h] * baby =mula4 ,! =mula~provides a nutriti\\s food supply :ile~keep+ ! baby free ( ,,aids4 ,9 addi;n1 !~baby is giv5 ,,aids m$ica;ns = ! f/ six~weeks ( life to protect hm or h] f !~virus4 ,&quot;ms &gt;e al cau;n$ n to pre-*ew~foods = ! baby4 ,x has be5 4cov]$ t~transmis.n c o3ur if any blood f !~9fect$ p]sons m\\? gets 9 to ! food4~  ,if all ( ^! proc$ures &gt;e foll[$1 a &quot;m~9fect$ ) ! ,,aids virus c h a h1l?y~un9fect$ *4 ,anti retroviral m$ica;ns~l[] ! *.e ( transmis.n dur+     ~pregnancy acr ! plac5ta4 ,a ces&gt;1n bir?~c protect ! * f blood 3tact dur+ ! bir?4~,&amp; fe$+ a baby =mula 9/1d ( &quot;m\'s br1/~milk or pre-*ew$ food c prev5t~transmis.n af ! bir?4 ,&quot;!=e1 ?\\&lt; x may~seem unbelievable1 a &quot;m :o c&gt;ries !~,,aids virus c give bir? to an un9fect$~*4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('09_lp_assessment_g_prevention_of_hiv_and_aids_in_newborn_babies.txt', 'Prevention of HIV and AIDS in newborn babies~  By Rusty Perez~  Most people are aware of the dangers of the Human Immunodeficiency Virus or HIV and AIDS, Acquired Immune Deficiency Syndrome. When it was newly discovered, HIV/AIDS was a death sentence to any one who contracted it. Now, it is not unusual for someone infected with HIV to live many years in relative health, but they are still infectious because there is no cure for HIV/AIDS. It may be surprising then that a child born to a mother with AIDS can be uninfected.~  We must first understand a bit about HIV/AIDS and how it is transmitted. According to Wikipedia, AIDS is a disease which causes deficiencies in our immune system. One important component in this system are CD4+ T  cells. These  are a specific kind of white blood cell important in our immune response. These are the cells which detect unwanted viruses and bacteria and trigger the body\'s immunity. When the HIV virus attacks, it reduces the number of CD4+ T  cells therefore making it difficult for an infected person to fight off other diseases.~  A person is diagnosed with AIDS when their CD4+ T  cell count is below 200. When a person is infected, it may take several weeks for the virus to reach detectable levels and create symptoms. After detection, a person can live many years on anti retroviral medications if they can keep the viral load low enough. Nonetheless, a person is still infectious. The AIDS virus is transmitted through an exchange of most body fluids including blood and, importantly to mothers, breast milk. As a point of information, HIV/AIDS cannot be transmitted through saliva, tears, or sweat. Since blood and breast milk are included in those fluids which carry the AIDS virus, it is even more surprising that a child can be born uninfected.~  According to the National Institutes of Health, when it is known that a mother carries the AIDS virus, she is prescribed AIDS medications called anti retroviral medications. These medications work to lower the viral load in the mother. This means that the amount of virus in the mother is lower so it is less likely that the virus will be transmitted across the placenta. Additionally, some of the medication passes across the placenta which protects the unborn baby. ~  Since there is a likelihood of bleeding during a natural or vaginal child birth, doctors often choose to perform a cesarean section, birthing the baby through surgery to deliver the baby instead of opting for a natural birth. This can allow doctors to control contact with blood.~  After the child is born, instead of breastfeeding her child, since breast milk is one of the body fluids which contains the AIDS virus, an AIDS infected mother gives her child baby formula. The formula provides a nutritious food supply while keeping the baby free of AIDS. In addition, the baby is given AIDS medications for the first six weeks of life to protect him or her from the virus. Mothers are also cautioned not to pre-chew foods for the baby. It has been discovered that transmission can occur if any blood from the infected persons mouth gets in to the food.~  If all of these procedures are followed, a mother infected with the AIDS virus can have a healthy uninfected child. Anti retroviral medications lower the chance of transmission during pregnancy across the placenta. A cesarean birth can protect the child from blood contact during the birth. And feeding a baby formula instead of mother\'s breast milk or pre-chewed food can prevent transmission after the birth. Therefore, though it may seem unbelievable, a mother who carries the AIDS virus can give birth to an uninfected child. ')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible active">Answers</button>
+<div class="colcontent" style="display: block;">
+<p>Prevention of HIV and AIDS in newborn babies</p><p style="text-indent: 1.5em;">  By Rusty Perez</p><p style="text-indent: 1.5em;">  Most people are aware of the dangers of the Human Immunodeficiency Virus or HIV and AIDS, Acquired Immune Deficiency Syndrome. When it was newly discovered, HIV/AIDS was a death sentence to any one who contracted it. Now, it is not unusual for someone infected with HIV to live many years in relative health, but they are still infectious because there is no cure for HIV/AIDS. It may be surprising then that a child born to a mother with AIDS can be uninfected.</p><p style="text-indent: 1.5em;">  We must first understand a bit about HIV/AIDS and how it is transmitted. According to Wikipedia, AIDS is a disease which causes deficiencies in our immune system. One important component in this system are CD4+ T  cells. These  are a specific kind of white blood cell important in our immune response. These are the cells which detect unwanted viruses and bacteria and trigger the body's immunity. When the HIV virus attacks, it reduces the number of CD4+ T  cells therefore making it difficult for an infected person to fight off other diseases.</p><p style="text-indent: 1.5em;">  A person is diagnosed with AIDS when their CD4+ T  cell count is below 200. When a person is infected, it may take several weeks for the virus to reach detectable levels and create symptoms. After detection, a person can live many years on anti retroviral medications if they can keep the viral load low enough. Nonetheless, a person is still infectious. The AIDS virus is transmitted through an exchange of most body fluids including blood and, importantly to mothers, breast milk. As a point of information, HIV/AIDS cannot be transmitted through saliva, tears, or sweat. Since blood and breast milk are included in those fluids which carry the AIDS virus, it is even more surprising that a child can be born uninfected.</p><p style="text-indent: 1.5em;">  According to the National Institutes of Health, when it is known that a mother carries the AIDS virus, she is prescribed AIDS medications called anti retroviral medications. These medications work to lower the viral load in the mother. This means that the amount of virus in the mother is lower so it is less likely that the virus will be transmitted across the placenta. Additionally, some of the medication passes across the placenta which protects the unborn baby. </p><p style="text-indent: 1.5em;">  Since there is a likelihood of bleeding during a natural or vaginal child birth, doctors often choose to perform a cesarean section, birthing the baby through surgery to deliver the baby instead of opting for a natural birth. This can allow doctors to control contact with blood.</p><p style="text-indent: 1.5em;">  After the child is born, instead of breastfeeding her child, since breast milk is one of the body fluids which contains the AIDS virus, an AIDS infected mother gives her child baby formula. The formula provides a nutritious food supply while keeping the baby free of AIDS. In addition, the baby is given AIDS medications for the first six weeks of life to protect him or her from the virus. Mothers are also cautioned not to pre-chew foods for the baby. It has been discovered that transmission can occur if any blood from the infected persons mouth gets in to the food.</p><p style="text-indent: 1.5em;">  If all of these procedures are followed, a mother infected with the AIDS virus can have a healthy uninfected child. Anti retroviral medications lower the chance of transmission during pregnancy across the placenta. A cesarean birth can protect the child from blood contact during the birth. And feeding a baby formula instead of mother's breast milk or pre-chewed food can prevent transmission after the birth. Therefore, though it may seem unbelievable, a mother who carries the AIDS virus can give birth to an uninfected child. </p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/09_lp_assessment_g_prevention_of_hiv_and_aids_in_newborn_babies">
+    <input type="hidden" name="_token" value="jIOeZEjyPPYjf5jHc3g6xzA6GuAMGDFoXuTDEiG7" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/09_lp_assessment_g_prevention_of_hiv_and_aids_in_newborn_babies";
+    var resetURL="/uebfa/practice/09_lp_assessment_g_prevention_of_hiv_and_aids_in_newborn_babies";
+    window.onload = userScore;</script>
+
+
+<h2>Prevention of HIV and AIDS in newborn babies
+
+ATOS 9.97 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠊⠎⠀⠠⠠⠝⠀⠞⠗⠥⠑⠀⠃⠁⠎⠫⠀⠕⠝⠀⠮<br>⠀⠏⠁⠎⠎⠁⠛⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠠⠓⠊⠧⠸⠌⠠⠠⠁⠊⠙⠎⠀⠉⠀⠆⠀⠏⠗⠑⠧⠢⠞⠫⠀⠔<br>⠀⠝⠑⠺⠃⠕⠗⠝⠀⠡⠝⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠐⠮⠀⠜⠑⠀⠎⠐⠑⠁⠇⠀⠌⠑⠏⠎⠀⠔⠀⠏⠗⠕⠞⠑⠉⠞⠬<br>⠀⠁⠝⠀⠥⠝⠃⠕⠗⠝⠀⠯⠀⠝⠑⠺⠃⠕⠗⠝⠀⠡⠀⠋⠀⠆⠬<br>⠀⠔⠋⠑⠉⠞⠫⠀⠾⠀⠠⠠⠁⠊⠙⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠁⠀⠏⠻⠎⠕⠝⠀⠾⠀⠁⠀⠇⠪⠀⠧⠊⠗⠁⠇⠀⠇⠕⠁⠙⠀⠊⠎⠀⠌<br>⠀⠔⠋⠑⠉⠞⠊⠳⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠁⠝⠀⠥⠝⠃⠕⠗⠝⠀⠡⠀⠸⠉⠀⠆⠀⠔⠋⠑⠉⠞⠫⠀⠾⠀⠮<br>⠀⠠⠠⠁⠊⠙⠎⠀⠧⠊⠗⠥⠎⠀⠁⠉⠗⠀⠮⠀⠏⠇⠁⠉⠢⠞⠁⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠜⠑⠀⠮⠀⠊⠍⠏⠕⠗⠞⠁⠝⠞⠀⠙⠑⠞⠁⠊⠇⠎⠀⠱⠀⠮<br>⠀⠁⠥⠹⠕⠗⠀⠒⠧⠑⠽⠎⠀⠞⠕⠀⠎⠥⠏⠏⠕⠗⠞⠀⠮⠀⠊⠙⠑⠁⠀⠞⠀⠔⠋⠑⠉⠰⠝⠀⠔<br>⠀⠝⠑⠺⠃⠕⠗⠝⠎⠀⠉⠀⠆⠀⠁⠧⠕⠊⠙⠫⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠁⠀⠉⠜⠑⠰⠇⠀⠏⠗⠑⠛⠝⠁⠝⠉⠽⠀⠉⠀⠁⠧⠕⠊⠙<br>⠀⠔⠋⠑⠉⠰⠝⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠎⠔⠉⠑⠀⠠⠠⠁⠊⠙⠎⠀⠊⠎⠀⠉⠜⠗⠊⠫⠀⠔⠀⠮⠀⠃⠇⠕⠕⠙<br>⠀⠯⠀⠃⠗⠂⠌⠀⠍⠊⠇⠅⠂⠀⠯⠀⠕⠮⠗⠀⠃⠕⠙⠽⠀⠋⠇⠥⠊⠙⠎⠂<br>⠀⠁⠀⠗⠫⠥⠉⠰⠝⠀⠷⠀⠮⠀⠧⠊⠗⠥⠎⠂⠀⠯⠀⠁⠧⠕⠊⠙⠨⠑⠀⠷<br>⠀⠃⠇⠕⠕⠙⠀⠯⠀⠃⠗⠂⠌⠀⠍⠊⠇⠅⠀⠉⠀⠅⠑⠑⠏⠀⠁⠀⠃⠁⠃⠽<br>⠀⠥⠝⠔⠋⠑⠉⠞⠫⠀⠃⠽⠀⠮⠀⠠⠠⠁⠊⠙⠎⠀⠧⠊⠗⠥⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠠⠁⠊⠙⠎⠀⠊⠎⠀⠁⠀⠧⠊⠗⠥⠎⠀⠱⠀⠗⠫⠥⠉⠑⠎⠀⠮<br>⠀⠝⠥⠍⠃⠻⠀⠷⠀⠱⠊⠞⠑⠀⠉⠑⠇⠇⠎⠀⠱⠀⠙⠑⠞⠑⠉⠞⠀⠯<br>⠀⠋⠊⠣⠞⠀⠔⠋⠑⠉⠰⠝⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠹⠳⠣⠀⠏⠀⠉⠀⠇⠊⠧⠑⠀⠁⠀⠇⠰⠛⠀⠐⠞⠀⠾<br>⠀⠠⠠⠓⠊⠧⠸⠌⠠⠠⠁⠊⠙⠎⠀⠮⠽⠀⠜⠑⠀⠌⠀⠔⠋⠑⠉⠞⠊⠳⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠕⠗⠛⠁⠝⠊⠵⠁⠰⠝⠀⠕⠗⠀⠕⠗⠙⠻⠀⠷⠀⠑⠧⠢⠞⠎⠀⠙⠕⠑⠎⠀⠮<br>⠀⠁⠥⠹⠕⠗⠀⠥⠎⠑⠀⠞⠕⠀⠒⠧⠑⠽⠀⠦⠀⠊⠙⠂⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠺⠗⠊⠞⠑⠎⠀⠹⠀⠑⠎⠎⠁⠽⠀⠔⠀⠁<br>⠀⠏⠗⠕⠏⠻⠀⠋⠊⠧⠑⠀⠏⠜⠁⠛⠗⠁⠏⠓⠀⠌⠽⠇⠑⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠳⠞⠇⠔⠑⠎⠂⠀⠔⠀⠡⠗⠕⠝⠕⠇⠕⠛⠊⠉⠁⠇<br>⠀⠕⠗⠙⠻⠂⠀⠮⠀⠔⠋⠑⠉⠰⠝⠀⠯⠀⠗⠑⠞⠗⠁⠝⠎⠍⠊⠎⠨⠝⠀⠷<br>⠀⠠⠠⠁⠊⠙⠎⠀⠋⠀⠐⠍⠀⠞⠕⠀⠡⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠔⠞⠗⠕⠙⠥⠉⠑⠎⠀⠮⠀⠊⠙⠑⠁⠀⠷<br>⠀⠠⠠⠁⠊⠙⠎⠂⠀⠑⠭⠏⠇⠁⠔⠎⠀⠓⠪⠀⠭⠀⠊⠎<br>⠀⠞⠗⠁⠝⠎⠍⠊⠞⠞⠫⠀⠔⠀⠕⠗⠙⠻⠀⠞⠕⠀⠑⠭⠏⠇⠁⠔⠀⠓⠪<br>⠀⠭⠀⠊⠎⠀⠏⠕⠎⠎⠊⠃⠇⠑⠀⠝⠀⠞⠕⠀⠞⠗⠁⠝⠎⠍⠊⠞⠀⠭⠀⠞⠕<br>⠀⠁⠀⠡⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠑⠭⠏⠇⠁⠔⠎⠀⠠⠠⠁⠊⠙⠎⠀⠔⠀⠙⠑⠞⠁⠊⠇<br>⠀⠯⠀⠓⠪⠀⠞⠕⠀⠁⠧⠕⠊⠙⠀⠉⠁⠞⠡⠬⠀⠭⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠞⠐⠕⠀⠊⠎⠀⠎⠑⠞⠀⠃⠽⠀⠮⠀⠥⠎⠑⠀⠷⠀⠮⠀⠘⠺⠀⠦⠺⠑⠴⠀⠔<br>⠀⠹⠀⠎⠢⠞⠰⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠦⠠⠺⠑⠀⠍⠌⠀⠋⠌⠀⠐⠥⠌⠯⠀⠁⠀⠃⠊⠞⠀⠁⠃<br>⠀⠠⠠⠓⠊⠧⠸⠌⠠⠠⠁⠊⠙⠎⠀⠯⠀⠓⠪⠀⠭⠀⠊⠎<br>⠀⠞⠗⠁⠝⠎⠍⠊⠞⠞⠫⠲⠴⠀⠠⠯⠀⠕⠮⠗⠀⠗⠑⠋⠻⠰⠑⠎⠀⠞⠕<br>⠀⠮⠀⠗⠂⠙⠻⠀⠯⠀⠮⠀⠁⠥⠹⠕⠗⠦</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠁⠝⠀⠔⠿⠍⠁⠇⠀⠒⠧⠻⠎⠁⠰⠝⠁⠇⠀⠞⠐⠕</label><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠁⠀⠿⠍⠁⠇⠀⠯⠀⠔⠿⠍⠁⠞⠊⠧⠑⠀⠞⠐⠕</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠁⠀⠍⠕⠉⠅⠬⠀⠞⠐⠕</label><br></span></div><div><span><input name="Question4" id="Question4_choice4" type="radio" value="4"><label for="Question4_choice4" class="braille"> ⠁⠀⠙⠑⠞⠁⠞⠡⠫⠀⠉⠇⠔⠊⠉⠁⠇⠀⠞⠐⠕</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠙⠕⠑⠎⠀⠮⠀⠁⠥⠹⠕⠗⠀⠓⠀⠔⠀⠹<br>⠀⠑⠎⠎⠁⠽⠦⠀⠠⠱⠁⠞⠀⠘⠺⠎⠀⠙⠑⠍⠕⠝⠌⠗⠁⠞⠑⠀⠹⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠹⠀⠊⠎⠀⠁⠝⠀⠕⠍⠝⠊⠎⠉⠊⠢⠞⠀⠕⠗⠀⠙⠑⠞⠁⠡⠫<br>⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠹⠀⠊⠎⠀⠁⠀⠋⠌⠀⠏⠻⠎⠕⠝⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠾⠀⠮<br>⠀⠎⠉⠊⠢⠞⠊⠌⠀⠙⠑⠎⠉⠗⠊⠃⠬⠀⠓⠻⠀⠋⠔⠙⠬⠎⠲⠀⠠⠹⠀⠊⠎<br>⠀⠍⠁⠙⠑⠀⠉⠇⠑⠜⠀⠃⠽⠀⠓⠻⠀⠥⠎⠑⠀⠷⠀⠮⠀⠘⠺⠎⠀⠦⠠⠊⠴<br>⠀⠯⠀⠦⠍⠽⠲⠴</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠆⠉⠀⠷⠀⠦⠀⠥⠎⠑⠀⠷⠀⠮⠀⠘⠺⠀⠦⠺⠑⠴⠀⠯<br>⠀⠁⠉⠐⠅⠇⠫⠛⠬⠀⠞⠀⠱⠁⠞⠀⠓⠑⠀⠊⠎⠀⠩⠜⠬⠀⠍⠁⠽⠀⠆<br>⠀⠓⠜⠙⠀⠞⠕⠀⠆⠇⠊⠑⠧⠑⠂⠀⠮⠀⠁⠥⠹⠕⠗⠀⠞⠗⠊⠑⠎⠀⠞⠕<br>⠀⠩⠜⠑⠀⠮⠀⠗⠂⠙⠻⠄⠎⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠞⠕⠀⠍⠁⠅⠑<br>⠀⠮⠀⠗⠂⠙⠻⠀⠉⠕⠍⠿⠞⠁⠃⠇⠑⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠹⠀⠊⠎⠀⠁⠀⠎⠑⠉⠕⠝⠙⠀⠏⠻⠎⠕⠝⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺<br>⠀⠆⠉⠀⠮⠀⠁⠥⠹⠕⠗⠀⠥⠎⠑⠎⠀⠮⠀⠘⠺⠀⠦⠽⠴⠀⠎⠐⠑⠁⠇<br>⠀⠐⠞⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

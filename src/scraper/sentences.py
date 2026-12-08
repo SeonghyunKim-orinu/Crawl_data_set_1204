@@ -106,3 +106,19 @@ def align_paragraphs(paragraphs: list[str], braille: str) -> list[tuple[str, str
         pairs.append((paragraphs[k], BRAILLE_SPACE.join(bw[bs:b_last + 1])))
         ps, bs = last + 1, b_last + 1
     return pairs
+
+
+def print_sentence_count(text: str) -> int:
+    """영문 문장 수(문장 끝 개수 + 1, 약어 제외). 보고서 2의 en_sentences(CLAUDE.md 5장)."""
+    pw = print_words(text.replace("\n", " "))
+    if not pw:
+        return 0
+    return 1 + sum(1 for i in range(len(pw) - 1) if _print_end(pw[i], pw[i + 1]) and not is_abbreviation(pw[i]))
+
+
+def braille_sentence_count(braille: str) -> int:
+    """점자 문장 수(점자 문장 끝 ⠲ ⠖ ⠦ 개수 + 1, UEB Section 7). 보고서 2의 br_sentences·engine_sentences."""
+    bw = braille_words(braille.replace("\n", BRAILLE_SPACE))
+    if not bw:
+        return 0
+    return 1 + sum(1 for i in range(len(bw) - 1) if _braille_end(bw[i], bw[i + 1]))

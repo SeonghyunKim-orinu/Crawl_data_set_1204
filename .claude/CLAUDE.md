@@ -37,6 +37,10 @@
 | 수식의 띄어쓰기는 원문(print) 띄어쓰기를 따른다. 보통 연산 기호는 붙이고 비교 기호는 띄운다 | UEB 11.2.2 | 1장 "수식 표기" |
 | 수식 기호·기술 문서 | UEB Section 11, 기술 지침(2014, 2023 개정) | 1장 "수식 표기" |
 | Nemeth 전환: `⠸⠩` 시작, `⠸⠱` 끝, `⠠⠄` 한 단어 전환 | Nemeth 2022 Rule 4, UEB Section 14 | 1장 "grade 1 생성 규칙", 3장 "본문 쌍 규칙" |
+| 연산·비교 기호(`⠐⠖ ⠐⠤ ⠐⠦ ⠐⠌ ⠐⠶ ⠈⠣ ⠈⠜`)와 반복 기호(ditto `⠐⠂`)는 사이트 점자의 뜻을 따른다 | UEB 3.17, 3.12 | 1장 "grade 1 생성 규칙" |
+| 숫자 안의 공백은 숫자 공백 `⠐`(+숫자)로 적는다 | UEB 6.6 | 3장 "본문 쌍 규칙" |
+| 스크립트 서체 기호(`⠈` + `⠆`/`⠂`/`⠶`) | UEB 9.2 | 1장 "영문은 실제 영어만" |
+| 사이트 오류 판단 예: "en"·"in" 글자열에는 groupsign `⠢`·`⠔`를 쓴다 | UEB 10.6.8 | 0장, 2장 "사용자 결정 반영" |
 
 ---
 
@@ -62,11 +66,18 @@
 | `Grade` | `2` 또는 `1` | `2` = 사이트 점자(축약이 있는 정자). `1` = 규칙으로 만든 비축약 점자(글자 하나하나를 풀어 쓴 형태) |
 
 ### Grade 행 규칙 (사용자 결정 2026-12-07)
-- 한 항목은 **grade 2 행 다음에 grade 1 행**이 온다. grade 1이 선별 기준(아래)을 통과하지 못하면 grade 2 행만 남는다. 수식이 든 항목은 이 묶음이 기호 표기, LaTeX 표기 순서로 두 번 나온다(아래 "수식 표기").
-- 축약이 없어 grade 1과 grade 2가 같은 항목(`floor 18`)도 두 행을 모두 둔다.
+- **사이트 점자의 grade를 항목마다 판별한다**(사용자 결정 2026-12-08). 축약이 있으면 grade 2다(UEB Section 10). engine-checker가 `engine_check.py`의 `classify`로 판별하고 근거를 `grade_basis`에 남긴다.
+  - `engine_g1`: 사이트 점자 = 엔진 grade 1 결과 → **grade 1 행만** 둔다(사이트 점자, grade 2 행 없음). 예: `floor 18`. 단 규칙 grade 1 후보(`candidate`)가 있으면 그 후보도 사이트 점자와 같아야 한다(엔진 grade 1의 축약 오류 `They` → `⠠⠹⠑⠽` 대비, 사용자 결정 2026-12-08). 후보를 못 만드는 항목(수식 등)은 엔진 grade 1 일치만 본다.
+  - `engine_g2`: 사이트 점자 = 엔진 grade 2 결과 → grade 2 행(사이트 점자) + 규칙으로 만든 grade 1 행(선별 기준 통과 시).
+  - `rule_g1`: 엔진 결과와는 다르지만 규칙의 비축약 점자와 같음 → grade 1 행만 둔다. 예: 단독 글자 `b` ↔ `⠃`(grade 2라면 `⠰`가 필요하다 UEB 5.7.1, 비축약에는 없어도 된다 UEB 2.5.5).
+  - `undetermined`: 어느 쪽과도 다름 → grade 2 행으로 두고(사이트 점자가 정답) 판별 불가로 기록만 한다. 그 뒤 규칙 grade 1 행은 선별 기준대로.
+  - `site_page`: 페이지가 비축약으로 표시됨(아래 `site_grade: 1`) → grade 1 행만.
+  - Nemeth 항목은 문장 부분(`⠸⠩ … ⠸⠱` 바깥)만으로 판별한다. 문장 부분이 없으면 `undetermined`.
+- 그래서 **항목에 따라 grade 2 행이 없을 수 있다.** grade 2로 판별된 항목은 **grade 2 행 다음에 grade 1 행**이 오고, grade 1이 선별 기준(아래)을 통과하지 못하면 grade 2 행만 남는다. 수식이 든 항목은 이 묶음이 기호 표기, LaTeX 표기 순서로 두 번 나온다(아래 "수식 표기").
+- 사이트 점자를 grade 1로 판별한 항목의 grade 1 행은 사이트 점자 그대로이고 `status: site`다(규칙 결과를 쓰지 않는다).
 - 사이트 점자가 처음부터 비축약으로 표시된 페이지는 analyst가 plan에 `site_grade: 1`로 적고, 그 점자를 grade 1 행으로만 쓴다(grade 2 행은 사이트에 없으므로 만들지 않는다). 이 행은 사이트 점자이므로 grade 2 행처럼 **엔진과 달라도 그대로 두고**(`grade1_status: site`) 수치만 기록한다.
 - grade 2 행이 정책으로 빠진 항목(`excluded_single_cell_word` 등)은 grade 1 행도 만들지 않는다.
-- **grade 2 행은 엔진과 달라도 그대로 둔다.** 사이트 점자가 정답이고, 엔진 비교는 기록만 한다.
+- **grade 2 행은 엔진과 달라도 그대로 둔다**(판별은 행을 grade 1로 옮길지만 정하고, 점자는 바꾸지 않는다). 사이트 점자가 정답이고, 엔진 비교는 기록만 한다.
 
 ### grade 1 생성 규칙 (`grade1.py`)
 - **대응표는 고정이며 출처는 사이트 데이터와 규정집뿐이다**: 알파벳 a~z와 숫자는 Foundation Unit 1에서 수집한 쌍, 대문자 기호(`⠠` 글자, `⠠⠠` 단어, `⠠⠠⠠ … ⠠⠄` 구절)·숫자 기호 `⠼`·grade 1 기호 `⠰`·문장부호는 사이트 해당 단원의 쌍과 `docs/Rule/Rules-of-Unified-English-Braille-2024.pdf`. 대응표의 글자마다 출처를 주석으로 단다.
@@ -74,6 +85,7 @@
 - **단독 글자 앞에는 grade 1 기호 `⠰`를 붙이지 않는다**(사용자 위임 결정 2026-12-08, UEB 2.5.5). 이 기호는 축약 점자에서 글자가 축약 단어로 읽히는 것을 막는 것인데(UEB 5.7.1), 비축약 점자에는 축약이 없어 헷갈릴 일이 없다. 예: `f` → `⠋`, `the letters l m n o p` → `…⠇⠀⠍⠀⠝⠀⠕⠀⠏`.
   - 엔진은 항목 전체가 글자 하나일 때만 `⠰`를 붙이고(`f` → `⠰⠋`) 문장 안의 단독 글자에는 붙이지 않는다. 일관된 규칙이 아니므로 엔진에 맞추지 않는다. 글자 하나짜리 항목은 엔진과 달라 grade 1 행이 빠진다(`g1_engine_mismatch`).
 - 대응표에 없는 글자(TeX 수식, 서체 태그 `<b>` `<i>` `<u>`, 특수 기호 등)가 하나라도 있으면 grade 1을 만들지 않는다(`g1_unsupported`). 추측해서 채우지 않는다.
+- **사이트 점자의 기호 뜻과 다르게 옮긴 후보는 만들지 않는다**(사용자 결정 2026-12-08, `write.py`의 `OPERATION_SIGNS`): 사이트 점자와 후보에서 연산·비교 기호(UEB 3.17: `⠐⠖ ⠐⠤ ⠐⠦ ⠐⠌ ⠐⠶ ⠈⠣ ⠈⠜`)나 반복 기호 `⠐⠂`(UEB 3.12)의 개수가 하나라도 다르면 `g1_unsupported`다. 예: `10-2`의 빼기 `⠐⠤`를 붙임표 `⠤`로, `100x52`의 곱하기 `⠐⠦`를 글자 `x`로, `2. phone "`의 반복 기호 `⠐⠂`를 따옴표 `⠦`로 옮긴 후보. 엔진과 같아도 넣지 않는다.
 - **Nemeth**: Nemeth 2022 Rule 4에 따라 `⠸⠩`(Opening Nemeth Code indicator)와 `⠸⠱`(Nemeth Code terminator) **사이가 수식(Nemeth) 부분**이고, 그 **바깥이 문장(UEB) 부분**이다. 단어 하나만 Nemeth로 바꾸는 `⠠⠄`(single-word switch indicator)도 있다. 문장 부분만 위 규칙으로 만들고, 수식 부분은 사이트 점자를 그대로 잇는다. 영문과 점자를 문장·수식 부분으로 확실히 나눌 수 없으면(전환 기호가 없는 순수 수식 등) 만들지 않는다(`g1_unsplittable`).
 - Nemeth의 영문 쪽 나누기: parsed의 내부 수식 표지 `$…$`(3장 "수식 관련 추가 규칙") 하나가 점자의 `⠸⠩ … ⠸⠱` 한 구간에 대응한다. 수식 표지 수와 전환 구간 수가 다르면 `g1_unsplittable`.
 - **선별 기준**: 규칙 결과가 엔진 `UEBConverter().text_to_braille(print, grade=1)`(일반 공백은 `⠀`로 바꿈)과 **완전히 같을 때만** grade 1 행을 넣는다. Nemeth는 문장 부분마다 따로 엔진에 넣어 모두 같아야 한다. 다르면 넣지 않고 `g1_engine_mismatch`로 기록한다.
@@ -101,18 +113,17 @@
 파일을 텍스트로 열었을 때 보이는 그대로다(칸 사이는 탭). **이 밖의 것은 추가하지 않는다.**
 ```tsv
 Section	Print	Braille	Grade
-Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]	welcome	⠺⠑⠇⠉⠕⠍⠑	2
 Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]	welcome	⠺⠑⠇⠉⠕⠍⠑	1
-Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]	floor 18	⠋⠇⠕⠕⠗⠀⠼⠁⠓	2
 Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]	floor 18	⠋⠇⠕⠕⠗⠀⠼⠁⠓	1
 Unit 3 Practice	Can you call me?\nI will wait for you.	⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦\n⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲	2
 Unit 3 Practice	Can you call me?\nI will wait for you.	⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦\n⠠⠊⠀⠺⠊⠇⠇⠀⠺⠁⠊⠞⠀⠋⠕⠗⠀⠽⠕⠥⠲	1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4]	"Hey, that is not fair!" he yelled.	⠦⠠⠓⠑⠽⠂⠀⠞⠀⠊⠎⠀⠝⠀⠋⠁⠊⠗⠖⠴⠀⠓⠑⠀⠽⠑⠇⠇⠫⠲	2
-Unit 4 Signs of Operation and Comparison Practice	9÷3 = 3	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	2
-Unit 4 Signs of Operation and Comparison Practice	$9 \div 3 = 3$	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	2
+Unit 4 Signs of Operation and Comparison Practice	9÷3 = 3	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	1
+Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	1
 ```
-- grade 1 행의 점자는 **형태를 보여 주는 예**다. 실제 값은 `grade1.py`가 만들고 엔진과 같을 때만 들어간다. `"Hey…"` 예처럼 grade 1이 기준을 통과하지 못한 항목은 grade 2 행만 있다.
-- 마지막 두 행은 수식 항목이다(v3 Foundation Unit 4 실제 행). 같은 사이트 점자에 기호 표기 행과 LaTeX 표기 행이 둘 다 있다. grade 1 행이 선별되면 각 grade 2 행 바로 뒤에 붙는다.
+- `welcome`·`floor 18`·`9÷3 = 3`은 사이트 점자가 엔진 grade 1과 같아(`engine_g1`, 1장 "Grade 행 규칙") grade 2 행 없이 사이트 점자 grade 1 행만 있다. `Can you call me?…`와 `"Hey…"`는 축약이 있어(`engine_g2`) grade 2 행이 먼저 온다.
+- 규칙으로 만든 grade 1 행의 점자는 **형태를 보여 주는 예**다. 실제 값은 `grade1.py`가 만들고 엔진과 같을 때만 들어간다. `"Hey…"` 예처럼 grade 1이 기준을 통과하지 못한 항목은 grade 2 행만 있다.
+- 마지막 두 행은 수식 항목이다(v3 Foundation Unit 4 실제 행). 같은 사이트 점자에 기호 표기 행과 LaTeX 표기 행이 둘 다 있다(LaTeX 표기 grade 1은 `kept_from_symbol`). grade 2로 판별된 수식 항목은 기호 표기 grade 2 → grade 1 → LaTeX 표기 grade 2 → grade 1 순서다.
 - 한 행은 항목(문장) 하나다. Section은 그 항목이 나온 페이지의 제목이다.
 - 행 순서는 사이트에 나오는 순서 그대로다(Unit 안에서 페이지를 따라간 순서).
 - 아래 두 항목은 나누지 않고 한 줄 그대로 둔다: `Hey! The score is a tie!`(한 단어 감탄사), `Mr. Goodman paid your bill.`(약어).
@@ -175,6 +186,8 @@ Unit 4 Signs of Operation and Comparison Practice	$9 \div 3 = 3$	⠼⠊⠐⠌⠼
 - **서체는 태그로 표시한다**: 같은 행 점자에 서체 기호(UEB 굵게 `⠘`, 기울임 `⠨`, 밑줄 `⠸` + 글자 `⠆`/단어 `⠂`/구절 `⠶`)가 있으면 사이트 HTML의 서체 태그를 영문에 `<b>…</b>`, `<i>…</i>`, `<u>…</u>`로 남긴다. 점자에 그 서체 기호가 없으면 태그를 버린다(사이트의 강조용 굵은 글씨). 예: `<b>W</b>ee <b>W</b>illy` ↔ `⠘⠆⠠⠺⠑⠑⠀⠘⠆⠠⠺⠊⠇⠇⠽`, `Mom's cookies are the <u>best!</u>` ↔ `…⠸⠂⠃⠑⠌⠖`.
   - Nemeth 서체 기호(굵게 `⠸⠰` 글자·`⠸⠼` 숫자, 기울임 `⠨⠰`·`⠨⠼`)도 같다: `1<b>7</b>8` ↔ `⠼⠂⠸⠼⠶⠼⠦`, `<i>a</i>` ↔ `⠨⠰⠁`. 점자의 Nemeth 서체 기호 수(`⠨⠼`는 `#` 기호이기도 해서 영문의 `#` 수만큼 뺀다)와 영문 태그 수가 다르면 서체를 다 나타낼 수 없으므로 쌍을 버린다(사이트 강조 `span.brlemphasis` 등).
   - 밑줄 `<u>`가 있는데 점자에 UEB 밑줄 기호가 없으면(Nemeth 15 `5<u>89</u>` ↔ 밑줄 수식 기호) 영문에 나타낼 수 없으므로 쌍을 버린다.
+  - 점자에 스크립트 서체 기호(UEB 9.2: `⠈` + 글자 `⠆`·단어 `⠂`·구절 `⠶`)가 있으면 `<b>` `<i>` `<u>`로 나타낼 수 없으므로 쌍을 버린다(사용자 결정 2026-12-08, Foundation practice/13). 수식의 `\mathbb`·`\mathcal` 명령은 영문에 나타난 것으로 본다.
+  - 객관식(3장)의 영문 legend에도 본문과 같은 서체 규칙을 적용한다(태그를 남기거나 버리고, 나타낼 수 없으면 그 문항을 버린다).
 - **Nemeth 전환 설명 표시를 지운다**: 영문의 `(code switch)`는 점자 전환 기호 `⠸⠩`·`⠸⠱`를 설명한 학습용 표시라 지운다(`code_switch_note_removed`).
 - **단어 하나짜리 항목**: 영문이 단어 하나면 점자가 **2칸 이상일 때만** 수집한다(`crops`↔`⠉⠗⠕⠏⠎`, `chance`↔`⠡⠨⠑`). 1칸이면 글자와 축약을 구분할 수 없어 수집하지 않는다(`you`↔`⠽`, `people`↔`⠏`, `excluded_single_cell_word`). 알파벳 글자 하나(`a`↔`⠁`)는 예외로 수집한다. 숫자·수식은 단어가 아니므로 해당하지 않는다.
 - **축약어 자체는 수집하지 않는다**: 축약 기호를 나열한 표(`and for of the with`, Unit 2 b~z 표)와 글자 묶음(`ch`, `ance`)은 수집하지 않는다(3장 "표").
@@ -232,14 +245,15 @@ Unit 4 Signs of Operation and Comparison Practice	$9 \div 3 = 3$	⠼⠊⠐⠌⠼
 | ① collector | `targets.csv`의 그 Unit 페이지가 모두 `fetch_log.jsonl`에 `ok` 또는 `cached`로 있고, 필요한 화면(4장 "캐시 규칙": 연습 페이지의 채점·보기별 화면, 받아쓰기의 채점 화면과 Text Version, 지문의 Answers)이 모두 캐시에 있음 | 차단(`BLOCKED`) → 4장 "차단되었을 때". 실행당 요청 한도(60회, 종료 코드 4)는 collector가 같은 호출 안에서 이어서 다시 실행한다(재시도 횟수에 넣지 않는다). 네트워크 오류(종료 코드 1)·화면 구조 다름 → 메인이 collector를 한 번 다시 호출하고, 또 실패하면 멈추고 보고 |
 | ② analyst | `plan.json`이 있고 `status`가 `ready` | `needs_review` → **멈추고** `issues`를 사용자에게 보여 준다(아래 "사용자 결정 반영"). 캐시 없음 → 그 Unit을 collector로 돌려보낸다 |
 | ③ parser | `parsed.jsonl`의 페이지별(`source_url`별) 항목 수가 `plan.json`의 `expected_count`와 모두 같음 | 계획과 HTML이 다르다는 보고 → analyst를 다시 실행. 그 밖의 이유 → 멈추고 보고 |
-| ④ writer | `processed.jsonl`이 있고, 행 수 = `parsed.jsonl` 행 수 − 정책 제외 행 수 + `sentence_row_split` 로그 줄 수 − 나뉜 문단 수. 수집할 항목이 0개인 Unit(`parsed.jsonl` 0행)은 파일 없이 정상 종료. 모든 항목이 정책 제외되면 `processed.jsonl`을 0행으로 쓴다 | 지문이 아닌 항목의 셀 안 문장 분리 위치를 맞출 수 없음(`NEEDS_USER`) → 멈추고 해당 항목을 사용자에게 보여 준다. 그 밖의 이유 → writer를 다시 실행 |
+| ④ writer | `processed.jsonl`이 있고, 행 수 = `parsed.jsonl` 행 수 − 정책 제외 행 수 + `sentence_row_split` 로그 줄 수 − 나뉜 문단 수(사용자 결정으로 뺀 문장은 `sentence_row_split` 줄이 없으므로 따로 빼지 않는다). 수집할 항목이 0개인 Unit(`parsed.jsonl` 0행)은 파일 없이 정상 종료. 모든 항목이 정책 제외되면 `processed.jsonl`을 0행으로 쓴다 | 지문이 아닌 항목의 셀 안 문장 분리 위치를 맞출 수 없음(`NEEDS_USER`) → 멈추고 해당 항목을 사용자에게 보여 준다. 그 밖의 이유 → writer를 다시 실행 |
 | ⑤ engine-checker | TSV가 있고, 아래 수가 모두 맞고, `engine_check.jsonl`에 TSV의 모든 행과 넣지 않은 grade 1 후보가 모두 있음(빠진 행 0). 항목이 0개인 Unit(`parsed.jsonl` 0행이거나 `processed.jsonl` 0행)은 TSV 없이 정상 종료 | 엔진을 불러올 수 없음 → 멈추고 보고(4장 "엔진"). 그 밖의 이유 → 다시 실행 |
 | ⑥ validator | `결과: PASS`. 항목이 0개인 Unit은 TSV가 없는 것이 정상이다 | 보고서의 "FAIL 원인 추정"에 적힌 단계부터 다시 실행한다 |
 
 ⑤의 행 수(`processed.jsonl`의 `grade1_status`·`latex_status`와 `engine_check.jsonl`의 `notation`·`status`로 센다):
-- 기호 표기 grade 2 행 수 = `processed.jsonl` 중 `grade1_status`가 `site`가 아닌 항목 수
-- 기호 표기 grade 1 행 수 = `site` 항목 수 + `engine_check.jsonl`의 `notation`이 `text`·`symbol`이고 `status: kept`인 grade 1 수
-- LaTeX 표기 grade 2 행 수 = `print_latex`가 있고 `site`가 아닌 항목 수
+- 사이트 grade 1 항목 = `grade1_status`가 `site`인 항목 + `engine_check.jsonl`에서 기호 표기 grade 1 `status: site` 행이 있는 항목(`grade_basis`가 `site_page`·`engine_g1`·`rule_g1`)
+- 기호 표기 grade 2 행 수 = `processed.jsonl` 중 사이트 grade 1 항목이 아닌 항목 수
+- 기호 표기 grade 1 행 수 = 사이트 grade 1 항목 수 + `engine_check.jsonl`의 `notation`이 `text`·`symbol`이고 `status: kept`인 grade 1 수
+- LaTeX 표기 grade 2 행 수 = `print_latex`가 있고 사이트 grade 1 항목이 아닌 항목 수
 - LaTeX 표기 grade 1 행 수 = `print_latex`가 있으면서 기호 표기 grade 1 행이 있는 항목 수
 
 - **재시도 한도**: Unit 하나에서 다시 실행하는 횟수는 모든 단계를 합쳐 **최대 2회**다. 넘으면 멈추고 사용자에게 보고한다.
@@ -250,6 +264,8 @@ analyst가 `needs_review`를 내면 사용자에게 아래 선택지를 제시�
 1. **새 유형으로 추가**: 사용자가 추출 규칙을 승인하면 메인이 3장 카탈로그에 추가하고, parser에게 추출 코드 추가를 맡긴 뒤 analyst를 다시 실행한다.
 2. **이 페이지 제외**: analyst를 `--skip URL`로 다시 실행한다.
 3. **이 항목만 제외**: 페이지의 다른 쌍은 맞고 한 쌍만 틀리면(사이트 오류 등) analyst를 `--exclude URL 점자`로 다시 실행해 그 쌍만 뺀다.
+   - **지문 문장 하나만 틀리면 그 문장만 뺀다**(사용자 결정 2026-12-08): `reading`·`assessment` 페이지에서 `--exclude`의 점자가 문단 전체가 아니라 문단 안의 한 문장이면, analyst가 그 페이지의 `exclude_sentences`에 넣고(문단 쌍과 `expected_count`는 그대로), writer가 문장을 나눈 뒤 그 문장 행만 뺀다. 문장 분리 1순위가 안 되어 나누지 못한 문단이면 쓸 수 없다(writer가 FAIL).
+   - 사이트 오류가 0장·규정집으로 분명하면(영문과 점자의 내용이 다름, 점자가 UEB 조항에 분명히 어긋남. 예: `Aren't`·`niacin`의 groupsign 누락 UEB 10.6.8) 메인이 사용자에게 묻지 않고 조항을 근거로 `decisions.md`에 적고 제외한다. 재시도 한도를 넘거나 규정으로 정해지지 않으면 묻는다.
 4. **작업 중단**
 
 사용자 결정과 날짜는 `data/interim_v4/{course}/unit{N}/decisions.md`에 메인이 기록한다. 다음 Unit에서도 같은 상황이면 이 기록을 근거로 사용자에게 다시 확인한다.
@@ -265,7 +281,7 @@ analyst가 `needs_review`를 내면 사용자에게 아래 선택지를 제시�
 | `data/interim_v4/{course}/unit{N}/plan.json` | analyst | 파싱 계획(형식은 analyst 정의 참고) |
 | `data/interim_v4/{course}/unit{N}/parsed.jsonl` | parser | 한 줄에 항목 하나: `{"section", "print", "braille", "source_url", "type", "site_grade"}`. `source_url`·`site_grade`는 `plan.json`의 그 페이지 값이다. `print`에는 v3처럼 **내부 수식 표지**가 있다: MathML·HTML 첨자 수식은 `$…$`로 감싼 원저자 TeX(기호로 바꾸기 전), 사이트의 통화 `$`는 `\$`. writer가 이 표지로 기호 표기와 LaTeX 표기를 만든다 |
 | `data/interim_v4/{course}/unit{N}/processed.jsonl` | writer | 정제·문장 분리를 마친 항목 하나에 한 줄: `{"section", "print", "print_latex", "latex_status", "braille", "grade1", "grade1_status", "source_url", "type", "site_grade", "split_from", "split"}`. `print`는 기호 표기(내부 표지 없음, 통화는 `$`), `print_latex`는 LaTeX 표기(수식이 없거나 만들 수 없으면 빈 값과 `latex_status`: `no_math`·`latex_unsupported`·`latex_currency_conflict`, 만들었으면 `ok`), `braille`은 사이트 점자, `grade1`은 규칙 후보(`grade1_status`: `candidate`, 못 만들면 빈 값과 `g1_unsupported`·`g1_unsplittable`, `site_grade: 1` 페이지는 `site`이고 `grade1`은 사이트 점자). `split_from`은 원래 `parsed.jsonl` 줄 번호(1부터, **모든 행**에 정수로), `split`은 지문 행이면 `split`(나눔)·`single`(원래 한 문장)·`unsplit`(나누지 못함), 아니면 빈 값 |
-| `data/interim_v4/{course}/unit{N}/normalize_log.jsonl` | writer | 정제로 바뀐 셀마다 한 줄: `{"line", "field", "before", "after", "reason"}`. `line`은 `processed.jsonl` 줄 번호(뺀 행은 `parsed.jsonl` 줄 번호). 정책으로 뺀 행은 `field`가 `row`. 지문 문장 분리는 **새로 생긴 행마다 한 줄**(`field: "print"`, `reason: sentence_row_split`, `line`은 그 행의 `processed.jsonl` 줄 번호, `before`는 정제를 마친 원래 문단 Print(기호 표기), `after`는 그 행의 Print). 나뉜 문단의 정제 변경(`print`·`braille`)은 그 문단 첫 행의 줄 번호로 적는다. validator(`B8-2`)는 나뉘지 않은 행은 `parsed` 값 + 로그로, 나뉜 문단은 행을 이은 값이 원래 문단과 같은지로 확인한다 |
+| `data/interim_v4/{course}/unit{N}/normalize_log.jsonl` | writer | 정제로 바뀐 셀마다 한 줄: `{"line", "field", "before", "after", "reason"}`. `line`은 `processed.jsonl` 줄 번호(뺀 행은 `parsed.jsonl` 줄 번호). 정책으로 뺀 행은 `field`가 `row`. 지문 문장 분리는 **새로 생긴 행마다 한 줄**(`field: "print"`, `reason: sentence_row_split`, `line`은 그 행의 `processed.jsonl` 줄 번호, `before`는 정제를 마친 원래 문단 Print(기호 표기), `after`는 그 행의 Print). 나뉜 문단의 정제 변경(`print`·`braille`)은 그 문단 첫 행의 줄 번호로 적는다. 사용자 결정으로 뺀 지문 문장은 한 줄씩(`field: "sentence"`, `reason: user_excluded_sentence`, `line`은 원래 `parsed.jsonl` 줄 번호, `index`는 문단 안 순서(0부터), `before`는 그 문장 Print, `braille`은 그 문장 점자, `after`는 빈 값). validator(`B8-2`)는 나뉘지 않은 행은 `parsed` 값 + 로그로, 나뉜 문단은 행을 이은 값(뺀 문장은 `index` 자리에 다시 넣는다)이 원래 문단과 같은지로 확인한다. 따옴표 수(`B10`)도 뺀 문장 몫을 더해 센다 |
 | `data/interim_v4/{course}/unit{N}/engine_check.jsonl` | engine-checker | TSV 행마다 한 줄 + TSV에 넣지 않은 grade 1 후보(`g1_unsupported` 포함)마다 한 줄(5장 "보고서 1") |
 | `data/interim_v4/{course}/unit{N}/sentence_check.jsonl` | engine-checker | `reading`·`assessment` 행마다 한 줄(나눈 문장, 원래 한 문장, 나누지 못한 문단 모두, 5장 "보고서 2") |
 | `data/interim_v4/{course}/unit{N}/decisions.md` | 메인 | 사용자 결정 기록 |
@@ -307,8 +323,9 @@ analyst가 `needs_review`를 내면 사용자에게 아래 선택지를 제시�
 - **Unit의 범위**: `targets.csv`에서 `course`와 `unit`이 같은 페이지들이 한 Unit이다. `h1`이 비어 있으면 `targets.csv`의 링크 제목을 Section으로 쓴다. 둘 다 없으면 `needs_review`.
 
 #### 본문 쌍 규칙 (`lesson`)
-- **단어 수 검사**: 영문과 점자의 단어 수가 다른 쌍은 제외한다(설명문, 기호 이름 `Capital Letter`↔`⠠`). 수식·숫자 기호가 든 영문은 띄어쓰기 규칙이 달라 검사하지 않는다. Nemeth 전환 기호(`⠸⠩`, `⠸⠱`, 문장부호가 붙은 `⠸⠱⠦`)는 세지 않는다.
+- **단어 수 검사**: 영문과 점자의 단어 수가 다른 쌍은 제외한다(설명문, 기호 이름 `Capital Letter`↔`⠠`). 수식·숫자 기호가 든 영문은 띄어쓰기 규칙이 달라 검사하지 않는다. Nemeth 전환 기호(`⠸⠩`, `⠸⠱`, 문장부호가 붙은 `⠸⠱⠦`)는 세지 않는다. 점자 숫자 안의 숫자 공백(`⠐` + 숫자, UEB 6.6, 예: `⠼⠁⠚⠚⠐⠚⠚⠚`)은 영문의 띄어쓰기 한 칸으로 센다(사용자 결정 2026-12-08, Foundation 8).
 - **줄이 나뉜 점자**: 한 문장의 점자가 화면 폭 때문에 2~3줄의 `<p>`로 나뉘면, 앞 영문에 영단어가 있고 줄을 `⠀`로 이은 점자와 단어 수가 같을 때 한 쌍으로 쓴다. 4줄 이상이거나 영단어가 없으면 세로셈 같은 배치로 보고 버린다.
+- **한 `<p>` 안의 영문 줄 + 점자 줄**(사용자 결정 2026-12-08): `<p>` 안에서 `<br>` 하나를 사이에 두고 앞은 영문(점자 없음), 뒤는 점자뿐이면 영문 바로 뒤에 점자가 붙은 쌍으로 보고 위 검사를 똑같이 적용한다(Foundation 5a `Bob makes a pass; we score.<br>⠠⠃⠕⠃…`, 4 `|||||   |||<br>⠸⠸⠸⠸⠸⠀⠸⠸⠸`).
 - **영문 N개 → 점자 N개 블록**: 영문 `<p>` N개(N≥2) 바로 뒤에 점자 `<p>` 정확히 N개가 이어지면 i번째끼리 짝짓는다. 줄마다 단어 수가 모두 맞을 때만 쓰고, 하나라도 안 맞으면 블록 전체를 버린다(Foundation 19a `1. electric company` …, 11a `• first` …).
 - **버리는 쌍**(골든):
   - 수식 바로 앞에 태그 없는 글이 붙은 영문(`Carbon-14: <math>`, `Plus/minus<br><math>`). 빈 태그와 `<br>`은 건너뛰고 본다.
@@ -329,9 +346,9 @@ analyst는 **페이지의 모든 표를 하나씩 이어 읽고** 판단해 plan
 - Foundation Unit 1(알파벳·숫자 표)은 모든 표를 칸마다 수집한다.
 
 #### 객관식 (`practice`, 사용자 결정 2026-12-07)
-- 대상: "How would you braille the following sentence?"/"Which sentence is brailled correctly for:" + 영문(legend) + 점자 보기들, 그리고 "Is this sentence brailled correctly for:" + 영문 + 점자(legend) + Yes/No 보기. 점자만 있는 문항, 짝짓기, 영문 보기는 대상이 아니다.
+- 대상: **영문→점자를 묻는 문구**(사용자 결정 2026-12-08: 문구에 braille 또는 "transcribed correctly"가 있고 점자→영문 방향 `print transcription`·`print … that matches this braille`이 아닌 것. 예: "How would you braille the following sentence?", "Which sentence is brailled correctly for:", "Choose the braille sentence/phrase that matches this print …", "Choose the braille phrase that says:", "Choose the correct braille transcription for:") + 영문(legend) + 점자 보기들, 그리고 "Is this sentence brailled correctly for:" + 영문 + 점자(legend) + Yes/No 보기. 점자만 있는 문항, 짝짓기, 영문 보기는 대상이 아니다.
 - 정답 확인: 모든 객관식을 보기 k로 골라 제출한 채점 화면을 보기마다 받는다. **정확히 한 보기만 `Correct`이고, 채점 화면에 그 보기가 실제로 체크된 문항만** 쓴다.
-- 3지선다: 영문 ↔ 정답 보기의 점자. Yes/No: **정답이 Yes일 때만** 영문 ↔ 문항 점자(정답 No는 일부러 틀린 점자다). 둘 다 단어 수가 맞아야 한다.
+- 3지선다: 영문 ↔ 정답 보기의 점자. Yes/No: **정답이 Yes일 때만** 영문 ↔ 문항 점자(정답 No는 일부러 틀린 점자다). 문구 안에 영문이 콜론 없이 든 경우("Is this number brailled correctly for 1,345?")는 `for` 뒤부터 문구 끝 `?` 앞까지가 영문이다(사용자 결정 2026-12-08). 둘 다 단어 수가 맞아야 한다.
 - v4: 보기별 제출은 **collector가 브라우저에서 보기를 실제로 클릭하고 제출 버튼을 눌러** 받는다(캐시 `answers_{경로}_choice{k}.html`). v2에서 POST 흉내로는 정답 확인이 정확하지 않았기 때문이다. analyst와 parser는 캐시만 쓴다.
 
 #### 지문 맞춤 규칙 (`reading`, `assessment`)
@@ -388,22 +405,22 @@ analyst는 **페이지의 모든 표를 하나씩 이어 읽고** 판단해 plan
 ### 실행 도구
 수집 로직은 매번 새로 짜지 않는다. **고정된 스크립트를 실행**하고, 에이전트는 실행 결과를 해석하고 예외를 처리한다. 의존성은 uv로 관리한다. 패키지를 추가하려면 사용자 승인을 받는다(`playwright`·`scrapy`·`scrapy-playwright`·엔진은 승인되어 추가됨, `matplotlib`·`seaborn`은 v4 보고서용으로 승인됨 2026-12-07). Playwright 브라우저는 `uv run playwright install chromium`으로 한 번 설치한다.
 
-**(구현 예정)** 표시가 붙은 도구는 아직 없고, **(v4 수정 필요)** 표시가 붙은 도구는 아직 v3 동작이다(사이트 요청, `data/raw`, `outputs/3_rd`, 3열). 모두 구현·수정되어 `uv run pytest -q`가 통과하기 전에는 v4 작업(1단계 포함)을 시작하지 않는다.
+v4 도구는 모두 구현되어 있다(2026-12-08). 도구를 고친 뒤에는 `uv run pytest -q`가 통과해야 v4 작업을 이어 간다.
 
 | 도구 | 실행 명령 | 사용 에이전트 | 역할 |
 |---|---|---|---|
-| `src/scraper/crawl.py` **(구현 예정)** | `uv run python -m scraper.crawl --course C --unit N` | collector | Scrapy + Playwright 동적 수집. 페이지 GET, 연습 채점(보기별 클릭 제출), Answers·Text Version 펼치기, `fetch_log.jsonl`. 0=완료, 4=요청 한도로 중단(이어서 실행), 1=네트워크 오류, 3=차단 |
+| `src/scraper/crawl.py` | `uv run python -m scraper.crawl --course C --unit N` | collector | Scrapy + Playwright 동적 수집. 페이지 GET, 연습 채점(보기별 클릭 제출), Answers·Text Version 펼치기, `fetch_log.jsonl`. 0=완료, 4=요청 한도로 중단(이어서 실행), 1=네트워크 오류, 3=차단 |
 | `src/scraper/fetch.py` | (모듈) | (v1~v3 전용) | requests 요청·캐시 규칙. v4에서는 쓰지 않는다 |
-| `src/scraper/pages.py` **(v4 수정 필요)** | (모듈) | analyst, parser | 3장 카탈로그 구현: 유형 판별, 기대 항목 수, 유형별 추출 |
-| `src/scraper/sentences.py` **(v4 수정 필요)** | (모듈) | analyst, parser, writer, engine-checker | 문장 끝 찾기와 맞춤 |
-| `src/scraper/paths.py` | (모듈) | 모든 도구 | `targets.csv` 읽기, 경로(`ROOT`, `OUTPUTS` = `outputs/4_th/`, `INTERIM` = `data/interim_v4/`, `RAW` = `data/raw_v4/`). 캐시 전용 로더는 (구현 예정) |
-| `src/scraper/analyze.py` **(v4 수정 필요)** | `uv run python -m scraper.analyze --course C --unit N [--skip URL ...] [--sentence-table URL#i ...] [--word-table URL#i ...] [--exclude URL BRAILLE ...]` | analyst | 캐시로 페이지 분류, `plan.json` 생성. 0=ready, 2=needs_review, 1=캐시 없음·잘못된 인자 |
-| `src/scraper/parse.py` **(v4 수정 필요)** | `uv run python -m scraper.parse --course C --unit N` | parser | `plan.json`대로 추출, `parsed.jsonl` 생성. 0=성공, 1=실패 |
-| `src/scraper/grade1.py` **(구현 예정)** | (모듈) | writer | grade 1 고정 대응표와 변환 규칙(1장) |
-| `src/scraper/write.py` **(v4 수정 필요)** | `uv run python -m scraper.write --course C --unit N` | writer | 정제, 문장 분리(지문은 행 분리), 수식 표기, grade 1 후보, `processed.jsonl`·`normalize_log.jsonl` 생성. 0=성공, 1=입력 없음·쓸 수 없는 셀, 2=사용자 확인 필요 |
-| `src/scraper/engine_check.py` **(구현 예정)** | `uv run python -m scraper.engine_check --course C --unit N` | engine-checker | 엔진 비교, grade 1 선별, `engine_check.jsonl`·`sentence_check.jsonl`·TSV 생성. 0=성공, 1=입력 없음·엔진 없음 |
+| `src/scraper/pages.py` | (모듈) | analyst, parser | 3장 카탈로그 구현: 유형 판별, 기대 항목 수, 유형별 추출 |
+| `src/scraper/sentences.py` | (모듈) | analyst, parser, writer, engine-checker | 문장 끝 찾기와 맞춤 |
+| `src/scraper/paths.py` | (모듈) | 모든 도구 | `targets.csv` 읽기, 경로(`ROOT`, `OUTPUTS` = `outputs/4_th/`, `INTERIM` = `data/interim_v4/`, `RAW` = `data/raw_v4/`). 캐시 전용 로더 `load`·`cache_file` |
+| `src/scraper/analyze.py` | `uv run python -m scraper.analyze --course C --unit N [--skip URL ...] [--sentence-table URL#i ...] [--word-table URL#i ...] [--exclude URL BRAILLE ...]` | analyst | 캐시로 페이지 분류, `plan.json` 생성. 0=ready, 2=needs_review, 1=캐시 없음·잘못된 인자 |
+| `src/scraper/parse.py` | `uv run python -m scraper.parse --course C --unit N` | parser | `plan.json`대로 추출, `parsed.jsonl` 생성. 0=성공, 1=실패 |
+| `src/scraper/grade1.py` | (모듈) | writer | grade 1 고정 대응표와 변환 규칙(1장) |
+| `src/scraper/write.py` | `uv run python -m scraper.write --course C --unit N` | writer | 정제, 문장 분리(지문은 행 분리), 수식 표기, grade 1 후보, `processed.jsonl`·`normalize_log.jsonl` 생성. 0=성공, 1=입력 없음·쓸 수 없는 셀, 2=사용자 확인 필요 |
+| `src/scraper/engine_check.py` | `uv run python -m scraper.engine_check --course C --unit N` | engine-checker | 엔진 비교, grade 1 선별, `engine_check.jsonl`·`sentence_check.jsonl`·TSV 생성. 0=성공, 1=입력 없음·엔진 없음 |
 | `src/scraper/merge.py` | `uv run python -m scraper.merge --src outputs/4_th --out "outputs/4_th/데이터 병합_v4.csv"` | 메인 | Unit별 TSV를 `targets.csv` 순서로 하나의 CSV로 합친다. 행을 고치거나 빼지 않는다(v4는 4열) |
-| `scripts/plot_accuracy.py` **(구현 예정)** | `uv run python scripts/plot_accuracy.py --interim data/interim_v4 --out outputs/4_th/reports` | 메인 | 보고서 1·2 그래프와 요약(5장) |
+| `scripts/plot_accuracy.py` | `uv run python scripts/plot_accuracy.py --interim data/interim_v4 --out outputs/4_th/reports` | 메인 | 보고서 1·2 그래프와 요약(5장) |
 | `scripts/validate_merged.py` | `uv run python scripts/validate_merged.py --merged "outputs/4_th/데이터 병합_v4.csv" --src outputs/4_th` | 메인 | 병합본 검증: 형식, Unit별 파일과 같은지, 원본(`data/raw_v4`) 대조, 규칙 준수, grade 1 행 선별 상태. 행의 표기·grade는 Unit별 `engine_check.jsonl`로 정한다. 0=PASS, 1=FAIL, 2=검사 불가 |
 | `scripts/validate_csv.py` | `uv run python scripts/validate_csv.py --course C --unit N` | validator | v4 검사 A·B(processed 항목마다 행 묶음을 다시 만들어 TSV와 맞춘다)와 참고 `NOTE`(`COUNT` 행 수, 엔진 유사도 하위 행, 의심 줄). 0=PASS, 1=FAIL, 2=검사 불가(입력 파일 없음). 출처 대조·누락(C)은 validator가 표본으로 직접 한다 |
 | `scripts/rule_text.py` | `uv run python scripts/rule_text.py --book ueb\|tech\|tech2023\|nemeth --grep "검색어" [--context 400]` | 모든 에이전트·메인 | `docs/Rule/` 규정집 PDF 본문에서 검색어가 나오는 곳과 가장 가까운 조항 번호를 보여 준다(0장). 표준 라이브러리만 쓰고 파일을 만들지 않는다 |
@@ -435,19 +452,20 @@ analyst는 **페이지의 모든 표를 하나씩 이어 읽고** 판단해 plan
 - 대상: **TSV의 모든 행**과 **TSV에 넣지 않은 모든 grade 1 후보**(`g1_unsupported`·`g1_unsplittable` 포함, 이때 `braille`은 빈 값이고 수치는 `null`).
   - grade 2 행: 사이트 점자 ↔ 엔진 grade 2. grade 1 후보: 규칙 결과 ↔ 엔진 grade 1. `site_grade: 1` 페이지의 grade 1 행: 사이트 점자 ↔ 엔진 grade 1.
   - Nemeth 항목(`course`가 `Nemeth`인 항목)은 문장 부분을 `UEBConverter`, 수식 부분을 `NemethConverter`로 비교해 `parts`에 부분별 수치를 함께 남긴다. 부분은 1장 "grade 1 생성 규칙"의 Nemeth 나누기(`⠸⠩ … ⠸⠱`)를 따르고, 전환 기호가 없는 항목은 전체를 수식 부분 하나로 본다.
-- 한 줄: `{"line", "section", "print", "notation", "grade", "braille", "engine", "exact", "similarity", "len_braille", "len_engine", "words_match", "status", "parts", "engine_version"}`.
+- 한 줄: `{"line", "section", "print", "notation", "grade", "braille", "engine", "exact", "similarity", "len_braille", "len_engine", "words_match", "status", "parts", "item", "grade_basis", "engine_version"}`.
+  - `item`: `processed.jsonl` 줄 번호(1부터). `grade_basis`: 그 항목의 사이트 점자 grade 판별 근거(1장 "Grade 행 규칙": `site_page`·`engine_g1`·`engine_g2`·`rule_g1`·`undetermined`).
   - `notation`: `text`(그 항목의 `latex_status`가 `no_math`인 기호 표기 행), `symbol`(그 밖의 기호 표기 행: `ok`·`latex_unsupported`·`latex_currency_conflict`), `latex`(LaTeX 표기 행).
   - `print`·`braille`·`engine`의 셀 안 줄바꿈은 실제 줄바꿈 문자(JSON `\n`)로 적는다(TSV의 두 글자 표기가 아니다).
   - 넣지 않은 grade 1 후보 기록(`line: null`)은 항목마다 하나이고 기호 표기로만 남긴다(`print`는 기호 표기 Print). LaTeX 표기에는 따로 남기지 않는다.
   - `line`: TSV 데이터 행 번호(헤더 다음 행이 1). TSV에 넣지 않은 grade 1 후보는 `null`.
-  - `status`: grade 2 행은 `site`, grade 1 행은 `kept`·`kept_from_symbol`(LaTeX 표기 grade 1, `site_grade: 1` 항목의 LaTeX 표기 grade 1 포함)·`site`(`site_grade: 1`의 기호 표기 grade 1), 넣지 않은 후보는 `g1_engine_mismatch`·`g1_unsupported`·`g1_unsplittable`. 엔진이 예외를 내면 `engine_error: true`를 더하고 수치는 `null`이다(행을 빼지 않는다).
+  - `status`: grade 2 행은 `site`, grade 1 행은 `kept`·`kept_from_symbol`(LaTeX 표기 grade 1, `site_grade: 1` 항목의 LaTeX 표기 grade 1 포함)·`site`(사이트 점자를 grade 1로 판별한 항목의 기호 표기 grade 1), 넣지 않은 후보는 `g1_engine_mismatch`·`g1_unsupported`·`g1_unsplittable`. 엔진이 예외를 내면 `engine_error: true`를 더하고 수치는 `null`이다(행을 빼지 않는다).
   - `parts`: Nemeth 항목만 `[{"kind": "text"|"math", "braille", "engine", "exact", "similarity"}]`, 그 밖은 `null`.
 - 수식 항목은 두 표기를 모두 비교한다. LaTeX 표기는 UEB 항목이면 `UEBConverter().text_to_braille(text, math_mode="ueb_technical")`, Nemeth 항목이면 `$` 안의 TeX를 `NemethConverter.convert`에 넣는다. 그래프는 표기별 일치율을 따로 보여 준다.
 - 서체 태그(`<b>` `<i>` `<u>`)가 든 행은 엔진이 태그를 글자로 옮기므로 일치율이 낮다. 그래프에서 따로 묶어 보여 준다.
 - 그래프(`outputs/4_th/reports/engine_accuracy/`): 과정·Unit·grade별 완전 일치율, 유사도 분포, 칸 수 비교, grade 1 선별 사유별 개수. 수치 요약은 같은 폴더 `summary.md` 하나.
 
 ### 보고서 2: 지문 문장 분리 정확도 (`sentence_check.jsonl`)
-- 대상: `reading`, `assessment`의 모든 행(나눈 문장 `split`, 원래 한 문장 `single`, 나누지 못한 문단 `unsplit`). 기호 표기 grade 2 행만 센다.
+- 대상: `reading`, `assessment`의 모든 행(나눈 문장 `split`, 원래 한 문장 `single`, 나누지 못한 문단 `unsplit`). 기호 표기의 사이트 점자 행만 센다(grade 2 행, 사이트 점자를 grade 1로 판별한 항목은 그 grade 1 행).
 - 한 줄: `{"line", "section", "paragraph", "sentence_index", "split", "print", "braille", "engine", "similarity", "len_braille", "len_engine", "len_ratio", "words_match", "en_sentences", "br_sentences", "engine_sentences", "engine_version"}`.
   - `line`은 TSV 데이터 행 번호, `paragraph`는 `processed.jsonl`의 `split_from`(원래 `parsed.jsonl` 줄 번호), `sentence_index`는 문단 안 순서(1부터).
   - 마지막 세 값은 그 문단의 영문·점자·엔진 결과 문장 수(같은 문장 끝 기준, `sentences.py`).

@@ -1,0 +1,11 @@
+{"line": 3, "field": "print", "before": "$5 = \\ \\frac{2}{x}$", "after": "5 = \\ \\frac{2}{x}", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$\\frac{a + b}{c}$", "after": "\\frac{a + b}{c}", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$\\frac{5\\frac{1}{2}}{y}\\ = \\ \\ 22$", "after": "\\frac{5\\frac{1}{2}}{y}\\ = \\ \\ 22", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$\\frac{6 - \\frac{1}{x}}{x + y}$", "after": "\\frac{6 - \\frac{1}{x}}{x + y}", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$\\frac{5x^{2} - 1\\ }{x - 4}$", "after": "\\frac{5x² - 1\\ }{x - 4}", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$\\frac{24x^{3}y^{2}}{32xy^{4}}$", "after": "\\frac{24x³y²}{32xy⁴}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$\\frac{12}{20\\%} = \\frac{x}{100\\%}$", "after": "\\frac{12}{20\\%} = \\frac{x}{100\\%}", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$\\frac{2,500mL}{500L} = 1,250mL$", "after": "\\frac{2,500mL}{500L} = 1,250mL", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$\\frac{distance}{rate} = time$", "after": "\\frac{distance}{rate} = time", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$\\frac{x}{y+z}$", "after": "\\frac{x}{y+z}", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$\\frac{{2}^{a}}{\\frac{a}{b}+\\frac{c}{d}}$", "after": "\\frac{{2}^{a}}{\\frac{a}{b}+\\frac{c}{d}}", "reason": "math_marks_removed"}

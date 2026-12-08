@@ -1,0 +1,292 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjU4NTU2Nzc0OTE2NTA5JTJDJTIydyUyMiUzQTEyODAlMkMlMjJoJTIyJTNBNzIwJTJDJTIyaiUyMiUzQTcyMCUyQyUyMmUlMjIlM0ExMjgwJTJDJTIybCUyMiUzQSUyMmh0dHBzJTNBJTJGJTJGYnJhaWxsZWJyYWluLmFwaHRlY2gub3JnJTJGdWViZmElMkZwcmFjdGljZSUyRjA4X2xwX2Fzc2Vzc21lbnRfZl90ZW5feWVhcnNfaW5faW5kaWElMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="0fOzfiS760FZQbFkuX7qK88gyvSnk94SgNx8FtJU">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"0fOzfiS760FZQbFkuX7qK88gyvSnk94SgNx8FtJU"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="9a305b99-e6b0-4605-b3fb-cb41473e05b6">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="9a305b99-e6b0-4605-b3fb-cb41473e05b6";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Ten Years in India
+
+ATOS 8.01</h1>
+
+<p>Word Count: 1239</p>
+
+<p>Publisher: www.Gutenberg.org</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠞⠢⠀⠠⠽⠑⠜⠎⠀⠔⠀⠠⠔⠙⠊⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠀⠠⠃⠽⠒⠀⠠⠺⠲⠠⠚⠲⠠⠙⠲⠀⠠⠛⠳⠇⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠀⠠⠮⠀⠃⠂⠥⠞⠽⠀⠷⠀⠮⠀⠎⠉⠢⠻⠽⠀⠁⠇⠰⠛⠀⠮⠀⠠⠛⠁⠝⠛⠑⠎⠀⠊⠎<br>
+⠓⠜⠙⠀⠞⠕⠀⠙⠑⠎⠉⠗⠊⠃⠑⠠⠤⠋⠻⠞⠊⠇⠑⠀⠧⠁⠇⠇⠑⠽⠎<br>
+⠔⠝⠥⠍⠻⠁⠃⠇⠑⠂⠀⠔⠙⠊⠛⠕⠀⠏⠇⠁⠝⠞⠁⠰⠝⠎⠠⠤⠐⠓⠀⠯⠀⠐⠮<br>
+⠋⠇⠕⠉⠅⠎⠀⠷⠀⠃⠂⠥⠞⠊⠰⠇⠀⠏⠜⠗⠕⠞⠎⠆⠀⠍⠕⠝⠅⠑⠽⠎⠀⠃⠽⠀⠮<br>
+⠓⠥⠝⠙⠗⠫⠎⠂⠀⠉⠁⠏⠻⠬⠀⠁⠃⠂⠀⠐⠏⠊⠉⠥⠇⠜⠇⠽⠀⠔⠀⠮⠀⠠⠞⠜⠍⠜⠯<br>
+⠞⠗⠑⠑⠎⠂⠀⠏⠥⠇⠇⠬⠀⠯⠀⠹⠗⠪⠬⠀⠉⠕⠉⠕⠁⠤⠝⠥⠞⠎⠀⠁⠃⠂⠀⠯⠀⠵<br>
+⠺⠑⠀⠍⠕⠕⠗⠫⠀⠁⠞⠀⠝⠊⠣⠞⠀⠮⠀⠞⠗⠑⠑⠎⠀⠺⠙⠀⠆⠀⠎⠺⠜⠍⠫⠂<br>
+⠛⠗⠊⠍⠁⠉⠬⠀⠯⠀⠽⠑⠇⠇⠬⠂⠀⠎⠡⠀⠁⠝⠀⠥⠝⠑⠜⠹⠇⠽<br>
+⠝⠕⠊⠎⠑⠠⠤⠁⠙⠙⠀⠞⠕⠀⠹⠂⠀⠁⠇⠇⠀⠜⠨⠙⠀⠎⠑⠑⠍⠫⠀⠎⠏⠕⠞⠞⠫⠀⠾<br>
+⠋⠊⠗⠑⠀⠋⠀⠮⠀⠔⠝⠥⠍⠻⠁⠃⠇⠑⠀⠋⠊⠗⠑⠋⠇⠊⠑⠎⠂⠀⠱⠊⠇⠑⠀⠮<br>
+⠡⠕⠗⠥⠎⠀⠮⠀⠍⠕⠝⠅⠑⠽⠎⠀⠍⠁⠙⠑⠂⠀⠯⠀⠮⠀⠝⠕⠊⠎⠑⠀⠋⠀⠮<br>
+⠋⠇⠕⠉⠅⠎⠀⠷⠀⠋⠇⠽⠬⠀⠋⠕⠭⠑⠎⠂⠀⠁⠇⠍⠀⠎⠉⠜⠑⠎⠀⠁⠀⠌⠗⠁⠝⠛⠻⠲<br>
+⠠⠵⠀⠮⠀⠋⠁⠉⠑⠀⠷⠀⠮⠀⠉⠨⠞⠗⠽⠀⠁⠇⠞⠻⠎⠂⠀⠎⠀⠮⠀⠑⠭⠞⠢⠞⠀⠷⠀⠮<br>
+⠕⠧⠻⠋⠇⠪⠀⠉⠀⠆⠀⠃⠑⠌⠀⠎⠑⠢⠲⠀⠠⠔⠀⠐⠎⠀⠏⠇⠁⠉⠑⠎⠂⠀⠐⠱⠀⠮<br>
+⠇⠯⠀⠊⠎⠀⠇⠪⠂⠀⠋⠊⠧⠑⠀⠕⠗⠀⠎⠊⠭⠀⠍⠊⠇⠑⠎⠀⠔⠀⠃⠗⠂⠙⠹⠀⠊⠎<br>
+⠉⠕⠧⠻⠫⠀⠾⠀⠺⠁⠞⠻⠆⠀⠔⠀⠕⠮⠗⠎⠀⠆⠞⠀⠓⠊⠣⠀⠗⠕⠉⠅⠽⠀⠃⠁⠝⠅⠎⠂<br>
+⠒⠋⠔⠑⠀⠭⠎⠀⠉⠳⠗⠎⠑⠂⠀⠯⠀⠐⠓⠀⠮⠀⠋⠇⠪⠀⠷⠀⠺⠁⠞⠻⠀⠊⠎⠀⠧<br>
+⠛⠗⠞⠂⠀⠞⠗⠽⠬⠀⠢⠀⠕⠝⠀⠮⠀⠃⠕⠁⠞⠎⠂⠀⠯⠀⠮⠀⠥⠝⠿⠞⠥⠝⠁⠞⠑⠀⠍⠢<br>
+⠏⠥⠇⠇⠬⠀⠮⠍⠲⠀⠠⠁⠞⠀⠠⠃⠢⠜⠑⠎⠀⠺⠑⠀⠌⠁⠽⠫⠀⠐⠕⠀⠐⠙⠲⠀⠠⠹<br>
+⠊⠎⠀⠮⠀⠓⠕⠇⠽⠀⠉⠰⠽⠀⠷⠀⠮⠀⠠⠓⠔⠙⠕⠕⠎⠂⠀⠵⠀⠠⠚⠻⠥⠎⠁⠇⠑⠍<br>
+⠞⠕⠀⠮⠀⠠⠚⠑⠺⠎⠂⠀⠕⠗⠀⠵⠀⠠⠍⠑⠒⠁⠀⠞⠕⠀⠮⠀⠠⠍⠁⠓⠕⠍⠍⠫⠁⠝⠲<br>
+⠠⠹⠀⠉⠰⠽⠀⠒⠞⠁⠔⠎⠀⠋⠀⠝⠔⠑⠀⠓⠥⠝⠙⠗⠫⠀⠞⠕⠀⠐⠕⠀⠹⠳⠎⠯<br>
+⠞⠑⠍⠏⠇⠑⠎⠂⠀⠯⠀⠹⠳⠎⠯⠎⠀⠷⠀⠊⠍⠁⠛⠑⠎⠀⠷⠀⠮⠀⠸⠍⠀⠛⠕⠙⠎<br>
+⠺⠕⠗⠩⠊⠏⠏⠫⠀⠃⠽⠀⠭⠎⠀⠏⠲⠀⠠⠮⠀⠓⠊⠣⠑⠌⠀⠁⠍⠃⠊⠰⠝⠀⠷⠀⠮<br>
+⠠⠓⠔⠙⠕⠕⠀⠙⠑⠧⠕⠞⠑⠑⠀⠊⠎⠂⠀⠁⠇⠹⠀⠓⠑⠀⠍⠁⠽⠀⠆⠀⠞⠕⠞⠞⠻⠬⠀⠾<br>
+⠁⠛⠑⠀⠕⠗⠀⠎⠊⠉⠅⠰⠎⠂⠀⠯⠀⠁⠇⠍⠀⠉⠗⠁⠺⠇⠬⠀⠕⠝⠀⠮⠀⠑⠜⠹⠀⠐⠹<br>
+⠙⠑⠿⠍⠰⠽⠂⠀⠞⠕⠀⠧⠊⠎⠊⠞⠀⠮⠀⠩⠗⠔⠑⠎⠀⠁⠞⠀⠠⠃⠢⠜⠑⠎⠂⠀⠯<br>
+⠺⠁⠇⠅⠀⠿⠀⠋⠊⠋⠞⠽⠀⠍⠊⠇⠑⠎⠀⠜⠨⠙⠀⠭⠎⠀⠎⠁⠉⠗⠫<br>
+⠞⠻⠗⠊⠞⠕⠗⠽⠲⠀⠠⠐⠓⠀⠮⠽⠀⠉⠕⠍⠑⠀⠋⠀⠁⠇⠇⠀⠐⠏⠎⠀⠷⠀⠠⠔⠙⠊⠁⠂<br>
+⠵⠀⠭⠀⠊⠎⠀⠒⠎⠊⠙⠻⠫⠀⠁⠀⠎⠥⠗⠑⠀⠏⠁⠎⠎⠏⠕⠗⠞⠀⠞⠕⠀⠛⠇⠕⠗⠽<br>
+⠞⠕⠀⠙⠊⠑⠀⠾⠔⠀⠭⠲⠀⠠⠮⠀⠞⠑⠍⠏⠇⠑⠎⠀⠓⠀⠁⠇⠇⠀⠸⠮⠀⠛⠕⠙⠎⠆<br>
+⠐⠎⠀⠷⠀⠮⠍⠀⠥⠛⠇⠽⠀⠇⠕⠕⠅⠬⠀⠍⠕⠝⠌⠻⠎⠲⠀⠠⠮⠀⠏⠀⠏⠗⠕⠌⠗⠁⠞⠑<br>
+⠮⠍⠧⠎⠀⠯⠀⠌⠗⠊⠅⠑⠀⠁⠀⠃⠑⠇⠇⠂⠀⠱⠀⠊⠎⠀⠔⠀⠑⠀⠐⠕⠀⠷⠀⠮⠍⠂⠀⠯<br>
+⠮⠝⠀⠙⠑⠐⠏⠲⠀⠠⠁⠞⠀⠉⠻⠞⠁⠔⠀⠛⠗⠞⠀⠋⠑⠌⠊⠧⠁⠇⠎⠂⠀⠹⠳⠎⠯⠎<br>
+⠁⠎⠎⠑⠍⠃⠇⠑⠀⠋⠀⠮⠀⠉⠰⠽⠀⠕⠝⠀⠮⠀⠃⠁⠝⠅⠎⠀⠷⠀⠮⠀⠗⠊⠧⠻⠠⠤⠁<br>
+⠛⠗⠞⠀⠃⠑⠇⠇⠀⠊⠎⠀⠌⠗⠥⠉⠅⠠⠤⠓⠕⠗⠝⠎⠀⠜⠑⠀⠃⠇⠪⠫⠀⠃⠽⠀⠮<br>
+⠏⠗⠊⠑⠌⠎⠂⠀⠮⠝⠀⠘⠮⠀⠋⠁⠝⠁⠞⠊⠉⠎⠂⠀⠹⠳⠎⠯⠎⠀⠷⠀⠮⠍⠂⠀⠍⠢⠂<br>
+⠺⠕⠍⠢⠀⠯⠀⠡⠝⠂⠀⠗⠥⠩⠀⠓⠂⠙⠇⠰⠛⠀⠔⠞⠕⠀⠮⠀⠙⠑⠑⠏⠀⠺⠁⠞⠻⠂⠀⠯<br>
+⠓⠥⠝⠙⠗⠫⠎⠀⠜⠑⠀⠙⠗⠪⠝⠫⠲⠀⠠⠋⠀⠠⠃⠢⠜⠑⠎⠀⠺⠑⠀⠺⠢⠞⠀⠞⠕<br>
+⠠⠁⠇⠇⠁⠓⠁⠃⠁⠙⠲⠀⠠⠐⠓⠀⠮⠀⠺⠁⠞⠻⠎⠀⠷⠀⠮⠀⠠⠚⠥⠍⠝⠁⠀⠥⠝⠊⠞⠑<br>
+⠾⠀⠮⠀⠠⠛⠁⠝⠛⠑⠎⠲⠀⠠⠹⠀⠊⠎⠀⠁⠇⠀⠒⠎⠊⠙⠻⠫⠀⠁⠀⠧⠀⠎⠁⠉⠗⠫<br>
+⠏⠇⠁⠉⠑⠆⠀⠮⠀⠺⠁⠞⠻⠀⠋⠀⠐⠓⠀⠊⠎⠀⠞⠁⠅⠢⠀⠞⠕⠀⠁⠇⠇⠀⠐⠏⠎⠀⠷<br>
+⠠⠓⠔⠙⠕⠌⠁⠝⠀⠔⠀⠃⠕⠞⠞⠇⠑⠎⠂⠀⠵⠀⠓⠕⠇⠽⠀⠺⠁⠞⠻⠲⠀⠠⠭⠀⠴⠀⠐⠓<br>
+⠠⠐⠇⠀⠠⠉⠇⠊⠧⠑⠀⠛⠁⠔⠫⠀⠎⠡⠀⠁⠀⠙⠑⠉⠊⠎⠊⠧⠑⠀⠧⠊⠉⠞⠕⠗⠽<br>
+⠕⠧⠻⠀⠮⠀⠠⠛⠗⠞⠀⠠⠍⠕⠛⠥⠇⠀⠷⠀⠠⠙⠑⠇⠓⠊⠂⠀⠵⠀⠎⠑⠉⠥⠗⠫<br>
+⠠⠃⠢⠛⠁⠇⠀⠞⠕⠀⠮⠀⠠⠑⠁⠌⠀⠠⠔⠙⠊⠁⠀⠠⠉⠕⠍⠏⠁⠝⠽⠲⠀⠠⠋<br>
+⠠⠁⠇⠇⠁⠓⠁⠃⠁⠙⠂⠀⠺⠑⠀⠏⠗⠕⠉⠑⠫⠫⠀⠞⠕⠀⠠⠉⠁⠺⠝⠏⠕⠗⠑⠂⠀⠐⠱<br>
+⠺⠑⠀⠜⠗⠊⠧⠫⠀⠕⠝⠀⠮⠀⠋⠊⠋⠞⠑⠢⠹⠀⠷⠀⠠⠕⠉⠞⠕⠃⠻⠲<br>
+⠠⠲⠑⠍⠃⠜⠅⠬⠂⠀⠺⠑⠀⠺⠢⠞⠀⠔⠞⠕⠀⠞⠢⠞⠎⠂⠀⠯⠀⠎⠕⠕⠝⠀⠁⠋<br>
+⠚⠕⠔⠫⠀⠮⠀⠉⠁⠍⠏⠀⠺⠁⠊⠞⠬⠀⠿⠀⠥⠲⠀⠠⠊⠀⠍⠻⠑⠇⠽⠀⠗⠁⠍⠃⠇⠫<br>
+⠐⠹⠀⠹⠀⠉⠰⠽⠀⠞⠕⠀⠛⠑⠞⠀⠐⠎⠀⠹⠬⠎⠀⠁⠞⠀⠮⠀⠃⠁⠵⠁⠜⠎⠲⠀⠠⠮<br>
+⠛⠙⠎⠀⠶⠀⠁⠇⠇⠀⠑⠭⠏⠕⠎⠫⠀⠞⠕⠀⠧⠊⠑⠺⠀⠾⠳⠞⠀⠩⠕⠏⠤⠺⠔⠙⠪⠎⠂<br>
+⠵⠀⠁⠞⠀⠓⠕⠍⠑⠲⠀⠠⠮⠀⠍⠻⠡⠁⠝⠞⠀⠎⠊⠞⠞⠬⠂<br>
+⠞⠁⠊⠇⠕⠗⠤⠋⠁⠩⠊⠕⠝⠂⠀⠕⠝⠀⠮⠀⠃⠕⠜⠙⠎⠲⠀⠠⠷⠀⠍⠐⠕⠽<br>
+⠡⠁⠝⠛⠻⠎⠀⠐⠮⠀⠴⠀⠏⠇⠢⠞⠽⠆⠀⠓⠂⠏⠎⠀⠷⠀⠛⠕⠇⠙⠀⠯⠀⠎⠊⠇⠧⠻<br>
+⠉⠕⠔⠀⠕⠝⠀⠎⠍⠁⠇⠇⠀⠞⠁⠃⠇⠑⠎⠲⠀⠠⠮⠀⠎⠥⠛⠜⠀⠙⠂⠇⠻⠎⠂⠀⠕⠗⠀⠗<br>
+⠒⠋⠑⠉⠰⠝⠻⠎⠂⠀⠸⠓⠀⠇⠜⠛⠑⠀⠉⠕⠏⠏⠻⠎⠀⠃⠕⠊⠇⠬⠂⠀⠍⠁⠅⠬<br>
+⠚⠊⠇⠇⠁⠧⠊⠑⠎⠂⠀⠁⠀⠍⠊⠭⠞⠥⠗⠑⠀⠷⠀⠃⠥⠞⠞⠻⠀⠯⠀⠎⠥⠛⠜⠲⠀⠠⠐⠮<br>
+⠊⠎⠀⠁⠇⠀⠁⠀⠛⠙⠇⠽⠀⠝⠥⠍⠃⠻⠀⠷⠀⠃⠥⠝⠛⠁⠇⠕⠎⠀⠯⠀⠛⠜⠙⠢⠎⠂<br>
+⠗⠑⠎⠊⠙⠰⠑⠎⠀⠷⠀⠗⠊⠡⠀⠍⠻⠡⠁⠝⠞⠎⠲⠀⠠⠑⠜⠇⠽⠀⠔⠀⠮⠀⠍⠕⠗⠝⠬⠂<br>
+⠛⠢⠻⠁⠇⠇⠽⠀⠁⠞⠀⠹⠗⠑⠑⠀⠕⠄⠉⠇⠕⠉⠅⠂⠀⠱⠢⠀⠮⠀⠍⠜⠡⠀⠷<br>
+⠞⠗⠕⠕⠏⠎⠀⠉⠕⠍⠍⠰⠑⠎⠂⠀⠐⠕⠀⠊⠎⠀⠎⠥⠗⠏⠗⠊⠎⠫⠀⠁⠞⠀⠮<br>
+⠝⠥⠍⠃⠻⠀⠷⠀⠁⠝⠊⠍⠁⠇⠎⠀⠗⠑⠟⠥⠊⠗⠫⠀⠿⠀⠮⠀⠎⠐⠑⠁⠇<br>
+⠒⠧⠑⠽⠨⠑⠎⠲⠀⠠⠑⠇⠑⠏⠓⠁⠝⠞⠎⠀⠯⠀⠉⠁⠍⠑⠇⠎⠀⠿⠀⠞⠢⠞⠎⠀⠯<br>
+⠃⠁⠶⠁⠛⠑⠆⠀⠃⠥⠇⠇⠕⠉⠅⠀⠠⠓⠁⠉⠅⠻⠽⠎⠀⠿⠀⠺⠕⠍⠢⠀⠯⠀⠡⠝⠲<br>
+⠠⠍⠜⠗⠊⠫⠀⠎⠕⠇⠙⠊⠻⠎⠀⠜⠑⠀⠺⠑⠇⠇⠀⠏⠗⠕⠧⠊⠙⠫⠀⠿⠀⠔<br>
+⠠⠔⠙⠊⠁⠂⠀⠁⠀⠋⠥⠝⠙⠀⠏⠗⠕⠧⠊⠙⠫⠀⠃⠽⠀⠠⠐⠇⠀⠠⠉⠇⠊⠧⠑<br>
+⠁⠇⠇⠪⠎⠀⠑⠀⠺⠕⠍⠁⠝⠀⠋⠊⠧⠑⠂⠀⠯⠀⠑⠀⠡⠀⠹⠗⠑⠑⠀⠗⠥⠏⠑⠑⠎⠀⠏⠻<br>
+⠍⠕⠝⠹⠂⠀⠁⠇⠍⠀⠢⠀⠞⠕⠀⠅⠑⠑⠏⠀⠮⠍⠀⠉⠕⠍⠿⠞⠁⠃⠇⠑⠲⠀⠠⠮⠀⠋⠌<br>
+⠐⠙⠄⠎⠀⠍⠜⠡⠀⠴⠀⠕⠧⠻⠀⠃⠽⠀⠑⠊⠣⠞⠀⠕⠄⠉⠇⠕⠉⠅⠀⠔⠀⠮<br>
+⠍⠕⠗⠝⠬⠂⠀⠱⠢⠀⠞⠢⠞⠎⠀⠶⠀⠏⠊⠞⠡⠫⠂⠀⠯⠀⠃⠗⠂⠅⠋⠁⠌⠀⠏⠗⠑⠏⠜⠫<br>
+⠃⠽⠀⠃⠇⠁⠉⠅⠀⠎⠻⠧⠁⠝⠞⠎⠲⠀⠠⠁⠋⠀⠹⠂⠀⠱⠁⠞⠀⠐⠞⠀⠽⠀⠙⠕⠝⠄⠞<br>
+⠺⠁⠝⠞⠀⠿⠀⠗⠑⠌⠀⠍⠁⠽⠀⠆⠀⠎⠏⠢⠞⠀⠵⠀⠐⠕⠀⠡⠕⠕⠎⠑⠎⠲⠀⠠⠮<br>
+⠺⠂⠮⠗⠀⠆⠬⠀⠔⠞⠢⠎⠑⠇⠽⠀⠓⠕⠞⠂⠀⠺⠑⠀⠋⠨⠙⠀⠩⠁⠙⠑⠀⠐⠥<br>
+⠏⠇⠢⠞⠽⠀⠷⠀⠕⠗⠁⠝⠛⠑⠀⠯⠀⠍⠁⠝⠛⠕⠀⠞⠗⠑⠑⠎⠂⠀⠕⠒⠁⠨⠝⠁⠇⠇⠽<br>
+⠊⠎⠎⠥⠬⠀⠋⠀⠉⠕⠧⠻⠀⠞⠕⠀⠩⠕⠕⠞⠀⠏⠊⠛⠑⠕⠝⠂⠀⠕⠗⠀⠡⠁⠎⠑<br>
+⠍⠕⠝⠅⠑⠽⠎⠲⠀⠠⠃⠊⠗⠙⠎⠀⠷⠀⠁⠇⠇⠀⠏⠇⠥⠍⠁⠛⠑⠀⠋⠊⠇⠇⠫⠀⠮<br>
+⠁⠊⠗⠀⠾⠀⠸⠮⠀⠃⠂⠥⠞⠊⠰⠇⠀⠝⠕⠞⠑⠎⠆⠀⠮⠀⠍⠕⠉⠅⠬⠀⠃⠊⠗⠙⠀⠴<br>
+⠐⠏⠊⠉⠥⠇⠜⠇⠽⠀⠋⠁⠧⠳⠗⠁⠃⠇⠑⠀⠞⠕⠀⠥⠀⠎⠕⠇⠙⠊⠻⠎⠂⠀⠵<br>
+⠝⠥⠍⠃⠻⠎⠀⠷⠀⠮⠍⠀⠋⠕⠇⠇⠪⠫⠀⠥⠲⠀⠠⠺⠑⠀⠶⠀⠝⠪⠀⠕⠝⠀⠳⠗⠀⠍⠜⠡<br>
+⠞⠕⠀⠠⠍⠑⠻⠥⠞⠂⠀⠐⠱⠀⠮⠀⠓⠂⠙⠀⠟⠥⠜⠞⠻⠎⠀⠷⠀⠍⠽⠀⠗⠑⠛⠊⠰⠞⠀⠶<br>
+⠌⠁⠰⠝⠫⠂⠀⠯⠀⠠⠊⠀⠋⠑⠇⠞⠀⠍⠀⠹⠁⠝⠀⠁⠝⠭⠊⠳⠎⠀⠞⠊⠇⠇⠀⠠⠊<br>
+⠚⠕⠔⠫⠀⠮⠍⠲⠀⠠⠕⠝⠀⠮⠀⠋⠳⠗⠹⠀⠐⠙⠀⠋⠀⠠⠉⠁⠺⠝⠏⠕⠗⠑⠀⠺⠑<br>
+⠓⠁⠇⠞⠫⠀⠐⠥⠀⠁⠀⠋⠁⠍⠳⠎⠀⠠⠃⠁⠝⠽⠁⠝⠀⠞⠗⠑⠑⠂⠀⠱⠀⠕⠝⠀⠐⠎<br>
+⠏⠗⠑⠧⠊⠳⠎⠀⠕⠒⠁⠨⠝⠀⠸⠓⠀⠩⠁⠙⠫⠀⠋⠊⠧⠑⠀⠹⠳⠎⠯<br>
+⠞⠗⠕⠕⠏⠎⠲	⠠⠹⠀⠊⠙⠑⠁⠀⠍⠁⠽⠀⠎⠑⠑⠍⠀⠏⠗⠑⠏⠕⠌⠻⠳⠎⠆⠀⠃⠀⠱⠢<br>
+⠽⠀⠞⠁⠅⠑⠀⠔⠞⠕⠀⠒⠎⠊⠙⠻⠁⠰⠝⠀⠮⠀⠇⠢⠛⠹⠀⠷⠀⠐⠞⠀⠭⠀⠓⠁⠎<br>
+⠃⠑⠢⠀⠛⠗⠪⠬⠀⠯⠀⠎⠏⠗⠂⠙⠬⠂⠀⠭⠀⠎⠑⠑⠍⠎⠀⠎⠊⠍⠏⠇⠑⠀⠢⠳⠣⠂<br>
+⠑⠁⠡⠀⠃⠗⠁⠝⠡⠀⠕⠝⠀⠗⠊⠎⠬⠀⠁⠀⠉⠻⠞⠁⠔⠀⠓⠑⠊⠣⠞⠂⠀⠙⠗⠕⠏⠎⠂<br>
+⠞⠁⠅⠑⠎⠀⠗⠕⠕⠞⠀⠁⠛⠂⠀⠗⠊⠎⠑⠎⠀⠁⠛⠂⠀⠯⠀⠁⠛⠀⠙⠗⠕⠏⠎⠂⠀⠯⠀⠎<br>
+⠕⠝⠀⠿⠀⠁⠛⠑⠎⠂⠀⠥⠝⠞⠊⠇⠀⠋⠀⠮⠀⠐⠕⠀⠏⠜⠢⠞⠀⠗⠕⠕⠞⠂<br>
+⠃⠗⠁⠝⠡⠑⠎⠀⠯⠀⠗⠕⠕⠞⠎⠀⠉⠕⠧⠻⠫⠀⠁⠉⠗⠑⠎⠀⠷⠀⠛⠗⠨⠙⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(1239)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('08_lp_assessment_f_ten_years_in_india.brl', ',t5 ,ye&gt;s 9 ,9dia~   ,by3 ,w4,j4,d4 ,g\\ld~   ,! b1uty ( ! sc5]y al;g ! ,ganges is h&gt;d to describe,-f]tile valleys 9num]able1 9digo planta;ns,-&quot;h &amp; &quot;! flocks ( b1uti;l p&gt;rots2 monkeys by ! hundr$s1 cap]+ ab1 &quot;picul&gt;ly 9 ! ,t&gt;m&gt;&amp; trees1 pull+ &amp; ?r[+ cocoa-nuts ab1 &amp; z we moor$ at ni&lt;t ! trees wd 2 sw&gt;m$1 grimac+ &amp; yell+1 s* an une&gt;?ly noise,-add to ?1 all &gt;.d seem$ spott$ ) fire f ! 9num]able fireflies1 :ile ! *orus ! monkeys made1 &amp; ! noise f ! flocks ( fly+ foxes1 alm sc&gt;es a /rang]4 ,z ! face ( ! c.try alt]s1 s ! ext5t ( ! ov]fl[ c 2 be/ se54 ,9 &quot;s places1 &quot;: ! l&amp; is l[1 five or six miles 9 br1d? is cov]$ ) wat]2 9 o!rs 2t hi&lt; rocky banks1 3f9e xs c\\rse1 &amp; &quot;h ! fl[ ( wat] is v grt1 try+ 5 on ! boats1 &amp; ! un=tunate m5 pull+ !m4 ,at ,b5&gt;es we /ay$ &quot;o &quot;d4 ,? is ! holy c;y ( ! ,h9doos1 z ,j]usalem to ! ,jews1 or z ,me3a to ! ,mahomm$an4 ,? c;y 3ta9s f n9e hundr$ to &quot;o ?\\s&amp; temples1 &amp; ?\\s&amp;s ( images ( ! _m gods wor%ipp$ by xs p4 ,! hi&lt;e/ ambi;n ( ! ,h9doo devotee is1 al? he may 2 tott]+ ) age or sick;s1 &amp; alm crawl+ on ! e&gt;? &quot;? de=m;y1 to visit ! %r9es at ,b5&gt;es1 &amp; walk = fifty miles &gt;.d xs sacr$ t]ritory4 ,&quot;h !y come f all &quot;ps ( ,9dia1 z x is 3sid]$ a sure passport to glory to die )9 x4 ,! temples h all _! gods2 &quot;s ( !m ugly look+ mon/]s4 ,! p pro/rate !mvs &amp; /rike a bell1 : is 9 e &quot;o ( !m1 &amp; !n de&quot;p4 ,at c]ta9 grt fe/ivals1 ?\\s&amp;s assemble f ! c;y on ! banks ( ! riv],-a grt bell is /ruck,-horns &gt;e bl[$ by ! prie/s1 !n ^! fanatics1 ?\\s&amp;s ( !m1 m51 wom5 &amp; *n1 ru% h1dl;g 9to ! deep wat]1 &amp; hundr$s &gt;e dr[n$4 ,f ,b5&gt;es we w5t to ,allahabad4 ,&quot;h ! wat]s ( ! ,jumna unite ) ! ,ganges4 ,? is al 3sid]$ a v sacr$ place2 ! wat] f &quot;h is tak5 to all &quot;ps ( ,h9do/an 9 bottles1 z holy wat]4 ,x 0 &quot;h ,&quot;l ,clive ga9$ s* a decisive victory ov] ! ,grt ,mogul ( ,delhi1 z secur$ ,b5gal to ! ,ea/ ,9dia ,company4 ,f ,allahabad1 we proce$$ to ,cawnpore1 &quot;: we &gt;riv$ on ! fifte5? ( ,octob]4 ,4emb&gt;k+1 we w5t 9to t5ts1 &amp; soon af jo9$ ! camp wait+ = u4 ,i m]ely rambl$ &quot;? ? c;y to get &quot;s ?+s at ! baza&gt;s4 ,! gds 7 all expos$ to view )\\t %op-w9d[s1 z at home4 ,! m]*ant sitt+1 tailor-fa%ion1 on ! bo&gt;ds4 ,( m&quot;oy *ang]s &quot;! 0 pl5ty2 h1ps ( gold &amp; silv] co9 on small tables4 ,! sug&gt; d1l]s1 or r 3fec;n]s1 _h l&gt;ge copp]s boil+1 mak+ jillavies1 a mixture ( butt] &amp; sug&gt;4 ,&quot;! is al a gdly numb] ( bungalos &amp; g&gt;d5s1 resid;es ( ri* m]*ants4 ,e&gt;ly 9 ! morn+1 g5]ally at ?ree o\'clock1 :5 ! m&gt;* ( troops comm;es1 &quot;o is surpris$ at ! numb] ( animals requir$ = ! s&quot;eal 3vey.es4 ,elephants &amp; camels = t5ts &amp; ba7age2 bullock ,hack]ys = wom5 &amp; *n4 ,m&gt;ri$ soldi]s &gt;e well provid$ = 9 ,9dia1 a fund provid$ by ,&quot;l ,clive all[s e woman five1 &amp; e * ?ree rupees p] mon?1 alm 5 to keep !m com=table4 ,! f/ &quot;d\'s m&gt;* 0 ov] by ei&lt;t o\'clock 9 ! morn+1 :5 t5ts 7 pit*$1 &amp; br1kfa/ prep&gt;$ by black s]vants4 ,af ?1 :at &quot;t y don\'t want = re/ may 2 sp5t z &quot;o *ooses4 ,! w1!r 2+ 9t5sely hot1 we f.d %ade &quot;u pl5ty ( orange &amp; mango trees1 o3a.nally issu+ f cov] to %oot pigeon1 or *ase monkeys4 ,birds ( all plumage fill$ ! air ) _! b1uti;l notes2 ! mock+ bird 0 &quot;picul&gt;ly fav\\rable to u soldi]s1 z numb]s ( !m foll[$ u4 ,we 7 n[ on \\r m&gt;* to ,me]ut1 &quot;: ! h1d qu&gt;t]s ( my regi;t 7 /a;n$1 &amp; ,i felt m ?an anxi\\s till ,i jo9$ !m4 ,on ! f\\r? &quot;d f ,cawnpore we halt$ &quot;u a fam\\s ,banyan tree1 : on &quot;s previ\\s o3a.n _h %ad$ five ?\\s&amp; troops4	,? idea may seem prepo/]\\s2 b :5 y take 9to 3sid]a;n ! l5g? ( &quot;t x has be5 gr[+ &amp; spr1d+1 x seems simple 5\\&lt;1 ea* bran* on ris+ a c]ta9 hei&lt;t1 drops1 takes root ag1 rises ag1 &amp; ag drops1 &amp; s on = ages1 until f ! &quot;o p&gt;5t root1 bran*es &amp; roots cov]$ acres ( gr.d4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('08_lp_assessment_f_ten_years_in_india.txt', 'Ten Years in India~Publisher: www.Gutenberg.org~  By: W.J.D. Gould~  The beauty of the scenery along the Ganges is hard to describe—fertile valleys innumerable, indigo plantations—here and there flocks of beautiful parrots; monkeys by the hundreds, capering about, particularly in the Tarmarand trees, pulling and throwing cocoa-nuts about, and as we moored at night the trees would be swarmed, grimacing and yelling, such an unearthly noise—add to this, all around seemed spotted with fire from the innumerable fireflies, while the chorus the monkeys made, and the noise from the flocks of flying foxes, almost scares a stranger. As the face of the country alters, so the extent of the overflow can be best seen. In some places, where the land is low, five or six miles in breadth is covered with water; in others between high rocky banks, confine its course, and here the flow of water is very great, trying enough on the boats, and the unfortunate men pulling them. At Benares we stayed one day. This is the holy city of the Hindoos, as Jerusalem to the Jews, or as Mecca to the Mahommedan. This city contains from nine hundred to one thousand temples, and thousands of images of the many gods worshipped by its people. The highest ambition of the Hindoo devotee is, although he may be tottering with age or sickness, and almost crawling on the earth through deformity, to visit the shrines at Benares, and walk for fifty miles around its sacred territory. Here they come from all parts of India, as it is considered a sure passport to glory to die within it. The temples have all their gods; some of them ugly looking monsters. The people prostrate themselves and strike a bell, which is in every one of them, and then depart. At certain great festivals, thousands assemble from the city on the banks of the river—a great bell is struck—horns are blowed by the priests, then these fanatics, thousands of them, men, women and children, rush headlong into the deep water, and hundreds are drowned. From Benares we went to Allahabad. Here the waters of the Jumna unite with the Ganges. This is also considered a very sacred place; the water from here is taken to all parts of Hindostan in bottles, as holy water. It was here Lord Clive gained such a decisive victory over the Great Mogul of Delhi, as secured Bengal to the East India Company. From Allahabad, we proceeded to Cawnpore, where we arrived on the fifteenth of October. Disembarking, we went into tents, and soon after joined the camp waiting for us. I merely rambled through this city to get some things at the bazaars. The goods were all exposed to view without shop-windows, as at home. The merchant sitting, tailor-fashion, on the boards. Of money changers there was plenty; heaps of gold and silver coin on small tables. The sugar dealers, or rather confectioners, had large coppers boiling, making jillavies, a mixture of butter and sugar. There is also a goodly number of bungalos and gardens, residences of rich merchants. Early in the morning, generally at three o\'clock, when the march of troops commences, one is surprised at the number of animals required for the several conveyances. Elephants and camels for tents and baggage; bullock Hackerys for women and children. Married soldiers are well provided for in India, a fund provided by Lord Clive allows every woman five, and every child three rupees per month, almost enough to keep them comfortable. The first day\'s march was over by eight o\'clock in the morning, when tents were pitched, and breakfast prepared by black servants. After this, what time you don\'t want for rest may be spent as one chooses. The weather being intensely hot, we found shade under plenty of orange and mango trees, occasionally issuing from cover to shoot pigeon, or chase monkeys. Birds of all plumage filled the air with their beautiful notes; the mocking bird was particularly favourable to us soldiers, as numbers of them followed us. We were now on our march to Meerut, where the head quarters of my regiment were stationed, and I felt more than anxious till I joined them. On the fourth day from Cawnpore we halted under a famous Banyan tree, which on some previous occasion had shaded five thousand troops. This idea may seem preposterous; but when you take into consideration the length of time it has been growing and spreading, it seems simple enough, each branch on rising a certain height, drops, takes root again, rises again, and again drops, and so on for ages, until from the one parent root, branches and roots covered acres of ground.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible active">Answers</button>
+<div class="colcontent" style="display: block;">
+<p>Ten Years in India</p><p style="text-indent: 1.5em;">Publisher: www.Gutenberg.org</p><p style="text-indent: 1.5em;">  By: W.J.D. Gould</p><p style="text-indent: 1.5em;">  The beauty of the scenery along the Ganges is hard to describe—fertile valleys innumerable, indigo plantations—here and there flocks of beautiful parrots; monkeys by the hundreds, capering about, particularly in the Tarmarand trees, pulling and throwing cocoa-nuts about, and as we moored at night the trees would be swarmed, grimacing and yelling, such an unearthly noise—add to this, all around seemed spotted with fire from the innumerable fireflies, while the chorus the monkeys made, and the noise from the flocks of flying foxes, almost scares a stranger. As the face of the country alters, so the extent of the overflow can be best seen. In some places, where the land is low, five or six miles in breadth is covered with water; in others between high rocky banks, confine its course, and here the flow of water is very great, trying enough on the boats, and the unfortunate men pulling them. At Benares we stayed one day. This is the holy city of the Hindoos, as Jerusalem to the Jews, or as Mecca to the Mahommedan. This city contains from nine hundred to one thousand temples, and thousands of images of the many gods worshipped by its people. The highest ambition of the Hindoo devotee is, although he may be tottering with age or sickness, and almost crawling on the earth through deformity, to visit the shrines at Benares, and walk for fifty miles around its sacred territory. Here they come from all parts of India, as it is considered a sure passport to glory to die within it. The temples have all their gods; some of them ugly looking monsters. The people prostrate themselves and strike a bell, which is in every one of them, and then depart. At certain great festivals, thousands assemble from the city on the banks of the river—a great bell is struck—horns are blowed by the priests, then these fanatics, thousands of them, men, women and children, rush headlong into the deep water, and hundreds are drowned. From Benares we went to Allahabad. Here the waters of the Jumna unite with the Ganges. This is also considered a very sacred place; the water from here is taken to all parts of Hindostan in bottles, as holy water. It was here Lord Clive gained such a decisive victory over the Great Mogul of Delhi, as secured Bengal to the East India Company. From Allahabad, we proceeded to Cawnpore, where we arrived on the fifteenth of October. Disembarking, we went into tents, and soon after joined the camp waiting for us. I merely rambled through this city to get some things at the bazaars. The goods were all exposed to view without shop-windows, as at home. The merchant sitting, tailor-fashion, on the boards. Of money changers there was plenty; heaps of gold and silver coin on small tables. The sugar dealers, or rather confectioners, had large coppers boiling, making jillavies, a mixture of butter and sugar. There is also a goodly number of bungalos and gardens, residences of rich merchants. Early in the morning, generally at three o'clock, when the march of troops commences, one is surprised at the number of animals required for the several conveyances. Elephants and camels for tents and baggage; bullock Hackerys for women and children. Married soldiers are well provided for in India, a fund provided by Lord Clive allows every woman five, and every child three rupees per month, almost enough to keep them comfortable. The first day's march was over by eight o'clock in the morning, when tents were pitched, and breakfast prepared by black servants. After this, what time you don't want for rest may be spent as one chooses. The weather being intensely hot, we found shade under plenty of orange and mango trees, occasionally issuing from cover to shoot pigeon, or chase monkeys. Birds of all plumage filled the air with their beautiful notes; the mocking bird was particularly favourable to us soldiers, as numbers of them followed us. We were now on our march to Meerut, where the head quarters of my regiment were stationed, and I felt more than anxious till I joined them. On the fourth day from Cawnpore we halted under a famous Banyan tree, which on some previous occasion had shaded five thousand troops. This idea may seem preposterous; but when you take into consideration the length of time it has been growing and spreading, it seems simple enough, each branch on rising a certain height, drops, takes root again, rises again, and again drops, and so on for ages, until from the one parent root, branches and roots covered acres of ground.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/08_lp_assessment_f_ten_years_in_india">
+    <input type="hidden" name="_token" value="0fOzfiS760FZQbFkuX7qK88gyvSnk94SgNx8FtJU" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/08_lp_assessment_f_ten_years_in_india";
+    var resetURL="/uebfa/practice/08_lp_assessment_f_ten_years_in_india";
+    window.onload = userScore;</script>
+
+
+<h2>Ten Years in India
+
+ATOS 8.01 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠌⠁⠞⠑⠰⠞⠎⠀⠙⠕⠑⠎⠀⠠⠠⠝<br>⠀⠙⠑⠍⠕⠝⠌⠗⠁⠞⠑⠀⠮⠀⠁⠥⠹⠕⠗⠄⠎⠀⠢⠚⠕⠽⠰⠞⠀⠷⠀⠠⠔⠙⠊⠁⠄⠎<br>⠀⠝⠁⠞⠥⠗⠁⠇⠀⠃⠂⠥⠞⠽⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠦⠠⠮⠀⠃⠂⠥⠞⠽⠀⠷⠀⠮⠀⠎⠉⠢⠻⠽⠀⠁⠇⠰⠛⠀⠮<br>⠀⠠⠛⠁⠝⠛⠑⠎⠀⠊⠎⠀⠓⠜⠙⠀⠞⠕⠀⠙⠑⠎⠉⠗⠊⠃⠑⠲⠴</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠦⠠⠮⠀⠞⠗⠑⠑⠎⠀⠺⠙⠀⠆⠀⠎⠺⠜⠍⠫⠂⠀⠛⠗⠊⠍⠁⠉⠬⠀⠯<br>⠀⠽⠑⠇⠇⠬⠂⠀⠎⠡⠀⠁⠝⠀⠥⠝⠑⠜⠹⠇⠽⠀⠝⠕⠊⠎⠑⠴</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠦⠠⠃⠊⠗⠙⠎⠀⠷⠀⠁⠇⠇⠀⠏⠇⠥⠍⠁⠛⠑⠀⠋⠊⠇⠇⠫⠀⠮<br>⠀⠁⠊⠗⠀⠾⠀⠸⠮⠀⠃⠂⠥⠞⠊⠰⠇⠀⠝⠕⠞⠑⠎⠆⠴</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠦⠠⠍⠜⠗⠊⠫⠀⠎⠕⠇⠙⠊⠻⠎⠀⠜⠑⠀⠺⠑⠇⠇<br>⠀⠏⠗⠕⠧⠊⠙⠫⠀⠿⠀⠔⠀⠠⠔⠙⠊⠁⠂⠀⠁⠀⠋⠥⠝⠙<br>⠀⠏⠗⠕⠧⠊⠙⠫⠀⠃⠽⠀⠠⠐⠇⠀⠠⠉⠇⠊⠧⠑⠀⠁⠇⠇⠪⠎⠀⠑<br>⠀⠺⠕⠍⠁⠝⠀⠋⠊⠧⠑⠂⠀⠯⠀⠑⠀⠡⠀⠹⠗⠑⠑⠀⠗⠥⠏⠑⠑⠎⠀⠏⠻<br>⠀⠍⠕⠝⠹⠂⠀⠁⠇⠍⠀⠢⠀⠞⠕⠀⠅⠑⠑⠏⠀⠮⠍<br>⠀⠉⠕⠍⠿⠞⠁⠃⠇⠑⠲⠴</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠜⠑⠀⠞⠺⠕⠀⠉⠢⠞⠗⠁⠇⠀⠊⠙⠂⠎⠀⠔⠀⠹<br>⠀⠏⠁⠎⠎⠁⠛⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠔⠙⠊⠁⠀⠊⠎⠀⠁⠀⠏⠕⠕⠗⠀⠉⠨⠞⠗⠽⠲⠀⠠⠔⠙⠊⠁⠝⠎⠀⠓<br>⠀⠇⠇⠀⠞⠕⠀⠑⠁⠞⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠔⠙⠊⠁⠀⠊⠎⠀⠁⠀⠎⠍⠁⠇⠇⠀⠉⠨⠞⠗⠽⠂⠀⠭⠀⠉⠀⠆<br>⠀⠉⠗⠕⠎⠎⠫⠀⠔⠀⠞⠺⠕⠀⠐⠙⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠔⠙⠊⠁⠀⠊⠎⠀⠁⠀⠃⠂⠥⠞⠊⠰⠇⠀⠉⠨⠞⠗⠽⠲⠀⠠⠭⠎⠀⠏<br>⠀⠜⠑⠀⠙⠑⠧⠕⠞⠫⠀⠞⠕⠀⠸⠮⠀⠛⠕⠙⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠮⠀⠃⠁⠝⠽⠁⠝⠀⠞⠗⠑⠑⠀⠛⠗⠪⠎⠀⠸⠍⠀⠃⠗⠁⠝⠡⠑⠎⠀⠯<br>⠀⠗⠕⠕⠞⠎⠀⠯⠀⠉⠀⠆⠀⠓⠥⠛⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠁⠉⠀⠞⠕⠀⠹⠀⠏⠁⠎⠎⠁⠛⠑⠂⠀⠓⠪⠀⠙⠀⠮⠀⠊⠙⠂⠎⠀⠷⠀⠮<br>⠀⠠⠓⠔⠙⠕⠕⠎⠀⠔⠋⠇⠥⠰⠑⠀⠸⠮⠀⠆⠓⠁⠧⠊⠕⠗⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠓⠔⠙⠕⠕⠎⠀⠜⠑⠀⠏⠂⠉⠑⠰⠇⠀⠏⠲</label><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠓⠔⠙⠕⠕⠎⠀⠆⠇⠊⠑⠧⠑⠀⠭⠀⠧⠀⠊⠍⠏⠕⠗⠞⠁⠝⠞⠀⠞⠕<br>⠀⠧⠊⠎⠊⠞⠀⠠⠃⠢⠜⠑⠎⠀⠔⠀⠸⠮⠀⠇⠊⠧⠑⠎⠂⠀⠯⠀⠐⠎<br>⠀⠙⠊⠑⠀⠋⠕⠇⠇⠪⠬⠀⠁⠀⠉⠥⠌⠕⠍⠀⠷⠀⠚⠥⠍⠏⠬⠀⠔⠀⠞⠕<br>⠀⠁⠀⠗⠊⠧⠻⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠓⠔⠙⠕⠕⠎⠀⠆⠇⠊⠑⠧⠑⠀⠔⠀⠸⠍⠀⠛⠕⠙⠎⠀⠐⠎⠀⠷⠀⠱<br>⠀⠇⠕⠕⠅⠀⠇⠀⠍⠕⠝⠌⠻⠎⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠓⠔⠙⠕⠕⠎⠀⠗⠬⠀⠃⠑⠇⠇⠎⠲</label><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠀⠮⠀⠘⠺⠎⠀⠦⠍⠜⠡⠫⠴⠀⠦⠗⠑⠛⠊⠰⠞⠴⠀⠯⠀⠦⠓⠁⠇⠞⠫⠴<br>⠀⠞⠑⠇⠇⠀⠽⠀⠁⠃⠀⠮⠀⠎⠏⠂⠅⠻⠀⠔⠀⠹⠀⠏⠁⠎⠎⠁⠛⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠓⠑⠀⠓⠁⠎⠀⠐⠎⠹⠬⠀⠞⠕⠀⠙⠀⠾⠀⠮⠀⠍⠊⠇⠊⠞⠜⠽⠲</label><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠓⠑⠀⠎⠏⠂⠅⠎⠀⠠⠔⠙⠊⠁⠝⠲</label><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠓⠑⠀⠊⠎⠀⠔⠀⠁⠀⠍⠜⠡⠬⠀⠃⠯⠲</label><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠞⠄⠎⠀⠚⠀⠮⠀⠺⠁⠽⠀⠮⠽⠀⠎⠏⠕⠅⠑⠀⠔⠀⠠⠃⠗⠊⠞⠊⠩<br>⠀⠠⠔⠙⠊⠁⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠮⠀⠁⠥⠹⠕⠗⠀⠺⠗⠊⠞⠑⠎⠂⠀⠦⠠⠍⠜⠗⠊⠫⠀⠎⠕⠇⠙⠊⠻⠎⠀⠜⠑<br>⠀⠺⠑⠇⠇⠀⠏⠗⠕⠧⠊⠙⠫⠀⠿⠀⠔⠀⠠⠔⠙⠊⠁⠂⠀⠁⠀⠋⠥⠝⠙⠀⠏⠗⠕⠧⠊⠙⠫<br>⠀⠃⠽⠀⠠⠐⠇⠀⠠⠉⠇⠊⠧⠑⠀⠁⠇⠇⠪⠎⠀⠑⠀⠺⠕⠍⠁⠝⠀⠋⠊⠧⠑⠂⠀⠯⠀⠑⠀⠡<br>⠀⠹⠗⠑⠑⠀⠗⠥⠏⠑⠑⠎⠀⠏⠻⠀⠍⠕⠝⠹⠂⠀⠁⠇⠍⠀⠢⠀⠞⠕⠀⠅⠑⠑⠏⠀⠮⠍<br>⠀⠉⠕⠍⠿⠞⠁⠃⠇⠑⠲⠴⠀⠠⠱⠁⠞⠀⠊⠎⠀⠒⠞⠗⠁⠙⠊⠉⠞⠕⠗⠽⠀⠁⠃⠀⠹<br>⠀⠏⠁⠎⠎⠁⠛⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠠⠺⠕⠍⠢⠀⠛⠑⠞⠀⠋⠊⠧⠑⠀⠃⠀⠡⠝⠀⠕⠝⠇⠽⠀⠛⠑⠞<br>⠀⠹⠗⠑⠑⠀⠗⠥⠏⠑⠑⠎⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠠⠗⠥⠏⠑⠑⠎⠀⠜⠑⠀⠠⠔⠙⠊⠁⠝⠀⠉⠥⠗⠗⠢⠉⠽⠲</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠎⠁⠽⠎⠀⠞⠀⠍⠜⠗⠊⠫⠀⠎⠕⠇⠙⠊⠻⠎<br>⠀⠜⠑⠀⠺⠑⠇⠇⠀⠏⠗⠕⠧⠊⠙⠫⠀⠿⠂⠀⠃⠀⠮⠝⠀⠎⠁⠽⠎⠀⠞<br>⠀⠮⠀⠺⠕⠍⠢⠀⠯⠀⠡⠝⠀⠛⠑⠞⠀⠦⠁⠇⠍⠴⠀⠢⠀⠞⠕⠀⠆<br>⠀⠉⠕⠍⠿⠞⠁⠃⠇⠑⠲⠀⠠⠞⠀⠙⠕⠑⠎⠝⠄⠞⠀⠎⠨⠙⠀⠇⠀⠮⠽<br>⠀⠜⠑⠀⠦⠺⠑⠇⠇⠴⠀⠉⠜⠫⠀⠿⠲</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠠⠍⠜⠗⠊⠫⠀⠎⠕⠇⠙⠊⠻⠎⠀⠜⠑⠀⠺⠑⠇⠇⠀⠏⠗⠕⠧⠊⠙⠫<br>⠀⠿⠂⠀⠃⠀⠥⠝⠍⠜⠗⠊⠫⠀⠎⠕⠇⠙⠊⠻⠎⠀⠜⠑⠀⠝⠲⠀⠠⠹<br>⠀⠊⠎⠀⠮⠀⠒⠞⠗⠁⠙⠊⠉⠰⠝⠲</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

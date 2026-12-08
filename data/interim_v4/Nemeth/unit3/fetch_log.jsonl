@@ -1,0 +1,10 @@
+{"url": "/nemeth/unit3a", "action": "get", "file": "data/raw_v4/nemeth_unit3a.html", "status": "ok", "time": "2026-12-08T17:51:19"}
+{"url": "/nemeth/practice/3a", "action": "get", "file": "data/raw_v4/nemeth_practice_3a.html", "status": "ok", "time": "2026-12-08T17:51:23"}
+{"url": "/nemeth/practice/3a", "action": "answers", "file": "data/raw_v4/answers_nemeth_practice_3a.html", "status": "ok", "time": "2026-12-08T17:51:26"}
+{"url": "/nemeth/practice/3a", "action": "choice0", "file": "data/raw_v4/answers_nemeth_practice_3a_choice0.html", "status": "ok", "time": "2026-12-08T17:51:34"}
+{"url": "/nemeth/practice/3a", "action": "choice1", "file": "data/raw_v4/answers_nemeth_practice_3a_choice1.html", "status": "ok", "time": "2026-12-08T17:51:42"}
+{"url": "/nemeth/unit3b", "action": "get", "file": "data/raw_v4/nemeth_unit3b.html", "status": "ok", "time": "2026-12-08T17:51:46"}
+{"url": "/nemeth/practice/3b", "action": "get", "file": "data/raw_v4/nemeth_practice_3b.html", "status": "ok", "time": "2026-12-08T17:51:51"}
+{"url": "/nemeth/practice/3b", "action": "answers", "file": "data/raw_v4/answers_nemeth_practice_3b.html", "status": "ok", "time": "2026-12-08T17:51:55"}
+{"url": "/nemeth/practice/3b", "action": "choice0", "file": "data/raw_v4/answers_nemeth_practice_3b_choice0.html", "status": "ok", "time": "2026-12-08T17:52:03"}
+{"url": "/nemeth/practice/3b", "action": "choice1", "file": "data/raw_v4/answers_nemeth_practice_3b_choice1.html", "status": "ok", "time": "2026-12-08T17:52:12"}

@@ -1,0 +1,7 @@
+{"line": 6, "field": "print", "before": "$b + b + b = 3b$", "after": "b + b + b = 3b", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$5c = c \\times 5$", "after": "5c = c × 5", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$a = b,\\ b = c,\\ a = c$", "after": "a = b,\\ b = c,\\ a = c", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$a:b$", "after": "a:b", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$III,\\ IV,\\ V$", "after": "III,\\ IV,\\ V", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "$(x,y)$", "after": "(x,y)", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$a+b=c$", "after": "a+b=c", "reason": "math_marks_removed"}

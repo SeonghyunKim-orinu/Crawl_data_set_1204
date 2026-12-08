@@ -1,0 +1,416 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyME5lbWV0aCUyMCUyMiUyQyUyMnglMjIlM0EwLjgzNTQ1MzA4NjUwOTYzMzMlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZuZW1ldGglMkZ1bml0MTNhJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="bCdJgviTaEJbUOZTLLLq2rS30qi86fghGjuGKAvF">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"bCdJgviTaEJbUOZTLLLq2rS30qi86fghGjuGKAvF"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="ba418479-0864-425e-9f52-1560e0dd6798">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="ba418479-0864-425e-9f52-1560e0dd6798";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1>Unit 13 Radicals</h1>
+</header>
+
+<p>Radicals, or "Roots," are a math expression that does the opposite of what an exponent does. The most common radical is called a square root.</p>
+
+
+<p>Example: Eight squared is sixty-four</p>
+<p>8<sup>2</sup> = 64</p>
+<p>And: The square root of sixty-four is eight</p>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msqrt>
+<mn>64</mn>
+</msqrt>
+<mo>=</mo>
+<mn>8</mn>
+</math>
+
+<p>When the radical sign in print has a superscript number in front of it, that number is called the index. If there is no index, it is assumed that the radical is number 2, or just "squared."</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 69%">
+<col style="width: 30%">
+</colgroup>
+
+<tbody><tr>
+<td>Radical Sign √</td>
+<td><span class="braille">⠜</span> </td>
+</tr>
+
+
+<tr>
+<td>Termination Indicator</td>
+<td><span class="braille">⠻</span></td>
+</tr>
+<tr>
+<td>Index Indicator</td>
+<td><span class="braille">⠣</span> </td>
+</tr>
+
+</tbody></table>
+
+<br>
+<p>In Nemeth Code, a radical expression begins with a radical sign and ends with a termination indicator. A numeric indicator is not needed directly after a radical sign because the radical sign itself is an indicator.</p>
+<h1 id="example">Example: </h1>
+  <math xmlns="http://www.w3.org/1998/Math/MathML">
+<msqrt>
+<mn>5</mn>
+</msqrt>
+</math>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 37%">
+<col style="width: 21%">
+<col style="width: 40%">
+</colgroup>
+
+<tbody><tr>
+<td>Radical Sign</td>
+<td>Term</td>
+<td>Termination Ind.</td>
+</tr>
+
+
+<tr>
+<td><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille"></span></td>
+<td><span class="braille">⠢</span></td>
+<td><span class="brlemphasis"><span class="braille">⠻</span></span></td>
+</tr>
+
+</tbody></table>
+
+<br>
+<p><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠢</span><span class="brlemphasis"><span class="braille">⠻</span></span></p>
+
+<h1 id="more-examples">More Examples:</h1>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msqrt>
+<mn>49</mn>
+</msqrt>
+<mo>=</mo>
+<mn>7</mn>
+</math>
+<p> <span class="braille"></span><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠲⠔</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠀⠨⠅⠀⠼⠶</span></p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mrow>
+<msqrt>
+<mn>3</mn>
+</msqrt>
+<mo>+</mo>
+<msqrt>
+<mn>5</mn>
+</msqrt>
+<mo>=</mo>
+</mrow>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠒</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠬</span><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠢</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠀⠨⠅</span></p>
+
+<h1 id="radicals-with-an-index">Radicals With an Index</h1>
+<p>When the expression is a radical other than 2, or "squared", the index of the radical must be placed in front of the radical sign. Although the printed index of the radical is usually written in superscript, in Nemeth Code, the superscript indicator is omitted and replaced with the radical's index indicator.</p>
+<h1 id="example-1">Example: </h1>
+   <math xmlns="http://www.w3.org/1998/Math/MathML">
+<mroot>
+<mn>64</mn>
+<mn>3</mn>
+</mroot>
+</math>
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 18%">
+<col style="width: 17%">
+<col style="width: 16%">
+<col style="width: 24%">
+</colgroup>
+
+<tbody><tr>
+<td>Index Indicator</td>
+<td>Index of Radical</td>
+<td>Radical sign</td>
+<td>Term</td>
+<td>Termination Indicator</td>
+</tr>
+
+
+<tr>
+<td><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille"></span></td>
+<td><span class="braille">⠒</span></td>
+<td><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille"></span></td>
+<td><span class="braille">⠖⠲</span></td>
+<td><span class="braille">⠻</span></td>
+</tr>
+
+</tbody></table>
+
+<br>
+<p><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠒</span><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠖⠲⠻</span></p>
+
+<h1 id="more-examples-1">More Examples:</h1>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mroot>
+<mi>x</mi>
+<mn>5</mn>
+</mroot>
+</math>
+<p> <span class="braille"></span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠢</span><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠭⠻</span></p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mroot>
+<mrow>
+<mn>15</mn>
+<mo>⁢</mo>
+<mi>y</mi>
+</mrow>
+<mn>3</mn>
+</mroot>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠒</span><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠂⠢</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠽</span></p>
+<p>* Notice that the effect of the radical is terminated before the "y."</p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msup>
+<msqrt>
+<mi>x</mi>
+</msqrt>
+<mn>2</mn>
+</msup>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠭</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠘⠆</span></p>
+<p>* Notice that the termination indicator had to be placed before the exponent.</p>
+
+<h1 id="radical-without-a-vinculum">Radical Without a Vinculum</h1>
+<p>In print, if a radical appears without the top bar, called the vinculum, it means that the effect of the radical applies to only one term. It is the same in braille and the termination indicator is not needed.</p>
+<h1 id="examples">Examples:</h1>
+<p>√144</p>
+<p><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠂⠲⠲</span></p>
+
+<p>√64 = 8</p>
+<p><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠖⠲⠀⠨⠅⠀⠼⠦</span><strong><span class="braille"></span></strong></p>
+<h1 id="more-complex-radicals">More Complex Radicals</h1>
+<p>Radical expressions can contain letters, numbers, fractions, superscript or subscript, grouping symbols, baseline indicators, even other radical expressions. When this occurs, the rules for each component of the expression are followed within the radical symbols.</p>
+<h1 id="examples-1">Examples:</h1>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msqrt>
+<mrow>
+<msup>
+<mi>x</mi>
+<mn>2</mn>
+</msup>
+<mo>+</mo>
+<msup>
+<mi>y</mi>
+<mn>2</mn>
+</msup>
+</mrow>
+</msqrt>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠭⠘⠆</span><span class="brlemphasis"><span class="braille">⠐</span></span><span class="braille">⠬⠽⠘⠆</span><span class="brlemphasis"><span class="braille">⠐⠻</span></span></p>
+<p>* Notice how the baseline indicator is used before the sign of operation and before the termination indicator.</p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msqrt>
+<mstyle displaystyle="true">
+<mfrac>
+<mi>x</mi>
+<mi>y</mi>
+</mfrac>
+</mstyle>
+</msqrt>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠹⠭⠌⠽⠼</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille"></span></p>
+<p>√(a-b) + √(a+b)</p>
+<p><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠷⠁⠤⠃⠾⠬</span><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠷⠁⠬⠃⠾</span></p>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mstyle displaystyle="true">
+<mfrac>
+<mroot>
+<mn>125</mn>
+<mn>3</mn>
+</mroot>
+<mn>5</mn>
+</mfrac>
+</mstyle>
+</math>
+<p><span class="braille">⠹</span><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠒</span><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠂⠆⠢</span><span class="brlemphasis"><span class="braille">⠻</span></span><span class="braille">⠌⠢⠼</span></p>
+
+<h1 id="brain-boost">Brain Boost</h1>
+
+<p>When a radical expression occurs within another radical expression, the inner levels of the radical expressions are nested, much like a simple fraction can be nested within a complex fraction.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 77%">
+<col style="width: 22%">
+</colgroup>
+
+<tbody><tr>
+<td>Inner Radical Indicator</td>
+<td><span class="braille">⠨⠜</span></td>
+</tr>
+
+
+<tr>
+<td>Inner Radical Termination Indicator</td>
+<td><span class="braille">⠨⠻</span></td>
+</tr>
+
+</tbody></table>
+
+<br>
+
+<p>Dots 4-6 placed directly in front of the radical sign creates the first level inner radical sign and serves to nest one radical expression inside another. It is followed by an inner radical termination indicator. The entire expression is enclosed within the radical sign and termination sign of the original expression.</p>
+<h1 id="examples-2"> Examples:</h1>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msqrt>
+<mrow>
+<mi>a</mi>
+<mo>+</mo>
+<msqrt>
+<mi>b</mi>
+</msqrt>
+</mrow>
+</msqrt>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠁⠬</span><span class="brlemphasis"><span class="braille">⠨⠜</span></span><span class="braille">⠃</span><span class="brlemphasis"><span class="braille">⠨⠻⠻</span></span><span class="braille"></span></p>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msqrt>
+<mrow>
+<mroot>
+<mn>1728</mn>
+<mn>3</mn>
+</mroot>
+</mrow>
+</msqrt>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠜⠣</span></span><span class="braille">⠒</span><span class="brlemphasis"><span class="braille">⠨⠜</span></span><span class="braille">⠂⠶⠆⠦</span><span class="brlemphasis"><span class="braille">⠨⠻⠻</span></span></p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mroot>
+<mrow>
+<mn>12</mn>
+<mo>+</mo>
+<msqrt>
+<msup>
+<mi>x</mi>
+<mn>2</mn>
+</msup>
+</msqrt>
+</mrow>
+<mn>4</mn>
+</mroot>
+</math>
+<p><span class="brlemphasis"><span class="braille">⠣</span></span><span class="braille">⠲</span><span class="brlemphasis"><span class="braille">⠜</span></span><span class="braille">⠂⠆⠬</span><span class="brlemphasis"><span class="braille">⠨⠜</span></span><span class="braille">⠭⠘⠆</span><span class="brlemphasis"><span class="braille">⠐⠨⠻⠻</span></span></p>
+<p>* Notice the baseline indicator</p>
+
+    <br><br><div><a href="/nemeth/practice/12">Previous</a> - <a href="/nemeth/practice/13">Next</a></div>
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

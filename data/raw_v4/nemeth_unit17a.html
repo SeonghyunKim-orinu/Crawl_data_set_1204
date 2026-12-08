@@ -1,0 +1,478 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyME5lbWV0aCUyMCUyMiUyQyUyMnglMjIlM0EwLjUwMTE5NDg2MTgzMDA2NTYlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZuZW1ldGglMkZ1bml0MTdhJTIyJTJDJTIyciUyMiUzQSUyMiUyMiUyQyUyMmslMjIlM0EyNCUyQyUyMm4lMjIlM0ElMjJVVEYtOCUyMiUyQyUyMm8lMjIlM0EtNTQwJTJDJTIycSUyMiUzQSU1QiU1RCU3RA=="></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="JEHtZj1awTSWB46ss9Dp4Yvtg0f6pOiSwSnmNcqo">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - Nemeth </title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"JEHtZj1awTSWB46ss9Dp4Yvtg0f6pOiSwSnmNcqo"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="d9e664ab-036b-4691-a4eb-5d6f0a8db542">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="d9e664ab-036b-4691-a4eb-5d6f0a8db542";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;    background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/nemeth" style="margin-left: 0px;">
+      <img src="/img/Nemeth.png" id="header-img" alt="Braille Brain Logo and Nemeth" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a></div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+      
+
+<header id="title-block-header">
+<h1><p>Unit 17 More Signs of Comparison and Operation,</p>
+<p>and Other Special Symbols</p></h1>
+</header>
+
+<h1 id="more-signs-of-comparison">More Signs of Comparison</h1>
+<p>The following signs are some more commonly used signs of comparison. Remember that signs of comparison require a space on either side of the comparison sign regardless of the print spacing (except with a grouping sign, indicator, or other sign of punctuation).</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 70%">
+<col style="width: 29%">
+</colgroup>
+
+<tbody><tr>
+<td>Less than or equal to ≤</td>
+<td><span class="braille">⠐⠅⠱</span></td>
+</tr>
+
+
+<tr>
+<td>Greater than or equal to ≥</td>
+<td><span class="braille">⠨⠂⠱</span></td>
+</tr>
+<tr>
+<td>Similar to ∼</td>
+<td><span class="braille">⠈⠱</span></td>
+</tr>
+<tr>
+<td>Approximately Equal to ≈</td>
+<td><span class="braille">⠈⠱⠈⠱</span></td>
+</tr>
+<tr>
+<td>Congruent to ≅</td>
+<td><span class="braille">⠈⠱⠨⠅</span></td>
+</tr>
+<tr>
+<td>Ratio ∶</td>
+<td><span class="braille">⠐⠂</span></td>
+</tr>
+<tr>
+<td>Proportion (as) ∷</td>
+<td><span class="braille">⠰⠆</span></td>
+</tr>
+<tr>
+<td>Therefore ∴</td>
+<td><span class="braille">⠠⠡</span></td>
+</tr>
+
+</tbody></table>
+
+<br>
+<p><em>Note: Examples that are not embedded in UEB have omitted the Nemeth Code switch indicators.</em></p>
+<h1 id="examples-for-and">Examples for ≤ and ≥:</h1>
+<p>35 __ 3<sup>3 </sup>(≤ or ≥)</p>
+<p><span class="braille">⠼⠒⠢⠀⠤⠤⠤⠤⠀⠼⠒⠘⠒⠀⠷</span><span class="brlemphasis"><span class="braille">⠐⠅⠱</span></span><span class="braille">⠀⠕⠗⠀</span><span class="brlemphasis"><span class="braille">⠨⠂⠱</span></span><span class="braille">⠾</span></p>
+
+<p>q ≥ 25</p>
+<p><span class="braille">⠟⠀</span><span class="brlemphasis"><span class="braille">⠨⠂⠱</span></span><span class="braille">⠀⠼⠆⠢</span></p>
+
+<h1 id="examples-for">Examples for ∼, ≈, ≅:</h1>
+<p>x∼y</p>
+<p><span class="braille">⠭⠀</span><span class="brlemphasis"><span class="braille">⠈⠱</span></span><span class="braille">⠀⠽</span></p>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mi>▵</mi>
+<mi mathvariant="normal">D</mi>
+<mo>⁢</mo>
+<mi mathvariant="normal">E</mi>
+<mo>⁢</mo>
+<mi mathvariant="normal">F</mi>
+<mo>∼</mo>
+<mi>△</mi>
+<mi mathvariant="normal">M</mi>
+<mo>⁢</mo>
+<mi mathvariant="normal">N</mi>
+<mo>⁢</mo>
+<mi mathvariant="normal">O</mi>
+</math>
+
+<p><span class="braille">⠫⠞⠀⠠⠙⠠⠑⠠⠋⠀</span><span class="brlemphasis"><span class="braille">⠈⠱</span></span><span class="braille">⠀⠫⠞⠀⠠⠍⠠⠝⠠⠕</span></p>
+
+<p>π ≈ 3.14</p>
+<p><span class="braille">⠨⠏⠀</span><span class="brlemphasis"><span class="braille">⠈⠱⠈⠱</span></span><span class="braille">⠀⠼⠒⠨⠂⠲</span></p>
+
+<p>1 in. ≈ 2.5 cm.</p>
+<p><span class="braille">⠼⠂⠀⠊⠝⠲⠀</span><span class="brlemphasis"><span class="braille">⠈⠱⠈⠱</span></span><span class="braille">⠀⠼⠆⠨⠢⠀⠉⠍⠲</span></p>
+
+<p>∠GHI ≅ ∠PQR</p>
+<p><span class="braille">⠫⠪⠀⠠⠛⠠⠓⠠⠊⠀</span><span class="brlemphasis"><span class="braille">⠈⠱⠨⠅</span></span><span class="braille">⠀⠫⠪⠀⠠⠏⠠⠟⠠⠗</span></p>
+<p>* Notice that a space is left after the angle symbol because it is a shape, even though there is no space in the print version.</p>
+
+<h1 id="ratio-and-proportion">Ratio and Proportion</h1>
+<p>Ratio and proportion are comparisons of two numbers. Although print uses the punctuation "colon" for ratio and two colons for proportion, Nemeth Code considers ratio and proportion mathematical symbols and the punctuation colon is not used. Ratios and proportions written between Nemeth Code indicators must use Nemeth Code ratio and proportion symbols. </p>
+<h1 id="examples">Examples:</h1>
+<p>Ratio 5<span class="brlemphasis">:</span>4</p>
+<p><span class="braille">⠠⠗⠁⠞⠊⠕⠀⠼⠢⠀</span><span class="brlemphasis"><span class="braille">⠐⠂</span></span><span class="braille">⠀⠼⠲</span></p>
+<p>Ratio of dogs/cats is 3<span class="brlemphasis">:</span>2</p>
+<p><span class="braille">⠠⠗⠁⠞⠊⠕⠀⠷⠀⠙⠕⠛⠎⠸⠌⠉⠁⠞⠎⠀⠊⠎⠀⠸⠩⠀⠼⠒⠀</span><span class="brlemphasis"><span class="braille">⠐⠂</span></span><span class="braille">⠀⠼⠆⠀⠸⠱</span></p>
+
+<p>When two ratios are equivalent, the sign for proportion or "as" is used rather than the equal sign.</p>
+<h1 id="examples-1">Examples:</h1>
+<p>a:b <span class="brlemphasis">::</span> c:d</p>
+<p><span class="braille">⠁⠀⠐⠂⠀⠃⠀</span><span class="brlemphasis"><span class="braille">⠰⠆</span></span><span class="braille">⠀⠉⠀⠐⠂⠀⠙</span></p>
+
+<p>Mixture: 0.5:4 <span class="brlemphasis">::</span> 3:?</p>
+<p><span class="braille">⠠⠍⠊⠭⠞⠥⠗⠑⠒⠀⠸⠩⠀⠼⠴⠨⠢⠀⠐⠂⠀⠼⠲⠀</span><span class="brlemphasis"><span class="braille">⠰⠆</span></span><span class="braille">⠀⠼⠒⠀⠐⠂⠀⠿⠀⠸⠱</span></p>
+
+<h1 id="therefore">Therefore</h1>
+<p>The "therefore" symbol is a way to make a comparison statement about two things and, like all signs of comparison, requires a space on either side.</p>
+<h1 id="examples-2">Examples:</h1>
+<p>a=b <span class="brlemphasis">∴</span> a<sup>2</sup>=b<sup>2</sup></p>
+<p><span class="braille">⠁⠀⠨⠅⠀⠃⠀</span><span class="brlemphasis"><span class="braille">⠠⠡</span></span><span class="braille">⠀⠁⠘⠆⠀⠨⠅⠀⠃⠘⠆</span></p>
+
+<p>E = F<span class="brlemphasis"> ∴</span> F = E</p>
+<p><span class="braille">⠠⠑⠀⠨⠅⠀⠠⠋⠀</span><span class="brlemphasis"><span class="braille">⠠⠡</span></span><span class="braille">⠀⠠⠋⠀⠨⠅⠀⠠⠑</span></p>
+
+<h1 id="comparison-signs-with-negation">Comparison Signs with Negation</h1>
+<p>All comparison signs may be negated by a slash or vertical stroke in print. In Nemeth Code, the simple slash (dots 3-4) is placed unspaced in front of the comparison symbol it negates.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 72%">
+<col style="width: 27%">
+</colgroup>
+
+<tbody><tr>
+<td>Slash for Negation</td>
+<td><span class="braille">⠌</span></td>
+</tr>
+
+
+
+</tbody></table>
+
+<br>
+<h1 id="commonly-negated-signs">Commonly Negated Signs</h1>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 66%">
+<col style="width: 33%">
+</colgroup>
+
+<tbody><tr>
+<td>Not equal ≠</td>
+<td><span class="braille">⠌⠨⠅</span></td>
+</tr>
+
+
+<tr>
+<td>Not greater than≯</td>
+<td><span class="braille">⠌⠨⠂</span></td>
+</tr>
+<tr>
+<td>Not less than≮</td>
+<td><span class="braille">⠌⠐⠅</span></td>
+</tr>
+<tr>
+<td>Not Parallel to ∦</td>
+<td><span class="braille">⠌⠫⠇</span></td>
+</tr>
+
+</tbody></table>
+
+<br>
+<h1 id="examples-3">Examples:</h1>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mn>30</mn>
+<mo>%</mo>
+<mo>≠</mo>
+<mstyle displaystyle="true">
+<mfrac>
+<mn>1</mn>
+<mn>3</mn>
+</mfrac>
+</mstyle>
+</math>
+<p><span class="braille">⠼⠒⠴⠈⠴⠀</span><span class="brlemphasis"><span class="braille">⠌⠨⠅</span></span><span class="braille">⠀⠹⠂⠌⠒⠼</span></p>
+
+<p>EF ∦ GH</p>
+<p><span class="braille">⠠⠑⠠⠋⠀</span><span class="brlemphasis"><span class="braille">⠌⠫⠇</span></span><span class="braille">⠀⠠⠛⠠⠓</span></p>
+
+<p>5x ≯ 10</p>
+<p><span class="braille">⠼⠢⠭⠀</span><span class="brlemphasis"><span class="braille">⠌⠨⠂</span></span><span class="braille">⠀⠼⠂⠴</span></p>
+
+<p>Triangle abc ≇ Triangle def</p>
+<p><span class="brlemphasis"><span class="braille">⠸⠩</span></span><span class="braille">⠀⠠⠞⠗⠊⠁⠝⠛⠇⠑⠀⠁⠃⠉⠀</span><span class="brlemphasis"><span class="braille">⠌⠈⠱⠨⠅</span></span><span class="braille">⠀⠠⠞⠗⠊⠁⠝⠛⠇⠑⠀⠙⠑⠋⠀</span><span class="brlemphasis"><span class="braille">⠸⠱</span></span></p>
+
+<p>Evaluate; p = q, but q ≠ r.</p>
+<p><span class="braille">⠠⠑⠧⠁⠇⠥⠁⠞⠑⠆⠀</span><span class="brlemphasis"><span class="braille">⠸⠩</span></span><span class="braille">⠀⠏⠀⠨⠅⠀⠟⠠⠀⠠⠄⠃⠥⠞⠀⠟⠀</span><span class="brlemphasis"><span class="braille">⠌⠨⠅</span></span><span class="braille">⠀⠗⠀</span><span class="brlemphasis"><span class="braille">⠸⠱</span></span><span class="braille">⠲</span></p>
+
+<h1 id="combined-signs-of-operation-plus-minus">Combined Signs of Operation (Plus Minus)</h1>
+<p>Print material often combines plus/minus or minus/plus into one sign of operation. In Nemeth Code plus/minus or minus/plus appear horizontally unspaced from their related term(s) and are considered one operation.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 73%">
+<col style="width: 26%">
+</colgroup>
+
+<tbody><tr>
+<td>Plus or minus ±</td>
+<td><span class="braille">⠬⠤</span></td>
+</tr>
+
+
+<tr>
+<td>Minus or plus ∓</td>
+<td><span class="braille">⠤⠬</span></td>
+</tr>
+
+</tbody></table>
+
+<br>
+<h1 id="examples-4">Examples:</h1>
+<p>x±5</p>
+<p><span class="braille">⠭</span><span class="brlemphasis"><span class="braille">⠬⠤</span></span><span class="braille">⠢</span></p>
+<p>5∓4 = y</p>
+<p><span class="braille">⠼⠢</span><span class="brlemphasis"><span class="braille">⠤⠬</span></span><span class="braille">⠲⠀⠨⠅⠀⠽</span></p>
+
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<msqrt>
+<mn>225</mn>
+</msqrt>
+<mo>=</mo>
+<mo>±</mo>
+<mn>15</mn>
+</math>
+<p><span class="braille">⠜⠆⠆⠢⠻⠀⠨⠅⠀</span><span class="brlemphasis"><span class="braille">⠬⠤</span></span><span class="braille">⠼⠂⠢</span></p>
+
+<p>3 ft = ±1 m</p>
+<p><span class="braille">⠼⠒⠀⠋⠞⠀⠨⠅⠀</span><span class="brlemphasis"><span class="braille">⠬⠤</span></span><span class="braille">⠼⠂⠀⠰⠍</span></p>
+
+<p>When plus and/or minus signs are combined horizontally in print, one after the other, the multipurpose indicator must be used to separate the signs in braille.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 72%">
+<col style="width: 27%">
+</colgroup>
+
+<tbody><tr>
+<td>Plus minus +-</td>
+<td><span class="braille">⠬⠐⠤</span></td>
+</tr>
+
+
+<tr>
+<td>Minus plus -+</td>
+<td><span class="braille">⠤⠐⠬</span></td>
+</tr>
+<tr>
+<td>Minus minus - -</td>
+<td><span class="braille">⠤⠐⠤</span></td>
+</tr>
+
+</tbody></table>
+
+<br><h1 id="examples-5"> Examples:</h1>
+<p>+4-+5</p>
+<p><span class="braille">⠬⠼⠲</span><span class="brlemphasis"><span class="braille">⠤⠐⠬</span></span><span class="braille">⠢</span></p>
+<p>-7+-5</p>
+<p><span class="braille">⠤⠼⠶</span><span class="brlemphasis"><span class="braille">⠬⠐⠤</span></span><span class="braille">⠢</span></p>
+
+<p>3 - -4</p>
+<p><span class="braille">⠼⠒</span><span class="brlemphasis"><span class="braille">⠤⠐⠤</span></span><span class="braille">⠲</span></p>
+<p>* Note: Do not divide plus/minus between lines.</p>
+
+<h1 id="brain-boost">Brain Boost</h1>
+
+<p>When the asterisk, pound sign (aka crosshatch, hashtag), or ampersand are used in mathematical context, they are considered a sign of operation and the Nemeth Code symbols for asterisk, pound, and ampersand must be used unspaced from their related term(s).</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 69%">
+<col style="width: 30%">
+</colgroup>
+
+<tbody><tr>
+<td>Asterisk *</td>
+<td><span class="braille">⠈⠼</span></td>
+</tr>
+
+
+<tr>
+<td>Pound/Hashtag #</td>
+<td><span class="braille">⠨⠼</span></td>
+</tr>
+<tr>
+<td>Ampersand &amp;</td>
+<td><span class="braille">⠸⠯</span></td>
+</tr>
+
+</tbody></table>
+
+<br><h1 id="section"></h1>
+<h1 id="examples-6"> Examples:</h1>
+<p>A&amp;B</p>
+<p><span class="braille">⠠⠁</span><span class="brlemphasis"><span class="braille">⠸⠯</span></span><span class="braille">⠠⠃</span><span class="brlemphasis"></span></p>
+
+<p>x#y</p>
+<p><span class="braille">⠭</span><span class="brlemphasis"><span class="braille">⠨⠼</span></span><span class="braille">⠽</span></p>
+
+<p>D∗E</p>
+<p><span class="braille">⠠⠙</span><span class="brlemphasis"><span class="braille">⠈⠼</span></span><span class="braille">⠠⠑</span></p>
+
+<p>Z* = conjugate of Z.</p>
+<p><span class="braille">⠸⠩⠀⠠⠵</span><span class="brlemphasis"><span class="braille">⠈⠼</span></span><span class="braille">⠀⠨⠅⠀⠸⠱⠀⠒⠚⠥⠛⠁⠞⠑⠀⠷⠀⠰⠠⠵⠲</span></p>
+
+<p>The Nemeth asterisk and pound sign (rather than the literary sign) must be used when they appear in mathematical context, even when they are used simply for reference.</p>
+<h1 id="example">Example:</h1>
+<p>*See note A</p>
+<p><span class="brlemphasis"><span class="braille">⠈⠼</span></span><span class="braille">⠠⠎⠑⠑⠀⠝⠕⠞⠑⠀⠰⠠⠁</span></p>
+
+<p>A numeric indicator must be used for a number that follows a Nemeth asterisk or pound sign.</p>
+<h1 id="examples-7">Examples:</h1>
+<p>*274*</p>
+<p><span class="braille">⠈⠼</span><span class="brlemphasis"><span class="braille">⠼</span></span><span class="braille">⠆⠶⠲⠈⠼</span></p>
+<p>* Notice how the numeric indicator is placed after the first *, otherwise the dot 4 would be read as typeform: script and read (script)##274*.</p>
+
+<p>#5</p>
+<p><span class="braille">⠨⠼</span><span class="brlemphasis"><span class="braille">⠼</span></span><span class="braille">⠢</span></p>
+<p>* Notice how the numeric indicator is placed after the #, otherwise the dots 4-6 would be read as typeform: italics and read (italics)##5.</p>
+
+<h1 id="examples-within-nemeth-code-switch-indicators">Examples within Nemeth Code switch indicators</h1>
+<p>Five #10 bags = $25.</p>
+<p><span class="braille">⠠⠋⠊⠧⠑⠀</span><span class="brlemphasis"><span class="braille">⠸⠩</span></span><span class="braille">⠀⠨⠼⠼⠂⠴⠀⠠⠄⠃⠁⠛⠎⠀⠨⠅⠀⠈⠎⠆⠢⠀</span><span class="brlemphasis"><span class="braille">⠸⠱</span></span><span class="braille">⠲</span></p>
+
+<p>Size of set; #{4,6,8} = 3</p>
+<p><span class="braille">⠠⠎⠊⠵⠑⠀⠷⠀⠎⠑⠞⠆⠀</span><span class="brlemphasis"><span class="braille">⠸⠩</span></span><span class="braille">⠀⠨⠼⠨⠷⠲⠠⠀⠖⠠⠀⠦⠨⠾⠀⠨⠅⠀⠼⠒⠀</span><span class="brlemphasis"><span class="braille">⠸⠱</span></span></p>
+
+<p>Calculate 2*2*2 = ?</p>
+<p><span class="braille">⠠⠉⠁⠇⠉⠥⠇⠁⠞⠑⠀</span><span class="brlemphasis"><span class="braille">⠸⠩</span></span><span class="braille">⠀⠼⠆⠈⠼⠼⠆⠈⠼⠼⠆⠀⠨⠅⠀⠿⠀</span><span class="brlemphasis"><span class="braille">⠸⠱</span></span></p>
+
+<h1 id="sign">@ Sign</h1>
+<p>The Nemeth "at sign" is treated as a sign of comparison. Except for punctuation, indicators, or related symbols of grouping, a space must be left on both sides of the @ symbol.</p>
+
+
+<br><table class="brailletable">
+<colgroup>
+<col style="width: 68%">
+<col style="width: 31%">
+</colgroup>
+
+<tbody><tr>
+<td>"At sign" @</td>
+<td><span class="braille">⠈⠁</span></td>
+</tr>
+
+
+
+</tbody></table>
+
+<br><h1 id="examples-8">Examples:</h1>
+<p>4 boxes @ 27¢ = $1.08.</p>
+<p><span class="braille">⠼⠲⠀⠃⠕⠭⠑⠎⠀</span><span class="brlemphasis"><span class="braille">⠈⠁</span></span><span class="braille">⠀⠼⠆⠶⠈⠉⠀⠨⠅⠀⠈⠎⠂⠨⠴⠦⠸⠲</span></p>
+<p>15# (@ $10)</p>
+<p><span class="braille">⠼⠂⠢⠨⠼⠀⠷</span><span class="brlemphasis"><span class="braille">⠈⠁</span></span><span class="braille">⠀⠈⠎⠂⠴⠾</span></p>
+<p>* Notice there is no space after the parenthesis.</p>
+
+    <br><br><div><a href="/nemeth/practice/16">Previous</a> - <a href="/nemeth/practice/17">Next</a></div>
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

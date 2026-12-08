@@ -1,0 +1,548 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjg0NTEwOTc4OTQ5MTkxMzElMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMTFfbHBfYXNzZXNzbWVudF9lX3Rpbmtlcl92X2Rlc19tb2luZXMlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="ram7diYOiekL5QZl7thJxij4mHPBdrSCSOIu4AYj">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"ram7diYOiekL5QZl7thJxij4mHPBdrSCSOIu4AYj"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="b7ac8d58-0274-4fd7-b507-d799bbf63ddf">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="b7ac8d58-0274-4fd7-b507-d799bbf63ddf";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Tinker v. Des Moines
+
+ATOS 11.90</h1>
+
+<p>Word Count: 1381</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠞⠔⠅⠻⠀⠰⠧⠲⠀⠠⠙⠑⠎⠀⠠⠍⠕⠔⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠝⠕⠀⠁⠥⠹⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠮⠀⠼⠁⠊⠋⠊⠀⠉⠁⠎⠑⠀⠠⠞⠔⠅⠻⠀⠰⠧⠲⠀⠠⠙⠑⠎⠀⠠⠍⠕⠔⠑⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠓⠑⠜⠙⠀⠜⠛⠥⠰⠞⠎⠀⠗⠑⠛⠜⠙⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠥⠃⠇⠊⠉⠀⠎⠡⠕⠕⠇⠀⠌⠥⠙⠢⠞⠎⠄⠀⠐⠗⠀⠞⠕⠀⠋⠗⠑⠑⠀⠎⠏⠑⠑⠡<br>
+</div><p></p>
+<p></p><div class="braille">⠱⠊⠇⠑⠀⠁⠞⠞⠢⠙⠬⠀⠎⠡⠕⠕⠇⠲⠀⠠⠮⠀⠠⠙⠑⠎⠀⠠⠍⠕⠔⠑⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠪⠁⠂⠀⠓⠊⠣⠀⠎⠡⠕⠕⠇⠀⠇⠑⠜⠝⠫⠀⠷⠀⠮⠀⠌⠥⠙⠢⠞⠎⠄⠀⠔⠞⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠺⠑⠜⠀⠃⠇⠁⠉⠅⠀⠜⠍⠃⠯⠎⠀⠏⠗⠕⠞⠑⠌⠬⠀⠠⠥⠲⠠⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠊⠇⠊⠞⠜⠽⠀⠔⠧⠕⠇⠧⠑⠰⠞⠀⠔⠀⠠⠧⠊⠑⠞⠝⠁⠍⠲⠀⠠⠎⠡⠕⠕⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠋⠊⠉⠊⠁⠇⠎⠀⠙⠉⠇⠙⠀⠞⠀⠁⠝⠽⠐⠕⠀⠺⠑⠜⠬⠀⠁⠀⠃⠇⠁⠉⠅⠀⠜⠍⠃⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠙⠀⠆⠀⠎⠥⠎⠏⠢⠙⠫⠀⠋⠀⠎⠡⠕⠕⠇⠀⠥⠝⠞⠊⠇⠀⠮⠽⠀⠗⠑⠞⠥⠗⠝⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠳⠞⠀⠮⠀⠜⠍⠃⠯⠲⠀⠠⠮⠀⠌⠥⠙⠢⠞⠎⠀⠡⠕⠎⠑⠀⠞⠕⠀⠜⠗⠊⠧⠑⠀⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠕⠕⠇⠀⠕⠝⠀⠠⠙⠑⠉⠑⠍⠃⠻⠀⠼⠁⠋⠞⠓⠂⠀⠼⠁⠊⠋⠑⠀⠺⠑⠜⠬⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠇⠁⠉⠅⠀⠜⠍⠃⠯⠎⠀⠯⠀⠶⠀⠎⠥⠎⠏⠢⠙⠫⠆⠀⠮⠽⠀⠶⠀⠝⠀⠁⠇⠇⠪⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠞⠞⠢⠙⠀⠎⠡⠕⠕⠇⠀⠋⠀⠞⠀⠙⠁⠞⠑⠀⠥⠝⠞⠊⠇⠀⠮⠀⠢⠙⠀⠷⠀⠞⠻⠍⠀⠁⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠓⠕⠇⠊⠐⠙⠀⠃⠗⠂⠅⠲⠀⠠⠮⠀⠌⠥⠙⠢⠞⠎⠀⠸⠓⠀⠔⠞⠢⠙⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠕⠏⠀⠺⠑⠜⠬⠀⠮⠀⠜⠍⠃⠯⠎⠀⠕⠝⠀⠠⠝⠑⠺⠀⠠⠽⠑⠜⠄⠎⠀⠠⠐⠙⠀⠯⠀⠶<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠎⠑⠟⠥⠢⠞⠇⠽⠀⠁⠇⠇⠪⠫⠀⠞⠕⠀⠗⠑⠞⠥⠗⠝⠀⠞⠕⠀⠎⠡⠕⠕⠇⠀⠕⠝⠉⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠇⠁⠎⠎⠑⠎⠀⠗⠑⠎⠥⠍⠫⠀⠔⠀⠠⠚⠁⠝⠥⠜⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠌⠥⠙⠢⠞⠎⠀⠯⠀⠸⠮⠀⠏⠜⠢⠞⠎⠀⠎⠐⠳⠀⠦⠝⠕⠍⠔⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠁⠍⠁⠛⠑⠎⠴⠀⠋⠀⠮⠀⠎⠡⠕⠕⠇⠎⠀⠯⠀⠺⠁⠝⠞⠫⠀⠁⠝⠀⠔⠚⠥⠝⠉⠰⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠛⠌⠀⠮⠀⠎⠡⠕⠕⠇⠀⠲⠞⠗⠊⠉⠞⠀⠎⠑⠞⠞⠬⠀⠎⠡⠀⠗⠑⠛⠥⠇⠁⠰⠝⠎⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠋⠥⠞⠥⠗⠑⠲⠀⠠⠮⠀⠠⠲⠞⠗⠊⠉⠞⠀⠠⠉⠳⠗⠞⠀⠲⠍⠊⠎⠎⠫⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠏⠇⠁⠔⠞⠂⠀⠌⠁⠞⠬⠀⠞⠀⠮⠀⠠⠎⠡⠕⠕⠇⠀⠠⠃⠕⠜⠙⠀⠸⠓⠀⠮⠀⠏⠪⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠍⠁⠅⠑⠀⠎⠡⠀⠗⠥⠇⠑⠎⠆⠀⠘⠥⠀⠁⠏⠏⠂⠇⠂⠀⠮⠀⠠⠉⠳⠗⠞⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠏⠏⠂⠇⠎⠀⠴⠀⠑⠟⠥⠁⠇⠇⠽⠀⠙⠊⠧⠊⠙⠫⠀⠕⠝⠀⠮⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠛⠥⠰⠞⠎⠀⠷⠀⠎⠡⠕⠕⠇⠎⠄⠀⠁⠥⠹⠕⠗⠰⠽⠀⠧⠻⠎⠥⠎⠀⠋⠗⠑⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠑⠡⠂⠀⠎⠀⠮⠀⠉⠁⠎⠑⠀⠴⠀⠎⠢⠞⠀⠞⠕⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠳⠗⠞⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠋⠀⠓⠑⠜⠬⠀⠜⠛⠥⠰⠞⠎⠂⠀⠠⠚⠥⠌⠊⠉⠑⠀⠠⠿⠞⠁⠎⠀⠗⠑⠏⠕⠗⠞⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠍⠁⠚⠕⠗⠰⠽⠀⠕⠏⠔⠊⠕⠝⠀⠷⠀⠮⠀⠠⠉⠳⠗⠞⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠐⠗⠎⠂⠀⠁⠏⠏⠇⠊⠫⠀⠔⠀⠇⠊⠣⠞⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠉⠊⠁⠇⠀⠐⠡⠊⠌⠊⠉⠎⠀⠷⠀⠮⠀⠎⠡⠕⠕⠇⠀⠢⠧⠊⠗⠕⠝⠰⠞⠂⠀⠜⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠧⠁⠊⠇⠁⠃⠇⠑⠀⠞⠕⠀⠞⠂⠡⠻⠎⠀⠯⠀⠌⠥⠙⠢⠞⠎⠲⠀⠠⠭⠀⠉⠀⠓⠜⠙⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠀⠜⠛⠥⠫⠀⠞⠀⠑⠊⠀⠌⠥⠙⠢⠞⠎⠀⠕⠗⠀⠞⠂⠡⠻⠎⠀⠩⠫⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠌⠊⠞⠥⠰⠝⠁⠇⠀⠐⠗⠎⠀⠞⠕⠀⠋⠗⠑⠫⠕⠍⠀⠷⠀⠎⠏⠑⠑⠡⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠗⠑⠎⠨⠝⠀⠁⠞⠀⠮⠀⠎⠡⠕⠕⠇⠓⠳⠎⠑⠀⠛⠁⠞⠑⠲⠀⠠⠹⠀⠓⠁⠎⠀⠃⠑⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠥⠝⠍⠊⠌⠁⠅⠁⠃⠇⠑⠀⠓⠕⠇⠙⠬⠀⠷⠀⠹⠀⠠⠉⠳⠗⠞⠀⠿⠀⠁⠇⠍⠀⠼⠑⠚<br>
+</div><p></p>
+<p></p><div class="braille">⠽⠑⠜⠎⠀⠲⠲⠲⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠏⠗⠕⠃⠇⠑⠍⠀⠏⠕⠎⠫⠀⠃⠽⠀⠮⠀⠏⠗⠑⠎⠢⠞⠀⠉⠁⠎⠑⠀⠙⠕⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠀⠗⠑⠇⠁⠞⠑⠀⠞⠕⠀⠗⠑⠛⠥⠇⠁⠰⠝⠀⠷⠀⠮⠀⠇⠢⠛⠹⠀⠷⠀⠎⠅⠊⠗⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠀⠮⠀⠞⠽⠏⠑⠀⠷⠀⠉⠇⠕⠹⠬⠂⠀⠨⠣⠼⠑⠚⠓⠨⠜⠀⠞⠕⠀⠓⠁⠊⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠽⠇⠑⠂⠀⠕⠗⠀⠙⠑⠏⠕⠗⠞⠰⠞⠀⠲⠲⠲⠀⠠⠭⠀⠙⠕⠑⠎⠀⠝⠀⠒⠉⠻⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠶⠗⠑⠎⠎⠊⠧⠑⠂⠀⠲⠗⠥⠏⠞⠊⠧⠑⠀⠁⠉⠰⠝⠀⠕⠗⠀⠑⠧⠢⠀⠛⠗⠳⠏<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠍⠕⠝⠌⠗⠁⠰⠝⠎⠲⠀⠠⠳⠗⠀⠏⠗⠕⠃⠇⠑⠍⠀⠔⠧⠕⠇⠧⠑⠎⠀⠙⠊⠗⠑⠉⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠊⠍⠜⠽⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠐⠗⠎⠀⠁⠅⠔⠀⠞⠕⠀⠦⠏⠥⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠑⠡⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠎⠡⠕⠕⠇⠀⠷⠋⠊⠉⠊⠁⠇⠎⠀⠃⠁⠝⠝⠫⠀⠯⠀⠎⠐⠳⠀⠞⠕⠀⠏⠥⠝⠊⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠑⠞⠊⠰⠝⠻⠎⠀⠿⠀⠁⠀⠎⠊⠇⠢⠞⠂⠀⠏⠁⠎⠎⠊⠧⠑⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠏⠔⠊⠕⠝⠂⠀⠥⠝⠁⠒⠕⠍⠏⠁⠝⠊⠫⠀⠃⠽⠀⠁⠝⠽⠀⠲⠕⠗⠙⠻⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠞⠥⠗⠃⠨⠑⠀⠕⠝⠀⠮⠀⠐⠏⠀⠷⠀⠏⠑⠞⠊⠰⠝⠻⠎⠲⠀⠠⠐⠮⠀⠊⠎⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠓⠀⠝⠕⠀⠑⠧⠊⠙⠰⠑⠀⠱⠁⠞⠐⠑⠀⠷⠀⠏⠑⠞⠊⠰⠝⠻⠎⠄⠀⠔⠞⠻⠋⠻⠰⠑⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠉⠞⠥⠁⠇⠀⠕⠗⠀⠝⠁⠎⠉⠢⠞⠂⠀⠾⠀⠮⠀⠎⠡⠕⠕⠇⠎⠄⠀⠐⠺⠀⠕⠗⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠇⠇⠊⠨⠝⠀⠾⠀⠮⠀⠐⠗⠎⠀⠷⠀⠕⠮⠗⠀⠌⠥⠙⠢⠞⠎⠀⠞⠕⠀⠆⠀⠎⠑⠉⠥⠗⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠞⠕⠀⠆⠀⠇⠑⠞⠀⠁⠇⠐⠕⠲⠀⠠⠁⠉⠇⠽⠂⠀⠹⠀⠉⠁⠎⠑⠀⠙⠕⠑⠎⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠉⠻⠝⠀⠎⠏⠑⠑⠡⠀⠕⠗⠀⠁⠉⠰⠝⠀⠞⠀⠔⠞⠗⠥⠙⠑⠎⠀⠘⠥⠀⠮⠀⠐⠺⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠕⠕⠇⠎⠀⠕⠗⠀⠮⠀⠐⠗⠎⠀⠷⠀⠕⠮⠗⠀⠌⠥⠙⠢⠞⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠕⠝⠇⠽⠀⠁⠀⠋⠑⠺⠀⠷⠀⠮⠀⠼⠁⠓⠂⠚⠚⠚⠀⠌⠥⠙⠢⠞⠎⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠕⠕⠇⠀⠎⠽⠌⠑⠍⠀⠺⠕⠗⠑⠀⠮⠀⠃⠇⠁⠉⠅⠀⠜⠍⠃⠯⠎⠲⠀⠠⠕⠝⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠊⠧⠑⠀⠌⠥⠙⠢⠞⠎⠀⠶⠀⠎⠥⠎⠏⠢⠙⠫⠀⠿⠀⠺⠑⠜⠬⠀⠮⠍⠲⠀⠠⠐⠮⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠕⠀⠔⠙⠊⠉⠁⠰⠝⠀⠞⠀⠮⠀⠐⠺⠀⠷⠀⠮⠀⠎⠡⠕⠕⠇⠎⠀⠕⠗⠀⠁⠝⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠇⠁⠎⠎⠀⠴⠀⠲⠗⠥⠏⠞⠫⠲⠀⠠⠳⠞⠎⠊⠙⠑⠀⠮⠀⠉⠇⠁⠎⠎⠗⠕⠕⠍⠎⠂⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠑⠺⠀⠌⠥⠙⠢⠞⠎⠀⠍⠁⠙⠑⠀⠓⠕⠌⠊⠇⠑⠀⠗⠑⠍⠜⠅⠎⠀⠞⠕⠀⠮⠀⠡⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠑⠜⠬⠀⠜⠍⠃⠯⠎⠂⠀⠃⠀⠐⠮⠀⠶⠀⠝⠕⠀⠹⠗⠂⠞⠎⠀⠕⠗⠀⠁⠉⠞⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠕⠇⠰⠑⠀⠕⠝⠀⠎⠡⠕⠕⠇⠀⠏⠗⠑⠍⠊⠎⠑⠎⠀⠲⠲⠲⠀⠠⠔⠀⠕⠗⠙⠻⠀⠿⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠌⠁⠞⠑⠀⠔⠀⠮⠀⠏⠻⠎⠕⠝⠀⠷⠀⠎⠡⠕⠕⠇⠀⠷⠋⠊⠉⠊⠁⠇⠎⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠚⠥⠌⠊⠋⠽⠀⠏⠗⠕⠓⠊⠃⠊⠰⠝⠀⠷⠀⠁⠀⠐⠏⠊⠉⠥⠇⠜⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠏⠔⠊⠕⠝⠂⠀⠭⠀⠍⠌⠀⠆⠀⠁⠃⠇⠑⠀⠞⠕⠀⠩⠪⠀⠞⠀⠭⠎⠀⠁⠉⠰⠝⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠁⠥⠎⠫⠀⠃⠽⠀⠐⠎⠹⠬⠀⠍⠀⠹⠁⠝⠀⠁⠀⠍⠻⠑⠀⠙⠑⠎⠊⠗⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠧⠕⠊⠙⠀⠮⠀⠲⠉⠕⠍⠿⠞⠀⠯⠀⠥⠝⠏⠇⠂⠎⠁⠝⠞⠰⠎⠀⠞⠀⠁⠇⠺<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠒⠕⠍⠏⠁⠝⠽⠀⠁⠝⠀⠥⠝⠏⠕⠏⠥⠇⠜⠀⠧⠊⠑⠺⠏⠕⠔⠞⠲⠀⠠⠉⠻⠞⠁⠔⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠱⠀⠐⠮⠀⠊⠎⠀⠝⠕⠀⠋⠔⠙⠬⠀⠯⠀⠝⠕⠀⠩⠪⠬⠀⠞⠀⠢⠛⠁⠛⠬⠀⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠿⠃⠊⠙⠙⠢⠀⠒⠙⠥⠉⠞⠀⠺⠙⠀⠦⠍⠁⠞⠻⠊⠁⠇⠇⠽⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠥⠃⠌⠁⠝⠞⠊⠁⠇⠇⠽⠀⠔⠞⠻⠋⠻⠑⠀⠾⠀⠮⠀⠗⠑⠟⠥⠊⠗⠑⠰⠞⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠏⠏⠗⠕⠏⠗⠊⠁⠞⠑⠀⠲⠉⠊⠏⠇⠔⠑⠀⠔⠀⠮⠀⠕⠏⠻⠁⠰⠝⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠕⠕⠇⠂⠴⠀⠮⠀⠏⠗⠕⠓⠊⠃⠊⠰⠝⠀⠸⠉⠀⠆⠀⠎⠥⠌⠁⠔⠫⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠮⠀⠏⠗⠑⠎⠢⠞⠀⠉⠁⠎⠑⠂⠀⠮⠀⠠⠲⠞⠗⠊⠉⠞⠀⠠⠉⠳⠗⠞⠀⠍⠁⠙⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠕⠀⠎⠡⠀⠋⠔⠙⠬⠂⠀⠯⠀⠳⠗⠀⠔⠙⠑⠏⠢⠙⠢⠞⠀⠑⠭⠁⠍⠔⠁⠰⠝⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠉⠕⠗⠙⠀⠋⠁⠊⠇⠎⠀⠞⠕⠀⠽⠊⠑⠇⠙⠀⠑⠧⠊⠙⠰⠑⠀⠞⠀⠮⠀⠎⠡⠕⠕⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠥⠹⠕⠗⠊⠞⠊⠑⠎⠀⠸⠓⠀⠗⠂⠎⠕⠝⠀⠞⠕⠀⠁⠝⠞⠊⠉⠊⠏⠁⠞⠑⠀⠞⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠑⠜⠬⠀⠷⠀⠮⠀⠜⠍⠃⠯⠎⠀⠺⠙⠀⠎⠥⠃⠌⠁⠝⠞⠊⠁⠇⠇⠽⠀⠔⠞⠻⠋⠻⠑⠀⠾<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠐⠺⠀⠷⠀⠮⠀⠎⠡⠕⠕⠇⠀⠕⠗⠀⠊⠍⠏⠬⠑⠀⠘⠥⠀⠮⠀⠐⠗⠎⠀⠷⠀⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠥⠙⠢⠞⠎⠲⠀⠠⠑⠧⠢⠀⠁⠝⠀⠷⠋⠊⠉⠊⠁⠇⠀⠍⠑⠍⠕⠗⠯⠥⠍⠀⠏⠗⠑⠏⠜⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠋⠀⠮⠀⠎⠥⠎⠏⠢⠨⠝⠀⠞⠀⠇⠊⠌⠫⠀⠮⠀⠗⠂⠎⠕⠝⠎⠀⠿⠀⠮⠀⠃⠁⠝⠀⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠺⠑⠜⠬⠀⠮⠀⠜⠍⠃⠯⠎⠀⠍⠁⠙⠑⠀⠝⠕⠀⠗⠑⠋⠻⠰⠑⠀⠞⠕⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠝⠞⠊⠉⠊⠏⠁⠰⠝⠀⠷⠀⠎⠡⠀⠲⠗⠥⠏⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠕⠝⠀⠮⠀⠒⠞⠗⠜⠽⠂⠀⠮⠀⠁⠉⠰⠝⠀⠷⠀⠮⠀⠎⠡⠕⠕⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠥⠹⠕⠗⠊⠞⠊⠑⠎⠀⠁⠏⠏⠑⠜⠎⠀⠞⠕⠀⠓⠀⠃⠑⠢⠀⠃⠁⠎⠫⠀⠘⠥⠀⠁⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠗⠛⠢⠞⠀⠺⠊⠩⠀⠞⠕⠀⠁⠧⠕⠊⠙⠀⠮⠀⠒⠞⠗⠕⠧⠻⠎⠽⠀⠱⠀⠍⠊⠣⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠎⠥⠇⠞⠀⠋⠀⠮⠀⠑⠭⠏⠗⠑⠎⠨⠝⠂⠀⠑⠧⠢⠀⠃⠽⠀⠮⠀⠎⠊⠇⠢⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠽⠍⠃⠕⠇⠀⠷⠀⠜⠍⠃⠯⠎⠂⠀⠷⠀⠕⠏⠏⠕⠎⠊⠰⠝⠀⠞⠕⠀⠹⠀⠠⠝⠁⠰⠝⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠏⠀⠔⠀⠮⠀⠒⠋⠇⠁⠛⠗⠁⠰⠝⠀⠔⠀⠠⠧⠊⠑⠞⠝⠁⠍⠲⠀⠠⠭⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠧⠂⠇⠬⠂⠀⠔⠀⠹⠀⠗⠑⠎⠏⠑⠉⠞⠂⠀⠞⠀⠮⠀⠍⠑⠑⠞⠬⠀⠁⠞⠀⠱⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠕⠕⠇⠀⠏⠗⠔⠉⠊⠏⠁⠇⠎⠀⠙⠑⠉⠊⠙⠫⠀⠞⠕⠀⠊⠎⠎⠥⠑⠀⠮⠀⠒⠞⠑⠌⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠛⠥⠇⠁⠰⠝⠀⠴⠀⠉⠁⠇⠇⠫⠀⠔⠀⠗⠑⠎⠏⠕⠝⠎⠑⠀⠞⠕⠀⠁⠀⠌⠥⠙⠢⠞⠄⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠁⠞⠑⠰⠞⠀⠞⠕⠀⠮⠀⠚⠳⠗⠝⠁⠇⠊⠎⠍⠀⠞⠂⠡⠻⠀⠔⠀⠐⠕⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠕⠕⠇⠎⠀⠞⠀⠓⠑⠀⠺⠁⠝⠞⠫⠀⠞⠕⠀⠺⠗⠊⠞⠑⠀⠁⠝⠀⠜⠞⠊⠉⠇⠑⠀⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠧⠊⠑⠞⠝⠁⠍⠀⠯⠀⠓⠀⠭⠀⠏⠥⠃⠇⠊⠩⠫⠀⠔⠀⠮⠀⠎⠡⠕⠕⠇⠀⠏⠁⠏⠻⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠭⠀⠊⠎⠀⠁⠇⠀⠗⠑⠇⠑⠧⠁⠝⠞⠀⠞⠀⠮⠀⠎⠡⠕⠕⠇⠀⠁⠥⠹⠕⠗⠊⠞⠊⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠊⠙⠀⠝⠀⠏⠥⠗⠏⠕⠗⠞⠀⠞⠕⠀⠏⠗⠕⠓⠊⠃⠊⠞⠀⠮⠀⠺⠑⠜⠬⠀⠷⠀⠁⠇⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠽⠍⠃⠕⠇⠎⠀⠷⠀⠏⠕⠇⠊⠞⠊⠉⠁⠇⠀⠕⠗⠀⠒⠞⠗⠕⠧⠻⠎⠊⠁⠇⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠲⠀⠠⠮⠀⠗⠑⠉⠕⠗⠙⠀⠩⠪⠎⠀⠞⠀⠌⠥⠙⠢⠞⠎⠀⠔⠀⠐⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠎⠡⠕⠕⠇⠎⠀⠺⠕⠗⠑⠀⠃⠥⠞⠞⠕⠝⠎⠀⠗⠑⠇⠁⠞⠬⠀⠞⠕⠀⠝⠁⠰⠝⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠇⠊⠞⠊⠉⠁⠇⠀⠉⠁⠍⠏⠁⠊⠛⠝⠎⠂⠀⠯⠀⠐⠎⠀⠑⠧⠢⠀⠺⠕⠗⠑⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠊⠗⠕⠝⠀⠠⠉⠗⠕⠎⠎⠂⠀⠞⠗⠁⠙⠊⠰⠝⠁⠇⠇⠽⠀⠁⠀⠎⠽⠍⠃⠕⠇⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠝⠁⠵⠊⠎⠍⠲⠀⠠⠮⠀⠕⠗⠙⠻⠀⠏⠗⠕⠓⠊⠃⠊⠞⠬⠀⠮⠀⠺⠑⠜⠬⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠜⠍⠃⠯⠎⠀⠙⠊⠙⠀⠝⠀⠑⠭⠞⠢⠙⠀⠞⠕⠀⠘⠮⠲⠀⠠⠔⠌⠂⠙⠂⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠏⠊⠉⠥⠇⠜⠀⠎⠽⠍⠃⠕⠇⠠⠤⠃⠇⠁⠉⠅⠀⠜⠍⠃⠯⠎⠀⠺⠕⠗⠝⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠓⠊⠃⠊⠞⠀⠕⠏⠏⠕⠎⠊⠰⠝⠀⠞⠕⠀⠹⠀⠠⠝⠁⠰⠝⠄⠎⠀⠔⠧⠕⠇⠧⠑⠰⠞⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠧⠊⠑⠞⠝⠁⠍⠠⠤⠺⠁⠎⠀⠎⠬⠇⠫⠀⠳⠀⠿⠀⠏⠗⠕⠓⠊⠃⠊⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠉⠇⠑⠜⠇⠽⠂⠀⠮⠀⠏⠗⠕⠓⠊⠃⠊⠰⠝⠀⠷⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠷⠀⠐⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠏⠊⠉⠥⠇⠜⠀⠕⠏⠔⠊⠕⠝⠂⠀⠁⠞⠀⠇⠂⠌⠀⠾⠳⠞⠀⠑⠧⠊⠙⠰⠑⠀⠞⠀⠭⠀⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠑⠉⠀⠞⠕⠀⠁⠧⠕⠊⠙⠀⠍⠁⠞⠻⠊⠁⠇⠀⠯⠀⠎⠥⠃⠌⠁⠝⠞⠊⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠻⠋⠻⠰⠑⠀⠾⠀⠎⠡⠕⠕⠇⠐⠺⠀⠕⠗⠀⠲⠉⠊⠏⠇⠔⠑⠂⠀⠊⠎⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠌⠊⠞⠥⠰⠝⠁⠇⠇⠽⠀⠏⠻⠍⠊⠎⠎⠊⠃⠇⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠔⠀⠳⠗⠀⠎⠽⠌⠑⠍⠂⠀⠌⠁⠞⠑⠤⠕⠏⠻⠁⠞⠫⠀⠎⠡⠕⠕⠇⠎⠀⠍⠁⠽⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠀⠢⠉⠇⠁⠧⠑⠎⠀⠷⠀⠞⠕⠞⠁⠇⠊⠞⠜⠊⠁⠝⠊⠎⠍⠲⠀⠠⠎⠡⠕⠕⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠋⠊⠉⠊⠁⠇⠎⠀⠙⠀⠝⠀⠏⠕⠎⠎⠑⠎⠎⠀⠁⠃⠎⠕⠇⠥⠞⠑⠀⠁⠥⠹⠕⠗⠰⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠧⠻⠀⠸⠮⠀⠌⠥⠙⠢⠞⠎⠲⠀⠠⠌⠥⠙⠢⠞⠎⠀⠔⠀⠎⠡⠕⠕⠇⠀⠵⠀⠺⠑⠇⠇⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠳⠀⠷⠀⠎⠡⠕⠕⠇⠀⠜⠑⠀⠦⠏⠻⠎⠕⠝⠎⠴⠀⠐⠥⠀⠳⠗⠀⠠⠒⠌⠊⠞⠥⠰⠝⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠮⠽⠀⠜⠑⠀⠏⠕⠎⠎⠑⠎⠎⠫⠀⠷⠀⠋⠥⠝⠙⠁⠰⠞⠁⠇⠀⠐⠗⠎⠀⠱⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠌⠁⠞⠑⠀⠍⠌⠀⠗⠑⠎⠏⠑⠉⠞⠂⠀⠚⠀⠵⠀⠮⠽⠀⠮⠍⠧⠎⠀⠍⠌⠀⠗⠑⠎⠏⠑⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠕⠃⠇⠊⠛⠁⠰⠝⠎⠀⠞⠕⠀⠮⠀⠠⠌⠁⠞⠑⠲⠀⠠⠔⠀⠳⠗⠀⠎⠽⠌⠑⠍⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠥⠙⠢⠞⠎⠀⠍⠁⠽⠀⠝⠀⠆⠀⠗⠑⠛⠜⠙⠫⠀⠵⠀⠉⠇⠕⠎⠫⠤⠉⠊⠗⠉⠥⠊⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠗⠑⠉⠊⠏⠊⠢⠞⠎⠀⠷⠀⠕⠝⠇⠽⠀⠞⠀⠱⠀⠮⠀⠠⠌⠁⠞⠑⠀⠡⠕⠕⠎⠑⠎⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠕⠍⠍⠥⠝⠊⠉⠁⠞⠑⠲⠀⠠⠮⠽⠀⠍⠁⠽⠀⠝⠀⠆⠀⠒⠋⠔⠫⠀⠞⠕⠀⠮⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠗⠑⠎⠨⠝⠀⠷⠀⠘⠹⠀⠎⠢⠞⠊⠰⠞⠎⠀⠞⠀⠜⠑⠀⠷⠋⠊⠉⠊⠁⠇⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠏⠏⠗⠕⠧⠫⠲⠀⠠⠔⠀⠮⠀⠁⠃⠎⠰⠑⠀⠷⠀⠁⠀⠎⠏⠑⠉⠊⠋⠊⠉⠀⠩⠪⠬⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠌⠊⠞⠥⠰⠝⠁⠇⠇⠽⠀⠧⠁⠇⠊⠙⠀⠗⠂⠎⠕⠝⠎⠀⠞⠕⠀⠗⠑⠛⠥⠇⠁⠞⠑⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠑⠑⠡⠂⠀⠌⠥⠙⠢⠞⠎⠀⠜⠑⠀⠢⠞⠊⠞⠇⠫⠀⠞⠕⠀⠋⠗⠑⠫⠕⠍⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠗⠑⠎⠨⠝⠀⠷⠀⠸⠮⠀⠧⠊⠑⠺⠎⠲⠀⠠⠵⠀⠠⠚⠥⠙⠛⠑⠀⠠⠛⠑⠺⠔⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠏⠂⠅⠬⠀⠿⠀⠮⠀⠠⠋⠊⠋⠹⠀⠠⠉⠊⠗⠉⠥⠊⠞⠂⠀⠎⠙⠂⠀⠎⠡⠕⠕⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠋⠊⠉⠊⠁⠇⠎⠀⠸⠉⠀⠎⠥⠏⠏⠗⠑⠎⠎⠀⠦⠑⠭⠏⠗⠑⠎⠨⠝⠎⠀⠷⠀⠋⠑⠑⠇⠬⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠾⠀⠱⠀⠮⠽⠀⠙⠀⠝⠀⠺⠊⠩⠀⠞⠕⠀⠒⠞⠢⠙⠲⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠀⠲⠲⠲⠀⠠⠐⠥⠀⠳⠗⠀⠠⠒⠌⠊⠞⠥⠰⠝⠂⠀⠋⠗⠑⠑⠀⠎⠏⠑⠑⠡⠀⠊⠎⠀⠝<br>
+⠁⠀⠐⠗⠀⠞⠀⠊⠎⠀⠛⠊⠧⠢⠀⠕⠝⠇⠽⠀⠞⠕⠀⠆⠀⠎⠀⠉⠊⠗⠉⠥⠍⠎⠉⠗⠊⠃⠫<br>
+⠞⠀⠭⠀⠑⠭⠊⠌⠎⠀⠔⠀⠏⠗⠔⠉⠊⠏⠇⠑⠀⠃⠀⠝⠀⠔⠀⠋⠁⠉⠞⠲⠀⠠⠋⠗⠑⠫⠕⠍<br>
+⠷⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠺⠙⠀⠝⠀⠞⠗⠥⠇⠽⠀⠑⠭⠊⠌⠀⠊⠋⠀⠮⠀⠐⠗⠀⠉⠙⠀⠆<br>
+⠑⠭⠻⠉⠊⠎⠫⠀⠕⠝⠇⠽⠀⠔⠀⠁⠝⠀⠜⠑⠁⠀⠞⠀⠁⠀⠆⠝⠑⠧⠕⠇⠢⠞<br>
+⠛⠕⠧⠻⠝⠰⠞⠀⠓⠁⠎⠀⠏⠗⠕⠧⠊⠙⠫⠀⠵⠀⠁⠀⠎⠁⠋⠑⠀⠓⠁⠧⠢⠀⠿<br>
+⠉⠗⠁⠉⠅⠏⠕⠞⠎⠲⠀⠠⠮⠀⠠⠒⠌⠊⠞⠥⠰⠝⠀⠎⠁⠽⠎⠀⠞⠀⠠⠒⠛⠗⠑⠎⠎<br>
+⠐⠣⠯⠀⠮⠀⠠⠌⠁⠞⠑⠎⠐⠜⠀⠍⠁⠽⠀⠝⠀⠁⠃⠗⠊⠙⠛⠑⠀⠮⠀⠐⠗⠀⠞⠕<br>
+⠋⠗⠑⠑⠀⠎⠏⠑⠑⠡⠲⠀⠠⠹⠀⠏⠗⠕⠧⠊⠨⠝⠀⠍⠂⠝⠎⠀⠱⠁⠞⠀⠭⠀⠎⠁⠽⠎⠲<br>
+⠠⠺⠑⠀⠏⠗⠕⠏⠻⠇⠽⠀⠗⠂⠙⠀⠭⠀⠞⠕⠀⠏⠻⠍⠊⠞⠀⠗⠂⠎⠕⠝⠁⠃⠇⠑<br>
+⠗⠑⠛⠥⠇⠁⠰⠝⠀⠷⠀⠎⠏⠑⠑⠡⠤⠒⠝⠑⠉⠞⠫⠀⠁⠉⠞⠊⠧⠊⠞⠊⠑⠎⠀⠔<br>
+⠉⠜⠑⠰⠇⠇⠽⠀⠗⠑⠌⠗⠊⠉⠞⠫⠀⠉⠊⠗⠉⠥⠍⠌⠨⠑⠎⠲⠀⠠⠃⠀⠺⠑⠀⠙⠀⠝<br>
+⠒⠋⠔⠑⠀⠮⠀⠏⠻⠍⠊⠎⠎⠊⠃⠇⠑⠀⠑⠭⠻⠉⠊⠎⠑⠀⠷⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞<br>
+⠐⠗⠎⠀⠞⠕⠀⠁⠀⠞⠑⠇⠑⠏⠓⠐⠕⠀⠃⠕⠕⠹⠀⠕⠗⠀⠮⠀⠋⠳⠗⠀⠉⠕⠗⠝⠻⠎⠀⠷<br>
+⠁⠀⠏⠁⠍⠏⠓⠇⠑⠞⠂⠀⠕⠗⠀⠞⠕⠀⠎⠥⠏⠻⠧⠊⠎⠫⠀⠯⠀⠕⠗⠙⠁⠔⠫<br>
+⠲⠉⠥⠎⠨⠝⠀⠔⠀⠁⠀⠎⠡⠕⠕⠇⠀⠉⠇⠁⠎⠎⠗⠕⠕⠍⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠊⠋⠀⠁⠀⠗⠑⠛⠥⠇⠁⠰⠝⠀⠶⠀⠁⠙⠕⠏⠞⠫⠀⠃⠽⠀⠎⠡⠕⠕⠇⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠋⠊⠉⠊⠁⠇⠎⠀⠿⠃⠊⠙⠙⠬⠀⠲⠉⠥⠎⠨⠝⠀⠷⠀⠮⠀⠠⠧⠊⠑⠞⠝⠁⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠋⠇⠊⠉⠞⠂⠀⠕⠗⠀⠮⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠃⠽⠀⠁⠝⠽⠀⠌⠥⠙⠢⠞⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠏⠏⠕⠎⠊⠰⠝⠀⠞⠕⠀⠭⠀⠁⠝⠽⠐⠱⠀⠕⠝⠀⠎⠡⠕⠕⠇⠀⠏⠗⠕⠏⠻⠞⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠉⠑⠏⠞⠀⠵⠀⠐⠏⠀⠷⠀⠁⠀⠏⠗⠑⠎⠉⠗⠊⠃⠫⠀⠉⠇⠁⠎⠎⠗⠕⠕⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠻⠉⠊⠎⠑⠂⠀⠭⠀⠺⠙⠀⠆⠀⠕⠃⠧⠊⠳⠎⠀⠞⠀⠮⠀⠗⠑⠛⠥⠇⠁⠰⠝⠀⠺⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠕⠇⠁⠞⠑⠀⠮⠀⠒⠌⠊⠞⠥⠰⠝⠁⠇⠀⠐⠗⠎⠀⠷⠀⠌⠥⠙⠢⠞⠎⠂⠀⠁⠞⠀⠇⠂⠌<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠋⠀⠭⠀⠉⠙⠀⠝⠀⠆⠀⠚⠥⠌⠊⠋⠊⠫⠀⠃⠽⠀⠁⠀⠩⠪⠬⠀⠞⠀⠮⠀⠌⠥⠙⠢⠞⠎⠄<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠉⠞⠊⠧⠊⠞⠊⠑⠎⠀⠺⠙⠀⠍⠁⠞⠻⠊⠁⠇⠇⠽⠀⠯⠀⠎⠥⠃⠌⠁⠝⠞⠊⠁⠇⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠗⠥⠏⠞⠀⠮⠀⠐⠺⠀⠯⠀⠲⠉⠊⠏⠇⠔⠑⠀⠷⠀⠮⠀⠎⠡⠕⠕⠇⠀⠲⠲⠲⠀⠠⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠊⠗⠉⠥⠍⠌⠨⠑⠎⠀⠷⠀⠮⠀⠏⠗⠑⠎⠢⠞⠀⠉⠁⠎⠑⠂⠀⠮⠀⠏⠗⠕⠓⠊⠃⠊⠰⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠮⠀⠎⠊⠇⠢⠞⠂⠀⠏⠁⠎⠎⠊⠧⠑⠀⠦⠺⠊⠞⠰⠎⠀⠷⠀⠮⠀⠜⠍⠃⠯⠎⠂⠴⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠕⠀⠷⠀⠮⠀⠡⠝⠀⠉⠁⠇⠇⠫⠀⠭⠂⠀⠊⠎⠀⠝⠕⠀⠇⠑⠎⠎⠀⠷⠋⠢⠎⠊⠧⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠒⠌⠊⠞⠥⠰⠝⠄⠎⠀⠛⠥⠜⠁⠝⠞⠑⠑⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠵⠀⠺⠑⠀⠓⠀⠲⠉⠥⠎⠎⠫⠂⠀⠮⠀⠗⠑⠉⠕⠗⠙⠀⠙⠕⠑⠎⠀⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠙⠑⠍⠕⠝⠌⠗⠁⠞⠑⠀⠁⠝⠽⠀⠋⠁⠉⠞⠎⠀⠱⠀⠍⠊⠣⠞⠀⠗⠂⠎⠕⠝⠁⠃⠇⠽⠀⠓<br>
+</div><p></p>
+<p></p><div class="braille">⠇⠫⠀⠎⠡⠕⠕⠇⠀⠁⠥⠹⠕⠗⠊⠞⠊⠑⠎⠀⠞⠕⠀⠿⠑⠉⠁⠌⠀⠎⠥⠃⠌⠁⠝⠞⠊⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠗⠥⠏⠰⠝⠀⠷⠀⠕⠗⠀⠍⠁⠞⠻⠊⠁⠇⠀⠔⠞⠻⠋⠻⠰⠑⠀⠾⠀⠎⠡⠕⠕⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠉⠞⠊⠧⠊⠞⠊⠑⠎⠂⠀⠯⠀⠝⠕⠀⠲⠞⠥⠗⠃⠨⠑⠎⠀⠕⠗⠀⠲⠕⠗⠙⠻⠎⠀⠕⠝⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠕⠕⠇⠀⠏⠗⠑⠍⠊⠎⠑⠎⠀⠔⠀⠋⠁⠉⠞⠀⠕⠒⠥⠗⠗⠫⠲⠀⠠⠘⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠑⠞⠊⠰⠝⠻⠎⠀⠍⠻⠑⠇⠽⠀⠺⠢⠞⠀⠁⠃⠀⠸⠮⠀⠕⠗⠙⠁⠔⠫⠀⠗⠨⠙⠎⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠡⠕⠕⠇⠲⠀⠠⠸⠮⠀⠙⠑⠧⠊⠁⠰⠝⠀⠒⠎⠊⠌⠫⠀⠕⠝⠇⠽⠀⠔⠀⠺⠑⠜⠬⠀⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠸⠮⠀⠎⠇⠑⠑⠧⠑⠀⠁⠀⠃⠯⠀⠷⠀⠃⠇⠁⠉⠅⠀⠉⠇⠕⠹⠂⠀⠝⠀⠍⠀⠹⠁⠝⠀⠞⠺⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠡⠑⠎⠀⠺⠊⠙⠑⠲⠀⠠⠮⠽⠀⠺⠕⠗⠑⠀⠭⠀⠞⠕⠀⠑⠭⠓⠊⠃⠊⠞⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠁⠏⠏⠗⠕⠧⠁⠇⠀⠷⠀⠮⠀⠠⠧⠊⠑⠞⠝⠁⠍⠀⠓⠕⠌⠊⠇⠊⠞⠊⠑⠎⠀⠯⠀⠸⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠙⠧⠕⠉⠁⠉⠽⠀⠷⠀⠁⠀⠞⠗⠥⠉⠑⠂⠀⠞⠕⠀⠍⠁⠅⠑⠀⠸⠮⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠊⠑⠺⠎⠀⠐⠅⠝⠂⠀⠯⠂⠀⠃⠽⠀⠸⠮⠀⠑⠭⠁⠍⠏⠇⠑⠂⠀⠞⠕⠀⠔⠋⠇⠥⠰⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠮⠗⠎⠀⠞⠕⠀⠁⠙⠕⠏⠞⠀⠮⠍⠲⠀⠠⠮⠽⠀⠝⠑⠊⠀⠔⠞⠻⠗⠥⠏⠞⠫⠀⠎⠡⠕⠕⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠉⠞⠊⠧⠊⠞⠊⠑⠎⠀⠝⠕⠗⠀⠎⠐⠳⠀⠞⠕⠀⠔⠞⠗⠥⠙⠑⠀⠔⠀⠮⠀⠎⠡⠕⠕⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠖⠁⠊⠗⠎⠀⠕⠗⠀⠮⠀⠇⠊⠧⠑⠎⠀⠷⠀⠕⠮⠗⠎⠲⠀⠠⠮⠽⠀⠉⠁⠥⠎⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠲⠉⠥⠎⠨⠝⠀⠳⠞⠎⠊⠙⠑⠀⠷⠀⠮⠀⠉⠇⠁⠎⠎⠗⠕⠕⠍⠎⠂⠀⠃⠀⠝⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠻⠋⠻⠰⠑⠀⠾⠀⠐⠺⠀⠯⠀⠝⠕⠀⠲⠕⠗⠙⠻⠲⠀⠠⠔⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠊⠗⠉⠥⠍⠌⠨⠑⠎⠂⠀⠳⠗⠀⠠⠒⠌⠊⠞⠥⠰⠝⠀⠙⠕⠑⠎⠀⠝⠀⠏⠻⠍⠊⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠋⠊⠉⠊⠁⠇⠎⠀⠷⠀⠮⠀⠠⠌⠁⠞⠑⠀⠞⠕⠀⠙⠢⠽⠀⠸⠮⠀⠿⠍⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠭⠏⠗⠑⠎⠨⠝⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(1381)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_e_tinker_v_des_moines.brl', ',t9k] ;v4 ,des ,mo9es~  ,no au?or~  ,9 ! #aifi case ,t9k] ;v4 ,des ,mo9es1~! ,supreme ,c\\rt he&gt;d &gt;gu;ts reg&gt;d+~public s*ool /ud5ts\' &quot;r to free spee*~:ile att5d+ s*ool4 ,! ,des ,mo9es1~,i[a1 hi&lt; s*ool le&gt;n$ ( ! /ud5ts\' 9t5t~to we&gt; black &gt;mb&amp;s prote/+ ,u4,s4~milit&gt;y 9volve;t 9 ,vietnam4 ,s*ool~(ficials dcld t any&quot;o we&gt;+ a black &gt;mb&amp;~wd 2 susp5d$ f s*ool until !y return$~)\\t ! &gt;mb&amp;4 ,! /ud5ts *ose to &gt;rive at~s*ool on ,decemb] #afth1 #aife we&gt;+ !~black &gt;mb&amp;s &amp; 7 susp5d$2 !y 7 n all[$ to~att5d s*ool f t date until ! 5d ( t]m at~! holi&quot;d br1k4 ,! /ud5ts _h 9t5d$ to~/op we&gt;+ ! &gt;mb&amp;s on ,new ,ye&gt;\'s ,&quot;d &amp; 7~3sequ5tly all[$ to return to s*ool once~classes resum$ 9 ,janu&gt;y4~  ,! /ud5ts &amp; _! p&gt;5ts s&quot;\\ 8nom9al~damages0 f ! s*ools &amp; want$ an 9junc;n~ag/ ! s*ool 4trict sett+ s* regula;ns 9~! future4 ,! ,4trict ,c\\rt 4miss$ _!~compla9t1 /at+ t ! ,s*ool ,bo&gt;d _h ! p[]~to make s* rules2 ^u app1l1 ! ,c\\rt (~,app1ls 0 equally divid$ on !         ~&gt;gu;ts ( s*ools\' au?or;y v]sus free~spee*1 s ! case 0 s5t to ! ,supreme~,c\\rt4~  ,af he&gt;+ &gt;gu;ts1 ,ju/ice ,=tas report$~! major;y op9ion ( ! ,c\\rt3~  ,f/ ,am5d;t &quot;rs1 appli$ 9 li&lt;t ( !~special &quot;*i/ics ( ! s*ool 5viron;t1 &gt;e~available to t1*]s &amp; /ud5ts4 ,x c h&gt;dly~2 &gt;gu$ t ei /ud5ts or t1*]s %$ _!~3/itu;nal &quot;rs to fre$om ( spee* or~expres.n at ! s*oolh\\se gate4 ,? has be5~! unmi/akable hold+ ( ? ,c\\rt = alm #ej~ye&gt;s 444 ~  ,! problem pos$ by ! pres5t case does~n relate to regula;n ( ! l5g? ( skirts~or ! type ( clo?+1 .&lt;#ejh.&gt; to hair~/yle1 or deport;t 444 ,x does n 3c]n~a7ressive1 4ruptive ac;n or ev5 gr\\p~demon/ra;ns4 ,\\r problem 9volves direct1~prim&gt;y ,f/ ,am5d;t &quot;rs ak9 to 8pure~spee*40~  ,! s*ool (ficials bann$ &amp; s&quot;\\ to puni%~peti;n]s = a sil5t1 passive expres.n (~op9ion1 una3ompani$ by any 4ord] or~4turb.e on ! &quot;p ( peti;n]s4 ,&quot;! is    ~&quot;h no evid;e :at&quot;e ( peti;n]s\' 9t]f];e1~actual or nasc5t1 ) ! s*ools\' &quot;w or (~colli.n ) ! &quot;rs ( o!r /ud5ts to 2 secure~&amp; to 2 let al&quot;o4 ,acly1 ? case does n~3c]n spee* or ac;n t 9trudes ^u ! &quot;w ( !~s*ools or ! &quot;rs ( o!r /ud5ts4~  ,only a few ( ! #ah1jjj /ud5ts 9 !~s*ool sy/em wore ! black &gt;mb&amp;s4 ,only~five /ud5ts 7 susp5d$ = we&gt;+ !m4 ,&quot;! is~no 9dica;n t ! &quot;w ( ! s*ools or any~class 0 4rupt$4 ,\\tside ! classrooms1 a~few /ud5ts made ho/ile rem&gt;ks to ! *n~we&gt;+ &gt;mb&amp;s1 b &quot;! 7 no ?r1ts or acts (~viol;e on s*ool premises 444 ,9 ord] = !~,/ate 9 ! p]son ( s*ool (ficials to~ju/ify prohibi;n ( a &quot;picul&gt; expres.n (~op9ion1 x m/ 2 able to %[ t xs ac;n 0~caus$ by &quot;s?+ m ?an a m]e desire to~avoid ! 4com=t &amp; unpl1sant;s t alw~a3ompany an unpopul&gt; viewpo9t4 ,c]ta9ly~&quot;: &quot;! is no f9d+ &amp; no %[+ t 5gag+ 9 !~=bidd5 3duct wd 8mat]ially &amp;~sub/antially 9t]f]e ) ! require;ts (~appropriate 4cipl9e 9 ! op]a;n ( !~s*ool10 ! prohibi;n _c 2 su/a9$4~  ,9 ! pres5t case1 ! ,4trict ,c\\rt made~no s* f9d+1 &amp; \\r 9dep5d5t exam9a;n ( !~record fails to yield evid;e t ! s*ool~au?orities _h r1son to anticipate t !~we&gt;+ ( ! &gt;mb&amp;s wd sub/antially 9t]f]e )~! &quot;w ( ! s*ool or imp+e ^u ! &quot;rs ( o!r~/ud5ts4 ,ev5 an (ficial memor&amp;um prep&gt;$~af ! susp5.n t li/$ ! r1sons = ! ban on~we&gt;+ ! &gt;mb&amp;s made no ref];e to !~anticipa;n ( s* 4rup;n4~  ,on ! 3tr&gt;y1 ! ac;n ( ! s*ool~au?orities appe&gt;s to h be5 bas$ ^u an~urg5t wi% to avoid ! 3trov]sy : mi&lt;t~result f ! expres.n1 ev5 by ! sil5t~symbol ( &gt;mb&amp;s1 ( opposi;n to ? ,na;n\'s~&quot;p 9 ! 3flagra;n 9 ,vietnam4 ,x is~rev1l+1 9 ? respect1 t ! meet+ at : !~s*ool pr9cipals decid$ to issue ! 3te/$~regula;n 0 call$ 9 response to a /ud5t\'s~/ate;t to ! j\\rnalism t1*] 9 &quot;o ( !~s*ools t he want$ to write an &gt;ticle on~,vietnam &amp; h x publi%$ 9 ! s*ool pap]4~  ,x is al relevant t ! s*ool au?orities~did n purport to prohibit ! we&gt;+ ( all~symbols ( political or 3trov]sial     ~signific.e4 ,! record %[s t /ud5ts 9 &quot;s~( ! s*ools wore buttons relat+ to na;nal~political campaigns1 &amp; &quot;s ev5 wore !~,iron ,cross1 tradi;nally a symbol (~,nazism4 ,! ord] prohibit+ ! we&gt;+ (~&gt;mb&amp;s did n ext5d to ^!4 ,9/1d1 a~&quot;picul&gt; symbol,-black &gt;mb&amp;s worn to~exhibit opposi;n to ? ,na;n\'s 9volve;t 9~,vietnam,-was s+l$ \\ = prohibi;n4~,cle&gt;ly1 ! prohibi;n ( expres.n ( &quot;o~&quot;picul&gt; op9ion1 at l1/ )\\t evid;e t x is~nec to avoid mat]ial &amp; sub/antial~9t]f];e ) s*ool&quot;w or 4cipl9e1 is n~3/itu;nally p]missible4~  ,9 \\r sy/em1 /ate-op]at$ s*ools may n~2 5claves ( totalit&gt;ianism4 ,s*ool~(ficials d n possess absolute au?or;y~ov] _! /ud5ts4 ,/ud5ts 9 s*ool z well z~\\ ( s*ool &gt;e 8p]sons0 &quot;u \\r ,3/itu;n4~,!y &gt;e possess$ ( funda;tal &quot;rs : !~,/ate m/ respect1 j z !y !mvs m/ respect~_! obliga;ns to ! ,/ate4 ,9 \\r sy/em1~/ud5ts may n 2 reg&gt;d$ z clos$-circuit~recipi5ts ( only t : ! ,/ate *ooses to~communicate4 ,!y may n 2 3f9$ to !    ~expres.n ( ^? s5ti;ts t &gt;e (ficially~approv$4 ,9 ! abs;e ( a specific %[+ (~3/itu;nally valid r1sons to regulate _!~spee*1 /ud5ts &gt;e 5titl$ to fre$om (~expres.n ( _! views4 ,z ,judge ,gew91~sp1k+ = ! ,fif? ,circuit1 sd1 s*ool~(ficials _c suppress 8expres.ns ( feel+s~) : !y d n wi% to 3t5d40~   444 ,&quot;u \\r ,3/itu;n1 free spee* is n a &quot;r t is giv5 only to 2 s circumscrib$ t x exi/s 9 pr9ciple b n 9 fact4 ,fre$om ( expres.n wd n truly exi/ if ! &quot;r cd 2 ex]cis$ only 9 an &gt;ea t a 2nevol5t gov]n;t has provid$ z a safe hav5 = crackpots4 ,! ,3/itu;n says t ,3gress &quot;&lt;&amp; ! ,/ates&quot;&gt; may n abridge ! &quot;r to free spee*4 ,? provi.n m1ns :at x says4 ,we prop]ly r1d x to p]mit r1sonable regula;n ( spee*-3nect$ activities 9 c&gt;e;lly re/rict$ circum/.es4 ,b we d n 3f9e ! p]missible ex]cise ( ,f/ ,am5d;t &quot;rs to a teleph&quot;o boo? or ! f\\r corn]s ( a pamphlet1 or to sup]vis$ &amp; orda9$ 4cus.n 9 a s*ool classroom4~  ,if a regula;n 7 adopt$ by s*ool    ~(ficials =bidd+ 4cus.n ( ! ,vietnam~3flict1 or ! expres.n by any /ud5t (~opposi;n to x any&quot;: on s*ool prop]ty~except z &quot;p ( a prescrib$ classroom~ex]cise1 x wd 2 obvi\\s t ! regula;n wd~violate ! 3/itu;nal &quot;rs ( /ud5ts1 at l1/~if x cd n 2 ju/ifi$ by a %[+ t ! /ud5ts\'~activities wd mat]ially &amp; sub/antially~4rupt ! &quot;w &amp; 4cipl9e ( ! s*ool 444 ,9 !~circum/.es ( ! pres5t case1 ! prohibi;n~( ! sil5t1 passive 8wit;s ( ! &gt;mb&amp;s10 z~&quot;o ( ! *n call$ x1 is no less (f5sive to~! ,3/itu;n\'s gu&gt;antees4~  ,z we h 4cuss$1 ! record does n~demon/rate any facts : mi&lt;t r1sonably h~l$ s*ool au?orities to =eca/ sub/antial~4rup;n ( or mat]ial 9t]f];e ) s*ool~activities1 &amp; no 4turb.es or 4ord]s on !~s*ool premises 9 fact o3urr$4 ,^!~peti;n]s m]ely w5t ab _! orda9$ r.ds 9~s*ool4 ,_! devia;n 3si/$ only 9 we&gt;+ on~_! sleeve a b&amp; ( black clo?1 n m ?an two~9*es wide4 ,!y wore x to exhibit _!~4approval ( ! ,vietnam ho/ilities &amp; _!~advocacy ( a truce1 to make _!        ~views &quot;kn1 &amp;1 by _! example1 to 9flu;e~o!rs to adopt !m4 ,!y nei 9t]rupt$ s*ool~activities nor s&quot;\\ to 9trude 9 ! s*ool~a6airs or ! lives ( o!rs4 ,!y caus$~4cus.n \\tside ( ! classrooms1 b no~9t]f];e ) &quot;w &amp; no 4ord]4 ,9 !~circum/.es1 \\r ,3/itu;n does n p]mit~(ficials ( ! ,/ate to d5y _! =m (~expres.n4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('11_lp_assessment_e_tinker_v_des_moines.txt', 'Tinker v. Des Moines~  No author~  In the 1969 case Tinker v. Des Moines, the Supreme Court heard arguments regarding public school students\' right to free speech while attending school.  The Des Moines, Iowa, high school learned of the students\' intent to wear black armbands protesting U.S. military involvement in Vietnam.  School officials declared that anyone wearing a black armband would be suspended from school until they returned without the armband.  The students chose to arrive at school on December 16th, 1965 wearing the black armbands and were suspended; they were not allowed to attend school from that date until the end of term at the holiday break.  The students had intended to stop wearing the armbands on New Year\'s Day and were consequently allowed to return to school once classes resumed in January.~  The students and their parents sought &quot;nominal damages&quot; from the schools and wanted an injunction against the school district setting such regulations in the future.  The District Court dismissed their complaint, stating that the School Board had the power to make such rules; upon appeal, the Court of Appeals was equally divided on the arguments of schools\' authority versus free speech, so the case was sent to the Supreme Court.~  After hearing arguments, Justice Fortas reported the majority opinion of the Court:~  First Amendment rights, applied in light of the special characteristics of the school environment, are available to teachers and students. It can hardly be argued that either students or teachers shed their constitutional rights to freedom of speech or expression at the schoolhouse gate. This has been the unmistakable holding of this Court for almost 50 years...~  The problem posed by the present case does not relate to regulation of the length of skirts or the type of clothing, [508] to hair style, or deportment...It does not concern aggressive, disruptive action or even group demonstrations. Our problem involves direct, primary First Amendment rights akin to &quot;pure speech.&quot;~  The school officials banned and sought to punish petitioners for a silent, passive expression of opinion, unaccompanied by any disorder or disturbance on the part of petitioners. There is here no evidence whatever of petitioners\' interference, actual or nascent, with the schools\' work or of collision with the rights of other students to be secure and to be let alone. Accordingly, this case does not concern speech or action that intrudes upon the work of the schools or the rights of other students.~  Only a few of the 18,000 students in the school system wore the black armbands. Only five students were suspended for wearing them. There is no indication that the work of the schools or any class was disrupted. Outside the classrooms, a few students made hostile remarks to the children wearing armbands, but there were no threats or acts of violence on school premises…In order for the State in the person of school officials to justify prohibition of a particular expression of opinion, it must be able to show that its action was caused by something more than a mere desire to avoid the discomfort and unpleasantness that always accompany an unpopular viewpoint. Certainly where there is no finding and no showing that engaging in the forbidden conduct would &quot;materially and substantially interfere with the requirements of appropriate discipline in the operation of the school,&quot; the prohibition cannot be sustained. ~  In the present case, the District Court made no such finding, and our independent examination of the record fails to yield evidence that the school authorities had reason to anticipate that the wearing of the armbands would substantially interfere with the work of the school or impinge upon the rights of other students. Even an official memorandum prepared after the suspension that listed the reasons for the ban on wearing the armbands made no reference to the anticipation of such disruption.~  On the contrary, the action of the school authorities appears to have been based upon an urgent wish to avoid the controversy which might result from the expression, even by the silent symbol of armbands, of opposition to this Nation\'s part in the conflagration in Vietnam.  It is revealing, in this respect, that the meeting at which the school principals decided to issue the contested regulation was called in response to a student\'s statement to the journalism teacher in one of the schools that he wanted to write an article on Vietnam and have it published in the school paper. ~  It is also relevant that the school authorities did not purport to prohibit the wearing of all symbols of political or controversial significance. The record shows that students in some of the schools wore buttons relating to national political campaigns, and some even wore the Iron Cross, traditionally a symbol of Nazism. The order prohibiting the wearing of armbands did not extend to these. Instead, a particular symbol—black armbands worn to exhibit opposition to this Nation\'s involvement in Vietnam—was singled out for prohibition. Clearly, the prohibition of expression of one particular opinion, at least without evidence that it is necessary to avoid material and substantial interference with schoolwork or discipline, is not constitutionally permissible.~  In our system, state-operated schools may not be enclaves of totalitarianism. School officials do not possess absolute authority over their students. Students in school as well as out of school are &quot;persons&quot; under our Constitution. They are possessed of fundamental rights which the State must respect, just as they themselves must respect their obligations to the State. In our system, students may not be regarded as closed-circuit recipients of only that which the State chooses to communicate. They may not be confined to the expression of those sentiments that are officially approved. In the absence of a specific showing of constitutionally valid reasons to regulate their speech, students are entitled to freedom of expression of their views. As Judge Gewin, speaking for the Fifth Circuit, said, school officials cannot suppress &quot;expressions of feelings with which they do not wish to contend.&quot; ~   …Under our Constitution, free speech is not a right that is given only to be so circumscribed that it exists in principle but not in fact. Freedom of expression would not truly exist if the right could be exercised only in an area that a benevolent government has provided as a safe haven for crackpots. The Constitution says that Congress (and the States) may not abridge the right to free speech. This provision means what it says. We properly read it to permit reasonable regulation of speech-connected activities in carefully restricted circumstances. But we do not confine the permissible exercise of First Amendment rights to a telephone booth or the four corners of a pamphlet, or to supervised and ordained discussion in a school classroom.~  If a regulation were adopted by school officials forbidding discussion of the Vietnam conflict, or the expression by any student of opposition to it anywhere on school property except as part of a prescribed classroom exercise, it would be obvious that the regulation would violate the constitutional rights of students, at least if it could not be justified by a showing that the students\' activities would materially and substantially disrupt the work and discipline of the school…In the circumstances of the present case, the prohibition of the silent, passive &quot;witness of the armbands,&quot; as one of the children called it, is no less offensive to the Constitution\'s guarantees.~  As we have discussed, the record does not demonstrate any facts which might reasonably have led school authorities to forecast substantial disruption of or material interference with school activities, and no disturbances or disorders on the school premises in fact occurred. These petitioners merely went about their ordained rounds in school. Their deviation consisted only in wearing on their sleeve a band of black cloth, not more than two inches wide. They wore it to exhibit their disapproval of the Vietnam hostilities and their advocacy of a truce, to make their views known, and, by their example, to influence others to adopt them. They neither interrupted school activities nor sought to intrude in the school affairs or the lives of others. They caused discussion outside of the classrooms, but no interference with work and no disorder. In the circumstances, our Constitution does not permit officials of the State to deny their form of expression.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>Tinker v. Des Moines</p><p style="text-indent: 1.5em;">  No author</p><p style="text-indent: 1.5em;">  In the 1969 case Tinker v. Des Moines, the Supreme Court heard arguments regarding public school students' right to free speech while attending school.  The Des Moines, Iowa, high school learned of the students' intent to wear black armbands protesting U.S. military involvement in Vietnam.  School officials declared that anyone wearing a black armband would be suspended from school until they returned without the armband.  The students chose to arrive at school on December 16th, 1965 wearing the black armbands and were suspended; they were not allowed to attend school from that date until the end of term at the holiday break.  The students had intended to stop wearing the armbands on New Year's Day and were consequently allowed to return to school once classes resumed in January.</p><p style="text-indent: 1.5em;">  The students and their parents sought "nominal damages" from the schools and wanted an injunction against the school district setting such regulations in the future.  The District Court dismissed their complaint, stating that the School Board had the power to make such rules; upon appeal, the Court of Appeals was equally divided on the arguments of schools' authority versus free speech, so the case was sent to the Supreme Court.</p><p style="text-indent: 1.5em;">  After hearing arguments, Justice Fortas reported the majority opinion of the Court:</p><p style="text-indent: 1.5em;">  First Amendment rights, applied in light of the special characteristics of the school environment, are available to teachers and students. It can hardly be argued that either students or teachers shed their constitutional rights to freedom of speech or expression at the schoolhouse gate. This has been the unmistakable holding of this Court for almost 50 years...</p><p style="text-indent: 1.5em;">  The problem posed by the present case does not relate to regulation of the length of skirts or the type of clothing, [508] to hair style, or deportment...It does not concern aggressive, disruptive action or even group demonstrations. Our problem involves direct, primary First Amendment rights akin to "pure speech."</p><p style="text-indent: 1.5em;">  The school officials banned and sought to punish petitioners for a silent, passive expression of opinion, unaccompanied by any disorder or disturbance on the part of petitioners. There is here no evidence whatever of petitioners' interference, actual or nascent, with the schools' work or of collision with the rights of other students to be secure and to be let alone. Accordingly, this case does not concern speech or action that intrudes upon the work of the schools or the rights of other students.</p><p style="text-indent: 1.5em;">  Only a few of the 18,000 students in the school system wore the black armbands. Only five students were suspended for wearing them. There is no indication that the work of the schools or any class was disrupted. Outside the classrooms, a few students made hostile remarks to the children wearing armbands, but there were no threats or acts of violence on school premises…In order for the State in the person of school officials to justify prohibition of a particular expression of opinion, it must be able to show that its action was caused by something more than a mere desire to avoid the discomfort and unpleasantness that always accompany an unpopular viewpoint. Certainly where there is no finding and no showing that engaging in the forbidden conduct would "materially and substantially interfere with the requirements of appropriate discipline in the operation of the school," the prohibition cannot be sustained. </p><p style="text-indent: 1.5em;">  In the present case, the District Court made no such finding, and our independent examination of the record fails to yield evidence that the school authorities had reason to anticipate that the wearing of the armbands would substantially interfere with the work of the school or impinge upon the rights of other students. Even an official memorandum prepared after the suspension that listed the reasons for the ban on wearing the armbands made no reference to the anticipation of such disruption.</p><p style="text-indent: 1.5em;">  On the contrary, the action of the school authorities appears to have been based upon an urgent wish to avoid the controversy which might result from the expression, even by the silent symbol of armbands, of opposition to this Nation's part in the conflagration in Vietnam.  It is revealing, in this respect, that the meeting at which the school principals decided to issue the contested regulation was called in response to a student's statement to the journalism teacher in one of the schools that he wanted to write an article on Vietnam and have it published in the school paper. </p><p style="text-indent: 1.5em;">  It is also relevant that the school authorities did not purport to prohibit the wearing of all symbols of political or controversial significance. The record shows that students in some of the schools wore buttons relating to national political campaigns, and some even wore the Iron Cross, traditionally a symbol of Nazism. The order prohibiting the wearing of armbands did not extend to these. Instead, a particular symbol—black armbands worn to exhibit opposition to this Nation's involvement in Vietnam—was singled out for prohibition. Clearly, the prohibition of expression of one particular opinion, at least without evidence that it is necessary to avoid material and substantial interference with schoolwork or discipline, is not constitutionally permissible.</p><p style="text-indent: 1.5em;">  In our system, state-operated schools may not be enclaves of totalitarianism. School officials do not possess absolute authority over their students. Students in school as well as out of school are "persons" under our Constitution. They are possessed of fundamental rights which the State must respect, just as they themselves must respect their obligations to the State. In our system, students may not be regarded as closed-circuit recipients of only that which the State chooses to communicate. They may not be confined to the expression of those sentiments that are officially approved. In the absence of a specific showing of constitutionally valid reasons to regulate their speech, students are entitled to freedom of expression of their views. As Judge Gewin, speaking for the Fifth Circuit, said, school officials cannot suppress "expressions of feelings with which they do not wish to contend." </p><p style="text-indent: 1.5em;">   …Under our Constitution, free speech is not a right that is given only to be so circumscribed that it exists in principle but not in fact. Freedom of expression would not truly exist if the right could be exercised only in an area that a benevolent government has provided as a safe haven for crackpots. The Constitution says that Congress (and the States) may not abridge the right to free speech. This provision means what it says. We properly read it to permit reasonable regulation of speech-connected activities in carefully restricted circumstances. But we do not confine the permissible exercise of First Amendment rights to a telephone booth or the four corners of a pamphlet, or to supervised and ordained discussion in a school classroom.</p><p style="text-indent: 1.5em;">  If a regulation were adopted by school officials forbidding discussion of the Vietnam conflict, or the expression by any student of opposition to it anywhere on school property except as part of a prescribed classroom exercise, it would be obvious that the regulation would violate the constitutional rights of students, at least if it could not be justified by a showing that the students' activities would materially and substantially disrupt the work and discipline of the school…In the circumstances of the present case, the prohibition of the silent, passive "witness of the armbands," as one of the children called it, is no less offensive to the Constitution's guarantees.</p><p style="text-indent: 1.5em;">  As we have discussed, the record does not demonstrate any facts which might reasonably have led school authorities to forecast substantial disruption of or material interference with school activities, and no disturbances or disorders on the school premises in fact occurred. These petitioners merely went about their ordained rounds in school. Their deviation consisted only in wearing on their sleeve a band of black cloth, not more than two inches wide. They wore it to exhibit their disapproval of the Vietnam hostilities and their advocacy of a truce, to make their views known, and, by their example, to influence others to adopt them. They neither interrupted school activities nor sought to intrude in the school affairs or the lives of others. They caused discussion outside of the classrooms, but no interference with work and no disorder. In the circumstances, our Constitution does not permit officials of the State to deny their form of expression.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/11_lp_assessment_e_tinker_v_des_moines">
+    <input type="hidden" name="_token" value="ram7diYOiekL5QZl7thJxij4mHPBdrSCSOIu4AYj" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/11_lp_assessment_e_tinker_v_des_moines";
+    var resetURL="/uebfa/practice/11_lp_assessment_e_tinker_v_des_moines";
+    window.onload = userScore;</script>
+
+
+<h2>Tinker v. Des Moines
+
+ATOS 11.90 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠞⠺⠕⠀⠉⠕⠍⠏⠑⠞⠬⠀⠇⠑⠛⠁⠇⠀⠒⠉⠑⠏⠞⠎⠀⠙⠊⠙⠀⠮<br>⠀⠠⠎⠥⠏⠗⠑⠍⠑⠀⠠⠉⠳⠗⠞⠀⠝⠑⠫⠀⠞⠕⠀⠞⠁⠅⠑⠀⠔⠞⠕<br>⠀⠒⠎⠊⠙⠻⠁⠰⠝⠀⠱⠢⠀⠓⠑⠜⠬⠀⠹⠀⠉⠁⠎⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠮⠀⠐⠗⠎⠀⠷⠀⠞⠂⠡⠻⠎⠀⠞⠕⠀⠒⠞⠗⠕⠇<br>⠀⠉⠥⠗⠗⠊⠉⠥⠇⠥⠍⠀⠯⠀⠮⠀⠐⠗⠀⠷⠀⠌⠥⠙⠢⠞⠎⠀⠞⠕<br>⠀⠁⠧⠕⠊⠙⠀⠕⠃⠎⠉⠢⠑⠀⠍⠁⠞⠻⠊⠁⠇⠎</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠮⠀⠐⠗⠀⠷⠀⠋⠗⠑⠑⠀⠎⠏⠑⠑⠡⠀⠯⠀⠮⠀⠐⠗⠀⠷<br>⠀⠎⠡⠕⠕⠇⠎⠀⠞⠕⠀⠍⠁⠅⠑⠀⠯⠀⠢⠿⠉⠑⠀⠆⠓⠁⠧⠊⠕⠗<br>⠀⠗⠥⠇⠑⠎</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠮⠀⠐⠗⠎⠀⠷⠀⠁⠙⠍⠔⠊⠌⠗⠁⠞⠕⠗⠎⠀⠞⠕⠀⠑⠭⠏⠗⠑⠎⠎<br>⠀⠸⠮⠀⠆⠇⠊⠑⠋⠎⠀⠯⠀⠮⠀⠐⠗⠀⠷⠀⠏⠜⠢⠞⠎⠀⠞⠕<br>⠀⠓⠕⠍⠑⠎⠡⠕⠕⠇</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠮⠀⠐⠗⠀⠞⠕⠀⠃⠑⠜⠀⠜⠍⠎⠀⠯⠀⠮⠀⠐⠗⠀⠞⠕<br>⠀⠏⠥⠃⠇⠊⠉⠀⠎⠁⠋⠑⠞⠽</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠎⠏⠑⠉⠊⠋⠊⠉⠀⠗⠂⠎⠕⠝⠬⠀⠇⠫⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑<br>⠀⠠⠉⠳⠗⠞⠀⠞⠕⠀⠎⠥⠏⠏⠕⠗⠞⠀⠮⠀⠌⠥⠙⠢⠞⠎⠄⠀⠐⠗⠎⠀⠔⠀⠹<br>⠀⠉⠁⠎⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠎⠡⠕⠕⠇⠎⠀⠜⠑⠀⠝⠀⠏⠻⠍⠊⠞⠞⠫⠀⠞⠕⠀⠒⠞⠗⠕⠇<br>⠀⠌⠥⠙⠢⠞⠀⠉⠇⠕⠹⠬⠀⠡⠕⠊⠉⠑⠎⠀⠐⠥⠀⠮⠀⠠⠥⠲⠠⠎⠲<br>⠀⠠⠒⠌⠊⠞⠥⠰⠝</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠮⠀⠌⠥⠙⠢⠞⠎⠀⠶⠀⠋⠀⠇⠪⠤⠔⠉⠕⠍⠑⠀⠋⠁⠍⠊⠇⠊⠑⠎⠀⠱<br>⠀⠸⠓⠀⠓⠊⠌⠕⠗⠊⠉⠁⠇⠇⠽⠀⠃⠑⠢⠀⠕⠏⠏⠗⠑⠎⠎⠫</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠎⠡⠕⠕⠇⠎⠀⠜⠑⠀⠮⠀⠞⠗⠁⠔⠬⠀⠛⠗⠨⠙⠀⠿<br>⠀⠚⠳⠗⠝⠁⠇⠊⠌⠊⠉⠀⠔⠞⠑⠛⠗⠰⠽</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠮⠀⠌⠥⠙⠢⠞⠎⠀⠶⠀⠝⠀⠲⠗⠥⠏⠞⠬⠀⠇⠑⠜⠝⠬⠀⠕⠗<br>⠀⠏⠥⠩⠬⠀⠸⠮⠀⠁⠛⠢⠙⠁⠀⠕⠝⠀⠕⠮⠗⠎</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠚⠥⠌⠊⠉⠑⠀⠠⠿⠞⠁⠎⠀⠍⠂⠝⠀⠱⠢⠀⠓⠑⠀⠎⠁⠽⠎⠂<br>⠀⠦⠠⠭⠀⠉⠀⠓⠜⠙⠇⠽⠀⠆⠀⠜⠛⠥⠫⠀⠞⠀⠑⠊⠀⠌⠥⠙⠢⠞⠎⠀⠕⠗⠀⠞⠂⠡⠻⠎<br>⠀⠩⠫⠀⠸⠮⠀⠒⠌⠊⠞⠥⠰⠝⠁⠇⠀⠐⠗⠎⠀⠞⠕⠀⠋⠗⠑⠫⠕⠍⠀⠷⠀⠎⠏⠑⠑⠡<br>⠀⠕⠗⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠁⠞⠀⠮⠀⠎⠡⠕⠕⠇⠓⠳⠎⠑⠀⠛⠁⠞⠑⠦⠴</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠮⠀⠠⠋⠌⠀⠠⠁⠍⠢⠙⠰⠞⠀⠙⠕⠑⠎⠀⠝⠀⠁⠏⠏⠇⠽⠀⠞⠕<br>⠀⠍⠔⠕⠗⠎⠀⠔⠀⠁⠀⠏⠥⠃⠇⠊⠉⠀⠎⠡⠕⠕⠇⠀⠎⠑⠞⠞⠬</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠕⠝⠇⠽⠀⠎⠡⠕⠕⠇⠎⠀⠾⠀⠛⠕⠧⠻⠝⠰⠞⠤⠁⠏⠏⠗⠕⠧⠫<br>⠀⠛⠁⠞⠑⠎⠀⠍⠁⠽⠀⠆⠀⠛⠊⠧⠢⠀⠋⠫⠻⠁⠇⠀⠋⠥⠝⠙⠬</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠋⠗⠑⠑⠀⠎⠏⠑⠑⠡⠀⠙⠕⠑⠎⠀⠝⠀⠢⠙⠀⠱⠢⠀⠁⠀⠉⠊⠞⠊⠵⠢<br>⠀⠺⠁⠇⠅⠎⠀⠕⠝⠞⠕⠀⠎⠡⠕⠕⠇⠀⠛⠗⠨⠙⠎</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠌⠥⠙⠢⠞⠎⠀⠍⠁⠽⠀⠑⠭⠏⠗⠑⠎⠎⠀⠮⠍⠧⠎⠀⠋⠗⠑⠑⠇⠽<br>⠀⠁⠞⠀⠎⠡⠕⠕⠇⠀⠕⠝⠇⠽⠀⠐⠥⠀⠁⠀⠞⠂⠡⠻⠄⠎<br>⠀⠎⠥⠏⠻⠧⠊⠨⠝</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠊⠎⠀⠮⠀⠛⠥⠊⠙⠬⠀⠏⠗⠔⠉⠊⠏⠇⠑⠀⠆⠓⠀⠮⠀⠠⠎⠥⠏⠗⠑⠍⠑<br>⠀⠠⠉⠳⠗⠞⠄⠎⠀⠕⠏⠔⠊⠕⠝⠀⠔⠀⠹⠀⠉⠁⠎⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠒⠌⠊⠞⠥⠰⠝⠁⠇⠀⠇⠁⠺⠎⠀⠞⠁⠅⠑⠀⠏⠗⠑⠉⠫⠰⠑<br>⠀⠕⠧⠻⠀⠌⠁⠞⠑⠀⠯⠀⠇⠕⠉⠁⠇⠀⠇⠑⠛⠊⠎⠇⠁⠰⠝</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠍⠔⠕⠗⠎⠀⠸⠉⠀⠆⠀⠞⠗⠂⠞⠫⠀⠮⠀⠎⠁⠍⠑⠀⠵<br>⠀⠁⠙⠥⠇⠞⠎⠀⠔⠀⠠⠋⠫⠻⠁⠇⠀⠉⠁⠎⠑⠎</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠫⠥⠉⠁⠰⠝⠁⠇⠀⠔⠌⠊⠞⠥⠰⠝⠎⠀⠓⠀⠎⠏⠑⠉⠊⠁⠇<br>⠀⠐⠗⠎⠀⠐⠥⠀⠌⠁⠞⠑⠀⠯⠀⠠⠋⠫⠻⠁⠇⠀⠇⠁⠺⠎</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠝⠑⠺⠻⠀⠇⠁⠺⠎⠀⠉⠜⠗⠽⠀⠍⠀⠺⠑⠊⠣⠞⠀⠹⠁⠝<br>⠀⠕⠇⠙⠻⠂⠀⠕⠃⠎⠕⠇⠑⠞⠑⠀⠇⠑⠛⠊⠎⠇⠁⠰⠝</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠱⠁⠞⠀⠙⠕⠑⠎⠀⠠⠚⠥⠌⠊⠉⠑⠀⠠⠿⠞⠁⠎⠀⠍⠂⠝⠀⠱⠢⠀⠓⠑⠀⠎⠁⠽⠎⠂<br>⠀⠦⠠⠊⠝⠀⠳⠗⠀⠎⠽⠌⠑⠍⠂⠀⠌⠁⠞⠑⠤⠕⠏⠻⠁⠞⠫⠀⠎⠡⠕⠕⠇⠎⠀⠍⠁⠽<br>⠀⠝⠀⠆⠀⠢⠉⠇⠁⠧⠑⠎⠀⠷⠀⠞⠕⠞⠁⠇⠊⠞⠜⠊⠁⠝⠊⠎⠍⠦⠴</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠏⠗⠊⠧⠁⠞⠑⠇⠽⠀⠗⠥⠝⠀⠎⠡⠕⠕⠇⠎⠀⠍⠁⠽⠀⠍⠁⠅⠑<br>⠀⠌⠗⠊⠉⠞⠻⠀⠗⠥⠇⠑⠎⠀⠹⠁⠝⠀⠏⠥⠃⠇⠊⠉⠀⠎⠡⠕⠕⠇⠎</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠭⠀⠊⠎⠀⠮⠀⠏⠥⠗⠏⠕⠎⠑⠀⠷⠀⠌⠁⠞⠑⠀⠎⠡⠕⠕⠇⠎⠀⠞⠕<br>⠀⠔⠙⠕⠉⠞⠗⠔⠁⠞⠑⠀⠌⠥⠙⠢⠞⠎⠀⠔⠞⠕⠀⠏⠁⠞⠗⠊⠕⠞⠊⠉<br>⠀⠏⠗⠔⠉⠊⠏⠇⠑⠎</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠏⠥⠃⠇⠊⠉⠀⠎⠡⠕⠕⠇⠎⠀⠜⠑⠀⠝⠀⠍⠂⠝⠞⠀⠞⠕⠀⠆<br>⠀⠏⠇⠁⠉⠑⠎⠀⠐⠱⠀⠋⠗⠑⠑⠀⠎⠏⠑⠑⠡⠀⠊⠎⠀⠇⠊⠍⠊⠞⠫<br>⠀⠃⠽⠀⠁⠙⠍⠔⠊⠌⠗⠁⠞⠕⠗⠎</label><br><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠭⠀⠊⠎⠀⠁⠀⠎⠁⠙⠀⠋⠁⠉⠞⠀⠞⠀⠌⠁⠞⠑⠤⠕⠏⠻⠁⠞⠫<br>⠀⠎⠡⠕⠕⠇⠎⠀⠞⠥⠗⠝⠀⠳⠀⠍⠀⠲⠇⠕⠽⠁⠇<br>⠀⠠⠁⠍⠻⠊⠉⠁⠝⠎⠀⠹⠁⠝⠀⠐⠑⠀⠆⠋</label><br><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

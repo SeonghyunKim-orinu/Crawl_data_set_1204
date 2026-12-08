@@ -1,0 +1,23 @@
+{
+  "course": "UEB_Advanced",
+  "unit": "13",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebadvanced/unit13",
+      "type": "lesson",
+      "section": "Unit 13 Common Formulas and Equations",
+      "site_grade": 2,
+      "expected_count": 22,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=28, uncontracted표시=False",
+      "notes": "수식 쌍(MathML 영문 + 바로 뒤 점자 <p>) 22개. 제목 <p>(Area of a Rectangle 등)은 영문 문단이지만 수식 바로 앞 태그 없는 글이라 버리는 쌍 규칙과 무관하게 점자 바로 앞 형제가 수식이므로 수식이 영문이다. Slope Formulas는 수식 2개(y2-y1 분수, Δ 분수)가 각각 점자 1개와 쌍(16·17번). 점자 줄이 3개 <p>로 나뉜 Distance Formula, Binomial Expansion Formula는 영문 단어 없는 수식이라 '줄이 나뉜 점자' 규칙에 해당하지 않아 쌍에서 제외(골든 규칙, 세로 배치 취급). 스크립트 서체 기호(⠈+⠆/⠂/⠶) 점자 없음, \\mathbb·\\mathcal 없음. 객관식·표 없음(정답 확인 수 0). 비축약 표시 없음 -> site_grade 2. v3 대비: 유형·기대 항목 수(lesson 1쪽, 22) 동일."
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 12과 다름: {'skip': 2} -> {'lesson': 1}",
+  "issues": []
+}

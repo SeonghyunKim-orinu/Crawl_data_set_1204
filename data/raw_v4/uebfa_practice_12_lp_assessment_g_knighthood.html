@@ -1,0 +1,387 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="icon" href="/img/Logo.png">
+
+<script defer="" referrerpolicy="origin" src="/cdn-cgi/zaraz/s.js?z=JTdCJTIyZXhlY3V0ZWQlMjIlM0ElNUIlNUQlMkMlMjJ0JTIyJTNBJTIyQnJhaWxsZSUyMEJyYWluJTIwLSUyMFVFQiUyMEZvdW5kYXRpb24lMjAlMjAtJTIwUHJhY3RpY2UlMjBQcm9ibGVtcyUyMiUyQyUyMnglMjIlM0EwLjM2ODMxNTYzMDMzOTQyMzUlMkMlMjJ3JTIyJTNBMTI4MCUyQyUyMmglMjIlM0E3MjAlMkMlMjJqJTIyJTNBNzIwJTJDJTIyZSUyMiUzQTEyODAlMkMlMjJsJTIyJTNBJTIyaHR0cHMlM0ElMkYlMkZicmFpbGxlYnJhaW4uYXBodGVjaC5vcmclMkZ1ZWJmYSUyRnByYWN0aWNlJTJGMTJfbHBfYXNzZXNzbWVudF9nX2tuaWdodGhvb2QlMjIlMkMlMjJyJTIyJTNBJTIyJTIyJTJDJTIyayUyMiUzQTI0JTJDJTIybiUyMiUzQSUyMlVURi04JTIyJTJDJTIybyUyMiUzQS01NDAlMkMlMjJxJTIyJTNBJTVCJTVEJTdE"></script><script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script><script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="e5qT21ckSf0ZO8ogEghEPPwaraXqrmjwuIfv88tx">
+
+    <!-- <title>Braillebrain</title> -->
+    <title>Braille Brain - UEB Foundation  - Practice Problems</title>
+    <!-- Styles -->
+    <link href="/css/app.css" rel="stylesheet">
+    <link href="/css/uebmath.css" rel="stylesheet">
+
+    <script src="/js/nemeth.js"></script> 
+    <script src="/js/spatial.js"></script> 
+
+    <!-- Scripts -->
+    <script>
+        window.Laravel = {"csrfToken":"e5qT21ckSf0ZO8ogEghEPPwaraXqrmjwuIfv88tx"}    </script>
+  <style>
+    @font-face {
+      font-family: cool_font;
+      src: url('/APH Braille.ttf');
+    }
+    .braille{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+    }
+    .braille_txtbox{
+      font-family: cool_font; /* no .ttf */
+      font-size: 125%;
+      width: 90%
+    }
+  </style>
+<script data-cfasync="false" nonce="961668b5-6301-42d4-bc15-3e49ce2e2eb7">try{(function(w,d){!function(lh,li,lj,lk){if(lh.zaraz)console.error("zaraz is loaded twice");else{lh[lj]=lh[lj]||{};lh[lj].executed=[];lh.zaraz={deferred:[],listeners:[]};lh.zaraz._v="20";lh.zaraz._n="961668b5-6301-42d4-bc15-3e49ce2e2eb7";lh.zaraz.q=[];lh.zaraz._f=function(ll){return async function(){var lm=Array.prototype.slice.call(arguments);lh.zaraz.q.push({m:ll,a:lm})}};for(const ln of["track","set","debug"])lh.zaraz[ln]=lh.zaraz._f(ln);lh.zaraz.init=()=>{var lo=li.getElementsByTagName(lk)[0],lp=li.createElement(lk),lq=li.getElementsByTagName("title")[0];lq&&(lh[lj].t=li.getElementsByTagName("title")[0].text);lh[lj].x=Math.random();lh[lj].w=lh.screen.width;lh[lj].h=lh.screen.height;lh[lj].j=lh.innerHeight;lh[lj].e=lh.innerWidth;lh[lj].l=lh.location.href;lh[lj].r=li.referrer;lh[lj].k=lh.screen.colorDepth;lh[lj].n=li.characterSet;lh[lj].o=(new Date).getTimezoneOffset();if(lh.dataLayer)for(const lr of Object.entries(Object.entries(dataLayer).reduce((ls,lt)=>({...ls[1],...lt[1]}),{})))zaraz.set(lr[0],lr[1],{scope:"page"});lh[lj].q=[];for(;lh.zaraz.q.length;){const lu=lh.zaraz.q.shift();lh[lj].q.push(lu)}lp.defer=!0;for(const lv of[localStorage,sessionStorage])Object.keys(lv||{}).filter(lx=>lx.startsWith("_zaraz_")).forEach(lw=>{try{lh[lj]["z_"+lw.slice(7)]=JSON.parse(lv.getItem(lw))}catch{lh[lj]["z_"+lw.slice(7)]=lv.getItem(lw)}});lp.referrerPolicy="origin";lp.src="/cdn-cgi/zaraz/s.js?z="+btoa(encodeURIComponent(JSON.stringify(lh[lj])));lo.parentNode.insertBefore(lp,lo)};["complete","interactive"].includes(li.readyState)?zaraz.init():lh.addEventListener("DOMContentLoaded",zaraz.init)}}(w,d,"zarazData","script");window.zaraz._p=async bb=>new Promise(bc=>{if(bb){bb.e&&bb.e.forEach(bd=>{try{const be=d.querySelector("script[nonce]"),bf=be?.nonce||be?.getAttribute("nonce"),bg=d.createElement("script");bf&&(bg.nonce=bf);bg.innerHTML=bd;bg.onload=()=>{d.head.removeChild(bg)};d.head.appendChild(bg)}catch(bh){console.error(`Error executing script: ${bd}\n`,bh)}});Promise.allSettled((bb.f||[]).map(bi=>fetch(bi[0],bi[1])))}bc()});zaraz._p({"e":["(function(w,d){})(window,document)"]});})(window,document)}catch(e){throw fetch("/cdn-cgi/zaraz/t"),e;};</script><script>(function(w,d){})(window,document)</script><script>(function(w,d){;w.zarazData.executed.push("GwCL");;w.zarazData.executed.push("Pageview");})(window,document)</script><script>(function(w,d){{const d = document.createElement('div');d.innerHTML = ``;document.body.appendChild(d);};{
+(function () {
+  function applyGPC() {
+    if (navigator.globalPrivacyControl !== true) return;
+    var choices = zaraz.consent.getAll();
+    var alreadyChose = Object.keys(choices).some(function (k) {
+      return choices[k] !== undefined;
+    });
+    // Only set a default: if the visitor later opts in on purpose, keep that choice
+    if (!alreadyChose) {
+      zaraz.consent.setAll(false);
+      zaraz.consent.modal = false;
+    }
+  }
+  if (window.zaraz && zaraz.consent && zaraz.consent.APIReady) applyGPC();
+  else document.addEventListener("zarazConsentAPIReady", applyGPC);
+})();
+}})(window,document)</script></head>
+
+<body style="text-align: center;   background-image: linear-gradient(to bottom right, white, #5b8791);">
+<!-- <div  style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px"> -->
+    <!-- Branding Image -->
+    <a href="https://braillebrain.aphtech.org/uebliterary" style="margin-left: 0px;">
+      <img src="/img/UEB_Literary.png" id="header-img" alt="Braille Brain Logo and UEB Foundation" style="margin-left: 0px;padding: 0px 0px 0px 0px;">
+<!-- <div style="font-size: 84px; text-align: center;">UEB Math Tutorial</div> -->
+    </a>
+<div style="width: 800px; text-align: left; margin-left: auto; margin-right: auto; background-color: white; padding: 0px 15px 15px 15px">
+<div style="text-align: center; font-size: 12pt;">
+<a href="/">Home</a>
+&nbsp;-&nbsp; 
+<a href="/uebliterary">UEB Foundation</a>
+&nbsp;(<a href="/uebfa">Assessments</a>)
+&nbsp;-&nbsp; 
+<a href="/uebadvanced">UEB Advanced</a>
+&nbsp;-&nbsp; 
+<a href="/nemeth">Nemeth</a>
+&nbsp;-&nbsp; 
+<a href="/sixdot">Use 6 Dot Entry</a>
+</div>
+    <!-- <nav class="navbar navbar-default navbar-static-top">-->
+    <div class="container">
+      <div class="collapse navbar-collapse" id="app-navbar-collapse">
+        <!-- Left Side Of Navbar -->
+	<ul class="nav navbar-nav navbar-left">
+	                    </ul>
+
+        <!-- Right Side Of Navbar -->
+        <ul class="nav navbar-nav navbar-right">
+
+        </ul>
+      </div>
+    </div>
+    <!-- </nav> -->
+
+    <div id="content">
+                         
+    <script src="/js/timer.js"></script>
+
+    
+
+                   
+<h1>Knighthood 
+
+ATOS 12.58</h1>
+
+<p>Word Count: 658</p>
+
+<div><button id="startTimer" type="button" onclick="getStartTime()">Start</button></div><div>
+
+<p></p><div class="braille">⠠⠅⠝⠊⠣⠞⠓⠕⠕⠙<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠁⠀⠅⠝⠊⠣⠞⠀⠊⠎⠀⠁⠀⠏⠻⠎⠕⠝⠀⠛⠗⠁⠝⠞⠫⠀⠁⠝⠀⠓⠕⠝⠕⠗⠜⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠊⠞⠇⠑⠀⠷⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠃⠽⠀⠁⠀⠍⠕⠝⠜⠡⠀⠕⠗⠀⠕⠮⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠕⠇⠊⠞⠊⠉⠁⠇⠀⠇⠂⠙⠻⠀⠿⠀⠎⠻⠧⠊⠉⠑⠀⠞⠕⠀⠮⠀⠠⠍⠕⠝⠜⠡⠀⠕⠗<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠨⠞⠗⠽⠂⠀⠑⠎⠏⠑⠉⠊⠁⠇⠇⠽⠀⠔⠀⠁⠀⠍⠊⠇⠊⠞⠜⠽⠀⠉⠁⠏⠁⠉⠰⠽⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠓⠊⠌⠕⠗⠊⠉⠁⠇⠇⠽⠂⠀⠔⠀⠠⠑⠥⠗⠕⠏⠑⠂⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠓⠁⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠑⠢⠀⠒⠋⠻⠗⠫⠀⠘⠥⠀⠍⠨⠞⠫⠀⠺⠜⠗⠊⠕⠗⠎⠲⠀⠠⠙⠥⠗⠬⠀⠮⠀⠠⠓⠊⠣<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠍⠊⠙⠙⠇⠑⠀⠠⠁⠛⠑⠎⠂⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠴⠀⠒⠎⠊⠙⠻⠫⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠇⠁⠎⠎⠀⠷⠀⠇⠪⠻⠀⠝⠕⠃⠊⠇⠰⠽⠲⠀⠠⠃⠽⠀⠮⠀⠠⠇⠁⠞⠑⠀⠠⠍⠊⠙⠙⠇⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠁⠛⠑⠎⠂⠀⠮⠀⠗⠁⠝⠅⠀⠸⠓⠀⠆⠉⠕⠍⠑⠀⠁⠎⠎⠕⠉⠊⠁⠞⠫⠀⠾⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠙⠂⠇⠎⠀⠷⠀⠡⠊⠧⠁⠇⠗⠽⠂⠀⠁⠀⠉⠕⠙⠑⠀⠷⠀⠒⠙⠥⠉⠞⠀⠿⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠻⠋⠑⠉⠞⠀⠉⠳⠗⠞⠇⠽⠀⠠⠡⠗⠊⠌⠊⠁⠝⠀⠺⠜⠗⠊⠕⠗⠲⠀⠠⠷⠞⠢⠂⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠅⠝⠊⠣⠞⠀⠴⠀⠁⠀⠧⠁⠎⠎⠁⠇⠀⠱⠕⠀⠎⠻⠧⠫⠀⠵⠀⠁⠀⠋⠊⠣⠞⠻⠀⠿⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠇⠂⠀⠾⠀⠏⠁⠽⠰⠞⠀⠔⠀⠮⠀⠿⠍⠀⠷⠀⠇⠯⠀⠓⠕⠇⠙⠬⠎⠲⠀⠠⠮⠀⠐⠇⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠗⠥⠌⠫⠀⠮⠀⠅⠝⠊⠣⠞⠎⠂⠀⠱⠕⠀⠶⠀⠎⠅⠊⠇⠇⠫⠀⠔⠀⠃⠁⠞⠞⠇⠑⠀⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠕⠗⠎⠑⠃⠁⠉⠅⠲⠀⠠⠎⠔⠉⠑⠀⠮⠀⠑⠜⠇⠽⠀⠍⠕⠙⠻⠝⠀⠏⠻⠊⠕⠙⠂⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠊⠞⠇⠑⠀⠷⠀⠅⠝⠊⠣⠞⠀⠊⠎⠀⠏⠥⠗⠑⠇⠽⠀⠓⠕⠝⠕⠗⠊⠋⠊⠉⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠥⠎⠥⠁⠇⠇⠽⠀⠆⠌⠪⠫⠀⠃⠽⠀⠁⠀⠍⠕⠝⠜⠡⠂⠀⠵⠀⠔⠀⠮⠀⠠⠃⠗⠊⠞⠊⠩<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠕⠝⠕⠗⠀⠎⠽⠌⠑⠍⠂⠀⠷⠞⠢⠀⠿⠀⠝⠕⠝⠤⠍⠊⠇⠊⠞⠜⠽⠀⠎⠻⠧⠊⠉⠑⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠉⠨⠞⠗⠽⠲⠀⠠⠍⠕⠙⠻⠝⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠎⠀⠜⠑⠀⠞⠽⠏⠊⠉⠁⠇⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠁⠺⠜⠙⠫⠀⠔⠀⠗⠑⠉⠕⠛⠝⠊⠰⠝⠀⠿⠀⠎⠻⠧⠊⠉⠑⠎⠀⠗⠢⠙⠻⠫⠀⠞⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠕⠉⠊⠑⠞⠽⠂⠀⠱⠀⠜⠑⠀⠝⠀⠝⠑⠉⠑⠎⠎⠜⠊⠇⠽⠀⠍⠊⠇⠊⠞⠜⠽⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠝⠁⠞⠥⠗⠑⠲⠀⠠⠮⠀⠠⠃⠗⠊⠞⠊⠩⠀⠍⠥⠎⠊⠉⠊⠁⠝⠀⠠⠑⠇⠞⠕⠝<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠚⠕⠓⠝⠂⠀⠿⠀⠑⠭⠁⠍⠏⠇⠑⠂⠀⠊⠎⠀⠁⠀⠠⠅⠝⠊⠣⠞⠀⠠⠃⠁⠡⠑⠇⠕⠗⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠹⠥⠎⠀⠢⠞⠊⠞⠇⠫⠀⠞⠕⠀⠆⠀⠉⠁⠇⠇⠫⠀⠠⠎⠊⠗⠀⠠⠑⠇⠞⠕⠝⠲⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠮⠀⠋⠑⠍⠁⠇⠑⠀⠑⠟⠥⠊⠧⠁⠇⠢⠞⠀⠊⠎⠀⠁⠀⠠⠙⠁⠍⠑⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠐⠎⠀⠕⠗⠙⠻⠎⠀⠷⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠂⠀⠎⠡⠀⠵⠀⠮⠀⠠⠅⠝⠊⠣⠞⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠞⠑⠍⠏⠇⠜⠂⠀⠓⠀⠆⠉⠕⠍⠑⠀⠮⠀⠎⠥⠃⠚⠑⠉⠞⠀⠷⠀⠇⠑⠛⠢⠙⠆⠀⠕⠮⠗⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠓⠀⠲⠁⠏⠏⠑⠜⠫⠀⠔⠞⠕⠀⠕⠃⠎⠉⠥⠗⠰⠽⠲⠀⠠⠞⠙⠂⠀⠁⠀⠝⠥⠍⠃⠻⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠗⠙⠻⠎⠀⠷⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠒⠞⠔⠥⠑⠀⠞⠕⠀⠑⠭⠊⠌⠀⠔⠀⠎⠐⠑⠁⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠉⠨⠞⠗⠊⠑⠎⠂⠀⠎⠡⠀⠵⠀⠮⠀⠠⠢⠛⠇⠊⠩⠀⠠⠕⠗⠙⠻⠀⠷⠀⠮⠀⠠⠛⠜⠞⠻⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠮⠀⠠⠎⠺⠫⠊⠩⠀⠠⠗⠕⠽⠁⠇⠀⠠⠕⠗⠙⠻⠀⠷⠀⠮⠀⠠⠎⠻⠁⠏⠓⠊⠍⠂⠀⠯⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠗⠕⠽⠁⠇⠀⠠⠝⠕⠗⠺⠑⠛⠊⠁⠝⠀⠠⠕⠗⠙⠻⠀⠷⠀⠠⠎⠞⠲⠀⠠⠕⠇⠁⠧⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠑⠁⠡⠀⠷⠀⠘⠮⠀⠕⠗⠙⠻⠎⠀⠓⠁⠎⠀⠭⠎⠀⠪⠝⠀⠉⠗⠊⠞⠻⠊⠁⠀⠿<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠇⠊⠛⠊⠃⠊⠇⠰⠽⠂⠀⠃⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠊⠎⠀⠛⠢⠻⠁⠇⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠛⠗⠁⠝⠞⠫⠀⠃⠽⠀⠁⠀⠓⠂⠙⠀⠷⠀⠌⠁⠞⠑⠀⠞⠕⠀⠎⠑⠇⠑⠉⠞⠫⠀⠏⠻⠎⠕⠝⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠗⠑⠉⠕⠛⠝⠊⠵⠑⠀⠐⠎⠀⠺⠕⠗⠹⠽⠀⠁⠡⠊⠑⠧⠑⠰⠞⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠋⠌⠀⠍⠊⠇⠊⠞⠜⠽⠀⠕⠗⠙⠻⠎⠀⠷⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠶⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠅⠝⠊⠣⠞⠎⠀⠠⠓⠕⠎⠏⠊⠞⠁⠇⠇⠻⠀⠯⠀⠷⠀⠮⠀⠠⠓⠕⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠎⠑⠏⠥⠇⠡⠗⠑⠂⠀⠃⠕⠹⠀⠋⠨⠙⠫⠀⠁⠞⠀⠮⠀⠠⠋⠌⠀⠠⠉⠗⠥⠎⠁⠙⠑⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠼⠁⠚⠊⠊⠂⠀⠋⠕⠇⠇⠪⠫⠀⠃⠽⠀⠮⠀⠠⠅⠝⠊⠣⠞⠎⠀⠠⠞⠑⠍⠏⠇⠜<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠼⠁⠁⠁⠊⠐⠜⠀⠯⠀⠮⠀⠠⠕⠗⠙⠻⠀⠷⠀⠠⠎⠁⠔⠞⠀⠠⠇⠁⠵⠜⠥⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠼⠁⠚⠊⠓⠐⠜⠲⠀⠠⠁⠞⠀⠮⠀⠐⠞⠀⠷⠀⠸⠮⠀⠋⠨⠙⠁⠰⠝⠂⠀⠘⠮⠀⠶<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠞⠢⠙⠫⠀⠵⠀⠍⠕⠝⠁⠌⠊⠉⠀⠕⠗⠙⠻⠎⠂⠀⠘⠱⠀⠍⠑⠍⠃⠻⠎⠀⠺⠙⠀⠁⠉⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠵⠀⠎⠊⠍⠏⠇⠑⠀⠎⠕⠇⠙⠊⠻⠎⠀⠏⠗⠕⠞⠑⠉⠞⠬⠀⠏⠊⠇⠛⠗⠊⠍⠎⠲⠀⠠⠭⠀⠴<br>
+</div><p></p>
+<p></p><div class="braille">⠕⠝⠇⠽⠀⠕⠧⠻⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠉⠢⠞⠥⠗⠽⠂⠀⠾⠀⠮⠀⠎⠥⠒⠑⠎⠎⠰⠇<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠟⠥⠑⠌⠀⠷⠀⠮⠀⠠⠓⠕⠇⠽⠀⠠⠇⠯⠀⠯⠀⠮⠀⠗⠊⠎⠑⠀⠷⠀⠮⠀⠉⠗⠥⠎⠁⠙⠻<br>
+</div><p></p>
+<p></p><div class="braille">⠌⠁⠞⠑⠎⠂⠀⠞⠀⠘⠮⠀⠕⠗⠙⠻⠎⠀⠆⠉⠁⠍⠑⠀⠏⠪⠻⠰⠇⠀⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠗⠑⠌⠊⠛⠊⠳⠎⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠊⠙⠂⠇⠀⠷⠀⠡⠊⠧⠁⠇⠗⠽⠀⠵⠀⠮⠀⠑⠹⠕⠎⠀⠷⠀⠮⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠠⠡⠗⠊⠌⠊⠁⠝⠀⠺⠜⠗⠊⠕⠗⠂⠀⠯⠀⠮⠀⠞⠗⠁⠝⠎⠍⠥⠞⠁⠰⠝⠀⠷⠀⠮⠀⠞⠻⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠅⠝⠊⠣⠞⠀⠋⠀⠮⠀⠍⠂⠝⠬⠀⠦⠎⠻⠧⠁⠝⠞⠂⠀⠎⠕⠇⠙⠊⠻⠴⠂⠀⠯⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠑⠧⠁⠇⠊⠻⠀⠦⠍⠨⠞⠫⠀⠎⠕⠇⠙⠊⠻⠂⠴⠀⠞⠕⠀⠗⠑⠋⠻⠀⠞⠕⠀⠁<br>
+</div><p></p>
+<p></p><div class="braille">⠍⠑⠍⠃⠻⠀⠷⠀⠹⠀⠊⠙⠂⠇⠀⠉⠇⠁⠎⠎⠂⠀⠊⠎⠀⠎⠊⠛⠝⠊⠋⠊⠉⠁⠝⠞⠇⠽<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠋⠇⠥⠰⠑⠙⠀⠃⠽⠀⠮⠀⠠⠉⠗⠥⠎⠁⠙⠑⠎⠂⠀⠕⠝⠀⠐⠕⠀⠓⠯⠀⠔⠎⠏⠊⠗⠫<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠽⠀⠮⠀⠍⠊⠇⠊⠞⠜⠽⠀⠕⠗⠙⠻⠎⠀⠷⠀⠍⠕⠝⠁⠌⠊⠉⠀⠺⠜⠗⠊⠕⠗⠎⠂⠀⠵<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠑⠢⠀⠗⠑⠞⠗⠕⠎⠏⠑⠉⠞⠊⠧⠑⠇⠽⠀⠋⠀⠮⠀⠏⠕⠔⠞⠀⠷⠀⠧⠊⠑⠺⠀⠷⠀⠮<br>
+</div><p></p>
+<p></p><div class="braille">⠆⠛⠔⠝⠬⠀⠠⠇⠁⠞⠑⠀⠠⠍⠊⠙⠙⠇⠑⠀⠠⠁⠛⠑⠎⠂⠀⠯⠀⠕⠝⠀⠮⠀⠕⠮⠗⠀⠓⠯<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠋⠇⠥⠰⠑⠙⠀⠃⠽⠀⠠⠊⠎⠇⠁⠍⠊⠉⠀⠐⠣⠠⠎⠜⠁⠉⠢⠐⠜⠀⠊⠙⠂⠇⠎⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠋⠥⠗⠥⠎⠊⠽⠽⠁⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠜⠞⠊⠌⠊⠉⠀⠗⠑⠏⠗⠑⠎⠢⠞⠁⠰⠝⠎⠀⠎⠡⠀⠵⠀⠮⠀⠍⠊⠇⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠡⠗⠊⠌⠊⠁⠝⠥⠎⠀⠁⠇⠇⠑⠛⠕⠗⠽⠀⠋⠀⠮⠀⠍⠊⠙⠀⠼⠁⠉⠞⠓⠀⠉⠢⠞⠥⠗⠽⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠩⠪⠀⠁⠀⠅⠝⠊⠣⠞⠀⠜⠍⠫⠀⠾⠀⠧⠊⠗⠞⠥⠑⠎⠀⠯⠀⠋⠁⠉⠬⠀⠮⠀⠧⠊⠉⠑⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠔⠀⠍⠕⠗⠞⠁⠇⠀⠉⠕⠍⠃⠁⠞⠲⠀⠠⠮⠀⠐⠏⠎⠀⠷⠀⠦⠀⠜⠍⠕⠗⠀⠜⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠊⠙⠢⠞⠊⠋⠊⠫⠀⠾⠀⠠⠡⠗⠊⠌⠊⠁⠝⠀⠧⠊⠗⠞⠥⠑⠎⠂⠀⠹⠥⠎⠀⠗⠑⠇⠁⠞⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠑⠎⠎⠢⠞⠊⠁⠇⠀⠍⠊⠇⠊⠞⠜⠽⠀⠑⠟⠥⠊⠏⠰⠞⠀⠾⠀⠮⠀⠗⠑⠇⠊⠛⠊⠳⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠧⠁⠇⠥⠑⠎⠀⠷⠀⠡⠊⠧⠁⠇⠗⠽⠒<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠮⠀⠓⠑⠇⠍⠑⠞⠀⠊⠎⠀⠎⠏⠑⠎⠀⠋⠥⠞⠥⠗⠊⠀⠛⠁⠥⠙⠊⠊⠀⠐⠣⠓⠕⠏⠑<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠋⠥⠞⠥⠗⠑⠀⠃⠇⠊⠎⠎⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠩⠊⠑⠇⠙⠀⠊⠎⠀⠋⠊⠙⠑⠎⠀⠐⠣⠋⠁⠊⠹⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠜⠍⠕⠗⠀⠊⠎⠀⠉⠜⠊⠞⠁⠎⠀⠐⠣⠡⠜⠰⠽⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠇⠨⠑⠀⠊⠎⠀⠏⠻⠎⠑⠧⠻⠁⠝⠞⠊⠁⠀⠐⠣⠏⠻⠎⠑⠧⠻⠨⠑⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠎⠘⠺⠀⠊⠎⠀⠧⠻⠃⠥⠍⠀⠠⠙⠑⠊⠀⠐⠣⠘⠺⠀⠷⠀⠠⠛⠕⠙⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠃⠁⠝⠝⠻⠀⠊⠎⠀⠗⠑⠛⠝⠊⠀⠉⠑⠇⠑⠌⠊⠎⠀⠙⠑⠎⠊⠙⠻⠊⠥⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠙⠑⠎⠊⠗⠑⠀⠿⠀⠮⠀⠅⠬⠙⠕⠍⠀⠷⠀⠓⠂⠧⠢⠐⠜⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠓⠕⠗⠎⠑⠀⠊⠎⠀⠃⠕⠝⠁⠀⠧⠕⠇⠥⠝⠞⠁⠎⠀⠐⠣⠛⠙⠀⠺⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠎⠁⠙⠙⠇⠑⠀⠊⠎⠀⠡⠗⠊⠌⠊⠁⠝⠁⠀⠗⠑⠇⠊⠛⠊⠕<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠠⠡⠗⠊⠌⠊⠁⠝⠀⠗⠑⠇⠊⠛⠊⠕⠝⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠎⠁⠙⠙⠇⠑⠉⠇⠕⠹⠀⠊⠎⠀⠓⠥⠍⠊⠇⠊⠞⠁⠎⠀⠐⠣⠓⠥⠍⠊⠇⠰⠽⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠗⠑⠔⠎⠀⠜⠑⠀⠲⠉⠗⠑⠞⠊⠕⠀⠐⠣⠲⠉⠗⠑⠰⠝⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠎⠏⠥⠗⠎⠀⠜⠑⠀⠲⠉⠊⠏⠇⠔⠁⠀⠐⠣⠲⠉⠊⠏⠇⠔⠑⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠮⠀⠌⠊⠗⠗⠥⠏⠎⠀⠜⠑⠀⠏⠗⠕⠏⠕⠎⠊⠞⠥⠍⠀⠃⠕⠝⠊⠀⠕⠏⠻⠊⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠣⠏⠗⠕⠏⠕⠎⠊⠰⠝⠀⠷⠀⠛⠙⠀⠐⠺⠎⠐⠜⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠯⠀⠮⠀⠓⠕⠗⠎⠑⠄⠎⠀⠋⠳⠗⠀⠓⠕⠕⠧⠑⠎⠀⠜⠑⠀⠙⠑⠇⠑⠉⠞⠁⠞⠊⠕⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠎⠢⠎⠥⠎⠂⠀⠃⠕⠝⠥⠍⠀⠕⠏⠥⠎⠂⠀⠒⠎⠥⠑⠞⠥⠙⠕⠀⠐⠣⠙⠑⠇⠊⠣⠞⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠎⠢⠞⠂⠀⠛⠙⠀⠐⠺⠀⠯⠀⠑⠭⠻⠉⠊⠎⠑⠐⠜⠲<br>
+</div><p></p>
+<p></p><div class="braille">⠀⠀⠠⠅⠝⠊⠣⠞⠎⠀⠶⠀⠑⠭⠏⠑⠉⠞⠫⠂⠀⠁⠃⠧⠀⠁⠇⠇⠂⠀⠞⠕⠀⠋⠊⠣⠞<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠗⠁⠧⠑⠇⠽⠀⠯⠀⠞⠕⠀⠲⠏⠇⠁⠽⠀⠍⠊⠇⠊⠞⠜⠽⠀⠏⠗⠷⠑⠎⠨⠝⠁⠇⠊⠎⠍<br>
+</div><p></p>
+<p></p><div class="braille">⠯⠀⠉⠳⠗⠞⠑⠎⠽⠲⠀⠠⠱⠢⠀⠅⠝⠊⠣⠞⠎⠀⠶⠀⠞⠁⠅⠢⠀⠵⠀⠏⠗⠊⠎⠕⠝⠻⠎<br>
+</div><p></p>
+<p></p><div class="braille">⠷⠀⠺⠜⠂⠀⠮⠽⠀⠶⠀⠉⠥⠌⠕⠍⠜⠊⠇⠽⠀⠓⠑⠇⠙⠀⠿⠀⠗⠁⠝⠎⠕⠍⠀⠔<br>
+</div><p></p>
+<p></p><div class="braille">⠐⠎⠱⠁⠞⠀⠉⠕⠍⠿⠞⠁⠃⠇⠑⠀⠎⠥⠗⠗⠨⠙⠬⠎⠲⠀⠠⠹⠀⠎⠁⠍⠑⠀⠌⠯⠜⠙⠀⠷<br>
+</div><p></p>
+<p></p><div class="braille">⠒⠙⠥⠉⠞⠀⠙⠊⠙⠀⠝⠀⠁⠏⠏⠇⠽⠀⠞⠕⠀⠝⠕⠝⠤⠅⠝⠊⠣⠞⠎⠀⠐⠣⠜⠡⠻⠎⠂<br>
+</div><p></p>
+<p></p><div class="braille">⠏⠂⠎⠁⠝⠞⠎⠂⠀⠋⠕⠕⠞⠤⠎⠕⠇⠙⠊⠻⠎⠂⠀⠑⠞⠉⠲⠐⠜⠀⠱⠕⠀⠶⠀⠷⠞⠢<br>
+</div><p></p>
+<p></p><div class="braille">⠎⠇⠁⠥⠣⠞⠻⠫⠀⠁⠋⠀⠉⠁⠏⠞⠥⠗⠑⠂⠀⠯⠀⠱⠕⠀⠶⠀⠧⠊⠑⠺⠫⠀⠙⠥⠗⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠃⠁⠞⠞⠇⠑⠀⠵⠀⠍⠻⠑⠀⠊⠍⠏⠫⠊⠰⠞⠎⠀⠞⠕⠀⠅⠝⠊⠣⠞⠎⠄⠀⠛⠑⠞⠞⠬<br>
+</div><p></p>
+<p></p><div class="braille">⠞⠕⠀⠕⠮⠗⠀⠅⠝⠊⠣⠞⠎⠀⠞⠕⠀⠋⠊⠣⠞⠀⠮⠍⠲<br>
+</div><p></p>
+</div>
+
+ 
+<div><button id="stopTimer" type="button" onclick="getStopTime(658)">Reading Complete</button></div><br>
+
+<label for="numErrors">Number of errors:</label>
+<input type="text" id="numErrors" size="4">
+
+<button id="errorCalc" type="button" onclick="calculateError()" disabled="">Submit</button>
+<br>
+
+<div id="time">
+    <div id="displaytime">-- Words per Minute</div>
+    <div id="displayerrors">-- Correct Word per Minute<br>Accuracy: --%</div>
+    <br>
+    <div class="buttons">
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_g_knighthood.brl', ',kni&lt;thood~  ,s\\rce3 ,wikip$ia   ~  ,a kni&lt;t is a p]son grant$ an honor&gt;y~title ( kni&lt;thood by a mon&gt;* or o!r~political l1d] = s]vice to ! ,mon&gt;* or~c.try1 especially 9 a milit&gt;y capac;y4~,hi/orically1 9 ,europe1 kni&lt;thood has~be5 3f]r$ ^u m.t$ w&gt;riors4 ,dur+ ! ,hi&lt;~,middle ,ages1 kni&lt;thood 0 3sid]$ a~class ( l[] nobil;y4 ,by ! ,late ,middle~,ages1 ! rank _h 2come associat$ ) !~id1ls ( *ivalry1 a code ( 3duct = !~p]fect c\\rtly ,*ri/ian w&gt;rior4 ,(t51 a~kni&lt;t 0 a vassal :o s]v$ z a fi&lt;t] = a~&quot;l1 ) pay;t 9 ! =m ( l&amp; hold+s4 ,! &quot;ls~tru/$ ! kni&lt;ts1 :o 7 skill$ 9 battle on~horseback4 ,s9ce ! e&gt;ly mod]n p]iod1 !~title ( kni&lt;t is purely honorific1~usually 2/[$ by a mon&gt;*1 z 9 ! ,briti%~honor sy/em1 (t5 = non-milit&gt;y s]vice to~! c.try4 ,mod]n kni&lt;thoods &gt;e typically~aw&gt;d$ 9 recogni;n = s]vices r5d]$ to~society1 : &gt;e n necess&gt;ily milit&gt;y 9~nature4 ,! ,briti% musician ,elton~,john1 = example1 is a ,kni&lt;t ,ba*elor1~?us 5titl$ to 2 call$ ,sir ,elton4    ~,! female equival5t is a ,dame4~  ,&quot;s ord]s ( kni&lt;thood1 s* z ! ,kni&lt;ts~,templ&gt;1 h 2come ! subject ( leg5d2 o!rs~h 4appe&gt;$ 9to obscur;y4 ,td1 a numb] (~ord]s ( kni&lt;thood 3t9ue to exi/ 9 s&quot;eal~c.tries1 s* z ! ,5gli% ,ord] ( ! ,g&gt;t]1~! ,sw$i% ,royal ,ord] ( ! ,s]aphim1 &amp; !~,royal ,norwegian ,ord] ( ,st4 ,olav4~,ea* ( ^! ord]s has xs [n crit]ia =~eligibil;y1 b kni&lt;thood is g5]ally~grant$ by a h1d ( /ate to select$ p]sons~to recognize &quot;s wor?y a*ieve;t4~  ,! f/ milit&gt;y ord]s ( kni&lt;thood 7 (~,kni&lt;ts ,hospitall] &amp; ( ! ,holy~,sepul*re1 bo? f.d$ at ! ,f/ ,crusade (~#ajii1 foll[$ by ! ,kni&lt;ts ,templ&gt;~&quot;&lt;#aaai&quot;&gt; &amp; ! ,ord] ( ,sa9t ,laz&gt;us~&quot;&lt;#ajih&quot;&gt;4 ,at ! &quot;t ( _! f.da;n1 ^! 7~9t5d$ z mona/ic ord]s1 ^: memb]s wd act~z simple soldi]s protect+ pilgrims4 ,x 0~only ov] ! foll[+ c5tury1 ) ! su3ess;l~3que/ ( ! ,holy ,l&amp; &amp; ! rise ( ! crusad]~/ates1 t ^! ord]s 2came p[];l &amp;~pre/igi\\s4~  ,! id1l ( *ivalry z ! e?os ( !      ~,*ri/ian w&gt;rior1 &amp; ! transmuta;n ( ! t]m~kni&lt;t f ! m1n+ 8s]vant1 soldi]01 &amp; (~*evali] 8m.t$ soldi]10 to ref] to a~memb] ( ? id1l class1 is significantly~9flu;ed by ! ,crusades1 on &quot;o h&amp; 9spir$~by ! milit&gt;y ord]s ( mona/ic w&gt;riors1 z~se5 retrospectively f ! po9t ( view ( !~2g9n+ ,late ,middle ,ages1 &amp; on ! o!r h&amp;~9flu;ed by ,islamic &quot;&lt;,s&gt;ac5&quot;&gt; id1ls (~furusiyya4~  ,&gt;ti/ic repres5ta;ns s* z ! miles~*ri/ianus allegory f ! mid #acth c5tury1~%[ a kni&lt;t &gt;m$ ) virtues &amp; fac+ ! vices~9 mortal combat4 ,! &quot;ps ( 8 &gt;mor &gt;e~id5tifi$ ) ,*ri/ian virtues1 ?us relat+~ess5tial milit&gt;y equip;t ) ! religi\\s~values ( *ivalry3~  ,! helmet is spes futuri gaudii &quot;&lt;hope~( future bliss&quot;&gt;1~  ! %ield is fides &quot;&lt;fai?&quot;&gt;1~  ! &gt;mor is c&gt;itas &quot;&lt;*&gt;;y&quot;&gt;1~  ! l.e is p]sev]antia &quot;&lt;p]sev].e&quot;&gt;1~  ! s^w is v]bum ,dei &quot;&lt;^w ( ,god&quot;&gt;1~  ! bann] is regni cele/is desid]ium~&quot;&lt;desire = ! k+dom ( h1v5&quot;&gt;1          ~  ! horse is bona voluntas &quot;&lt;gd w&quot;&gt;1~  ! saddle is *ri/iana religio~&quot;&lt;,*ri/ian religion&quot;&gt;1~  ! saddleclo? is humilitas &quot;&lt;humil;y&quot;&gt;1~  ! re9s &gt;e 4cretio &quot;&lt;4cre;n&quot;&gt;1~  ! spurs &gt;e 4cipl9a &quot;&lt;4cipl9e&quot;&gt;1~  ! /irrups &gt;e propositum boni op]is~&quot;&lt;proposi;n ( gd &quot;ws&quot;&gt;1~  &amp; ! horse\'s f\\r hooves &gt;e delectatio1~3s5sus1 bonum opus1 3suetudo &quot;&lt;deli&lt;t1~3s5t1 gd &quot;w &amp; ex]cise&quot;&gt;4~  ,kni&lt;ts 7 expect$1 abv all1 to fi&lt;t~bravely &amp; to 4play milit&gt;y pr(es.nalism~&amp; c\\rtesy4 ,:5 kni&lt;ts 7 tak5 z prison]s~( w&gt;1 !y 7 cu/om&gt;ily held = ransom 9~&quot;s:at com=table surr.d+s4 ,? same /&amp;&gt;d (~3duct did n apply to non-kni&lt;ts &quot;&lt;&gt;*]s1~p1sants1 foot-soldi]s1 etc4&quot;&gt; :o 7 (t5~slau&lt;t]$ af capture1 &amp; :o 7 view$ dur+~battle z m]e imp$i;ts to kni&lt;ts\' gett+~to o!r kni&lt;ts to fi&lt;t !m4')">Download Braille</button>
+        <button id="downloadText" type="button" onclick="downloadFile('12_lp_assessment_g_knighthood.txt', 'Knighthood~  Source: Wikipedia~  A knight is a person granted an honorary title of knighthood by a monarch or other political leader for service to the Monarch or country, especially in a military capacity. Historically, in Europe, knighthood has been conferred upon mounted warriors. During the High Middle Ages, knighthood was considered a class of lower nobility. By the Late Middle Ages, the rank had become associated with the ideals of chivalry, a code of conduct for the perfect courtly Christian warrior. Often, a knight was a vassal who served as a fighter for a lord, with payment in the form of land holdings. The lords trusted the knights, who were skilled in battle on horseback. Since the early modern period, the title of knight is purely honorific, usually bestowed by a monarch, as in the British honor system, often for non-military service to the country. Modern knighthoods are typically awarded in recognition for services rendered to society, which are not necessarily military in nature. The British musician Elton John, for example, is a Knight Bachelor, thus entitled to be called Sir Elton. The female equivalent is a Dame.~  Some orders of knighthood, such as the Knights Templar, have become the subject of legend; others have disappeared into obscurity. Today, a number of orders of knighthood continue to exist in several countries, such as the English Order of the Garter, the Swedish Royal Order of the Seraphim, and the Royal Norwegian Order of St. Olav. Each of these orders has its own criteria for eligibility, but knighthood is generally granted by a head of state to selected persons to recognize some worthy achievement.~  The first military orders of knighthood were of Knights Hospitaller and of the Holy Sepulchre, both founded at the First Crusade of 1099, followed by the Knights Templar (1119) and the Order of Saint Lazarus (1098). At the time of their foundation, these were intended as monastic orders, whose members would act as simple soldiers protecting pilgrims. It was only over the following century, with the successful conquest of the Holy Land and the rise of the crusader states, that these orders became powerful and prestigious.~  The ideal of chivalry as the ethos of the Christian warrior, and the transmutation of the term knight from the meaning &quot;servant, soldier&quot;, and of chevalier &quot;mounted soldier,&quot; to refer to a member of this ideal class, is significantly influenced by the Crusades, on one hand inspired by the military orders of monastic warriors, as seen retrospectively from the point of view of the beginning Late Middle Ages, and on the other hand influenced by Islamic (Saracen) ideals of furusiyya.~  Artistic representations such as the miles christianus allegory from the mid 13th century, show a knight armed with virtues and facing the vices in mortal combat. The parts of his armor are identified with Christian virtues, thus relating essential military equipment with the religious values of chivalry: ~  The helmet is spes futuri gaudii (hope of future bliss), ~  the shield is fides (faith), ~  the armor is caritas (charity), ~  the lance is perseverantia (perseverance), ~  the sword is verbum Dei (word of God), ~  the banner is regni celestis desiderium (desire for the kingdom of heaven), ~  the horse is bona voluntas (good will), ~  the saddle is christiana religio (Christian religion), ~  the saddlecloth is humilitas (humility), ~  the reins are discretio (discretion), ~  the spurs are disciplina (discipline), ~  the stirrups are propositum boni operis (proposition of good works), ~  and the horse\'s four hooves are delectatio, consensus, bonum opus, consuetudo (delight, consent, good work and exercise).~  Knights were expected, above all, to fight bravely and to display military professionalism and courtesy. When knights were taken as prisoners of war, they were customarily held for ransom in somewhat comfortable surroundings. This same standard of conduct did not apply to non-knights (archers, peasants, foot-soldiers, etc.) who were often slaughtered after capture, and who were viewed during battle as mere impediments to knights\' getting to other knights to fight them.')">Download Answer</button>
+    </div>
+    <br>
+</div>
+
+<button type="button" class="collapsible">Answers</button>
+<div class="colcontent">
+<p>Knighthood</p><p style="text-indent: 1.5em;">  Source: Wikipedia</p><p style="text-indent: 1.5em;">  A knight is a person granted an honorary title of knighthood by a monarch or other political leader for service to the Monarch or country, especially in a military capacity. Historically, in Europe, knighthood has been conferred upon mounted warriors. During the High Middle Ages, knighthood was considered a class of lower nobility. By the Late Middle Ages, the rank had become associated with the ideals of chivalry, a code of conduct for the perfect courtly Christian warrior. Often, a knight was a vassal who served as a fighter for a lord, with payment in the form of land holdings. The lords trusted the knights, who were skilled in battle on horseback. Since the early modern period, the title of knight is purely honorific, usually bestowed by a monarch, as in the British honor system, often for non-military service to the country. Modern knighthoods are typically awarded in recognition for services rendered to society, which are not necessarily military in nature. The British musician Elton John, for example, is a Knight Bachelor, thus entitled to be called Sir Elton. The female equivalent is a Dame.</p><p style="text-indent: 1.5em;">  Some orders of knighthood, such as the Knights Templar, have become the subject of legend; others have disappeared into obscurity. Today, a number of orders of knighthood continue to exist in several countries, such as the English Order of the Garter, the Swedish Royal Order of the Seraphim, and the Royal Norwegian Order of St. Olav. Each of these orders has its own criteria for eligibility, but knighthood is generally granted by a head of state to selected persons to recognize some worthy achievement.</p><p style="text-indent: 1.5em;">  The first military orders of knighthood were of Knights Hospitaller and of the Holy Sepulchre, both founded at the First Crusade of 1099, followed by the Knights Templar (1119) and the Order of Saint Lazarus (1098). At the time of their foundation, these were intended as monastic orders, whose members would act as simple soldiers protecting pilgrims. It was only over the following century, with the successful conquest of the Holy Land and the rise of the crusader states, that these orders became powerful and prestigious.</p><p style="text-indent: 1.5em;">  The ideal of chivalry as the ethos of the Christian warrior, and the transmutation of the term knight from the meaning "servant, soldier", and of chevalier "mounted soldier," to refer to a member of this ideal class, is significantly influenced by the Crusades, on one hand inspired by the military orders of monastic warriors, as seen retrospectively from the point of view of the beginning Late Middle Ages, and on the other hand influenced by Islamic (Saracen) ideals of furusiyya.</p><p style="text-indent: 1.5em;">  Artistic representations such as the miles christianus allegory from the mid 13th century, show a knight armed with virtues and facing the vices in mortal combat. The parts of his armor are identified with Christian virtues, thus relating essential military equipment with the religious values of chivalry: </p><p style="text-indent: 1.5em;">  The helmet is spes futuri gaudii (hope of future bliss), </p><p style="text-indent: 1.5em;">  the shield is fides (faith), </p><p style="text-indent: 1.5em;">  the armor is caritas (charity), </p><p style="text-indent: 1.5em;">  the lance is perseverantia (perseverance), </p><p style="text-indent: 1.5em;">  the sword is verbum Dei (word of God), </p><p style="text-indent: 1.5em;">  the banner is regni celestis desiderium (desire for the kingdom of heaven), </p><p style="text-indent: 1.5em;">  the horse is bona voluntas (good will), </p><p style="text-indent: 1.5em;">  the saddle is christiana religio (Christian religion), </p><p style="text-indent: 1.5em;">  the saddlecloth is humilitas (humility), </p><p style="text-indent: 1.5em;">  the reins are discretio (discretion), </p><p style="text-indent: 1.5em;">  the spurs are disciplina (discipline), </p><p style="text-indent: 1.5em;">  the stirrups are propositum boni operis (proposition of good works), </p><p style="text-indent: 1.5em;">  and the horse's four hooves are delectatio, consensus, bonum opus, consuetudo (delight, consent, good work and exercise).</p><p style="text-indent: 1.5em;">  Knights were expected, above all, to fight bravely and to display military professionalism and courtesy. When knights were taken as prisoners of war, they were customarily held for ransom in somewhat comfortable surroundings. This same standard of conduct did not apply to non-knights (archers, peasants, foot-soldiers, etc.) who were often slaughtered after capture, and who were viewed during battle as mere impediments to knights' getting to other knights to fight them.</p>
+</div>
+
+<script>
+    var coll = document.getElementsByClassName("collapsible");
+    var i;
+    for (i = 0; i < coll.length; i++){
+        coll[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var content = this.nextElementSibling;
+            if (content.style.display === "block"){
+                content.style.display = "none";
+            }
+            else{
+                content.style.display = "block";
+            }
+        });
+    }
+</script>
+                   
+    <form method="POST" action="/uebfa/answers/12_lp_assessment_g_knighthood">
+    <input type="hidden" name="_token" value="e5qT21ckSf0ZO8ogEghEPPwaraXqrmjwuIfv88tx" autocomplete="off">    <input type="hidden" name="_method" value="PUT"><script>
+    var key="uebfa/answers/12_lp_assessment_g_knighthood";
+    var resetURL="/uebfa/practice/12_lp_assessment_g_knighthood";
+    window.onload = userScore;</script>
+
+
+<h2>Knighthood 
+
+ATOS 12.58 Multiple Choice</h2>
+    <div id="practice_score">
+    </div>
+
+    <div id="practice_questions">
+<p><span style="font-weight: bold">Question 1 </span>(10 points)</p><p class="braille">⠠⠱⠀⠷⠀⠮⠀⠋⠕⠇⠇⠪⠬⠀⠊⠎⠀⠝⠀⠞⠗⠥⠑⠀⠁⠃⠀⠅⠝⠊⠣⠞⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question1" id="Question1_choice0" type="radio" value="0"><label for="Question1_choice0" class="braille"> ⠠⠅⠝⠊⠣⠞⠎⠀⠜⠑⠀⠗⠑⠺⠜⠙⠫⠀⠿⠀⠸⠮⠀⠃⠗⠁⠧⠻⠽⠀⠯<br>⠀⠎⠻⠧⠊⠉⠑⠀⠞⠕⠀⠸⠮⠀⠉⠨⠞⠗⠽⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice1" type="radio" value="1"><label for="Question1_choice1" class="braille"> ⠠⠮⠀⠊⠙⠑⠁⠀⠷⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠌⠜⠞⠫⠀⠋<br>⠀⠃⠗⠁⠧⠑⠀⠍⠢⠀⠏⠗⠕⠞⠑⠉⠞⠬⠀⠞⠗⠁⠧⠑⠇⠻⠎⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice2" type="radio" value="2"><label for="Question1_choice2" class="braille"> ⠠⠝⠀⠕⠝⠇⠽⠀⠍⠌⠀⠁⠀⠅⠝⠊⠣⠞⠀⠆⠀⠛⠙⠀⠔<br>⠀⠃⠁⠞⠞⠇⠑⠂⠀⠃⠀⠓⠑⠀⠍⠌⠀⠁⠇⠀⠆⠀⠜⠞⠊⠌⠊⠉⠲</label><br><br></span></div><div><span><input name="Question1" id="Question1_choice3" type="radio" value="3"><label for="Question1_choice3" class="braille"> ⠠⠅⠝⠊⠣⠞⠎⠀⠍⠌⠀⠁⠇⠀⠥⠏⠓⠕⠇⠙⠀⠆⠓⠁⠧⠊⠕⠗⠁⠇<br>⠀⠌⠯⠜⠙⠎⠀⠞⠪⠜⠙⠎⠀⠕⠮⠗⠎⠀⠎⠡⠀⠵⠀⠓⠐⠕⠌⠽⠀⠯<br>⠀⠔⠞⠑⠛⠗⠰⠽⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 2 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠓⠁⠎⠀⠮⠀⠊⠙⠑⠁⠀⠷⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠡⠁⠝⠛⠫⠀⠔⠀⠮<br>⠀⠏⠁⠌⠀⠉⠢⠞⠥⠗⠊⠑⠎⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question2" id="Question2_choice0" type="radio" value="0"><label for="Question2_choice0" class="braille"> ⠠⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠓⠁⠎⠀⠝⠀⠡⠁⠝⠛⠫⠲⠀⠠⠮<br>⠀⠠⠃⠗⠊⠞⠊⠩⠀⠜⠍⠫⠀⠿⠉⠑⠎⠀⠓⠁⠎⠀⠁⠀⠃⠗⠁⠝⠡⠀⠷<br>⠀⠅⠝⠊⠣⠞⠎⠀⠱⠀⠮⠽⠀⠎⠢⠙⠀⠳⠀⠔⠀⠸⠮⠀⠜⠍⠕⠗⠀⠱⠢<br>⠀⠮⠽⠀⠜⠑⠀⠝⠑⠫⠫⠀⠔⠀⠏⠇⠁⠉⠑⠎⠀⠎⠡⠀⠵<br>⠀⠠⠊⠗⠁⠟⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice1" type="radio" value="1"><label for="Question2_choice1" class="braille"> ⠠⠱⠢⠀⠜⠍⠕⠗⠀⠯⠀⠠⠎⠏⠑⠻⠎⠀⠶⠀⠝⠕⠀⠇⠰⠛⠻<br>⠀⠝⠑⠫⠫⠀⠔⠀⠃⠁⠞⠞⠇⠑⠂⠀⠮⠀⠊⠙⠑⠁⠀⠷<br>⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠆⠛⠁⠝⠀⠞⠕⠀⠞⠁⠅⠑⠀⠕⠝⠀⠁<br>⠀⠎⠻⠧⠊⠉⠑⠀⠕⠗⠊⠢⠞⠫⠀⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice2" type="radio" value="2"><label for="Question2_choice2" class="braille"> ⠠⠅⠝⠊⠣⠞⠎⠀⠌⠀⠑⠭⠊⠌⠂⠀⠃⠀⠞⠙⠀⠮⠽⠀⠥⠎⠑<br>⠀⠙⠊⠖⠻⠢⠞⠀⠺⠂⠏⠕⠝⠎⠀⠎⠡⠀⠵⠀⠇⠁⠎⠻⠀⠛⠥⠊⠙⠫<br>⠀⠍⠊⠎⠎⠊⠇⠑⠎⠲</label><br><br></span></div><div><span><input name="Question2" id="Question2_choice3" type="radio" value="3"><label for="Question2_choice3" class="braille"> ⠠⠮⠀⠊⠙⠑⠁⠀⠷⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠓⠁⠎⠀⠡⠁⠝⠛⠫⠀⠋<br>⠀⠆⠬⠀⠏⠕⠎⠊⠞⠊⠧⠑⠀⠞⠕⠀⠆⠬⠀⠝⠑⠛⠁⠞⠊⠧⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 3 </span>(10 points)</p><p class="braille">⠠⠓⠪⠀⠙⠕⠑⠎⠀⠮⠀⠁⠥⠹⠕⠗⠀⠕⠗⠛⠁⠝⠊⠵⠑⠀⠹⠀⠑⠎⠎⠁⠽⠀⠁⠃<br>⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question3" id="Question3_choice0" type="radio" value="0"><label for="Question3_choice0" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠛⠊⠧⠑⠎⠀⠁⠀⠩⠕⠗⠞⠀⠙⠑⠋⠔⠊⠰⠝⠀⠷<br>⠀⠅⠝⠊⠣⠞⠎⠂⠀⠮⠝⠀⠸⠮⠀⠓⠊⠌⠕⠗⠊⠉⠁⠇<br>⠀⠃⠁⠉⠅⠛⠗⠨⠙⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice1" type="radio" value="1"><label for="Question3_choice1" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠞⠑⠇⠇⠎⠀⠮⠀⠌⠕⠗⠽⠀⠷⠀⠁<br>⠀⠋⠊⠉⠰⠝⠁⠇⠀⠅⠝⠊⠣⠞⠀⠙⠑⠎⠉⠗⠊⠃⠬⠀⠓⠪⠀⠓⠑<br>⠀⠆⠉⠁⠍⠑⠀⠁⠀⠅⠝⠊⠣⠞⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice2" type="radio" value="2"><label for="Question3_choice2" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠟⠥⠕⠞⠑⠎⠀⠎⠐⠑⠁⠇⠀⠏⠁⠎⠎⠁⠛⠑⠎<br>⠀⠋⠀⠸⠍⠀⠓⠊⠌⠕⠗⠊⠉⠁⠇⠀⠏⠻⠊⠕⠙⠎⠀⠞⠕⠀⠩⠪⠀⠮<br>⠀⠊⠍⠏⠕⠗⠞⠨⠑⠀⠷⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠔⠀⠓⠊⠌⠕⠗⠽⠲</label><br><br></span></div><div><span><input name="Question3" id="Question3_choice3" type="radio" value="3"><label for="Question3_choice3" class="braille"> ⠠⠮⠀⠁⠥⠹⠕⠗⠀⠛⠊⠧⠑⠎⠀⠑⠭⠁⠍⠏⠇⠑⠎⠀⠋<br>⠀⠓⠊⠌⠕⠗⠊⠉⠁⠇⠀⠏⠕⠏⠥⠇⠜⠀⠉⠥⠇⠞⠥⠗⠑⠀⠔⠉⠇⠥⠙⠬<br>⠀⠏⠁⠔⠞⠬⠎⠀⠯⠀⠉⠜⠞⠕⠕⠝⠎⠀⠞⠕⠀⠩⠪⠀⠮<br>⠀⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠀⠷⠀⠅⠝⠊⠣⠞⠎⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 4 </span>(10 points)</p><p class="braille">⠠⠃⠁⠎⠫⠀⠕⠝⠀⠮⠀⠇⠁⠝⠛⠥⠁⠛⠑⠀⠔⠀⠹⠀⠑⠎⠎⠁⠽⠀⠱⠀⠷⠀⠮<br>⠀⠋⠕⠇⠇⠪⠬⠀⠉⠙⠀⠆⠀⠞⠗⠥⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question4" id="Question4_choice0" type="radio" value="0"><label for="Question4_choice0" class="braille"> ⠠⠹⠀⠊⠎⠀⠁⠀⠍⠁⠝⠥⠁⠇⠀⠱⠀⠉⠙⠀⠆⠀⠞⠊⠞⠇⠫⠂<br>⠀⠦⠓⠪⠀⠞⠕⠀⠆⠉⠕⠍⠑⠀⠁⠀⠅⠝⠊⠣⠞⠲⠴</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice1" type="radio" value="1"><label for="Question4_choice1" class="braille"> ⠠⠹⠀⠊⠎⠀⠁⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠙⠕⠉⠥⠰⠞⠀⠕⠝⠀⠮<br>⠀⠏⠗⠕⠏⠻⠀⠆⠓⠁⠧⠊⠕⠗⠀⠷⠀⠁⠀⠓⠕⠇⠽⠀⠋⠊⠣⠞⠻⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice2" type="radio" value="2"><label for="Question4_choice2" class="braille"> ⠠⠹⠀⠊⠎⠀⠁⠝⠀⠔⠿⠍⠁⠞⠊⠧⠑⠀⠙⠕⠉⠥⠰⠞⠀⠕⠝<br>⠀⠅⠝⠊⠣⠞⠓⠕⠕⠙⠀⠍⠂⠝⠞⠀⠿⠀⠁⠇⠍⠀⠁⠝⠽⠀⠗⠂⠙⠻⠲</label><br><br></span></div><div><span><input name="Question4" id="Question4_choice3" type="radio" value="3"><label for="Question4_choice3" class="braille"> ⠠⠹⠀⠊⠎⠀⠁⠀⠎⠡⠕⠇⠜⠇⠽⠀⠙⠕⠉⠥⠰⠞⠀⠔⠞⠢⠙⠬⠀⠞⠕<br>⠀⠏⠗⠕⠧⠑⠀⠮⠀⠝⠑⠉⠑⠎⠎⠰⠽⠀⠷⠀⠅⠝⠊⠣⠞⠎⠀⠔<br>⠀⠁⠝⠉⠊⠢⠞⠀⠯⠀⠍⠕⠙⠻⠝⠀⠉⠥⠇⠞⠥⠗⠑⠲</label><br><br></span></div></fieldset></div><br><br>
+<p><span style="font-weight: bold">Question 5 </span>(10 points)</p><p class="braille">⠠⠔⠀⠹⠀⠑⠎⠎⠁⠽⠀⠺⠑⠀⠇⠑⠜⠝⠀⠞⠀⠜⠞⠊⠌⠎⠀⠙⠑⠏⠊⠉⠞⠫<br>⠀⠅⠝⠊⠣⠞⠎⠀⠔⠀⠜⠍⠕⠗⠂⠀⠑⠁⠡⠀⠐⠏⠀⠷⠀⠸⠮⠀⠑⠟⠥⠊⠏⠰⠞<br>⠀⠊⠙⠢⠞⠊⠋⠊⠫⠀⠾⠀⠗⠑⠇⠊⠛⠊⠳⠎⠀⠎⠊⠛⠝⠊⠋⠊⠉⠨⠑⠂⠀⠿<br>⠀⠑⠭⠁⠍⠏⠇⠑⠂⠀⠮⠀⠎⠘⠺⠀⠴⠀⠇⠁⠃⠑⠇⠫⠀⠮⠀⠦⠘⠺⠀⠷⠀⠠⠛⠕⠙⠲⠴<br>⠀⠠⠱⠁⠞⠀⠏⠥⠗⠏⠕⠎⠑⠀⠺⠙⠀⠘⠮⠀⠏⠁⠔⠞⠬⠎⠀⠍⠕⠌⠀⠇⠊⠅⠑⠇⠽<br>⠀⠎⠻⠧⠑⠦</p><div class="vertical-radio-buttons"><fieldset style="border: 0;"><div><span><input name="Question5" id="Question5_choice0" type="radio" value="0"><label for="Question5_choice0" class="braille"> ⠙⠑⠉⠕⠗⠁⠰⠝</label><br></span></div><div><span><input name="Question5" id="Question5_choice1" type="radio" value="1"><label for="Question5_choice1" class="braille"> ⠢⠞⠻⠞⠁⠔⠰⠞</label><br></span></div><div><span><input name="Question5" id="Question5_choice2" type="radio" value="2"><label for="Question5_choice2" class="braille"> ⠺⠜⠝⠬</label><br></span></div><div><span><input name="Question5" id="Question5_choice3" type="radio" value="3"><label for="Question5_choice3" class="braille"> ⠫⠥⠉⠁⠰⠝</label><br></span></div></fieldset></div><br><br>
+
+    <input type="submit" value="Check Answers">
+    
+
+</div></form>
+    
+    <br><br><div></div>    
+        <br><br><br>
+    <footer style="text-align: center;">
+    <p><img src="/img/cal_state_la_logo_small.png" alt="Cal State LA Logo" style="margin:0 10px 0 10px;"><img src="/img/dept_of_education_logo.png" alt="Department of Education Logo" style="margin:0 10px 0 10px;"><img src="/img/APH_logo_small.png" alt="APH Logo" style="margin:0 10px 0 10px;"></p>
+    <p>This project is sponsored by the US Department of Education, Rehabilitation Services Administration (H235E190002), awarded to California State University, Los Angeles in collaboration with the American Printing House for the Blind.</p>
+    <p><strong><a href="http://www.aph.org/accessibility/">Notice: Accessibility of APH Websites</a></strong></p></footer>
+    </div>
+
+
+
+  </div>
+  <!-- Scripts -->
+  <script src="/js/app.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;34cdfba832f5452f95eed4cc45d4de02&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="cf_modal_container"></div><div></div></body></html>

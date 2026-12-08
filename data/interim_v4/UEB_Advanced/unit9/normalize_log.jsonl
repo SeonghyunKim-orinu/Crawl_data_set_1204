@@ -1,0 +1,33 @@
+{"line": 1, "field": "print", "before": "$\\sin 39$", "after": "\\sin 39", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$\\sin x + 2$", "after": "\\sin x + 2", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$3\\sin x$", "after": "3\\sin x", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$\\sin(x + 2)$", "after": "\\sin(x + 2)", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$\\sin X$", "after": "\\sin X", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$\\frac{1}{\\cos\\theta}$", "after": "\\frac{1}{\\cosθ}", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$\\sin\\frac{\\pi}{15}$", "after": "\\sin\\frac{π}{15}", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$\\alpha = b\\frac{\\sin\\alpha}{\\sin\\beta}$", "after": "α= b\\frac{\\sinα}{\\sinβ}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$\\tan\\theta = \\ \\frac{\\sin\\theta}{\\cos\\theta}$", "after": "\\tanθ= \\ \\frac{\\sinθ}{\\cosθ}", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$\\lim_{\\theta\\ \\rightarrow 0}{\\cos\\theta}$", "after": "\\lim_{θ\\ → 0}{\\cosθ}", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$\\log_{2}(50)$", "after": "\\log₂(50)", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$\\log_{7}36$", "after": "\\log₇36", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$\\log x$", "after": "\\log x", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "${5\\log}_{x}$", "after": "{5\\log}_{x}", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$x\\ \\log$", "after": "x\\ \\log", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "$\\log_{e}$", "after": "\\log_{e}", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$\\log_{e}16 = \\ln 16$", "after": "\\log_{e}16 = \\ln 16", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$3! = 1*2*3 = 6$", "after": "3! = 1*2*3 = 6", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$n! = n(n - 1)$", "after": "n! = n(n - 1)", "reason": "math_marks_removed"}
+{"line": 20, "field": "print", "before": "$|25|$", "after": "|25|", "reason": "math_marks_removed"}
+{"line": 21, "field": "print", "before": "$|x| = | - x|$", "after": "|x| = | - x|", "reason": "math_marks_removed"}
+{"line": 22, "field": "print", "before": "$|\\overrightarrow{xy}|$", "after": "|\\overrightarrow{xy}|", "reason": "math_marks_removed"}
+{"line": 23, "field": "print", "before": "$\\sqrt{x^{2}}\\ = \\ |x|$", "after": "\\sqrt{x²}\\ = \\ |x|", "reason": "math_marks_removed"}
+{"line": 24, "field": "print", "before": "$d(y)$", "after": "d(y)", "reason": "math_marks_removed"}
+{"line": 25, "field": "print", "before": "$d\\lbrack f(x)\\rbrack$", "after": "d[f(x)]", "reason": "math_marks_removed"}
+{"line": 26, "field": "print", "before": "$\\frac{dy}{dx}$", "after": "\\frac{dy}{dx}", "reason": "math_marks_removed"}
+{"line": 27, "field": "print", "before": "$fʺ(x) = 3x - 4$", "after": "fʺ(x) = 3x - 4", "reason": "math_marks_removed"}
+{"line": 28, "field": "print", "before": "$\\int_{}^{}{2(x)dx}$", "after": "\\int_{}^{}{2(x)dx}", "reason": "math_marks_removed"}
+{"line": 29, "field": "print", "before": "$\\int_{a}^{b}{f(x)dx}$", "after": "\\int_{a}^{b}{f(x)dx}", "reason": "math_marks_removed"}
+{"line": 30, "field": "print", "before": "${\\log }_{2}16$", "after": "{\\log }₂16", "reason": "math_marks_removed"}
+{"line": 31, "field": "print", "before": "$5!=120$", "after": "5!=120", "reason": "math_marks_removed"}
+{"line": 32, "field": "print", "before": "${f}^{'}(x)$", "after": "{f}^{'}(x)", "reason": "math_marks_removed"}
+{"line": 33, "field": "print", "before": "$\\frac{\\sin \\alpha }{\\sin \\beta }$", "after": "\\frac{\\sin α}{\\sin β}", "reason": "math_marks_removed"}
