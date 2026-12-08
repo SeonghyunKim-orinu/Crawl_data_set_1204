@@ -143,12 +143,12 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--course", required=True, help="targets.csv의 course 값 (예: UEB_Foundation)")
     ap.add_argument("--unit", required=True, help="targets.csv의 unit 값 (예: 1, PPK)")
-    ap.add_argument("--skip", nargs="*", default=[], help="사용자가 제외하라고 지시한 URL")
-    ap.add_argument("--sentence-table", nargs="*", default=[], dest="sentence_tables",
+    ap.add_argument("--skip", action="extend", nargs="+", default=[], help="사용자가 제외하라고 지시한 URL")
+    ap.add_argument("--sentence-table", action="extend", nargs="+", default=[], dest="sentence_tables",
                     help="한 문장을 단어별 칸으로 나눈 예시 표: URL#표번호 (analyst가 단원 내용을 보고 판단)")
     ap.add_argument("--exclude", action="append", nargs=2, default=[], metavar=("URL", "BRAILLE"),
                     help="사용자가 제외하라고 지시한 쌍(페이지 URL과 그 쌍의 점자). 여러 번 쓸 수 있다")
-    ap.add_argument("--word-table", nargs="*", default=[], dest="word_tables",
+    ap.add_argument("--word-table", action="extend", nargs="+", default=[], dest="word_tables",
                     help="축약이 든 실제 단어 예시 표: URL#표번호. 축약어 자체를 나열한 표·기호 이름표는 지정하지 않는다")
     args = ap.parse_args()
     try:
