@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "Unit 7 Constants and Other Common Math Symbols",
       "site_grade": 2,
-      "expected_count": 9,
+      "expected_count": 22,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=23, uncontracted표시=True",
-      "notes": "lesson 쌍 9개 확인. 'Plus/minus minus/plus<span.brlemphasis><br></span><math>' 쌍은 제외됨(사용자 결정 2026-12-07, 빈 태그·br 건너뛰고 앞 텍스트 확인). 표 없음. signals의 uncontracted표시=True는 설명문 'not already in uncontracted mode'일 뿐 비축약 페이지 표시가 아니므로 site_grade 2(UEB 2.5.5, 5.7.1 문맥)"
+      "notes": ""
     },
     {
       "order": 2,
@@ -22,15 +22,15 @@
       "type": "practice",
       "section": "Unit 7 Practice: Constants and Less Common Math Symbols",
       "site_grade": 2,
-      "expected_count": 3,
+      "expected_count": 4,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=32, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 3문항 중 정답 확인된 쌍 포함; 옮겨 쓰기 0문항. 객관식 3문항(Q4~Q6) 모두 보기별 채점(choice0 Correct/choice1·2 Incorrect, 체크 반영)으로 정답 확인 3/3. Q6 ±=⠸⠖(UEB 기술지침 2014 2.10 plus or minus)"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",
-  "notes": "v3 비교: v3는 lesson 9 + practice/7a skip(0). v4는 lesson 9(동일), practice/7a 3(객관식 정답 확인으로 신규)",
+  "notes": "",
   "issues": []
 }

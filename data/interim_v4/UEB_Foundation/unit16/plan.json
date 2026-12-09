@@ -42,7 +42,7 @@
       "type": "lesson",
       "section": "Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",
       "site_grade": 2,
-      "expected_count": 10,
+      "expected_count": 12,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
@@ -58,12 +58,12 @@
       "type": "practice",
       "section": "Unit 16 Other Geometric Symbols Practice",
       "site_grade": 2,
-      "expected_count": 3,
+      "expected_count": 8,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=29, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 9문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",

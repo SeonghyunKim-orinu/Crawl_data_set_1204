@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "Unit 1 Intro to Nemeth Code",
       "site_grade": 2,
-      "expected_count": 17,
+      "expected_count": 24,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=17, uncontracted표시=True",
-      "notes": "점자 전용 <p> 17쌍, 표 2개는 기호 이름표(Numeric Indicator, 쉼표·소수점·붙임표·프라임)라 수집 안 함. site_grade 2 근거: 'uncontracted' 문구는 Nemeth Code 일반 설명(Nemeth 2022 Rule 4 문장 부분 외 UEB 전환 없음)이지 비축약 표시가 아님; grade 판별은 engine-checker가 한다. 'Pages 12-15', 'Room 5-b' 등 붙임표는 v4 LaTeX 규칙상 no_math. 제외 쌍 0."
+      "notes": ""
     },
     {
       "order": 2,
@@ -27,10 +27,10 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=24, label.braille=16, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함; 옮겨 쓰기 4(Q1,2,3,5) + 객관식 정답확인 4/4(Q4 보기0, Q6 보기2, Q9 보기2, Q10 보기2: 각 정확히 한 보기만 Correct), 짝짓기 Q7·Q8 제외"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",
-  "notes": "v3 대비: lesson 17 동일, practice 4 -> 8(객관식 4문항 정답 확인 수집 추가). Section 변화 없음.",
+  "notes": "",
   "issues": []
 }

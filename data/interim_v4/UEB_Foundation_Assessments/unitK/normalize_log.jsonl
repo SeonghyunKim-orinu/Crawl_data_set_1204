@@ -34,7 +34,3 @@
 {"line": 34, "field": "print", "before": "Pat and Dad have fun. They like to go to the park. They play at the park. They will go to the park today.", "after": "They like to go to the park.", "reason": "sentence_row_split"}
 {"line": 35, "field": "print", "before": "Pat and Dad have fun. They like to go to the park. They play at the park. They will go to the park today.", "after": "They play at the park.", "reason": "sentence_row_split"}
 {"line": 36, "field": "print", "before": "Pat and Dad have fun. They like to go to the park. They play at the park. They will go to the park today.", "after": "They will go to the park today.", "reason": "sentence_row_split"}
-{"line": 23, "field": "row", "before": "which", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 25, "field": "row", "before": "do", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 28, "field": "row", "before": "will", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 32, "field": "row", "before": "out", "after": "", "reason": "excluded_single_cell_word"}

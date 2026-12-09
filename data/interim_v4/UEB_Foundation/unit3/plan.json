@@ -9,8 +9,9 @@
       "type": "lesson",
       "section": "Unit 3 Strong Contractions (and, for, of, the, with) [UEB §§ 2.2, 10.3]",
       "site_grade": 2,
-      "expected_count": 17,
+      "expected_count": 22,
       "word_tables": [
+        0,
         3
       ],
       "sentence_tables": [
@@ -44,7 +45,7 @@
         }
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "표 판단(번호는 0부터): #0 and/for/of/the/with=축약어 이름표(수집 안 함, UEB 10.3); #1 'the dogs go for rides with people and have lots of fun'=문장 표(--sentence-table); #2 'randy foregoes therapy and withdraws to the sofa'=문장 표(--sentence-table); #3 hand form off then…=예시 단어 표(--word-table). v3와 동일. site_grade 2(비축약 표시 없음). expected 17=v3 17."
+      "notes": ""
     },
     {
       "order": 2,
@@ -52,12 +53,12 @@
       "type": "lesson",
       "section": "Unit 3 Capitals and Ending Punctuation [UEB §§ 7.1, 7.5, 8.3-8.4]",
       "site_grade": 2,
-      "expected_count": 5,
+      "expected_count": 13,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=5, uncontracted표시=False",
-      "notes": "단어 수가 맞지 않아 제외 2건: 표(이름표로 판단): Capital Letter, Capital Word, Period, Question Mark / 표(이름표로 판단): cap. word, hey, excl. pt., cap. | 이름표 표 2개 제외는 v3와 동일. expected 5=v3 5."
+      "notes": "단어 수가 맞지 않아 제외 2건: 표(이름표로 판단): Capital Letter, Capital Word, Period, Question Mark / 표(이름표로 판단): cap. word, hey, excl. pt., cap."
     },
     {
       "order": 3,
@@ -65,12 +66,12 @@
       "type": "practice",
       "section": "Unit 3 Practice",
       "site_grade": 2,
-      "expected_count": 7,
+      "expected_count": 9,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=24, label.braille=11, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 5(Q2,3,4,5,8) + 영문→점자 객관식 2(Q6,Q7, 사용자 결정 2026-12-08). 정답 확인 2/2: Q6=첫 보기(choice0) Correct, choice1·마지막 보기 Incorrect(⠠⠊⠀⠞⠕⠇⠙⠀⠽⠀⠞⠕⠀⠠⠠⠎⠊⠞⠖), Q7=마지막 보기 Correct(answers_), choice0·choice1 Incorrect; 각 문항 한 보기만 Correct이고 체크됨. Q1·Q9(점자→영문 보기)는 대상 아님. v3 5 -> v4 7(+2 객관식)."
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함"
     },
     {
       "order": 4,
@@ -83,7 +84,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=11, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "v3와 동일 11"
+      "notes": ""
     },
     {
       "order": 5,
@@ -96,7 +97,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=True",
-      "notes": "writing 유형 자동 skip(사이트에 점자 정답 없음); h1이 비어 있어 목차 제목을 Section으로 사용; 비축약 표시가 있으나 skip이라 무관"
+      "notes": "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04); h1이 비어 있어 목차 제목을 Section으로 사용"
     }
   ],
   "source": "targets.csv",

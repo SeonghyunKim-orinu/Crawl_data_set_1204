@@ -1,10 +1,34 @@
 ﻿Section	Print	Braille	Grade
+Unit 7 Constants and Other Common Math Symbols	π	⠨⠏	1
+Unit 7 Constants and Other Common Math Symbols	$\pi$	⠨⠏	1
+Unit 7 Constants and Other Common Math Symbols	∞	⠼⠿	1
+Unit 7 Constants and Other Common Math Symbols	$\infty$	⠼⠿	1
 Unit 7 Constants and Other Common Math Symbols	φ=\frac{1+\sqrt{5}}{2}	⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾	2
 Unit 7 Constants and Other Common Math Symbols	$\phi =\frac{1+\sqrt{5}}{2}$	⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾	2
 Unit 7 Constants and Other Common Math Symbols	i=\sqrt{-1}	⠰⠊⠀⠐⠶⠀⠰⠩⠐⠤⠼⠁⠬	2
 Unit 7 Constants and Other Common Math Symbols	$i=\sqrt{-1}$	⠰⠊⠀⠐⠶⠀⠰⠩⠐⠤⠼⠁⠬	2
+Unit 7 Constants and Other Common Math Symbols	∘	⠐⠴	1
+Unit 7 Constants and Other Common Math Symbols	$\circ$	⠐⠴	1
+Unit 7 Constants and Other Common Math Symbols	×	⠐⠦	1
+Unit 7 Constants and Other Common Math Symbols	$\times$	⠐⠦	1
+Unit 7 Constants and Other Common Math Symbols	∓	⠸⠤	1
+Unit 7 Constants and Other Common Math Symbols	$\mp$	⠸⠤	1
+Unit 7 Constants and Other Common Math Symbols	±	⠸⠖	1
+Unit 7 Constants and Other Common Math Symbols	$\pm$	⠸⠖	1
 Unit 7 Constants and Other Common Math Symbols	a∘b	⠁⠐⠴⠃	2
 Unit 7 Constants and Other Common Math Symbols	$a\circ b$	⠁⠐⠴⠃	2
+Unit 7 Constants and Other Common Math Symbols	\propto	⠸⠐⠶	1
+Unit 7 Constants and Other Common Math Symbols	$\propto$	⠸⠐⠶	1
+Unit 7 Constants and Other Common Math Symbols	≈	⠘⠔	1
+Unit 7 Constants and Other Common Math Symbols	\sim	⠈⠔	2
+Unit 7 Constants and Other Common Math Symbols	$\sim$	⠈⠔	2
+Unit 7 Constants and Other Common Math Symbols	≅	⠐⠸⠔	1
+Unit 7 Constants and Other Common Math Symbols	$\cong$	⠐⠸⠔	1
+Unit 7 Constants and Other Common Math Symbols	≡	⠸⠿	1
+Unit 7 Constants and Other Common Math Symbols	∥	⠼⠇	1
+Unit 7 Constants and Other Common Math Symbols	$\parallel$	⠼⠇	1
+Unit 7 Constants and Other Common Math Symbols	⊥	⠼⠤	1
+Unit 7 Constants and Other Common Math Symbols	$\perp$	⠼⠤	1
 Unit 7 Constants and Other Common Math Symbols	ab∥cd	⠰⠁⠃⠀⠼⠇⠀⠰⠉⠙	2
 Unit 7 Constants and Other Common Math Symbols	$ab\parallel cd$	⠰⠁⠃⠀⠼⠇⠀⠰⠉⠙	2
 Unit 7 Constants and Other Common Math Symbols	BD⊥EG	⠠⠠⠃⠙⠀⠼⠤⠀⠠⠠⠑⠛	2
@@ -17,6 +41,8 @@ Unit 7 Constants and Other Common Math Symbols	{\log }_{e}10=0.434	⠇⠕⠛⠰�
 Unit 7 Constants and Other Common Math Symbols	${\log }_{e}10=0.434$	⠇⠕⠛⠰⠢⠑⠼⠁⠚⠀⠐⠶⠀⠼⠚⠲⠙⠉⠙	2
 Unit 7 Constants and Other Common Math Symbols	S=(n-2)π	⠰⠠⠎⠀⠐⠶⠀⠐⠣⠝⠐⠤⠼⠃⠐⠜⠨⠏	2
 Unit 7 Constants and Other Common Math Symbols	$S=(n-2)\pi$	⠰⠠⠎⠀⠐⠶⠀⠐⠣⠝⠐⠤⠼⠃⠐⠜⠨⠏	2
+Unit 7 Practice: Constants and Less Common Math Symbols	BC⊥FG	⠠⠠⠃⠉⠀⠼⠤⠀⠠⠠⠋⠛	2
+Unit 7 Practice: Constants and Less Common Math Symbols	$BC\perp FG$	⠠⠠⠃⠉⠀⠼⠤⠀⠠⠠⠋⠛	2
 Unit 7 Practice: Constants and Less Common Math Symbols	πr²	⠨⠏⠗⠰⠔⠼⠃	1
 Unit 7 Practice: Constants and Less Common Math Symbols	$\pi {r}^{2}$	⠨⠏⠗⠰⠔⠼⠃	1
 Unit 7 Practice: Constants and Less Common Math Symbols	(2+5i)	⠐⠣⠼⠃⠐⠖⠼⠑⠰⠊⠐⠜	2

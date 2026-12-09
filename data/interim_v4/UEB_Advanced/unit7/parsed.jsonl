@@ -1,12 +1,26 @@
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\pi$", "braille": "⠨⠏", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "∞", "braille": "⠼⠿", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\phi =\\frac{1+\\sqrt{5}}{2}$", "braille": "⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$i=\\sqrt{-1}$", "braille": "⠰⠊⠀⠐⠶⠀⠰⠩⠐⠤⠼⠁⠬", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\circ$", "braille": "⠐⠴", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\times$", "braille": "⠐⠦", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\mp$", "braille": "⠸⠤", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\pm$", "braille": "⠸⠖", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$a\\circ b$", "braille": "⠁⠐⠴⠃", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\propto$", "braille": "⠸⠐⠶", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "≈", "braille": "⠘⠔", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\sim$", "braille": "⠈⠔", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\cong$", "braille": "⠐⠸⠔", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "≡", "braille": "⠸⠿", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\parallel$", "braille": "⠼⠇", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\perp$", "braille": "⠼⠤", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$ab\\parallel cd$", "braille": "⠰⠁⠃⠀⠼⠇⠀⠰⠉⠙", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$BD\\perp EG$", "braille": "⠠⠠⠃⠙⠀⠼⠤⠀⠠⠠⠑⠛", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\angle Q\\neq \\angle R$", "braille": "⠸⠪⠠⠟⠀⠐⠶⠈⠱⠀⠸⠪⠠⠗", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$6+i\\sqrt{5}$", "braille": "⠼⠋⠐⠖⠊⠩⠼⠑⠬", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "${\\log }_{e}10=0.434$", "braille": "⠇⠕⠛⠰⠢⠑⠼⠁⠚⠀⠐⠶⠀⠼⠚⠲⠙⠉⠙", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$S=(n-2)\\pi$", "braille": "⠰⠠⠎⠀⠐⠶⠀⠐⠣⠝⠐⠤⠼⠃⠐⠜⠨⠏", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Practice: Constants and Less Common Math Symbols", "print": "$BC\\perp FG$", "braille": "⠠⠠⠃⠉⠀⠼⠤⠀⠠⠠⠋⠛", "source_url": "/uebadvanced/practice/7a", "type": "practice", "site_grade": 2}
 {"section": "Unit 7 Practice: Constants and Less Common Math Symbols", "print": "$\\pi {r}^{2}$", "braille": "⠨⠏⠗⠰⠔⠼⠃", "source_url": "/uebadvanced/practice/7a", "type": "practice", "site_grade": 2}
 {"section": "Unit 7 Practice: Constants and Less Common Math Symbols", "print": "$(2+5i)$", "braille": "⠐⠣⠼⠃⠐⠖⠼⠑⠰⠊⠐⠜", "source_url": "/uebadvanced/practice/7a", "type": "practice", "site_grade": 2}
 {"section": "Unit 7 Practice: Constants and Less Common Math Symbols", "print": "$\\sqrt{16}=\\pm 4$", "braille": "⠰⠩⠼⠁⠋⠬⠀⠐⠶⠀⠸⠖⠀⠼⠙", "source_url": "/uebadvanced/practice/7a", "type": "practice", "site_grade": 2}

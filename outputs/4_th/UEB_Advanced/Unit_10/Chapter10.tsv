@@ -3,6 +3,8 @@ Unit 10 Set Notation	Set\ A = \{ 1,\ 2,\ 3,\ 4\}	⠠⠎⠑⠞⠀⠠⠁⠀⠐⠶�
 Unit 10 Set Notation	$Set\ A = \{ 1,\ 2,\ 3,\ 4\}$	⠠⠎⠑⠞⠀⠠⠁⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠸⠜	2
 Unit 10 Set Notation	Set\ B = \{ 3,\ 4,\ 5\}	⠠⠎⠑⠞⠀⠰⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜	2
 Unit 10 Set Notation	$Set\ B = \{ 3,\ 4,\ 5\}$	⠠⠎⠑⠞⠀⠰⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜	2
+Unit 10 Set Notation	∩	⠨⠦	1
+Unit 10 Set Notation	∪	⠨⠖	1
 Unit 10 Set Notation	A∩B=\{3,4\}	⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜	2
 Unit 10 Set Notation	$A\cap B=\{3,4\}$	⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜	2
 Unit 10 Set Notation	A∪B=\{1,2,3,4,5\}	⠠⠁⠨⠖⠠⠃⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜	2
@@ -11,6 +13,15 @@ Unit 10 Set Notation	B ∪ D = \{\ \}	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸
 Unit 10 Set Notation	$B \cup D = \{\ \}$	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸⠜	2
 Unit 10 Set Notation	B ∪ D = \ ∅	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚	2
 Unit 10 Set Notation	$B \cup D = \ \varnothing$	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚	2
+Unit 10 Set Notation	⊂	⠘⠣	1
+Unit 10 Set Notation	⊃	⠘⠜	1
+Unit 10 Set Notation	∈	⠘⠑	1
+Unit 10 Set Notation	|	⠸⠳	1
+Unit 10 Set Notation	∴	⠠⠡	1
+Unit 10 Set Notation	∵	⠈⠌	1
+Unit 10 Set Notation	$\because$	⠈⠌	1
+Unit 10 Set Notation	∀	⠘⠁	1
+Unit 10 Set Notation	∃	⠘⠢	1
 Unit 10 Set Notation	C⊂B	⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃	2
 Unit 10 Set Notation	$C\subset B$	⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃	2
 Unit 10 Set Notation	A⊃C	⠠⠁⠀⠘⠜⠀⠰⠠⠉	2
@@ -37,6 +48,10 @@ Unit 10 Set Notation	F = \{ y²:1\ ≤ y\ ≥ 10\}	⠰⠰⠰⠠⠋⠀⠐⠶⠀�
 Unit 10 Set Notation	$F = \{ y^{2}:1\ \leq y\ \geq 10\}$	⠰⠰⠰⠠⠋⠀⠐⠶⠀⠸⠣⠽⠔⠼⠃⠒⠼⠁⠀⠸⠈⠣⠀⠽⠀⠸⠈⠜⠀⠼⠁⠚⠸⠜⠰⠄	2
 Unit 10 Practice: Set Notation	7∈D	⠼⠛⠀⠘⠑⠀⠰⠠⠙	2
 Unit 10 Practice: Set Notation	$7\in D$	⠼⠛⠀⠘⠑⠀⠰⠠⠙	2
+Unit 10 Practice: Set Notation	\{x|x>2\}	⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠜⠀⠼⠃⠸⠜	2
+Unit 10 Practice: Set Notation	$\{x|x>2\}$	⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠜⠀⠼⠃⠸⠜	2
 Unit 10 Practice: Set Notation	12∉A	⠼⠁⠃⠀⠘⠑⠈⠱⠀⠠⠁	2
 Unit 10 Practice: Set Notation	$12\notin A$	⠼⠁⠃⠀⠘⠑⠈⠱⠀⠠⠁	2
+Unit 10 Practice: Set Notation	X∩Y=∅	⠠⠭⠨⠦⠠⠽⠀⠐⠶⠀⠈⠚	2
+Unit 10 Practice: Set Notation	$X\cap Y=\emptyset$	⠠⠭⠨⠦⠠⠽⠀⠐⠶⠀⠈⠚	2
 Unit 10 Practice: Set Notation	P\Q	⠠⠏⠸⠡⠠⠟	1

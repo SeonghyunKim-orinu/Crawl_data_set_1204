@@ -9,8 +9,10 @@
       "type": "lesson",
       "section": "Unit 2 Alphabetic Wordsigns [UEB §§ 2.5, 10.1]",
       "site_grade": 2,
-      "expected_count": 6,
-      "word_tables": [],
+      "expected_count": 29,
+      "word_tables": [
+        0
+      ],
       "sentence_tables": [
         1,
         2,
@@ -20,6 +22,12 @@
         6
       ],
       "tables": [
+        {
+          "index": 0,
+          "text": "but can do every from go have just knowledge like more not people quite rather so that us very will it you as",
+          "cells": 23,
+          "auto_sentence": false
+        },
         {
           "index": 1,
           "text": "as you like it",
@@ -58,7 +66,7 @@
         }
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=True",
-      "notes": "표 #1~#6 모두 문장 표(--sentence-table, decisions.md, v3와 동일). 설명 단락 uncontracted 표시는 비축약 예시 설명이며 site_grade는 2 유지"
+      "notes": ""
     },
     {
       "order": 2,
@@ -66,12 +74,12 @@
       "type": "practice",
       "section": "Unit 2 Alphabetic Wordsigns Practice",
       "site_grade": 2,
-      "expected_count": 8,
+      "expected_count": 10,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=18, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 6문항(Q1,3,5,7,9,10) + 영문->점자 객관식 정답 확인 2문항(Q4, Q6) = 8. Q4: 보기0·1 Incorrect, 보기2 Correct 한 보기뿐(체크 확인). Q6: 보기0·2 Incorrect, 보기1 Correct 한 보기뿐(체크 확인). Q2·Q8은 보기가 영문(점점자->영문 방향)이라 대상 아님. 객관식 정답 확인 2문항"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함"
     },
     {
       "order": 3,
@@ -88,6 +96,6 @@
     }
   ],
   "source": "targets.csv",
-  "notes": "유형별 페이지 수가 Unit 1과 다름: {'lesson': 1, 'practice': 2, 'reading': 1} -> {'lesson': 1, 'practice': 1, 'reading': 1} | v3 대비: practice/2 expected 6 -> 8 (객관식 Q4·Q6 추가, 범위 확대 결정 2026-12-08). lesson 6, reading 10 동일.",
+  "notes": "유형별 페이지 수가 Unit 1과 다름: {'lesson': 1, 'practice': 2, 'reading': 1} -> {'lesson': 1, 'practice': 1, 'reading': 1}",
   "issues": []
 }

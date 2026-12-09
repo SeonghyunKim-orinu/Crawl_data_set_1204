@@ -1,12 +1,23 @@
-{"line": 1, "field": "print", "before": "$\\phi =\\frac{1+\\sqrt{5}}{2}$", "after": "φ=\\frac{1+\\sqrt{5}}{2}", "reason": "math_marks_removed"}
-{"line": 2, "field": "print", "before": "$i=\\sqrt{-1}$", "after": "i=\\sqrt{-1}", "reason": "math_marks_removed"}
-{"line": 3, "field": "print", "before": "$a\\circ b$", "after": "a∘b", "reason": "math_marks_removed"}
-{"line": 4, "field": "print", "before": "$ab\\parallel cd$", "after": "ab∥cd", "reason": "math_marks_removed"}
-{"line": 5, "field": "print", "before": "$BD\\perp EG$", "after": "BD⊥EG", "reason": "math_marks_removed"}
-{"line": 6, "field": "print", "before": "$\\angle Q\\neq \\angle R$", "after": "∠Q≠∠R", "reason": "math_marks_removed"}
-{"line": 7, "field": "print", "before": "$6+i\\sqrt{5}$", "after": "6+i\\sqrt{5}", "reason": "math_marks_removed"}
-{"line": 8, "field": "print", "before": "${\\log }_{e}10=0.434$", "after": "{\\log }_{e}10=0.434", "reason": "math_marks_removed"}
-{"line": 9, "field": "print", "before": "$S=(n-2)\\pi$", "after": "S=(n-2)π", "reason": "math_marks_removed"}
-{"line": 10, "field": "print", "before": "$\\pi {r}^{2}$", "after": "πr²", "reason": "math_marks_removed"}
-{"line": 11, "field": "print", "before": "$(2+5i)$", "after": "(2+5i)", "reason": "math_marks_removed"}
-{"line": 12, "field": "print", "before": "$\\sqrt{16}=\\pm 4$", "after": "\\sqrt{16}=±4", "reason": "math_marks_removed"}
+{"line": 1, "field": "print", "before": "$\\pi$", "after": "π", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$\\phi =\\frac{1+\\sqrt{5}}{2}$", "after": "φ=\\frac{1+\\sqrt{5}}{2}", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$i=\\sqrt{-1}$", "after": "i=\\sqrt{-1}", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$\\circ$", "after": "∘", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$\\times$", "after": "×", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$\\mp$", "after": "∓", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$\\pm$", "after": "±", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$a\\circ b$", "after": "a∘b", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$\\propto$", "after": "\\propto", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$\\sim$", "after": "\\sim", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$\\cong$", "after": "≅", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$\\parallel$", "after": "∥", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "$\\perp$", "after": "⊥", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$ab\\parallel cd$", "after": "ab∥cd", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$BD\\perp EG$", "after": "BD⊥EG", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$\\angle Q\\neq \\angle R$", "after": "∠Q≠∠R", "reason": "math_marks_removed"}
+{"line": 20, "field": "print", "before": "$6+i\\sqrt{5}$", "after": "6+i\\sqrt{5}", "reason": "math_marks_removed"}
+{"line": 21, "field": "print", "before": "${\\log }_{e}10=0.434$", "after": "{\\log }_{e}10=0.434", "reason": "math_marks_removed"}
+{"line": 22, "field": "print", "before": "$S=(n-2)\\pi$", "after": "S=(n-2)π", "reason": "math_marks_removed"}
+{"line": 23, "field": "print", "before": "$BC\\perp FG$", "after": "BC⊥FG", "reason": "math_marks_removed"}
+{"line": 24, "field": "print", "before": "$\\pi {r}^{2}$", "after": "πr²", "reason": "math_marks_removed"}
+{"line": 25, "field": "print", "before": "$(2+5i)$", "after": "(2+5i)", "reason": "math_marks_removed"}
+{"line": 26, "field": "print", "before": "$\\sqrt{16}=\\pm 4$", "after": "\\sqrt{16}=±4", "reason": "math_marks_removed"}

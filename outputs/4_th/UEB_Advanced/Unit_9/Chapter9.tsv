@@ -37,6 +37,7 @@ Unit 9 Functions	3! = 1*2*3 = 6	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼
 Unit 9 Functions	$3! = 1*2*3 = 6$	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋	1
 Unit 9 Functions	n! = n(n - 1)	⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜	2
 Unit 9 Functions	$n! = n(n - 1)$	⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜	2
+Unit 9 Functions	|	⠸⠳	1
 Unit 9 Functions	|25|	⠸⠳⠼⠃⠑⠸⠳	1
 Unit 9 Functions	$|25|$	⠸⠳⠼⠃⠑⠸⠳	1
 Unit 9 Functions	|x| = | - x|	⠸⠳⠭⠸⠳⠀⠐⠶⠀⠸⠳⠐⠤⠭⠸⠳	2
@@ -53,12 +54,17 @@ Unit 9 Functions	\frac{dy}{dx}	⠰⠷⠙⠽⠨⠌⠙⠭⠰⠾	2
 Unit 9 Functions	$\frac{dy}{dx}$	⠰⠷⠙⠽⠨⠌⠙⠭⠰⠾	2
 Unit 9 Functions	fʺ(x) = 3x - 4	⠰⠰⠋⠶⠶⠐⠣⠭⠐⠜⠀⠐⠶⠀⠼⠉⠭⠐⠤⠼⠙	2
 Unit 9 Functions	$fʺ(x) = 3x - 4$	⠰⠰⠋⠶⠶⠐⠣⠭⠐⠜⠀⠐⠶⠀⠼⠉⠭⠐⠤⠼⠙	2
+Unit 9 Functions	∫	⠮	1
 Unit 9 Functions	\int_{}^{}{2(x)dx}	⠰⠮⠼⠃⠐⠣⠭⠐⠜⠙⠭	2
 Unit 9 Functions	$\int_{}^{}{2(x)dx}$	⠰⠮⠼⠃⠐⠣⠭⠐⠜⠙⠭	2
 Unit 9 Functions	\int_{a}^{b}{f(x)dx}	⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙⠭	2
 Unit 9 Functions	$\int_{a}^{b}{f(x)dx}$	⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙⠭	2
 Unit 9 Practice: Functions	{\log }₂16	⠇⠕⠛⠰⠢⠼⠃⠼⠁⠋	2
 Unit 9 Practice: Functions	${\log }_{2}16$	⠇⠕⠛⠰⠢⠼⠃⠼⠁⠋	2
+Unit 9 Practice: Functions	|4|=4	⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙	1
+Unit 9 Practice: Functions	$|4|=4$	⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙	1
+Unit 9 Practice: Functions	{\log }_{b}a	⠇⠕⠛⠰⠢⠃⠁	2
+Unit 9 Practice: Functions	${\log }_{b}a$	⠇⠕⠛⠰⠢⠃⠁	2
 Unit 9 Practice: Functions	5!=120	⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚	2
 Unit 9 Practice: Functions	$5!=120$	⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚	2
 Unit 9 Practice: Functions	{f}^{'}(x)	⠰⠰⠋⠶⠐⠣⠭⠐⠜	2

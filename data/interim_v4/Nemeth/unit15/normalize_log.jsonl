@@ -1,2 +1,3 @@
-{"line": 3, "field": "print", "before": "s ↔︎ t", "after": "s ↔ t", "reason": "math_marks_removed"}
-{"line": 7, "field": "print", "before": "$\\overline{x + y}$", "after": "\\overline{x + y}", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "↔︎", "after": "↔", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "s ↔︎ t", "after": "s ↔ t", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$\\overline{x + y}$", "after": "\\overline{x + y}", "reason": "math_marks_removed"}

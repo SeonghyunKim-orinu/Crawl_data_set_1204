@@ -1,8 +1,14 @@
 ﻿Section	Print	Braille	Grade
 Unit 18 Set Notation	Set A = {1, 2, 3, 4}	⠠⠎⠑⠞⠀⠠⠁⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠨⠾	2
 Unit 18 Set Notation	Set B = {3, 4, 5}	⠠⠎⠑⠞⠀⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠠⠀⠢⠨⠾	2
+Unit 18 Set Notation	∩	⠨⠩	2
+Unit 18 Set Notation	∪	⠨⠬	2
 Unit 18 Set Notation	A ∩ B = {3, 4}	⠠⠁⠨⠩⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠨⠾	2
 Unit 18 Set Notation	A ∪ B = {1, 2, 3, 4, 5}	⠠⠁⠨⠬⠠⠃⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠠⠀⠢⠨⠾	2
+Unit 18 Set Notation	⊂	⠸⠐⠅	2
+Unit 18 Set Notation	⊃	⠸⠨⠂	2
+Unit 18 Set Notation	∈	⠈⠑	2
+Unit 18 Set Notation	∴	⠠⠡	2
 Unit 18 Set Notation	5 ∈ B	⠼⠢⠀⠈⠑⠀⠠⠃	2
 Unit 18 Set Notation	C ⊂ B	⠠⠉⠀⠸⠐⠅⠀⠠⠃	2
 Unit 18 Set Notation	A ⊃ C	⠠⠁⠀⠸⠨⠂⠀⠠⠉	2
@@ -21,4 +27,5 @@ Unit 18 Set Notation	{i, ii, iii, iv, v}	⠨⠷⠊⠠⠀⠊⠊⠠⠀⠊⠊⠊⠠
 Unit 18 Set Notation	{∠ d, ∠ e, ∠ f}	⠨⠷⠫⠪⠀⠙⠠⠀⠫⠪⠀⠑⠠⠀⠫⠪⠀⠋⠨⠾	2
 Unit 18 – Set Notation and Enclosed List Practice	23 ∉ E	⠼⠆⠒⠀⠌⠈⠑⠀⠠⠑	2
 Unit 18 – Set Notation and Enclosed List Practice	A ⊃ Z	⠠⠁⠀⠸⠨⠂⠀⠠⠵	2
+Unit 18 – Set Notation and Enclosed List Practice	M ∩ N = {2, 3, 4}	⠠⠍⠨⠩⠠⠝⠀⠨⠅⠀⠨⠷⠆⠠⠀⠒⠠⠀⠲⠨⠾	2
 Unit 18 – Set Notation and Enclosed List Practice	{1,4} ⊂ Y	⠨⠷⠂⠠⠲⠨⠾⠀⠸⠐⠅⠀⠠⠽	2

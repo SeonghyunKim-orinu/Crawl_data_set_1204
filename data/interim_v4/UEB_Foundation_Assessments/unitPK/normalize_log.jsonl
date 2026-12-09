@@ -34,11 +34,3 @@
 {"line": 34, "field": "print", "before": "Look! A fox. The fox is in a box. The fox is asleep. He likes to sleep in the box.", "after": "The fox is in a box.", "reason": "sentence_row_split"}
 {"line": 35, "field": "print", "before": "Look! A fox. The fox is in a box. The fox is asleep. He likes to sleep in the box.", "after": "The fox is asleep.", "reason": "sentence_row_split"}
 {"line": 36, "field": "print", "before": "Look! A fox. The fox is in a box. The fox is asleep. He likes to sleep in the box.", "after": "He likes to sleep in the box.", "reason": "sentence_row_split"}
-{"line": 24, "field": "row", "before": "be", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 25, "field": "row", "before": "this", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 26, "field": "row", "before": "have", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 27, "field": "row", "before": "from", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 29, "field": "row", "before": "but", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 30, "field": "row", "before": "not", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 33, "field": "row", "before": "were", "after": "", "reason": "excluded_single_cell_word"}
-{"line": 41, "field": "row", "before": "can", "after": "", "reason": "excluded_single_cell_word"}

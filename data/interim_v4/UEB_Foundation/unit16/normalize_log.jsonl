@@ -3,8 +3,11 @@
 {"line": 3, "field": "print", "before": "$\\triangle XYZ$", "after": "△XYZ", "reason": "math_marks_removed"}
 {"line": 4, "field": "print", "before": "$4\\bigcirc 4=8$", "after": "4◯4=8", "reason": "math_marks_removed"}
 {"line": 5, "field": "print", "before": "$\\blacktriangle XYZ$", "after": "▲XYZ", "reason": "math_marks_removed"}
-{"line": 18, "field": "print", "before": "$2_{3}$", "after": "2₃", "reason": "math_marks_removed"}
-{"line": 19, "field": "print", "before": "$9^{2}$", "after": "9²", "reason": "math_marks_removed"}
-{"line": 20, "field": "print", "before": "$H_{2}O$", "after": "H₂O", "reason": "math_marks_removed"}
-{"line": 21, "field": "print", "before": "A = $\\pi r^{2}$", "after": "A = πr²", "reason": "math_marks_removed"}
-{"line": 26, "field": "print", "before": "Vitamin $B_{12}$ is a supplement.", "after": "Vitamin B₁₂ is a supplement.", "reason": "math_marks_removed"}
+{"line": 20, "field": "print", "before": "$2_{3}$", "after": "2₃", "reason": "math_marks_removed"}
+{"line": 21, "field": "print", "before": "$9^{2}$", "after": "9²", "reason": "math_marks_removed"}
+{"line": 22, "field": "print", "before": "$H_{2}O$", "after": "H₂O", "reason": "math_marks_removed"}
+{"line": 23, "field": "print", "before": "A = $\\pi r^{2}$", "after": "A = πr²", "reason": "math_marks_removed"}
+{"line": 28, "field": "print", "before": "Vitamin $B_{12}$ is a supplement.", "after": "Vitamin B₁₂ is a supplement.", "reason": "math_marks_removed"}
+{"line": 30, "field": "print", "before": "${2}^{2}$", "after": "2²", "reason": "math_marks_removed"}
+{"line": 31, "field": "print", "before": "${a}^{2}+{b}^{2}$", "after": "a²+b²", "reason": "math_marks_removed"}
+{"line": 34, "field": "print", "before": "$(a+b{)}^{2}$", "after": "(a+b)²", "reason": "math_marks_removed"}

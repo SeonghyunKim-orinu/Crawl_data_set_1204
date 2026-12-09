@@ -14,7 +14,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=16, uncontracted표시=True",
-      "notes": "표 없음. 닫는 전환 기호+문장부호(⠸⠱⠦ ⠸⠱⠲)는 단어 수에서 제외되어 `What is 75% of 30?`, `2x2x2x2 is not 2x4.` 포함 6쌍 수집(decisions.md ①). `Find the product.` 번호 목록(1. 5x5 = … 4. 5x8 =)은 영문과 점자가 떨어진 배치라 수집하지 않음(decisions.md ②, Nemeth §3.5 목록 예시). `To find the volume of the box, multiply 5x5x5.`는 점자 `⠃⠕⠭⠄⠍⠥⠇⠞⠊⠏⠇⠽`에서 쉼표(⠂)가 ⠄로, 띄어쓰기가 빠져 단어 수가 달라 파서가 자동 제외(UEB 7.1.2, 7.1.1/3.23.1 위반 의심 사이트 오류, 이미 미수집). 사이트 grade 2(비축약 표시 없음; 'uncontracted' 신호는 본문 설명의 'No grade 2 contractions … within the Nemeth switch indicators' 문구)."
+      "notes": ""
     },
     {
       "order": 2,
@@ -22,15 +22,18 @@
       "type": "practice",
       "section": "Unit 4 – Nemeth Code Switch Indicators Practice",
       "site_grade": 2,
-      "expected_count": 5,
+      "expected_count": 7,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
+      "exclude": [
+        "⠠⠉⠕⠍⠏⠇⠑⠞⠑⠀⠮⠀⠎⠑⠟⠥⠰⠑⠲⠀⠸⠩⠀⠼⠂⠴⠬⠂⠠⠀⠼⠂⠴⠬⠆⠠⠀⠼⠂⠴⠬⠿⠀⠸⠱"
+      ],
       "signals": "form=True, Question입력=26, label.braille=9, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 칸 없음. 객관식 정답 확인(보기별 채점 화면 choice0·choice1·answers, 체크 일치 확인): 영문→점자 5쌍 수집 = Q1(정답 보기3), Q2(Yes), Q5(보기3), Q6(보기3), Q8(Yes). 제외: Q4(정답 No=일부러 틀린 점자), Q3·Q9·Q10(점자→영문 방향), Q7(True/False). Q2의 `__`↔⠨⠤는 UEB 7.2.3(밑줄 하나)에 부합."
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 9문항 중 정답 확인된 쌍 포함; 사용자 결정으로 제외: ⠠⠉⠕⠍⠏⠇⠑⠞⠑⠀⠮⠀⠎⠑⠟⠥⠰⠑⠲⠀⠸⠩⠀⠼⠂⠴⠬⠂⠠⠀⠼⠂⠴⠬⠆⠠⠀⠼⠂⠴⠬⠿⠀⠸⠱"
     }
   ],
   "source": "targets.csv",
-  "notes": "유형별 페이지 수가 Unit 3과 다름: {'lesson': 2, 'practice': 2} -> {'lesson': 1, 'practice': 1} v3 대비: practice 페이지가 skip(0)→practice(5)로 바뀜(v4 객관식 정답 확인 수집), lesson 6 동일.",
+  "notes": "유형별 페이지 수가 Unit 3과 다름: {'lesson': 2, 'practice': 2} -> {'lesson': 1, 'practice': 1}",
   "issues": []
 }

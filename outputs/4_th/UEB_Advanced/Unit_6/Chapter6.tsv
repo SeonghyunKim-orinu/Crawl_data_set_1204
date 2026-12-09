@@ -1,4 +1,10 @@
 ﻿Section	Print	Braille	Grade
+Unit 6 Angles and Arrows and Greek Letters	∠	⠸⠪	1
+Unit 6 Angles and Arrows and Greek Letters	$\angle$	⠸⠪	1
+Unit 6 Angles and Arrows and Greek Letters	∡	⠨⠸⠪	1
+Unit 6 Angles and Arrows and Greek Letters	⦝	⠼⠸⠪	2
+Unit 6 Angles and Arrows and Greek Letters	°	⠘⠚	1
+Unit 6 Angles and Arrows and Greek Letters	$^\circ$	⠘⠚	1
 Unit 6 Angles and Arrows and Greek Letters	∠5	⠸⠪⠀⠼⠑	2
 Unit 6 Angles and Arrows and Greek Letters	$\angle 5$	⠸⠪⠀⠼⠑	2
 Unit 6 Angles and Arrows and Greek Letters	Measure ∠CDE.	⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠉⠙⠑⠲	2
@@ -11,6 +17,13 @@ Unit 6 Angles and Arrows and Greek Letters	⨀P<⨀Q	⠰⠫⠿⠱⠠⠏⠀⠈⠣
 Unit 6 Angles and Arrows and Greek Letters	$\bigodot P<\bigodot Q$	⠰⠫⠿⠱⠠⠏⠀⠈⠣⠀⠰⠫⠿⠱⠠⠟	2
 Unit 6 Angles and Arrows and Greek Letters	∠B & ∠D are corresponding angles	⠸⠪⠠⠃⠀⠈⠯⠀⠸⠪⠠⠙⠀⠜⠑⠀⠉⠕⠗⠗⠑⠎⠏⠕⠝⠙⠬⠀⠁⠝⠛⠇⠑⠎	2
 Unit 6 Angles and Arrows and Greek Letters	$\angle B$ & $\angle D$ are corresponding angles	⠸⠪⠠⠃⠀⠈⠯⠀⠸⠪⠠⠙⠀⠜⠑⠀⠉⠕⠗⠗⠑⠎⠏⠕⠝⠙⠬⠀⠁⠝⠛⠇⠑⠎	2
+Unit 6 Angles and Arrows and Greek Letters	→	⠳⠕	1
+Unit 6 Angles and Arrows and Greek Letters	$\rightarrow$	⠳⠕	1
+Unit 6 Angles and Arrows and Greek Letters	←	⠳⠪	1
+Unit 6 Angles and Arrows and Greek Letters	$\leftarrow$	⠳⠪	1
+Unit 6 Angles and Arrows and Greek Letters	↔	⠳⠺⠗⠕	1
+Unit 6 Angles and Arrows and Greek Letters	$\leftrightarrow$	⠳⠺⠗⠕	1
+Unit 6 Angles and Arrows and Greek Letters	⇀	⠳⠈⠗⠕	1
 Unit 6 Angles and Arrows and Greek Letters	A→B	⠠⠁⠀⠰⠳⠕⠀⠰⠠⠃	2
 Unit 6 Angles and Arrows and Greek Letters	$A\rightarrow B$	⠠⠁⠀⠰⠳⠕⠀⠰⠠⠃	2
 Unit 6 Angles and Arrows and Greek Letters	a→b↔c←d	⠰⠰⠰⠁⠀⠳⠕⠀⠃⠀⠳⠺⠗⠕⠀⠉⠀⠳⠪⠀⠙⠰⠄	2
@@ -21,6 +34,35 @@ Unit 6 Angles and Arrows and Greek Letters	⇢	⠰⠳⠂⠂⠕	2
 Unit 6 Angles and Arrows and Greek Letters	⟹	⠰⠳⠶⠶⠶⠕	2
 Unit 6 Angles and Arrows and Greek Letters	⟶	⠰⠳⠒⠒⠒⠒⠒⠒⠕	2
 Unit 6 Angles and Arrows and Greek Letters	{a, α, b, β}	⠸⠣⠁⠂⠀⠨⠁⠂⠀⠰⠃⠂⠀⠨⠃⠸⠜	2
+Unit 6 Angles and Arrows and Greek Letters	α	⠨⠁	1
+Unit 6 Angles and Arrows and Greek Letters	Α	⠠⠨⠁	1
+Unit 6 Angles and Arrows and Greek Letters	β	⠨⠃	1
+Unit 6 Angles and Arrows and Greek Letters	Β	⠠⠨⠃	1
+Unit 6 Angles and Arrows and Greek Letters	γ	⠨⠛	1
+Unit 6 Angles and Arrows and Greek Letters	Γ	⠠⠨⠛	1
+Unit 6 Angles and Arrows and Greek Letters	δ	⠨⠙	1
+Unit 6 Angles and Arrows and Greek Letters	Δ	⠠⠨⠙	1
+Unit 6 Angles and Arrows and Greek Letters	ε	⠨⠑	1
+Unit 6 Angles and Arrows and Greek Letters	Ε	⠠⠨⠑	1
+Unit 6 Angles and Arrows and Greek Letters	θ	⠨⠹	1
+Unit 6 Angles and Arrows and Greek Letters	Θ	⠠⠨⠹	1
+Unit 6 Angles and Arrows and Greek Letters	λ	⠨⠇	1
+Unit 6 Angles and Arrows and Greek Letters	Λ	⠠⠨⠇	1
+Unit 6 Angles and Arrows and Greek Letters	μ	⠨⠍	1
+Unit 6 Angles and Arrows and Greek Letters	Μ	⠠⠨⠍	1
+Unit 6 Angles and Arrows and Greek Letters	ν	⠨⠝	1
+Unit 6 Angles and Arrows and Greek Letters	Ν	⠠⠨⠝	1
+Unit 6 Angles and Arrows and Greek Letters	π	⠨⠏	1
+Unit 6 Angles and Arrows and Greek Letters	$\pi$	⠨⠏	1
+Unit 6 Angles and Arrows and Greek Letters	Π	⠠⠨⠏	1
+Unit 6 Angles and Arrows and Greek Letters	ρ	⠨⠗	1
+Unit 6 Angles and Arrows and Greek Letters	Ρ	⠠⠨⠗	1
+Unit 6 Angles and Arrows and Greek Letters	σ	⠨⠎	1
+Unit 6 Angles and Arrows and Greek Letters	Σ	⠠⠠⠨⠎	2
+Unit 6 Angles and Arrows and Greek Letters	φ	⠨⠋	1
+Unit 6 Angles and Arrows and Greek Letters	Φ	⠠⠨⠋	1
+Unit 6 Angles and Arrows and Greek Letters	ω	⠨⠺	1
+Unit 6 Angles and Arrows and Greek Letters	Ω	⠠⠨⠺	1
 Unit 6 Angles and Arrows and Greek Letters	πrad=180°	⠨⠏⠀⠗⠁⠙⠀⠐⠶⠀⠼⠁⠓⠚⠘⠚	2
 Unit 6 Angles and Arrows and Greek Letters	$\pi rad={180}^\circ$	⠨⠏⠀⠗⠁⠙⠀⠐⠶⠀⠼⠁⠓⠚⠘⠚	2
 Unit 6 Angles and Arrows and Greek Letters	r=\sqrt{\frac{a}{π}}	⠰⠗⠀⠐⠶⠀⠰⠰⠩⠷⠁⠨⠌⠨⠏⠾⠬	1
@@ -31,5 +73,6 @@ Unit 6 Angles and Arrows and Greek Letters	φ=\frac{1+\sqrt{5}}{2}	⠨⠋⠀⠐�
 Unit 6 Angles and Arrows and Greek Letters	$\phi =\frac{1+\sqrt{5}}{2}$	⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾	2
 Unit 6 Angles and Arrows and Greek Letters	m=\frac{Δy}{Δx}	⠰⠍⠀⠐⠶⠀⠰⠷⠠⠨⠙⠽⠨⠌⠠⠨⠙⠭⠰⠾	2
 Unit 6 Angles and Arrows and Greek Letters	$m=\frac{\Delta y}{\Delta x}$	⠰⠍⠀⠐⠶⠀⠰⠷⠠⠨⠙⠽⠨⠌⠠⠨⠙⠭⠰⠾	2
+Unit 6 Practice: Angles and Arrows and Greek Letters	⇢⇠	⠰⠳⠂⠕⠳⠂⠪	2
 Unit 6 Practice: Angles and Arrows and Greek Letters	∠α≥∠β	⠸⠪⠨⠁⠀⠸⠈⠜⠀⠸⠪⠨⠃	2
 Unit 6 Practice: Angles and Arrows and Greek Letters	$\angle \alpha \geq \angle \beta$	⠸⠪⠨⠁⠀⠸⠈⠜⠀⠸⠪⠨⠃	2

@@ -10,11 +10,15 @@
 {"section": "Unit 19 More Functions", "print": "|27|", "braille": "⠳⠆⠶⠳", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "|-3| = 3", "braille": "⠳⠤⠒⠳⠀⠨⠅⠀⠼⠒", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "Is it true that: -|-5| = -(5) = -5?", "braille": "⠠⠊⠎⠀⠭⠀⠞⠗⠥⠑⠀⠞⠒⠀⠸⠩⠀⠤⠳⠤⠢⠳⠀⠨⠅⠀⠤⠷⠢⠾⠀⠨⠅⠀⠤⠼⠢⠀⠸⠱⠦", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "π", "braille": "⠨⠏", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "∞", "braille": "⠠⠿", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "π = 3.14159265 …", "braille": "⠨⠏⠀⠨⠅⠀⠼⠒⠨⠂⠲⠂⠢⠔⠆⠖⠢⠀⠄⠄⠄", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "𝑒 = 2.7182 …", "braille": "⠈⠑⠀⠨⠅⠀⠼⠆⠨⠶⠂⠦⠆⠀⠄⠄⠄", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "$i\\, = \\sqrt{- 1}$", "braille": "⠊⠀⠨⠅⠀⠜⠤⠂⠻", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "∞+∞ = ∞", "braille": "⠠⠿⠬⠠⠿⠀⠨⠅⠀⠠⠿", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 – More Functions Practice", "print": "Notice that |-3| = 3", "braille": "⠠⠝⠕⠞⠊⠉⠑⠀⠞⠀⠸⠩⠀⠳⠤⠒⠳⠀⠨⠅⠀⠼⠒⠀⠸⠱", "source_url": "/nemeth/practice/19", "type": "practice", "site_grade": 2}
+{"section": "Unit 19 – More Functions Practice", "print": "$|-ab|=|ab|$", "braille": "⠳⠤⠁⠃⠳⠀⠨⠅⠀⠳⠁⠃⠳", "source_url": "/nemeth/practice/19", "type": "practice", "site_grade": 2}
 {"section": "Unit 19 – More Functions Practice", "print": "${\\log }_{3}81=4$", "braille": "⠇⠕⠛⠒⠀⠼⠦⠂⠀⠨⠅⠀⠼⠲", "source_url": "/nemeth/practice/19", "type": "practice", "site_grade": 2}
 {"section": "Unit 19 – More Functions Practice", "print": "Tangent identity is $\\tan \\theta =\\frac{\\sin \\theta }{\\cos \\theta }$.", "braille": "⠠⠞⠁⠝⠛⠢⠞⠀⠊⠙⠢⠞⠰⠽⠀⠊⠎⠸⠩⠀⠞⠁⠝⠀⠨⠹⠀⠨⠅⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼⠀⠸⠱⠲", "source_url": "/nemeth/practice/19", "type": "practice", "site_grade": 2}
+{"section": "Unit 19 – More Functions Practice", "print": "${\\log }_{a}B$", "braille": "⠇⠕⠛⠰⠁⠀⠠⠃", "source_url": "/nemeth/practice/19", "type": "practice", "site_grade": 2}
 {"section": "Unit 19 – More Functions Practice", "print": "$\\cos \\theta =\\frac{A}{H}$", "braille": "⠉⠕⠎⠀⠨⠹⠀⠨⠅⠀⠹⠠⠁⠌⠠⠓⠼", "source_url": "/nemeth/practice/19", "type": "practice", "site_grade": 2}

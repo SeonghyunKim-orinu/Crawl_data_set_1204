@@ -13,6 +13,24 @@
 {"section": "Unit 9 Roman Numerals in Nemeth Code", "print": "XX)", "braille": "⠠⠠⠭⠭⠾", "source_url": "/nemeth/unit9a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 9 Roman Numerals in Nemeth Code", "print": "Determine if M > DCC or if M < DCC.", "braille": "⠠⠙⠑⠞⠻⠍⠔⠑⠀⠊⠋⠀⠸⠩⠀⠠⠍⠀⠨⠂⠀⠠⠠⠙⠉⠉⠀⠸⠱⠀⠕⠗⠀⠊⠋⠀⠸⠩⠀⠠⠍⠀⠐⠅⠀⠠⠠⠙⠉⠉⠀⠸⠱⠲", "source_url": "/nemeth/unit9a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 9 Roman Numerals in Nemeth Code", "print": "If i = 1, and ii = 2, then iii = ?", "braille": "⠠⠊⠋⠀⠸⠩⠀⠊⠀⠨⠅⠀⠼⠂⠠⠀⠠⠄⠯⠀⠊⠊⠀⠨⠅⠀⠼⠆⠠⠀⠠⠄⠮⠝⠀⠊⠊⠊⠀⠨⠅⠀⠿⠀⠸⠱", "source_url": "/nemeth/unit9a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "α", "braille": "⠨⠁", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Α", "braille": "⠨⠠⠁", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "β", "braille": "⠨⠃", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Β", "braille": "⠨⠠⠃", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "γ", "braille": "⠨⠛", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Γ", "braille": "⠨⠠⠛", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "δ", "braille": "⠨⠙", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Δ", "braille": "⠨⠠⠙", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "θ", "braille": "⠨⠹", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Θ", "braille": "⠨⠠⠹", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "π", "braille": "⠨⠏", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Π", "braille": "⠨⠠⠏", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "σ", "braille": "⠨⠎", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Σ", "braille": "⠨⠠⠎", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "φ", "braille": "⠨⠋", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Φ", "braille": "⠨⠠⠋", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "ω", "braille": "⠨⠺", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Ω", "braille": "⠨⠠⠺", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
 {"section": "Unit 9 Greek Letters in Nemeth Code", "print": "Solve for angle θ.", "braille": "⠠⠎⠕⠇⠧⠑⠀⠋⠕⠗⠀⠁⠝⠛⠇⠑⠀⠨⠹⠸⠲", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
 {"section": "Unit 9 Greek Letters in Nemeth Code", "print": "$m = \\frac{\\mathrm{\\Delta}y}{\\mathrm{\\Delta}x}$", "braille": "⠍⠀⠨⠅⠀⠹⠨⠠⠙⠽⠌⠨⠠⠙⠭⠼", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}
 {"section": "Unit 9 Greek Letters in Nemeth Code", "print": "αβ", "braille": "⠨⠁⠨⠃", "source_url": "/nemeth/unit9b", "type": "lesson", "site_grade": 2}

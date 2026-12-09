@@ -1,4 +1,10 @@
 ﻿Section	Print	Braille	Grade
+Unit 3 Punctuation Indicator (PI)	;	⠆	2
+Unit 3 Punctuation Indicator (PI)	:	⠒	2
+Unit 3 Punctuation Indicator (PI)	.	⠲	2
+Unit 3 Punctuation Indicator (PI)	!	⠖	2
+Unit 3 Punctuation Indicator (PI)	?	⠦	2
+Unit 3 Punctuation Indicator (PI)	'	⠄	2
 Unit 3 Punctuation Indicator (PI)	4x4 = x; x =	⠼⠲⠈⠡⠲⠀⠨⠅⠀⠭⠸⠆⠀⠭⠀⠨⠅	2
 Unit 3 Punctuation Indicator (PI)	12:00 – 15 min. = ?	⠼⠂⠆⠸⠒⠼⠴⠴⠤⠂⠢⠀⠍⠊⠝⠲⠀⠨⠅⠀⠿	2
 Unit 3 Punctuation Indicator (PI)	1. 5+5 =	⠼⠂⠸⠲⠀⠼⠢⠬⠢⠀⠨⠅	2
@@ -7,9 +13,13 @@ Unit 3 Punctuation Indicator (PI)	$25?	⠈⠎⠆⠢⠸⠦	2
 Unit 3 Punctuation Indicator (PI)	"2, 4, 6, 8, 10"	⠦⠼⠆⠠⠀⠼⠲⠠⠀⠼⠖⠠⠀⠼⠦⠠⠀⠼⠂⠴⠸⠴	2
 Unit 3 Punctuation Indicator (PI)	1's, 5's, 10's	⠼⠂⠸⠄⠎⠠⠀⠼⠢⠸⠄⠎⠠⠀⠼⠂⠴⠸⠄⠎	2
 Unit 3 Punctuation Indicator (PI)	459; how many 10's	⠼⠲⠢⠔⠸⠆⠀⠓⠕⠺⠀⠍⠁⠝⠽⠀⠼⠂⠴⠸⠄⠎	2
+Unit 3 – Punctuation Indicator Practice	1. 5+5 =	⠼⠂⠸⠲⠀⠼⠢⠬⠢⠀⠨⠅	2
 Unit 3 – Punctuation Indicator Practice	0.18!	⠼⠴⠨⠂⠦⠸⠖	2
+Unit 3 – Punctuation Indicator Practice	1's, 10's, 100's	⠼⠂⠸⠄⠎⠠⠀⠼⠂⠴⠸⠄⠎⠠⠀⠼⠂⠴⠴⠸⠄⠎	2
 Unit 3 – Punctuation Indicator Practice	125÷5 = x; x = ?	⠼⠂⠆⠢⠨⠌⠢⠀⠨⠅⠀⠭⠸⠆⠀⠭⠀⠨⠅⠀⠿	2
 Unit 3 – Punctuation Indicator Practice	"+" and "-"	⠦⠬⠸⠴⠀⠁⠝⠙⠀⠦⠤⠸⠴	2
+Unit 3 – Punctuation Indicator Practice	Does 6x4 = 25?	⠠⠙⠕⠑⠎⠀⠼⠖⠈⠡⠲⠀⠨⠅⠀⠼⠆⠢⠸⠦	2
+Unit 3 – Punctuation Indicator Practice	Does $6x4 = 25$?	⠠⠙⠕⠑⠎⠀⠼⠖⠈⠡⠲⠀⠨⠅⠀⠼⠆⠢⠸⠦	2
 Unit 3 – Punctuation Indicator Practice	2:45	⠼⠆⠸⠒⠼⠲⠢	2
 Unit 3 – Punctuation Indicator Practice	5x2 = 10.	⠼⠢⠈⠡⠆⠀⠨⠅⠀⠼⠂⠴⠸⠲	2
 Unit 3 – Punctuation Indicator Practice	$5x2 = 10$.	⠼⠢⠈⠡⠆⠀⠨⠅⠀⠼⠂⠴⠸⠲	2
@@ -31,7 +41,11 @@ Unit 3 Grouping Symbols in Nemeth Code	Is three times(x) four equal(=) to 12?	�
 Unit 3 Grouping Symbols in Nemeth Code	2 + (6-4)	⠼⠆⠬⠷⠖⠤⠲⠾	2
 Unit 3 Grouping Symbols in Nemeth Code	$2 + (6-4)$	⠼⠆⠬⠷⠖⠤⠲⠾	2
 Unit 3 Grouping Symbols in Nemeth Code	25 + {12 ÷ [2 + (6-4)]}	⠼⠆⠢⠬⠨⠷⠂⠆⠨⠌⠈⠷⠆⠬⠷⠖⠤⠲⠾⠈⠾⠨⠾	2
+Unit 3 – Grouping Symbols Practice	(3+5)(14-3)	⠷⠒⠬⠢⠾⠷⠂⠲⠤⠒⠾	2
+Unit 3 – Grouping Symbols Practice	$(3+5)(14-3)$	⠷⠒⠬⠢⠾⠷⠂⠲⠤⠒⠾	2
 Unit 3 – Grouping Symbols Practice	[+ or -]	⠈⠷⠬⠀⠕⠗⠀⠤⠈⠾	2
+Unit 3 – Grouping Symbols Practice	-(-8)	⠤⠷⠤⠦⠾	2
+Unit 3 – Grouping Symbols Practice	(<) or (>)	⠷⠐⠅⠾⠀⠕⠗⠀⠷⠨⠂⠾	2
 Unit 3 – Grouping Symbols Practice	11)	⠼⠂⠂⠾	2
 Unit 3 – Grouping Symbols Practice	[892]	⠈⠷⠦⠔⠆⠈⠾	2
 Unit 3 – Grouping Symbols Practice	4(38)	⠼⠲⠷⠒⠦⠾	2

@@ -9,7 +9,7 @@
       "type": "lesson",
       "section": "Unit 2 Signs of Operation and Comparison",
       "site_grade": 2,
-      "expected_count": 13,
+      "expected_count": 19,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
@@ -22,12 +22,12 @@
       "type": "practice",
       "section": "Unit 2 – Signs of Operations and Comparisons Practice",
       "site_grade": 2,
-      "expected_count": 6,
+      "expected_count": 8,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=26, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 3문항 중 정답 확인된 쌍 포함"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 5문항 중 정답 확인된 쌍 포함"
     },
     {
       "order": 3,
@@ -51,12 +51,12 @@
       "type": "practice",
       "section": "Unit 2 – Signs of Omission Practice",
       "site_grade": 2,
-      "expected_count": 4,
+      "expected_count": 6,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=25, label.braille=8, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 2문항 중 정답 확인된 쌍 포함"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",

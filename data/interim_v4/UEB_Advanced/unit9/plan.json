@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "Unit 9 Functions",
       "site_grade": 2,
-      "expected_count": 29,
+      "expected_count": 31,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=31, uncontracted표시=True",
-      "notes": "단어 수가 맞지 않아 제외 1건: 단일 수식 쌍 제외(점자가 여러 단어): '$x\\\\cos{}$'↔⠰⠭⠀⠉⠕⠎ | site_grade 2: 'uncontracted' 문구는 설명문(UEB 10, ⠎⠔ 등 축약 사용)이라 비축약 표시가 아님. 수식 29쌍은 MathML 원저자 TeX."
+      "notes": "단어 수가 맞지 않아 제외 1건: 단일 수식 쌍 제외(점자가 여러 단어): '$x\\\\cos{}$'↔⠰⠭⠀⠉⠕⠎"
     },
     {
       "order": 2,
@@ -22,12 +22,12 @@
       "type": "practice",
       "section": "Unit 9 Practice: Functions",
       "site_grade": 2,
-      "expected_count": 4,
+      "expected_count": 6,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=28, label.braille=15, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 5문항 중 정답 확인된 쌍 포함 | 객관식 채점 확인: Q3,Q6,Q8,Q9,Q10(영문→점자 3지선다)과 Q5(Yes/No) 모두 보기0만 Correct·체크 확인(choice0/choice1/answers). 수집 4쌍(Q3,Q8,Q9,Q10). 제외: Q6(영문 'X'+'tan' 두 <em>이 붙어 'Xtan' 1단어 vs 점자 2단어, 단어 수 불일치), Q5(정답 Yes이나 MathML <mi>° 가 mathml_to_tex 대응표에 없어 3장 수식 규칙상 쌍 제외). Q1 짝짓기·Q2 True/False·Q4,Q7(점자→영문)은 대상 아님."
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 7문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",

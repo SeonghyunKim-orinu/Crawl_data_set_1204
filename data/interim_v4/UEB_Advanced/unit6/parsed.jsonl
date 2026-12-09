@@ -1,9 +1,17 @@
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "∠", "braille": "⠸⠪", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "∡", "braille": "⠨⠸⠪", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "⦝", "braille": "⠼⠸⠪", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "°", "braille": "⠘⠚", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\angle 5$", "braille": "⠸⠪⠀⠼⠑", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Measure $\\angle CDE$.", "braille": "⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠉⠙⠑⠲", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\angle A=\\angle B$", "braille": "⠸⠪⠠⠁⠀⠐⠶⠀⠸⠪⠠⠃", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\bigodot ={360}^\\circ$", "braille": "⠰⠫⠿⠀⠐⠶⠀⠼⠉⠋⠚⠘⠚", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\bigodot P<\\bigodot Q$", "braille": "⠰⠫⠿⠱⠠⠏⠀⠈⠣⠀⠰⠫⠿⠱⠠⠟", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\angle B$ & $\\angle D$ are corresponding angles", "braille": "⠸⠪⠠⠃⠀⠈⠯⠀⠸⠪⠠⠙⠀⠜⠑⠀⠉⠕⠗⠗⠑⠎⠏⠕⠝⠙⠬⠀⠁⠝⠛⠇⠑⠎", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\rightarrow$", "braille": "⠳⠕", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\leftarrow$", "braille": "⠳⠪", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\leftrightarrow$", "braille": "⠳⠺⠗⠕", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "⇀", "braille": "⠳⠈⠗⠕", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$A\\rightarrow B$", "braille": "⠠⠁⠀⠰⠳⠕⠀⠰⠠⠃", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$a\\rightarrow b\\leftrightarrow c\\leftarrow d$", "braille": "⠰⠰⠰⠁⠀⠳⠕⠀⠃⠀⠳⠺⠗⠕⠀⠉⠀⠳⠪⠀⠙⠰⠄", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$({x}^{2}-1)\\leftrightarrow (x+1)(x+1)$", "braille": "⠐⠣⠭⠰⠔⠼⠃⠐⠤⠼⠁⠐⠜⠀⠰⠳⠺⠗⠕⠀⠐⠣⠭⠐⠖⠼⠁⠐⠜⠐⠣⠭⠐⠖⠼⠁⠐⠜", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
@@ -11,9 +19,38 @@
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "⟹", "braille": "⠰⠳⠶⠶⠶⠕", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "⟶", "braille": "⠰⠳⠒⠒⠒⠒⠒⠒⠕", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "{a, α, b, β}", "braille": "⠸⠣⠁⠂⠀⠨⠁⠂⠀⠰⠃⠂⠀⠨⠃⠸⠜", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "α", "braille": "⠨⠁", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Α", "braille": "⠠⠨⠁", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "β", "braille": "⠨⠃", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Β", "braille": "⠠⠨⠃", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "γ", "braille": "⠨⠛", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Γ", "braille": "⠠⠨⠛", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "δ", "braille": "⠨⠙", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Δ", "braille": "⠠⠨⠙", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "ε", "braille": "⠨⠑", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Ε", "braille": "⠠⠨⠑", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "θ", "braille": "⠨⠹", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Θ", "braille": "⠠⠨⠹", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "λ", "braille": "⠨⠇", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Λ", "braille": "⠠⠨⠇", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "μ", "braille": "⠨⠍", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Μ", "braille": "⠠⠨⠍", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "ν", "braille": "⠨⠝", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Ν", "braille": "⠠⠨⠝", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "π", "braille": "⠨⠏", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Π", "braille": "⠠⠨⠏", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "ρ", "braille": "⠨⠗", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Ρ", "braille": "⠠⠨⠗", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "σ", "braille": "⠨⠎", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Σ", "braille": "⠠⠠⠨⠎", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "φ", "braille": "⠨⠋", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Φ", "braille": "⠠⠨⠋", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "ω", "braille": "⠨⠺", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Ω", "braille": "⠠⠨⠺", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\pi rad={180}^\\circ$", "braille": "⠨⠏⠀⠗⠁⠙⠀⠐⠶⠀⠼⠁⠓⠚⠘⠚", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$r=\\sqrt{\\frac{a}{\\pi }}$", "braille": "⠰⠗⠀⠐⠶⠀⠰⠰⠩⠷⠁⠨⠌⠨⠏⠾⠬", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$A=\\pi {r}^{2}$", "braille": "⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\phi =\\frac{1+\\sqrt{5}}{2}$", "braille": "⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$m=\\frac{\\Delta y}{\\Delta x}$", "braille": "⠰⠍⠀⠐⠶⠀⠰⠷⠠⠨⠙⠽⠨⠌⠠⠨⠙⠭⠰⠾", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Practice: Angles and Arrows and Greek Letters", "print": "⇢⇠", "braille": "⠰⠳⠂⠕⠳⠂⠪", "source_url": "/uebadvanced/practice/6a", "type": "practice", "site_grade": 2}
 {"section": "Unit 6 Practice: Angles and Arrows and Greek Letters", "print": "$\\angle \\alpha \\geq \\angle \\beta$", "braille": "⠸⠪⠨⠁⠀⠸⠈⠜⠀⠸⠪⠨⠃", "source_url": "/uebadvanced/practice/6a", "type": "practice", "site_grade": 2}

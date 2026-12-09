@@ -1,3 +1,9 @@
+{"section": "Unit 3 Punctuation Indicator (PI)", "print": ";", "braille": "⠆", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 3 Punctuation Indicator (PI)", "print": ":", "braille": "⠒", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 3 Punctuation Indicator (PI)", "print": ".", "braille": "⠲", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 3 Punctuation Indicator (PI)", "print": "!", "braille": "⠖", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 3 Punctuation Indicator (PI)", "print": "?", "braille": "⠦", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 3 Punctuation Indicator (PI)", "print": "'", "braille": "⠄", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 3 Punctuation Indicator (PI)", "print": "4x4 = x; x =", "braille": "⠼⠲⠈⠡⠲⠀⠨⠅⠀⠭⠸⠆⠀⠭⠀⠨⠅", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 3 Punctuation Indicator (PI)", "print": "12:00 – 15 min. = ?", "braille": "⠼⠂⠆⠸⠒⠼⠴⠴⠤⠂⠢⠀⠍⠊⠝⠲⠀⠨⠅⠀⠿", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 3 Punctuation Indicator (PI)", "print": "1. 5+5 =", "braille": "⠼⠂⠸⠲⠀⠼⠢⠬⠢⠀⠨⠅", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
@@ -6,9 +12,12 @@
 {"section": "Unit 3 Punctuation Indicator (PI)", "print": "\"2, 4, 6, 8, 10\"", "braille": "⠦⠼⠆⠠⠀⠼⠲⠠⠀⠼⠖⠠⠀⠼⠦⠠⠀⠼⠂⠴⠸⠴", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 3 Punctuation Indicator (PI)", "print": "1's, 5's, 10's", "braille": "⠼⠂⠸⠄⠎⠠⠀⠼⠢⠸⠄⠎⠠⠀⠼⠂⠴⠸⠄⠎", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 3 Punctuation Indicator (PI)", "print": "459; how many 10's", "braille": "⠼⠲⠢⠔⠸⠆⠀⠓⠕⠺⠀⠍⠁⠝⠽⠀⠼⠂⠴⠸⠄⠎", "source_url": "/nemeth/unit3a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 3 – Punctuation Indicator Practice", "print": "1. 5+5 =", "braille": "⠼⠂⠸⠲⠀⠼⠢⠬⠢⠀⠨⠅", "source_url": "/nemeth/practice/3a", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 – Punctuation Indicator Practice", "print": "0.18!", "braille": "⠼⠴⠨⠂⠦⠸⠖", "source_url": "/nemeth/practice/3a", "type": "practice", "site_grade": 2}
+{"section": "Unit 3 – Punctuation Indicator Practice", "print": "1's, 10's, 100's", "braille": "⠼⠂⠸⠄⠎⠠⠀⠼⠂⠴⠸⠄⠎⠠⠀⠼⠂⠴⠴⠸⠄⠎", "source_url": "/nemeth/practice/3a", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 – Punctuation Indicator Practice", "print": "125÷5 = x; x = ?", "braille": "⠼⠂⠆⠢⠨⠌⠢⠀⠨⠅⠀⠭⠸⠆⠀⠭⠀⠨⠅⠀⠿", "source_url": "/nemeth/practice/3a", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 – Punctuation Indicator Practice", "print": "\"+\" and \"-\"", "braille": "⠦⠬⠸⠴⠀⠁⠝⠙⠀⠦⠤⠸⠴", "source_url": "/nemeth/practice/3a", "type": "practice", "site_grade": 2}
+{"section": "Unit 3 – Punctuation Indicator Practice", "print": "Does 6x4 = 25?", "braille": "⠠⠙⠕⠑⠎⠀⠼⠖⠈⠡⠲⠀⠨⠅⠀⠼⠆⠢⠸⠦", "source_url": "/nemeth/practice/3a", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 – Punctuation Indicator Practice", "print": "2:45", "braille": "⠼⠆⠸⠒⠼⠲⠢", "source_url": "/nemeth/practice/3a", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 – Punctuation Indicator Practice", "print": "5x2 = 10.", "braille": "⠼⠢⠈⠡⠆⠀⠨⠅⠀⠼⠂⠴⠸⠲", "source_url": "/nemeth/practice/3a", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 Grouping Symbols in Nemeth Code", "print": "(1)", "braille": "⠷⠂⠾", "source_url": "/nemeth/unit3b", "type": "lesson", "site_grade": 2}
@@ -26,7 +35,10 @@
 {"section": "Unit 3 Grouping Symbols in Nemeth Code", "print": "Is three times(x) four equal(=) to 12?", "braille": "⠠⠊⠎⠀⠞⠓⠗⠑⠑⠀⠞⠊⠍⠑⠎⠷⠈⠡⠾⠀⠋⠕⠥⠗⠀⠑⠟⠥⠁⠇⠷⠨⠅⠾⠀⠞⠕⠀⠼⠂⠆⠸⠦", "source_url": "/nemeth/unit3b", "type": "lesson", "site_grade": 2}
 {"section": "Unit 3 Grouping Symbols in Nemeth Code", "print": "2 + (6-4)", "braille": "⠼⠆⠬⠷⠖⠤⠲⠾", "source_url": "/nemeth/unit3b", "type": "lesson", "site_grade": 2}
 {"section": "Unit 3 Grouping Symbols in Nemeth Code", "print": "25 + {12 ÷ [2 + (6-4)]}", "braille": "⠼⠆⠢⠬⠨⠷⠂⠆⠨⠌⠈⠷⠆⠬⠷⠖⠤⠲⠾⠈⠾⠨⠾", "source_url": "/nemeth/unit3b", "type": "lesson", "site_grade": 2}
+{"section": "Unit 3 – Grouping Symbols Practice", "print": "(3+5)(14-3)", "braille": "⠷⠒⠬⠢⠾⠷⠂⠲⠤⠒⠾", "source_url": "/nemeth/practice/3b", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 – Grouping Symbols Practice", "print": "[+ or -]", "braille": "⠈⠷⠬⠀⠕⠗⠀⠤⠈⠾", "source_url": "/nemeth/practice/3b", "type": "practice", "site_grade": 2}
+{"section": "Unit 3 – Grouping Symbols Practice", "print": "-(-8)", "braille": "⠤⠷⠤⠦⠾", "source_url": "/nemeth/practice/3b", "type": "practice", "site_grade": 2}
+{"section": "Unit 3 – Grouping Symbols Practice", "print": "(<) or (>)", "braille": "⠷⠐⠅⠾⠀⠕⠗⠀⠷⠨⠂⠾", "source_url": "/nemeth/practice/3b", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 – Grouping Symbols Practice", "print": "11)", "braille": "⠼⠂⠂⠾", "source_url": "/nemeth/practice/3b", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 – Grouping Symbols Practice", "print": "[892]", "braille": "⠈⠷⠦⠔⠆⠈⠾", "source_url": "/nemeth/practice/3b", "type": "practice", "site_grade": 2}
 {"section": "Unit 3 – Grouping Symbols Practice", "print": "4(38)", "braille": "⠼⠲⠷⠒⠦⠾", "source_url": "/nemeth/practice/3b", "type": "practice", "site_grade": 2}

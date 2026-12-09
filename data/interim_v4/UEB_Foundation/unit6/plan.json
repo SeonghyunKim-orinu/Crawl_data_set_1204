@@ -56,7 +56,7 @@
         }
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "표 6개 판단: #0 ch sh th wh ou st = 축약어 이름표(수집 안 함). #1 cheese hush teeth whale pour waste = 예시 단어 표(--word-table 지정, 6칸 각각 1행, 2칸 이상 점자만; 점자 ⠡⠑⠑⠎⠑ 등 전부 2칸 이상). #2 (ch)ur(ch) 등 = 축약 위치 괄호 표(수집 안 함, 점자에 괄호 기호 없음). #3 child shall this which out still = 강한 낱말약자 이름표(점자 1칸씩 ⠡⠩⠹⠱⠳⠌, 수집 안 함; 1칸 단어 규칙 UEB 10.2·CLAUDE.md 1장). #4 This child still wants to go out . = 문장 표(--sentence-table, 끝 칸 '.' 이므로 자동 문장 기준에도 해당; 1행: This child still wants to go out. ↔ ⠠⠹⠀⠡⠀⠌⠀⠺⠁⠝⠞⠎⠀⠞⠕⠀⠛⠀⠳⠀⠲). #5 Which color shall I pick ? = 문장 표(--sentence-table; Which color shall I pick? ↔ ⠠⠱⠀⠉⠕⠇⠕⠗⠀⠩⠀⠠⠊⠀⠏⠊⠉⠅⠀⠦). 기대 8 = 단어 6 + 문장 2. 비축약 표시 없음 -> site_grade 2."
+      "notes": ""
     },
     {
       "order": 2,
@@ -64,12 +64,12 @@
       "type": "practice",
       "section": "Unit 6 Strong Groupsigns Practice",
       "site_grade": 2,
-      "expected_count": 6,
+      "expected_count": 12,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=30, label.braille=6, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기(Transcribe braille sentence into print) 문항 6개 = expected 6(Q1,3,7,9,11,12). 'Identify the following word' 5문항과 짝짓기 1문항은 점자->영문 방향/보기 영문이라 대상 아님. 영문->점자 객관식 없음(정답 확인 대상 0). 비축약 표시 없음 -> site_grade 2."
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 6문항 중 정답 확인된 쌍 포함"
     },
     {
       "order": 3,
@@ -80,9 +80,16 @@
       "expected_count": 6,
       "word_tables": [],
       "sentence_tables": [],
-      "tables": [],
+      "tables": [
+        {
+          "index": 0,
+          "text": "children could first would good should letter its must your quick him paid much said such",
+          "cells": 16,
+          "auto_sentence": false
+        }
+      ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=7, uncontracted표시=False",
-      "notes": "점자 전용 <p> 7개 중 6쌍 통과. 제외 1건: 'The puppy wags xs tail so m(ch).'(약자 설명 줄 확정 불가, CLAUDE.md 1장 '약자 설명 줄' — 앞 문장 'The puppy wags its tail so much.'와 쌍으로 파악되나 xs↔its 확정 불가라 쌍 버림, v3와 동일). 표 없음. site_grade 2."
+      "notes": "단어 수가 맞지 않아 제외 1건: 약자 설명 줄로 보이나 확정 불가: 'The puppy wags xs tail so m(ch).' (앞 문장 'The puppy wags its tail so much.')"
     },
     {
       "order": 4,
@@ -95,7 +102,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=32, label.braille=16, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 4(Q4,6,8,10) + 영문->점자 객관식 4(Q2,3,5,7 'Which sentence is transcribed correctly for:') = 8. 객관식 보기별 화면(choice0,choice1,마지막=answers_) 대조: 4문항 모두 choice0·choice1 Incorrect, 마지막 보기(index 2)만 Correct이고 체크됨 -> 정답 확인 4/4. 짝짓기 Q1,Q9(Match print word to braille short form word)는 대상 아님. site_grade 2."
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함"
     },
     {
       "order": 5,
@@ -108,7 +115,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "지문 1문단 쌍(div.braille 1, .colcontent 1). 비축약 표시 없음 -> site_grade 2."
+      "notes": ""
     },
     {
       "order": 6,
@@ -125,6 +132,6 @@
     }
   ],
   "source": "targets.csv",
-  "notes": "v3 대비(interim_v3 plan): 페이지별 expected_count 동일(unit6a 8, practice/6a 6, unit6b 6, practice/6b 4->8, unit6reading 1, writing 0). 차이: practice/6b 객관식 4문항이 v4에서 정답 확인(보기별 클릭 제출)으로 추가되어 4->8. Section 변화 없음.",
+  "notes": "",
   "issues": []
 }

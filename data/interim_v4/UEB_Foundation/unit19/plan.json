@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",
       "site_grade": 2,
-      "expected_count": 11,
+      "expected_count": 18,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=12, uncontracted표시=False",
-      "notes": "단어 수가 맞지 않아 제외 1건: 'Lyrics Copyright © 2020 Jane Bonny'↔⠠⠇⠽⠗⠊⠉⠎⠀⠘⠉⠀⠼⠃⠚⠃⠚⠀⠠⠚⠁ | 표 1개(기호 이름표 Copyright/Trademark/Registered/Ditto/Paragraph/Section): 이름표라 수집 안 함(지정 없음). 쌍 11 = 문단 쌍 8 + 영문 3개→점자 3개 블록(1. electric company / 2. phone \" / 3. water \") 3. 블록은 줄마다 단어 수 일치(점자 연속 공백·ditto ⠐⠂는 사이트 값, UEB 3.12.1). 제외 1건은 영문 'Copyright ©' 두 단어가 점자 ⠘⠉ 하나(UEB 3.8)라 단어 수 불일치. site_grade 2: 비축약 표시 없음."
+      "notes": "단어 수가 맞지 않아 제외 1건: 'Lyrics Copyright © 2020 Jane Bonny'↔⠠⠇⠽⠗⠊⠉⠎⠀⠘⠉⠀⠼⠃⠚⠃⠚⠀⠠⠚⠁"
     },
     {
       "order": 2,
@@ -40,7 +40,7 @@
         }
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=4, uncontracted표시=False",
-      "notes": "표 #1 'I II III IV V', #2 'VI VII VIII IX X': 로마 숫자표 → 수집 안 함(3장 표). 로마 숫자 줄 표 2개(iv/x 등)도 후보 아님. 쌍 4 = 'pages vi-x', 'Super Bowl LV', 'Olympiad XXIX', 'Mark V'(UEB 9.6.1 grade 1 기호). site_grade 2: 비축약 표시 없음."
+      "notes": ""
     },
     {
       "order": 3,
@@ -48,12 +48,12 @@
       "type": "practice",
       "section": "Unit 19 Less Common Punctuation Practice",
       "site_grade": 2,
-      "expected_count": 8,
+      "expected_count": 9,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=28, label.braille=20, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 6문항 중 정답 확인된 쌍 포함 | 확인: 정답 확인된 영문→점자 객관식 6문항 = Q2 ⠘⠉(보기3, ©), Q5 ⠈⠔(보기2, ~), Q7 ⠘⠞(보기2, ™), Q8 ⠘⠗(보기1, ®), Q9 ⠘⠌ 포함 첫 보기(보기1, é), Q10 ⠰⠠⠉(보기3, C = 100). 모두 보기별 3화면에서 정확히 한 보기만 Correct. Q1 짝짓기·Q6 점자→영문 객관식 제외. 옮겨 쓰기 Q3(WWII), Q4(pages x-xi) 2건. 합계 8. site_grade 2."
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 7문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",
