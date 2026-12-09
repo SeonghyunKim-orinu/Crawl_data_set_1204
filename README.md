@@ -14,18 +14,18 @@
 | v1 (1차 수집) | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV를 합친 것. 수정 전 규칙 |
 | v2 (재수집) | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
 | v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고친 것 |
-| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,969** | `Grade` 열 추가(grade 2 5,361 / grade 1 3,608), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
+| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,971** | `Grade` 열 추가(grade 2 5,362 / grade 1 3,609), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
 
 Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개). 영문·점자 쌍이 없는 Unit은 파일이 없습니다.
 
 | 과정 | v3 | v4 | v4 grade 2 | v4 grade 1 |
 |---|---|---|---|---|
-| UEB_Foundation | 561 | 1,632 | 888 | 744 |
+| UEB_Foundation | 561 | 1,634 | 889 | 745 |
 | UEB_Foundation_Assessments | 1,361 | 6,059 | 3,239 | 2,820 |
 | UEB_Advanced | 194 | 530 | 486 | 44 |
 | Nemeth | 310 | 748 | 748 | 0 |
 
-표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,816, 수식 기호 표기 601, LaTeX 표기 552.
+표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,818, 수식 기호 표기 601, LaTeX 표기 552.
 
 **v3 → v4** (사용자 결정 2026-12-07):
 - `Grade` 열: 사이트 점자의 grade를 항목마다 판별합니다(축약이 있으면 grade 2, UEB Section 10). grade 2 항목에는 규칙으로 만든 비축약 grade 1 행을 엔진과 완전히 같을 때만 덧붙입니다.

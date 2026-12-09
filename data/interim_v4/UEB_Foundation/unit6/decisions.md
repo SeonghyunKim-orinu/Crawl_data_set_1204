@@ -10,3 +10,8 @@
 ## 2026-12-09 축약 위치 괄호 단어 표 추가(--word-table)
 - 사용자 요청: v1에 있던 `(ch)ur(ch)` → church 같은 단어가 v4에 없으니 추가 수집.
 - analyze 옵션 추가: `--word-table /uebliterary/unit6a#2`. 점자에 괄호 기호 ⠐⠣가 없어 writer가 괄호를 지운다(CLAUDE.md 1장 "축약 위치 괄호만 지운다").
+
+## 2026-12-09 약자 설명 줄 확인
+- 사용자 요청: `The puppy wags its tail so much.`가 수집되지 않은 이유 확인·수집.
+- 이유: 약자 설명 줄 `The puppy wags xs tail so m(ch).`의 `xs`가 `its`의 글자 순서와 달라 확정 불가로 버렸다.
+- 조치: 같은 페이지 shortform 표가 `its | xs | ⠭⠎`를 보여 주므로(UEB 10.9) 그 짝으로 약자 설명 줄을 확인하게 했다. analyze 옵션 변화 없음.

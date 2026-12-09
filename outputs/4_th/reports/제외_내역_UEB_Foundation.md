@@ -1187,6 +1187,7 @@
 - 영문 단어 하나 ↔ 점자 1칸(정책 제외 `excluded_single_cell_word` 폐지, grade 2 행).
 - 단어 표 11개(사용자 요청 2026-12-09, `--word-table`): shortform 표 5b(First Two Letters)·6b·7b·11b·14b·15b, 초성 축약 표 9a·12a·12b, wordsign 표 6a #3·14a #0. 120단어, grade 2 행 + 엔진과 같은 규칙 grade 1 행.
 - 축약 위치 괄호 단어 표 6a #2(`(ch)ur(ch)` → `church`)·7a #2(`p(ar)k(ed)` → `parked`), 11단어(사용자 요청 2026-12-09, 괄호는 writer가 지운다).
+- Foundation 6b `The puppy wags its tail so much.`: 약자 설명 줄의 `xs`를 같은 페이지 shortform 표 `its | xs`로 확인(사용자 요청 2026-12-09).
 - 로마 숫자 표 Foundation 19b #0~#2(12개)·Nemeth 9a #0~#2(24개), Nemeth 숫자 표 1a #1(10개)(사용자 요청 2026-12-09).
 
 아래는 이 기준으로 **아직 TSV에 들어가지 않은 것**이다. 캐시 `data/raw_v4/`와 현재 plan을 `pages.py` 판정 함수로 다시 확인했다(데이터·코드는 바꾸지 않았다).
