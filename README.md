@@ -14,13 +14,13 @@
 | v1 (1차 수집) | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV를 합친 것. 수정 전 규칙 |
 | v2 (재수집) | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
 | v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고친 것 |
-| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,531** | `Grade` 열 추가(grade 2 4,880 / grade 1 3,651), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
+| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,532** | `Grade` 열 추가(grade 2 4,879 / grade 1 3,653), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
 
 Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개). 영문·점자 쌍이 없는 Unit은 파일이 없습니다.
 
 | 과정 | v3 | v4 | v4 grade 2 | v4 grade 1 |
 |---|---|---|---|---|
-| UEB_Foundation | 561 | 1,322 | 647 | 675 |
+| UEB_Foundation | 561 | 1,323 | 646 | 677 |
 | UEB_Foundation_Assessments | 1,361 | 6,051 | 3,239 | 2,812 |
 | UEB_Advanced | 194 | 507 | 359 | 148 |
 | Nemeth | 310 | 651 | 635 | 16 |
@@ -38,7 +38,7 @@ Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개
 - **점자 → 영문 객관식**: 점자 legend와 영문 보기 문항에서, 보기별 제출로 정답이 정확히 하나 확인된 48문항. 보기 글자가 겹치거나 문법 지식을 묻는 문항은 뺍니다.
 - **단어 하나짜리 항목**: 점자 1칸 단어(`you` ↔ `⠽`, `but` ↔ `⠃`)도 수집합니다. 단독 wordsign이라 grade 2 행이 됩니다(UEB 10.1~10.3). 57행.
 - **wordsign 단어 표**: Foundation 2 #0(`Word` ↔ `Braille` 열), 3a #0(`and for of the with`). `--word-table`로 지정합니다.
-- **기호 이름표**: 이름을 문자 하나로 확정할 수 있는 칸만 그 문자로 적습니다(`Period` → `.`, `Question Mark` → `?`, `Exclamation Point` → `!`, `Angle ∠`). `Capital Letter`, `Capital Word`, indicator 같은 이름은 문자로 적을 수 없어 뺍니다.
+- **기호 이름표**: 이름을 문자 하나로 확정할 수 있는 칸만 그 문자로 적습니다(`Period` → `.`, `Question Mark` → `?`, `Exclamation Point` → `!`, `Angle ∠`, 연산 기호 `Minus (-)` → `−`·`Multiplication (x)` → `×`, UEB 3.17). `Capital Letter`, `Capital Word`, indicator 같은 이름은 문자로 적을 수 없어 뺍니다.
 - **칸 이름 문장 설명 표**: Foundation 3b Example(`HEY! Can you wait?`, `My feet hurt.`)의 설명 칸 표를 앞 영문 문단과 짝지어, 사이트 칸을 칸 이름대로 이어 한 문장으로 수집합니다.
 - 아직 수집하지 않은 데이터와 그 이유: [`outputs/4_th/reports/제외_내역_UEB_Foundation.md`](outputs/4_th/reports/제외_내역_UEB_Foundation.md)의 "2026-12-09 갱신" 절.
 

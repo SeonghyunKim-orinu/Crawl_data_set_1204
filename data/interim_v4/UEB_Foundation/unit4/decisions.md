@@ -21,3 +21,8 @@
 ## 2026-12-08 빠졌던 쌍 추가(사용자 결정: "세 건 모두 pages.py 고쳐서 넣고 Unit 4·5·8 다시 돌려줘")
 - `/uebliterary/unit4` `|||||   |||` ↔ `⠸⠸⠸⠸⠸⠀⠸⠸⠸`: 한 `<p>` 안에 영문 줄과 점자 줄이 `<br>`로 나뉜 배치. tally 기호 `|`가 점자 `⠸`에도 있어 내용이다(2026-12-04 Unit 4 결정 2). 취소선이 없는 쌍이라 M31(`<del>`) 제외에 해당하지 않는다.
 - pages.py 수정(한 `<p>` 영문+점자 배치 `_split_print_braille`, 콜론 없는 Yes/No 문구 `_yesno_print`), CLAUDE.md 3장 반영, pytest 212 통과. Foundation 전체에서 바뀌는 쌍은 Unit 4·5·8의 이 세 건뿐이다. analyst부터 다시 실행(사용자 지시로 재시도 한도와 별개).
+
+## 2026-12-09 연산 기호 이름표 Minus·Multiplication (사용자 결정)
+- 표 `Minus (-)` ↔ `⠐⠤`은 영문 `-`가 붙임표로 읽혀(엔진 grade 1·2 모두 `⠤`) grade 판별이 undetermined → grade 2였고, `Multiplication (x)` ↔ `⠐⠦`은 `x`가 글자라 수집하지 않았다.
+- UEB 3.17에 따라 `⠐⠤`는 minus sign, `⠐⠦`는 multiplication sign이므로 이름이 가리키는 기호 문자 `−`(U+2212)·`×`로 적는다(pages.OPERATION_NAMES). 두 행 모두 엔진 grade 1과 같아(engine_g1) grade 1 행이 된다.
+- 본문 수식 `10-2`, `100x52`는 사이트 원문 글자 그대로 두므로 grade 2 그대로다(원문을 고치지 않는다).
