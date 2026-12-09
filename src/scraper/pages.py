@@ -426,7 +426,8 @@ def _check_pair(prev, braille: str) -> str | None:
             # 예: "The first grade children wrote letters to him." / "The fst grade chn wrote lrs to hm."
             prev2 = prev.find_previous_sibling()
             if prev2 is not None and prev2.name == "p" and not prev2.select(".braille") and text(prev2):
-                if is_abbreviation_of(print_text, text(prev2)):
+                root = prev.find_parent(id="content")
+                if is_abbreviation_of(print_text, text(prev2), shortform_map(root) if root else None):
                     print_text = text(prev2)
                 elif looks_like_variant(print_text, text(prev2)):
                     return None  # 설명 줄인지 실제 문장인지 확정할 수 없다(예: "xs" ↔ "its"). 골든 원칙상 버린다
@@ -630,8 +631,32 @@ def looks_like_variant(line: str, before: str) -> bool:
     return same * 2 >= len(lw)
 
 
-def is_abbreviation_of(short: str, full: str) -> bool:
-    """short가 full의 약자 표기인지: 단어 수가 같고, 단어마다 글자가 순서대로 full 단어에 들어 있으며, 하나 이상 줄었다."""
+def shortform_map(root: Tag) -> dict[str, str]:
+    """페이지의 shortform 표(머리 행 `Word | Short Form | Braille`)가 보여 준 약자 표기 → 단어(사용자 요청 2026-12-09).
+    예: Foundation 6b `its | xs | ⠭⠎`(UEB 10.9). 사이트가 직접 짝지어 보여 준 것만 쓴다."""
+    out = {}
+    for t in root.select("table.brailletable"):
+        rows = [[text(td) for td in tr.find_all(["td", "th"])] for tr in t.find_all("tr")]
+        head = [h.lower().replace(" ", "") for h in rows[0]] if rows else []
+        k = head.count("word")
+        if k == 0 or head.count("shortform") != k or len(head) % k:
+            continue
+        size = len(head) // k
+        for row in rows[1:]:
+            for g in range(k):
+                cells, grp = row[g * size:(g + 1) * size], head[g * size:(g + 1) * size]
+                if len(cells) < size:
+                    continue
+                word = re.sub(r"[^a-z]", "", cells[grp.index("word")].lower())
+                short = re.sub(r"[^a-z]", "", cells[grp.index("shortform")].lower())
+                if word and short:
+                    out[short] = word
+    return out
+
+
+def is_abbreviation_of(short: str, full: str, known: dict[str, str] | None = None) -> bool:
+    """short가 full의 약자 표기인지: 단어 수가 같고, 단어마다 글자가 순서대로 full 단어에 들어 있으며, 하나 이상 줄었다.
+    known(페이지 shortform 표의 약자 → 단어)에 있는 짝도 약자로 본다(xs ↔ its, 글자 순서로는 확인할 수 없다)."""
     sw, fw = short.split(), full.split()
     if len(sw) != len(fw) or short == full:
         return False
@@ -644,8 +669,13 @@ def is_abbreviation_of(short: str, full: str) -> bool:
         return all(ch in it for ch in a)
 
     # 약자는 단어마다 글자가 있고 첫 글자가 같다(fst/first, Gdman/Goodman). 9=5+4처럼 글자가 없는 줄은 약자가 아니다
-    return all(letters(s) and letters(s)[0] == letters(f)[:1] and subseq(letters(s), letters(f))
-               for s, f in zip(sw, fw)) and any(len(letters(s)) < len(letters(f)) for s, f in zip(sw, fw))
+    known = known or {}
+
+    def matches(s, f):
+        return bool(letters(s)) and (known.get(letters(s)) == letters(f) or
+                                     (letters(s)[0] == letters(f)[:1] and subseq(letters(s), letters(f))))
+
+    return all(matches(s, f) for s, f in zip(sw, fw)) and any(len(letters(s)) < len(letters(f)) for s, f in zip(sw, fw))
 
 
 NEMETH_SWITCH = {"⠸⠩", "⠸⠱"}
@@ -672,7 +702,7 @@ def excluded_pairs(content: Tag) -> list[str]:
         if (_is_braille_p(p) and prev is not None and prev2 is not None and prev.name == prev2.name == "p"
                 and not prev.select(".braille") and not prev2.select(".braille")):
             a, b = pages_text_safe(prev), pages_text_safe(prev2)
-            if a and b and looks_like_variant(a, b) and not is_abbreviation_of(a, b):
+            if a and b and looks_like_variant(a, b) and not is_abbreviation_of(a, b, shortform_map(content)):
                 out.append(f"약자 설명 줄로 보이나 확정 불가: {a[:40]!r} (앞 문장 {b[:40]!r})")
         try:
             mismatch = not same_word_count(text(prev), text(p)) if prev is not None and prev.name == "p" else False

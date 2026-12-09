@@ -138,3 +138,11 @@ def test_roman_and_digit_tables_20261209():
     assert pages._table_pairs(ts[1])[0] == ("1", "⠼⠂") and len(pages._table_pairs(ts[1])) == 10
     # 같은 모양의 기호 이름표(Numeric Indicator (#) | ⠼)는 로마 숫자 표로 읽지 않는다
     assert pages._roman_row_pairs([["Comma", "⠂"]]) is None
+
+
+def test_abbreviation_line_with_page_shortform_20261209():
+    # Foundation 6b: 실제 문장 → 약자 설명 줄 `xs`(its) → 점자. 같은 페이지 shortform 표의 `its | xs`로 확인한다(UEB 10.9)
+    content = BeautifulSoup(paths.load("/uebliterary/unit6b"), "lxml").select_one("#content")
+    assert pages.shortform_map(content).get("xs") == "its"
+    assert ("The puppy wags its tail so much.", "⠠⠮⠀⠏⠥⠏⠏⠽⠀⠺⠁⠛⠎⠀⠭⠎⠀⠞⠁⠊⠇⠀⠎⠀⠍⠡⠲") in pages.extract_lesson(content)
+    assert not pages.is_abbreviation_of("The puppy wags xs tail.", "The puppy wags its tail.")  # 표 없이는 확정 불가
