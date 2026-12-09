@@ -304,3 +304,14 @@ def test_braille_sentence_end_fixes():
     assert _braille_end("⠠⠦", "⠠⠝⠁⠊⠁⠙") is None
     got = split_lines("They use it in a recipe. To make it follow these:", "⠠⠮⠽⠀⠥⠎⠑⠀⠭⠀⠔⠀⠁⠀⠗⠑⠉⠊⠏⠑⠲⠀⠠⠞⠕⠀⠍⠁⠅⠑⠀⠭⠀⠋⠕⠇⠇⠪⠀⠘⠮⠎⠒")
     assert got[0] == ["They use it in a recipe.", "To make it follow these:"]
+
+
+def test_requote_after_excluded_sentence():
+    """사이트 오류 문장을 뺀 뒤 남은 문장들로 큰따옴표 여닫음을 다시 정한다(사용자 결정 2026-12-09, Foundation 11)."""
+    from scraper.write import requote
+    rows = [{"print": '"Look, here is a bill," they said.', "braille": "", "print_latex": ""},
+            {"print": 'He said, "Thank you."', "braille": "", "print_latex": ""}]
+    assert requote(rows)
+    assert [r["print"] for r in rows] == ["“Look, here is a bill,” they said.", "He said, “Thank you.”"]
+    bad = [{"print": '"Open only.', "braille": "", "print_latex": ""}]
+    assert not requote(bad) and bad[0]["print"] == '"Open only.'

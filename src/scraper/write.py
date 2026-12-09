@@ -202,6 +202,23 @@ _OPEN_BEFORE = set(" ([{—–-‘'/")       # 여는 따옴표 앞에 올 수 �
 _CLOSE_AFTER = set(" .,;:!?)]}—–-’'/")  # 닫는 따옴표 뒤에 올 수 있는 것(줄 끝 포함)
 
 
+def requote(rows: list[dict]) -> bool:
+    """사이트 오류 문장을 뺀 지문 문단의 남은 문장들로 큰따옴표 여닫음을 다시 정한다(사용자 결정 2026-12-09).
+    뺀 문장 때문에 문단 전체의 짝이 안 맞아 곧은 " 그대로였던 경우다. 남은 문장을 이어 짝이 모두 맞을 때만 바꾸고,
+    글자 수는 그대로라 행마다 같은 자리로 나눠 돌려준다. 점자는 바꾸지 않는다."""
+    if not any('"' in r["print"] for r in rows) or any(r.get("print_latex") for r in rows):
+        return False
+    joined = " ".join(r["print"] for r in rows)
+    fixed = directional_quotes(joined, "⠀".join(r["braille"] for r in rows))
+    if fixed == joined:
+        return False
+    pos = 0
+    for r in rows:
+        r["print"] = fixed[pos:pos + len(r["print"])]
+        pos += len(r["print"]) + 1
+    return True
+
+
 def directional_quotes(p: str, braille: str) -> str:
     """사이트의 곧은 큰따옴표 "를 여는 “(U+201C)·닫는 ”(U+201D)로 바꾼다(사용자 결정 2026-12-09).
     방향은 UEB 7.6.7처럼 자리로 정한다: 단어 처음이면 여는, 단어 끝이면 닫는 따옴표. 점자도 여는 ⠦·닫는 ⠴로 구분한다.
@@ -743,6 +760,7 @@ def main() -> int:
             needs_user.append(f"parsed {line_no}: 문장 분리 위치를 점자와 맞출 수 없음 - {item['print']!r} / {item['braille']}")
             continue
         drop = ex_sentences.get(item.get("source_url"), set())
+        requoted = None
         if drop and new[0]["split"] == "split":
             kept = []
             for k, r in enumerate(new):
@@ -752,6 +770,8 @@ def main() -> int:
                                 "after": "", "braille": r["braille"], "reason": "user_excluded_sentence"})
                 else:
                     kept.append(r)
+            if len(kept) < len(new) and requote(kept):
+                requoted = " ".join(r["print"] for r in new)  # 뺀 문장을 제자리에 둔 문단(로그의 원래 문단)
             new = kept
             if not new:
                 continue
@@ -760,7 +780,9 @@ def main() -> int:
             r["split_from"] = line_no
         rows += new
         if new[0]["split"] == "split":
-            paragraph = plain_math(marked)
+            paragraph = requoted or plain_math(marked)
+            if requoted:
+                reasons = reasons + ["directional_quotes"]
             for field, before, after in (("print", item["print"], paragraph), ("braille", item["braille"], braille)):
                 if before != after:
                     log.append({"line": first, "field": field, "before": before, "after": after, "reason": ",".join(reasons + (["math_marks_removed"] if field == "print" and paragraph != marked else []))})
