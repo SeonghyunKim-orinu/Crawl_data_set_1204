@@ -14,18 +14,18 @@
 | v1 (1차 수집) | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV를 합친 것. 수정 전 규칙 |
 | v2 (재수집) | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
 | v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고친 것 |
-| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,361** | `Grade` 열 추가(grade 2 4,788 / grade 1 3,573), 동적 수집, 엔진 비교, 지문 문장 행, 수식 두 표기. 병합본 검증 PASS |
+| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,531** | `Grade` 열 추가(grade 2 4,880 / grade 1 3,651), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
 
 Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개). 영문·점자 쌍이 없는 Unit은 파일이 없습니다.
 
 | 과정 | v3 | v4 | v4 grade 2 | v4 grade 1 |
 |---|---|---|---|---|
-| UEB_Foundation | 561 | 1,316 | 644 | 672 |
-| UEB_Foundation_Assessments | 1,361 | 5,887 | 3,150 | 2,737 |
+| UEB_Foundation | 561 | 1,322 | 647 | 675 |
+| UEB_Foundation_Assessments | 1,361 | 6,051 | 3,239 | 2,812 |
 | UEB_Advanced | 194 | 507 | 359 | 148 |
 | Nemeth | 310 | 651 | 635 | 16 |
 
-표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,333, 수식 기호 표기 597, LaTeX 표기 431.
+표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,503, 수식 기호 표기 597, LaTeX 표기 431.
 
 **v3 → v4** (사용자 결정 2026-12-07):
 - `Grade` 열: 사이트 점자의 grade를 항목마다 판별합니다(축약이 있으면 grade 2, UEB Section 10). grade 2 항목에는 규칙으로 만든 비축약 grade 1 행을 엔진과 완전히 같을 때만 덧붙입니다.
@@ -34,6 +34,7 @@ Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개
 - 객관식은 보기마다 실제로 클릭·제출한 채점 화면으로 정답을 확인합니다(Playwright).
 
 **2026-12-09 추가 수집** (사용자 결정, 34개 Unit 재가공, 7,959 → 8,361행):
+- **문장 하나 한 행**: 문장이 둘 이상인 항목(예: `Can you call me? I will wait for you.`)을 셀 안 줄바꿈 대신 문장마다 행으로 나눴습니다(13개 Unit, 8,361 → 8,531행). 나누는 위치는 영문·점자의 문장 끝(UEB Section 7)이 같은 곳이고, 점자는 사이트 점자를 그 자리에서 자르기만 합니다.
 - **점자 → 영문 객관식**: 점자 legend와 영문 보기 문항에서, 보기별 제출로 정답이 정확히 하나 확인된 48문항. 보기 글자가 겹치거나 문법 지식을 묻는 문항은 뺍니다.
 - **단어 하나짜리 항목**: 점자 1칸 단어(`you` ↔ `⠽`, `but` ↔ `⠃`)도 수집합니다. 단독 wordsign이라 grade 2 행이 됩니다(UEB 10.1~10.3). 57행.
 - **wordsign 단어 표**: Foundation 2 #0(`Word` ↔ `Braille` 열), 3a #0(`and for of the with`). `--word-table`로 지정합니다.
@@ -96,7 +97,7 @@ git clone https://github.com/orinu-ai/ueb_nameth_rbmt.git   # 엔진 ueb-braille
 cd Crawl_data_set_1204
 uv sync                                 # Python과 의존 패키지 설치(엔진은 ../ueb_nameth_rbmt를 editable로 연결)
 uv run playwright install chromium      # 수집(crawl.py)에만 필요
-uv run pytest -q                        # 242개 통과해야 한다(네트워크 없음)
+uv run pytest -q                        # 243개 통과해야 한다(네트워크 없음)
 ```
 
 - [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지는 사용자 승인 후 `uv add`로만 추가합니다.
@@ -176,7 +177,7 @@ uv run python dashboard/build.py
 Unit별 파일: `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`
 - 탭 구분, 따옴표 처리 없음(영문의 `"`가 원문 그대로), `utf-8-sig`, 행 끝 CRLF, 헤더 `Section	Print	Braille	Grade`
 - `Grade`: `2` = 사이트 점자(축약 있음), `1` = 비축약 점자(사이트 점자이거나, 규칙으로 만들어 엔진과 완전히 같은 것)
-- 한 항목에 문장이 여럿이면 셀 안에 두 글자 `\n`으로 줄을 나눕니다(뒤에 소문자가 오는 `\neq` 같은 TeX 명령은 줄바꿈이 아닙니다). 읽을 때는 `scraper.merge.decode_cell`을 씁니다.
+- 한 행은 문장 하나입니다. 사이트의 한 항목에 문장이 여럿이면 문장마다 행을 나눕니다(한 단어짜리 문장 `Hey!`는 이웃 문장에 붙입니다). 셀 안 줄바꿈 표기(두 글자 `\n`)는 규격상 남아 있지만 지금 데이터에는 없습니다. 읽을 때는 `scraper.merge.decode_cell`을 씁니다.
 - 수식 항목은 기호 표기 grade 2 → grade 1 → LaTeX 표기 grade 2 → grade 1 순서로 나옵니다. 서체는 `<b>` `<i>` `<u>` 태그입니다.
 - 엔진 수치는 TSV가 아니라 `data/interim_v4/{course}/unit{N}/engine_check.jsonl`·`sentence_check.jsonl`에 있습니다.
 
