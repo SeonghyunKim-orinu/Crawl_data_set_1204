@@ -1205,7 +1205,7 @@ def extract_choices(content: Tag, graded: dict[int, Tag]) -> list[tuple[str, str
             braille = q["braille"]
         elif q["kind"] == "print_choice":
             # 정답 보기의 영문이 다른 보기와 글자로 같으면(분수선 모양·취소선처럼 영문 글자로 나타나지 않는 차이,
-            # Nemeth 6 `rac{4}{5}` 두 개, Foundation 4 tally) 영문이 점자를 다 나타내지 못하므로 버린다
+            # Nemeth 6 `\frac{4}{5}` 두 개, Foundation 4 tally) 영문이 점자를 다 나타내지 못하므로 버린다
             ans = q["choices"][correct[0]]
             if q["choices"].count(ans) != 1 or q["labels"][correct[0]].find("del") is not None:
                 continue
