@@ -2,6 +2,8 @@
 
 작성 2026-12-08. 대상: `docs/targets.csv`의 UEB_Foundation Unit 1~21(페이지 90개). 사이트에 있지만 최종 TSV(`outputs/4_th/UEB_Foundation/Unit_{N}/Chapter{N}.tsv`)에 들어가지 않은 것을 항목마다 이유와 함께 적는다. 근거는 각 Unit의 `plan.json`·`parsed.jsonl`·`processed.jsonl`·`normalize_log.jsonl`·`engine_check.jsonl`·`decisions.md`와 캐시 `data/raw_v4/`를 `pages.py` 판정 함수로 다시 확인한 결과다(데이터·코드는 바꾸지 않았다).
 
+> **2026-12-09 갱신**: 사용자 결정(2026-12-09)으로 Unit 2·3 단어 표, 기호 이름표 일부, 점자→영문 3지선다, 점자 1칸 단어를 새로 수집했다. 아래 Unit별 표와 목록은 2026-12-08 기준이므로, 현재 아직 수집하지 않은 데이터는 문서 끝 "2026-12-09 갱신: 아직 수집하지 않은 데이터" 절(네 과정 전체)을 본다.
+
 세는 기준
 - 페이지 제외: plan `type: skip`인 페이지 수.
 - 본문·표 미수집: lesson 페이지에서 수집하지 않은 점자 문단(줄이 나뉜 블록은 1개), 표(표 1개를 1개로), 설명문 안 인라인 점자(문단 1개를 1개로). 사이트 오류로 뺀 쌍은 "사이트 오류 제외"에만 센다.
@@ -1175,3 +1177,383 @@
 - Unit 8 `/uebliterary/practice/8` Q9: `Is this number brailled correctly for 1,345?` + 점자 `⠼⠁⠂⠉⠙⠑`, 정답 Yes(보기별 채점 화면 2개에서 Yes만 Correct, 고른 보기 체크 일치). 문구에 `for:`(쌍점)가 없어 pages.py `_yesno_print`가 영문 `1,345`를 떼어 내지 못했고, 문구 전체를 영문으로 본 단어 수 검사에서 빠졌다. 같은 형태인 Unit 16 practice/16b Q7(`… for π= 3.14?`)은 정답 No라 원래 제외 대상이다. 도구 처리 한계로 빠진 쌍이라 넣을지 결정이 필요하다.
 - Unit 5 `/uebliterary/unit5a`: 한 `<p>` 안에 `Bob makes a pass; we score.` + `<br>` + 점자 `⠠⠃⠕⠃⠀⠍⠁⠅⠑⠎⠀⠁⠀⠏⠁⠎⠎⠆⠀⠺⠑⠀⠎⠉⠕⠗⠑⠲`. 영문 바로 뒤에 점자가 붙은 1:1 쌍이지만 "영문과 점자가 한 `<p>`"인 배치는 3장 카탈로그에 없어 읽지 않았다(세미콜론은 학습용 강조 `span.brlemphasis`). 카탈로그에 넣을지 결정이 필요하다.
 - Unit 4 `/uebliterary/unit4`: 같은 배치의 `||||| |||` + 점자 `⠸⠸⠸⠸⠸⠀⠸⠸⠸`(집계 표시, `<del>` 없음). 위와 같은 이유로 읽지 않았다. 영문이 기호뿐이라 Unit 4 decisions.md 2026-12-04 결정 2(기호가 점자에도 있으면 내용)를 따를지 함께 결정이 필요하다.
+
+
+## 2026-12-09 갱신: 아직 수집하지 않은 데이터 (네 과정 전체)
+
+작성 2026-12-09. 사용자 결정(2026-12-09)으로 아래를 **새로 수집**했으므로, 위 Unit별 목록(2026-12-08 기준) 가운데 이 항목들은 더는 제외가 아니다.
+- Foundation 2 wordsign 표 #0(`but`↔`⠃` 23행), Foundation 3a #0(`and for of the with`), Foundation 3b Example 두 문장과 `Period: ⠲` 문단.
+- 기호 이름표에서 이름을 문자 하나로 확정할 수 있는 칸(`Period (.)`, `Angle ∠`, 그리스 문자 등), 점자→영문 3지선다(보기별 채점으로 정답 1개 확인).
+- 영문 단어 하나 ↔ 점자 1칸(정책 제외 `excluded_single_cell_word` 폐지, grade 2 행).
+
+아래는 이 기준으로 **아직 TSV에 들어가지 않은 것**이다. 캐시 `data/raw_v4/`와 현재 plan을 `pages.py` 판정 함수로 다시 확인했다(데이터·코드는 바꾸지 않았다).
+
+### 1. 수집하지 않은 표 (38개)
+
+| 과정 | Unit | 페이지 | 표 # | 표 내용(앞부분) | 사유 |
+|---|---|---|---:|---|---|
+| UEB_Foundation | 5 | `/uebliterary/unit5b` | 0 | Word Shortform Braille Word Shortform Braille abou… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 6 | `/uebliterary/unit6a` | 0 | ch sh th wh ou st ⠡ ⠩ ⠹ ⠱ ⠳ ⠌ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
+| UEB_Foundation | 6 | `/uebliterary/unit6a` | 2 | (ch)ur(ch) (sh)(ou)t (th)ra(sh) (wh)ite (ou)(ch) (… | 축약 위치 괄호 표(`(ch)ur(ch)`, CLAUDE.md 3장 "수집하지 않는 표") |
+| UEB_Foundation | 6 | `/uebliterary/unit6a` | 3 | child shall this which out still ⠡ ⠩ ⠹ ⠱ ⠳ ⠌ | wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 6 | `/uebliterary/unit6b` | 0 | Word Short Form Braille Word Short Form Braille ch… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 7 | `/uebliterary/unit7a` | 0 | ar ed er gh ow ing ⠜ ⠫ ⠻ ⠣ ⠪ ⠬ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
+| UEB_Foundation | 7 | `/uebliterary/unit7a` | 2 | p(ar)k(ed) m(ow)(ed) c(ar)v(er) hi(gh)(er) sn(ow)(… | 축약 위치 괄호 표(`(ch)ur(ch)`, CLAUDE.md 3장 "수집하지 않는 표") |
+| UEB_Foundation | 7 | `/uebliterary/unit7b` | 0 | Word Short Form Braille Word Short Form Braille ab… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 8 | `/uebliterary/unit8a` | 0 | ⠁ a ⠠ ⠁ A ⠼ ⠁ 1 | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
+| UEB_Foundation | 9 | `/uebliterary/unit9a` | 0 | day ⠐⠙ (dot 5) d right ⠐⠗ (dot 5) r ever ⠐⠑ (dot 5… | 가로 배치 wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 11 | `/uebliterary/unit11b` | 0 | Word Short Form Braille Word Short Form Braille it… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 12 | `/uebliterary/unit12a` | 0 | upon ⠘⠥ (dots 4-5) u word ⠘⠺ (dots 4-5) w these ⠘⠮… | 가로 배치 wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 12 | `/uebliterary/unit12b` | 0 | cannot ⠸⠉ (dots 4-5-6) c had ⠸⠓ (dots 4-5-6) h man… | 가로 배치 wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 0 | Bold Italic Underline Script ⠘ ⠨ ⠸ ⠈ | 서체·도형·기호 이름표(문자로 적을 수 없음) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 3 | Typeform Extent Letter/Symbol Bold Indicator + Sym… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 4 | Typeform Extent Letter/Symbol(s) Underline Indicat… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 5 | Typeform Extent Letter/symbol Italic Indicator + P… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 6 | Letter/Symbol(s) Typeform Extent Last Symbol Itali… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
+| UEB_Foundation | 13 | `/uebliterary/unit13b` | 0 | Letter/Symbol(s) Mode Extent Last Symbol Capital +… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
+| UEB_Foundation | 13 | `/uebliterary/unit13b` | 1 | Letter/Symbol(s) Mode Extent Last Symbol Grade 1 +… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
+| UEB_Foundation | 14 | `/uebliterary/unit14a` | 0 | his was were be in enough ⠦ ⠴ ⠶ ⠆ ⠔ ⠢ | wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 14 | `/uebliterary/unit14b` | 0 | Word Shortform Braille Word Shortform Braille beca… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 15 | `/uebliterary/unit15a` | 0 | in en ⠔ ⠢ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
+| UEB_Foundation | 15 | `/uebliterary/unit15a` | 1 | be con dis ⠆ ⠒ ⠲ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
+| UEB_Foundation | 15 | `/uebliterary/unit15a` | 2 | ea bb cc ff gg ⠂ ⠆ ⠒ ⠖ ⠶ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
+| UEB_Foundation | 15 | `/uebliterary/unit15b` | 0 | Word Shortform Braille Word Shortform Braille decl… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 1 | Square Circle Triangle ⠼⠙ ⠿ ⠼⠉ | 서체·도형·기호 이름표(문자로 적을 수 없음) |
+| UEB_Foundation | 17 | `/uebliterary/unit17a` | 0 | ance ⠨⠑ (dots 4-6) e ound ⠨⠙ (dots 4-6) d less ⠨⠎ … | 가로 배치 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
+| UEB_Foundation | 17 | `/uebliterary/unit17b` | 0 | ence ⠰⠑ (dots 5-6) e ong ⠰⠛ (dots 5-6) g ful ⠰⠇ (d… | 가로 배치 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
+| UEB_Foundation | 19 | `/uebliterary/unit19b` | 0 | iv ⠊⠧ x ⠰⠭ | 가로 배치 로마 숫자 표(CLAUDE.md 3장 "수집하지 않는 표") |
+| UEB_Foundation | 19 | `/uebliterary/unit19b` | 1 | I II III IV V ⠠⠊ ⠠⠠⠊⠊ ⠠⠠⠊⠊⠊ ⠠⠠⠊⠧ ⠰⠠⠧ | 로마 숫자 표(CLAUDE.md 3장 "수집하지 않는 표") |
+| UEB_Foundation | 19 | `/uebliterary/unit19b` | 2 | VI VII VIII IX X ⠠⠠⠧⠊ ⠠⠠⠧⠊⠊ ⠠⠠⠧⠊⠊⠊ ⠠⠠⠊⠭ ⠰⠠⠭ | 로마 숫자 표(CLAUDE.md 3장 "수집하지 않는 표") |
+| Nemeth | 1 | `/nemeth/unit1a` | 1 | ⠼⠂ ⠼⠆ ⠼⠒ ⠼⠲ ⠼⠢ ⠼⠖ ⠼⠶ ⠼⠦ ⠼⠔ ⠼⠴ 1 2 3 4 5 6 7 8 9 0 | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
+| Nemeth | 9 | `/nemeth/unit9a` | 0 | ⠰⠊ ⠰⠊⠊ ⠰⠊⠊⠊ ⠰⠊⠧ ⠰⠧ ⠰⠧⠊ ⠰⠧⠊⠊ ⠰⠧⠊⠊⠊ ⠰⠊⠭ ⠰⠭ i ii iii … | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
+| Nemeth | 9 | `/nemeth/unit9a` | 1 | ⠰⠠⠊ ⠰⠠⠧ ⠰⠠⠭ ⠰⠠⠇ ⠰⠠⠉ ⠰⠠⠙ ⠰⠠⠍ I V X L C D M | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
+| Nemeth | 9 | `/nemeth/unit9a` | 2 | ⠠⠠⠊⠊ ⠠⠠⠊⠊⠊ ⠠⠠⠊⠧ ⠠⠠⠧⠊ ⠠⠠⠧⠊⠊ ⠠⠠⠧⠊⠊⠊ ⠠⠠⠊⠭ II III IV V… | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
+| Nemeth | 15 | `/nemeth/unit15a` | 2 | Multipurpose Indicator Expression to be modified D… | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
+| Nemeth | 15 | `/nemeth/unit15a` | 3 | 1 2 3 4 5 ⠐ ⠠⠑⠠⠋ ⠣ ⠫⠕ ⠻ | 번호를 붙인 설명 표(영문 원문 아님) |
+
+### 2. 기호 이름표에서 문자로 적지 못해 뺀 칸 (297개)
+
+사유별: 이름만 있고 고정표에 없음(문자로 확정 불가) 167, 지시자·종료 기호(문자 없음) 93, 괄호 안이 글자·설명(기호 문자 아님) 14, 문자가 하나로 정해지지 않는 이름 9, 같은 표에서 같은 문자가 다른 점자로 나옴(여닫는 기호) 8, 대문자 기호(문자 없음) 3, 통화 `$`(수식 구분자와 헷갈림) 2, 기호가 여러 개·공백 포함 1
+
+| 과정 | Unit | 페이지 | 표 # | 이름 칸 | 점자 | 사유 |
+|---|---|---|---:|---|---|---|
+| UEB_Foundation | 3 | `/uebliterary/unit3b` | 0 | Capital Letter | ⠠ | 대문자 기호(문자 없음) |
+| UEB_Foundation | 3 | `/uebliterary/unit3b` | 0 | Capital Word | ⠠⠠ | 대문자 기호(문자 없음) |
+| UEB_Foundation | 4 | `/uebliterary/unit4` | 0 | Multiplication (x) | ⠐⠦ | 괄호 안이 글자·설명(기호 문자 아님) |
+| UEB_Foundation | 4 | `/uebliterary/unit4` | 2 | Tally Mark ( \|\|\|\|\| ) | ⠸ | 기호가 여러 개·공백 포함 |
+| UEB_Foundation | 4 | `/uebliterary/unit4` | 2 | Strikethrough | ⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 5 | `/uebliterary/unit5a` | 0 | Opening Quotation Marks (") | ⠦ | 같은 표에서 같은 문자가 다른 점자로 나옴(여닫는 기호) |
+| UEB_Foundation | 5 | `/uebliterary/unit5a` | 0 | Closing Quotation Marks (") | ⠴ | 같은 표에서 같은 문자가 다른 점자로 나옴(여닫는 기호) |
+| UEB_Foundation | 5 | `/uebliterary/unit5a` | 0 | Ellipsis (3 periods) | ⠲⠲⠲ | 문자가 하나로 정해지지 않는 이름 |
+| UEB_Foundation | 5 | `/uebliterary/unit5a` | 1 | Opening Single Quotation Mark (') | ⠠⠦ | 같은 표에서 같은 문자가 다른 점자로 나옴(여닫는 기호) |
+| UEB_Foundation | 5 | `/uebliterary/unit5a` | 1 | Closing Single Quotation Mark (') | ⠠⠴ | 같은 표에서 같은 문자가 다른 점자로 나옴(여닫는 기호) |
+| UEB_Foundation | 8 | `/uebliterary/unit8b` | 0 | Numeric Digits (0-9) | ⠼⠚⠤⠼⠊ | 괄호 안이 글자·설명(기호 문자 아님) |
+| UEB_Foundation | 8 | `/uebliterary/unit8b` | 0 | Period or Decimal | ⠲ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 8 | `/uebliterary/unit8b` | 0 | Simple Fraction Line | ⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 8 | `/uebliterary/unit8b` | 0 | Continuation Indicator or Numeric Space Indic… | ⠐ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 10 | `/uebliterary/unit10a` | 0 | Simple Fraction Line | ⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10a` | 1 | General Fraction Open indicator | ⠷ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 10 | `/uebliterary/unit10a` | 1 | General Fraction Close indicator | ⠾ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 10 | `/uebliterary/unit10a` | 1 | General Fraction line | ⠨⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10a` | 1 | Open radical/root indicator | ⠩ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 10 | `/uebliterary/unit10a` | 1 | Close radical/root indicator | ⠬ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 10 | `/uebliterary/unit10a` | 1 | Backslash | ⠸⠡ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 0 | Parenthesis | ⠐ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 0 | Square bracket | ⠨ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 0 | Curly bracket | ⠸ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 0 | Angle bracket | ⠈ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 1 | Left or Open | ⠣ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 1 | Right or Close | ⠜ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 2 | Parentheses ( ) | ⠐⠣ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 2 | Square bracket [ ] | ⠨⠣ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 2 | Curly bracket { } | ⠸⠣ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 10 | `/uebliterary/unit10b` | 2 | Angle bracket ‹ › | ⠈⠣ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 11 | `/uebliterary/unit11a` | 0 | Dollar | ⠈⠎ | 통화 `$`(수식 구분자와 헷갈림) |
+| UEB_Foundation | 11 | `/uebliterary/unit11a` | 0 | @ symbol | ⠈⠁ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 11 | `/uebliterary/unit11a` | 0 | Bullet | ⠸⠲ | 문자가 하나로 정해지지 않는 이름 |
+| UEB_Foundation | 11 | `/uebliterary/unit11a` | 0 | Dash (capital hyphen) | ⠠⠤ | 문자가 하나로 정해지지 않는 이름 |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 1 | Symbol | ⠆ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 1 | Word | ⠂ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 1 | Passage | ⠶ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 1 | Terminator | ⠄ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 2 | Symbol | ⠘⠆ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 2 | Word | ⠘⠂ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 2 | Passage | ⠘⠶ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 13 | `/uebliterary/unit13a` | 2 | Terminator | ⠘⠄ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 0 | Shape Indicator | ⠫ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 0 | Filled Shape Indicator | ⠸⠫ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 2 | Square | ⠫⠼⠙ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 2 | Circle | ⠫⠿ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 2 | Triangle | ⠫⠼⠉ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 2 | Shape Terminator | ⠱ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 3 | Underscore blank | ⠨⠤ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 3 | Stand-alone question mark | ⠰⠦ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 16 | `/uebliterary/unit16a` | 3 | Long dash | ⠐⠠⠤ | 문자가 하나로 정해지지 않는 이름 |
+| UEB_Foundation | 16 | `/uebliterary/unit16b` | 0 | Superscript | ⠔ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 16 | `/uebliterary/unit16b` | 0 | Subscript | ⠢ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Foundation | 16 | `/uebliterary/unit16b` | 0 | Greek Letter Indicator | ⠨ | 지시자·종료 기호(문자 없음) |
+| UEB_Foundation | 16 | `/uebliterary/unit16b` | 0 | Prime (feet or arcminutes) | ⠶ | 괄호 안이 글자·설명(기호 문자 아님) |
+| UEB_Foundation | 16 | `/uebliterary/unit16b` | 0 | Double Prime (inches or arcseconds) | ⠶⠶ | 괄호 안이 글자·설명(기호 문자 아님) |
+| UEB_Foundation | 19 | `/uebliterary/unit19a` | 0 | Ditto | ⠐⠂ | 문자가 하나로 정해지지 않는 이름 |
+| UEB_Foundation | 19 | `/uebliterary/unit19a` | 0 | Tilde Above | ⠘⠻ | 문자가 하나로 정해지지 않는 이름 |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 0 | Grade 1 symbol indicator | ⠰ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 0 | Grade 1 word indicator | ⠰⠰ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 0 | Grade 1 passage indicator | ⠰⠰⠰ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 0 | Grade 1 terminator | ⠰⠄ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 1 | Numeric digits 0-9 | ⠼⠚⠤⠼⠊ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 1 | Period or decimal | ⠲ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 1 | Simple fraction line | ⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 1 | Continuation indicator | ⠐ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 1 | Space indicator | ⠐ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 2 | dash | ⠠⠤ | 문자가 하나로 정해지지 않는 이름 |
+| UEB_Advanced | 1 | `/uebadvanced/unit1` | 2 | Grade 1 terminator | ⠰⠄ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 2 | `/uebadvanced/unit2` | 0 | Superscript (level up) | ⠔ | 괄호 안이 글자·설명(기호 문자 아님) |
+| UEB_Advanced | 2 | `/uebadvanced/unit2` | 0 | Subscript (level down) | ⠢ | 괄호 안이 글자·설명(기호 문자 아님) |
+| UEB_Advanced | 2 | `/uebadvanced/unit2` | 0 | Opening braille grouping symbol | ⠣ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 2 | `/uebadvanced/unit2` | 0 | Closing braille grouping symbol | ⠜ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 3 | `/uebadvanced/unit3` | 0 | General Fraction Open indicator | ⠷ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 3 | `/uebadvanced/unit3` | 0 | General Fraction Close indicator | ⠾ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 3 | `/uebadvanced/unit3` | 0 | General Fraction line | ⠨⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 3 | `/uebadvanced/unit3` | 0 | Continuation indicator | ⠐ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 3 | `/uebadvanced/unit3` | 1 | opening indicator | ⠷ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 3 | `/uebadvanced/unit3` | 1 | numerator | ⠁ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 3 | `/uebadvanced/unit3` | 1 | fraction line | ⠨⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 3 | `/uebadvanced/unit3` | 1 | denominator | ⠃ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 3 | `/uebadvanced/unit3` | 1 | closing indicator | ⠾ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 4 | `/uebadvanced/unit4` | 0 | Opening radical/root indicator | ⠩ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 4 | `/uebadvanced/unit4` | 0 | Closing radical/root indicator | ⠬ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 4 | `/uebadvanced/unit4` | 0 | Square root without vinculum | ⠐⠩ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 4 | `/uebadvanced/unit4` | 1 | Opening radical Indicator | ⠩ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 4 | `/uebadvanced/unit4` | 1 | Expression | ⠼⠃⠑ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 4 | `/uebadvanced/unit4` | 1 | Closing radical indicator | ⠬ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 0 | Shape Indicator | ⠫ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 0 | Shape Terminator | ⠱ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 1 | Equilateral Triangle | ⠼⠉ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 1 | Square | ⠼⠙ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 1 | Pentagon | ⠼⠑ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 1 | Hexagon | ⠼⠋ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 1 | Octagon | ⠼⠓ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 1 | Decagon | ⠼⠁⠚ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 1 | Parallelogram | ⠈⠼⠙ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 1 | Circle | ⠿ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 2 | Solid Shape prefix | ⠸ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 2 | Shaded Shape prefix | ⠨ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 3 | Transcriber defined shape indicator | ⠈⠫ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 4 | Visible Space | ⠬ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 5 | `/uebadvanced/unit5` | 5 | Physical enclosure symbol | ⠪ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 6 | `/uebadvanced/unit6` | 1 | Arrow Indicator | ⠳ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 6 | `/uebadvanced/unit6` | 2 | Straight, short | ⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 6 | `/uebadvanced/unit6` | 2 | Straight, long | ⠒⠒⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 6 | `/uebadvanced/unit6` | 2 | Double, short | ⠶ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 6 | `/uebadvanced/unit6` | 2 | Dotted shaft | ⠂⠂⠂ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 6 | `/uebadvanced/unit6` | 3 | Greek letter indicator | ⠨ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 6 | `/uebadvanced/unit6` | 3 | Capital letter indicator | ⠠ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 7 | `/uebadvanced/unit7` | 0 | Euler's Number 𝑒 | ⠰⠑ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 7 | `/uebadvanced/unit7` | 0 | Imaginary Number 𝒾 | ⠰⠊ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 7 | `/uebadvanced/unit7` | 1 | Asterisk (star product) $*$ | ⠐⠔ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 7 | `/uebadvanced/unit7` | 2 | Line through previous, Cancellation, not | ⠈⠱ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 8 | `/uebadvanced/unit8` | 0 | Arc | ⠨⠸⠱ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 8 | `/uebadvanced/unit8` | 0 | Right pointing arrow | ⠘⠱ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 8 | `/uebadvanced/unit8` | 0 | Bar | ⠱ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 8 | `/uebadvanced/unit8` | 0 | Tilde | ⠸⠱ | 문자가 하나로 정해지지 않는 이름 |
+| UEB_Advanced | 8 | `/uebadvanced/unit8` | 0 | Dot | ⠘⠲ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 8 | `/uebadvanced/unit8` | 0 | Hat | ⠐⠱ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 8 | `/uebadvanced/unit8` | 1 | Directly Below indicator | ⠨⠢ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 8 | `/uebadvanced/unit8` | 1 | Directly Above indicator | ⠨⠔ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 9 | `/uebadvanced/unit9` | 0 | sine, sin | ⠎⠔ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 9 | `/uebadvanced/unit9` | 0 | cosine, cos | ⠉⠕⠎ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 9 | `/uebadvanced/unit9` | 0 | tangent, tan | ⠞⠁⠝ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 9 | `/uebadvanced/unit9` | 1 | Logarithm, log | ⠇⠕⠛ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 9 | `/uebadvanced/unit9` | 2 | Factorial ! (product of integers) | ⠖ | 괄호 안이 글자·설명(기호 문자 아님) |
+| UEB_Advanced | 10 | `/uebadvanced/unit10` | 1 | No elements - Empty Set { } | ⠸⠣⠬⠸⠜ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 10 | `/uebadvanced/unit10` | 1 | Null - Empty Set ∅ | ⠈⠚ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 10 | `/uebadvanced/unit10` | 2 | Drop (backslash) \ | ⠸⠡ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 10 | `/uebadvanced/unit10` | 2 | Cancellation/not | ⠈⠱ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 10 | `/uebadvanced/unit10` | 3 | Backslash | ⠸⠡ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| UEB_Advanced | 10 | `/uebadvanced/unit10` | 4 | Typeform indicator for script | ⠈ | 지시자·종료 기호(문자 없음) |
+| UEB_Advanced | 10 | `/uebadvanced/unit10` | 4 | Extent of indicator: next symbol | ⠆ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 1 | `/nemeth/unit1a` | 0 | Numeric Indicator (#) | ⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 1 | `/nemeth/unit1a` | 2 | Dollar (\$) | ⠈⠎ | 통화 `$`(수식 구분자와 헷갈림) |
+| Nemeth | 1 | `/nemeth/unit1a` | 2 | Capital Letter | ⠠ | 대문자 기호(문자 없음) |
+| Nemeth | 2 | `/nemeth/unit2a` | 0 | Multiplication (x) | ⠈⠡ | 괄호 안이 글자·설명(기호 문자 아님) |
+| Nemeth | 2 | `/nemeth/unit2a` | 0 | Division; Divide-by (÷) | ⠨⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 2 | `/nemeth/unit2b` | 0 | General sign of omission (full cell) | ⠿ | 괄호 안이 글자·설명(기호 문자 아님) |
+| Nemeth | 2 | `/nemeth/unit2b` | 0 | Blank line (long dash) | ⠤⠤⠤⠤ | 괄호 안이 글자·설명(기호 문자 아님) |
+| Nemeth | 2 | `/nemeth/unit2b` | 0 | Ellipsis | ⠄⠄⠄ | 문자가 하나로 정해지지 않는 이름 |
+| Nemeth | 3 | `/nemeth/unit3a` | 0 | Punctuation Indicator | ⠸ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 3 | `/nemeth/unit3a` | 1 | Opening Quotation Marks (") | ⠦ | 같은 표에서 같은 문자가 다른 점자로 나옴(여닫는 기호) |
+| Nemeth | 3 | `/nemeth/unit3a` | 1 | Closing Quotation Marks (") | ⠴ | 같은 표에서 같은 문자가 다른 점자로 나옴(여닫는 기호) |
+| Nemeth | 3 | `/nemeth/unit3b` | 0 | Opening/closing parenthesis ( ) | ⠷ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 3 | `/nemeth/unit3b` | 0 | Opening/closing brackets [ ] | ⠈⠷ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 3 | `/nemeth/unit3b` | 0 | Opening/closing braces { } | ⠨⠷ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 4 | `/nemeth/unit4a` | 0 | Opening Nemeth Code Indicator | ⠸⠩ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 4 | `/nemeth/unit4a` | 0 | Nemeth Code Terminator | ⠸⠱ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 4 | `/nemeth/unit4a` | 1 | Single Word Switch Indicator | ⠠⠄ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 5 | `/nemeth/unit5a` | 0 | Separation Line for spatial math | ⠒⠒⠒⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 5 | `/nemeth/unit5a` | 1 | Opening Cancellation Indicator | ⠪ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 5 | `/nemeth/unit5a` | 1 | Closing Cancellation Indicator | ⠻ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 5 | `/nemeth/unit5a` | 2 | Carried Number Indicator | ⠶⠶⠶⠶ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 0 | Opening Simple Fraction Indicator | ⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 0 | Closing Simple Fraction Indicator | ⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 0 | Horizontal Fraction Line | ⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 0 | Diagonal Fraction Line | ⠸⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 0 | Opening Mixed Number Indicator | ⠸⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 0 | Closing Mixed Number Indicator | ⠸⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 1 | Opening Simple Fraction Indicator | ⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 1 | Number | ⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 1 | Horizontal Fraction Line | ⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 1 | Number | ⠲ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 1 | Closing Simple Fraction Indicator | ⠍ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 2 | Opening Simple Fraction Indicator | ⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 2 | Number | ⠆ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 2 | Diagonal Fraction Line | ⠸⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 2 | Number | ⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 2 | Closing Simple Fraction Indicator | ⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 3 | Whole Number | ⠼⠂ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 3 | Opening Mixed Number Indicator | ⠸⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 3 | Number | ⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 3 | Horizontal Fraction Line | ⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 3 | Number | ⠲ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 3 | Closing Mixed Number Indicator | ⠸⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 4 | Opening Fraction Indicator | ⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 4 | Closing Fraction Indicator | ⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 6 | `/nemeth/unit6a` | 4 | Spatial Fraction Line (varying length) | ⠒⠒⠒ | 괄호 안이 글자·설명(기호 문자 아님) |
+| Nemeth | 6 | `/nemeth/unit6a` | 5 | Opening Cancellation | ⠪ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 6 | `/nemeth/unit6a` | 5 | Closing Cancellation | ⠻ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 7 | `/nemeth/unit7a` | 0 | English Letter Indicator | ⠰ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 9 | `/nemeth/unit9b` | 0 | Greek Letter Indicator | ⠨ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Alpha | ⠨⠁ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Beta | ⠨⠃ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Gamma | ⠨⠛ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Delta | ⠨⠙ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Epsilon | ⠨⠑ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Zeta | ⠨⠵ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Eta | ⠨⠱ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Theta | ⠨⠹ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Iota | ⠨⠊ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Kappa | ⠨⠅ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Lambda | ⠨⠇ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Mu | ⠨⠍ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Nu | ⠨⠝ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Xi | ⠨⠭ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Omicron | ⠨⠕ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | pi | ⠨⠏ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Rho | ⠨⠗ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Sigma | ⠨⠎ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Tau | ⠨⠞ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Upsilon | ⠨⠥ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Phi | ⠨⠋ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Chi | ⠨⠯ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | psi | ⠨⠽ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 9 | `/nemeth/unit9b` | 2 | Omega | ⠨⠺ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 10 | `/nemeth/unit10a` | 0 | Bold | ⠸ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 10 | `/nemeth/unit10a` | 0 | Italic | ⠨ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 10 | `/nemeth/unit10a` | 0 | Script | ⠈ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 10 | `/nemeth/unit10a` | 0 | Sanserif | ⠠⠨ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 10 | `/nemeth/unit10a` | 1 | Opening/closing Boldface Indicator | ⠠⠄⠸ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 10 | `/nemeth/unit10a` | 1 | Opening/Closing Italic Indicator | ⠠⠄⠨ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 11 | `/nemeth/unit11a` | 0 | Superscript Indicator | ⠘ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 11 | `/nemeth/unit11a` | 0 | Subscript Indicator | ⠰ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 11 | `/nemeth/unit11a` | 0 | Baseline Indicator | ⠐ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 11 | `/nemeth/unit11a` | 0 | Multipurpose Indicator | ⠐ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 12 | `/nemeth/unit12a` | 0 | Complex Fraction Opening Indicator | ⠠⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 12 | `/nemeth/unit12a` | 0 | Complex Fraction Closing Indicator | ⠠⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 12 | `/nemeth/unit12a` | 0 | Horizontal Complex Fraction Line | ⠠⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 0 | Diagonal Complex Fraction Line | ⠠⠸⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 0 | Baseline Indicator | ⠐ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 12 | `/nemeth/unit12a` | 1 | Complex Fraction Indicator | ⠠⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 12 | `/nemeth/unit12a` | 1 | Numerator | ⠹⠆⠌⠒⠼ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 1 | Complex Fraction Line | ⠠⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 1 | Denominator | ⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 1 | Complex Fraction Indicator | ⠠⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 12 | `/nemeth/unit12a` | 2 | Complex Fraction Indicator | ⠠⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 12 | `/nemeth/unit12a` | 2 | Numerator | ⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 2 | Complex Fraction Line | ⠠⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 2 | Denominator | ⠹⠂⠸⠌⠆⠼ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 2 | Complex Fraction Indicator | ⠠⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 12 | `/nemeth/unit12a` | 3 | Complex Fraction Indicator | ⠠⠹ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 12 | `/nemeth/unit12a` | 3 | Numerator | ⠹⠆⠌⠒⠼ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 3 | Complex Fraction Line | ⠠⠸⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 3 | Denominator | ⠹⠂⠌⠢⠼ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 12 | `/nemeth/unit12a` | 3 | Complex Fraction Indicator | ⠠⠼ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 13 | `/nemeth/unit13a` | 0 | Termination Indicator | ⠻ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 13 | `/nemeth/unit13a` | 0 | Index Indicator | ⠣ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 13 | `/nemeth/unit13a` | 1 | Radical Sign | ⠜ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 13 | `/nemeth/unit13a` | 1 | Term | ⠢ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 13 | `/nemeth/unit13a` | 1 | Termination Ind. | ⠻ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 13 | `/nemeth/unit13a` | 2 | Index Indicator | ⠣ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 13 | `/nemeth/unit13a` | 2 | Index of Radical | ⠒ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 13 | `/nemeth/unit13a` | 2 | Radical sign | ⠜ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 13 | `/nemeth/unit13a` | 2 | Term | ⠖⠲ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 13 | `/nemeth/unit13a` | 2 | Termination Indicator | ⠻ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 13 | `/nemeth/unit13a` | 3 | Inner Radical Indicator | ⠨⠜ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 13 | `/nemeth/unit13a` | 3 | Inner Radical Termination Indicator | ⠨⠻ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 14 | `/nemeth/unit14a` | 0 | Shape Indicator | ⠫ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 14 | `/nemeth/unit14a` | 1 | Rectangle | ⠫⠗ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 1 | Circle | ⠫⠉ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 1 | Triangle | ⠫⠞ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 1 | Star | ⠫⠎ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 1 | Diamond | ⠫⠙ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 2 | Square | ⠫⠲ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 2 | Pentagon | ⠫⠢ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 2 | Hexagon | ⠫⠖ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 2 | Octagon | ⠫⠦ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 3 | Filled Shape Indicator | ⠸ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 14 | `/nemeth/unit14a` | 3 | Shaded Shape Indicator | ⠨ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 14 | `/nemeth/unit14a` | 4 | Angle | ⠫⠪ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 5 | Structural Shape Modification Indicator | ⠨ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 14 | `/nemeth/unit14a` | 5 | Termination Indicator | ⠻ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 14 | `/nemeth/unit14a` | 6 | Acute Triangle | ⠫⠞ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 6 | Isosceles Triangle | ⠫⠞ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 6 | Obtuse Triangle | ⠫⠞ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 6 | Right Triangle | ⠫⠞ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 6 | Scalene Triangle | ⠫⠞ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 7 | Structural Shape Modification Indicator | ⠨ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 14 | `/nemeth/unit14a` | 7 | Termination Indicator | ⠻ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 14 | `/nemeth/unit14a` | 8 | Angle (non-descript) | ⠫⠪ | 괄호 안이 글자·설명(기호 문자 아님) |
+| Nemeth | 14 | `/nemeth/unit14a` | 8 | Obtuse Angle | ⠫⠪ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 8 | Right Angle | ⠫⠪ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 14 | `/nemeth/unit14a` | 8 | Straight Angle | ⠫⠪ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 15 | `/nemeth/unit15a` | 0 | Right Pointing Arrow → | ⠫⠒⠒⠕ | 같은 표에서 같은 문자가 다른 점자로 나옴(여닫는 기호) |
+| Nemeth | 15 | `/nemeth/unit15a` | 0 | Right Arrow (Contracted) → | ⠫⠕ | 같은 표에서 같은 문자가 다른 점자로 나옴(여닫는 기호) |
+| Nemeth | 15 | `/nemeth/unit15a` | 1 | Multipurpose Indicator | ⠐ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 15 | `/nemeth/unit15a` | 1 | Directly Over Indicator | ⠣ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 15 | `/nemeth/unit15a` | 1 | Directly Under Indicator | ⠩ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 15 | `/nemeth/unit15a` | 1 | Terminator | ⠻ | 지시자·종료 기호(문자 없음) |
+| Nemeth | 17 | `/nemeth/unit17a` | 1 | Slash for Negation | ⠌ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 17 | `/nemeth/unit17a` | 4 | Minus minus - - | ⠤⠐⠤ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 17 | `/nemeth/unit17a` | 6 | "At sign" @ | ⠈⠁ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 18 | `/nemeth/unit18a` | 1 | No elements - Empty Set { } | ⠨⠷⠀⠨⠾ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 18 | `/nemeth/unit18a` | 1 | Null - Empty Set ∅ | ⠸⠴ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 18 | `/nemeth/unit18a` | 2 | Such That (vertical bar) | ⠳ | 괄호 안이 글자·설명(기호 문자 아님) |
+| Nemeth | 19 | `/nemeth/unit19a` | 0 | Sine, sin | ⠎⠊⠝ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 19 | `/nemeth/unit19a` | 0 | Cosine, cos | ⠉⠕⠎ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 19 | `/nemeth/unit19a` | 0 | Tangent, tan | ⠞⠁⠝ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 19 | `/nemeth/unit19a` | 1 | Logarithm, log | ⠇⠕⠛ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 19 | `/nemeth/unit19a` | 1 | Factorial ! (product of integers) | ⠯ | 괄호 안이 글자·설명(기호 문자 아님) |
+| Nemeth | 19 | `/nemeth/unit19a` | 1 | Absolute Value \|x\| | ⠳⠭⠳ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 19 | `/nemeth/unit19a` | 2 | Euler's Number 𝑒 | ⠈⠑ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+| Nemeth | 19 | `/nemeth/unit19a` | 2 | Imaginary Number 𝒾 | ⠊ | 이름만 있고 고정표에 없음(문자로 확정 불가) |
+
+### 3. 수집하지 않은 점자→영문 객관식 (11문항)
+
+| 과정 | Unit | 페이지 | 문항 | 점자(legend) | 정답 영문 | 사유 |
+|---|---|---|---|---|---|---|
+| UEB_Foundation | 4 | `/uebliterary/practice/4` | Question7 | ⠸⠸⠸⠸⠒⠀⠸⠸⠸⠸⠒⠀⠸⠸⠸⠸⠒⠀⠸ | \|\|\|\| \|\|\|\| \|\|\|\| \| | 정답 보기의 영문이 다른 보기와 글자로 같음(분수선 모양·취소선 차이) |
+| UEB_Advanced | 2 | `/uebadvanced/practice/2a` | Question3 | ⠭⠔⠃ |  | 문법 지식을 묻는 문항(정답 보기가 점자의 영문이 아님): Where does the grade 1 indicator go in the followi… |
+| UEB_Advanced | 3 | `/uebadvanced/practice/3a` | Question6 | ⠰⠷⠃⠰⠔⠼⠙⠰⠉⠨⠌⠼⠃⠰⠙⠾ |  | 문법 지식을 묻는 문항(정답 보기가 점자의 영문이 아님): Why are there grade 1 indicators before the "c" an… |
+| Nemeth | 4 | `/nemeth/practice/4` | Question3 | ⠠⠉⠕⠍⠏⠇⠑⠞⠑⠀⠮⠀⠎⠑⠟⠥⠰⠑⠲⠀⠸⠩⠀⠼⠂⠴⠬⠂⠠⠀… | Complete the sequence. 10+1, 1… | 사용자 결정으로 제외(문장 분리 위치를 정할 수 없음) |
+| Nemeth | 6 | `/nemeth/practice/6` | Question4 | ⠹⠲⠌⠢⠼ | $\frac{4}{5}$ | 정답 보기의 영문이 다른 보기와 글자로 같음(분수선 모양·취소선 차이) |
+| Nemeth | 6 | `/nemeth/practice/6` | Question7 | ⠹⠆⠌⠒⠼⠀⠨⠅⠀⠹⠦⠌⠂⠆⠼ | $\frac{2}{3}=\frac{8}{12}$ | 정답 보기의 영문이 다른 보기와 글자로 같음(분수선 모양·취소선 차이) |
+| Nemeth | 12 | `/nemeth/practice/12` | Question7 | ⠠⠹⠹⠂⠌⠞⠼⠤⠂⠠⠌⠹⠂⠌⠞⠼⠬⠂⠠⠼ | $\frac{\frac{1}{t}-1}{\frac{1}… | 정답 보기의 영문이 다른 보기와 글자로 같음(분수선 모양·취소선 차이) |
+| Nemeth | 12 | `/nemeth/practice/12` | Question8 | ⠠⠹⠹⠂⠌⠒⠼⠠⠸⠌⠹⠆⠌⠢⠼⠠⠼ | $\frac{\frac{1}{3}}{\frac{2}{5… | 정답 보기의 영문이 다른 보기와 글자로 같음(분수선 모양·취소선 차이) |
+| Nemeth | 15 | `/nemeth/practice/15` | Question6 | ⠑⠀⠫⠕⠀⠋ |  | 페이지 제외(plan skip: 사용자 지시로 제외) |
+| Nemeth | 18 | `/nemeth/practice/18` | Question2 | ⠠⠉⠨⠬⠠⠙⠀⠨⠅⠀⠨⠷⠀⠨⠾ | C ∪ D = { } | 영문과 점자의 단어 수가 다름 |
+| Nemeth | 18 | `/nemeth/practice/18` | Question8 | ⠠⠟⠨⠩⠠⠗⠀⠨⠅⠀⠨⠷⠁⠠⠀⠉⠨⠾ | Q ∩ R = {a, c} | 영문과 점자의 단어 수가 다름 |
+
+### 4. 기타 제외·결정 대기
+
+- Foundation 11 `/uebliterary/unit11a`, Nemeth 1 `/nemeth/unit1a`의 `Dollar` ↔ `⠈⠎`: 통화 `$` 한 글자는 LaTeX 표기의 수식 구분자 `$`와 글자가 같아 기호 이름표에서 쓰지 않는다(2026-12-09, 병합본 검증 A6-3).
+- Nemeth 4 `/nemeth/practice/4` `Complete the sequence. 10+1, 10+2, 10+?`: 영문은 두 문장인데 점자 문장 경계(`⠲` 뒤가 `⠸⠩`)를 정할 수 없어 사용자 결정으로 제외(2026-12-09, `decisions.md`).
+- **결정 대기** Nemeth 1 `/nemeth/unit1a` `Decimal Point (.)` ↔ `⠨`: 현재 수집됨(grade 2). UEB 마침표 `.` ↔ `⠲`와 영문이 같아 학습 데이터에서 같은 영문이 다른 점자로 나온다. 뺄지 사용자 확인 필요.
+- **결정 대기** 수집하지 않은 단어 표(1절의 shortform·단어 표): Unit 2 wordsign 표와 같은 방식으로 `--word-table`로 넣을 수 있다. 사용자 확인 필요.
