@@ -37,7 +37,7 @@ def test_unit2_wordsign_table_is_collected_only_when_designated():
 @pytest.mark.parametrize("cell,expected", [
     ("Period (.)", "."), ("Question Mark", "?"), ("Exclamation point", "!"), ("Angle ∠", "∠"),
     ("Pi (π)", "π"), ("α", "α"), ("Dollar (\\$)", None), ("Dollar", None),("Not greater than≯", "≯"),
-    ("Capital Letter", None), ("Capital Word", None), ("Numeric Indicator (#)", None), ("Multiplication (x)", None),
+    ("Capital Letter", None), ("Capital Word", None), ("Numeric Indicator (#)", None), ("Multiplication (x)", "×"), ("Minus (-)", "−"),
     ("Tally Mark ( ||||| )", None), ("Termination Ind.", None), ("Dash (capital hyphen)", None), ("Ellipsis", None),
     ("Minus minus - -", None),
 ])

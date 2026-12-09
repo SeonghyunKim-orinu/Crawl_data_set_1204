@@ -790,6 +790,7 @@ SYMBOL_NAMES = {"comma": ",", "period": ".", "question mark": "?", "exclamation 
 _NAME_WORD = r"\(?[A-Za-z]+(?:[-'’/][A-Za-z]+)*\)?,?"
 _NAME = rf"{_NAME_WORD}(?:\s+{_NAME_WORD})*"
 _SYM = r"(?:\$\\[A-Za-z]+\$|[^\sA-Za-z0-9()$\\]{1,2})"  # 통화 $(내부 표지 \$)는 수식 구분자 $와 헷갈려 쓰지 않는다
+OPERATION_NAMES = {"minus": "−", "multiplication": "×"}
 _NOT_SYMBOL_NAME = re.compile(r"indicator|terminator|prefix|capital", re.I)
 
 
@@ -804,6 +805,11 @@ def _symbol_of(cell: str) -> str | None:
         return c  # 그리스 문자 칸은 그 자체가 영문(인쇄) 글자다(UEB_Advanced 6 α ↔ ⠨⠁)
     if _NOT_SYMBOL_NAME.search(c):
         return None
+    op = re.fullmatch(r"(minus|multiplication)\s*(?:\(\s*[-x]\s*\))?", c, re.I)
+    if op:
+        # 연산 기호 이름(UEB 3.17: ⠐⠤ minus sign −, ⠐⠦ multiplication sign ×). 사이트가 괄호에 적은 ASCII 대용 글자
+        # (- 는 붙임표, x 는 글자)로 쓰면 뜻이 달라지므로 이름이 가리키는 기호 문자로 적는다(사용자 결정 2026-12-09)
+        return OPERATION_NAMES[op.group(1).lower()]
     m = (re.fullmatch(rf"({_NAME})\s*\(({_SYM})\)", c)       # Period (.)
          or re.fullmatch(rf"({_NAME})\s*({_SYM})", c))       # Angle ∠, Right pointing arrow $\rightarrow$
     if m:
