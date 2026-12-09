@@ -196,6 +196,13 @@ def main() -> int:
         if nemeth:
             cleaned = write.clean(parsed[item["split_from"] - 1], nemeth=True)
             marked = cleaned[0] if cleaned and item.get("split") != "split" else item["print"]
+            if cleaned and item.get("split") == "split" and item.get("type") not in READING:
+                # 문장마다 나눈 행(사용자 결정 2026-12-09)은 같은 분리를 다시 해 그 문장의 수식 표지를 찾는다
+                lines = write.split_sentences(cleaned[0], cleaned[1])
+                for m, bl in (zip(lines[0].split("\n"), lines[1].split("\n")) if lines else []):
+                    if bl == b and write.plain_math(m) == item["print"]:
+                        marked = m
+                        break
             parts = nemeth_parts(marked, b)
         basis = classify(eng, item, parts, nemeth)
         site = basis in GRADE1_BASES  # 사이트 점자가 grade 1이면 grade 2 행 없이 grade 1 행만 둔다

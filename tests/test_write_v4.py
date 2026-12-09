@@ -53,13 +53,22 @@ def test_reading_unsplit_keeps_paragraph():
     assert len(rows) == 1 and rows[0]["split"] == "unsplit" and "\n" not in rows[0]["print"]
 
 
-def test_non_reading_cell_newline_and_grade1():
+def test_non_reading_sentence_rows_and_grade1():
+    # 문장이 둘 이상이면 셀 안 \n 대신 문장마다 행(사용자 결정 2026-12-09)
     item = {**ITEM, "type": "practice"}
     rows = build_rows(item, "Can you call me? I will wait for you.",
                       "⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦⠀⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲", "UEB_Foundation")
-    assert rows[0]["print"] == "Can you call me?\nI will wait for you."
-    assert rows[0]["grade1"] == "⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦\n⠠⠊⠀⠺⠊⠇⠇⠀⠺⠁⠊⠞⠀⠋⠕⠗⠀⠽⠕⠥⠲"
-    assert rows[0]["grade1_status"] == "candidate" and rows[0]["latex_status"] == "no_math"
+    assert [r["print"] for r in rows] == ["Can you call me?", "I will wait for you."]
+    assert [r["braille"] for r in rows] == ["⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦", "⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲"]
+    assert [r["grade1"] for r in rows] == ["⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦", "⠠⠊⠀⠺⠊⠇⠇⠀⠺⠁⠊⠞⠀⠋⠕⠗⠀⠽⠕⠥⠲"]
+    assert all(r["split"] == "split" and r["grade1_status"] == "candidate" and r["latex_status"] == "no_math" for r in rows)
+
+
+def test_one_word_sentence_stays_attached():
+    # 한 단어짜리 문장(Hey!)은 떼지 않으므로 한 행 그대로다(1장 "문장 단위 줄바꿈")
+    rows = build_rows({**ITEM, "type": "practice"}, "Hey! The score is a tie!",
+                      "⠠⠓⠑⠽⠖⠀⠠⠮⠀⠎⠉⠕⠗⠑⠀⠊⠎⠀⠁⠀⠞⠊⠑⠖", "UEB_Foundation")
+    assert len(rows) == 1 and rows[0]["split"] == ""
 
 
 def test_site_grade1():

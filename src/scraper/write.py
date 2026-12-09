@@ -418,7 +418,11 @@ def build_rows(item: dict, marked: str, braille: str, course: str) -> list[dict]
     split = split_sentences(marked, braille)
     if split is None:
         return None
-    return [row(split[0], split[1], "")]
+    if "\n" not in split[0]:
+        return [row(split[0], split[1], "")]
+    # 문장이 둘 이상이면 셀 안 \n 대신 문장마다 행을 나눈다(사용자 결정 2026-12-09). 나누는 위치는 셀 안 분리와 같다
+    # (1순위 문장 끝 UEB Section 7, 2순위 단어 위치). 점자는 사이트 점자를 그 자리에서 자르기만 한다
+    return [row(m, b, "split") for m, b in zip(split[0].split("\n"), split[1].split("\n"))]
 
 
 def main() -> int:
