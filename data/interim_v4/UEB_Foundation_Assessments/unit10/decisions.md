@@ -1,6 +1,6 @@
-# Unit 10 사용자 결정
+# Unit 10 Decisions
 
-## 2026-12-04
-- 상황: analyst `needs_review`. 아래 페이지는 사이트의 영문(Answers)과 점자 내용이 달라 지문 맞춤 규칙(문장 끝 맞춤 포함)으로 1:1 쌍을 확인할 수 없음.
-- 결정: **이 페이지 제외**(선택지 2). analyst 재실행 시 `--skip`으로 제외한다.
-  - `/uebfa/practice/10_lp_assessment_g_the_fall_of_the_house_of_usher`
+## 2026-12-08: 페이지 제외
+
+`/uebfa/practice/10_lp_assessment_g_the_fall_of_the_house_of_usher` 를 `--skip`으로 제외:
+- 사유: 점자가 화면 폭으로 나뉘어 맞춤 불가

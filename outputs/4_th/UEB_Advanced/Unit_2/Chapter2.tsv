@@ -1,0 +1,30 @@
+﻿Section	Print	Braille	Grade
+Unit 2 Subscript and Superscript: Level Change Indicators	9²	⠼⠊⠔⠼⠃	1
+Unit 2 Subscript and Superscript: Level Change Indicators	$9^{2}$	⠼⠊⠔⠼⠃	1
+Unit 2 Subscript and Superscript: Level Change Indicators	Vitamin B₃	⠠⠧⠊⠞⠁⠍⠔⠀⠠⠃⠰⠢⠼⠉	2
+Unit 2 Subscript and Superscript: Level Change Indicators	Vitamin $B_{3}$	⠠⠧⠊⠞⠁⠍⠔⠀⠠⠃⠰⠢⠼⠉	2
+Unit 2 Subscript and Superscript: Level Change Indicators	x² + yz	⠭⠰⠔⠼⠃⠐⠖⠽⠵	1
+Unit 2 Subscript and Superscript: Level Change Indicators	$x^{2} + yz$	⠭⠰⠔⠼⠃⠐⠖⠽⠵	1
+Unit 2 Subscript and Superscript: Level Change Indicators	x^{2 + y}z	⠭⠰⠔⠰⠣⠼⠃⠐⠖⠽⠜⠵	2
+Unit 2 Subscript and Superscript: Level Change Indicators	$x^{2 + y}z$	⠭⠰⠔⠰⠣⠼⠃⠐⠖⠽⠜⠵	2
+Unit 2 Subscript and Superscript: Level Change Indicators	x^{2+y}z	⠰⠰⠭⠔⠣⠼⠃⠐⠖⠽⠜⠵	1
+Unit 2 Subscript and Superscript: Level Change Indicators	$x^{2+y}z$	⠰⠰⠭⠔⠣⠼⠃⠐⠖⠽⠜⠵	1
+Unit 2 Subscript and Superscript: Level Change Indicators	2 + n^{2 + m}	⠼⠃⠐⠖⠝⠔⠣⠼⠃⠐⠖⠍⠜	2
+Unit 2 Subscript and Superscript: Level Change Indicators	$2 + n^{2 + m}$	⠼⠃⠐⠖⠝⠔⠣⠼⠃⠐⠖⠍⠜	2
+Unit 2 Subscript and Superscript: Level Change Indicators	n^{m}	⠝⠰⠔⠍	1
+Unit 2 Subscript and Superscript: Level Change Indicators	$n^{m}$	⠝⠰⠔⠍	1
+Unit 2 Subscript and Superscript: Level Change Indicators	n^{- m}	⠰⠰⠝⠔⠣⠐⠤⠍⠜	1
+Unit 2 Subscript and Superscript: Level Change Indicators	$n^{- m}$	⠰⠰⠝⠔⠣⠐⠤⠍⠜	1
+Unit 2 Subscript and Superscript: Level Change Indicators	⁻5+⁻3	⠰⠔⠐⠤⠼⠑⠐⠖⠔⠐⠤⠼⠉	2
+Unit 2 Subscript and Superscript: Level Change Indicators	$^{-}5+^{-}3$	⠰⠔⠐⠤⠼⠑⠐⠖⠔⠐⠤⠼⠉	2
+Unit 2 Subscript and Superscript: Level Change Indicators	x_{y_{z}}	⠰⠰⠭⠢⠣⠽⠢⠵⠜	2
+Unit 2 Subscript and Superscript: Level Change Indicators	$x_{y_{z}}$	⠰⠰⠭⠢⠣⠽⠢⠵⠜	2
+Unit 2 Subscript and Superscript: Level Change Indicators	5^{y^{z}}	⠼⠑⠔⠣⠽⠔⠵⠜	2
+Unit 2 Subscript and Superscript: Level Change Indicators	$5^{y^{z}}$	⠼⠑⠔⠣⠽⠔⠵⠜	2
+Unit 2 Subscript and Superscript: Level Change Indicators	1st 2nd 3rd 4th	⠼⠁⠎⠞⠀⠼⠃⠝⠙⠀⠼⠉⠗⠙⠀⠼⠙⠞⠓	1
+Unit 2 Subscript and Superscript: Level Change Indicators	x_{z}^{y}	⠭⠰⠢⠵⠰⠔⠽	1
+Unit 2 Subscript and Superscript: Level Change Indicators	$x_{z}^{y}$	⠭⠰⠢⠵⠰⠔⠽	1
+Unit 2 Practice: Level Change Indicators	{x}^{a+2}	⠭⠰⠔⠰⠣⠁⠐⠖⠼⠃⠜	2
+Unit 2 Practice: Level Change Indicators	${x}^{a+2}$	⠭⠰⠔⠰⠣⠁⠐⠖⠼⠃⠜	2
+Unit 2 Practice: Level Change Indicators	{x}^{{y}^{z}}	⠰⠰⠭⠔⠣⠽⠔⠵⠜	2
+Unit 2 Practice: Level Change Indicators	${x}^{{y}^{z}}$	⠰⠰⠭⠔⠣⠽⠔⠵⠜	2

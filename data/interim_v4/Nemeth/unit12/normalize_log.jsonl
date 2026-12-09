@@ -1,0 +1,3 @@
+{"line": 1, "field": "print", "before": "$\\frac{{a}^{\\frac{1}{3}}}{b}$", "after": "\\frac{{a}^{\\frac{1}{3}}}{b}", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$\\frac{3}{\\frac{1}{2}}$", "after": "\\frac{3}{\\frac{1}{2}}", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$\\frac{{r}^{2}}{\\frac{q}{r}}$", "after": "\\frac{r²}{\\frac{q}{r}}", "reason": "math_marks_removed"}

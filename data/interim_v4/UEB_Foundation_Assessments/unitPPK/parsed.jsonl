@@ -1,0 +1,40 @@
+{"section": "PPK1", "print": "It is a dog.", "braille": "⠠⠭⠀⠊⠎⠀⠁⠀⠙⠕⠛⠲", "source_url": "/uebfa/shortppkA", "type": "reading", "site_grade": 2}
+{"section": "PPK1", "print": "It is a big dog.", "braille": "⠠⠭⠀⠊⠎⠀⠁⠀⠃⠊⠛⠀⠙⠕⠛⠲", "source_url": "/uebfa/shortppkA", "type": "reading", "site_grade": 2}
+{"section": "PPK1", "print": "Look! Big dog!", "braille": "⠠⠇⠕⠕⠅⠖⠀⠠⠃⠊⠛⠀⠙⠕⠛⠖", "source_url": "/uebfa/shortppkA", "type": "reading", "site_grade": 2}
+{"section": "PPK2", "print": "I like that cat.", "braille": "⠠⠊⠀⠇⠀⠞⠀⠉⠁⠞⠲", "source_url": "/uebfa/shortppkB", "type": "reading", "site_grade": 2}
+{"section": "PPK2", "print": "The cat is big.", "braille": "⠠⠮⠀⠉⠁⠞⠀⠊⠎⠀⠃⠊⠛⠲", "source_url": "/uebfa/shortppkB", "type": "reading", "site_grade": 2}
+{"section": "PPK2", "print": "It is a big cat!", "braille": "⠠⠭⠀⠊⠎⠀⠁⠀⠃⠊⠛⠀⠉⠁⠞⠖", "source_url": "/uebfa/shortppkB", "type": "reading", "site_grade": 2}
+{"section": "PPK3", "print": "Do you see it?", "braille": "⠠⠙⠀⠽⠀⠎⠑⠑⠀⠭⠦", "source_url": "/uebfa/shortppkC", "type": "reading", "site_grade": 2}
+{"section": "PPK3", "print": "I see it.", "braille": "⠠⠊⠀⠎⠑⠑⠀⠭⠲", "source_url": "/uebfa/shortppkC", "type": "reading", "site_grade": 2}
+{"section": "PPK3", "print": "It is big!", "braille": "⠠⠭⠀⠊⠎⠀⠃⠊⠛⠖", "source_url": "/uebfa/shortppkC", "type": "reading", "site_grade": 2}
+{"section": "PPK3", "print": "I like it.", "braille": "⠠⠊⠀⠇⠀⠭⠲", "source_url": "/uebfa/shortppkC", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "bat", "braille": "⠃⠁⠞", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "dad", "braille": "⠙⠁⠙", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "ham", "braille": "⠓⠁⠍", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "fat", "braille": "⠋⠁⠞", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "bet", "braille": "⠃⠑⠞", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "a", "braille": "⠁", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "is", "braille": "⠊⠎", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "I", "braille": "⠠⠊", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "the", "braille": "⠮", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "of", "braille": "⠷", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "and", "braille": "⠯", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "you", "braille": "⠽", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "that", "braille": "⠞", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "it", "braille": "⠭", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKA", "print": "in", "braille": "⠔", "source_url": "/uebfa/wordlistppkA", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "he", "braille": "⠓⠑", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "mad", "braille": "⠍⠁⠙", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "for", "braille": "⠿", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "on", "braille": "⠕⠝", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "are", "braille": "⠜⠑", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "as", "braille": "⠵", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "bid", "braille": "⠃⠊⠙", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "his", "braille": "⠦", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "they", "braille": "⠮⠽", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "hop", "braille": "⠓⠕⠏", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "was", "braille": "⠴", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "to", "braille": "⠞⠕", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "met", "braille": "⠍⠑⠞", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "with", "braille": "⠾", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}
+{"section": "PPKB", "print": "bag", "braille": "⠃⠁⠛", "source_url": "/uebfa/wordlistppkB", "type": "reading", "site_grade": 2}

@@ -1,0 +1,49 @@
+{
+  "course": "Nemeth",
+  "unit": "12",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/nemeth/unit12a",
+      "type": "lesson",
+      "section": "Unit 12 Complex Fractions",
+      "site_grade": 2,
+      "expected_count": 1,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=9, uncontracted표시=False",
+      "notes": "단어 수가 맞지 않아 제외 3건: 표(이름표로 판단): Complex Fraction Indicator, Numerator, Complex Fraction Line, Denominator / 표(이름표로 판단): Complex Fraction Indicator, Numerator, Complex Fraction Line, Denominator / 표(이름표로 판단): Complex Fraction Indicator, Numerator, Complex Fraction Line, Denominator"
+    },
+    {
+      "order": 2,
+      "url": "/nemeth/unit12b",
+      "type": "skip",
+      "section": "Unit 12 Runovers",
+      "site_grade": 2,
+      "expected_count": 0,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=7, uncontracted표시=False",
+      "notes": "점자는 있지만 1:1 쌍이 없는 페이지(공간 배치·점자 서식 등)라 수집하지 않음(수집 원칙). 제외 내역: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '(2+2)\\x032\\x04' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '(2+2)\\x032\\x04'"
+    },
+    {
+      "order": 3,
+      "url": "/nemeth/practice/12",
+      "type": "practice",
+      "section": "Unit 12 – Complex Fractions Practice",
+      "site_grade": 2,
+      "expected_count": 2,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=True, Question입력=23, label.braille=9, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 2문항 중 정답 확인된 쌍 포함"
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "유형별 페이지 수가 Unit 11과 다름: {'lesson': 1, 'practice': 1} -> {'lesson': 1, 'practice': 1, 'skip': 1}",
+  "issues": []
+}

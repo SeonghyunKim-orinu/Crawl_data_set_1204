@@ -1,0 +1,14 @@
+{"line": 5, "field": "print", "before": "$NaHCO^{3}$", "after": "NaHCO³", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "Two hydrogens and one oxygen make (code switch) $H_{2}O$ (code switch).", "after": "Two hydrogens and one oxygen make H₂O.", "reason": "code_switch_note_removed,math_marks_removed"}
+{"line": 9, "field": "print", "before": "H+H+O = $H_{2}0$", "after": "H+H+O = H₂0", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "Water: $H_{2}0$", "after": "Water: H₂0", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "Sugar: $C_{6}H_{12}O_{6}$", "after": "Sugar: C₆H₁₂O₆", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$Fe^{2+}+e^{1-}$", "after": "Fe²⁺+e¹⁻", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$Zn^{2+}+H_{2}$", "after": "Zn²⁺+H₂", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "Iron(II) also written as $Fe^{2+}$", "after": "Iron(II) also written as Fe²⁺", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "Lead(IV) also $Pb^{4+}$", "after": "Lead(IV) also Pb⁴⁺", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "Carbon-14: $^{14}_{6}C$", "after": "Carbon-14: ¹⁴₆C", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "Synthetic Uranium: $^{232}_{92}U$", "after": "Synthetic Uranium: ²³²₉₂U", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "<b>E</b> = $mc^{2}$", "after": "<b>E</b> = mc²", "reason": "math_marks_removed"}
+{"line": 20, "field": "print", "before": "Hydrogen peroxide is $H_{2}O_{2}$.", "after": "Hydrogen peroxide is H₂O₂.", "reason": "math_marks_removed"}
+{"line": 21, "field": "print", "before": "$C_{3+}$", "after": "C₃₊", "reason": "math_marks_removed"}

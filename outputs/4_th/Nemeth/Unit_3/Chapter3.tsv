@@ -1,0 +1,38 @@
+﻿Section	Print	Braille	Grade
+Unit 3 Punctuation Indicator (PI)	4x4 = x; x =	⠼⠲⠈⠡⠲⠀⠨⠅⠀⠭⠸⠆⠀⠭⠀⠨⠅	2
+Unit 3 Punctuation Indicator (PI)	12:00 – 15 min. = ?	⠼⠂⠆⠸⠒⠼⠴⠴⠤⠂⠢⠀⠍⠊⠝⠲⠀⠨⠅⠀⠿	2
+Unit 3 Punctuation Indicator (PI)	1. 5+5 =	⠼⠂⠸⠲⠀⠼⠢⠬⠢⠀⠨⠅	2
+Unit 3 Punctuation Indicator (PI)	$2!	⠈⠎⠆⠸⠖	2
+Unit 3 Punctuation Indicator (PI)	$25?	⠈⠎⠆⠢⠸⠦	2
+Unit 3 Punctuation Indicator (PI)	"2, 4, 6, 8, 10"	⠦⠼⠆⠠⠀⠼⠲⠠⠀⠼⠖⠠⠀⠼⠦⠠⠀⠼⠂⠴⠸⠴	2
+Unit 3 Punctuation Indicator (PI)	1's, 5's, 10's	⠼⠂⠸⠄⠎⠠⠀⠼⠢⠸⠄⠎⠠⠀⠼⠂⠴⠸⠄⠎	2
+Unit 3 Punctuation Indicator (PI)	459; how many 10's	⠼⠲⠢⠔⠸⠆⠀⠓⠕⠺⠀⠍⠁⠝⠽⠀⠼⠂⠴⠸⠄⠎	2
+Unit 3 – Punctuation Indicator Practice	0.18!	⠼⠴⠨⠂⠦⠸⠖	2
+Unit 3 – Punctuation Indicator Practice	125÷5 = x; x = ?	⠼⠂⠆⠢⠨⠌⠢⠀⠨⠅⠀⠭⠸⠆⠀⠭⠀⠨⠅⠀⠿	2
+Unit 3 – Punctuation Indicator Practice	"+" and "-"	⠦⠬⠸⠴⠀⠁⠝⠙⠀⠦⠤⠸⠴	2
+Unit 3 – Punctuation Indicator Practice	2:45	⠼⠆⠸⠒⠼⠲⠢	2
+Unit 3 – Punctuation Indicator Practice	5x2 = 10.	⠼⠢⠈⠡⠆⠀⠨⠅⠀⠼⠂⠴⠸⠲	2
+Unit 3 – Punctuation Indicator Practice	$5x2 = 10$.	⠼⠢⠈⠡⠆⠀⠨⠅⠀⠼⠂⠴⠸⠲	2
+Unit 3 Grouping Symbols in Nemeth Code	(1)	⠷⠂⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	1)	⠼⠂⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	5-(-4)	⠼⠢⠤⠷⠤⠲⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	(+) or (-)	⠷⠬⠾⠀⠕⠗⠀⠷⠤⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	2(3)	⠼⠆⠷⠒⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	(3+4)(5-2)	⠷⠒⠬⠲⠾⠷⠢⠤⠆⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	$(3+4)(5-2)$	⠷⠒⠬⠲⠾⠷⠢⠤⠆⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	5(2+5) = 35	⠼⠢⠷⠆⠬⠢⠾⠀⠨⠅⠀⠼⠒⠢	2
+Unit 3 Grouping Symbols in Nemeth Code	$5(2+5) = 35$	⠼⠢⠷⠆⠬⠢⠾⠀⠨⠅⠀⠼⠒⠢	2
+Unit 3 Grouping Symbols in Nemeth Code	(3, 4)	⠷⠒⠠⠀⠲⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	[0, 1]	⠈⠷⠴⠠⠀⠂⠈⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	{1, 3, 5, 7, 9}	⠨⠷⠂⠠⠀⠒⠠⠀⠢⠠⠀⠶⠠⠀⠔⠨⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	[Sun., Mon., Tues., …]	⠈⠷⠠⠎⠥⠝⠲⠠⠀⠠⠍⠕⠝⠲⠠⠀⠠⠞⠥⠑⠎⠲⠠⠀⠄⠄⠄⠈⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	(< or >)	⠷⠐⠅⠀⠕⠗⠀⠨⠂⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	Is three times(x) four equal(=) to 12?	⠠⠊⠎⠀⠞⠓⠗⠑⠑⠀⠞⠊⠍⠑⠎⠷⠈⠡⠾⠀⠋⠕⠥⠗⠀⠑⠟⠥⠁⠇⠷⠨⠅⠾⠀⠞⠕⠀⠼⠂⠆⠸⠦	2
+Unit 3 Grouping Symbols in Nemeth Code	2 + (6-4)	⠼⠆⠬⠷⠖⠤⠲⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	$2 + (6-4)$	⠼⠆⠬⠷⠖⠤⠲⠾	2
+Unit 3 Grouping Symbols in Nemeth Code	25 + {12 ÷ [2 + (6-4)]}	⠼⠆⠢⠬⠨⠷⠂⠆⠨⠌⠈⠷⠆⠬⠷⠖⠤⠲⠾⠈⠾⠨⠾	2
+Unit 3 – Grouping Symbols Practice	[+ or -]	⠈⠷⠬⠀⠕⠗⠀⠤⠈⠾	2
+Unit 3 – Grouping Symbols Practice	11)	⠼⠂⠂⠾	2
+Unit 3 – Grouping Symbols Practice	[892]	⠈⠷⠦⠔⠆⠈⠾	2
+Unit 3 – Grouping Symbols Practice	4(38)	⠼⠲⠷⠒⠦⠾	2
+Unit 3 – Grouping Symbols Practice	{10, 20, 30}	⠨⠷⠂⠴⠠⠀⠆⠴⠠⠀⠒⠴⠨⠾	2

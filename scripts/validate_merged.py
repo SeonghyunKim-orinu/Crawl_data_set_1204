@@ -169,9 +169,9 @@ def check(merged: Path, src: Path) -> tuple[list[tuple[str, bool, str]], list[st
 
     # D. 규칙 준수(CLAUDE.md 1장)
     bad = [i for i, (r, nt) in enumerate(zip(data, notation), 2)
-           if (nt != "latex" and re.search(r"\$(?![\d.,])", r[1])) or (nt == "latex" and (r[1].count("$") % 2 or "$" not in r[1]))
+           if (nt != "latex" and re.search(r"\$(?![\d.,_])", r[1])) or (nt == "latex" and (r[1].count("$") % 2 or "$" not in r[1]))
            or "\\$" in r[1]]
-    add("D1 기호 표기에 수식 구분자 $ 없음(통화 $숫자 허용), LaTeX 표기는 $…$ 짝이 맞음, 내부 표지 \\$ 없음", bad, f"행={bad[:5]}")
+    add("D1 기호 표기에 수식 구분자 $ 없음(통화 $숫자와 $____ 빈칸 허용), LaTeX 표기는 $…$ 짝이 맞음, 내부 표지 \\$ 없음", bad, f"행={bad[:5]}")
     bad = [i for i, r in enumerate(data, 2) if re.search("[\x00-\x08\x0b\x0c\x0e-\x1f︎️]", r[1])]
     add("D2 내부 표지·보이지 않는 문자 없음", bad, f"행={bad[:5]}")
     bad = [i for i, (r, nt) in enumerate(zip(data, notation), 2) if nt != "latex" and TEX_SYMBOL_CMDS.search(r[1])]

@@ -332,9 +332,12 @@ def to_latex(marked: str) -> tuple[str, str]:
             has_math = True
         built, pos = [], 0
         for a, b in ranges:
-            if _is_op(_bare(tokens[a])) or _is_op(_bare(tokens[b])) or (a > 0 and _is_op(tokens[a - 1])) or (
-                    b + 1 < len(tokens) and _is_op(_bare(tokens[b + 1]))):
-                return "", "latex_unsupported"  # 범위 끝에 연산자가 걸려 수식 범위를 확실히 정할 수 없다
+            # 범위 끝에 연산자가 걸리거나, 범위 바로 앞뒤에 피연산자가 남아 있으면 범위를 확실히 정할 수 없다
+            # (CLAUDE.md 1장 "LaTeX 행이 없는 항목: 범위를 확실히 정할 수 없는 항목")
+            if (_is_op(_bare(tokens[a])) or _is_op(_bare(tokens[b])) or
+                    (a > 0 and _is_op(tokens[a - 1])) or (b + 1 < len(tokens) and _is_op(_bare(tokens[b + 1]))) or
+                    (a > 0 and _is_operand(tokens[a - 1])) or (b + 1 < len(tokens) and _is_operand(tokens[b + 1]))):
+                return "", "latex_unsupported"
             built += tokens[pos:a]
             text = " ".join(tokens[a:b + 1])
             core = text.rstrip(TRAIL)

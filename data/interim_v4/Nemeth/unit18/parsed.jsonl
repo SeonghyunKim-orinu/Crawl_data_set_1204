@@ -1,0 +1,22 @@
+{"section": "Unit 18 Set Notation", "print": "Set A = {1, 2, 3, 4}", "braille": "⠠⠎⠑⠞⠀⠠⠁⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "Set B = {3, 4, 5}", "braille": "⠠⠎⠑⠞⠀⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠠⠀⠢⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "A ∩ B = {3, 4}", "braille": "⠠⠁⠨⠩⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "A ∪ B = {1, 2, 3, 4, 5}", "braille": "⠠⠁⠨⠬⠠⠃⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠠⠀⠢⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "5 ∈ B", "braille": "⠼⠢⠀⠈⠑⠀⠠⠃", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "C ⊂ B", "braille": "⠠⠉⠀⠸⠐⠅⠀⠠⠃", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "A ⊃ C", "braille": "⠠⠁⠀⠸⠨⠂⠀⠠⠉", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "{x | x<5}", "braille": "⠨⠷⠭⠀⠳⠀⠭⠀⠐⠅⠀⠢⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "a = b ∴ b = a", "braille": "⠁⠀⠨⠅⠀⠃⠀⠠⠡⠀⠃⠀⠨⠅⠀⠁", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "Find x if; x = {red, blue, pink}", "braille": "⠠⠋⠔⠙⠀⠰⠭⠀⠊⠋⠆⠀⠸⠩⠀⠭⠀⠨⠅⠀⠨⠷⠗⠑⠙⠠⠀⠃⠇⠥⠑⠠⠀⠏⠊⠝⠅⠨⠾⠀⠸⠱", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "4 ∉ A", "braille": "⠼⠲⠀⠌⠈⠑⠀⠠⠁", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "X ⊄ Y", "braille": "⠠⠭⠀⠌⠸⠐⠅⠀⠠⠽", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "A = {2, 4, 6, …, 10}", "braille": "⠠⠁⠀⠨⠅⠀⠨⠷⠆⠠⠀⠲⠠⠀⠖⠠⠀⠄⠄⠄⠠⠀⠂⠴⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "{2+2, 2+3, 2+4}", "braille": "⠨⠷⠆⠬⠆⠠⠀⠆⠬⠒⠠⠀⠆⠬⠲⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "{1, a, 2, b, 3, c}", "braille": "⠨⠷⠂⠠⠀⠁⠠⠀⠆⠠⠀⠃⠠⠀⠒⠠⠀⠉⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "X = (-1, 0, 1, 2)", "braille": "⠠⠭⠀⠨⠅⠀⠷⠤⠂⠠⠀⠴⠠⠀⠂⠠⠀⠆⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "[.011, .11, 1.1, 11]", "braille": "⠈⠷⠨⠴⠂⠂⠠⠀⠨⠂⠂⠠⠀⠂⠨⠂⠠⠀⠂⠂⠈⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "{i, ii, iii, iv, v}", "braille": "⠨⠷⠊⠠⠀⠊⠊⠠⠀⠊⠊⠊⠠⠀⠊⠧⠠⠀⠧⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "{∠ d, ∠ e, ∠ f}", "braille": "⠨⠷⠫⠪⠀⠙⠠⠀⠫⠪⠀⠑⠠⠀⠫⠪⠀⠋⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 – Set Notation and Enclosed List Practice", "print": "23 ∉ E", "braille": "⠼⠆⠒⠀⠌⠈⠑⠀⠠⠑", "source_url": "/nemeth/practice/18", "type": "practice", "site_grade": 2}
+{"section": "Unit 18 – Set Notation and Enclosed List Practice", "print": "A ⊃ Z", "braille": "⠠⠁⠀⠸⠨⠂⠀⠠⠵", "source_url": "/nemeth/practice/18", "type": "practice", "site_grade": 2}
+{"section": "Unit 18 – Set Notation and Enclosed List Practice", "print": "{1,4} ⊂ Y", "braille": "⠨⠷⠂⠠⠲⠨⠾⠀⠸⠐⠅⠀⠠⠽", "source_url": "/nemeth/practice/18", "type": "practice", "site_grade": 2}

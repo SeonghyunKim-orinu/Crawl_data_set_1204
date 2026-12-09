@@ -1,0 +1,75 @@
+{
+  "course": "UEB_Foundation_Assessments",
+  "unit": "PPK",
+  "status": "ready",
+  "pages": [
+    {
+      "order": 1,
+      "url": "/uebfa/shortppkA",
+      "type": "reading",
+      "section": "PPK1",
+      "site_grade": 2,
+      "expected_count": 3,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=3, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": ""
+    },
+    {
+      "order": 2,
+      "url": "/uebfa/shortppkB",
+      "type": "reading",
+      "section": "PPK2",
+      "site_grade": 2,
+      "expected_count": 3,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=3, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": ""
+    },
+    {
+      "order": 3,
+      "url": "/uebfa/shortppkC",
+      "type": "reading",
+      "section": "PPK3",
+      "site_grade": 2,
+      "expected_count": 4,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=4, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": ""
+    },
+    {
+      "order": 4,
+      "url": "/uebfa/wordlistppkA",
+      "type": "reading",
+      "section": "PPKA",
+      "site_grade": 2,
+      "expected_count": 15,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": ""
+    },
+    {
+      "order": 5,
+      "url": "/uebfa/wordlistppkB",
+      "type": "reading",
+      "section": "PPKB",
+      "site_grade": 2,
+      "expected_count": 15,
+      "word_tables": [],
+      "sentence_tables": [],
+      "tables": [],
+      "signals": "form=False, Question입력=0, label.braille=0, div.braille=15, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
+      "notes": ""
+    }
+  ],
+  "source": "targets.csv",
+  "notes": "",
+  "issues": []
+}

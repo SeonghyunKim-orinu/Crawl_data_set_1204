@@ -1,0 +1,14 @@
+{"line": 1, "field": "print", "before": "$A=lw$", "after": "A=lw", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$A=\\frac{1}{2}bh$", "after": "A=\\frac{1}{2}bh", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$A=\\pi {r}^{2}$", "after": "A=πr²", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$C=2\\pi r$", "after": "C=2πr", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "${a}^{2}+{b}^{2}={c}^{2}$", "after": "a²+b²=c²", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "${a}^{n}{a}^{m}={a}^{n+m}$", "after": "aⁿ{a}^{m}={a}^{n+m}", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}$", "after": "\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$\\frac{a}{b}\\times \\frac{c}{d}=\\frac{ac}{bd}$", "after": "\\frac{a}{b}×\\frac{c}{d}=\\frac{ac}{bd}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "${a}^{-n}=\\frac{1}{{a}^{n}}$", "after": "a⁻ⁿ=\\frac{1}{aⁿ}", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$m=\\frac{{y}_{2}-{y}_{1}}{{x}_{2}-{x}_{1}}$", "after": "m=\\frac{y₂-y₁}{x₂-x₁}", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$m=\\frac{\\Delta y}{\\Delta x}$", "after": "m=\\frac{Δy}{Δx}", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$y=mx+b$", "after": "y=mx+b", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$x=\\frac{-b\\pm \\sqrt{{b}^{2}-4ac}}{2a}$", "after": "x=\\frac{-b±\\sqrt{b²-4ac}}{2a}", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "$\\tan \\theta =\\frac{\\sin \\theta }{\\cos \\theta }$", "after": "\\tan θ=\\frac{\\sin θ}{\\cos θ}", "reason": "math_marks_removed"}

@@ -1,0 +1,88 @@
+﻿Section	Print	Braille	Grade
+Hop up (ATOS 0.2)	Hop up	⠠⠓⠕⠏⠀⠥⠏	1
+Hop up (ATOS 0.2)	Hop! Hop!	⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠖	1
+Hop up (ATOS 0.2)	Hop! Hop goes the frog.	⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠀⠛⠕⠑⠎⠀⠮⠀⠋⠗⠕⠛⠲	2
+Hop up (ATOS 0.2)	Hop! Hop goes the frog.	⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠀⠛⠕⠑⠎⠀⠞⠓⠑⠀⠋⠗⠕⠛⠲	1
+Hop up (ATOS 0.2)	The frog jumps up.	⠠⠮⠀⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠥⠏⠲	2
+Hop up (ATOS 0.2)	The frog jumps up.	⠠⠞⠓⠑⠀⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠥⠏⠲	1
+Hop up (ATOS 0.2)	The frog jumps and hops.	⠠⠮⠀⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠯⠀⠓⠕⠏⠎⠲	2
+Hop up (ATOS 0.2)	The frog jumps and hops.	⠠⠞⠓⠑⠀⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠁⠝⠙⠀⠓⠕⠏⠎⠲	1
+Hop up (ATOS 0.2)	Up, up up!	⠠⠥⠏⠂⠀⠥⠏⠀⠥⠏⠖	1
+Hop up (ATOS 0.2)	Up goes the frog.	⠠⠥⠏⠀⠛⠕⠑⠎⠀⠮⠀⠋⠗⠕⠛⠲	2
+Hop up (ATOS 0.2)	Up goes the frog.	⠠⠥⠏⠀⠛⠕⠑⠎⠀⠞⠓⠑⠀⠋⠗⠕⠛⠲	1
+Play (ATOS 0.3)	Play	⠠⠏⠇⠁⠽	1
+Play (ATOS 0.3)	Do you like to play?	⠠⠙⠀⠽⠀⠇⠀⠞⠕⠀⠏⠇⠁⠽⠦	2
+Play (ATOS 0.3)	Do you like to play?	⠠⠙⠕⠀⠽⠕⠥⠀⠇⠊⠅⠑⠀⠞⠕⠀⠏⠇⠁⠽⠦	1
+Play (ATOS 0.3)	I like to run.	⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠲	2
+Play (ATOS 0.3)	I like to run.	⠠⠊⠀⠇⠊⠅⠑⠀⠞⠕⠀⠗⠥⠝⠲	1
+Play (ATOS 0.3)	I like to run for fun.	⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠀⠿⠀⠋⠥⠝⠲	2
+Play (ATOS 0.3)	I like to run for fun.	⠠⠊⠀⠇⠊⠅⠑⠀⠞⠕⠀⠗⠥⠝⠀⠋⠕⠗⠀⠋⠥⠝⠲	1
+Play (ATOS 0.3)	I like to run and play for fun.	⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠀⠯⠀⠏⠇⠁⠽⠀⠿⠀⠋⠥⠝⠲	2
+Play (ATOS 0.3)	I like to run and play for fun.	⠠⠊⠀⠇⠊⠅⠑⠀⠞⠕⠀⠗⠥⠝⠀⠁⠝⠙⠀⠏⠇⠁⠽⠀⠋⠕⠗⠀⠋⠥⠝⠲	1
+Who is that? (ATOS 0.3)	Who is that?	⠠⠱⠕⠀⠊⠎⠀⠞⠦	2
+Who is that? (ATOS 0.3)	Who is that?	⠠⠺⠓⠕⠀⠊⠎⠀⠞⠓⠁⠞⠦	1
+Who is that? (ATOS 0.3)	Who is that?	⠠⠱⠕⠀⠊⠎⠀⠞⠦	2
+Who is that? (ATOS 0.3)	Who is that?	⠠⠺⠓⠕⠀⠊⠎⠀⠞⠓⠁⠞⠦	1
+Who is that? (ATOS 0.3)	That is dad.	⠠⠞⠀⠊⠎⠀⠙⠁⠙⠲	2
+Who is that? (ATOS 0.3)	What is dad up to?	⠠⠱⠁⠞⠀⠊⠎⠀⠙⠁⠙⠀⠥⠏⠀⠞⠕⠦	2
+Who is that? (ATOS 0.3)	Dad likes to play.	⠠⠙⠁⠙⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠏⠇⠁⠽⠲	1
+Who is that? (ATOS 0.3)	Will dad play with me?	⠠⠺⠀⠙⠁⠙⠀⠏⠇⠁⠽⠀⠾⠀⠍⠑⠦	2
+Who is that? (ATOS 0.3)	Will dad play with me?	⠠⠺⠊⠇⠇⠀⠙⠁⠙⠀⠏⠇⠁⠽⠀⠺⠊⠞⠓⠀⠍⠑⠦	1
+Who is that? (ATOS 0.3)	Dad will play ball with me.	⠠⠙⠁⠙⠀⠺⠀⠏⠇⠁⠽⠀⠃⠁⠇⠇⠀⠾⠀⠍⠑⠲	2
+Who is that? (ATOS 0.3)	Dad will play ball with me.	⠠⠙⠁⠙⠀⠺⠊⠇⠇⠀⠏⠇⠁⠽⠀⠃⠁⠇⠇⠀⠺⠊⠞⠓⠀⠍⠑⠲	1
+Sad (ATOS 0.3)	Sad	⠠⠎⠁⠙	1
+Sad (ATOS 0.3)	Jim is sad.	⠠⠚⠊⠍⠀⠊⠎⠀⠎⠁⠙⠲	1
+Sad (ATOS 0.3)	He lost his big ball.	⠠⠓⠑⠀⠇⠕⠌⠀⠦⠀⠃⠊⠛⠀⠃⠁⠇⠇⠲	2
+Sad (ATOS 0.3)	He lost his big ball.	⠠⠓⠑⠀⠇⠕⠎⠞⠀⠓⠊⠎⠀⠃⠊⠛⠀⠃⠁⠇⠇⠲	1
+Sad (ATOS 0.3)	The ball was fun.	⠠⠮⠀⠃⠁⠇⠇⠀⠴⠀⠋⠥⠝⠲	2
+Sad (ATOS 0.3)	The ball was fun.	⠠⠞⠓⠑⠀⠃⠁⠇⠇⠀⠺⠁⠎⠀⠋⠥⠝⠲	1
+Sad (ATOS 0.3)	He has no ball to play with.	⠠⠓⠑⠀⠓⠁⠎⠀⠝⠕⠀⠃⠁⠇⠇⠀⠞⠕⠀⠏⠇⠁⠽⠀⠾⠲	2
+Sad (ATOS 0.3)	He has no ball to play with.	⠠⠓⠑⠀⠓⠁⠎⠀⠝⠕⠀⠃⠁⠇⠇⠀⠞⠕⠀⠏⠇⠁⠽⠀⠺⠊⠞⠓⠲	1
+Sad (ATOS 0.3)	What will Jim do?	⠠⠱⠁⠞⠀⠺⠀⠠⠚⠊⠍⠀⠙⠦	2
+What Pet will You Get? (ATOS 0.3)	What Pet will You Get?	⠠⠱⠁⠞⠀⠠⠏⠑⠞⠀⠺⠀⠠⠽⠀⠠⠛⠑⠞⠦	2
+What Pet will You Get? (ATOS 0.3)	Do you like fish?	⠠⠙⠀⠽⠀⠇⠀⠋⠊⠩⠦	2
+What Pet will You Get? (ATOS 0.3)	Do you like fish?	⠠⠙⠕⠀⠽⠕⠥⠀⠇⠊⠅⠑⠀⠋⠊⠎⠓⠦	1
+What Pet will You Get? (ATOS 0.3)	Do you like dogs?	⠠⠙⠀⠽⠀⠇⠀⠙⠕⠛⠎⠦	2
+What Pet will You Get? (ATOS 0.3)	Do you like dogs?	⠠⠙⠕⠀⠽⠕⠥⠀⠇⠊⠅⠑⠀⠙⠕⠛⠎⠦	1
+What Pet will You Get? (ATOS 0.3)	Do you like cats?	⠠⠙⠀⠽⠀⠇⠀⠉⠁⠞⠎⠦	2
+What Pet will You Get? (ATOS 0.3)	Do you like cats?	⠠⠙⠕⠀⠽⠕⠥⠀⠇⠊⠅⠑⠀⠉⠁⠞⠎⠦	1
+What Pet will You Get? (ATOS 0.3)	Do you like frogs?	⠠⠙⠀⠽⠀⠇⠀⠋⠗⠕⠛⠎⠦	2
+What Pet will You Get? (ATOS 0.3)	Do you like frogs?	⠠⠙⠕⠀⠽⠕⠥⠀⠇⠊⠅⠑⠀⠋⠗⠕⠛⠎⠦	1
+What Pet will You Get? (ATOS 0.3)	What pet will you get?	⠠⠱⠁⠞⠀⠏⠑⠞⠀⠺⠀⠽⠀⠛⠑⠞⠦	2
+The fox in the box (ATOS 0.3)	The fox in the box	⠠⠮⠀⠋⠕⠭⠀⠔⠀⠮⠀⠃⠕⠭	2
+The fox in the box (ATOS 0.3)	The fox in the box	⠠⠞⠓⠑⠀⠋⠕⠭⠀⠊⠝⠀⠞⠓⠑⠀⠃⠕⠭	1
+The fox in the box (ATOS 0.3)	Look! A fox.	⠠⠇⠕⠕⠅⠖⠀⠠⠁⠀⠋⠕⠭⠲	1
+The fox in the box (ATOS 0.3)	The fox is in a box.	⠠⠮⠀⠋⠕⠭⠀⠊⠎⠀⠔⠀⠁⠀⠃⠕⠭⠲	2
+The fox in the box (ATOS 0.3)	The fox is in a box.	⠠⠞⠓⠑⠀⠋⠕⠭⠀⠊⠎⠀⠊⠝⠀⠁⠀⠃⠕⠭⠲	1
+The fox in the box (ATOS 0.3)	The fox is asleep.	⠠⠮⠀⠋⠕⠭⠀⠊⠎⠀⠁⠎⠇⠑⠑⠏⠲	2
+The fox in the box (ATOS 0.3)	The fox is asleep.	⠠⠞⠓⠑⠀⠋⠕⠭⠀⠊⠎⠀⠁⠎⠇⠑⠑⠏⠲	1
+The fox in the box (ATOS 0.3)	He likes to sleep in the box.	⠠⠓⠑⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠎⠇⠑⠑⠏⠀⠔⠀⠮⠀⠃⠕⠭⠲	2
+The fox in the box (ATOS 0.3)	He likes to sleep in the box.	⠠⠓⠑⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠎⠇⠑⠑⠏⠀⠊⠝⠀⠞⠓⠑⠀⠃⠕⠭⠲	1
+LIST PKA	at	⠁⠞	1
+LIST PKA	leg	⠇⠑⠛	1
+LIST PKA	wax	⠺⠁⠭	1
+LIST PKA	zap	⠵⠁⠏	1
+LIST PKA	nut	⠝⠥⠞	1
+LIST PKA	or	⠕⠗	1
+LIST PKA	job	⠚⠕⠃	1
+LIST PKA	sits	⠎⠊⠞⠎	1
+LIST PKA	had	⠸⠓	2
+LIST PKA	had	⠓⠁⠙	1
+LIST PKA	by	⠃⠽	1
+LIST PKA	words	⠘⠺⠎	2
+LIST PKA	words	⠺⠕⠗⠙⠎	1
+List PKB	we	⠺⠑	1
+List PKB	what	⠱⠁⠞	2
+List PKB	what	⠺⠓⠁⠞	1
+List PKB	all	⠁⠇⠇	1
+List PKB	when	⠱⠢	2
+List PKB	when	⠺⠓⠑⠝	1
+List PKB	vet	⠧⠑⠞	1
+List PKB	one	⠐⠕	2
+List PKB	one	⠕⠝⠑	1
+List PKB	cup	⠉⠥⠏	1
+List PKB	nap	⠝⠁⠏	1
+List PKB	sip	⠎⠊⠏	1
+List PKB	your	⠽⠗	2
+List PKB	your	⠽⠕⠥⠗	1
+List PKB	rub	⠗⠥⠃	1

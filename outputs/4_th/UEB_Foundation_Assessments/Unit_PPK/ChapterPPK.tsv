@@ -1,0 +1,40 @@
+﻿Section	Print	Braille	Grade
+PPK1	It is a dog.	⠠⠭⠀⠊⠎⠀⠁⠀⠙⠕⠛⠲	2
+PPK1	It is a dog.	⠠⠊⠞⠀⠊⠎⠀⠁⠀⠙⠕⠛⠲	1
+PPK1	It is a big dog.	⠠⠭⠀⠊⠎⠀⠁⠀⠃⠊⠛⠀⠙⠕⠛⠲	2
+PPK1	It is a big dog.	⠠⠊⠞⠀⠊⠎⠀⠁⠀⠃⠊⠛⠀⠙⠕⠛⠲	1
+PPK1	Look! Big dog!	⠠⠇⠕⠕⠅⠖⠀⠠⠃⠊⠛⠀⠙⠕⠛⠖	1
+PPK2	I like that cat.	⠠⠊⠀⠇⠀⠞⠀⠉⠁⠞⠲	2
+PPK2	I like that cat.	⠠⠊⠀⠇⠊⠅⠑⠀⠞⠓⠁⠞⠀⠉⠁⠞⠲	1
+PPK2	The cat is big.	⠠⠮⠀⠉⠁⠞⠀⠊⠎⠀⠃⠊⠛⠲	2
+PPK2	The cat is big.	⠠⠞⠓⠑⠀⠉⠁⠞⠀⠊⠎⠀⠃⠊⠛⠲	1
+PPK2	It is a big cat!	⠠⠭⠀⠊⠎⠀⠁⠀⠃⠊⠛⠀⠉⠁⠞⠖	2
+PPK2	It is a big cat!	⠠⠊⠞⠀⠊⠎⠀⠁⠀⠃⠊⠛⠀⠉⠁⠞⠖	1
+PPK3	Do you see it?	⠠⠙⠀⠽⠀⠎⠑⠑⠀⠭⠦	2
+PPK3	Do you see it?	⠠⠙⠕⠀⠽⠕⠥⠀⠎⠑⠑⠀⠊⠞⠦	1
+PPK3	I see it.	⠠⠊⠀⠎⠑⠑⠀⠭⠲	2
+PPK3	I see it.	⠠⠊⠀⠎⠑⠑⠀⠊⠞⠲	1
+PPK3	It is big!	⠠⠭⠀⠊⠎⠀⠃⠊⠛⠖	2
+PPK3	It is big!	⠠⠊⠞⠀⠊⠎⠀⠃⠊⠛⠖	1
+PPK3	I like it.	⠠⠊⠀⠇⠀⠭⠲	2
+PPK3	I like it.	⠠⠊⠀⠇⠊⠅⠑⠀⠊⠞⠲	1
+PPKA	bat	⠃⠁⠞	1
+PPKA	dad	⠙⠁⠙	1
+PPKA	ham	⠓⠁⠍	1
+PPKA	fat	⠋⠁⠞	1
+PPKA	bet	⠃⠑⠞	1
+PPKA	a	⠁	1
+PPKA	is	⠊⠎	1
+PPKA	I	⠠⠊	1
+PPKB	he	⠓⠑	1
+PPKB	mad	⠍⠁⠙	1
+PPKB	on	⠕⠝	1
+PPKB	are	⠜⠑	2
+PPKB	are	⠁⠗⠑	1
+PPKB	bid	⠃⠊⠙	1
+PPKB	they	⠮⠽	2
+PPKB	they	⠞⠓⠑⠽	1
+PPKB	hop	⠓⠕⠏	1
+PPKB	to	⠞⠕	1
+PPKB	met	⠍⠑⠞	1
+PPKB	bag	⠃⠁⠛	1

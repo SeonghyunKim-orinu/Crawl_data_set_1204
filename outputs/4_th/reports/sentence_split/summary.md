@@ -5,26 +5,28 @@
 | course | rows | mean_sim | mean_len_ratio |
 |---|---|---|---|
 | UEB_Foundation | 111 | 1.0 | 1.0 |
+| UEB_Foundation_Assessments | 3275 | 0.998 | 1.001 |
 
 ## split 값별 행 수
 
-| course | single | split |
-|---|---|---|
-| UEB_Foundation | 28 | 83 |
+| course | single | split | unsplit |
+|---|---|---|---|
+| UEB_Foundation | 28 | 83 | 0 |
+| UEB_Foundation_Assessments | 865 | 2402 | 8 |
 
-문단 40개 중 영문·점자·엔진 문장 수가 모두 같은 문단 40개 (100.0%).
+문단 1322개 중 영문·점자·엔진 문장 수가 모두 같은 문단 1282개 (97.0%).
 
 ## 유사도 하위 10문장
 
 | course | unit | line | similarity | print |
 |---|---|---|---|---|
-| UEB_Foundation | 1 | 64 | 1.0 | happy is a dragonfly |
-| UEB_Foundation | 1 | 65 | 1.0 | breezy is a blue sky |
-| UEB_Foundation | 1 | 66 | 1.0 | valiant is a fox |
-| UEB_Foundation | 1 | 67 | 1.0 | 5 crickets jump |
-| UEB_Foundation | 1 | 68 | 1.0 | a toad has prickles |
-| UEB_Foundation | 1 | 69 | 1.0 | an egret is funny |
-| UEB_Foundation | 1 | 70 | 1.0 | 100 small ants walk quietly by |
-| UEB_Foundation | 11 | 65 | 1.0 | Shawna saw something quiver on the grass. |
-| UEB_Foundation | 11 | 66 | 1.0 | "It's a $5.00 bill!" she said to herself. |
-| UEB_Foundation | 11 | 68 | 1.0 | She stooped down to get it, but the breeze took it away and  |
+| UEB_Foundation_Assessments | 8 | 2 | 0.6818 | By W. C. MORROW |
+| UEB_Foundation_Assessments | 2 | 266 | 0.7143 | iPad Apps |
+| UEB_Foundation_Assessments | 10 | 381 | 0.7273 | irreversible |
+| UEB_Foundation_Assessments | 7 | 217 | 0.7647 | It was nine o'clock. |
+| UEB_Foundation_Assessments | 9 | 78 | 0.7882 | The German Shepherd is a breed of large-sized working dog th |
+| UEB_Foundation_Assessments | 12 | 156 | 0.82 | 1 Robert Lee Frost (March 26, 1874 – January 29, 1963) was a |
+| UEB_Foundation_Assessments | 12 | 331 | 0.8364 | 1. Wound healing is an intricate process where the skin (or  |
+| UEB_Foundation_Assessments | 12 | 118 | 0.8512 | Mitosis is the process, in the cell cycle, by which a cell d |
+| UEB_Foundation_Assessments | 11 | 3 | 0.8667 | The common cold, a viral infectious disease of the upper res |
+| UEB_Foundation_Assessments | 7 | 391 | 0.8824 | North and South. . . |

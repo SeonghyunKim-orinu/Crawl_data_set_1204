@@ -1,0 +1,24 @@
+﻿Section	Print	Braille	Grade
+Unit 18 Set Notation	Set A = {1, 2, 3, 4}	⠠⠎⠑⠞⠀⠠⠁⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠨⠾	2
+Unit 18 Set Notation	Set B = {3, 4, 5}	⠠⠎⠑⠞⠀⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠠⠀⠢⠨⠾	2
+Unit 18 Set Notation	A ∩ B = {3, 4}	⠠⠁⠨⠩⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠨⠾	2
+Unit 18 Set Notation	A ∪ B = {1, 2, 3, 4, 5}	⠠⠁⠨⠬⠠⠃⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠠⠀⠢⠨⠾	2
+Unit 18 Set Notation	5 ∈ B	⠼⠢⠀⠈⠑⠀⠠⠃	2
+Unit 18 Set Notation	C ⊂ B	⠠⠉⠀⠸⠐⠅⠀⠠⠃	2
+Unit 18 Set Notation	A ⊃ C	⠠⠁⠀⠸⠨⠂⠀⠠⠉	2
+Unit 18 Set Notation	{x | x<5}	⠨⠷⠭⠀⠳⠀⠭⠀⠐⠅⠀⠢⠨⠾	2
+Unit 18 Set Notation	{x | $x<5}$	⠨⠷⠭⠀⠳⠀⠭⠀⠐⠅⠀⠢⠨⠾	2
+Unit 18 Set Notation	a = b ∴ b = a	⠁⠀⠨⠅⠀⠃⠀⠠⠡⠀⠃⠀⠨⠅⠀⠁	2
+Unit 18 Set Notation	Find x if; x = {red, blue, pink}	⠠⠋⠔⠙⠀⠰⠭⠀⠊⠋⠆⠀⠸⠩⠀⠭⠀⠨⠅⠀⠨⠷⠗⠑⠙⠠⠀⠃⠇⠥⠑⠠⠀⠏⠊⠝⠅⠨⠾⠀⠸⠱	2
+Unit 18 Set Notation	4 ∉ A	⠼⠲⠀⠌⠈⠑⠀⠠⠁	2
+Unit 18 Set Notation	X ⊄ Y	⠠⠭⠀⠌⠸⠐⠅⠀⠠⠽	2
+Unit 18 Set Notation	A = {2, 4, 6, …, 10}	⠠⠁⠀⠨⠅⠀⠨⠷⠆⠠⠀⠲⠠⠀⠖⠠⠀⠄⠄⠄⠠⠀⠂⠴⠨⠾	2
+Unit 18 Set Notation	{2+2, 2+3, 2+4}	⠨⠷⠆⠬⠆⠠⠀⠆⠬⠒⠠⠀⠆⠬⠲⠨⠾	2
+Unit 18 Set Notation	{1, a, 2, b, 3, c}	⠨⠷⠂⠠⠀⠁⠠⠀⠆⠠⠀⠃⠠⠀⠒⠠⠀⠉⠨⠾	2
+Unit 18 Set Notation	X = (-1, 0, 1, 2)	⠠⠭⠀⠨⠅⠀⠷⠤⠂⠠⠀⠴⠠⠀⠂⠠⠀⠆⠾	2
+Unit 18 Set Notation	[.011, .11, 1.1, 11]	⠈⠷⠨⠴⠂⠂⠠⠀⠨⠂⠂⠠⠀⠂⠨⠂⠠⠀⠂⠂⠈⠾	2
+Unit 18 Set Notation	{i, ii, iii, iv, v}	⠨⠷⠊⠠⠀⠊⠊⠠⠀⠊⠊⠊⠠⠀⠊⠧⠠⠀⠧⠨⠾	2
+Unit 18 Set Notation	{∠ d, ∠ e, ∠ f}	⠨⠷⠫⠪⠀⠙⠠⠀⠫⠪⠀⠑⠠⠀⠫⠪⠀⠋⠨⠾	2
+Unit 18 – Set Notation and Enclosed List Practice	23 ∉ E	⠼⠆⠒⠀⠌⠈⠑⠀⠠⠑	2
+Unit 18 – Set Notation and Enclosed List Practice	A ⊃ Z	⠠⠁⠀⠸⠨⠂⠀⠠⠵	2
+Unit 18 – Set Notation and Enclosed List Practice	{1,4} ⊂ Y	⠨⠷⠂⠠⠲⠨⠾⠀⠸⠐⠅⠀⠠⠽	2

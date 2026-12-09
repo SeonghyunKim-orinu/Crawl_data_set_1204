@@ -1,0 +1,67 @@
+﻿Section	Print	Braille	Grade
+Unit 9 Functions	\sin 39	⠎⠔⠼⠉⠊	2
+Unit 9 Functions	$\sin 39$	⠎⠔⠼⠉⠊	2
+Unit 9 Functions	\sin x + 2	⠎⠔⠀⠭⠐⠖⠼⠃	2
+Unit 9 Functions	$\sin x + 2$	⠎⠔⠀⠭⠐⠖⠼⠃	2
+Unit 9 Functions	3\sin x	⠼⠉⠎⠊⠝⠀⠰⠭	2
+Unit 9 Functions	$3\sin x$	⠼⠉⠎⠊⠝⠀⠰⠭	2
+Unit 9 Functions	\sin(x + 2)	⠎⠔⠐⠣⠭⠐⠖⠼⠃⠜	2
+Unit 9 Functions	$\sin(x + 2)$	⠎⠔⠐⠣⠭⠐⠖⠼⠃⠜	2
+Unit 9 Functions	\sin X	⠎⠔⠠⠭	2
+Unit 9 Functions	$\sin X$	⠎⠔⠠⠭	2
+Unit 9 Functions	\frac{1}{\cosθ}	⠰⠷⠼⠁⠨⠌⠉⠕⠎⠨⠹⠾	2
+Unit 9 Functions	$\frac{1}{\cos\theta}$	⠰⠷⠼⠁⠨⠌⠉⠕⠎⠨⠹⠾	2
+Unit 9 Functions	\sin\frac{π}{15}	⠎⠔⠰⠷⠨⠏⠨⠌⠼⠁⠑⠾	2
+Unit 9 Functions	$\sin\frac{\pi}{15}$	⠎⠔⠰⠷⠨⠏⠨⠌⠼⠁⠑⠾	2
+Unit 9 Functions	α= b\frac{\sinα}{\sinβ}	⠨⠁⠀⠐⠶⠀⠃⠰⠷⠎⠔⠨⠁⠨⠌⠎⠔⠨⠃⠰⠾	2
+Unit 9 Functions	$\alpha = b\frac{\sin\alpha}{\sin\beta}$	⠨⠁⠀⠐⠶⠀⠃⠰⠷⠎⠔⠨⠁⠨⠌⠎⠔⠨⠃⠰⠾	2
+Unit 9 Functions	\tanθ= \ \frac{\sinθ}{\cosθ}	⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠷⠎⠔⠨⠹⠨⠌⠉⠕⠎⠨⠹⠰⠾	2
+Unit 9 Functions	$\tan\theta = \ \frac{\sin\theta}{\cos\theta}$	⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠷⠎⠔⠨⠹⠨⠌⠉⠕⠎⠨⠹⠰⠾	2
+Unit 9 Functions	\lim_{θ\ → 0}{\cosθ}	⠰⠰⠇⠊⠍⠨⠢⠣⠨⠹⠳⠕⠼⠚⠜⠉⠕⠎⠨⠹	2
+Unit 9 Functions	$\lim_{\theta\ \rightarrow 0}{\cos\theta}$	⠰⠰⠇⠊⠍⠨⠢⠣⠨⠹⠳⠕⠼⠚⠜⠉⠕⠎⠨⠹	2
+Unit 9 Functions	\log₂(50)	⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜	1
+Unit 9 Functions	$\log_{2}(50)$	⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜	1
+Unit 9 Functions	\log₇36	⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋	1
+Unit 9 Functions	$\log_{7}36$	⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋	1
+Unit 9 Functions	\log x	⠇⠕⠛⠀⠰⠭	2
+Unit 9 Functions	$\log x$	⠇⠕⠛⠀⠰⠭	2
+Unit 9 Functions	{5\log}_{x}	⠼⠑⠇⠕⠛⠢⠭	2
+Unit 9 Functions	${5\log}_{x}$	⠼⠑⠇⠕⠛⠢⠭	2
+Unit 9 Functions	x\ \log	⠰⠭⠀⠇⠕⠛	2
+Unit 9 Functions	$x\ \log$	⠰⠭⠀⠇⠕⠛	2
+Unit 9 Functions	\log_{e}	⠇⠕⠛⠰⠢⠑	1
+Unit 9 Functions	$\log_{e}$	⠇⠕⠛⠰⠢⠑	1
+Unit 9 Functions	\log_{e}16 = \ln 16	⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋	1
+Unit 9 Functions	$\log_{e}16 = \ln 16$	⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋	1
+Unit 9 Functions	3! = 1*2*3 = 6	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋	1
+Unit 9 Functions	$3! = 1*2*3 = 6$	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋	1
+Unit 9 Functions	n! = n(n - 1)	⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜	2
+Unit 9 Functions	$n! = n(n - 1)$	⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜	2
+Unit 9 Functions	|25|	⠸⠳⠼⠃⠑⠸⠳	1
+Unit 9 Functions	$|25|$	⠸⠳⠼⠃⠑⠸⠳	1
+Unit 9 Functions	|x| = | - x|	⠸⠳⠭⠸⠳⠀⠐⠶⠀⠸⠳⠐⠤⠭⠸⠳	2
+Unit 9 Functions	$|x| = | - x|$	⠸⠳⠭⠸⠳⠀⠐⠶⠀⠸⠳⠐⠤⠭⠸⠳	2
+Unit 9 Functions	|\overrightarrow{xy}|	⠰⠰⠸⠳⠣⠭⠽⠜⠘⠱⠸⠳	2
+Unit 9 Functions	$|\overrightarrow{xy}|$	⠰⠰⠸⠳⠣⠭⠽⠜⠘⠱⠸⠳	2
+Unit 9 Functions	\sqrt{x²}\ = \ |x|	⠰⠩⠭⠰⠔⠼⠃⠬⠀⠐⠶⠀⠸⠳⠭⠸⠳	2
+Unit 9 Functions	$\sqrt{x^{2}}\ = \ |x|$	⠰⠩⠭⠰⠔⠼⠃⠬⠀⠐⠶⠀⠸⠳⠭⠸⠳	2
+Unit 9 Functions	d(y)	⠙⠐⠣⠽⠐⠜	2
+Unit 9 Functions	$d(y)$	⠙⠐⠣⠽⠐⠜	2
+Unit 9 Functions	d[f(x)]	⠙⠨⠣⠋⠐⠣⠭⠐⠜⠨⠜	2
+Unit 9 Functions	$d\lbrack f(x)\rbrack$	⠙⠨⠣⠋⠐⠣⠭⠐⠜⠨⠜	2
+Unit 9 Functions	\frac{dy}{dx}	⠰⠷⠙⠽⠨⠌⠙⠭⠰⠾	2
+Unit 9 Functions	$\frac{dy}{dx}$	⠰⠷⠙⠽⠨⠌⠙⠭⠰⠾	2
+Unit 9 Functions	fʺ(x) = 3x - 4	⠰⠰⠋⠶⠶⠐⠣⠭⠐⠜⠀⠐⠶⠀⠼⠉⠭⠐⠤⠼⠙	2
+Unit 9 Functions	$fʺ(x) = 3x - 4$	⠰⠰⠋⠶⠶⠐⠣⠭⠐⠜⠀⠐⠶⠀⠼⠉⠭⠐⠤⠼⠙	2
+Unit 9 Functions	\int_{}^{}{2(x)dx}	⠰⠮⠼⠃⠐⠣⠭⠐⠜⠙⠭	2
+Unit 9 Functions	$\int_{}^{}{2(x)dx}$	⠰⠮⠼⠃⠐⠣⠭⠐⠜⠙⠭	2
+Unit 9 Functions	\int_{a}^{b}{f(x)dx}	⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙⠭	2
+Unit 9 Functions	$\int_{a}^{b}{f(x)dx}$	⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙⠭	2
+Unit 9 Practice: Functions	{\log }₂16	⠇⠕⠛⠰⠢⠼⠃⠼⠁⠋	2
+Unit 9 Practice: Functions	${\log }_{2}16$	⠇⠕⠛⠰⠢⠼⠃⠼⠁⠋	2
+Unit 9 Practice: Functions	5!=120	⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚	2
+Unit 9 Practice: Functions	$5!=120$	⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚	2
+Unit 9 Practice: Functions	{f}^{'}(x)	⠰⠰⠋⠶⠐⠣⠭⠐⠜	2
+Unit 9 Practice: Functions	${f}^{'}(x)$	⠰⠰⠋⠶⠐⠣⠭⠐⠜	2
+Unit 9 Practice: Functions	\frac{\sin α}{\sin β}	⠰⠷⠎⠔⠨⠁⠨⠌⠎⠔⠨⠃⠰⠾	2
+Unit 9 Practice: Functions	$\frac{\sin \alpha }{\sin \beta }$	⠰⠷⠎⠔⠨⠁⠨⠌⠎⠔⠨⠃⠰⠾	2

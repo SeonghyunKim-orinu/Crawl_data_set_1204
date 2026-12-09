@@ -45,6 +45,24 @@ def squash(s: str) -> str:
     return re.sub(r"[\s⠀]", "", s)
 
 
+def strip_brace_spaces(s: str) -> str:
+    """TeX 중괄호 안의 공백을 제거한다. 중첩 중괄호도 처리한다.
+    예: '{3 +}' -> '{3+}', '{- n}' -> '{-n}'. 렌더링에 영향을 주지 않는 공백이다."""
+    result, depth = [], 0
+    for c in s:
+        if c == "{":
+            depth += 1
+            result.append(c)
+        elif c == "}":
+            depth = max(0, depth - 1)
+            result.append(c)
+        elif c == " " and depth > 0:
+            pass  # 중괄호 안 공백 무시
+        else:
+            result.append(c)
+    return "".join(result)
+
+
 def kept_ok(e: dict, braille: str) -> bool:
     """선별된 grade 1(kept)이 기준을 지켰는지(CLAUDE.md 1장 "선별 기준").
     UEB: 엔진 grade 1 결과와 행 전체가 완전히 같다. Nemeth(parts 있음): 문장 부분이 모두 엔진과 같다
@@ -172,8 +190,8 @@ def check(course: str, unit: str) -> tuple[list[tuple[str, bool, str]], list[str
             item = processed[n - 1]
             if r"\$" in r[1] or re.search("[\x01-\x08\x10\x11]", r[1]):
                 a63.append(i)
-            elif nt != "latex" and re.search(r"\$(?![\d.,])", r[1]):
-                a63.append(i)  # 기호 표기에는 수식 구분자 $가 없다(통화 $숫자만 허용)
+            elif nt != "latex" and re.search(r"\$(?![\d.,_])", r[1]):
+                a63.append(i)  # 기호 표기에는 수식 구분자 $가 없다(통화 $숫자와 $____ 빈칸만 허용)
             if item.get("type") in READING and "\n" in r[1]:
                 a64.append(i)
             if nt == "latex" and (r[1].count("$") % 2 or "$" not in r[1] or CURRENCY.search(item["print"])):
@@ -275,7 +293,7 @@ def check(course: str, unit: str) -> tuple[list[tuple[str, bool, str]], list[str
             if nt == "latex":
                 pairs = latex_outside_matches(r[1], processed[n - 1]["print"])
                 if pairs is None or any(
-                        len(TEX_CMD_SPACE.sub(lambda m: m.group(0)[:-1], lx)) - len(lx.replace(" ", "")) > sym.count(" ")
+                        len(TEX_CMD_SPACE.sub(lambda m: m.group(0)[:-1], strip_brace_spaces(lx))) - len(lx.replace(" ", "")) > sym.count(" ")
                         for lx, sym in pairs):
                     b112.append(i)
         for n, item in enumerate(processed, 1):

@@ -1,0 +1,44 @@
+{"line": 2, "field": "braille", "before": "⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠀⠛⠕⠑⠎⠀⠮⠀⠋⠗⠕⠛⠲⠀⠠⠮ ⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠥⠏⠲⠀⠠⠮⠀⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠯⠀⠓⠕⠏⠎⠲ ⠠⠥⠏⠂⠀⠥⠏⠀⠥⠏⠖⠀⠠⠥⠏⠀⠛⠕⠑⠎⠀⠮⠀⠋⠗⠕⠛⠲", "after": "⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠖⠀⠠⠓⠕⠏⠀⠛⠕⠑⠎⠀⠮⠀⠋⠗⠕⠛⠲⠀⠠⠮⠀⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠥⠏⠲⠀⠠⠮⠀⠋⠗⠕⠛⠀⠚⠥⠍⠏⠎⠀⠯⠀⠓⠕⠏⠎⠲⠀⠠⠥⠏⠂⠀⠥⠏⠀⠥⠏⠖⠀⠠⠥⠏⠀⠛⠕⠑⠎⠀⠮⠀⠋⠗⠕⠛⠲", "reason": "ascii_space_to_braille_space"}
+{"line": 2, "field": "print", "before": "Hop! Hop! Hop! Hop goes the frog. The frog jumps up. The frog jumps and hops. Up, up up! Up goes the frog.", "after": "Hop! Hop!", "reason": "sentence_row_split"}
+{"line": 3, "field": "print", "before": "Hop! Hop! Hop! Hop goes the frog. The frog jumps up. The frog jumps and hops. Up, up up! Up goes the frog.", "after": "Hop! Hop goes the frog.", "reason": "sentence_row_split"}
+{"line": 4, "field": "print", "before": "Hop! Hop! Hop! Hop goes the frog. The frog jumps up. The frog jumps and hops. Up, up up! Up goes the frog.", "after": "The frog jumps up.", "reason": "sentence_row_split"}
+{"line": 5, "field": "print", "before": "Hop! Hop! Hop! Hop goes the frog. The frog jumps up. The frog jumps and hops. Up, up up! Up goes the frog.", "after": "The frog jumps and hops.", "reason": "sentence_row_split"}
+{"line": 6, "field": "print", "before": "Hop! Hop! Hop! Hop goes the frog. The frog jumps up. The frog jumps and hops. Up, up up! Up goes the frog.", "after": "Up, up up!", "reason": "sentence_row_split"}
+{"line": 7, "field": "print", "before": "Hop! Hop! Hop! Hop goes the frog. The frog jumps up. The frog jumps and hops. Up, up up! Up goes the frog.", "after": "Up goes the frog.", "reason": "sentence_row_split"}
+{"line": 9, "field": "braille", "before": "⠠⠙⠀⠽⠀⠇⠀⠞⠕⠀⠏⠇⠁⠽⠦⠀⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠲⠀⠠⠊⠀⠇⠀⠞⠕ ⠗⠥⠝⠀⠿⠀⠋⠥⠝⠲⠀⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠀⠯⠀⠏⠇⠁⠽⠀⠿⠀⠋⠥⠝⠲", "after": "⠠⠙⠀⠽⠀⠇⠀⠞⠕⠀⠏⠇⠁⠽⠦⠀⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠲⠀⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠀⠿⠀⠋⠥⠝⠲⠀⠠⠊⠀⠇⠀⠞⠕⠀⠗⠥⠝⠀⠯⠀⠏⠇⠁⠽⠀⠿⠀⠋⠥⠝⠲", "reason": "ascii_space_to_braille_space"}
+{"line": 9, "field": "print", "before": "Do you like to play? I like to run. I like to run for fun. I like to run and play for fun.", "after": "Do you like to play?", "reason": "sentence_row_split"}
+{"line": 10, "field": "print", "before": "Do you like to play? I like to run. I like to run for fun. I like to run and play for fun.", "after": "I like to run.", "reason": "sentence_row_split"}
+{"line": 11, "field": "print", "before": "Do you like to play? I like to run. I like to run for fun. I like to run and play for fun.", "after": "I like to run for fun.", "reason": "sentence_row_split"}
+{"line": 12, "field": "print", "before": "Do you like to play? I like to run. I like to run for fun. I like to run and play for fun.", "after": "I like to run and play for fun.", "reason": "sentence_row_split"}
+{"line": 14, "field": "braille", "before": "⠠⠱⠕⠀⠊⠎⠀⠞⠦⠀⠠⠞⠀⠊⠎⠀⠙⠁⠙⠲⠀⠠⠱⠁⠞⠀⠊⠎⠀⠙⠁⠙⠀⠥⠏ ⠞⠕⠦⠀⠠⠙⠁⠙⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠏⠇⠁⠽⠲⠀⠠⠺⠀⠙⠁⠙⠀⠏⠇⠁⠽⠀⠾ ⠍⠑⠦⠀⠠⠙⠁⠙⠀⠺⠀⠏⠇⠁⠽⠀⠃⠁⠇⠇⠀⠾⠀⠍⠑⠲", "after": "⠠⠱⠕⠀⠊⠎⠀⠞⠦⠀⠠⠞⠀⠊⠎⠀⠙⠁⠙⠲⠀⠠⠱⠁⠞⠀⠊⠎⠀⠙⠁⠙⠀⠥⠏⠀⠞⠕⠦⠀⠠⠙⠁⠙⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠏⠇⠁⠽⠲⠀⠠⠺⠀⠙⠁⠙⠀⠏⠇⠁⠽⠀⠾⠀⠍⠑⠦⠀⠠⠙⠁⠙⠀⠺⠀⠏⠇⠁⠽⠀⠃⠁⠇⠇⠀⠾⠀⠍⠑⠲", "reason": "ascii_space_to_braille_space"}
+{"line": 14, "field": "print", "before": "Who is that? That is dad. What is dad up to? Dad likes to play. Will dad play with me? Dad will play ball with me.", "after": "Who is that?", "reason": "sentence_row_split"}
+{"line": 15, "field": "print", "before": "Who is that? That is dad. What is dad up to? Dad likes to play. Will dad play with me? Dad will play ball with me.", "after": "That is dad.", "reason": "sentence_row_split"}
+{"line": 16, "field": "print", "before": "Who is that? That is dad. What is dad up to? Dad likes to play. Will dad play with me? Dad will play ball with me.", "after": "What is dad up to?", "reason": "sentence_row_split"}
+{"line": 17, "field": "print", "before": "Who is that? That is dad. What is dad up to? Dad likes to play. Will dad play with me? Dad will play ball with me.", "after": "Dad likes to play.", "reason": "sentence_row_split"}
+{"line": 18, "field": "print", "before": "Who is that? That is dad. What is dad up to? Dad likes to play. Will dad play with me? Dad will play ball with me.", "after": "Will dad play with me?", "reason": "sentence_row_split"}
+{"line": 19, "field": "print", "before": "Who is that? That is dad. What is dad up to? Dad likes to play. Will dad play with me? Dad will play ball with me.", "after": "Dad will play ball with me.", "reason": "sentence_row_split"}
+{"line": 21, "field": "braille", "before": "⠠⠚⠊⠍⠀⠊⠎⠀⠎⠁⠙⠲⠀⠠⠓⠑⠀⠇⠕⠌⠀⠦⠀⠃⠊⠛⠀⠃⠁⠇⠇⠲⠀⠠⠮ ⠃⠁⠇⠇⠀⠴⠀⠋⠥⠝⠲⠀⠠⠓⠑⠀⠓⠁⠎⠀⠝⠕⠀⠃⠁⠇⠇⠀⠞⠕⠀⠏⠇⠁⠽⠀⠾⠲ ⠠⠱⠁⠞⠀⠺⠀⠠⠚⠊⠍⠀⠙⠦", "after": "⠠⠚⠊⠍⠀⠊⠎⠀⠎⠁⠙⠲⠀⠠⠓⠑⠀⠇⠕⠌⠀⠦⠀⠃⠊⠛⠀⠃⠁⠇⠇⠲⠀⠠⠮⠀⠃⠁⠇⠇⠀⠴⠀⠋⠥⠝⠲⠀⠠⠓⠑⠀⠓⠁⠎⠀⠝⠕⠀⠃⠁⠇⠇⠀⠞⠕⠀⠏⠇⠁⠽⠀⠾⠲⠀⠠⠱⠁⠞⠀⠺⠀⠠⠚⠊⠍⠀⠙⠦", "reason": "ascii_space_to_braille_space"}
+{"line": 21, "field": "print", "before": "Jim is sad. He lost his big ball. The ball was fun. He has no ball to play with. What will Jim do?", "after": "Jim is sad.", "reason": "sentence_row_split"}
+{"line": 22, "field": "print", "before": "Jim is sad. He lost his big ball. The ball was fun. He has no ball to play with. What will Jim do?", "after": "He lost his big ball.", "reason": "sentence_row_split"}
+{"line": 23, "field": "print", "before": "Jim is sad. He lost his big ball. The ball was fun. He has no ball to play with. What will Jim do?", "after": "The ball was fun.", "reason": "sentence_row_split"}
+{"line": 24, "field": "print", "before": "Jim is sad. He lost his big ball. The ball was fun. He has no ball to play with. What will Jim do?", "after": "He has no ball to play with.", "reason": "sentence_row_split"}
+{"line": 25, "field": "print", "before": "Jim is sad. He lost his big ball. The ball was fun. He has no ball to play with. What will Jim do?", "after": "What will Jim do?", "reason": "sentence_row_split"}
+{"line": 27, "field": "braille", "before": "⠠⠙⠀⠽⠀⠇⠀⠋⠊⠩⠦⠀⠠⠙⠀⠽⠀⠇⠀⠙⠕⠛⠎⠦⠀⠠⠙⠀⠽⠀⠇⠀⠉⠁⠞⠎⠦ ⠠⠙⠀⠽⠀⠇⠀⠋⠗⠕⠛⠎⠦⠀⠠⠱⠁⠞⠀⠏⠑⠞⠀⠺⠀⠽⠀⠛⠑⠞⠦", "after": "⠠⠙⠀⠽⠀⠇⠀⠋⠊⠩⠦⠀⠠⠙⠀⠽⠀⠇⠀⠙⠕⠛⠎⠦⠀⠠⠙⠀⠽⠀⠇⠀⠉⠁⠞⠎⠦⠀⠠⠙⠀⠽⠀⠇⠀⠋⠗⠕⠛⠎⠦⠀⠠⠱⠁⠞⠀⠏⠑⠞⠀⠺⠀⠽⠀⠛⠑⠞⠦", "reason": "ascii_space_to_braille_space"}
+{"line": 27, "field": "print", "before": "Do you like fish? Do you like dogs? Do you like cats? Do you like frogs? What pet will you get?", "after": "Do you like fish?", "reason": "sentence_row_split"}
+{"line": 28, "field": "print", "before": "Do you like fish? Do you like dogs? Do you like cats? Do you like frogs? What pet will you get?", "after": "Do you like dogs?", "reason": "sentence_row_split"}
+{"line": 29, "field": "print", "before": "Do you like fish? Do you like dogs? Do you like cats? Do you like frogs? What pet will you get?", "after": "Do you like cats?", "reason": "sentence_row_split"}
+{"line": 30, "field": "print", "before": "Do you like fish? Do you like dogs? Do you like cats? Do you like frogs? What pet will you get?", "after": "Do you like frogs?", "reason": "sentence_row_split"}
+{"line": 31, "field": "print", "before": "Do you like fish? Do you like dogs? Do you like cats? Do you like frogs? What pet will you get?", "after": "What pet will you get?", "reason": "sentence_row_split"}
+{"line": 33, "field": "braille", "before": "⠠⠇⠕⠕⠅⠖⠀⠠⠁⠀⠋⠕⠭⠲⠀⠠⠮⠀⠋⠕⠭⠀⠊⠎⠀⠔⠀⠁⠀⠃⠕⠭⠲⠀⠠⠮ ⠋⠕⠭⠀⠊⠎⠀⠁⠎⠇⠑⠑⠏⠲⠀⠠⠓⠑⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠎⠇⠑⠑⠏⠀⠔⠀⠮ ⠃⠕⠭⠲", "after": "⠠⠇⠕⠕⠅⠖⠀⠠⠁⠀⠋⠕⠭⠲⠀⠠⠮⠀⠋⠕⠭⠀⠊⠎⠀⠔⠀⠁⠀⠃⠕⠭⠲⠀⠠⠮⠀⠋⠕⠭⠀⠊⠎⠀⠁⠎⠇⠑⠑⠏⠲⠀⠠⠓⠑⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠎⠇⠑⠑⠏⠀⠔⠀⠮⠀⠃⠕⠭⠲", "reason": "ascii_space_to_braille_space"}
+{"line": 33, "field": "print", "before": "Look! A fox. The fox is in a box. The fox is asleep. He likes to sleep in the box.", "after": "Look! A fox.", "reason": "sentence_row_split"}
+{"line": 34, "field": "print", "before": "Look! A fox. The fox is in a box. The fox is asleep. He likes to sleep in the box.", "after": "The fox is in a box.", "reason": "sentence_row_split"}
+{"line": 35, "field": "print", "before": "Look! A fox. The fox is in a box. The fox is asleep. He likes to sleep in the box.", "after": "The fox is asleep.", "reason": "sentence_row_split"}
+{"line": 36, "field": "print", "before": "Look! A fox. The fox is in a box. The fox is asleep. He likes to sleep in the box.", "after": "He likes to sleep in the box.", "reason": "sentence_row_split"}
+{"line": 24, "field": "row", "before": "be", "after": "", "reason": "excluded_single_cell_word"}
+{"line": 25, "field": "row", "before": "this", "after": "", "reason": "excluded_single_cell_word"}
+{"line": 26, "field": "row", "before": "have", "after": "", "reason": "excluded_single_cell_word"}
+{"line": 27, "field": "row", "before": "from", "after": "", "reason": "excluded_single_cell_word"}
+{"line": 29, "field": "row", "before": "but", "after": "", "reason": "excluded_single_cell_word"}
+{"line": 30, "field": "row", "before": "not", "after": "", "reason": "excluded_single_cell_word"}
+{"line": 33, "field": "row", "before": "were", "after": "", "reason": "excluded_single_cell_word"}
+{"line": 41, "field": "row", "before": "can", "after": "", "reason": "excluded_single_cell_word"}

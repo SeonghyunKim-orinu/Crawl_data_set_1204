@@ -1,0 +1,103 @@
+﻿Section	Print	Braille	Grade
+Mia (ATOS 0.4)	Mia	⠠⠍⠊⠁	1
+Mia (ATOS 0.4)	Mia likes to play.	⠠⠍⠊⠁⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠏⠇⠁⠽⠲	1
+Mia (ATOS 0.4)	She plays with her friends.	⠠⠩⠑⠀⠏⠇⠁⠽⠎⠀⠾⠀⠓⠻⠀⠋⠗⠎⠲	2
+Mia (ATOS 0.4)	She plays with her friends.	⠠⠎⠓⠑⠀⠏⠇⠁⠽⠎⠀⠺⠊⠞⠓⠀⠓⠑⠗⠀⠋⠗⠊⠑⠝⠙⠎⠲	1
+Mia (ATOS 0.4)	She likes to run.	⠠⠩⠑⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠗⠥⠝⠲	2
+Mia (ATOS 0.4)	She likes to run.	⠠⠎⠓⠑⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠗⠥⠝⠲	1
+Mia (ATOS 0.4)	She kicks a ball.	⠠⠩⠑⠀⠅⠊⠉⠅⠎⠀⠁⠀⠃⠁⠇⠇⠲	2
+Mia (ATOS 0.4)	She kicks a ball.	⠠⠎⠓⠑⠀⠅⠊⠉⠅⠎⠀⠁⠀⠃⠁⠇⠇⠲	1
+Mia (ATOS 0.4)	She climbs a tree.	⠠⠩⠑⠀⠉⠇⠊⠍⠃⠎⠀⠁⠀⠞⠗⠑⠑⠲	2
+Mia (ATOS 0.4)	She climbs a tree.	⠠⠎⠓⠑⠀⠉⠇⠊⠍⠃⠎⠀⠁⠀⠞⠗⠑⠑⠲	1
+Mud Play (ATOS 0.6)	Mud Play	⠠⠍⠥⠙⠀⠠⠏⠇⠁⠽	1
+Mud Play (ATOS 0.6)	Sam likes to play in the dirt.	⠠⠎⠁⠍⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠏⠇⠁⠽⠀⠔⠀⠮⠀⠙⠊⠗⠞⠲	2
+Mud Play (ATOS 0.6)	Sam likes to play in the dirt.	⠠⠎⠁⠍⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠏⠇⠁⠽⠀⠊⠝⠀⠞⠓⠑⠀⠙⠊⠗⠞⠲	1
+Mud Play (ATOS 0.6)	He sits in the brown mud.	⠠⠓⠑⠀⠎⠊⠞⠎⠀⠔⠀⠮⠀⠃⠗⠪⠝⠀⠍⠥⠙⠲	2
+Mud Play (ATOS 0.6)	He sits in the brown mud.	⠠⠓⠑⠀⠎⠊⠞⠎⠀⠊⠝⠀⠞⠓⠑⠀⠃⠗⠕⠺⠝⠀⠍⠥⠙⠲	1
+Mud Play (ATOS 0.6)	Sam went inside.	⠠⠎⠁⠍⠀⠺⠢⠞⠀⠔⠎⠊⠙⠑⠲	2
+Mud Play (ATOS 0.6)	Sam went inside.	⠠⠎⠁⠍⠀⠺⠑⠝⠞⠀⠊⠝⠎⠊⠙⠑⠲	1
+Mud Play (ATOS 0.6)	His mom said, "Sam!	⠠⠦⠀⠍⠕⠍⠀⠎⠙⠂⠀⠦⠠⠎⠁⠍⠖	2
+Mud Play (ATOS 0.6)	His mom said, "Sam!	⠠⠓⠊⠎⠀⠍⠕⠍⠀⠎⠁⠊⠙⠂⠀⠦⠠⠎⠁⠍⠖	1
+Mud Play (ATOS 0.6)	You are so very dirty!"	⠠⠽⠀⠜⠑⠀⠎⠀⠧⠀⠙⠊⠗⠞⠽⠖⠴	2
+Mud Play (ATOS 0.6)	You are so very dirty!"	⠠⠽⠕⠥⠀⠁⠗⠑⠀⠎⠕⠀⠧⠑⠗⠽⠀⠙⠊⠗⠞⠽⠖⠴	1
+Mud Play (ATOS 0.6)	Sam laughed.	⠠⠎⠁⠍⠀⠇⠁⠥⠣⠫⠲	2
+Mud Play (ATOS 0.6)	Sam laughed.	⠠⠎⠁⠍⠀⠇⠁⠥⠛⠓⠑⠙⠲	1
+Kit (ATOS 0.7)	Kit	⠠⠅⠊⠞	1
+Kit (ATOS 0.7)	Who is Kit?	⠠⠱⠕⠀⠊⠎⠀⠠⠅⠊⠞⠦	2
+Kit (ATOS 0.7)	Who is Kit?	⠠⠺⠓⠕⠀⠊⠎⠀⠠⠅⠊⠞⠦	1
+Kit (ATOS 0.7)	Kit is a small fox.	⠠⠅⠊⠞⠀⠊⠎⠀⠁⠀⠎⠍⠁⠇⠇⠀⠋⠕⠭⠲	1
+Kit (ATOS 0.7)	Kit is white.	⠠⠅⠊⠞⠀⠊⠎⠀⠱⠊⠞⠑⠲	2
+Kit (ATOS 0.7)	Kit is white.	⠠⠅⠊⠞⠀⠊⠎⠀⠺⠓⠊⠞⠑⠲	1
+Kit (ATOS 0.7)	Kit is not a pet.	⠠⠅⠊⠞⠀⠊⠎⠀⠝⠀⠁⠀⠏⠑⠞⠲	2
+Kit (ATOS 0.7)	Kit is not a pet.	⠠⠅⠊⠞⠀⠊⠎⠀⠝⠕⠞⠀⠁⠀⠏⠑⠞⠲	1
+Kit (ATOS 0.7)	Kit is a fox at the zoo.	⠠⠅⠊⠞⠀⠊⠎⠀⠁⠀⠋⠕⠭⠀⠁⠞⠀⠮⠀⠵⠕⠕⠲	2
+Kit (ATOS 0.7)	Kit is a fox at the zoo.	⠠⠅⠊⠞⠀⠊⠎⠀⠁⠀⠋⠕⠭⠀⠁⠞⠀⠞⠓⠑⠀⠵⠕⠕⠲	1
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	Cats, Dogs, Fish, and Elephants	⠠⠉⠁⠞⠎⠂⠀⠠⠙⠕⠛⠎⠂⠀⠠⠋⠊⠩⠂⠀⠯⠀⠠⠑⠇⠑⠏⠓⠁⠝⠞⠎	2
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	Cats, Dogs, Fish, and Elephants	⠠⠉⠁⠞⠎⠂⠀⠠⠙⠕⠛⠎⠂⠀⠠⠋⠊⠎⠓⠂⠀⠁⠝⠙⠀⠠⠑⠇⠑⠏⠓⠁⠝⠞⠎	1
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	Terry likes to draw.	⠠⠞⠻⠗⠽⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠙⠗⠁⠺⠲	2
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	Terry likes to draw.	⠠⠞⠑⠗⠗⠽⠀⠇⠊⠅⠑⠎⠀⠞⠕⠀⠙⠗⠁⠺⠲	1
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	He draws white cats.	⠠⠓⠑⠀⠙⠗⠁⠺⠎⠀⠱⠊⠞⠑⠀⠉⠁⠞⠎⠲	2
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	He draws white cats.	⠠⠓⠑⠀⠙⠗⠁⠺⠎⠀⠺⠓⠊⠞⠑⠀⠉⠁⠞⠎⠲	1
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	He draws brown dogs.	⠠⠓⠑⠀⠙⠗⠁⠺⠎⠀⠃⠗⠪⠝⠀⠙⠕⠛⠎⠲	2
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	He draws brown dogs.	⠠⠓⠑⠀⠙⠗⠁⠺⠎⠀⠃⠗⠕⠺⠝⠀⠙⠕⠛⠎⠲	1
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	He draws green fish.	⠠⠓⠑⠀⠙⠗⠁⠺⠎⠀⠛⠗⠑⠢⠀⠋⠊⠩⠲	2
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	He draws green fish.	⠠⠓⠑⠀⠙⠗⠁⠺⠎⠀⠛⠗⠑⠑⠝⠀⠋⠊⠎⠓⠲	1
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	He even draws gray elephants!	⠠⠓⠑⠀⠑⠧⠢⠀⠙⠗⠁⠺⠎⠀⠛⠗⠁⠽⠀⠑⠇⠑⠏⠓⠁⠝⠞⠎⠖	2
+Cats, Dogs, Fish, and Elephants (ATOS 0.7)	He even draws gray elephants!	⠠⠓⠑⠀⠑⠧⠑⠝⠀⠙⠗⠁⠺⠎⠀⠛⠗⠁⠽⠀⠑⠇⠑⠏⠓⠁⠝⠞⠎⠖	1
+The Fox (ATOS 0.7)	The Fox	⠠⠮⠀⠠⠋⠕⠭	2
+The Fox (ATOS 0.7)	The Fox	⠠⠞⠓⠑⠀⠠⠋⠕⠭	1
+The Fox (ATOS 0.7)	John saw a red fox in the park.	⠠⠚⠕⠓⠝⠀⠎⠁⠺⠀⠁⠀⠗⠫⠀⠋⠕⠭⠀⠔⠀⠮⠀⠏⠜⠅⠲	2
+The Fox (ATOS 0.7)	John saw a red fox in the park.	⠠⠚⠕⠓⠝⠀⠎⠁⠺⠀⠁⠀⠗⠑⠙⠀⠋⠕⠭⠀⠊⠝⠀⠞⠓⠑⠀⠏⠁⠗⠅⠲	1
+The Fox (ATOS 0.7)	He said, "Please can I pet it, Mom?"	⠠⠓⠑⠀⠎⠙⠂⠀⠦⠠⠏⠇⠂⠎⠑⠀⠉⠀⠠⠊⠀⠏⠑⠞⠀⠭⠂⠀⠠⠍⠕⠍⠦⠴	2
+The Fox (ATOS 0.7)	He said, "Please can I pet it, Mom?"	⠠⠓⠑⠀⠎⠁⠊⠙⠂⠀⠦⠠⠏⠇⠑⠁⠎⠑⠀⠉⠁⠝⠀⠠⠊⠀⠏⠑⠞⠀⠊⠞⠂⠀⠠⠍⠕⠍⠦⠴	1
+The Fox (ATOS 0.7)	Mom said, "No, John.	⠠⠍⠕⠍⠀⠎⠙⠂⠀⠦⠠⠝⠕⠂⠀⠠⠚⠕⠓⠝⠲	2
+The Fox (ATOS 0.7)	Mom said, "No, John.	⠠⠍⠕⠍⠀⠎⠁⠊⠙⠂⠀⠦⠠⠝⠕⠂⠀⠠⠚⠕⠓⠝⠲	1
+The Fox (ATOS 0.7)	It could hurt you."	⠠⠭⠀⠉⠙⠀⠓⠥⠗⠞⠀⠽⠲⠴	2
+The Fox (ATOS 0.7)	It could hurt you."	⠠⠊⠞⠀⠉⠕⠥⠇⠙⠀⠓⠥⠗⠞⠀⠽⠕⠥⠲⠴	1
+The Fox (ATOS 0.7)	John looked at the fox.	⠠⠚⠕⠓⠝⠀⠇⠕⠕⠅⠫⠀⠁⠞⠀⠮⠀⠋⠕⠭⠲	2
+The Fox (ATOS 0.7)	John looked at the fox.	⠠⠚⠕⠓⠝⠀⠇⠕⠕⠅⠑⠙⠀⠁⠞⠀⠞⠓⠑⠀⠋⠕⠭⠲	1
+Pat and Dad (ATOS 0.9)	Pat and Dad	⠠⠏⠁⠞⠀⠯⠀⠠⠙⠁⠙	2
+Pat and Dad (ATOS 0.9)	Pat and Dad	⠠⠏⠁⠞⠀⠁⠝⠙⠀⠠⠙⠁⠙	1
+Pat and Dad (ATOS 0.9)	Pat and Dad have fun.	⠠⠏⠁⠞⠀⠯⠀⠠⠙⠁⠙⠀⠓⠀⠋⠥⠝⠲	2
+Pat and Dad (ATOS 0.9)	Pat and Dad have fun.	⠠⠏⠁⠞⠀⠁⠝⠙⠀⠠⠙⠁⠙⠀⠓⠁⠧⠑⠀⠋⠥⠝⠲	1
+Pat and Dad (ATOS 0.9)	They like to go to the park.	⠠⠮⠽⠀⠇⠀⠞⠕⠀⠛⠀⠞⠕⠀⠮⠀⠏⠜⠅⠲	2
+Pat and Dad (ATOS 0.9)	They play at the park.	⠠⠮⠽⠀⠏⠇⠁⠽⠀⠁⠞⠀⠮⠀⠏⠜⠅⠲	2
+Pat and Dad (ATOS 0.9)	They will go to the park today.	⠠⠮⠽⠀⠺⠀⠛⠀⠞⠕⠀⠮⠀⠏⠜⠅⠀⠞⠙⠲	2
+LIST KA	sock	⠎⠕⠉⠅	1
+LIST KA	use	⠥⠎⠑	1
+LIST KA	an	⠁⠝	1
+LIST KA	doll	⠙⠕⠇⠇	1
+LIST KA	run	⠗⠥⠝	1
+LIST KA	if	⠊⠋	1
+LIST KA	ticks	⠞⠊⠉⠅⠎	1
+LIST KA	lift	⠇⠊⠋⠞	1
+LIST KA	then	⠮⠝	2
+LIST KA	then	⠞⠓⠑⠝	1
+LIST KA	each	⠑⠁⠡	2
+LIST KA	each	⠑⠁⠉⠓	1
+LIST KA	she	⠩⠑	2
+LIST KA	she	⠎⠓⠑	1
+LIST KA	how	⠓⠪	2
+LIST KA	how	⠓⠕⠺	1
+LIST KA	their	⠸⠮	2
+LIST KA	their	⠞⠓⠑⠊⠗	1
+List KB	up	⠥⠏	1
+List KB	other	⠕⠮⠗	2
+List KB	other	⠕⠞⠓⠑⠗	1
+List KB	fuss	⠋⠥⠎⠎	1
+List KB	there	⠐⠮	2
+List KB	there	⠞⠓⠑⠗⠑	1
+List KB	bells	⠃⠑⠇⠇⠎	1
+List KB	them	⠮⠍	2
+List KB	them	⠞⠓⠑⠍	1
+List KB	these	⠘⠮	2
+List KB	these	⠞⠓⠑⠎⠑	1
+List KB	many	⠸⠍	2
+List KB	many	⠍⠁⠝⠽	1
+List KB	quick	⠟⠅	2
+List KB	quick	⠟⠥⠊⠉⠅	1
+List KB	frog	⠋⠗⠕⠛	1
+List KB	about	⠁⠃	2
+List KB	about	⠁⠃⠕⠥⠞	1
+List KB	six	⠎⠊⠭	1
+List KB	pots	⠏⠕⠞⠎	1

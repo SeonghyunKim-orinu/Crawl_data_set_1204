@@ -1,0 +1,42 @@
+﻿Section	Print	Braille	Grade
+Unit 10 Set Notation	Set\ A = \{ 1,\ 2,\ 3,\ 4\}	⠠⠎⠑⠞⠀⠠⠁⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠸⠜	2
+Unit 10 Set Notation	$Set\ A = \{ 1,\ 2,\ 3,\ 4\}$	⠠⠎⠑⠞⠀⠠⠁⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠸⠜	2
+Unit 10 Set Notation	Set\ B = \{ 3,\ 4,\ 5\}	⠠⠎⠑⠞⠀⠰⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜	2
+Unit 10 Set Notation	$Set\ B = \{ 3,\ 4,\ 5\}$	⠠⠎⠑⠞⠀⠰⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜	2
+Unit 10 Set Notation	A∩B=\{3,4\}	⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜	2
+Unit 10 Set Notation	$A\cap B=\{3,4\}$	⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜	2
+Unit 10 Set Notation	A∪B=\{1,2,3,4,5\}	⠠⠁⠨⠖⠠⠃⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜	2
+Unit 10 Set Notation	$A\cup B=\{1,2,3,4,5\}$	⠠⠁⠨⠖⠠⠃⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜	2
+Unit 10 Set Notation	B ∪ D = \{\ \}	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸⠜	2
+Unit 10 Set Notation	$B \cup D = \{\ \}$	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸⠜	2
+Unit 10 Set Notation	B ∪ D = \ ∅	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚	2
+Unit 10 Set Notation	$B \cup D = \ \varnothing$	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚	2
+Unit 10 Set Notation	C⊂B	⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃	2
+Unit 10 Set Notation	$C\subset B$	⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃	2
+Unit 10 Set Notation	A⊃C	⠠⠁⠀⠘⠜⠀⠰⠠⠉	2
+Unit 10 Set Notation	$A\supset C$	⠠⠁⠀⠘⠜⠀⠰⠠⠉	2
+Unit 10 Set Notation	5∈B	⠼⠑⠀⠘⠑⠀⠰⠠⠃	2
+Unit 10 Set Notation	$5\in B$	⠼⠑⠀⠘⠑⠀⠰⠠⠃	2
+Unit 10 Set Notation	4∈{A}^{'}∩{B}^{'}	⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶	2
+Unit 10 Set Notation	$4\in {A}^{'}\cap {B}^{'}$	⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶	2
+Unit 10 Set Notation	\{x|x<5\}	⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜	2
+Unit 10 Set Notation	$\{x|x<5\}$	⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜	2
+Unit 10 Set Notation	4∉A	⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁	2
+Unit 10 Set Notation	$4\notin A$	⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁	2
+Unit 10 Set Notation	C≠4	⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙	1
+Unit 10 Set Notation	$C\neq 4$	⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙	1
+Unit 10 Set Notation	\frac{2}{5}\mathbb{\ ∉ \ Z}	⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵	2
+Unit 10 Set Notation	$\frac{2}{5}\mathbb{\ \notin \ Z}$	⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵	2
+Unit 10 Set Notation	(a,\ b)	⠐⠣⠁⠂⠀⠰⠃⠐⠜	2
+Unit 10 Set Notation	$(a,\ b)$	⠐⠣⠁⠂⠀⠰⠃⠐⠜	2
+Unit 10 Set Notation	[5,\ ∞)	⠨⠣⠼⠑⠂⠀⠼⠿⠐⠜	2
+Unit 10 Set Notation	$\lbrack 5,\ \infty)$	⠨⠣⠼⠑⠂⠀⠼⠿⠐⠜	2
+Unit 10 Set Notation	( - ∞,\ a]	⠐⠣⠐⠤⠼⠿⠂⠀⠁⠨⠜	2
+Unit 10 Set Notation	$( - \infty,\ a\rbrack$	⠐⠣⠐⠤⠼⠿⠂⠀⠁⠨⠜	2
+Unit 10 Set Notation	F = \{ y²:1\ ≤ y\ ≥ 10\}	⠰⠰⠰⠠⠋⠀⠐⠶⠀⠸⠣⠽⠔⠼⠃⠒⠼⠁⠀⠸⠈⠣⠀⠽⠀⠸⠈⠜⠀⠼⠁⠚⠸⠜⠰⠄	2
+Unit 10 Set Notation	$F = \{ y^{2}:1\ \leq y\ \geq 10\}$	⠰⠰⠰⠠⠋⠀⠐⠶⠀⠸⠣⠽⠔⠼⠃⠒⠼⠁⠀⠸⠈⠣⠀⠽⠀⠸⠈⠜⠀⠼⠁⠚⠸⠜⠰⠄	2
+Unit 10 Practice: Set Notation	7∈D	⠼⠛⠀⠘⠑⠀⠰⠠⠙	2
+Unit 10 Practice: Set Notation	$7\in D$	⠼⠛⠀⠘⠑⠀⠰⠠⠙	2
+Unit 10 Practice: Set Notation	12∉A	⠼⠁⠃⠀⠘⠑⠈⠱⠀⠠⠁	2
+Unit 10 Practice: Set Notation	$12\notin A$	⠼⠁⠃⠀⠘⠑⠈⠱⠀⠠⠁	2
+Unit 10 Practice: Set Notation	P\Q	⠠⠏⠸⠡⠠⠟	1
