@@ -76,7 +76,7 @@
 - 그래서 **항목에 따라 grade 2 행이 없을 수 있다.** grade 2로 판별된 항목은 **grade 2 행 다음에 grade 1 행**이 오고, grade 1이 선별 기준(아래)을 통과하지 못하면 grade 2 행만 남는다. 수식이 든 항목은 이 묶음이 기호 표기, LaTeX 표기 순서로 두 번 나온다(아래 "수식 표기").
 - 사이트 점자를 grade 1로 판별한 항목의 grade 1 행은 사이트 점자 그대로이고 `status: site`다(규칙 결과를 쓰지 않는다).
 - 사이트 점자가 처음부터 비축약으로 표시된 페이지는 analyst가 plan에 `site_grade: 1`로 적고, 그 점자를 grade 1 행으로만 쓴다(grade 2 행은 사이트에 없으므로 만들지 않는다). 이 행은 사이트 점자이므로 grade 2 행처럼 **엔진과 달라도 그대로 두고**(`grade1_status: site`) 수치만 기록한다.
-- grade 2 행이 정책으로 빠진 항목(`excluded_single_cell_word` 등)은 grade 1 행도 만들지 않는다.
+- grade 2 행이 정책으로 빠진 항목은 grade 1 행도 만들지 않는다.
 - **grade 2 행은 엔진과 달라도 그대로 둔다**(판별은 행을 grade 1로 옮길지만 정하고, 점자는 바꾸지 않는다). 사이트 점자가 정답이고, 엔진 비교는 기록만 한다.
 
 ### grade 1 생성 규칙 (`grade1.py`)
@@ -189,8 +189,8 @@ Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼�
   - 점자에 스크립트 서체 기호(UEB 9.2: `⠈` + 글자 `⠆`·단어 `⠂`·구절 `⠶`)가 있으면 `<b>` `<i>` `<u>`로 나타낼 수 없으므로 쌍을 버린다(사용자 결정 2026-12-08, Foundation practice/13). 수식의 `\mathbb`·`\mathcal` 명령은 영문에 나타난 것으로 본다.
   - 객관식(3장)의 영문 legend에도 본문과 같은 서체 규칙을 적용한다(태그를 남기거나 버리고, 나타낼 수 없으면 그 문항을 버린다).
 - **Nemeth 전환 설명 표시를 지운다**: 영문의 `(code switch)`는 점자 전환 기호 `⠸⠩`·`⠸⠱`를 설명한 학습용 표시라 지운다(`code_switch_note_removed`).
-- **단어 하나짜리 항목**: 영문이 단어 하나면 점자가 **2칸 이상일 때만** 수집한다(`crops`↔`⠉⠗⠕⠏⠎`, `chance`↔`⠡⠨⠑`). 1칸이면 글자와 축약을 구분할 수 없어 수집하지 않는다(`you`↔`⠽`, `people`↔`⠏`, `excluded_single_cell_word`). 알파벳 글자 하나(`a`↔`⠁`)는 예외로 수집한다. 숫자·수식은 단어가 아니므로 해당하지 않는다.
-- **축약어 자체는 수집하지 않는다**: 축약 기호를 나열한 표(`and for of the with`, Unit 2 b~z 표)와 글자 묶음(`ch`, `ance`)은 수집하지 않는다(3장 "표").
+- **단어 하나짜리 항목**: 점자 칸 수와 관계없이 수집한다(사용자 결정 2026-12-09, 이전의 1칸 제외 규칙 `excluded_single_cell_word`는 없앴다). 영단어 하나 ↔ 점자 1칸(`you`↔`⠽`, `but`↔`⠃`)은 단독 wordsign(UEB 10.1~10.3)이라 grade 2 행이 되고(`classify`가 판별, 병합본 검증 D7), 규칙 grade 1(`⠽⠕⠥`)은 엔진과 같을 때만 따로 들어간다.
+- **축약 글자 묶음은 수집하지 않는다**: 단어가 아닌 글자 묶음(`ch`, `ance`, `ound`)과 그 표는 수집하지 않는다(3장 "표"). 단독 단어로 쓰이는 wordsign 표(Foundation 2 #0 `but`↔`⠃`, 3a #0 `and`↔`⠯`)는 `--word-table`로 지정해 수집한다(사용자 결정 2026-12-09).
 
 ### 과잉 작업 금지 (요청받지 않은 것은 만들지 않는다)
 - 열, 메타데이터, 인덱스, 출처 URL 열을 추가하지 않는다. 열은 `Section`, `Print`, `Braille`, `Grade` 네 개뿐이다. 엔진 수치는 TSV가 아니라 `engine_check.jsonl`·`sentence_check.jsonl`에 둔다.
@@ -342,12 +342,16 @@ analyst가 `needs_review`를 내면 사용자에게 아래 선택지를 제시�
 analyst는 **페이지의 모든 표를 하나씩 이어 읽고** 판단해 plan notes에 표마다 '문장 / 예시 단어 / 축약어·이름표'를 남긴다. `plan.json`의 `tables`에 표 번호와 이어 읽은 영문이 있다.
 - **문장 표**: 영문 칸이 한 행에 나열되고 점자 칸이 한 행인 2행 표(또는 문장이 여러 행에 걸쳐 줄바꿈된 표)에서, 칸을 이어 읽으면 평서문·의문문·감탄문이 되는 표. **반드시 한 문장 1행으로 수집한다**(영문 칸은 공백, 점자 칸은 `⠀`로 잇고 문장부호 칸은 앞 칸에 붙인다). 끝 칸이 `. ? ! …`면 자동이고, 문장부호가 없으면 analyst가 `--sentence-table URL#번호`로 지정한다. 예: Foundation 2 #1~6(`as you like it`), 3a #1·#2(`the dogs go for rides with people and have lots of fun`), 6a #4·#5, 9a #1~3, 12a·12b #1~3.
 - **예시 단어 표**: 축약이 든 실제 단어를 보여 주는 표. analyst가 `--word-table URL#번호`로 지정하면 칸마다 한 행으로 수집하고, 1장 "단어 하나짜리 항목"의 2칸 규칙을 적용한다. 예: Foundation 3a #3(`hand form off then…`), 6a #1, 7a #1, 15a #3, 17a #1, 17b #1.
-- **수집하지 않는 표**: 축약어 자체를 나열한 표(`and for of the with`, `ch sh th wh ou st`, `in en`), 축약 위치 괄호 표(`(ch)ur(ch)`), 기호·서체·도형 이름표(`Bold Italic Underline Script`, `Square Circle Triangle`), 로마 숫자표. 지정하지 않으면 수집하지 않는다.
+- **수집하지 않는 표**: 글자 묶음 축약 표(`ch sh th wh ou st`, `in en`, `ance`), 축약 위치 괄호 표(`(ch)ur(ch)`), 문자로 적을 수 없는 이름표(`Capital Letter`, `Bold Italic Underline Script`, `Square Circle Triangle`, 각종 indicator), 로마 숫자표. 지정하지 않으면 수집하지 않는다.
+- **wordsign 단어 표**(사용자 결정 2026-12-09): 머리 행에 `Word`와 `Braille` 열이 있는 표(Foundation 2 #0 `Braille | Print | Word`)는 `Word` 칸 ↔ `Braille` 칸이 쌍이다(`Print`·`Shortform` 열은 영문이 아니라 쓰지 않는다). 머리 행이 없는 wordsign 표(3a #0 `and for of the with`)와 함께 `--word-table`로 지정한 표만 수집한다.
+- **기호 이름표**(사용자 결정 2026-12-09, 자동): `이름 | 점자` 표와 `이름: 점자` 문단(Foundation 3b `Period: ⠲`)에서 이름을 **문자 하나로 확정할 수 있는 것만** 그 문자로 적어 수집한다(`pages.symbol_name_pairs`·`symbol_name_paragraph`). ① 이름 칸에 사이트가 문자를 함께 보여 준 것(`Period (.)`, `Angle ∠`, `Right pointing arrow $\rightarrow$`), ② 이름만 있으면 고정표 `SYMBOL_NAMES`(Comma `,` Period `.` Question Mark `?` Exclamation Point `!` Semicolon `;` Colon `:` Apostrophe `'` Hyphen `-` Ampersand `&` Asterisk `*` Hashtag `#` Percent `%` Forward Slash `/` Cent `¢`), ③ 그리스 문자 칸 그 자체(`α`). 문자로 적을 수 없는 것(`Capital Letter`, `Capital Word`, indicator·terminator·prefix), 글자로 보이는 기호(`Multiplication (x)`, `Numeric Indicator (#)`의 `#`은 ASCII 점자 표기), 문자가 여럿으로 갈리는 이름(Dash, Ellipsis, Bullet, Ditto), 통화 기호 `$`(LaTeX 표기의 수식 구분자 `$`와 글자가 같다), 여러 글자·공백이 든 것(`Tally Mark ( ||||| )`, `( )`)은 버린다. 한 표 안에서 같은 문자가 다른 점자로 나오면(Opening/Closing Quotation Marks `"`) 모두 버린다. 점자는 표의 칸 그대로다.
+- **칸 이름 문장 설명 표**(사용자 결정 2026-12-09, 자동): 설명 행(`cap. word | hey | excl. pt. | | cap. | can | …`)과 점자 행이 번갈아 있고 표 바로 앞에 영문 문단이 행 쌍 수만큼 있으면(Foundation 3b Example `HEY! Can you wait?`, `My feet hurt.`) 차례로 짝짓는다. 점자는 사이트 칸을 칸 이름대로 잇기만 한다: 대문자 기호 칸(`cap.`, `cap. word`)은 다음 칸 앞에 붙이고(UEB Section 8), 문장부호 칸(`excl. pt.`, `?`, `.`)은 앞 칸 뒤에 붙이고(UEB Section 7), 단어 사이는 `⠀`. 표의 단어 칸이 영문 문단의 단어와 순서대로 모두 같을 때만 쓴다(`pages.annotated_sentence_pairs`).
 - Foundation Unit 1(알파벳·숫자 표)은 모든 표를 칸마다 수집한다.
 
 #### 객관식 (`practice`, 사용자 결정 2026-12-07)
 - 대상: **영문→점자를 묻는 문구**(사용자 결정 2026-12-08: 문구에 braille 또는 "transcribed correctly"가 있고 점자→영문 방향 `print transcription`·`print … that matches this braille`이 아닌 것. 예: "How would you braille the following sentence?", "Which sentence is brailled correctly for:", "Choose the braille sentence/phrase that matches this print …", "Choose the braille phrase that says:", "Choose the correct braille transcription for:") + 영문(legend) + 점자 보기들, 그리고 "Is this sentence brailled correctly for:" + 영문 + 점자(legend) + Yes/No 보기. 점자만 있는 문항, 짝짓기, 영문 보기는 대상이 아니다.
 - 정답 확인: 모든 객관식을 보기 k로 골라 제출한 채점 화면을 보기마다 받는다. **정확히 한 보기만 `Correct`이고, 채점 화면에 그 보기가 실제로 체크된 문항만** 쓴다.
+- **점자→영문 객관식**(사용자 결정 2026-12-09, `print_choice`): 점자 legend + 영문 보기이고 문구가 점자의 영문을 묻는 것("What does this/the following (braille) phrase/sentence/word/math problem say?", "Identify the following word.", "Choose the best/correct print transcription for:", "Choose the print sentence that matches this braille phrase."). 보기마다 제출해 **정확히 한 보기만 `Correct`**인 문항에서 정답 보기의 영문 ↔ legend 점자. 문법 지식을 묻는 문항("Where does the grade 1 indicator go…"), 정답 보기의 영문이 다른 보기와 글자로 같은 문항(분수선 모양·취소선 차이, Nemeth 6·12, Foundation 4)은 버린다. 단어 수가 맞아야 한다.
 - 3지선다: 영문 ↔ 정답 보기의 점자. Yes/No: **정답이 Yes일 때만** 영문 ↔ 문항 점자(정답 No는 일부러 틀린 점자다). 문구 안에 영문이 콜론 없이 든 경우("Is this number brailled correctly for 1,345?")는 `for` 뒤부터 문구 끝 `?` 앞까지가 영문이다(사용자 결정 2026-12-08). 둘 다 단어 수가 맞아야 한다.
 - v4: 보기별 제출은 **collector가 브라우저에서 보기를 실제로 클릭하고 제출 버튼을 눌러** 받는다(캐시 `answers_{경로}_choice{k}.html`). v2에서 POST 흉내로는 정답 확인이 정확하지 않았기 때문이다. analyst와 parser는 캐시만 쓴다.
 
