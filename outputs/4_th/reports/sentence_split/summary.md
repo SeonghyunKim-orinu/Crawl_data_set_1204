@@ -5,14 +5,14 @@
 | course | rows | mean_sim | mean_len_ratio |
 |---|---|---|---|
 | UEB_Foundation | 111 | 1.0 | 1.0 |
-| UEB_Foundation_Assessments | 3303 | 0.998 | 1.001 |
+| UEB_Foundation_Assessments | 3301 | 0.998 | 1.001 |
 
 ## split 값별 행 수
 
 | course | single | split | unsplit |
 |---|---|---|---|
 | UEB_Foundation | 28 | 83 | 0 |
-| UEB_Foundation_Assessments | 893 | 2402 | 8 |
+| UEB_Foundation_Assessments | 893 | 2400 | 8 |
 
 문단 1350개 중 영문·점자·엔진 문장 수가 모두 같은 문단 1310개 (97.0%).
 

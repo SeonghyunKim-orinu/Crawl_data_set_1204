@@ -17,10 +17,10 @@
 | UEB_Foundation | 2 | latex | 90 | 58.9% | 0.868 | 1.0 |
 | UEB_Foundation | 2 | symbol | 96 | 72.9% | 0.967 | 1.0 |
 | UEB_Foundation | 2 | text | 710 | 95.5% | 0.985 | 1.0 |
-| UEB_Foundation_Assessments | 1 | text | 2813 | 100.0% | 1.0 | 1.0 |
+| UEB_Foundation_Assessments | 1 | text | 2812 | 100.0% | 1.0 | 1.0 |
 | UEB_Foundation_Assessments | 2 | latex | 2 | 0.0% | 0.952 | 0.952 |
 | UEB_Foundation_Assessments | 2 | symbol | 2 | 0.0% | 0.913 | 0.913 |
-| UEB_Foundation_Assessments | 2 | text | 3235 | 96.0% | 0.998 | 1.0 |
+| UEB_Foundation_Assessments | 2 | text | 3233 | 96.0% | 0.998 | 1.0 |
 
 ## grade 1 선별(기호 표기, 항목 수)
 
@@ -29,7 +29,7 @@
 | Nemeth | 0 | 222 | 408 | 0 | 0 |
 | UEB_Advanced | 1 | 0 | 292 | 2 | 39 |
 | UEB_Foundation | 57 | 0 | 171 | 578 | 163 |
-| UEB_Foundation_Assessments | 617 | 0 | 81 | 2539 | 274 |
+| UEB_Foundation_Assessments | 616 | 0 | 81 | 2538 | 274 |
 
 ## 서체 태그 행
 
