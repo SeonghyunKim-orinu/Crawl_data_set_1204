@@ -184,9 +184,11 @@ def check(merged: Path, src: Path) -> tuple[list[tuple[str, bool, str]], list[st
     add("D5 축약 위치 괄호 없음((ch)ur(ch))", bad, f"행={bad[:5]}")
     bad = [i for i, r in enumerate(data, 2) if DICTATION_CUE.search(r[1])]
     add("D6 받아쓰기 낭독 표시 없음((comma))", bad, f"행={bad[:5]}")
+    # 영단어 하나 ↔ 점자 1칸은 단독 wordsign(UEB 10.1)이라 grade 2 행이어야 한다(사용자 결정 2026-12-09, 알파벳 글자는 예외)
     bad = [i for i, r in enumerate(data, 2)
-           if re.fullmatch(r"[\"'“‘(]*[A-Za-z][A-Za-z'’-]+[.!?,:;\"'”’)]*", r[1].strip()) and len(squash(r[2])) <= 1]
-    add("D7 점자 1칸 단어 없음(알파벳 글자는 예외)", bad, f"행={bad[:5]}")
+           if re.fullmatch(r"[\"'“‘(]*[A-Za-z][A-Za-z'’-]+[.!?,:;\"'”’)]*", r[1].strip()) and len(squash(r[2])) <= 1
+           and r[3] != "2"]
+    add("D7 점자 1칸 단어는 grade 2 행(알파벳 글자는 예외)", bad, f"행={bad[:5]}")
     bad = []
     for i, r in enumerate(data, 2):
         tags = TYPEFORM_TAG.findall(r[1])

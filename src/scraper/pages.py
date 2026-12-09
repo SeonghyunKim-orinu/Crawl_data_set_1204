@@ -231,6 +231,9 @@ def expected_count(content: Tag, page_type: str, word_tables=False, sentence_tab
                 n += 1
             elif _is_word_table(word_tables, i):
                 n += sum(1 for td in t.find_all("td") if _is_braille_cell(text(td)))
+        n += sum(len(_extra_table_rows(t)) for t in content.select("table.brailletable") if not _table_pairs(t))
+        para = _paragraph_pairs(content)
+        n += sum(1 for p in content.find_all("p") if id(p) not in para and symbol_name_paragraph(p))
         return n
     if page_type == "practice":
         return len(_translate_labels(content))
@@ -722,6 +725,9 @@ def _table_cells(table: Tag) -> list[tuple[str, str]]:
     전사 쌍이 아니다. 세로 배치 행이 하나도 없는 표는 빈 목록을 돌려준다(수집 제외).
     """
     rows = [[text(td) for td in tr.find_all(["td", "th"])] for tr in table.find_all("tr")]
+    header_pairs = _header_word_pairs(rows)
+    if header_pairs is not None:
+        return header_pairs
     pairs, vertical = [], False
     for upper, lower in zip(rows, rows[1:]):
         is_print_row = any(c and not _is_braille_cell(c) for c in upper)
@@ -742,6 +748,183 @@ def _table_cells(table: Tag) -> list[tuple[str, str]]:
     if braille_cells != len(pairs):
         raise ValueError(f"표의 점자 칸 {braille_cells}개 중 {len(pairs)}개만 영문 칸과 맞물림")
     return pairs
+
+
+def _header_word_pairs(rows: list[list[str]]) -> list[tuple[str, str]] | None:
+    """머리 행에 'Word'와 'Braille' 열이 있는 가로 배치 단어 표(사용자 결정 2026-12-09, Foundation 2 #0
+    `Braille | Print | Word`, 5b `Word | Shortform | Braille | Word | …`). 같은 묶음의 Word 칸 ↔ Braille 칸이 한 쌍이다.
+    표가 단어와 점자를 직접 짝지어 보여 주므로 쌍이 확인된다(0장). 'Print'·'Shortform' 열(글자 이름·약자 표기)은 영문이 아니라 쓰지 않는다.
+    머리 행이 이 형태가 아니면 None(세로 배치 표로 본다)."""
+    if not rows:
+        return None
+    head = [h.strip().lower() for h in rows[0]]
+    k = head.count("word")
+    if k == 0 or head.count("braille") != k or len(head) % k:
+        return None
+    size = len(head) // k
+    groups = [head[g * size:(g + 1) * size] for g in range(k)]
+    if any(g.count("word") != 1 or g.count("braille") != 1 for g in groups):
+        return None
+    pairs = []
+    for row in rows[1:]:
+        for g in range(k):
+            cells = row[g * size:(g + 1) * size]
+            if len(cells) < size:
+                cells += [""] * (size - len(cells))
+            word, braille = cells[groups[g].index("word")], cells[groups[g].index("braille")]
+            if not word and not braille:
+                continue
+            if not word or not braille or not _is_braille_cell(braille) or _is_braille_cell(word):
+                raise ValueError(f"단어 표에서 Word 칸과 Braille 칸이 맞지 않음: {word!r} / {braille!r}")
+            pairs.append((word, braille))
+    return pairs
+
+
+# ---- 기호 이름표(사용자 결정 2026-12-09): 이름을 문자 하나로 적을 수 있는 기호만 수집한다 ----
+# 사이트가 이름 칸에 문자를 함께 보여 주면(Period (.), Angle ∠) 그 문자를, 이름만 있으면 아래 고정표로 정해지는 것만 쓴다.
+# 문자로 적을 수 없는 이름(Capital Letter, 각종 indicator·terminator, 도형 이름)과 문자가 여럿으로 갈리는 이름
+# (Dash: – —, Ellipsis: … ..., Bullet, Ditto)은 쓰지 않는다. 사이트에 없는 점자는 만들지 않는다(점자는 표의 칸 그대로).
+SYMBOL_NAMES = {"comma": ",", "period": ".", "question mark": "?", "exclamation point": "!", "exclamation mark": "!",
+                "semicolon": ";", "colon": ":", "apostrophe": "'", "hyphen": "-", "ampersand": "&", "asterisk": "*",
+                "hashtag": "#", "percent": "%", "forward slash": "/", "cent": "¢"}
+_NAME_WORD = r"\(?[A-Za-z]+(?:[-'’/][A-Za-z]+)*\)?,?"
+_NAME = rf"{_NAME_WORD}(?:\s+{_NAME_WORD})*"
+_SYM = r"(?:\$\\[A-Za-z]+\$|[^\sA-Za-z0-9()$\\]{1,2})"  # 통화 $(내부 표지 \$)는 수식 구분자 $와 헷갈려 쓰지 않는다
+_NOT_SYMBOL_NAME = re.compile(r"indicator|terminator|prefix|capital", re.I)
+
+
+def _is_greek(ch: str) -> bool:
+    return len(ch) == 1 and "Ͱ" <= ch <= "Ͽ"
+
+
+def _symbol_of(cell: str) -> str | None:
+    """기호 이름표의 이름 칸 → 영문 문자. 정할 수 없으면 None."""
+    c = cell.strip()
+    if _is_greek(c):
+        return c  # 그리스 문자 칸은 그 자체가 영문(인쇄) 글자다(UEB_Advanced 6 α ↔ ⠨⠁)
+    if _NOT_SYMBOL_NAME.search(c):
+        return None
+    m = (re.fullmatch(rf"({_NAME})\s*\(({_SYM})\)", c)       # Period (.)
+         or re.fullmatch(rf"({_NAME})\s*({_SYM})", c))       # Angle ∠, Right pointing arrow $\rightarrow$
+    if m:
+        sym = m.group(2)
+        if sym.isascii() and c[len(m.group(1))] not in " (":
+            return None  # 이름에 붙은 ASCII 기호는 약어 점·각주 표시다(Termination Ind., ll*)
+        letters = [ch for ch in sym if ch.isalpha()]
+        return sym if not letters or all(_is_greek(ch) for ch in letters) or sym.startswith("$\\") else None
+    return SYMBOL_NAMES.get(c.lower())
+
+
+def symbol_name_pairs(table: Tag) -> list[tuple[str, str]]:
+    """'이름 | 점자'가 가로로 놓인 기호 이름표에서 문자로 적을 수 있는 기호의 (문자, 점자) 쌍.
+    한 표 안에서 같은 문자가 다른 점자로 나오면(Opening/Closing Quotation Marks (")) 어느 쪽인지 문자로 나타낼 수 없어 모두 뺀다."""
+    try:
+        rows = [[text(td) for td in tr.find_all(["td", "th"])] for tr in table.find_all("tr")]
+    except ValueError:
+        return []
+    pairs = []
+    for row in rows:
+        for a, b in zip(row, row[1:]):
+            if a and b and not _is_braille_cell(a) and _is_braille_cell(b):
+                sym = _symbol_of(a)
+                if sym:
+                    pairs.append((sym, b.strip("⠀ ")))
+    if _header_word_pairs(rows) is not None:
+        return []  # Word|Braille 머리 행이 있는 단어 표는 기호 이름표가 아니다(Foundation 5b `little *`의 *는 각주 표시)
+    try:
+        vertical = _table_cells(table)  # 이름 행 바로 아래 점자 행(Foundation 3b #0 `Period` 위, `⠲` 아래)
+    except ValueError:
+        vertical = []
+    for a, b in vertical:
+        sym = _symbol_of(a)
+        if sym:
+            pairs.append((sym, b.strip("⠀ ")))
+    seen = {}
+    for p, b in pairs:
+        seen.setdefault(p, set()).add(b)
+    return [(p, b) for p, b in pairs if len(seen[p]) == 1]
+
+
+SYMBOL_PARAGRAPH = re.compile(r"(.+?):\s*([⠀-⣿]+)")
+
+
+def symbol_name_paragraph(p: Tag) -> tuple[str, str] | None:
+    """'이름: 점자'가 한 문단에 있는 기호 설명(Foundation 3b `Period: ⠲`). 이름을 문자 하나로 적을 수 있을 때만 쌍이다
+    (사용자 결정 2026-12-09, 위 SYMBOL_NAMES 규칙과 같다)."""
+    try:
+        m = SYMBOL_PARAGRAPH.fullmatch(text(p))
+    except ValueError:
+        return None
+    if not m:
+        return None
+    sym = _symbol_of(m.group(1))
+    return (sym, m.group(2).strip("⠀")) if sym else None
+
+
+# 설명 표의 칸 이름(Foundation 3b Example): 앞에 붙는 지시자 칸과 뒤에 붙는 문장부호 칸
+ANNOTATION_PREFIX = {"cap.", "cap. word"}                 # 대문자 기호는 다음 글자 앞에 띄지 않고 붙는다(UEB Section 8)
+ANNOTATION_SUFFIX = {"excl. pt.", "?", ".", "!", ","}     # 문장부호는 앞 단어에 붙는다(UEB Section 7)
+
+
+def annotated_sentence_pairs(table: Tag) -> list[tuple[str, str]]:
+    """칸 이름이 붙은 문장 설명 표(사용자 결정 2026-12-09, Foundation 3b Example):
+    표 바로 앞 영문 문단 N개(`HEY! Can you wait?`, `My feet hurt.`)와 표의 (설명 행, 점자 행) N쌍을 차례로 짝짓는다.
+    점자는 사이트 칸을 표가 적은 이름대로 잇기만 한다(지시자 칸은 다음 칸 앞, 문장부호 칸은 앞 칸 뒤, 단어 사이 ⠀).
+    표의 단어 칸이 영문 문단의 단어와 순서대로 모두 같을 때만 쓴다. 하나라도 어긋나면 표 전체를 쓰지 않는다."""
+    try:
+        rows = [[text(td) for td in tr.find_all(["td", "th"])] for tr in table.find_all("tr")]
+    except ValueError:
+        return []
+    rows = [r for r in rows if any(r)]
+    if not rows or len(rows) % 2:
+        return []
+    built = []
+    for up, low in zip(rows[::2], rows[1::2]):
+        if not any(c.lower() in ANNOTATION_PREFIX | ANNOTATION_SUFFIX for c in up):
+            return []
+        low = low + [""] * (len(up) - len(low))
+        words, braille, pending = [], "", ""
+        for p, b in zip(up, low):
+            if not p and not b:
+                continue
+            if not p or not b or not _is_braille_cell(b) or _is_braille_cell(p):
+                return []
+            label = p.lower()
+            if label in ANNOTATION_PREFIX:
+                pending += b
+            elif label in ANNOTATION_SUFFIX:
+                if not braille or pending:
+                    return []
+                braille += b
+            else:
+                braille += ("⠀" if braille else "") + pending + b
+                pending = ""
+                words.append(label)
+        if pending or not words:
+            return []
+        built.append((words, braille))
+    prints = []
+    prev = table.find_previous_sibling()
+    while prev is not None and prev.name in ("p", "br") and len(prints) < len(built):
+        if prev.name == "p":
+            t = text(prev)
+            if not t or any(is_braille(ch) for ch in t):
+                break
+            prints.insert(0, t)
+        prev = prev.find_previous_sibling()
+    if len(prints) != len(built):
+        return []
+    out = []
+    for print_text, (words, braille) in zip(prints, built):
+        if [w.lower() for w in re.findall(r"[A-Za-z']+", print_text)] != words:
+            return []
+        out.append((print_text, braille))
+    return out
+
+
+def _extra_table_rows(table: Tag) -> list[tuple[str, str]]:
+    """전사 표(_table_pairs)가 아닌 표에서 쓰는 쌍: 칸 이름 문장 설명 표, 아니면 기호 이름표(사용자 결정 2026-12-09)."""
+    return annotated_sentence_pairs(table) or symbol_name_pairs(table)
 
 
 def is_sentence_table(table: Tag) -> bool:
@@ -775,6 +958,7 @@ def extract_lesson(content: Tag, word_tables=False, sentence_tables: tuple = ())
         if el.name == "table" and "brailletable" in el.get("class", []):
             cells = _table_pairs(el)
             if not cells:
+                rows += _extra_table_rows(el)  # 칸 이름 문장 설명 표·기호 이름표(사용자 결정 2026-12-09)
                 continue
             i = tables.index(el)
             if i in sentence_tables or is_sentence_table(el):
@@ -783,6 +967,8 @@ def extract_lesson(content: Tag, word_tables=False, sentence_tables: tuple = ())
                 rows += cells
         elif id(el) in para:
             rows.append(para[id(el)])
+        elif el.name == "p" and (sym := symbol_name_paragraph(el)):
+            rows.append(sym)  # 'Period: ⠲' 문단(사용자 결정 2026-12-09)
     return rows
 
 
@@ -834,13 +1020,15 @@ def choice_questions(content: Tag) -> list[dict]:
     """영문↔점자 짝을 묻는 객관식 문항. 다른 형태(점자만, 짝짓기, 영문 보기)는 넣지 않는다.
 
     yesno: "Is this sentence brailled correctly for:" + 영문 문단 + legend.braille + 보기 Yes/No
+    print_choice: 점자→영문을 묻는 문구("What does this phrase say?", "Choose the correct print transcription for:" 등)
+                  + legend(점자) + 영문 보기들(사용자 결정 2026-12-09)
     braille_choice: 영문→점자를 묻는 문구("How would you braille …", "brailled correctly for:", "Choose the braille sentence/phrase
                     that matches …", "Choose the correct braille transcription for:" 등) + legend(영문) + 점자 보기들
     """
     out = []
     for fs in content.select("fieldset"):
         try:
-            q = _choice_question(fs)
+            q = _choice_question(fs) or _print_choice_question(fs)
         except ValueError:
             continue  # 규칙 밖의 수식이 든 문항은 쓰지 않는다(그 문항만 건너뛴다)
         if q:
@@ -885,6 +1073,38 @@ def _choice_question(fs: Tag) -> dict | None:
                 and all("braille" in lb.get("class", []) for lb in labels)):
             return {"name": name, "kind": "braille_choice", "print": text(legend), "print_el": legend, "choices": choices}
     return None
+
+
+# 점자→영문 객관식 문구(사용자 결정 2026-12-09): 점자 legend를 보고 영문 보기를 고른다. 문법 지식을 묻는 문항
+# ("Where does the grade 1 indicator go…", "Why are there grade 1 indicators…")은 정답 보기가 점자의 영문이 아니므로 대상이 아니다.
+PRINT_CHOICE_ASK = re.compile(r"what does (?:the following |this )(?:braille )?(?:phrase|sentence|word|math problem) say"
+                              r"|identify the following word|print transcription for"
+                              r"|print \w+ that matches this braille")  # Foundation practice/18 Q10
+
+
+def _print_choice_question(fs: Tag) -> dict | None:
+    """점자 legend + 영문 보기(사용자 결정 2026-12-09). 정답 보기의 영문 ↔ legend 점자가 쌍이다."""
+    radios = fs.select('input[type="radio"]')
+    if not radios:
+        return None
+    labels = [fs.select_one(f'label[for="{r.get("id")}"]') for r in radios]
+    legend = fs.find("legend")
+    if any(lb is None for lb in labels) or legend is None:
+        return None
+    braille = text(legend)
+    choices = [text(lb) for lb in labels]
+    if not braille or not is_braille(braille.replace(" ", "")) or choices == ["Yes", "No"]:
+        return None
+    if any(not c or is_braille(c.replace(" ", "")) for c in choices):
+        return None
+    box = fs.find_parent("div") or fs
+    prompt = box.find_previous_sibling("p")
+    while prompt is not None and not text(prompt):
+        prompt = prompt.find_previous_sibling("p")
+    if prompt is None or not PRINT_CHOICE_ASK.search(text(prompt).lower()):
+        return None
+    return {"name": radios[0].get("name", ""), "kind": "print_choice", "braille": braille, "choices": choices,
+            "labels": labels}
 
 
 def _yesno_print(eng: str) -> str:
@@ -965,6 +1185,14 @@ def extract_choices(content: Tag, graded: dict[int, Tag]) -> list[tuple[str, str
             if q["choices"][correct[0]] != "Yes":
                 continue  # 일부러 틀린 점자(정답 No)는 쌍이 아니다
             braille = q["braille"]
+        elif q["kind"] == "print_choice":
+            # 정답 보기의 영문이 다른 보기와 글자로 같으면(분수선 모양·취소선처럼 영문 글자로 나타나지 않는 차이,
+            # Nemeth 6 `rac{4}{5}` 두 개, Foundation 4 tally) 영문이 점자를 다 나타내지 못하므로 버린다
+            ans = q["choices"][correct[0]]
+            if q["choices"].count(ans) != 1 or q["labels"][correct[0]].find("del") is not None:
+                continue
+            braille = q["braille"]
+            q = {**q, "print": ans, "print_el": q["labels"][correct[0]]}
         else:
             braille = q["choices"][correct[0]]
         print_text = _choice_print(q, braille)

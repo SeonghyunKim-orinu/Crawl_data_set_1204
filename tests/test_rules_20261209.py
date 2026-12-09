@@ -1,0 +1,100 @@
+"""사용자 결정 2026-12-09: 단어 표, 기호 이름표, 칸 이름 문장 설명 표, 점자→영문 객관식(v4 캐시, 네트워크 없음)."""
+
+import pytest
+from bs4 import BeautifulSoup
+
+from scraper import pages, paths
+
+
+def cached(url: str, kind: str = "page", k: int | None = None):
+    try:
+        return pages.content_of(paths.load(url, kind, k))
+    except paths.CacheMissing:
+        pytest.skip(f"v4 캐시 없음: {url}")
+
+
+def table(html: str):
+    return BeautifulSoup(html, "html.parser").find("table")
+
+
+def test_header_word_table_pairs_word_with_braille():
+    t = table('<table class="brailletable"><tr><td>Braille</td><td>Print</td><td>Word</td></tr>'
+              '<tr><td><span class="braille">⠃</span></td><td>b</td><td>but</td></tr>'
+              '<tr><td><span class="braille">⠽</span></td><td>y</td><td>you</td></tr></table>')
+    assert pages._table_pairs(t) == [("but", "⠃"), ("you", "⠽")]  # Print 열(글자 이름)은 쓰지 않는다
+
+
+def test_unit2_wordsign_table_is_collected_only_when_designated():
+    c = cached("/uebliterary/unit2")
+    t = c.select("table.brailletable")[0]
+    assert len(pages._table_pairs(t)) == 23
+    assert ("but", "⠃") not in pages.extract_lesson(c, (), tuple(range(1, 7)))
+    rows = pages.extract_lesson(c, (0,), tuple(range(1, 7)))
+    assert ("but", "⠃") in rows and ("as", "⠵") in rows
+    assert pages.expected_count(c, "lesson", (0,), tuple(range(1, 7))) == len(rows)
+
+
+@pytest.mark.parametrize("cell,expected", [
+    ("Period (.)", "."), ("Question Mark", "?"), ("Exclamation point", "!"), ("Angle ∠", "∠"),
+    ("Pi (π)", "π"), ("α", "α"), ("Dollar (\\$)", None), ("Dollar", None),("Not greater than≯", "≯"),
+    ("Capital Letter", None), ("Capital Word", None), ("Numeric Indicator (#)", None), ("Multiplication (x)", None),
+    ("Tally Mark ( ||||| )", None), ("Termination Ind.", None), ("Dash (capital hyphen)", None), ("Ellipsis", None),
+    ("Minus minus - -", None),
+])
+def test_symbol_name_to_character(cell, expected):
+    assert pages._symbol_of(cell) == expected
+
+
+def test_symbol_table_drops_same_character_with_different_braille():
+    t = table('<table class="brailletable"><tr><td>Opening Quotation Marks (")</td><td><span class="braille">⠦</span></td></tr>'
+              '<tr><td>Closing Quotation Marks (")</td><td><span class="braille">⠴</span></td></tr>'
+              '<tr><td>Comma (,)</td><td><span class="braille">⠂</span></td></tr></table>')
+    assert pages.symbol_name_pairs(t) == [(",", "⠂")]
+
+
+def test_unit3b_symbols_and_annotated_example():
+    rows = pages.extract_lesson(cached("/uebliterary/unit3b"))
+    assert rows.count((".", "⠲")) == 2  # 위쪽 표와 'Period: ⠲' 문단(Capital Letter·Capital Word는 문자로 적을 수 없어 뺀다)
+    assert ("HEY! Can you wait?", "⠠⠠⠓⠑⠽⠖⠀⠠⠉⠀⠽⠀⠺⠁⠊⠞⠦") in rows
+    assert ("My feet hurt.", "⠠⠍⠽⠀⠋⠑⠑⠞⠀⠓⠥⠗⠞⠲") in rows
+    assert not [p for p, b in rows if b in ("⠠", "⠠⠠")]
+
+
+def test_shortform_table_footnote_mark_is_not_a_symbol():
+    c = cached("/uebliterary/unit5b")
+    assert ("*", "⠇⠇") not in pages.extract_lesson(c)
+
+
+def _graded(url, content):
+    m = pages.max_choices(content)
+    graded = {m - 1: cached(url, "answers")}
+    for k in range(m - 1):
+        graded[k] = cached(url, "choice", k)
+    return graded
+
+
+def test_print_choice_uses_confirmed_answer():
+    url = "/uebliterary/practice/2"
+    c = cached(url)
+    rows = pages.extract_choices(c, _graded(url, c))
+    assert ("Question2", "i am so very busy as you can see", "⠊⠀⠁⠍⠀⠎⠀⠧⠀⠃⠥⠎⠽⠀⠵⠀⠽⠀⠉⠀⠎⠑⠑") in rows
+
+
+def test_print_choice_with_identical_choice_text_is_dropped():
+    url = "/nemeth/practice/6"
+    c = cached(url)
+    assert [q for q in pages.choice_questions(c) if q["kind"] == "print_choice"]
+    names = {q["name"] for q in pages.choice_questions(c) if q["kind"] == "print_choice"}
+    assert not [r for r in pages.extract_choices(c, _graded(url, c)) if r[0] in names]
+
+
+def test_knowledge_question_is_not_print_choice():
+    c = cached("/uebadvanced/practice/2a")
+    assert not [q for q in pages.choice_questions(c) if q["kind"] == "print_choice"]
+
+
+def test_print_sentence_that_matches_braille_is_print_choice():
+    url = "/uebliterary/practice/18"
+    c = cached(url)
+    rows = pages.extract_choices(c, _graded(url, c))
+    assert ("Question10", "∠AXD ≅ ∠DXB", "⠸⠪⠠⠠⠁⠭⠙⠀⠐⠸⠔⠀⠸⠪⠠⠠⠙⠭⠃") in rows

@@ -447,13 +447,8 @@ def main() -> int:
     ex_used = set()
     rows, log, needs_user = [], [], []
     for line_no, item in enumerate(items, 1):
-        # 영단어 하나가 점자 1칸이면(you ↔ ⠽) 글자와 축약을 구분할 수 없어 수집하지 않는다(1장). 알파벳 글자 하나는 예외
-        cells = len(re.sub(r"[\s⠀]", "", item["braille"]))
-        if (is_single_word(item["print"]) and cells <= 1
-                and not re.fullmatch(r"[A-Za-z]", item["print"].strip())):
-            log.append({"line": line_no, "field": "row", "before": item["print"], "after": "",
-                        "reason": "excluded_single_cell_word"})
-            continue
+        # 영단어 하나 ↔ 점자 1칸(you ↔ ⠽, 단어 표 but ↔ ⠃)도 수집한다(사용자 결정 2026-12-09). 사이트가 짝지어 보여 준 쌍이고,
+        # 단독 wordsign(UEB 10.1)이므로 grade 2 행이 된다(engine_check.classify가 판별)
         cleaned = clean(item, nemeth=args.course == "Nemeth")
         if cleaned is None:
             needs_user.append(f"parsed {line_no}: 받아쓰기 괄호(실제 괄호와 낭독 표시)를 구분할 수 없음 - {item['print']!r} / {item['braille']}")

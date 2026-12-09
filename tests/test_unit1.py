@@ -117,7 +117,7 @@ def test_advanced_unit7_untagged_example_name_dropped():
     html = (RAW_DIR / "uebadvanced_unit7.html").read_text(encoding="utf-8")
     content = BeautifulSoup(html, "html.parser").select_one("#content")
     assert not [p for p, _ in pages.extract_lesson(content) if p.startswith("Plus/minus")]
-    assert len(pages.extract_lesson(content)) == 9
+    assert len(pages.extract_lesson(content)) == 9 + 13  # 기호 이름표 13쌍(사용자 결정 2026-12-09)
 
 
 def test_conjunction_or_pairs_dropped_in_advanced_unit3():
