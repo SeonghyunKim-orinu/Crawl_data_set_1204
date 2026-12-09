@@ -107,3 +107,23 @@ def test_print_sentence_that_matches_braille_is_print_choice():
     c = cached(url)
     rows = pages.extract_choices(c, _graded(url, c))
     assert ("Question10", "∠AXD ≅ ∠DXB", "⠸⠪⠠⠠⠁⠭⠙⠀⠐⠸⠔⠀⠸⠪⠠⠠⠙⠭⠃") in rows
+
+
+def _first_table(url):
+    return BeautifulSoup(paths.load(url), "lxml").select_one("#content").select("table.brailletable")[0]
+
+
+def test_shortform_table_footnote_20261209():
+    # Foundation 5b First Two Letters 표: Word ↔ Braille, `little *`의 *는 각주 표시(점자에 별표 ⠐⠔ 없음, UEB 3.3)
+    cells = pages._table_pairs(_first_table("/uebliterary/unit5b"))
+    assert ("about", "⠁⠃") in cells and ("little", "⠇⠇") in cells and len(cells) == 9
+
+
+def test_dots_word_table_20261209():
+    # Foundation 9a·12a·12b: 단어 | 점자 | (dots …) 설명. 셋째 칸은 쓰지 않는다
+    cells = pages._table_pairs(_first_table("/uebliterary/unit12b"))
+    assert cells[0] == ("cannot", "⠸⠉") and ("their", "⠸⠮") in cells and len(cells) == 6
+    assert ("there", "⠐⠮") in pages._table_pairs(_first_table("/uebliterary/unit9a"))
+    # 글자 묶음 표(17a ance ⠨⠑ (dots 4-6) e)도 형태는 같지만 --word-table로 지정하지 않으면 수집하지 않는다
+    content = BeautifulSoup(paths.load("/uebliterary/unit17a"), "lxml").select_one("#content")
+    assert not any(p == "ance" for p, _ in pages.extract_lesson(content))

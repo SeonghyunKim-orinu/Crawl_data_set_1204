@@ -728,6 +728,9 @@ def _table_cells(table: Tag) -> list[tuple[str, str]]:
     header_pairs = _header_word_pairs(rows)
     if header_pairs is not None:
         return header_pairs
+    dots_pairs = _dots_word_pairs(rows)
+    if dots_pairs is not None:
+        return dots_pairs
     pairs, vertical = [], False
     for upper, lower in zip(rows, rows[1:]):
         is_print_row = any(c and not _is_braille_cell(c) for c in upper)
@@ -776,8 +779,33 @@ def _header_word_pairs(rows: list[list[str]]) -> list[tuple[str, str]] | None:
                 continue
             if not word or not braille or not _is_braille_cell(braille) or _is_braille_cell(word):
                 raise ValueError(f"단어 표에서 Word 칸과 Braille 칸이 맞지 않음: {word!r} / {braille!r}")
+            if "⠐⠔" not in braille:
+                word = re.sub(r"\s*\*+$", "", word)  # 각주 표시(5b `little *` ↔ ⠇⠇): 점자에 별표 ⠐⠔(UEB 3.3)가 없으면 학습용 표시
             pairs.append((word, braille))
     return pairs
+
+
+_DOTS_NOTE = re.compile(r"\(dots? [1-6](?:-[1-6])*\) ?\(?[a-z]+\)?")
+
+
+def _dots_word_pairs(rows: list[list[str]]) -> list[tuple[str, str]] | None:
+    """'단어 | 점자 | (dots 4-5) u' 묶음이 빈 칸을 사이에 두고 놓인 단어 표(사용자 결정 2026-12-09, Foundation 9a·12a·12b
+    초성 축약 단어 UEB 10.5). 표가 단어와 점자를 직접 짝지어 보여 준다. 셋째 칸은 점 번호 설명이라 쓰지 않는다.
+    모든 행의 모든 묶음이 이 형태일 때만 쓰고, 아니면 None."""
+    pairs = []
+    for row in rows:
+        groups, cur = [], []
+        for c in row + [""]:
+            if c:
+                cur.append(c)
+            elif cur:
+                groups.append(cur)
+                cur = []
+        for g in groups:
+            if len(g) != 3 or not re.fullmatch(r"[A-Za-z]+", g[0]) or not _is_braille_cell(g[1]) or not _DOTS_NOTE.fullmatch(g[2]):
+                return None
+            pairs.append((g[0], g[1]))
+    return pairs or None
 
 
 # ---- 기호 이름표(사용자 결정 2026-12-09): 이름을 문자 하나로 적을 수 있는 기호만 수집한다 ----
