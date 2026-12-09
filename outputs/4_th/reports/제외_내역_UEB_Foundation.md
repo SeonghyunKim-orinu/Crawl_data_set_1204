@@ -1186,17 +1186,16 @@
 - 기호 이름표에서 이름을 문자 하나로 확정할 수 있는 칸(`Period (.)`, `Angle ∠`, 그리스 문자 등), 점자→영문 3지선다(보기별 채점으로 정답 1개 확인).
 - 영문 단어 하나 ↔ 점자 1칸(정책 제외 `excluded_single_cell_word` 폐지, grade 2 행).
 - 단어 표 11개(사용자 요청 2026-12-09, `--word-table`): shortform 표 5b(First Two Letters)·6b·7b·11b·14b·15b, 초성 축약 표 9a·12a·12b, wordsign 표 6a #3·14a #0. 120단어, grade 2 행 + 엔진과 같은 규칙 grade 1 행.
+- 축약 위치 괄호 단어 표 6a #2(`(ch)ur(ch)` → `church`)·7a #2(`p(ar)k(ed)` → `parked`), 11단어(사용자 요청 2026-12-09, 괄호는 writer가 지운다).
 
 아래는 이 기준으로 **아직 TSV에 들어가지 않은 것**이다. 캐시 `data/raw_v4/`와 현재 plan을 `pages.py` 판정 함수로 다시 확인했다(데이터·코드는 바꾸지 않았다).
 
-### 1. 수집하지 않은 표 (27개)
+### 1. 수집하지 않은 표 (25개)
 
 | 과정 | Unit | 페이지 | 표 # | 표 내용(앞부분) | 사유 |
 |---|---|---|---:|---|---|
 | UEB_Foundation | 6 | `/uebliterary/unit6a` | 0 | ch sh th wh ou st ⠡ ⠩ ⠹ ⠱ ⠳ ⠌ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
-| UEB_Foundation | 6 | `/uebliterary/unit6a` | 2 | (ch)ur(ch) (sh)(ou)t (th)ra(sh) (wh)ite (ou)(ch) (… | 축약 위치 괄호 표(`(ch)ur(ch)`, CLAUDE.md 3장 "수집하지 않는 표") |
 | UEB_Foundation | 7 | `/uebliterary/unit7a` | 0 | ar ed er gh ow ing ⠜ ⠫ ⠻ ⠣ ⠪ ⠬ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
-| UEB_Foundation | 7 | `/uebliterary/unit7a` | 2 | p(ar)k(ed) m(ow)(ed) c(ar)v(er) hi(gh)(er) sn(ow)(… | 축약 위치 괄호 표(`(ch)ur(ch)`, CLAUDE.md 3장 "수집하지 않는 표") |
 | UEB_Foundation | 8 | `/uebliterary/unit8a` | 0 | ⠁ a ⠠ ⠁ A ⠼ ⠁ 1 | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
 | UEB_Foundation | 13 | `/uebliterary/unit13a` | 0 | Bold Italic Underline Script ⠘ ⠨ ⠸ ⠈ | 서체·도형·기호 이름표(문자로 적을 수 없음) |
 | UEB_Foundation | 13 | `/uebliterary/unit13a` | 3 | Typeform Extent Letter/Symbol Bold Indicator + Sym… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
