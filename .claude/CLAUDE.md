@@ -94,7 +94,7 @@
 ### 데이터 정제 규칙
 - `Braille` 안의 탭과 일반 공백은 오류로 본다. 점자 공백 `⠀` 바로 옆의 일반 공백은 HTML 줄바꿈이 접힌 것이라 지우고(`⠀⠀` 방지), 나머지는 `⠀`로 바꾼다.
 - 모든 셀의 앞뒤 공백을 지운다. `Braille` 셀 앞뒤의 점자 공백 `⠀`(들여쓰기)도 지운다. 문장 안의 `⠀`(같음표를 윗줄 단어 아래에 맞춘 연속 공백 포함)은 사이트 값 그대로 둔다.
-- **문장 단위 줄바꿈**: 한 항목에 문장이 두 개 이상 있으면 **문장이 끝나는 곳마다** 셀 안 줄바꿈(`\n`)을 넣는다.
+- **문장 단위 행 나누기**(사용자 결정 2026-12-09): 한 항목에 문장이 두 개 이상 있으면 **문장이 끝나는 곳마다 행을 나눈다**(셀 안 줄바꿈 `\n`을 쓰지 않는다). 나뉜 행은 `processed.jsonl`의 `split`이 `split`이다. 나누는 위치는 아래 기준이다.
   - 기준은 **문장의 끝**이다. HTML 줄바꿈이나 화면 폭 때문에 줄이 바뀐 것으로는 나누지 않는다.
   - 문장 끝: 영문 단어가 `.` `!` `?`(뒤에 닫는 따옴표나 괄호가 붙을 수 있음)로 끝나고, 다음 단어가 대문자나 숫자로 시작하는 곳이다. `Mr.` `Dr.` `e.g.` 같은 약어와 한 글자 이니셜은 문장 끝이 아니다.
   - **한 단어짜리 문장은 따로 떼지 않는다**(`Hey!`, `Wow!`, `P.S.`). 뒤 문장에 붙이고, 마지막 조각이면 앞 문장에 붙인다. 예: `Hey! The score is a tie!`는 한 줄, `…saw the recipe. P.S. He also sold…`는 `…saw the recipe.` / `P.S. He also sold…`.
@@ -102,8 +102,8 @@
     - 1순위: 영문과 점자의 문장 끝 개수와 종류가 순서대로 모두 같을 때 짝지어 나눈다.
     - 2순위: 단어 수가 같으면 같은 단어 위치에서 나누고, 나눈 자리의 점자가 문장부호로 끝나는지 확인한다.
     - 둘 다 안 되면 나누지 않고 사용자에게 확인한다(writer `NEEDS_USER`). 점자를 고쳐서 맞추지 않는다. 사이트 점자의 문장 사이 공백이 빠진 경우(`⠐⠜⠲⠠⠭`)도 이렇게 멈춘다.
-  - `Print`와 `Braille`의 줄 수는 항상 같아야 한다.
-- **지문은 문장 하나를 한 행으로 쓴다**(v4, 사용자 결정 2026-12-07): `reading`, `assessment` 유형은 위 기준으로 문단을 문장마다 나눠 **행을 나눈다**(셀 안 `\n`을 쓰지 않는다). 다른 유형은 위처럼 한 항목 한 행, 셀 안 `\n`이다.
+  - 나뉜 `Print`와 `Braille`의 문장 수는 항상 같아야 한다.
+- **지문은 문장 하나를 한 행으로 쓴다**(v4, 사용자 결정 2026-12-07): `reading`, `assessment` 유형도 위처럼 문단을 문장마다 나눠 **행을 나누되**, 아래 지문 기준을 따른다.
   - 나누는 위치는 영문과 점자의 문장 끝(UEB Section 7의 `⠲ ⠖ ⠦`) 개수와 종류가 순서대로 모두 같을 때만 정한다(1순위). 2순위(단어 위치)는 지문에 쓰지 않는다.
   - 1순위가 안 되는 문단은 **나누지 않고 문단 전체를 한 행**으로 둔다(사용자 위임 결정 2026-12-08). 셀 안 `\n`도 넣지 않는다. 쌍 자체는 사이트가 확인한 것이므로 맞고, 잘못 나눈 문장 쌍이 생기지 않는다. `sentence_check.jsonl`에 `split: "unsplit"`으로 남겨 보고서 2에서 따로 센다(v3 기준 1,320문단 중 8개).
   - 나눈 문장과 나누지 않은 문단 모두 엔진 비교 수치를 남긴다(5장 보고서 2).
@@ -115,16 +115,18 @@
 Section	Print	Braille	Grade
 Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]	welcome	⠺⠑⠇⠉⠕⠍⠑	1
 Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]	floor 18	⠋⠇⠕⠕⠗⠀⠼⠁⠓	1
-Unit 3 Practice	Can you call me?\nI will wait for you.	⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦\n⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲	2
-Unit 3 Practice	Can you call me?\nI will wait for you.	⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦\n⠠⠊⠀⠺⠊⠇⠇⠀⠺⠁⠊⠞⠀⠋⠕⠗⠀⠽⠕⠥⠲	1
+Unit 3 Practice	Can you call me?	⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦	2
+Unit 3 Practice	Can you call me?	⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦	1
+Unit 3 Practice	I will wait for you.	⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲	2
+Unit 3 Practice	I will wait for you.	⠠⠊⠀⠺⠊⠇⠇⠀⠺⠁⠊⠞⠀⠋⠕⠗⠀⠽⠕⠥⠲	1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4]	"Hey, that is not fair!" he yelled.	⠦⠠⠓⠑⠽⠂⠀⠞⠀⠊⠎⠀⠝⠀⠋⠁⠊⠗⠖⠴⠀⠓⠑⠀⠽⠑⠇⠇⠫⠲	2
 Unit 4 Signs of Operation and Comparison Practice	9÷3 = 3	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	1
 Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	1
 ```
-- `welcome`·`floor 18`·`9÷3 = 3`은 사이트 점자가 엔진 grade 1과 같아(`engine_g1`, 1장 "Grade 행 규칙") grade 2 행 없이 사이트 점자 grade 1 행만 있다. `Can you call me?…`와 `"Hey…"`는 축약이 있어(`engine_g2`) grade 2 행이 먼저 온다.
+- `welcome`·`floor 18`·`9÷3 = 3`은 사이트 점자가 엔진 grade 1과 같아(`engine_g1`, 1장 "Grade 행 규칙") grade 2 행 없이 사이트 점자 grade 1 행만 있다. `Can you call me?`·`I will wait for you.`(사이트에서는 한 항목이고 문장마다 행을 나눴다)와 `"Hey…"`는 축약이 있어(`engine_g2`) grade 2 행이 먼저 온다.
 - 규칙으로 만든 grade 1 행의 점자는 **형태를 보여 주는 예**다. 실제 값은 `grade1.py`가 만들고 엔진과 같을 때만 들어간다. `"Hey…"` 예처럼 grade 1이 기준을 통과하지 못한 항목은 grade 2 행만 있다.
 - 마지막 두 행은 수식 항목이다(v3 Foundation Unit 4 실제 행). 같은 사이트 점자에 기호 표기 행과 LaTeX 표기 행이 둘 다 있다(LaTeX 표기 grade 1은 `kept_from_symbol`). grade 2로 판별된 수식 항목은 기호 표기 grade 2 → grade 1 → LaTeX 표기 grade 2 → grade 1 순서다.
-- 한 행은 항목(문장) 하나다. Section은 그 항목이 나온 페이지의 제목이다.
+- 한 행은 문장 하나다(한 단어짜리 문장은 이웃 문장에 붙인다). Section은 그 항목이 나온 페이지의 제목이다.
 - 행 순서는 사이트에 나오는 순서 그대로다(Unit 안에서 페이지를 따라간 순서).
 - 아래 두 항목은 나누지 않고 한 줄 그대로 둔다: `Hey! The score is a tie!`(한 단어 감탄사), `Mr. Goodman paid your bill.`(약어).
 
@@ -280,7 +282,7 @@ analyst가 `needs_review`를 내면 사용자에게 아래 선택지를 제시�
 | `data/interim_v4/{course}/unit{N}/fetch_log.jsonl` | collector | 화면마다 한 줄: `{"url", "action", "file", "status", "time"}`. `action`은 `get`, `answers`, `choice{k}`, `reveal`. `status`는 `ok`(새로 받음), `cached`(캐시 있음), `error`(네트워크 오류), `blocked`(차단), `missing`(버튼·양식을 찾지 못함) |
 | `data/interim_v4/{course}/unit{N}/plan.json` | analyst | 파싱 계획(형식은 analyst 정의 참고) |
 | `data/interim_v4/{course}/unit{N}/parsed.jsonl` | parser | 한 줄에 항목 하나: `{"section", "print", "braille", "source_url", "type", "site_grade"}`. `source_url`·`site_grade`는 `plan.json`의 그 페이지 값이다. `print`에는 v3처럼 **내부 수식 표지**가 있다: MathML·HTML 첨자 수식은 `$…$`로 감싼 원저자 TeX(기호로 바꾸기 전), 사이트의 통화 `$`는 `\$`. writer가 이 표지로 기호 표기와 LaTeX 표기를 만든다 |
-| `data/interim_v4/{course}/unit{N}/processed.jsonl` | writer | 정제·문장 분리를 마친 항목 하나에 한 줄: `{"section", "print", "print_latex", "latex_status", "braille", "grade1", "grade1_status", "source_url", "type", "site_grade", "split_from", "split"}`. `print`는 기호 표기(내부 표지 없음, 통화는 `$`), `print_latex`는 LaTeX 표기(수식이 없거나 만들 수 없으면 빈 값과 `latex_status`: `no_math`·`latex_unsupported`·`latex_currency_conflict`, 만들었으면 `ok`), `braille`은 사이트 점자, `grade1`은 규칙 후보(`grade1_status`: `candidate`, 못 만들면 빈 값과 `g1_unsupported`·`g1_unsplittable`, `site_grade: 1` 페이지는 `site`이고 `grade1`은 사이트 점자). `split_from`은 원래 `parsed.jsonl` 줄 번호(1부터, **모든 행**에 정수로), `split`은 지문 행이면 `split`(나눔)·`single`(원래 한 문장)·`unsplit`(나누지 못함), 아니면 빈 값 |
+| `data/interim_v4/{course}/unit{N}/processed.jsonl` | writer | 정제·문장 분리를 마친 항목 하나에 한 줄: `{"section", "print", "print_latex", "latex_status", "braille", "grade1", "grade1_status", "source_url", "type", "site_grade", "split_from", "split"}`. `print`는 기호 표기(내부 표지 없음, 통화는 `$`), `print_latex`는 LaTeX 표기(수식이 없거나 만들 수 없으면 빈 값과 `latex_status`: `no_math`·`latex_unsupported`·`latex_currency_conflict`, 만들었으면 `ok`), `braille`은 사이트 점자, `grade1`은 규칙 후보(`grade1_status`: `candidate`, 못 만들면 빈 값과 `g1_unsupported`·`g1_unsplittable`, `site_grade: 1` 페이지는 `site`이고 `grade1`은 사이트 점자). `split_from`은 원래 `parsed.jsonl` 줄 번호(1부터, **모든 행**에 정수로), `split`은 지문 행이면 `split`(나눔)·`single`(원래 한 문장)·`unsplit`(나누지 못함), 다른 유형은 문장마다 나눈 행이면 `split`(사용자 결정 2026-12-09), 아니면 빈 값 |
 | `data/interim_v4/{course}/unit{N}/normalize_log.jsonl` | writer | 정제로 바뀐 셀마다 한 줄: `{"line", "field", "before", "after", "reason"}`. `line`은 `processed.jsonl` 줄 번호(뺀 행은 `parsed.jsonl` 줄 번호). 정책으로 뺀 행은 `field`가 `row`. 지문 문장 분리는 **새로 생긴 행마다 한 줄**(`field: "print"`, `reason: sentence_row_split`, `line`은 그 행의 `processed.jsonl` 줄 번호, `before`는 정제를 마친 원래 문단 Print(기호 표기), `after`는 그 행의 Print). 나뉜 문단의 정제 변경(`print`·`braille`)은 그 문단 첫 행의 줄 번호로 적는다. 사용자 결정으로 뺀 지문 문장은 한 줄씩(`field: "sentence"`, `reason: user_excluded_sentence`, `line`은 원래 `parsed.jsonl` 줄 번호, `index`는 문단 안 순서(0부터), `before`는 그 문장 Print, `braille`은 그 문장 점자, `after`는 빈 값). validator(`B8-2`)는 나뉘지 않은 행은 `parsed` 값 + 로그로, 나뉜 문단은 행을 이은 값(뺀 문장은 `index` 자리에 다시 넣는다)이 원래 문단과 같은지로 확인한다. 따옴표 수(`B10`)도 뺀 문장 몫을 더해 센다 |
 | `data/interim_v4/{course}/unit{N}/engine_check.jsonl` | engine-checker | TSV 행마다 한 줄 + TSV에 넣지 않은 grade 1 후보(`g1_unsupported` 포함)마다 한 줄(5장 "보고서 1") |
 | `data/interim_v4/{course}/unit{N}/sentence_check.jsonl` | engine-checker | `reading`·`assessment` 행마다 한 줄(나눈 문장, 원래 한 문장, 나누지 못한 문단 모두, 5장 "보고서 2") |

@@ -16,8 +16,8 @@ model: sonnet
    - **정제**: 1장의 "데이터 정제 규칙", "영문은 실제 영어만", "수식 표기"를 적용한다(v3와 같다).
    - **문장 분리**:
      - `reading`, `assessment`: 문단을 **문장 하나 한 행**으로 나눈다. 영문과 점자의 문장 끝(UEB Section 7) 개수와 종류가 순서대로 같을 때만 나눈다(1순위만, 2순위 금지). 나누지 못한 문단은 **문단 전체를 한 행**으로 두고(셀 안 `\n` 없음) `split: "unsplit"`으로 적는다. 멈추지 않는다.
-     - 그 밖의 유형: 셀 안 `\n`으로 나눈다(v3와 같다). 위치를 맞출 수 없는 항목이 하나라도 있으면 파일을 쓰지 않고 종료 코드 2로 멈춘다.
-     - 모든 행에 `split_from`(원래 `parsed.jsonl` 줄 번호, 정수)을 적고, 지문 행은 `split`(`split`·`single`·`unsplit`)도 적는다(지문이 아니면 빈 값).
+     - 그 밖의 유형: 문장이 둘 이상이면 문장마다 **행을 나눈다**(1순위·2순위, 사용자 결정 2026-12-09, 셀 안 `\n` 없음). 위치를 맞출 수 없는 항목이 하나라도 있으면 파일을 쓰지 않고 종료 코드 2로 멈춘다.
+     - 모든 행에 `split_from`(원래 `parsed.jsonl` 줄 번호, 정수)을 적고, 지문 행은 `split`(`split`·`single`·`unsplit`)도 적는다. 지문이 아닌 항목은 문장마다 나눈 행이면 `split`, 아니면 빈 값.
    - **수식 두 가지 표기**(1장 "수식 표기"): `print`에는 기호 표기(v3와 같음, 내부 표지 없음), `print_latex`에는 수식 부분을 `$…$`로 감싼 LaTeX 표기를 둔다. MathML은 parsed의 내부 수식 표지 안의 원저자 TeX(기호 변환 전), 평문 수식은 **LaTeX 역대응표**를 쓴다. 원문 띄어쓰기를 따르고 공백을 더하지 않는다(UEB 11.2.2, 명령 뒤 글자 앞의 TeX 문법 공백만 허용). 수식이 없으면 빈 값과 `no_math`, 역대응표에 없는 기호는 `latex_unsupported`, 수식과 통화 `$`가 함께 있으면 `latex_currency_conflict`(수식 없이 통화만 있으면 `no_math`), 만들었으면 `ok`. 범위를 확실히 정할 수 없으면 만들지 않는다. 지문 행으로 나눌 때는 기호 표기와 LaTeX 표기를 같은 자리에서 나눈다.
    - **grade 1 후보**: `grade1.py`의 고정 대응표로 Print(기호 표기)의 grade 1 점자를 만들어 `grade1`에 두고 `grade1_status: candidate`로 적는다(1장 "grade 1 생성 규칙", 단독 글자 앞 `⠰` 없음 UEB 2.5.5). 대응표에 없는 글자가 있으면 빈 값과 `g1_unsupported`, Nemeth에서 문장·수식 부분을 나눌 수 없으면 `g1_unsplittable`. 사이트 점자가 grade 1인 페이지(`site_grade: 1`)는 `grade1`에 사이트 점자를 두고 `site`로 적는다. **엔진과 비교·선별은 하지 않는다**(3단계 engine-checker의 일).
    - **정제 기록**: 바꾼 셀, 제외한 행, 문장 분리는 하나도 빠짐없이 `normalize_log.jsonl`에 `{"line", "field", "before", "after", "reason"}`로 기록한다(CLAUDE.md 2장). `parsed`의 `print`·`braille`과 다른 셀은 내부 수식 표지를 기호로 바꾼 것까지 모두 적는다(validator가 `parsed` + 로그 = `processed`를 확인한다).
