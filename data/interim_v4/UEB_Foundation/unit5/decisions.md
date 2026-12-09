@@ -12,3 +12,7 @@
 ## 2026-12-08 빠졌던 쌍 추가(사용자 결정: "세 건 모두 pages.py 고쳐서 넣고 Unit 4·5·8 다시 돌려줘")
 - `/uebliterary/unit5a` `Bob makes a pass; we score.` ↔ `⠠⠃⠕⠃⠀⠍⠁⠅⠑⠎⠀⠁⠀⠏⠁⠎⠎⠆⠀⠺⠑⠀⠎⠉⠕⠗⠑⠲`: 한 `<p>` 안에 영문 줄과 점자 줄이 `<br>`로 나뉜 배치. 세미콜론 강조(brlemphasis)는 점자에 서체 기호가 없어 태그를 버린다.
 - pages.py 수정(한 `<p>` 영문+점자 배치 `_split_print_braille`, 콜론 없는 Yes/No 문구 `_yesno_print`), CLAUDE.md 3장 반영, pytest 212 통과. Foundation 전체에서 바뀌는 쌍은 Unit 4·5·8의 이 세 건뿐이다. analyst부터 다시 실행(사용자 지시로 재시도 한도와 별개).
+
+## 2026-12-09 따옴표·줄임표 기호 이름표 (사용자 결정)
+- `/uebliterary/unit5a` 표의 `Opening/Closing Quotation Marks (")` ↔ `⠦`·`⠴`는 영문이 둘 다 `"`라 같은 문자-다른 점자로 버려졌고, `Ellipsis (3 periods)` ↔ `⠲⠲⠲`은 Ellipsis가 문자로 갈리는 이름이라 버려졌다.
+- 사용자 요청으로 방향 있는 따옴표 `“` `”`(UEB 7.6), 사이트가 세 마침표라 밝힌 줄임표 `...`(UEB 7.3)로 적어 수집한다. 같은 규칙으로 `Opening/Closing Single Quotation Mark (')` ↔ `⠠⠦`·`⠠⠴`도 `‘` `’`로 수집한다(pages.PUNCT_NAMES).

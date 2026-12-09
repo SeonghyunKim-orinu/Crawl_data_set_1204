@@ -269,51 +269,65 @@ Unit 3 Reading Workout,4. And make sure to look happy!,⠼⠙⠲⠀⠠⠁⠝⠙�
 Unit 3 Reading Workout,We will pull it off if we do not forget the rules.,⠠⠺⠑⠀⠺⠀⠏⠥⠇⠇⠀⠭⠀⠷⠋⠀⠊⠋⠀⠺⠑⠀⠙⠀⠝⠀⠿⠛⠑⠞⠀⠮⠀⠗⠥⠇⠑⠎⠲,2
 Unit 3 Reading Workout,We will pull it off if we do not forget the rules.,⠠⠺⠑⠀⠺⠊⠇⠇⠀⠏⠥⠇⠇⠀⠊⠞⠀⠕⠋⠋⠀⠊⠋⠀⠺⠑⠀⠙⠕⠀⠝⠕⠞⠀⠋⠕⠗⠛⠑⠞⠀⠞⠓⠑⠀⠗⠥⠇⠑⠎⠲,1
 "Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",+,⠐⠖,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",−,⠐⠤,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",×,⠐⠦,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",∙,⠐⠲,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",÷,⠐⠌,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",5+6,⠼⠑⠐⠖⠼⠋,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$5+6$,⠼⠑⠐⠖⠼⠋,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",−,⠐⠤,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$-$,⠐⠤,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",×,⠐⠦,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$\times$,⠐⠦,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",∙,⠐⠲,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$\cdot$,⠐⠲,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",÷,⠐⠌,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$\div$,⠐⠌,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",5+6,⠼⠑⠐⠖⠼⠋,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$5+6$,⠼⠑⠐⠖⠼⠋,2
 "Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",10-2,⠼⠁⠚⠐⠤⠼⠃,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$10-2$,⠼⠁⠚⠐⠤⠼⠃,2
 "Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",100x52,⠼⠁⠚⠚⠐⠦⠼⠑⠃,2
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",7∙8,⠼⠛⠐⠲⠼⠓,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",25÷5,⠼⠃⠑⠐⠌⠼⠑,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$25\div5$,⠼⠃⠑⠐⠌⠼⠑,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",=,⠐⠶,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",<,⠈⠣,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",>,⠈⠜,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",9=5+4,⠼⠊⠀⠐⠶⠀⠼⠑⠐⠖⠼⠙,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$9=5+4$,⠼⠊⠀⠐⠶⠀⠼⠑⠐⠖⠼⠙,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$100\times 52$,⠼⠁⠚⠚⠐⠦⠼⠑⠃,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",7∙8,⠼⠛⠐⠲⠼⠓,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$7\cdot8$,⠼⠛⠐⠲⠼⠓,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",25÷5,⠼⠃⠑⠐⠌⠼⠑,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$25\div5$,⠼⠃⠑⠐⠌⠼⠑,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",=,⠐⠶,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$=$,⠐⠶,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",<,⠈⠣,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$<$,⠈⠣,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",>,⠈⠜,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$>$,⠈⠜,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",9=5+4,⠼⠊⠀⠐⠶⠀⠼⠑⠐⠖⠼⠙,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$9=5+4$,⠼⠊⠀⠐⠶⠀⠼⠑⠐⠖⠼⠙,2
 "Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",24∙8=,⠼⠃⠙⠐⠲⠼⠓⠀⠐⠶,2
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",33÷3=11,⠼⠉⠉⠐⠌⠼⠉⠀⠐⠶⠀⠼⠁⠁,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$33\div3=11$,⠼⠉⠉⠐⠌⠼⠉⠀⠐⠶⠀⠼⠁⠁,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$24\cdot8=$,⠼⠃⠙⠐⠲⠼⠓⠀⠐⠶,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",33÷3=11,⠼⠉⠉⠐⠌⠼⠉⠀⠐⠶⠀⠼⠁⠁,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$33\div3=11$,⠼⠉⠉⠐⠌⠼⠉⠀⠐⠶⠀⠼⠁⠁,2
 "Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",true or false 6x6<38,⠞⠗⠥⠑⠀⠕⠗⠀⠋⠁⠇⠎⠑⠀⠼⠋⠐⠦⠼⠋⠀⠈⠣⠀⠼⠉⠓,2
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",true or false $6x6<38$,⠞⠗⠥⠑⠀⠕⠗⠀⠋⠁⠇⠎⠑⠀⠼⠋⠐⠦⠼⠋⠀⠈⠣⠀⠼⠉⠓,2
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",a+3>7,⠁⠐⠖⠼⠉⠀⠈⠜⠀⠼⠛,1
-"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$a+3>7$,⠁⠐⠖⠼⠉⠀⠈⠜⠀⠼⠛,1
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",true or false $6\times 6<38$,⠞⠗⠥⠑⠀⠕⠗⠀⠋⠁⠇⠎⠑⠀⠼⠋⠐⠦⠼⠋⠀⠈⠣⠀⠼⠉⠓,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",a+3>7,⠁⠐⠖⠼⠉⠀⠈⠜⠀⠼⠛,2
+"Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",$a+3>7$,⠁⠐⠖⠼⠉⠀⠈⠜⠀⠼⠛,2
 "Unit 4 Signs of Operation and Comparison [UEB §§ 1.2, 4.2]",||||| |||,⠸⠸⠸⠸⠸⠀⠸⠸⠸,2
-Unit 4 Signs of Operation and Comparison Practice,59+72 = 131,⠼⠑⠊⠐⠖⠼⠛⠃⠀⠐⠶⠀⠼⠁⠉⠁,1
-Unit 4 Signs of Operation and Comparison Practice,$59+72 = 131$,⠼⠑⠊⠐⠖⠼⠛⠃⠀⠐⠶⠀⠼⠁⠉⠁,1
+Unit 4 Signs of Operation and Comparison Practice,59+72 = 131,⠼⠑⠊⠐⠖⠼⠛⠃⠀⠐⠶⠀⠼⠁⠉⠁,2
+Unit 4 Signs of Operation and Comparison Practice,$59+72 = 131$,⠼⠑⠊⠐⠖⠼⠛⠃⠀⠐⠶⠀⠼⠁⠉⠁,2
 Unit 4 Signs of Operation and Comparison Practice,27-15 > 10,⠼⠃⠛⠐⠤⠼⠁⠑⠀⠈⠜⠀⠼⠁⠚,2
 Unit 4 Signs of Operation and Comparison Practice,$27-15 > 10$,⠼⠃⠛⠐⠤⠼⠁⠑⠀⠈⠜⠀⠼⠁⠚,2
-Unit 4 Signs of Operation and Comparison Practice,2 < 7,⠼⠃⠀⠈⠣⠀⠼⠛,1
-Unit 4 Signs of Operation and Comparison Practice,$2 < 7$,⠼⠃⠀⠈⠣⠀⠼⠛,1
+Unit 4 Signs of Operation and Comparison Practice,2 < 7,⠼⠃⠀⠈⠣⠀⠼⠛,2
+Unit 4 Signs of Operation and Comparison Practice,$2 < 7$,⠼⠃⠀⠈⠣⠀⠼⠛,2
 Unit 4 Signs of Operation and Comparison Practice,6x4 > 20,⠼⠋⠐⠦⠼⠙⠀⠈⠜⠀⠼⠃⠚,2
-Unit 4 Signs of Operation and Comparison Practice,$6x4 > 20$,⠼⠋⠐⠦⠼⠙⠀⠈⠜⠀⠼⠃⠚,2
+Unit 4 Signs of Operation and Comparison Practice,$6\times 4 > 20$,⠼⠋⠐⠦⠼⠙⠀⠈⠜⠀⠼⠃⠚,2
 Unit 4 Signs of Operation and Comparison Practice,8x4 = 32,⠼⠓⠐⠦⠼⠙⠀⠐⠶⠀⠼⠉⠃,2
-Unit 4 Signs of Operation and Comparison Practice,$8x4 = 32$,⠼⠓⠐⠦⠼⠙⠀⠐⠶⠀⠼⠉⠃,2
-Unit 4 Signs of Operation and Comparison Practice,9÷3 = 3,⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉,1
-Unit 4 Signs of Operation and Comparison Practice,$9\div3 = 3$,⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉,1
-Unit 4 Signs of Operation and Comparison Practice,4 = 16÷4,⠼⠙⠀⠐⠶⠀⠼⠁⠋⠐⠌⠼⠙,1
-Unit 4 Signs of Operation and Comparison Practice,$4 = 16\div4$,⠼⠙⠀⠐⠶⠀⠼⠁⠋⠐⠌⠼⠙,1
+Unit 4 Signs of Operation and Comparison Practice,$8\times 4 = 32$,⠼⠓⠐⠦⠼⠙⠀⠐⠶⠀⠼⠉⠃,2
+Unit 4 Signs of Operation and Comparison Practice,9÷3 = 3,⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉,2
+Unit 4 Signs of Operation and Comparison Practice,$9\div3 = 3$,⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉,2
+Unit 4 Signs of Operation and Comparison Practice,4 = 16÷4,⠼⠙⠀⠐⠶⠀⠼⠁⠋⠐⠌⠼⠙,2
+Unit 4 Signs of Operation and Comparison Practice,$4 = 16\div4$,⠼⠙⠀⠐⠶⠀⠼⠁⠋⠐⠌⠼⠙,2
 Unit 4 Signs of Operation and Comparison Practice,7 = 11-4,⠼⠛⠀⠐⠶⠀⠼⠁⠁⠐⠤⠼⠙,2
 Unit 4 Signs of Operation and Comparison Practice,$7 = 11-4$,⠼⠛⠀⠐⠶⠀⠼⠁⠁⠐⠤⠼⠙,2
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],",",⠂,1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],',⠄,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],“,⠦,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],”,⠴,1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],;,⠆,1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],:,⠒,1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],-,⠤,1
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],...,⠲⠲⠲,1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],"The mural is crimson, beige, and blue.",⠠⠮⠀⠍⠥⠗⠁⠇⠀⠊⠎⠀⠉⠗⠊⠍⠎⠕⠝⠂⠀⠃⠑⠊⠛⠑⠂⠀⠯⠀⠃⠇⠥⠑⠲,2
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],"The mural is crimson, beige, and blue.",⠠⠞⠓⠑⠀⠍⠥⠗⠁⠇⠀⠊⠎⠀⠉⠗⠊⠍⠎⠕⠝⠂⠀⠃⠑⠊⠛⠑⠂⠀⠁⠝⠙⠀⠃⠇⠥⠑⠲,1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],I've got Mimi's cold.,⠠⠊⠄⠧⠑⠀⠛⠕⠞⠀⠠⠍⠊⠍⠊⠄⠎⠀⠉⠕⠇⠙⠲,1
@@ -334,6 +348,8 @@ Unit 5 More Single-Cell Punctuation [UEB § 7.4],I can't eat it all.,⠠⠊⠀�
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],It's a very nice hat.,⠠⠭⠄⠎⠀⠁⠀⠧⠀⠝⠊⠉⠑⠀⠓⠁⠞⠲,2
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],It's a very nice hat.,⠠⠊⠞⠄⠎⠀⠁⠀⠧⠑⠗⠽⠀⠝⠊⠉⠑⠀⠓⠁⠞⠲,1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],That'll do it!,⠠⠞⠄⠇⠇⠀⠙⠀⠭⠖,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],‘,⠠⠦,2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4],’,⠠⠴,1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4],"""If I say 'go,' we run for it!""",⠦⠠⠊⠋⠀⠠⠊⠀⠎⠁⠽⠀⠠⠦⠛⠂⠠⠴⠀⠺⠑⠀⠗⠥⠝⠀⠿⠀⠭⠖⠴,2
 Unit 5 More Single Cell Punctuation Practice,"""It's not my fault!""",⠦⠠⠭⠄⠎⠀⠝⠀⠍⠽⠀⠋⠁⠥⠇⠞⠖⠴,2
 Unit 5 More Single Cell Punctuation Practice,"""It's not my fault!""",⠦⠠⠊⠞⠄⠎⠀⠝⠕⠞⠀⠍⠽⠀⠋⠁⠥⠇⠞⠖⠴,1
@@ -615,8 +631,8 @@ Unit 9 Reading Workout ATOS 5.6,They built houses from bricks made from the mud 
 "Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$5=\frac{X}{2}$,⠼⠑⠀⠐⠶⠀⠰⠷⠠⠭⠨⠌⠼⠃⠾,2
 "Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",\frac{a+b}{c},⠰⠰⠷⠁⠐⠖⠃⠨⠌⠉⠾,2
 "Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$\frac{a+b}{c}$,⠰⠰⠷⠁⠐⠖⠃⠨⠌⠉⠾,2
-"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",\sqrt{16},⠰⠩⠼⠁⠋⠬,1
-"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$\sqrt{16}$,⠰⠩⠼⠁⠋⠬,1
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",\sqrt{16},⠰⠩⠼⠁⠋⠬,2
+"Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$\sqrt{16}$,⠰⠩⠼⠁⠋⠬,2
 "Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",-\sqrt{25},⠐⠤⠰⠩⠼⠃⠑⠬,2
 "Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",$-\sqrt{25}$,⠐⠤⠰⠩⠼⠃⠑⠬,2
 "Unit 10 Fractions, Mixed Numbers, and Slashes [UEB §§ 11.3, 11.3.1, 11.3.3, 11.6]",2\sqrt{25},⠼⠃⠩⠼⠃⠑⠬,2
@@ -627,11 +643,11 @@ Unit 10 Fractions Practice,Can I borrow $\frac{1}{4}$ ounce of nutmeg?,⠠⠉⠀
 Unit 10 Fractions Practice,Typical sight is 20/20.,⠠⠞⠽⠏⠊⠉⠁⠇⠀⠎⠊⠣⠞⠀⠊⠎⠀⠼⠃⠚⠸⠌⠼⠃⠚⠲,2
 Unit 10 Fractions Practice,Typical sight is 20/20.,⠠⠞⠽⠏⠊⠉⠁⠇⠀⠎⠊⠛⠓⠞⠀⠊⠎⠀⠼⠃⠚⠸⠌⠼⠃⠚⠲,1
 Unit 10 Fractions Practice,Use 11x11½ size braille paper.,⠠⠥⠎⠑⠀⠼⠁⠁⠐⠦⠼⠁⠁⠼⠁⠌⠃⠀⠎⠊⠵⠑⠀⠃⠗⠇⠀⠏⠁⠏⠻⠲,2
-Unit 10 Fractions Practice,Use $11x11\frac{1}{2}$ size braille paper.,⠠⠥⠎⠑⠀⠼⠁⠁⠐⠦⠼⠁⠁⠼⠁⠌⠃⠀⠎⠊⠵⠑⠀⠃⠗⠇⠀⠏⠁⠏⠻⠲,2
+Unit 10 Fractions Practice,Use $11\times 11\frac{1}{2}$ size braille paper.,⠠⠥⠎⠑⠀⠼⠁⠁⠐⠦⠼⠁⠁⠼⠁⠌⠃⠀⠎⠊⠵⠑⠀⠃⠗⠇⠀⠏⠁⠏⠻⠲,2
 Unit 10 Fractions Practice,True/False,⠠⠞⠗⠥⠑⠸⠌⠠⠋⠁⠇⠎⠑,1
 Unit 10 Fractions Practice,2¼ C nuts,⠼⠃⠼⠁⠌⠙⠀⠰⠠⠉⠀⠝⠥⠞⠎,2
-Unit 10 Fractions Practice,½ + ½ = 1,⠼⠁⠌⠃⠐⠖⠼⠁⠌⠃⠀⠐⠶⠀⠼⠁,1
-Unit 10 Fractions Practice,$\frac{1}{2} + \frac{1}{2} = 1$,⠼⠁⠌⠃⠐⠖⠼⠁⠌⠃⠀⠐⠶⠀⠼⠁,1
+Unit 10 Fractions Practice,½ + ½ = 1,⠼⠁⠌⠃⠐⠖⠼⠁⠌⠃⠀⠐⠶⠀⠼⠁,2
+Unit 10 Fractions Practice,$\frac{1}{2} + \frac{1}{2} = 1$,⠼⠁⠌⠃⠐⠖⠼⠁⠌⠃⠀⠐⠶⠀⠼⠁,2
 Unit 10 Fractions Practice,Mother added ¾ cup of chocolate chips.,⠠⠐⠍⠀⠁⠙⠙⠫⠀⠼⠉⠌⠙⠀⠉⠥⠏⠀⠷⠀⠡⠕⠉⠕⠇⠁⠞⠑⠀⠡⠊⠏⠎⠲,2
 Unit 10 Fractions Practice,Mother added $\frac{3}{4}$ cup of chocolate chips.,⠠⠐⠍⠀⠁⠙⠙⠫⠀⠼⠉⠌⠙⠀⠉⠥⠏⠀⠷⠀⠡⠕⠉⠕⠇⠁⠞⠑⠀⠡⠊⠏⠎⠲,2
 Unit 10 Fractions Practice,Brother ate ½ of the pie.,⠠⠃⠗⠕⠮⠗⠀⠁⠞⠑⠀⠼⠁⠌⠃⠀⠷⠀⠮⠀⠏⠊⠑⠲,2
@@ -639,8 +655,8 @@ Unit 10 Fractions Practice,Brother ate $\frac{1}{2}$ of the pie.,⠠⠃⠗⠕⠮
 Unit 10 Fractions Practice,Labor Day is 9/1.,⠠⠇⠁⠃⠕⠗⠀⠠⠐⠙⠀⠊⠎⠀⠼⠊⠸⠌⠼⠁⠲,2
 Unit 10 Fractions Practice,Labor Day is 9/1.,⠠⠇⠁⠃⠕⠗⠀⠠⠙⠁⠽⠀⠊⠎⠀⠼⠊⠸⠌⠼⠁⠲,1
 Unit 10 Fractions Practice,11/01/2019,⠼⠁⠁⠸⠌⠼⠚⠁⠸⠌⠼⠃⠚⠁⠊,1
-Unit 10 Grouping Signs,2(2+6),⠼⠃⠐⠣⠼⠃⠐⠖⠼⠋⠐⠜,1
-Unit 10 Grouping Signs,$2(2+6)$,⠼⠃⠐⠣⠼⠃⠐⠖⠼⠋⠐⠜,1
+Unit 10 Grouping Signs,2(2+6),⠼⠃⠐⠣⠼⠃⠐⠖⠼⠋⠐⠜,2
+Unit 10 Grouping Signs,$2(2+6)$,⠼⠃⠐⠣⠼⠃⠐⠖⠼⠋⠐⠜,2
 Unit 10 Grouping Signs,I want five (5) oranges.,⠠⠊⠀⠺⠁⠝⠞⠀⠋⠊⠧⠑⠀⠐⠣⠼⠑⠐⠜⠀⠕⠗⠁⠝⠛⠑⠎⠲,1
 Unit 10 Grouping Signs,Jojo (Amy's boyfriend) sang bass.,⠠⠚⠕⠚⠕⠀⠐⠣⠠⠁⠍⠽⠄⠎⠀⠃⠕⠽⠋⠗⠐⠜⠀⠎⠁⠝⠛⠀⠃⠁⠎⠎⠲,2
 Unit 10 Grouping Signs,Jojo (Amy's boyfriend) sang bass.,⠠⠚⠕⠚⠕⠀⠐⠣⠠⠁⠍⠽⠄⠎⠀⠃⠕⠽⠋⠗⠊⠑⠝⠙⠐⠜⠀⠎⠁⠝⠛⠀⠃⠁⠎⠎⠲,1
@@ -656,16 +672,16 @@ Unit 10 Grouping Signs Practice,"More, and Chu (2010)",⠠⠍⠂⠀⠯⠀⠠⠡�
 Unit 10 Grouping Signs Practice,"More, and Chu (2010)",⠠⠍⠕⠗⠑⠂⠀⠁⠝⠙⠀⠠⠉⠓⠥⠀⠐⠣⠼⠃⠚⠁⠚⠐⠜,1
 Unit 10 Grouping Signs Practice,Feliz Navidad [Merry Christmas],⠠⠋⠑⠇⠊⠵⠀⠠⠝⠁⠧⠊⠙⠁⠙⠀⠨⠣⠠⠍⠻⠗⠽⠀⠠⠡⠗⠊⠌⠍⠁⠎⠨⠜,2
 Unit 10 Grouping Signs Practice,<smirk>,⠈⠣⠎⠍⠊⠗⠅⠈⠜,1
-Unit 10 Grouping Signs Practice,(2+3)(5+6),⠐⠣⠼⠃⠐⠖⠼⠉⠐⠜⠐⠣⠼⠑⠐⠖⠼⠋⠐⠜,1
-Unit 10 Grouping Signs Practice,$(2+3)(5+6)$,⠐⠣⠼⠃⠐⠖⠼⠉⠐⠜⠐⠣⠼⠑⠐⠖⠼⠋⠐⠜,1
+Unit 10 Grouping Signs Practice,(2+3)(5+6),⠐⠣⠼⠃⠐⠖⠼⠉⠐⠜⠐⠣⠼⠑⠐⠖⠼⠋⠐⠜,2
+Unit 10 Grouping Signs Practice,$(2+3)(5+6)$,⠐⠣⠼⠃⠐⠖⠼⠉⠐⠜⠐⠣⠼⠑⠐⠖⠼⠋⠐⠜,2
 Unit 10 Grouping Signs Practice,"one thousand (1,000)",⠐⠕⠀⠹⠳⠎⠯⠀⠐⠣⠼⠁⠂⠚⠚⠚⠐⠜,2
 Unit 10 Grouping Signs Practice,"one thousand (1,000)",⠕⠝⠑⠀⠞⠓⠕⠥⠎⠁⠝⠙⠀⠐⠣⠼⠁⠂⠚⠚⠚⠐⠜,1
 Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],¢,⠈⠉,1
 Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],&,⠈⠯,1
 Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],*,⠐⠔,1
 Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],%,⠨⠴,1
-Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],°,⠘⠚,1
-Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],$^\circ$,⠘⠚,1
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],°,⠘⠚,2
+Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],$^\circ$,⠘⠚,2
 Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],#,⠸⠹,1
 Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],$0.57,⠈⠎⠼⠚⠲⠑⠛,1
 Unit 11 Two-Cell Punctuation [UEB §§ 3.1-3.3],$6.39,⠈⠎⠼⠋⠲⠉⠊,1
@@ -1028,34 +1044,39 @@ Unit 15 Reading Workout ATOS 6.9,"During the war of 1812, it was burned down and
 "Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",▲XYZ,⠸⠫⠼⠉⠱⠠⠠⠭⠽⠵,2
 "Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",$\blacktriangle XYZ$,⠸⠫⠼⠉⠱⠠⠠⠭⠽⠵,2
 "Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",2+2 = ?,⠼⠃⠐⠖⠼⠃⠀⠐⠶⠀⠰⠦,2
-"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",2+_ = 4,⠼⠃⠐⠖⠨⠤⠀⠐⠶⠀⠼⠙,1
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",$2+2 = ?$,⠼⠃⠐⠖⠼⠃⠀⠐⠶⠀⠰⠦,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",2+_ = 4,⠼⠃⠐⠖⠨⠤⠀⠐⠶⠀⠼⠙,2
+"Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",$2+\_ = 4$,⠼⠃⠐⠖⠨⠤⠀⠐⠶⠀⠼⠙,2
 "Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",Drop d—d – <i>just kidding</i>.,⠠⠙⠗⠕⠏⠀⠙⠐⠠⠤⠙⠀⠠⠤⠀⠨⠂⠚⠀⠨⠂⠅⠊⠙⠙⠬⠲,2
 "Unit 16 Shapes and Omissions [UEB §§ 7.2, 7.5, 11.7, 11.7.1]",The weather is _ outside.,⠠⠮⠀⠺⠂⠮⠗⠀⠊⠎⠀⠨⠤⠀⠳⠞⠎⠊⠙⠑⠲,2
 "Unit 16 Shapes, Omissions, and Geometric Symbols Practice",4 □ 3= 12,⠼⠙⠫⠼⠙⠱⠼⠉⠀⠐⠶⠀⠼⠁⠃,2
 "Unit 16 Shapes, Omissions, and Geometric Symbols Practice",△EFG,⠰⠫⠼⠉⠱⠠⠠⠑⠋⠛,2
 "Unit 16 Shapes, Omissions, and Geometric Symbols Practice",$\triangle EFG$,⠰⠫⠼⠉⠱⠠⠠⠑⠋⠛,2
 "Unit 16 Shapes, Omissions, and Geometric Symbols Practice",▲XYZ,⠸⠫⠼⠉⠱⠠⠠⠭⠽⠵,2
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",$\blacktriangle XYZ$,⠸⠫⠼⠉⠱⠠⠠⠭⠽⠵,2
 "Unit 16 Shapes, Omissions, and Geometric Symbols Practice",25÷5 = ◯,⠼⠃⠑⠐⠌⠼⠑⠀⠐⠶⠀⠰⠫⠿,2
 "Unit 16 Shapes, Omissions, and Geometric Symbols Practice",$25\div5 = \bigcirc$,⠼⠃⠑⠐⠌⠼⠑⠀⠐⠶⠀⠰⠫⠿,2
 "Unit 16 Shapes, Omissions, and Geometric Symbols Practice",2x_ = 4,⠼⠃⠐⠦⠨⠤⠀⠐⠶⠀⠼⠙,2
 "Unit 16 Shapes, Omissions, and Geometric Symbols Practice",12-5 = ?,⠼⠁⠃⠐⠤⠼⠑⠀⠐⠶⠀⠰⠦,2
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",∠,⠸⠪,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$\angle$,⠸⠪,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",π,⠨⠏,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$\pi$,⠨⠏,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",∠3,⠸⠪⠼⠉,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$\angle3$,⠸⠪⠼⠉,1
+"Unit 16 Shapes, Omissions, and Geometric Symbols Practice",$12-5 = ?$,⠼⠁⠃⠐⠤⠼⠑⠀⠐⠶⠀⠰⠦,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",∠,⠸⠪,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$\angle$,⠸⠪,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",π,⠨⠏,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$\pi$,⠨⠏,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",∠3,⠸⠪⠼⠉,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$\angle3$,⠸⠪⠼⠉,2
 "Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",Measure ∠CED.,⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠉⠙⠑⠲,2
 "Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",Measure $\angle CED$.,⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠉⠙⠑⠲,2
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",2₃,⠼⠃⠢⠼⠉,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$2_{3}$,⠼⠃⠢⠼⠉,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",9²,⠼⠊⠔⠼⠃,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$9^{2}$,⠼⠊⠔⠼⠃,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",H₂O,⠠⠓⠰⠢⠼⠃⠠⠕,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$H_{2}O$,⠠⠓⠰⠢⠼⠃⠠⠕,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",A = πr²,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",A = $\pi r^{2}$,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,1
-"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",π = 3.14…,⠨⠏⠀⠐⠶⠀⠼⠉⠲⠁⠙⠲⠲⠲,1
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",2₃,⠼⠃⠢⠼⠉,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$2_{3}$,⠼⠃⠢⠼⠉,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",9²,⠼⠊⠔⠼⠃,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$9^{2}$,⠼⠊⠔⠼⠃,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",H₂O,⠠⠓⠰⠢⠼⠃⠠⠕,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$H_{2}O$,⠠⠓⠰⠢⠼⠃⠠⠕,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",A = πr²,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",A = $\pi r^{2}$,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",π = 3.14…,⠨⠏⠀⠐⠶⠀⠼⠉⠲⠁⠙⠲⠲⠲,2
+"Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$\pi = 3.14\ldots$,⠨⠏⠀⠐⠶⠀⠼⠉⠲⠁⠙⠲⠲⠲,2
 "Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",C = 2πr,⠰⠠⠉⠀⠐⠶⠀⠼⠃⠨⠏⠗,2
 "Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]",$C = 2\pi r$,⠰⠠⠉⠀⠐⠶⠀⠼⠃⠨⠏⠗,2
 "Unit 16 Other Geometric Symbols Used in Geometric Formulas [UEB §§ 3.15, 4.5, 11, 11.4, Appendix 3]","5' 6""",⠼⠑⠶⠀⠼⠋⠶⠶,2
@@ -1063,18 +1084,18 @@ Unit 15 Reading Workout ATOS 6.9,"During the war of 1812, it was burned down and
 Unit 16 Other Geometric Symbols Practice,Vitamin B₁₂ is a supplement.,⠠⠧⠊⠞⠁⠍⠔⠀⠠⠃⠰⠢⠼⠁⠃⠀⠊⠎⠀⠁⠀⠎⠥⠏⠏⠇⠑⠰⠞⠲,2
 Unit 16 Other Geometric Symbols Practice,Vitamin $B_{12}$ is a supplement.,⠠⠧⠊⠞⠁⠍⠔⠀⠠⠃⠰⠢⠼⠁⠃⠀⠊⠎⠀⠁⠀⠎⠥⠏⠏⠇⠑⠰⠞⠲,2
 Unit 16 Other Geometric Symbols Practice,"3' 5""",⠼⠉⠶⠀⠼⠑⠶⠶,2
-Unit 16 Other Geometric Symbols Practice,2²,⠼⠃⠔⠼⠃,1
-Unit 16 Other Geometric Symbols Practice,${2}^{2}$,⠼⠃⠔⠼⠃,1
+Unit 16 Other Geometric Symbols Practice,2²,⠼⠃⠔⠼⠃,2
+Unit 16 Other Geometric Symbols Practice,${2}^{2}$,⠼⠃⠔⠼⠃,2
 Unit 16 Other Geometric Symbols Practice,a²+b²,⠁⠰⠔⠼⠃⠐⠖⠃⠔⠼⠃,2
 Unit 16 Other Geometric Symbols Practice,${a}^{2}+{b}^{2}$,⠁⠰⠔⠼⠃⠐⠖⠃⠔⠼⠃,2
 Unit 16 Other Geometric Symbols Practice,measure ∠EFG,⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠑⠋⠛,2
 Unit 16 Other Geometric Symbols Practice,measure $\angle EFG$,⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠑⠋⠛,2
 Unit 16 Other Geometric Symbols Practice,C = 2πr,⠰⠠⠉⠀⠐⠶⠀⠼⠃⠨⠏⠗,2
 Unit 16 Other Geometric Symbols Practice,$C = 2\pi r$,⠰⠠⠉⠀⠐⠶⠀⠼⠃⠨⠏⠗,2
-Unit 16 Other Geometric Symbols Practice,(a+b)²,⠐⠣⠁⠐⠖⠃⠐⠜⠰⠔⠼⠃,1
-Unit 16 Other Geometric Symbols Practice,$(a+b{)}^{2}$,⠐⠣⠁⠐⠖⠃⠐⠜⠰⠔⠼⠃,1
-Unit 16 Other Geometric Symbols Practice,∠A,⠸⠪⠠⠁,1
-Unit 16 Other Geometric Symbols Practice,$\angle A$,⠸⠪⠠⠁,1
+Unit 16 Other Geometric Symbols Practice,(a+b)²,⠐⠣⠁⠐⠖⠃⠐⠜⠰⠔⠼⠃,2
+Unit 16 Other Geometric Symbols Practice,$(a+b{)}^{2}$,⠐⠣⠁⠐⠖⠃⠐⠜⠰⠔⠼⠃,2
+Unit 16 Other Geometric Symbols Practice,∠A,⠸⠪⠠⠁,2
+Unit 16 Other Geometric Symbols Practice,$\angle A$,⠸⠪⠠⠁,2
 Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],He blesses the occasion.,⠠⠓⠑⠀⠃⠨⠎⠑⠎⠀⠮⠀⠕⠒⠁⠨⠝⠲,2
 Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],He blesses the occasion.,⠠⠓⠑⠀⠃⠇⠑⠎⠎⠑⠎⠀⠞⠓⠑⠀⠕⠉⠉⠁⠎⠊⠕⠝⠲,1
 Unit 17 Final-Letter Groupsigns: Dots 4-6 Indicator [UEB § 10.8],The hikers found the mountain pass.,⠠⠮⠀⠓⠊⠅⠻⠎⠀⠋⠨⠙⠀⠮⠀⠍⠨⠞⠁⠔⠀⠏⠁⠎⠎⠲,2
@@ -1232,40 +1253,53 @@ Unit 17 Reading Workout ATOS 6.5,They had to be careful to get it just right bef
 Unit 17 Reading Workout ATOS 6.5,"If the mixture wasn't the right temperature, the yeast would not ferment, and the batch would be useless.",⠠⠊⠋⠀⠮⠀⠍⠊⠭⠞⠥⠗⠑⠀⠺⠁⠎⠝⠄⠞⠀⠮⠀⠐⠗⠀⠞⠑⠍⠏⠻⠁⠞⠥⠗⠑⠂⠀⠮⠀⠽⠂⠌⠀⠺⠙⠀⠝⠀⠋⠻⠰⠞⠂⠀⠯⠀⠮⠀⠃⠁⠞⠡⠀⠺⠙⠀⠆⠀⠥⠎⠑⠨⠎⠲,2
 Unit 17 Reading Workout ATOS 6.5,"If the mixture wasn't the right temperature, the yeast would not ferment, and the batch would be useless.",⠠⠊⠋⠀⠞⠓⠑⠀⠍⠊⠭⠞⠥⠗⠑⠀⠺⠁⠎⠝⠄⠞⠀⠞⠓⠑⠀⠗⠊⠛⠓⠞⠀⠞⠑⠍⠏⠑⠗⠁⠞⠥⠗⠑⠂⠀⠞⠓⠑⠀⠽⠑⠁⠎⠞⠀⠺⠕⠥⠇⠙⠀⠝⠕⠞⠀⠋⠑⠗⠍⠑⠝⠞⠂⠀⠁⠝⠙⠀⠞⠓⠑⠀⠃⠁⠞⠉⠓⠀⠺⠕⠥⠇⠙⠀⠃⠑⠀⠥⠎⠑⠇⠑⠎⠎⠲,1
 Unit 17 Reading Workout ATOS 6.5,"This is why people still use the expression ""rule of thumb"" to this day.",⠠⠹⠀⠊⠎⠀⠱⠽⠀⠏⠀⠌⠀⠥⠎⠑⠀⠮⠀⠑⠭⠏⠗⠑⠎⠨⠝⠀⠦⠗⠥⠇⠑⠀⠷⠀⠹⠥⠍⠃⠴⠀⠞⠕⠀⠹⠀⠐⠙⠲,2
-Unit 18 Less Common Math Symbols [UEB Appendix 3],±,⠸⠖,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],±,⠸⠖,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$\pm$,⠸⠖,2
 Unit 18 Less Common Math Symbols [UEB Appendix 3],:,⠒,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],x = ±8,⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],$x = \pm8$,⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],x = ±8,⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$x = \pm8$,⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓,2
 Unit 18 Less Common Math Symbols [UEB Appendix 3],x:y,⠭⠰⠒⠽,2
 Unit 18 Less Common Math Symbols [UEB Appendix 3],x:y,⠭⠒⠽,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],≠,⠐⠶⠈⠱,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],≤,⠸⠈⠣,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],≥,⠸⠈⠜,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],⊥,⠼⠤,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],∥,⠼⠇,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],≅,⠐⠸⠔,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],≠,⠐⠶⠈⠱,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$\neq$,⠐⠶⠈⠱,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],≤,⠸⠈⠣,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$\leq$,⠸⠈⠣,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],≥,⠸⠈⠜,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$\geq$,⠸⠈⠜,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],⊥,⠼⠤,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$\perp$,⠼⠤,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],∥,⠼⠇,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$\parallel$,⠼⠇,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],≅,⠐⠸⠔,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$\cong$,⠐⠸⠔,2
 Unit 18 Less Common Math Symbols [UEB Appendix 3],::,⠒⠒,1
 Unit 18 Less Common Math Symbols [UEB Appendix 3],a ≠ b,⠁⠀⠐⠶⠈⠱⠀⠰⠃,2
 Unit 18 Less Common Math Symbols [UEB Appendix 3],$a \neq b$,⠁⠀⠐⠶⠈⠱⠀⠰⠃,2
-Unit 18 Less Common Math Symbols [UEB Appendix 3],x ≤ 10,⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],$x \leq 10$,⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],x ≥ 2,⠰⠭⠀⠸⠈⠜⠀⠼⠃,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],$x \geq 2$,⠰⠭⠀⠸⠈⠜⠀⠼⠃,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],x ≤ 10,⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$x \leq 10$,⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],x ≥ 2,⠰⠭⠀⠸⠈⠜⠀⠼⠃,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$x \geq 2$,⠰⠭⠀⠸⠈⠜⠀⠼⠃,2
 Unit 18 Less Common Math Symbols [UEB Appendix 3],line m ∥ line n,⠇⠔⠑⠀⠰⠍⠀⠼⠇⠀⠇⠔⠑⠀⠰⠝,2
-Unit 18 Less Common Math Symbols [UEB Appendix 3],EF ⊥ EG,⠠⠠⠑⠋⠀⠼⠤⠀⠠⠠⠑⠛,1
-Unit 18 Less Common Math Symbols [UEB Appendix 3],∠L ≅ ∠M,⠸⠪⠠⠇⠀⠐⠸⠔⠀⠸⠪⠠⠍,1
+Unit 18 Less Common Math Symbols [UEB Appendix 3],EF ⊥ EG,⠠⠠⠑⠋⠀⠼⠤⠀⠠⠠⠑⠛,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$EF \perp EG$,⠠⠠⠑⠋⠀⠼⠤⠀⠠⠠⠑⠛,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],∠L ≅ ∠M,⠸⠪⠠⠇⠀⠐⠸⠔⠀⠸⠪⠠⠍,2
+Unit 18 Less Common Math Symbols [UEB Appendix 3],$\angle L \cong \angle M$,⠸⠪⠠⠇⠀⠐⠸⠔⠀⠸⠪⠠⠍,2
 Unit 18 Less Common Math Symbols Practice,x+1 = ±5,⠭⠐⠖⠼⠁⠀⠐⠶⠀⠸⠖⠼⠑,2
 Unit 18 Less Common Math Symbols Practice,$x+1 = \pm5$,⠭⠐⠖⠼⠁⠀⠐⠶⠀⠸⠖⠼⠑,2
 Unit 18 Less Common Math Symbols Practice,-7 ≥ -8,⠐⠤⠼⠛⠀⠸⠈⠜⠀⠐⠤⠼⠓,2
+Unit 18 Less Common Math Symbols Practice,$-7 \geq -8$,⠐⠤⠼⠛⠀⠸⠈⠜⠀⠐⠤⠼⠓,2
 Unit 18 Less Common Math Symbols Practice,- 5 ≤ 5,⠐⠤⠼⠑⠀⠸⠈⠣⠀⠼⠑,2
 Unit 18 Less Common Math Symbols Practice,x:y,⠭⠰⠒⠽,2
 Unit 18 Less Common Math Symbols Practice,x:y,⠭⠒⠽,1
-Unit 18 Less Common Math Symbols Practice,HI ∥ JK,⠠⠠⠓⠊⠀⠼⠇⠀⠠⠠⠚⠅,1
+Unit 18 Less Common Math Symbols Practice,HI ∥ JK,⠠⠠⠓⠊⠀⠼⠇⠀⠠⠠⠚⠅,2
+Unit 18 Less Common Math Symbols Practice,$HI \parallel JK$,⠠⠠⠓⠊⠀⠼⠇⠀⠠⠠⠚⠅,2
 Unit 18 Less Common Math Symbols Practice,Line Q ⊥ R,⠠⠇⠔⠑⠀⠰⠠⠟⠀⠼⠤⠀⠰⠠⠗,2
+Unit 18 Less Common Math Symbols Practice,Line $Q \perp R$,⠠⠇⠔⠑⠀⠰⠠⠟⠀⠼⠤⠀⠰⠠⠗,2
 Unit 18 Less Common Math Symbols Practice,if 3:8 :: 12:r,⠊⠋⠀⠼⠉⠒⠼⠓⠀⠒⠒⠀⠼⠁⠃⠒⠗,1
-Unit 18 Less Common Math Symbols Practice,∠AXD ≅ ∠DXB,⠸⠪⠠⠠⠁⠭⠙⠀⠐⠸⠔⠀⠸⠪⠠⠠⠙⠭⠃,1
-Unit 18 Less Common Math Symbols Practice,3²≠6,⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋,1
-Unit 18 Less Common Math Symbols Practice,${3}^{2}\neq 6$,⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋,1
+Unit 18 Less Common Math Symbols Practice,∠AXD ≅ ∠DXB,⠸⠪⠠⠠⠁⠭⠙⠀⠐⠸⠔⠀⠸⠪⠠⠠⠙⠭⠃,2
+Unit 18 Less Common Math Symbols Practice,$\angle AXD \cong \angle DXB$,⠸⠪⠠⠠⠁⠭⠙⠀⠐⠸⠔⠀⠸⠪⠠⠠⠙⠭⠃,2
+Unit 18 Less Common Math Symbols Practice,3²≠6,⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋,2
+Unit 18 Less Common Math Symbols Practice,${3}^{2}\neq 6$,⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋,2
 "Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",©,⠘⠉,1
 "Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",™,⠘⠞,1
 "Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",®,⠘⠗,1
@@ -1300,8 +1334,8 @@ Unit 19 Less Common Punctuation Practice,"Call Mom"" Sis"" Granny",⠠⠉⠁⠇�
 Unit 19 Less Common Punctuation Practice,GreenJeans™,⠠⠛⠗⠑⠢⠠⠚⠂⠝⠎⠘⠞,2
 Unit 19 Less Common Punctuation Practice,Coocoo Cocoa® Mix,⠠⠉⠕⠕⠉⠕⠕⠀⠠⠉⠕⠉⠕⠁⠘⠗⠀⠠⠍⠊⠭,1
 Unit 19 Less Common Punctuation Practice,I met my fiancé in the café.,⠠⠊⠀⠍⠑⠞⠀⠍⠽⠀⠋⠊⠁⠝⠉⠘⠌⠑⠀⠔⠀⠮⠀⠉⠁⠋⠘⠌⠑⠲,2
-Unit 19 Less Common Punctuation Practice,C = 100,⠰⠠⠉⠀⠐⠶⠀⠼⠁⠚⠚,1
-Unit 19 Less Common Punctuation Practice,$C = 100$,⠰⠠⠉⠀⠐⠶⠀⠼⠁⠚⠚,1
+Unit 19 Less Common Punctuation Practice,C = 100,⠰⠠⠉⠀⠐⠶⠀⠼⠁⠚⠚,2
+Unit 19 Less Common Punctuation Practice,$C = 100$,⠰⠠⠉⠀⠐⠶⠀⠼⠁⠚⠚,2
 Brain Boost Reading Workout 1,"In 4th grade, I had an assignment to recount the Declaration of Independence.",⠠⠔⠀⠼⠙⠞⠓⠀⠛⠗⠁⠙⠑⠂⠀⠠⠊⠀⠸⠓⠀⠁⠝⠀⠁⠎⠎⠊⠛⠝⠰⠞⠀⠞⠕⠀⠗⠑⠉⠨⠞⠀⠮⠀⠠⠙⠑⠉⠇⠜⠁⠰⠝⠀⠷⠀⠠⠔⠙⠑⠏⠢⠙⠰⠑⠲,2
 Brain Boost Reading Workout 1,"In 4th grade, I had an assignment to recount the Declaration of Independence.",⠠⠊⠝⠀⠼⠙⠞⠓⠀⠛⠗⠁⠙⠑⠂⠀⠠⠊⠀⠓⠁⠙⠀⠁⠝⠀⠁⠎⠎⠊⠛⠝⠍⠑⠝⠞⠀⠞⠕⠀⠗⠑⠉⠕⠥⠝⠞⠀⠞⠓⠑⠀⠠⠙⠑⠉⠇⠁⠗⠁⠞⠊⠕⠝⠀⠕⠋⠀⠠⠊⠝⠙⠑⠏⠑⠝⠙⠑⠝⠉⠑⠲,1
 Brain Boost Reading Workout 1,"My good friend, Randy, and I were partners.",⠠⠍⠽⠀⠛⠙⠀⠋⠗⠂⠀⠠⠗⠯⠽⠂⠀⠯⠀⠠⠊⠀⠶⠀⠐⠏⠝⠻⠎⠲,2
@@ -7343,7 +7377,7 @@ LIST 12B,maximally,⠍⠁⠭⠊⠍⠁⠇⠇⠽,1
 12th Grade Writing Dictation Assessment,"To find the perimeter, you would multiply the length times two, then the width times two, and then add those two sums together.",⠠⠞⠕⠀⠋⠔⠙⠀⠮⠀⠏⠻⠊⠍⠑⠞⠻⠂⠀⠽⠀⠺⠙⠀⠍⠥⠇⠞⠊⠏⠇⠽⠀⠮⠀⠇⠢⠛⠹⠀⠐⠞⠎⠀⠞⠺⠕⠂⠀⠮⠝⠀⠮⠀⠺⠊⠙⠹⠀⠐⠞⠎⠀⠞⠺⠕⠂⠀⠯⠀⠮⠝⠀⠁⠙⠙⠀⠘⠹⠀⠞⠺⠕⠀⠎⠥⠍⠎⠀⠞⠛⠗⠲,2
 12th Grade Writing Dictation Assessment,"To find the perimeter, you would multiply the length times two, then the width times two, and then add those two sums together.",⠠⠞⠕⠀⠋⠊⠝⠙⠀⠞⠓⠑⠀⠏⠑⠗⠊⠍⠑⠞⠑⠗⠂⠀⠽⠕⠥⠀⠺⠕⠥⠇⠙⠀⠍⠥⠇⠞⠊⠏⠇⠽⠀⠞⠓⠑⠀⠇⠑⠝⠛⠞⠓⠀⠞⠊⠍⠑⠎⠀⠞⠺⠕⠂⠀⠞⠓⠑⠝⠀⠞⠓⠑⠀⠺⠊⠙⠞⠓⠀⠞⠊⠍⠑⠎⠀⠞⠺⠕⠂⠀⠁⠝⠙⠀⠞⠓⠑⠝⠀⠁⠙⠙⠀⠞⠓⠕⠎⠑⠀⠞⠺⠕⠀⠎⠥⠍⠎⠀⠞⠕⠛⠑⠞⠓⠑⠗⠲,1
 12th Grade Writing Dictation Assessment,10x2+20x2 = 60.,⠼⠁⠚⠐⠦⠼⠃⠐⠖⠼⠃⠚⠐⠦⠼⠃⠀⠐⠶⠀⠼⠋⠚⠲,2
-12th Grade Writing Dictation Assessment,$10x2+20x2 = 60$.,⠼⠁⠚⠐⠦⠼⠃⠐⠖⠼⠃⠚⠐⠦⠼⠃⠀⠐⠶⠀⠼⠋⠚⠲,2
+12th Grade Writing Dictation Assessment,$10\times 2+20\times 2 = 60$.,⠼⠁⠚⠐⠦⠼⠃⠐⠖⠼⠃⠚⠐⠦⠼⠃⠀⠐⠶⠀⠼⠋⠚⠲,2
 12th Grade Writing Dictation Assessment,Real estate agents earn their money from the commission on the sale of a house.,⠠⠗⠂⠇⠀⠑⠌⠁⠞⠑⠀⠁⠛⠢⠞⠎⠀⠑⠜⠝⠀⠸⠮⠀⠍⠐⠕⠽⠀⠋⠀⠮⠀⠉⠕⠍⠍⠊⠎⠨⠝⠀⠕⠝⠀⠮⠀⠎⠁⠇⠑⠀⠷⠀⠁⠀⠓⠳⠎⠑⠲,2
 12th Grade Writing Dictation Assessment,Real estate agents earn their money from the commission on the sale of a house.,⠠⠗⠑⠁⠇⠀⠑⠎⠞⠁⠞⠑⠀⠁⠛⠑⠝⠞⠎⠀⠑⠁⠗⠝⠀⠞⠓⠑⠊⠗⠀⠍⠕⠝⠑⠽⠀⠋⠗⠕⠍⠀⠞⠓⠑⠀⠉⠕⠍⠍⠊⠎⠎⠊⠕⠝⠀⠕⠝⠀⠞⠓⠑⠀⠎⠁⠇⠑⠀⠕⠋⠀⠁⠀⠓⠕⠥⠎⠑⠲,1
 12th Grade Writing Dictation Assessment,The commission is approximately 6% of the price.,⠠⠮⠀⠉⠕⠍⠍⠊⠎⠨⠝⠀⠊⠎⠀⠁⠏⠏⠗⠕⠭⠊⠍⠁⠞⠑⠇⠽⠀⠼⠋⠨⠴⠀⠷⠀⠮⠀⠏⠗⠊⠉⠑⠲,2
@@ -7388,9 +7422,7 @@ Unit 1 UEB Mode Review,$5c = c \times 5$,⠼⠑⠰⠉⠀⠐⠶⠀⠉⠐⠦⠼⠑
 Unit 1 UEB Mode Review,"a = b,\ b = c,\ a = c",⠁⠀⠐⠶⠀⠰⠃⠂⠀⠰⠃⠀⠐⠶⠀⠰⠉⠂⠀⠁⠀⠐⠶⠀⠰⠉,2
 Unit 1 UEB Mode Review,"$a = b,\ b = c,\ a = c$",⠁⠀⠐⠶⠀⠰⠃⠂⠀⠰⠃⠀⠐⠶⠀⠰⠉⠂⠀⠁⠀⠐⠶⠀⠰⠉,2
 Unit 1 UEB Mode Review,a:b,⠁⠰⠒⠃,2
-Unit 1 UEB Mode Review,a:b,⠁⠒⠃,1
 Unit 1 UEB Mode Review,$a:b$,⠁⠰⠒⠃,2
-Unit 1 UEB Mode Review,$a:b$,⠁⠒⠃,1
 Unit 1 UEB Mode Review,"III,\ IV,\ V",⠠⠠⠊⠊⠊⠂⠀⠠⠠⠊⠧⠂⠀⠰⠠⠧,2
 Unit 1 UEB Mode Review,"$III,\ IV,\ V$",⠠⠠⠊⠊⠊⠂⠀⠠⠠⠊⠧⠂⠀⠰⠠⠧,2
 Unit 1 UEB Mode Review,Y2K,⠠⠽⠼⠃⠠⠅,1
@@ -7402,22 +7434,22 @@ Unit 1 Practice: Mode Review,"$(x,y)$",⠐⠣⠰⠭⠂⠀⠰⠽⠐⠜,2
 Unit 1 Practice: Mode Review,a+b=c,⠁⠐⠖⠃⠀⠐⠶⠀⠰⠉,2
 Unit 1 Practice: Mode Review,$a+b=c$,⠁⠐⠖⠃⠀⠐⠶⠀⠰⠉,2
 Unit 1 Practice: Mode Review,Room 9b,⠠⠗⠕⠕⠍⠀⠼⠊⠰⠃,2
-Unit 2 Subscript and Superscript: Level Change Indicators,9²,⠼⠊⠔⠼⠃,1
-Unit 2 Subscript and Superscript: Level Change Indicators,$9^{2}$,⠼⠊⠔⠼⠃,1
+Unit 2 Subscript and Superscript: Level Change Indicators,9²,⠼⠊⠔⠼⠃,2
+Unit 2 Subscript and Superscript: Level Change Indicators,$9^{2}$,⠼⠊⠔⠼⠃,2
 Unit 2 Subscript and Superscript: Level Change Indicators,Vitamin B₃,⠠⠧⠊⠞⠁⠍⠔⠀⠠⠃⠰⠢⠼⠉,2
 Unit 2 Subscript and Superscript: Level Change Indicators,Vitamin $B_{3}$,⠠⠧⠊⠞⠁⠍⠔⠀⠠⠃⠰⠢⠼⠉,2
-Unit 2 Subscript and Superscript: Level Change Indicators,x² + yz,⠭⠰⠔⠼⠃⠐⠖⠽⠵,1
-Unit 2 Subscript and Superscript: Level Change Indicators,$x^{2} + yz$,⠭⠰⠔⠼⠃⠐⠖⠽⠵,1
+Unit 2 Subscript and Superscript: Level Change Indicators,x² + yz,⠭⠰⠔⠼⠃⠐⠖⠽⠵,2
+Unit 2 Subscript and Superscript: Level Change Indicators,$x^{2} + yz$,⠭⠰⠔⠼⠃⠐⠖⠽⠵,2
 Unit 2 Subscript and Superscript: Level Change Indicators,x^{2 + y}z,⠭⠰⠔⠰⠣⠼⠃⠐⠖⠽⠜⠵,2
 Unit 2 Subscript and Superscript: Level Change Indicators,$x^{2 + y}z$,⠭⠰⠔⠰⠣⠼⠃⠐⠖⠽⠜⠵,2
-Unit 2 Subscript and Superscript: Level Change Indicators,x^{2+y}z,⠰⠰⠭⠔⠣⠼⠃⠐⠖⠽⠜⠵,1
-Unit 2 Subscript and Superscript: Level Change Indicators,$x^{2+y}z$,⠰⠰⠭⠔⠣⠼⠃⠐⠖⠽⠜⠵,1
+Unit 2 Subscript and Superscript: Level Change Indicators,x^{2+y}z,⠰⠰⠭⠔⠣⠼⠃⠐⠖⠽⠜⠵,2
+Unit 2 Subscript and Superscript: Level Change Indicators,$x^{2+y}z$,⠰⠰⠭⠔⠣⠼⠃⠐⠖⠽⠜⠵,2
 Unit 2 Subscript and Superscript: Level Change Indicators,2 + n^{2 + m},⠼⠃⠐⠖⠝⠔⠣⠼⠃⠐⠖⠍⠜,2
 Unit 2 Subscript and Superscript: Level Change Indicators,$2 + n^{2 + m}$,⠼⠃⠐⠖⠝⠔⠣⠼⠃⠐⠖⠍⠜,2
-Unit 2 Subscript and Superscript: Level Change Indicators,n^{m},⠝⠰⠔⠍,1
-Unit 2 Subscript and Superscript: Level Change Indicators,$n^{m}$,⠝⠰⠔⠍,1
-Unit 2 Subscript and Superscript: Level Change Indicators,n^{- m},⠰⠰⠝⠔⠣⠐⠤⠍⠜,1
-Unit 2 Subscript and Superscript: Level Change Indicators,$n^{- m}$,⠰⠰⠝⠔⠣⠐⠤⠍⠜,1
+Unit 2 Subscript and Superscript: Level Change Indicators,n^{m},⠝⠰⠔⠍,2
+Unit 2 Subscript and Superscript: Level Change Indicators,$n^{m}$,⠝⠰⠔⠍,2
+Unit 2 Subscript and Superscript: Level Change Indicators,n^{- m},⠰⠰⠝⠔⠣⠐⠤⠍⠜,2
+Unit 2 Subscript and Superscript: Level Change Indicators,$n^{- m}$,⠰⠰⠝⠔⠣⠐⠤⠍⠜,2
 Unit 2 Subscript and Superscript: Level Change Indicators,⁻5+⁻3,⠰⠔⠐⠤⠼⠑⠐⠖⠔⠐⠤⠼⠉,2
 Unit 2 Subscript and Superscript: Level Change Indicators,$^{-}5+^{-}3$,⠰⠔⠐⠤⠼⠑⠐⠖⠔⠐⠤⠼⠉,2
 Unit 2 Subscript and Superscript: Level Change Indicators,x_{y_{z}},⠰⠰⠭⠢⠣⠽⠢⠵⠜,2
@@ -7425,16 +7457,16 @@ Unit 2 Subscript and Superscript: Level Change Indicators,$x_{y_{z}}$,⠰⠰⠭�
 Unit 2 Subscript and Superscript: Level Change Indicators,5^{y^{z}},⠼⠑⠔⠣⠽⠔⠵⠜,2
 Unit 2 Subscript and Superscript: Level Change Indicators,$5^{y^{z}}$,⠼⠑⠔⠣⠽⠔⠵⠜,2
 Unit 2 Subscript and Superscript: Level Change Indicators,1st 2nd 3rd 4th,⠼⠁⠎⠞⠀⠼⠃⠝⠙⠀⠼⠉⠗⠙⠀⠼⠙⠞⠓,1
-Unit 2 Subscript and Superscript: Level Change Indicators,x_{z}^{y},⠭⠰⠢⠵⠰⠔⠽,1
-Unit 2 Subscript and Superscript: Level Change Indicators,$x_{z}^{y}$,⠭⠰⠢⠵⠰⠔⠽,1
+Unit 2 Subscript and Superscript: Level Change Indicators,x_{z}^{y},⠭⠰⠢⠵⠰⠔⠽,2
+Unit 2 Subscript and Superscript: Level Change Indicators,$x_{z}^{y}$,⠭⠰⠢⠵⠰⠔⠽,2
 Unit 2 Practice: Level Change Indicators,{x}^{a+2},⠭⠰⠔⠰⠣⠁⠐⠖⠼⠃⠜,2
 Unit 2 Practice: Level Change Indicators,${x}^{a+2}$,⠭⠰⠔⠰⠣⠁⠐⠖⠼⠃⠜,2
 Unit 2 Practice: Level Change Indicators,{x}^{{y}^{z}},⠰⠰⠭⠔⠣⠽⠔⠵⠜,2
 Unit 2 Practice: Level Change Indicators,${x}^{{y}^{z}}$,⠰⠰⠭⠔⠣⠽⠔⠵⠜,2
-Unit 3 Complex Fractions,¼,⠼⠁⠌⠙,1
-Unit 3 Complex Fractions,$\frac{1}{4}$,⠼⠁⠌⠙,1
-Unit 3 Complex Fractions,1¼,⠼⠁⠼⠁⠌⠙,1
-Unit 3 Complex Fractions,$1\frac{1}{4}$,⠼⠁⠼⠁⠌⠙,1
+Unit 3 Complex Fractions,¼,⠼⠁⠌⠙,2
+Unit 3 Complex Fractions,$\frac{1}{4}$,⠼⠁⠌⠙,2
+Unit 3 Complex Fractions,1¼,⠼⠁⠼⠁⠌⠙,2
+Unit 3 Complex Fractions,$1\frac{1}{4}$,⠼⠁⠼⠁⠌⠙,2
 Unit 3 Complex Fractions,5 = \ \frac{2}{x},⠼⠑⠀⠐⠶⠀⠰⠷⠼⠃⠨⠌⠭⠾,2
 Unit 3 Complex Fractions,$5 = \ \frac{2}{x}$,⠼⠑⠀⠐⠶⠀⠰⠷⠼⠃⠨⠌⠭⠾,2
 Unit 3 Complex Fractions,\frac{a + b}{c},⠰⠷⠁⠐⠖⠃⠨⠌⠉⠰⠾,2
@@ -7449,8 +7481,8 @@ Unit 3 Complex Fractions,\frac{24x³y²}{32xy⁴},⠰⠷⠼⠃⠙⠭⠔⠼⠉⠽
 Unit 3 Complex Fractions,$\frac{24x^{3}y^{2}}{32xy^{4}}$,⠰⠷⠼⠃⠙⠭⠔⠼⠉⠽⠔⠼⠃⠨⠌⠼⠉⠃⠭⠽⠔⠼⠙⠾,2
 Unit 3 Complex Fractions,\frac{12}{20\%} = \frac{x}{100\%},⠰⠷⠼⠁⠃⠨⠌⠼⠃⠚⠨⠴⠾⠀⠐⠶⠀⠰⠷⠭⠨⠌⠼⠁⠚⠚⠨⠴⠾,2
 Unit 3 Complex Fractions,$\frac{12}{20\%} = \frac{x}{100\%}$,⠰⠷⠼⠁⠃⠨⠌⠼⠃⠚⠨⠴⠾⠀⠐⠶⠀⠰⠷⠭⠨⠌⠼⠁⠚⠚⠨⠴⠾,2
-Unit 3 Complex Fractions,"\frac{2,500mL}{500L} = 1,250mL",⠰⠷⠼⠃⠂⠑⠚⠚⠍⠠⠇⠨⠌⠼⠑⠚⠚⠠⠇⠾⠀⠐⠶⠀⠼⠁⠂⠃⠑⠚⠍⠠⠇,1
-Unit 3 Complex Fractions,"$\frac{2,500mL}{500L} = 1,250mL$",⠰⠷⠼⠃⠂⠑⠚⠚⠍⠠⠇⠨⠌⠼⠑⠚⠚⠠⠇⠾⠀⠐⠶⠀⠼⠁⠂⠃⠑⠚⠍⠠⠇,1
+Unit 3 Complex Fractions,"\frac{2,500mL}{500L} = 1,250mL",⠰⠷⠼⠃⠂⠑⠚⠚⠍⠠⠇⠨⠌⠼⠑⠚⠚⠠⠇⠾⠀⠐⠶⠀⠼⠁⠂⠃⠑⠚⠍⠠⠇,2
+Unit 3 Complex Fractions,"$\frac{2,500mL}{500L} = 1,250mL$",⠰⠷⠼⠃⠂⠑⠚⠚⠍⠠⠇⠨⠌⠼⠑⠚⠚⠠⠇⠾⠀⠐⠶⠀⠼⠁⠂⠃⠑⠚⠍⠠⠇,2
 Unit 3 Complex Fractions,\frac{distance}{rate} = time,⠰⠷⠙⠊⠌⠨⠑⠨⠌⠗⠁⠞⠑⠰⠾⠀⠐⠶⠀⠐⠞,2
 Unit 3 Complex Fractions,$\frac{distance}{rate} = time$,⠰⠷⠙⠊⠌⠨⠑⠨⠌⠗⠁⠞⠑⠰⠾⠀⠐⠶⠀⠐⠞,2
 Unit 3 Practice: Complex Fractions,\frac{x}{y+z},⠰⠷⠭⠨⠌⠽⠐⠖⠵⠰⠾,2
@@ -7461,14 +7493,14 @@ Unit 4 Roots and Radicals,2\sqrt{64},⠼⠃⠩⠼⠋⠙⠬,2
 Unit 4 Roots and Radicals,$2\sqrt{64}$,⠼⠃⠩⠼⠋⠙⠬,2
 Unit 4 Roots and Radicals,- \sqrt{12} + 2,⠐⠤⠰⠩⠼⠁⠃⠬⠐⠖⠼⠃,2
 Unit 4 Roots and Radicals,$- \sqrt{12} + 2$,⠐⠤⠰⠩⠼⠁⠃⠬⠐⠖⠼⠃,2
-Unit 4 Roots and Radicals,\sqrt{x + y},⠰⠰⠩⠭⠐⠖⠽⠬,1
-Unit 4 Roots and Radicals,$\sqrt{x + y}$,⠰⠰⠩⠭⠐⠖⠽⠬,1
-Unit 4 Roots and Radicals,\sqrt{x} + y,⠰⠰⠩⠭⠬⠐⠖⠽,1
-Unit 4 Roots and Radicals,$\sqrt{x} + y$,⠰⠰⠩⠭⠬⠐⠖⠽,1
-Unit 4 Roots and Radicals,\sqrt[3]{5x},⠰⠰⠩⠔⠼⠉⠼⠑⠭⠬,1
-Unit 4 Roots and Radicals,$\sqrt[3]{5x}$,⠰⠰⠩⠔⠼⠉⠼⠑⠭⠬,1
-Unit 4 Roots and Radicals,\sqrt[5]{3}y,⠰⠰⠩⠔⠼⠑⠼⠉⠬⠽,1
-Unit 4 Roots and Radicals,$\sqrt[5]{3}y$,⠰⠰⠩⠔⠼⠑⠼⠉⠬⠽,1
+Unit 4 Roots and Radicals,\sqrt{x + y},⠰⠰⠩⠭⠐⠖⠽⠬,2
+Unit 4 Roots and Radicals,$\sqrt{x + y}$,⠰⠰⠩⠭⠐⠖⠽⠬,2
+Unit 4 Roots and Radicals,\sqrt{x} + y,⠰⠰⠩⠭⠬⠐⠖⠽,2
+Unit 4 Roots and Radicals,$\sqrt{x} + y$,⠰⠰⠩⠭⠬⠐⠖⠽,2
+Unit 4 Roots and Radicals,\sqrt[3]{5x},⠰⠰⠩⠔⠼⠉⠼⠑⠭⠬,2
+Unit 4 Roots and Radicals,$\sqrt[3]{5x}$,⠰⠰⠩⠔⠼⠉⠼⠑⠭⠬,2
+Unit 4 Roots and Radicals,\sqrt[5]{3}y,⠰⠰⠩⠔⠼⠑⠼⠉⠬⠽,2
+Unit 4 Roots and Radicals,$\sqrt[5]{3}y$,⠰⠰⠩⠔⠼⠑⠼⠉⠬⠽,2
 Unit 4 Roots and Radicals,5\sqrt{3y²},⠼⠑⠩⠼⠉⠽⠔⠼⠃⠬,2
 Unit 4 Roots and Radicals,$5\sqrt{3y^{2}}$,⠼⠑⠩⠼⠉⠽⠔⠼⠃⠬,2
 Unit 4 Roots and Radicals,x^{\sqrt{5}},⠰⠰⠭⠔⠩⠼⠑⠬,2
@@ -7477,14 +7509,16 @@ Unit 4 Roots and Radicals,\sqrt{a² + b²},⠰⠰⠩⠁⠔⠼⠃⠐⠖⠃⠔⠼�
 Unit 4 Roots and Radicals,$\sqrt{a^{2} + b^{2}}$,⠰⠰⠩⠁⠔⠼⠃⠐⠖⠃⠔⠼⠃⠬,2
 Unit 4 Roots and Radicals,\sqrt{\frac{4}{5}},⠰⠩⠼⠙⠌⠑⠬,2
 Unit 4 Roots and Radicals,$\sqrt{\frac{4}{5}}$,⠰⠩⠼⠙⠌⠑⠬,2
-Unit 4 Roots and Radicals,\frac{4}{\sqrt{32x}},⠰⠷⠼⠙⠨⠌⠩⠼⠉⠃⠭⠬⠾,1
-Unit 4 Roots and Radicals,$\frac{4}{\sqrt{32x}}$,⠰⠷⠼⠙⠨⠌⠩⠼⠉⠃⠭⠬⠾,1
+Unit 4 Roots and Radicals,\frac{4}{\sqrt{32x}},⠰⠷⠼⠙⠨⠌⠩⠼⠉⠃⠭⠬⠾,2
+Unit 4 Roots and Radicals,$\frac{4}{\sqrt{32x}}$,⠰⠷⠼⠙⠨⠌⠩⠼⠉⠃⠭⠬⠾,2
 Unit 4 Roots and Radicals,\frac{\sqrt{x}}{\sqrt{y}}\ = \ \sqrt{\frac{x}{y}},⠰⠰⠰⠷⠩⠭⠬⠨⠌⠩⠽⠬⠾⠀⠐⠶⠀⠩⠷⠭⠨⠌⠽⠾⠬⠰⠄,2
 Unit 4 Roots and Radicals,$\frac{\sqrt{x}}{\sqrt{y}}\ = \ \sqrt{\frac{x}{y}}$,⠰⠰⠰⠷⠩⠭⠬⠨⠌⠩⠽⠬⠾⠀⠐⠶⠀⠩⠷⠭⠨⠌⠽⠾⠬⠰⠄,2
-Unit 4 Roots and Radicals,\sqrt{\sqrt[4]{81} + 19},⠰⠰⠩⠩⠔⠼⠙⠼⠓⠁⠬⠐⠖⠼⠁⠊⠬,1
-Unit 4 Roots and Radicals,$\sqrt{\sqrt[4]{81} + 19}$,⠰⠰⠩⠩⠔⠼⠙⠼⠓⠁⠬⠐⠖⠼⠁⠊⠬,1
+Unit 4 Roots and Radicals,\sqrt{\sqrt[4]{81} + 19},⠰⠰⠩⠩⠔⠼⠙⠼⠓⠁⠬⠐⠖⠼⠁⠊⠬,2
+Unit 4 Roots and Radicals,$\sqrt{\sqrt[4]{81} + 19}$,⠰⠰⠩⠩⠔⠼⠙⠼⠓⠁⠬⠐⠖⠼⠁⠊⠬,2
 Unit 4 Roots and Radicals,√196,⠐⠩⠼⠁⠊⠋,2
+Unit 4 Roots and Radicals,$\sqrt{196}$,⠐⠩⠼⠁⠊⠋,2
 Unit 4 Roots and Radicals,√64 = 8,⠐⠩⠼⠋⠙⠀⠐⠶⠀⠼⠓,2
+Unit 4 Roots and Radicals,$\sqrt{64} = 8$,⠐⠩⠼⠋⠙⠀⠐⠶⠀⠼⠓,2
 Unit 4 Practice: Roots and Radicals,\frac{1}{\sqrt{3.4}},⠰⠷⠼⠁⠨⠌⠩⠼⠉⠲⠙⠬⠾,2
 Unit 4 Practice: Roots and Radicals,$\frac{1}{\sqrt{3.4}}$,⠰⠷⠼⠁⠨⠌⠩⠼⠉⠲⠙⠬⠾,2
 Unit 4 Practice: Roots and Radicals,\sqrt{\frac{1}{2}},⠰⠩⠼⠁⠌⠃⠬,2
@@ -7500,6 +7534,7 @@ Unit 5 Shapes,$\bigtriangleup xyz$,⠰⠫⠼⠉⠱⠭⠽⠵,2
 Unit 5 Shapes,4◯4=8,⠼⠙⠫⠿⠱⠼⠙⠀⠐⠶⠀⠼⠓,2
 Unit 5 Shapes,$4\bigcirc 4=8$,⠼⠙⠫⠿⠱⠼⠙⠀⠐⠶⠀⠼⠓,2
 Unit 5 Shapes,■ and ▩,⠸⠫⠼⠙⠀⠯⠀⠨⠫⠼⠙,2
+Unit 5 Shapes,$\blacksquare$ and ▩,⠸⠫⠼⠙⠀⠯⠀⠨⠫⠼⠙,2
 Unit 5 Shapes,⯃ or ◍,⠸⠫⠼⠓⠀⠕⠗⠀⠨⠫⠿,2
 Unit 5 Shapes,Follow the ☼,⠠⠋⠕⠇⠇⠪⠀⠮⠀⠈⠫⠎⠥⠝,2
 Unit 5 Shapes,4 + \ \ \ \ \ \ = \ □,⠼⠙⠐⠖⠬⠀⠐⠶⠀⠰⠫⠼⠙,2
@@ -7510,15 +7545,15 @@ Unit 5 Shapes,3\sqrt{},⠼⠉⠩⠬⠬,2
 Unit 5 Shapes,$3\sqrt{}$,⠼⠉⠩⠬⠬,2
 Unit 5 Shapes,⊜,⠰⠫⠿⠪⠐⠶,2
 Unit 5 Practice: Shapes,△ XYZ,⠰⠫⠼⠉⠀⠠⠠⠭⠽⠵,2
-Unit 5 Practice: Shapes,$\triangle$ XYZ,⠰⠫⠼⠉⠀⠠⠠⠭⠽⠵,2
+Unit 5 Practice: Shapes,$\triangle XYZ$,⠰⠫⠼⠉⠀⠠⠠⠭⠽⠵,2
 Unit 5 Practice: Shapes,45◯9=5,⠼⠙⠑⠫⠿⠱⠼⠊⠀⠐⠶⠀⠼⠑,2
 Unit 5 Practice: Shapes,$45\bigcirc 9=5$,⠼⠙⠑⠫⠿⠱⠼⠊⠀⠐⠶⠀⠼⠑,2
-Unit 6 Angles and Arrows and Greek Letters,∠,⠸⠪,1
-Unit 6 Angles and Arrows and Greek Letters,$\angle$,⠸⠪,1
+Unit 6 Angles and Arrows and Greek Letters,∠,⠸⠪,2
+Unit 6 Angles and Arrows and Greek Letters,$\angle$,⠸⠪,2
 Unit 6 Angles and Arrows and Greek Letters,∡,⠨⠸⠪,1
 Unit 6 Angles and Arrows and Greek Letters,⦝,⠼⠸⠪,2
-Unit 6 Angles and Arrows and Greek Letters,°,⠘⠚,1
-Unit 6 Angles and Arrows and Greek Letters,$^\circ$,⠘⠚,1
+Unit 6 Angles and Arrows and Greek Letters,°,⠘⠚,2
+Unit 6 Angles and Arrows and Greek Letters,$^\circ$,⠘⠚,2
 Unit 6 Angles and Arrows and Greek Letters,∠5,⠸⠪⠀⠼⠑,2
 Unit 6 Angles and Arrows and Greek Letters,$\angle 5$,⠸⠪⠀⠼⠑,2
 Unit 6 Angles and Arrows and Greek Letters,Measure ∠CDE.,⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠉⠙⠑⠲,2
@@ -7531,12 +7566,12 @@ Unit 6 Angles and Arrows and Greek Letters,⨀P<⨀Q,⠰⠫⠿⠱⠠⠏⠀⠈⠣
 Unit 6 Angles and Arrows and Greek Letters,$\bigodot P<\bigodot Q$,⠰⠫⠿⠱⠠⠏⠀⠈⠣⠀⠰⠫⠿⠱⠠⠟,2
 Unit 6 Angles and Arrows and Greek Letters,∠B & ∠D are corresponding angles,⠸⠪⠠⠃⠀⠈⠯⠀⠸⠪⠠⠙⠀⠜⠑⠀⠉⠕⠗⠗⠑⠎⠏⠕⠝⠙⠬⠀⠁⠝⠛⠇⠑⠎,2
 Unit 6 Angles and Arrows and Greek Letters,$\angle B$ & $\angle D$ are corresponding angles,⠸⠪⠠⠃⠀⠈⠯⠀⠸⠪⠠⠙⠀⠜⠑⠀⠉⠕⠗⠗⠑⠎⠏⠕⠝⠙⠬⠀⠁⠝⠛⠇⠑⠎,2
-Unit 6 Angles and Arrows and Greek Letters,→,⠳⠕,1
-Unit 6 Angles and Arrows and Greek Letters,$\rightarrow$,⠳⠕,1
-Unit 6 Angles and Arrows and Greek Letters,←,⠳⠪,1
-Unit 6 Angles and Arrows and Greek Letters,$\leftarrow$,⠳⠪,1
-Unit 6 Angles and Arrows and Greek Letters,↔,⠳⠺⠗⠕,1
-Unit 6 Angles and Arrows and Greek Letters,$\leftrightarrow$,⠳⠺⠗⠕,1
+Unit 6 Angles and Arrows and Greek Letters,→,⠳⠕,2
+Unit 6 Angles and Arrows and Greek Letters,$\rightarrow$,⠳⠕,2
+Unit 6 Angles and Arrows and Greek Letters,←,⠳⠪,2
+Unit 6 Angles and Arrows and Greek Letters,$\leftarrow$,⠳⠪,2
+Unit 6 Angles and Arrows and Greek Letters,↔,⠳⠺⠗⠕,2
+Unit 6 Angles and Arrows and Greek Letters,$\leftrightarrow$,⠳⠺⠗⠕,2
 Unit 6 Angles and Arrows and Greek Letters,⇀,⠳⠈⠗⠕,1
 Unit 6 Angles and Arrows and Greek Letters,A→B,⠠⠁⠀⠰⠳⠕⠀⠰⠠⠃,2
 Unit 6 Angles and Arrows and Greek Letters,$A\rightarrow B$,⠠⠁⠀⠰⠳⠕⠀⠰⠠⠃,2
@@ -7545,81 +7580,98 @@ Unit 6 Angles and Arrows and Greek Letters,$a\rightarrow b\leftrightarrow c\left
 Unit 6 Angles and Arrows and Greek Letters,(x²-1)↔(x+1)(x+1),⠐⠣⠭⠰⠔⠼⠃⠐⠤⠼⠁⠐⠜⠀⠰⠳⠺⠗⠕⠀⠐⠣⠭⠐⠖⠼⠁⠐⠜⠐⠣⠭⠐⠖⠼⠁⠐⠜,2
 Unit 6 Angles and Arrows and Greek Letters,$({x}^{2}-1)\leftrightarrow (x+1)(x+1)$,⠐⠣⠭⠰⠔⠼⠃⠐⠤⠼⠁⠐⠜⠀⠰⠳⠺⠗⠕⠀⠐⠣⠭⠐⠖⠼⠁⠐⠜⠐⠣⠭⠐⠖⠼⠁⠐⠜,2
 Unit 6 Angles and Arrows and Greek Letters,⇢,⠰⠳⠂⠂⠕,2
+Unit 6 Angles and Arrows and Greek Letters,$\dashrightarrow$,⠰⠳⠂⠂⠕,2
 Unit 6 Angles and Arrows and Greek Letters,⟹,⠰⠳⠶⠶⠶⠕,2
+Unit 6 Angles and Arrows and Greek Letters,$\Longrightarrow$,⠰⠳⠶⠶⠶⠕,2
 Unit 6 Angles and Arrows and Greek Letters,⟶,⠰⠳⠒⠒⠒⠒⠒⠒⠕,2
+Unit 6 Angles and Arrows and Greek Letters,$\longrightarrow$,⠰⠳⠒⠒⠒⠒⠒⠒⠕,2
 Unit 6 Angles and Arrows and Greek Letters,"{a, α, b, β}",⠸⠣⠁⠂⠀⠨⠁⠂⠀⠰⠃⠂⠀⠨⠃⠸⠜,2
-Unit 6 Angles and Arrows and Greek Letters,α,⠨⠁,1
+Unit 6 Angles and Arrows and Greek Letters,α,⠨⠁,2
+Unit 6 Angles and Arrows and Greek Letters,$\alpha$,⠨⠁,2
 Unit 6 Angles and Arrows and Greek Letters,Α,⠠⠨⠁,1
-Unit 6 Angles and Arrows and Greek Letters,β,⠨⠃,1
+Unit 6 Angles and Arrows and Greek Letters,β,⠨⠃,2
+Unit 6 Angles and Arrows and Greek Letters,$\beta$,⠨⠃,2
 Unit 6 Angles and Arrows and Greek Letters,Β,⠠⠨⠃,1
-Unit 6 Angles and Arrows and Greek Letters,γ,⠨⠛,1
+Unit 6 Angles and Arrows and Greek Letters,γ,⠨⠛,2
+Unit 6 Angles and Arrows and Greek Letters,$\gamma$,⠨⠛,2
 Unit 6 Angles and Arrows and Greek Letters,Γ,⠠⠨⠛,1
-Unit 6 Angles and Arrows and Greek Letters,δ,⠨⠙,1
-Unit 6 Angles and Arrows and Greek Letters,Δ,⠠⠨⠙,1
+Unit 6 Angles and Arrows and Greek Letters,δ,⠨⠙,2
+Unit 6 Angles and Arrows and Greek Letters,$\delta$,⠨⠙,2
+Unit 6 Angles and Arrows and Greek Letters,Δ,⠠⠨⠙,2
+Unit 6 Angles and Arrows and Greek Letters,$\Delta$,⠠⠨⠙,2
 Unit 6 Angles and Arrows and Greek Letters,ε,⠨⠑,1
 Unit 6 Angles and Arrows and Greek Letters,Ε,⠠⠨⠑,1
-Unit 6 Angles and Arrows and Greek Letters,θ,⠨⠹,1
+Unit 6 Angles and Arrows and Greek Letters,θ,⠨⠹,2
+Unit 6 Angles and Arrows and Greek Letters,$\theta$,⠨⠹,2
 Unit 6 Angles and Arrows and Greek Letters,Θ,⠠⠨⠹,1
-Unit 6 Angles and Arrows and Greek Letters,λ,⠨⠇,1
+Unit 6 Angles and Arrows and Greek Letters,λ,⠨⠇,2
+Unit 6 Angles and Arrows and Greek Letters,$\lambda$,⠨⠇,2
 Unit 6 Angles and Arrows and Greek Letters,Λ,⠠⠨⠇,1
-Unit 6 Angles and Arrows and Greek Letters,μ,⠨⠍,1
+Unit 6 Angles and Arrows and Greek Letters,μ,⠨⠍,2
+Unit 6 Angles and Arrows and Greek Letters,$\mu$,⠨⠍,2
 Unit 6 Angles and Arrows and Greek Letters,Μ,⠠⠨⠍,1
 Unit 6 Angles and Arrows and Greek Letters,ν,⠨⠝,1
 Unit 6 Angles and Arrows and Greek Letters,Ν,⠠⠨⠝,1
-Unit 6 Angles and Arrows and Greek Letters,π,⠨⠏,1
-Unit 6 Angles and Arrows and Greek Letters,$\pi$,⠨⠏,1
+Unit 6 Angles and Arrows and Greek Letters,π,⠨⠏,2
+Unit 6 Angles and Arrows and Greek Letters,$\pi$,⠨⠏,2
 Unit 6 Angles and Arrows and Greek Letters,Π,⠠⠨⠏,1
 Unit 6 Angles and Arrows and Greek Letters,ρ,⠨⠗,1
 Unit 6 Angles and Arrows and Greek Letters,Ρ,⠠⠨⠗,1
-Unit 6 Angles and Arrows and Greek Letters,σ,⠨⠎,1
+Unit 6 Angles and Arrows and Greek Letters,σ,⠨⠎,2
+Unit 6 Angles and Arrows and Greek Letters,$\sigma$,⠨⠎,2
 Unit 6 Angles and Arrows and Greek Letters,Σ,⠠⠠⠨⠎,2
-Unit 6 Angles and Arrows and Greek Letters,φ,⠨⠋,1
+Unit 6 Angles and Arrows and Greek Letters,$\Sigma$,⠠⠠⠨⠎,2
+Unit 6 Angles and Arrows and Greek Letters,φ,⠨⠋,2
+Unit 6 Angles and Arrows and Greek Letters,$\phi$,⠨⠋,2
 Unit 6 Angles and Arrows and Greek Letters,Φ,⠠⠨⠋,1
-Unit 6 Angles and Arrows and Greek Letters,ω,⠨⠺,1
+Unit 6 Angles and Arrows and Greek Letters,ω,⠨⠺,2
+Unit 6 Angles and Arrows and Greek Letters,$\omega$,⠨⠺,2
 Unit 6 Angles and Arrows and Greek Letters,Ω,⠠⠨⠺,1
 Unit 6 Angles and Arrows and Greek Letters,πrad=180°,⠨⠏⠀⠗⠁⠙⠀⠐⠶⠀⠼⠁⠓⠚⠘⠚,2
 Unit 6 Angles and Arrows and Greek Letters,$\pi rad={180}^\circ$,⠨⠏⠀⠗⠁⠙⠀⠐⠶⠀⠼⠁⠓⠚⠘⠚,2
-Unit 6 Angles and Arrows and Greek Letters,r=\sqrt{\frac{a}{π}},⠰⠗⠀⠐⠶⠀⠰⠰⠩⠷⠁⠨⠌⠨⠏⠾⠬,1
-Unit 6 Angles and Arrows and Greek Letters,$r=\sqrt{\frac{a}{\pi }}$,⠰⠗⠀⠐⠶⠀⠰⠰⠩⠷⠁⠨⠌⠨⠏⠾⠬,1
-Unit 6 Angles and Arrows and Greek Letters,A=πr²,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,1
-Unit 6 Angles and Arrows and Greek Letters,$A=\pi {r}^{2}$,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,1
+Unit 6 Angles and Arrows and Greek Letters,r=\sqrt{\frac{a}{π}},⠰⠗⠀⠐⠶⠀⠰⠰⠩⠷⠁⠨⠌⠨⠏⠾⠬,2
+Unit 6 Angles and Arrows and Greek Letters,$r=\sqrt{\frac{a}{\pi }}$,⠰⠗⠀⠐⠶⠀⠰⠰⠩⠷⠁⠨⠌⠨⠏⠾⠬,2
+Unit 6 Angles and Arrows and Greek Letters,A=πr²,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,2
+Unit 6 Angles and Arrows and Greek Letters,$A=\pi {r}^{2}$,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,2
 Unit 6 Angles and Arrows and Greek Letters,φ=\frac{1+\sqrt{5}}{2},⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾,2
 Unit 6 Angles and Arrows and Greek Letters,$\phi =\frac{1+\sqrt{5}}{2}$,⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾,2
 Unit 6 Angles and Arrows and Greek Letters,m=\frac{Δy}{Δx},⠰⠍⠀⠐⠶⠀⠰⠷⠠⠨⠙⠽⠨⠌⠠⠨⠙⠭⠰⠾,2
 Unit 6 Angles and Arrows and Greek Letters,$m=\frac{\Delta y}{\Delta x}$,⠰⠍⠀⠐⠶⠀⠰⠷⠠⠨⠙⠽⠨⠌⠠⠨⠙⠭⠰⠾,2
 Unit 6 Practice: Angles and Arrows and Greek Letters,⇢⇠,⠰⠳⠂⠕⠳⠂⠪,2
+Unit 6 Practice: Angles and Arrows and Greek Letters,$\dashrightarrow\dashleftarrow$,⠰⠳⠂⠕⠳⠂⠪,2
 Unit 6 Practice: Angles and Arrows and Greek Letters,∠α≥∠β,⠸⠪⠨⠁⠀⠸⠈⠜⠀⠸⠪⠨⠃,2
 Unit 6 Practice: Angles and Arrows and Greek Letters,$\angle \alpha \geq \angle \beta$,⠸⠪⠨⠁⠀⠸⠈⠜⠀⠸⠪⠨⠃,2
-Unit 7 Constants and Other Common Math Symbols,π,⠨⠏,1
-Unit 7 Constants and Other Common Math Symbols,$\pi$,⠨⠏,1
-Unit 7 Constants and Other Common Math Symbols,∞,⠼⠿,1
-Unit 7 Constants and Other Common Math Symbols,$\infty$,⠼⠿,1
+Unit 7 Constants and Other Common Math Symbols,π,⠨⠏,2
+Unit 7 Constants and Other Common Math Symbols,$\pi$,⠨⠏,2
+Unit 7 Constants and Other Common Math Symbols,∞,⠼⠿,2
+Unit 7 Constants and Other Common Math Symbols,$\infty$,⠼⠿,2
 Unit 7 Constants and Other Common Math Symbols,φ=\frac{1+\sqrt{5}}{2},⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾,2
 Unit 7 Constants and Other Common Math Symbols,$\phi =\frac{1+\sqrt{5}}{2}$,⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾,2
 Unit 7 Constants and Other Common Math Symbols,i=\sqrt{-1},⠰⠊⠀⠐⠶⠀⠰⠩⠐⠤⠼⠁⠬,2
 Unit 7 Constants and Other Common Math Symbols,$i=\sqrt{-1}$,⠰⠊⠀⠐⠶⠀⠰⠩⠐⠤⠼⠁⠬,2
-Unit 7 Constants and Other Common Math Symbols,∘,⠐⠴,1
-Unit 7 Constants and Other Common Math Symbols,$\circ$,⠐⠴,1
-Unit 7 Constants and Other Common Math Symbols,×,⠐⠦,1
-Unit 7 Constants and Other Common Math Symbols,$\times$,⠐⠦,1
-Unit 7 Constants and Other Common Math Symbols,∓,⠸⠤,1
-Unit 7 Constants and Other Common Math Symbols,$\mp$,⠸⠤,1
-Unit 7 Constants and Other Common Math Symbols,±,⠸⠖,1
-Unit 7 Constants and Other Common Math Symbols,$\pm$,⠸⠖,1
+Unit 7 Constants and Other Common Math Symbols,∘,⠐⠴,2
+Unit 7 Constants and Other Common Math Symbols,$\circ$,⠐⠴,2
+Unit 7 Constants and Other Common Math Symbols,×,⠐⠦,2
+Unit 7 Constants and Other Common Math Symbols,$\times$,⠐⠦,2
+Unit 7 Constants and Other Common Math Symbols,∓,⠸⠤,2
+Unit 7 Constants and Other Common Math Symbols,$\mp$,⠸⠤,2
+Unit 7 Constants and Other Common Math Symbols,±,⠸⠖,2
+Unit 7 Constants and Other Common Math Symbols,$\pm$,⠸⠖,2
 Unit 7 Constants and Other Common Math Symbols,a∘b,⠁⠐⠴⠃,2
 Unit 7 Constants and Other Common Math Symbols,$a\circ b$,⠁⠐⠴⠃,2
-Unit 7 Constants and Other Common Math Symbols,\propto,⠸⠐⠶,1
-Unit 7 Constants and Other Common Math Symbols,$\propto$,⠸⠐⠶,1
-Unit 7 Constants and Other Common Math Symbols,≈,⠘⠔,1
+Unit 7 Constants and Other Common Math Symbols,\propto,⠸⠐⠶,2
+Unit 7 Constants and Other Common Math Symbols,$\propto$,⠸⠐⠶,2
+Unit 7 Constants and Other Common Math Symbols,≈,⠘⠔,2
+Unit 7 Constants and Other Common Math Symbols,$\approx$,⠘⠔,2
 Unit 7 Constants and Other Common Math Symbols,\sim,⠈⠔,2
 Unit 7 Constants and Other Common Math Symbols,$\sim$,⠈⠔,2
-Unit 7 Constants and Other Common Math Symbols,≅,⠐⠸⠔,1
-Unit 7 Constants and Other Common Math Symbols,$\cong$,⠐⠸⠔,1
+Unit 7 Constants and Other Common Math Symbols,≅,⠐⠸⠔,2
+Unit 7 Constants and Other Common Math Symbols,$\cong$,⠐⠸⠔,2
 Unit 7 Constants and Other Common Math Symbols,≡,⠸⠿,1
-Unit 7 Constants and Other Common Math Symbols,∥,⠼⠇,1
-Unit 7 Constants and Other Common Math Symbols,$\parallel$,⠼⠇,1
-Unit 7 Constants and Other Common Math Symbols,⊥,⠼⠤,1
-Unit 7 Constants and Other Common Math Symbols,$\perp$,⠼⠤,1
+Unit 7 Constants and Other Common Math Symbols,∥,⠼⠇,2
+Unit 7 Constants and Other Common Math Symbols,$\parallel$,⠼⠇,2
+Unit 7 Constants and Other Common Math Symbols,⊥,⠼⠤,2
+Unit 7 Constants and Other Common Math Symbols,$\perp$,⠼⠤,2
 Unit 7 Constants and Other Common Math Symbols,ab∥cd,⠰⠁⠃⠀⠼⠇⠀⠰⠉⠙,2
 Unit 7 Constants and Other Common Math Symbols,$ab\parallel cd$,⠰⠁⠃⠀⠼⠇⠀⠰⠉⠙,2
 Unit 7 Constants and Other Common Math Symbols,BD⊥EG,⠠⠠⠃⠙⠀⠼⠤⠀⠠⠠⠑⠛,2
@@ -7634,8 +7686,8 @@ Unit 7 Constants and Other Common Math Symbols,S=(n-2)π,⠰⠠⠎⠀⠐⠶⠀�
 Unit 7 Constants and Other Common Math Symbols,$S=(n-2)\pi$,⠰⠠⠎⠀⠐⠶⠀⠐⠣⠝⠐⠤⠼⠃⠐⠜⠨⠏,2
 Unit 7 Practice: Constants and Less Common Math Symbols,BC⊥FG,⠠⠠⠃⠉⠀⠼⠤⠀⠠⠠⠋⠛,2
 Unit 7 Practice: Constants and Less Common Math Symbols,$BC\perp FG$,⠠⠠⠃⠉⠀⠼⠤⠀⠠⠠⠋⠛,2
-Unit 7 Practice: Constants and Less Common Math Symbols,πr²,⠨⠏⠗⠰⠔⠼⠃,1
-Unit 7 Practice: Constants and Less Common Math Symbols,$\pi {r}^{2}$,⠨⠏⠗⠰⠔⠼⠃,1
+Unit 7 Practice: Constants and Less Common Math Symbols,πr²,⠨⠏⠗⠰⠔⠼⠃,2
+Unit 7 Practice: Constants and Less Common Math Symbols,$\pi {r}^{2}$,⠨⠏⠗⠰⠔⠼⠃,2
 Unit 7 Practice: Constants and Less Common Math Symbols,(2+5i),⠐⠣⠼⠃⠐⠖⠼⠑⠰⠊⠐⠜,2
 Unit 7 Practice: Constants and Less Common Math Symbols,$(2+5i)$,⠐⠣⠼⠃⠐⠖⠼⠑⠰⠊⠐⠜,2
 Unit 7 Practice: Constants and Less Common Math Symbols,\sqrt{16}=±4,⠰⠩⠼⠁⠋⠬⠀⠐⠶⠀⠸⠖⠀⠼⠙,2
@@ -7689,27 +7741,27 @@ Unit 9 Functions,\tanθ= \ \frac{\sinθ}{\cosθ},⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰�
 Unit 9 Functions,$\tan\theta = \ \frac{\sin\theta}{\cos\theta}$,⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠷⠎⠔⠨⠹⠨⠌⠉⠕⠎⠨⠹⠰⠾,2
 Unit 9 Functions,\lim_{θ\ → 0}{\cosθ},⠰⠰⠇⠊⠍⠨⠢⠣⠨⠹⠳⠕⠼⠚⠜⠉⠕⠎⠨⠹,2
 Unit 9 Functions,$\lim_{\theta\ \rightarrow 0}{\cos\theta}$,⠰⠰⠇⠊⠍⠨⠢⠣⠨⠹⠳⠕⠼⠚⠜⠉⠕⠎⠨⠹,2
-Unit 9 Functions,\log₂(50),⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜,1
-Unit 9 Functions,$\log_{2}(50)$,⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜,1
-Unit 9 Functions,\log₇36,⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋,1
-Unit 9 Functions,$\log_{7}36$,⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋,1
+Unit 9 Functions,\log₂(50),⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜,2
+Unit 9 Functions,$\log_{2}(50)$,⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜,2
+Unit 9 Functions,\log₇36,⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋,2
+Unit 9 Functions,$\log_{7}36$,⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋,2
 Unit 9 Functions,\log x,⠇⠕⠛⠀⠰⠭,2
 Unit 9 Functions,$\log x$,⠇⠕⠛⠀⠰⠭,2
 Unit 9 Functions,{5\log}_{x},⠼⠑⠇⠕⠛⠢⠭,2
 Unit 9 Functions,${5\log}_{x}$,⠼⠑⠇⠕⠛⠢⠭,2
 Unit 9 Functions,x\ \log,⠰⠭⠀⠇⠕⠛,2
 Unit 9 Functions,$x\ \log$,⠰⠭⠀⠇⠕⠛,2
-Unit 9 Functions,\log_{e},⠇⠕⠛⠰⠢⠑,1
-Unit 9 Functions,$\log_{e}$,⠇⠕⠛⠰⠢⠑,1
-Unit 9 Functions,\log_{e}16 = \ln 16,⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋,1
-Unit 9 Functions,$\log_{e}16 = \ln 16$,⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋,1
-Unit 9 Functions,3! = 1*2*3 = 6,⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋,1
-Unit 9 Functions,$3! = 1*2*3 = 6$,⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋,1
+Unit 9 Functions,\log_{e},⠇⠕⠛⠰⠢⠑,2
+Unit 9 Functions,$\log_{e}$,⠇⠕⠛⠰⠢⠑,2
+Unit 9 Functions,\log_{e}16 = \ln 16,⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋,2
+Unit 9 Functions,$\log_{e}16 = \ln 16$,⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋,2
+Unit 9 Functions,3! = 1*2*3 = 6,⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋,2
+Unit 9 Functions,$3! = 1*2*3 = 6$,⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋,2
 Unit 9 Functions,n! = n(n - 1),⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜,2
 Unit 9 Functions,$n! = n(n - 1)$,⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜,2
 Unit 9 Functions,|,⠸⠳,1
-Unit 9 Functions,|25|,⠸⠳⠼⠃⠑⠸⠳,1
-Unit 9 Functions,$|25|$,⠸⠳⠼⠃⠑⠸⠳,1
+Unit 9 Functions,|25|,⠸⠳⠼⠃⠑⠸⠳,2
+Unit 9 Functions,$|25|$,⠸⠳⠼⠃⠑⠸⠳,2
 Unit 9 Functions,|x| = | - x|,⠸⠳⠭⠸⠳⠀⠐⠶⠀⠸⠳⠐⠤⠭⠸⠳,2
 Unit 9 Functions,$|x| = | - x|$,⠸⠳⠭⠸⠳⠀⠐⠶⠀⠸⠳⠐⠤⠭⠸⠳,2
 Unit 9 Functions,|\overrightarrow{xy}|,⠰⠰⠸⠳⠣⠭⠽⠜⠘⠱⠸⠳,2
@@ -7731,8 +7783,8 @@ Unit 9 Functions,\int_{a}^{b}{f(x)dx},⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙
 Unit 9 Functions,$\int_{a}^{b}{f(x)dx}$,⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙⠭,2
 Unit 9 Practice: Functions,{\log }₂16,⠇⠕⠛⠰⠢⠼⠃⠼⠁⠋,2
 Unit 9 Practice: Functions,${\log }_{2}16$,⠇⠕⠛⠰⠢⠼⠃⠼⠁⠋,2
-Unit 9 Practice: Functions,|4|=4,⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙,1
-Unit 9 Practice: Functions,$|4|=4$,⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙,1
+Unit 9 Practice: Functions,|4|=4,⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙,2
+Unit 9 Practice: Functions,$|4|=4$,⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙,2
 Unit 9 Practice: Functions,{\log }_{b}a,⠇⠕⠛⠰⠢⠃⠁,2
 Unit 9 Practice: Functions,${\log }_{b}a$,⠇⠕⠛⠰⠢⠃⠁,2
 Unit 9 Practice: Functions,5!=120,⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚,2
@@ -7745,8 +7797,10 @@ Unit 10 Set Notation,"Set\ A = \{ 1,\ 2,\ 3,\ 4\}",⠠⠎⠑⠞⠀⠠⠁⠀⠐�
 Unit 10 Set Notation,"$Set\ A = \{ 1,\ 2,\ 3,\ 4\}$",⠠⠎⠑⠞⠀⠠⠁⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠸⠜,2
 Unit 10 Set Notation,"Set\ B = \{ 3,\ 4,\ 5\}",⠠⠎⠑⠞⠀⠰⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜,2
 Unit 10 Set Notation,"$Set\ B = \{ 3,\ 4,\ 5\}$",⠠⠎⠑⠞⠀⠰⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜,2
-Unit 10 Set Notation,∩,⠨⠦,1
-Unit 10 Set Notation,∪,⠨⠖,1
+Unit 10 Set Notation,∩,⠨⠦,2
+Unit 10 Set Notation,$\cap$,⠨⠦,2
+Unit 10 Set Notation,∪,⠨⠖,2
+Unit 10 Set Notation,$\cup$,⠨⠖,2
 Unit 10 Set Notation,"A∩B=\{3,4\}",⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜,2
 Unit 10 Set Notation,"$A\cap B=\{3,4\}$",⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜,2
 Unit 10 Set Notation,"A∪B=\{1,2,3,4,5\}",⠠⠁⠨⠖⠠⠃⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜,2
@@ -7755,13 +7809,17 @@ Unit 10 Set Notation,B ∪ D = \{\ \},⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸
 Unit 10 Set Notation,$B \cup D = \{\ \}$,⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸⠜,2
 Unit 10 Set Notation,B ∪ D = \ ∅,⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚,2
 Unit 10 Set Notation,$B \cup D = \ \varnothing$,⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚,2
-Unit 10 Set Notation,⊂,⠘⠣,1
-Unit 10 Set Notation,⊃,⠘⠜,1
-Unit 10 Set Notation,∈,⠘⠑,1
+Unit 10 Set Notation,⊂,⠘⠣,2
+Unit 10 Set Notation,$\subset$,⠘⠣,2
+Unit 10 Set Notation,⊃,⠘⠜,2
+Unit 10 Set Notation,$\supset$,⠘⠜,2
+Unit 10 Set Notation,∈,⠘⠑,2
+Unit 10 Set Notation,$\in$,⠘⠑,2
 Unit 10 Set Notation,|,⠸⠳,1
-Unit 10 Set Notation,∴,⠠⠡,1
-Unit 10 Set Notation,∵,⠈⠌,1
-Unit 10 Set Notation,$\because$,⠈⠌,1
+Unit 10 Set Notation,∴,⠠⠡,2
+Unit 10 Set Notation,$\therefore$,⠠⠡,2
+Unit 10 Set Notation,∵,⠈⠌,2
+Unit 10 Set Notation,$\because$,⠈⠌,2
 Unit 10 Set Notation,∀,⠘⠁,1
 Unit 10 Set Notation,∃,⠘⠢,1
 Unit 10 Set Notation,C⊂B,⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃,2
@@ -7776,8 +7834,8 @@ Unit 10 Set Notation,\{x|x<5\},⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑�
 Unit 10 Set Notation,$\{x|x<5\}$,⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜,2
 Unit 10 Set Notation,4∉A,⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁,2
 Unit 10 Set Notation,$4\notin A$,⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁,2
-Unit 10 Set Notation,C≠4,⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙,1
-Unit 10 Set Notation,$C\neq 4$,⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙,1
+Unit 10 Set Notation,C≠4,⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙,2
+Unit 10 Set Notation,$C\neq 4$,⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙,2
 Unit 10 Set Notation,\frac{2}{5}\mathbb{\ ∉ \ Z},⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵,2
 Unit 10 Set Notation,$\frac{2}{5}\mathbb{\ \notin \ Z}$,⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵,2
 Unit 10 Set Notation,"(a,\ b)",⠐⠣⠁⠂⠀⠰⠃⠐⠜,2
@@ -7836,8 +7894,8 @@ Unit 11 Practice: Chemistry,Glucose = C₆H₁₂O₆,⠠⠛⠇⠥⠉⠕⠎⠑�
 Unit 11 Practice: Chemistry,Glucose = $C_{6}H_{12}O_{6}$,⠠⠛⠇⠥⠉⠕⠎⠑⠀⠐⠶⠀⠠⠉⠰⠢⠼⠋⠠⠓⠢⠼⠁⠃⠠⠕⠢⠼⠋,2
 Unit 11 Practice: Chemistry,CO+O₂→CO₂,⠰⠰⠰⠠⠉⠠⠕⠐⠖⠠⠕⠢⠼⠃⠀⠳⠕⠀⠠⠉⠠⠕⠢⠼⠃⠰⠄,2
 Unit 11 Practice: Chemistry,$CO+{O}_{2}\rightarrow {CO}_{2}$,⠰⠰⠰⠠⠉⠠⠕⠐⠖⠠⠕⠢⠼⠃⠀⠳⠕⠀⠠⠉⠠⠕⠢⠼⠃⠰⠄,2
-Unit 13 Common Formulas and Equations,A = lw,⠠⠁⠀⠐⠶⠀⠇⠺,1
-Unit 13 Common Formulas and Equations,$A = lw$,⠠⠁⠀⠐⠶⠀⠇⠺,1
+Unit 13 Common Formulas and Equations,A = lw,⠠⠁⠀⠐⠶⠀⠇⠺,2
+Unit 13 Common Formulas and Equations,$A = lw$,⠠⠁⠀⠐⠶⠀⠇⠺,2
 Unit 13 Common Formulas and Equations,A\ = \ \ \frac{1}{2}bh,⠠⠁⠀⠐⠶⠀⠼⠁⠌⠃⠰⠃⠓,2
 Unit 13 Common Formulas and Equations,$A\ = \ \ \frac{1}{2}bh$,⠠⠁⠀⠐⠶⠀⠼⠁⠌⠃⠰⠃⠓,2
 Unit 13 Common Formulas and Equations,A = π r²,⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃,2
@@ -7913,28 +7971,42 @@ Unit 1 – Intro to Nemeth Code Practice,55¢,⠼⠢⠢⠈⠉,2
 Unit 1 – Intro to Nemeth Code Practice,$5.00-$10.00,⠈⠎⠢⠨⠴⠴⠤⠈⠎⠂⠴⠨⠴⠴,2
 Unit 1 – Intro to Nemeth Code Practice,"6'4""",⠼⠖⠄⠲⠄⠄,2
 Unit 2 Signs of Operation and Comparison,+,⠬,2
-Unit 2 Signs of Operation and Comparison,-,⠤,2
+Unit 2 Signs of Operation and Comparison,−,⠤,2
+Unit 2 Signs of Operation and Comparison,$-$,⠤,2
 Unit 2 Signs of Operation and Comparison,∙,⠡,2
+Unit 2 Signs of Operation and Comparison,$\cdot$,⠡,2
+Unit 2 Signs of Operation and Comparison,×,⠈⠡,2
+Unit 2 Signs of Operation and Comparison,$\times$,⠈⠡,2
 Unit 2 Signs of Operation and Comparison,3+3+3+3,⠼⠒⠬⠒⠬⠒⠬⠒,2
 Unit 2 Signs of Operation and Comparison,$3+3+3+3$,⠼⠒⠬⠒⠬⠒⠬⠒,2
 Unit 2 Signs of Operation and Comparison,12-7,⠼⠂⠆⠤⠶,2
 Unit 2 Signs of Operation and Comparison,2∙8,⠼⠆⠡⠦,2
+Unit 2 Signs of Operation and Comparison,$2\cdot8$,⠼⠆⠡⠦,2
 Unit 2 Signs of Operation and Comparison,8x2,⠼⠦⠈⠡⠆,2
 Unit 2 Signs of Operation and Comparison,54÷6-4,⠼⠢⠲⠨⠌⠖⠤⠲,2
 Unit 2 Signs of Operation and Comparison,$54\div6-4$,⠼⠢⠲⠨⠌⠖⠤⠲,2
 Unit 2 Signs of Operation and Comparison,2∙3+5∙6,⠼⠆⠡⠒⠬⠢⠡⠖,2
+Unit 2 Signs of Operation and Comparison,$2\cdot3+5\cdot6$,⠼⠆⠡⠒⠬⠢⠡⠖,2
 Unit 2 Signs of Operation and Comparison,=,⠨⠅,2
+Unit 2 Signs of Operation and Comparison,$=$,⠨⠅,2
 Unit 2 Signs of Operation and Comparison,<,⠐⠅,2
+Unit 2 Signs of Operation and Comparison,$<$,⠐⠅,2
 Unit 2 Signs of Operation and Comparison,>,⠨⠂,2
+Unit 2 Signs of Operation and Comparison,$>$,⠨⠂,2
 Unit 2 Signs of Operation and Comparison,3x4 = 12,⠼⠒⠈⠡⠲⠀⠨⠅⠀⠼⠂⠆,2
 Unit 2 Signs of Operation and Comparison,$3x4 = 12$,⠼⠒⠈⠡⠲⠀⠨⠅⠀⠼⠂⠆,2
 Unit 2 Signs of Operation and Comparison,6+5∙2 > 15,⠼⠖⠬⠢⠡⠆⠀⠨⠂⠀⠼⠂⠢,2
+Unit 2 Signs of Operation and Comparison,$6+5\cdot2 > 15$,⠼⠖⠬⠢⠡⠆⠀⠨⠂⠀⠼⠂⠢,2
 Unit 2 Signs of Operation and Comparison,72 < 9x9,⠼⠶⠆⠀⠐⠅⠀⠼⠔⠈⠡⠔,2
 Unit 2 Signs of Operation and Comparison,$72 < 9x9$,⠼⠶⠆⠀⠐⠅⠀⠼⠔⠈⠡⠔,2
 Unit 2 Signs of Operation and Comparison,27 = 3∙9 = 3∙3∙3,⠼⠆⠶⠀⠨⠅⠀⠼⠒⠡⠔⠀⠨⠅⠀⠼⠒⠡⠒⠡⠒,2
+Unit 2 Signs of Operation and Comparison,$27 = 3\cdot9 = 3\cdot3\cdot3$,⠼⠆⠶⠀⠨⠅⠀⠼⠒⠡⠔⠀⠨⠅⠀⠼⠒⠡⠒⠡⠒,2
 Unit 2 Signs of Operation and Comparison,4-8 = -4,⠼⠲⠤⠦⠀⠨⠅⠀⠤⠼⠲,2
+Unit 2 Signs of Operation and Comparison,$4-8 = -4$,⠼⠲⠤⠦⠀⠨⠅⠀⠤⠼⠲,2
 Unit 2 Signs of Operation and Comparison,-5-5 = -10,⠤⠼⠢⠤⠢⠀⠨⠅⠀⠤⠼⠂⠴,2
+Unit 2 Signs of Operation and Comparison,$-5-5 = -10$,⠤⠼⠢⠤⠢⠀⠨⠅⠀⠤⠼⠂⠴,2
 Unit 2 Signs of Operation and Comparison,-13+10 = -3,⠤⠼⠂⠒⠬⠂⠴⠀⠨⠅⠀⠤⠼⠒,2
+Unit 2 Signs of Operation and Comparison,$-13+10 = -3$,⠤⠼⠂⠒⠬⠂⠴⠀⠨⠅⠀⠤⠼⠒,2
 Unit 2 – Signs of Operations and Comparisons Practice,3+3+3 < 10,⠼⠒⠬⠒⠬⠒⠀⠐⠅⠀⠼⠂⠴,2
 Unit 2 – Signs of Operations and Comparisons Practice,$3+3+3 < 10$,⠼⠒⠬⠒⠬⠒⠀⠐⠅⠀⠼⠂⠴,2
 Unit 2 – Signs of Operations and Comparisons Practice,"4,000+500 = 4,500",⠼⠲⠠⠴⠴⠴⠬⠢⠴⠴⠀⠨⠅⠀⠼⠲⠠⠢⠴⠴,2
@@ -7946,15 +8018,20 @@ Unit 2 – Signs of Operations and Comparisons Practice,$152-37 < 125$,⠼⠂⠢
 Unit 2 – Signs of Operations and Comparisons Practice,65>8x8,⠼⠖⠢⠀⠨⠂⠀⠼⠦⠈⠡⠦,2
 Unit 2 – Signs of Operations and Comparisons Practice,$65>8x8$,⠼⠖⠢⠀⠨⠂⠀⠼⠦⠈⠡⠦,2
 Unit 2 – Signs of Operations and Comparisons Practice,11∙11 = 121,⠼⠂⠂⠡⠂⠂⠀⠨⠅⠀⠼⠂⠆⠂,2
+Unit 2 – Signs of Operations and Comparisons Practice,$11\cdot11 = 121$,⠼⠂⠂⠡⠂⠂⠀⠨⠅⠀⠼⠂⠆⠂,2
 Unit 2 – Signs of Operations and Comparisons Practice,-52÷8 = -6.5,⠤⠼⠢⠆⠨⠌⠦⠀⠨⠅⠀⠤⠼⠖⠨⠢,2
+Unit 2 – Signs of Operations and Comparisons Practice,$-52\div8 = -6.5$,⠤⠼⠢⠆⠨⠌⠦⠀⠨⠅⠀⠤⠼⠖⠨⠢,2
 Unit 2 – Signs of Operations and Comparisons Practice,55-50+5 = 10,⠼⠢⠢⠤⠢⠴⠬⠢⠀⠨⠅⠀⠼⠂⠴,2
 Unit 2 – Signs of Operations and Comparisons Practice,$55-50+5 = 10$,⠼⠢⠢⠤⠢⠴⠬⠢⠀⠨⠅⠀⠼⠂⠴,2
 Unit 2 Signs of Omission,6x? = 24,⠼⠖⠈⠡⠿⠀⠨⠅⠀⠼⠆⠲,2
 Unit 2 Signs of Omission,45÷9 = ?,⠼⠲⠢⠨⠌⠔⠀⠨⠅⠀⠿,2
+Unit 2 Signs of Omission,$45\div9 = ?$,⠼⠲⠢⠨⠌⠔⠀⠨⠅⠀⠿,2
 Unit 2 Signs of Omission,32 < 6?6,⠼⠒⠆⠀⠐⠅⠀⠼⠖⠿⠖,2
 Unit 2 Signs of Omission,9+____ = 87,⠼⠔⠬⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠦⠶,2
+Unit 2 Signs of Omission,$9+\_\_\_\_ = 87$,⠼⠔⠬⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠦⠶,2
 Unit 2 Signs of Omission,5 ____ 7,⠼⠢⠀⠤⠤⠤⠤⠀⠼⠶,2
 Unit 2 Signs of Omission,____ ÷ 3 = 8,⠤⠤⠤⠤⠀⠨⠌⠒⠀⠨⠅⠀⠼⠦,2
+Unit 2 Signs of Omission,$\_\_\_\_ \div 3 = 8$,⠤⠤⠤⠤⠀⠨⠌⠒⠀⠨⠅⠀⠼⠦,2
 Unit 2 Signs of Omission,"21, 22, ____, 24, 25",⠼⠆⠂⠠⠀⠼⠆⠆⠠⠀⠤⠤⠤⠤⠠⠀⠼⠆⠲⠠⠀⠼⠆⠢,2
 Unit 2 Signs of Omission,"5, 10, 15, …, 100",⠼⠢⠠⠀⠼⠂⠴⠠⠀⠼⠂⠢⠠⠀⠄⠄⠄⠠⠀⠼⠂⠴⠴,2
 Unit 2 Signs of Omission,150¢ = $____,⠼⠂⠢⠴⠈⠉⠀⠨⠅⠀⠈⠎⠤⠤⠤⠤,2
@@ -7962,8 +8039,9 @@ Unit 2 Signs of Omission,100÷2 = …%,⠼⠂⠴⠴⠨⠌⠆⠀⠨⠅⠀⠄⠄�
 Unit 2 Signs of Omission,2.5 - 0.3 = 2.____,⠼⠆⠨⠢⠤⠴⠨⠒⠀⠨⠅⠀⠼⠆⠨⠤⠤⠤⠤,2
 Unit 2 – Signs of Omission Practice,8?3 = 6x4,⠼⠦⠿⠒⠀⠨⠅⠀⠼⠖⠈⠡⠲,2
 Unit 2 – Signs of Omission Practice,45-29 = ?,⠼⠲⠢⠤⠆⠔⠀⠨⠅⠀⠿,2
+Unit 2 – Signs of Omission Practice,$45-29 = ?$,⠼⠲⠢⠤⠆⠔⠀⠨⠅⠀⠿,2
 Unit 2 – Signs of Omission Practice,27÷ ____ = 9,⠼⠆⠶⠨⠌⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠔,2
-Unit 2 – Signs of Omission Practice,$27\div$ ____ = 9,⠼⠆⠶⠨⠌⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠔,2
+Unit 2 – Signs of Omission Practice,$27\div \_\_\_\_ = 9$,⠼⠆⠶⠨⠌⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠔,2
 Unit 2 – Signs of Omission Practice,"5∙1, 5∙2, 5∙3, …",⠼⠢⠡⠂⠠⠀⠼⠢⠡⠆⠠⠀⠼⠢⠡⠒⠠⠀⠄⠄⠄,2
 Unit 2 – Signs of Omission Practice,"11, 12, __, 14, 15",⠼⠂⠂⠠⠀⠼⠂⠆⠠⠀⠤⠤⠤⠤⠠⠀⠼⠂⠲⠠⠀⠼⠂⠢,2
 Unit 2 – Signs of Omission Practice,9?9 = 81,⠼⠔⠿⠔⠀⠨⠅⠀⠼⠦⠂,2
@@ -7972,6 +8050,8 @@ Unit 3 Punctuation Indicator (PI),:,⠒,2
 Unit 3 Punctuation Indicator (PI),.,⠲,2
 Unit 3 Punctuation Indicator (PI),!,⠖,2
 Unit 3 Punctuation Indicator (PI),?,⠦,2
+Unit 3 Punctuation Indicator (PI),“,⠦,2
+Unit 3 Punctuation Indicator (PI),”,⠴,2
 Unit 3 Punctuation Indicator (PI),',⠄,2
 Unit 3 Punctuation Indicator (PI),4x4 = x; x =,⠼⠲⠈⠡⠲⠀⠨⠅⠀⠭⠸⠆⠀⠭⠀⠨⠅,2
 Unit 3 Punctuation Indicator (PI),12:00 – 15 min. = ?,⠼⠂⠆⠸⠒⠼⠴⠴⠤⠂⠢⠀⠍⠊⠝⠲⠀⠨⠅⠀⠿,2
@@ -8026,6 +8106,7 @@ Unit 4 Nemeth Code Switch Indicators,Are 3+3 and 2+2+2 the same?,⠠⠜⠑⠀⠸
 Unit 4 Nemeth Code Switch Indicators,Are $3+3$ and $2+2+2$ the same?,⠠⠜⠑⠀⠸⠩⠀⠼⠒⠬⠒⠀⠠⠄⠯⠀⠼⠆⠬⠆⠬⠆⠀⠸⠱⠀⠮⠀⠎⠁⠍⠑⠦,2
 Unit 4 Nemeth Code Switch Indicators,What is 75% of 30?,⠠⠱⠁⠞⠀⠊⠎⠀⠸⠩⠀⠼⠶⠢⠈⠴⠀⠠⠄⠷⠀⠼⠒⠴⠀⠸⠱⠦,2
 Unit 4 Nemeth Code Switch Indicators,Calculate 75% of 30 = ____,⠠⠉⠁⠇⠉⠥⠇⠁⠞⠑⠀⠸⠩⠀⠼⠶⠢⠈⠴⠀⠕⠋⠀⠼⠒⠴⠀⠨⠅⠀⠤⠤⠤⠤⠀⠸⠱,2
+Unit 4 Nemeth Code Switch Indicators,Calculate 75% of $30 = \_\_\_\_$,⠠⠉⠁⠇⠉⠥⠇⠁⠞⠑⠀⠸⠩⠀⠼⠶⠢⠈⠴⠀⠕⠋⠀⠼⠒⠴⠀⠨⠅⠀⠤⠤⠤⠤⠀⠸⠱,2
 Unit 4 Nemeth Code Switch Indicators,2x2x2x2 is not 2x4.,⠸⠩⠀⠼⠆⠈⠡⠆⠈⠡⠆⠈⠡⠆⠀⠸⠱⠀⠊⠎⠀⠝⠀⠸⠩⠀⠼⠆⠈⠡⠲⠀⠸⠱⠲,2
 Unit 4 – Nemeth Code Switch Indicators Practice,Four for $2.40 = 60¢ each.,⠠⠋⠳⠗⠀⠿⠀⠸⠩⠀⠈⠎⠆⠨⠲⠴⠀⠨⠅⠀⠼⠖⠴⠈⠉⠀⠸⠱⠀⠑⠁⠡⠲,2
 Unit 4 – Nemeth Code Switch Indicators Practice,"If 5x4 = 20, there will be __ groups of 5.",⠠⠊⠋⠀⠸⠩⠀⠼⠢⠈⠡⠲⠀⠨⠅⠀⠼⠆⠴⠀⠸⠱⠂⠀⠐⠮⠀⠺⠀⠆⠀⠨⠤⠀⠛⠗⠳⠏⠎⠀⠷⠀⠼⠑⠲,2
@@ -8035,6 +8116,7 @@ Unit 4 – Nemeth Code Switch Indicators Practice,Compare 192 ÷ 3 and 8x8.,⠠�
 Unit 4 – Nemeth Code Switch Indicators Practice,Compare $192 \div 3$ and 8x8.,⠠⠉⠕⠍⠏⠜⠑⠀⠸⠩⠀⠼⠂⠔⠆⠨⠌⠒⠀⠠⠄⠯⠀⠼⠦⠈⠡⠦⠀⠸⠱⠲,2
 Unit 4 – Nemeth Code Switch Indicators Practice,Does 12x4 equal 6x8?,⠠⠙⠕⠑⠎⠀⠸⠩⠀⠼⠂⠆⠈⠡⠲⠀⠠⠄⠑⠟⠥⠁⠇⠀⠼⠖⠈⠡⠦⠀⠸⠱⠦,2
 Unit 4 – Nemeth Code Switch Indicators Practice,Calculate 7∙7∙7 = ?,⠠⠉⠁⠇⠉⠥⠇⠁⠞⠑⠀⠸⠩⠀⠼⠶⠡⠶⠡⠶⠀⠨⠅⠀⠿⠀⠸⠱,2
+Unit 4 – Nemeth Code Switch Indicators Practice,Calculate $7\cdot7\cdot7 = ?$,⠠⠉⠁⠇⠉⠥⠇⠁⠞⠑⠀⠸⠩⠀⠼⠶⠡⠶⠡⠶⠀⠨⠅⠀⠿⠀⠸⠱,2
 Unit 4 – Nemeth Code Switch Indicators Practice,35 __ 3x9 (< or >),⠸⠩⠀⠼⠒⠢⠀⠤⠤⠤⠤⠀⠼⠒⠈⠡⠔⠀⠷⠐⠅⠀⠠⠄⠕⠗⠀⠨⠂⠾⠀⠸⠱,2
 Unit 5 Spatial Arrangement: Addition and Subtraction,1. 12+2 = 14,⠼⠂⠸⠲⠀⠼⠂⠆⠬⠆⠀⠨⠅⠀⠼⠂⠲,2
 Unit 6 Simple Fractions and Mixed Numbers,\frac{2}{3}<\frac{3}{4},⠹⠆⠌⠒⠼⠀⠐⠅⠀⠹⠒⠌⠲⠼,2
@@ -8042,9 +8124,7 @@ Unit 6 Simple Fractions and Mixed Numbers,$\frac{2}{3}<\frac{3}{4}$,⠹⠆⠌⠒
 Unit 6 Simple Fractions and Mixed Numbers,\frac{a+b}{c},⠹⠁⠬⠃⠌⠉⠼,2
 Unit 6 Simple Fractions and Mixed Numbers,$\frac{a+b}{c}$,⠹⠁⠬⠃⠌⠉⠼,2
 Unit 6 Simple Fractions and Mixed Numbers,We ate \frac{1}{2} of the pie already!,⠠⠺⠑⠀⠁⠞⠑⠀⠸⠩⠀⠹⠂⠌⠆⠼⠀⠸⠱⠀⠷⠀⠮⠀⠏⠊⠑⠀⠁⠇⠗⠖,2
-Unit 6 Simple Fractions and Mixed Numbers,We ate \frac{1}{2} of the pie already!,⠠⠺⠑⠀⠁⠞⠑⠀⠸⠩⠀⠹⠂⠌⠆⠼⠀⠸⠱⠀⠕⠋⠀⠞⠓⠑⠀⠏⠊⠑⠀⠁⠇⠗⠑⠁⠙⠽⠖,1
 Unit 6 Simple Fractions and Mixed Numbers,We ate $\frac{1}{2}$ of the pie already!,⠠⠺⠑⠀⠁⠞⠑⠀⠸⠩⠀⠹⠂⠌⠆⠼⠀⠸⠱⠀⠷⠀⠮⠀⠏⠊⠑⠀⠁⠇⠗⠖,2
-Unit 6 Simple Fractions and Mixed Numbers,We ate $\frac{1}{2}$ of the pie already!,⠠⠺⠑⠀⠁⠞⠑⠀⠸⠩⠀⠹⠂⠌⠆⠼⠀⠸⠱⠀⠕⠋⠀⠞⠓⠑⠀⠏⠊⠑⠀⠁⠇⠗⠑⠁⠙⠽⠖,1
 Unit 6 Simple Fractions and Mixed Numbers,\frac{2x}{y},⠹⠆⠭⠸⠌⠽⠼,2
 Unit 6 Simple Fractions and Mixed Numbers,$\frac{2x}{y}$,⠹⠆⠭⠸⠌⠽⠼,2
 Unit 6 Simple Fractions and Mixed Numbers,What is \frac{1}{3} of 100?,⠠⠱⠁⠞⠀⠊⠎⠀⠸⠩⠀⠹⠂⠸⠌⠒⠼⠀⠠⠄⠷⠀⠼⠂⠴⠴⠀⠸⠱⠦,2
@@ -8125,7 +8205,6 @@ Abbreviations,fxr + tgr signaling,⠸⠩⠀⠋⠭⠗⠀⠬⠀⠰⠞⠛⠗⠀⠸�
 Abbreviations,"Do 4,000m. = 1k.?",⠠⠙⠀⠸⠩⠀⠼⠲⠠⠴⠴⠴⠀⠍⠲⠀⠨⠅⠀⠼⠂⠀⠅⠲⠀⠸⠱⠦,2
 Abbreviations,5 abv. + 1 alt.,⠸⠩⠀⠼⠢⠀⠁⠃⠧⠲⠀⠬⠂⠀⠁⠇⠞⠲⠀⠸⠱,2
 Abbreviations,P = 10 DCL,⠸⠩⠀⠠⠏⠀⠨⠅⠀⠼⠂⠴⠀⠠⠠⠙⠉⠇⠀⠸⠱,2
-Abbreviations,$P = 10$ DCL,⠸⠩⠀⠠⠏⠀⠨⠅⠀⠼⠂⠴⠀⠠⠠⠙⠉⠇⠀⠸⠱,2
 Abbreviations,"Of the numbers 8 and 12, GCD = 4",⠠⠷⠀⠮⠀⠝⠥⠍⠃⠻⠎⠀⠼⠓⠀⠯⠀⠼⠁⠃⠂⠀⠸⠩⠀⠠⠠⠛⠉⠙⠀⠨⠅⠀⠼⠲⠀⠸⠱,2
 Abbreviations,200¢ = ____ USD,⠸⠩⠀⠼⠆⠴⠴⠈⠉⠀⠨⠅⠀⠤⠤⠤⠤⠀⠠⠠⠥⠎⠙⠀⠸⠱,2
 Abbreviations,WD-40,⠸⠩⠀⠠⠠⠺⠙⠤⠼⠲⠴⠀⠸⠱,2
@@ -8155,33 +8234,47 @@ Unit 9 Roman Numerals in Nemeth Code,IV.,⠠⠠⠊⠧⠸⠲,2
 Unit 9 Roman Numerals in Nemeth Code,(III),⠷⠠⠠⠊⠊⠊⠾,2
 Unit 9 Roman Numerals in Nemeth Code,XX),⠠⠠⠭⠭⠾,2
 Unit 9 Roman Numerals in Nemeth Code,Determine if M > DCC or if M < DCC.,⠠⠙⠑⠞⠻⠍⠔⠑⠀⠊⠋⠀⠸⠩⠀⠠⠍⠀⠨⠂⠀⠠⠠⠙⠉⠉⠀⠸⠱⠀⠕⠗⠀⠊⠋⠀⠸⠩⠀⠠⠍⠀⠐⠅⠀⠠⠠⠙⠉⠉⠀⠸⠱⠲,2
+Unit 9 Roman Numerals in Nemeth Code,Determine if $M > DCC$ or if $M < DCC$.,⠠⠙⠑⠞⠻⠍⠔⠑⠀⠊⠋⠀⠸⠩⠀⠠⠍⠀⠨⠂⠀⠠⠠⠙⠉⠉⠀⠸⠱⠀⠕⠗⠀⠊⠋⠀⠸⠩⠀⠠⠍⠀⠐⠅⠀⠠⠠⠙⠉⠉⠀⠸⠱⠲,2
 Unit 9 Roman Numerals in Nemeth Code,"If i = 1, and ii = 2, then iii = ?",⠠⠊⠋⠀⠸⠩⠀⠊⠀⠨⠅⠀⠼⠂⠠⠀⠠⠄⠯⠀⠊⠊⠀⠨⠅⠀⠼⠆⠠⠀⠠⠄⠮⠝⠀⠊⠊⠊⠀⠨⠅⠀⠿⠀⠸⠱,2
 Unit 9 Roman Numerals in Nemeth Code,"If $i = 1$, and ii = 2, then iii = ?",⠠⠊⠋⠀⠸⠩⠀⠊⠀⠨⠅⠀⠼⠂⠠⠀⠠⠄⠯⠀⠊⠊⠀⠨⠅⠀⠼⠆⠠⠀⠠⠄⠮⠝⠀⠊⠊⠊⠀⠨⠅⠀⠿⠀⠸⠱,2
 Unit 9 Greek Letters in Nemeth Code,α,⠨⠁,2
+Unit 9 Greek Letters in Nemeth Code,$\alpha$,⠨⠁,2
 Unit 9 Greek Letters in Nemeth Code,Α,⠨⠠⠁,2
 Unit 9 Greek Letters in Nemeth Code,β,⠨⠃,2
+Unit 9 Greek Letters in Nemeth Code,$\beta$,⠨⠃,2
 Unit 9 Greek Letters in Nemeth Code,Β,⠨⠠⠃,2
 Unit 9 Greek Letters in Nemeth Code,γ,⠨⠛,2
+Unit 9 Greek Letters in Nemeth Code,$\gamma$,⠨⠛,2
 Unit 9 Greek Letters in Nemeth Code,Γ,⠨⠠⠛,2
 Unit 9 Greek Letters in Nemeth Code,δ,⠨⠙,2
+Unit 9 Greek Letters in Nemeth Code,$\delta$,⠨⠙,2
 Unit 9 Greek Letters in Nemeth Code,Δ,⠨⠠⠙,2
+Unit 9 Greek Letters in Nemeth Code,$\Delta$,⠨⠠⠙,2
 Unit 9 Greek Letters in Nemeth Code,θ,⠨⠹,2
+Unit 9 Greek Letters in Nemeth Code,$\theta$,⠨⠹,2
 Unit 9 Greek Letters in Nemeth Code,Θ,⠨⠠⠹,2
 Unit 9 Greek Letters in Nemeth Code,π,⠨⠏,2
 Unit 9 Greek Letters in Nemeth Code,$\pi$,⠨⠏,2
 Unit 9 Greek Letters in Nemeth Code,Π,⠨⠠⠏,2
 Unit 9 Greek Letters in Nemeth Code,σ,⠨⠎,2
+Unit 9 Greek Letters in Nemeth Code,$\sigma$,⠨⠎,2
 Unit 9 Greek Letters in Nemeth Code,Σ,⠨⠠⠎,2
+Unit 9 Greek Letters in Nemeth Code,$\Sigma$,⠨⠠⠎,2
 Unit 9 Greek Letters in Nemeth Code,φ,⠨⠋,2
+Unit 9 Greek Letters in Nemeth Code,$\phi$,⠨⠋,2
 Unit 9 Greek Letters in Nemeth Code,Φ,⠨⠠⠋,2
 Unit 9 Greek Letters in Nemeth Code,ω,⠨⠺,2
+Unit 9 Greek Letters in Nemeth Code,$\omega$,⠨⠺,2
 Unit 9 Greek Letters in Nemeth Code,Ω,⠨⠠⠺,2
 Unit 9 Greek Letters in Nemeth Code,Solve for angle θ.,⠠⠎⠕⠇⠧⠑⠀⠋⠕⠗⠀⠁⠝⠛⠇⠑⠀⠨⠹⠸⠲,2
+Unit 9 Greek Letters in Nemeth Code,Solve for angle $\theta$.,⠠⠎⠕⠇⠧⠑⠀⠋⠕⠗⠀⠁⠝⠛⠇⠑⠀⠨⠹⠸⠲,2
 Unit 9 Greek Letters in Nemeth Code,m = \frac{\mathrm{Δ}y}{\mathrm{Δ}x},⠍⠀⠨⠅⠀⠹⠨⠠⠙⠽⠌⠨⠠⠙⠭⠼,2
 Unit 9 Greek Letters in Nemeth Code,$m = \frac{\mathrm{\Delta}y}{\mathrm{\Delta}x}$,⠍⠀⠨⠅⠀⠹⠨⠠⠙⠽⠌⠨⠠⠙⠭⠼,2
 Unit 9 Greek Letters in Nemeth Code,αβ,⠨⠁⠨⠃,2
+Unit 9 Greek Letters in Nemeth Code,$\alpha \beta$,⠨⠁⠨⠃,2
 Unit 9 Greek Letters in Nemeth Code,The Greek letter pi = 3.14…,⠠⠮⠀⠠⠛⠗⠑⠑⠅⠀⠇⠗⠀⠸⠩⠀⠨⠏⠀⠨⠅⠀⠼⠒⠨⠂⠲⠀⠄⠄⠄⠀⠸⠱,2
 Unit 9 Greek Letters in Nemeth Code,Theta (θ) refers to the rate of decline.,⠠⠮⠞⠁⠀⠸⠩⠀⠷⠨⠹⠾⠀⠸⠱⠀⠗⠑⠋⠻⠎⠀⠞⠕⠀⠮⠀⠗⠁⠞⠑⠀⠷⠀⠙⠑⠉⠇⠔⠑⠲,2
+Unit 9 Greek Letters in Nemeth Code,Theta $(\theta)$ refers to the rate of decline.,⠠⠮⠞⠁⠀⠸⠩⠀⠷⠨⠹⠾⠀⠸⠱⠀⠗⠑⠋⠻⠎⠀⠞⠕⠀⠮⠀⠗⠁⠞⠑⠀⠷⠀⠙⠑⠉⠇⠔⠑⠲,2
 Unit 9 – Roman Numerals and Greek Letters Practice,viii),⠰⠧⠊⠊⠊⠾,2
 Unit 9 – Roman Numerals and Greek Letters Practice,xx-xiv = vi,⠭⠭⠤⠭⠊⠧⠀⠨⠅⠀⠧⠊,2
 Unit 9 – Roman Numerals and Greek Letters Practice,C = 2πr,⠠⠉⠀⠨⠅⠀⠼⠆⠨⠏⠗,2
@@ -8191,6 +8284,7 @@ Unit 9 – Roman Numerals and Greek Letters Practice,Alpha to Omega; Α-Ω,⠠�
 Unit 9 – Roman Numerals and Greek Letters Practice,i. a+b = c,⠰⠊⠸⠲⠀⠁⠬⠃⠀⠨⠅⠀⠉,2
 Unit 9 – Roman Numerals and Greek Letters Practice,(III),⠷⠠⠠⠊⠊⠊⠾,2
 Unit 9 – Roman Numerals and Greek Letters Practice,Angle θ.,⠠⠁⠝⠛⠇⠑⠀⠨⠹⠸⠲,2
+Unit 9 – Roman Numerals and Greek Letters Practice,Angle $\theta$.,⠠⠁⠝⠛⠇⠑⠀⠨⠹⠸⠲,2
 Unit 10 Typeform Indicators,<b>5</b>,⠸⠼⠢,2
 Unit 10 Typeform Indicators,<i>.67</i>,⠨⠼⠨⠖⠶,2
 Unit 10 Typeform Indicators,7,⠈⠼⠶,2
@@ -8227,9 +8321,7 @@ Unit 11 Level Change Indicators,$A_{3}$,⠠⠁⠒,2
 Unit 11 Level Change Indicators,H₂O = water.,⠸⠩⠀⠠⠓⠆⠠⠕⠀⠨⠅⠀⠸⠱⠀⠺⠁⠞⠻⠲,2
 Unit 11 Level Change Indicators,$H_{2}O$ = water.,⠸⠩⠀⠠⠓⠆⠠⠕⠀⠨⠅⠀⠸⠱⠀⠺⠁⠞⠻⠲,2
 Unit 11 Level Change Indicators,Solve for x; log₁₀x,⠠⠎⠕⠇⠧⠑⠀⠿⠀⠰⠭⠆⠀⠸⠩⠀⠇⠕⠛⠂⠴⠀⠭⠀⠸⠱,2
-Unit 11 Level Change Indicators,Solve for x; log₁₀x,⠠⠎⠕⠇⠧⠑⠀⠋⠕⠗⠀⠭⠆⠀⠸⠩⠀⠇⠕⠛⠂⠴⠀⠭⠀⠸⠱,1
 Unit 11 Level Change Indicators,Solve for x; $log_{10}x$,⠠⠎⠕⠇⠧⠑⠀⠿⠀⠰⠭⠆⠀⠸⠩⠀⠇⠕⠛⠂⠴⠀⠭⠀⠸⠱,2
-Unit 11 Level Change Indicators,Solve for x; $log_{10}x$,⠠⠎⠕⠇⠧⠑⠀⠋⠕⠗⠀⠭⠆⠀⠸⠩⠀⠇⠕⠛⠂⠴⠀⠭⠀⠸⠱,1
 Unit 11 Level Change Indicators,B²+2a,⠠⠃⠘⠆⠐⠬⠆⠁,2
 Unit 11 Level Change Indicators,$B^{2}+2a$,⠠⠃⠘⠆⠐⠬⠆⠁,2
 Unit 11 Level Change Indicators,X²+ Y² =,⠠⠭⠘⠆⠐⠬⠠⠽⠘⠆⠀⠨⠅,2
@@ -8272,6 +8364,7 @@ Unit 12 – Complex Fractions Practice,$\frac{3}{\frac{1}{2}}$,⠠⠹⠒⠠⠌�
 Unit 12 – Complex Fractions Practice,\frac{r²}{\frac{q}{r}},⠠⠹⠗⠘⠆⠐⠠⠌⠹⠟⠌⠗⠼⠠⠼,2
 Unit 12 – Complex Fractions Practice,$\frac{{r}^{2}}{\frac{q}{r}}$,⠠⠹⠗⠘⠆⠐⠠⠌⠹⠟⠌⠗⠼⠠⠼,2
 Unit 13 Radicals,√,⠜,2
+Unit 13 Radicals,$\surd$,⠜,2
 Unit 13 Radicals,\sqrt{49}=7,⠜⠲⠔⠻⠀⠨⠅⠀⠼⠶,2
 Unit 13 Radicals,$\sqrt{49}=7$,⠜⠲⠔⠻⠀⠨⠅⠀⠼⠶,2
 Unit 13 Radicals,\sqrt{3}+\sqrt{5}=,⠜⠒⠻⠬⠜⠢⠻⠀⠨⠅,2
@@ -8279,7 +8372,9 @@ Unit 13 Radicals,$\sqrt{3}+\sqrt{5}=$,⠜⠒⠻⠬⠜⠢⠻⠀⠨⠅,2
 Unit 13 Radicals,{\sqrt{x}}²,⠜⠭⠻⠘⠆,2
 Unit 13 Radicals,${\sqrt{x}}^{2}$,⠜⠭⠻⠘⠆,2
 Unit 13 Radicals,√144,⠜⠂⠲⠲,2
+Unit 13 Radicals,$\sqrt{144}$,⠜⠂⠲⠲,2
 Unit 13 Radicals,√64 = 8,⠜⠖⠲⠀⠨⠅⠀⠼⠦,2
+Unit 13 Radicals,$\sqrt{64} = 8$,⠜⠖⠲⠀⠨⠅⠀⠼⠦,2
 Unit 13 Radicals,\sqrt{x²+y²},⠜⠭⠘⠆⠐⠬⠽⠘⠆⠐⠻,2
 Unit 13 Radicals,$\sqrt{{x}^{2}+{y}^{2}}$,⠜⠭⠘⠆⠐⠬⠽⠘⠆⠐⠻,2
 Unit 13 Radicals,\sqrt{\frac{x}{y}},⠜⠹⠭⠌⠽⠼⠻,2
@@ -8299,22 +8394,31 @@ Unit 13 – Radicals Practice,${\sqrt{d}}^{3}$,⠜⠙⠻⠘⠒,2
 Unit 13 – Radicals Practice,\sqrt{81}=3²,⠜⠦⠂⠻⠀⠨⠅⠀⠼⠒⠘⠆,2
 Unit 13 – Radicals Practice,$\sqrt{81}={3}^{2}$,⠜⠦⠂⠻⠀⠨⠅⠀⠼⠒⠘⠆,2
 Unit 14 Shapes and Angles,◯ B,⠫⠉⠀⠠⠃,2
+Unit 14 Shapes and Angles,$\bigcirc B$,⠫⠉⠀⠠⠃,2
 Unit 14 Shapes and Angles,△ ABC,⠫⠞⠀⠠⠁⠠⠃⠠⠉,2
-Unit 14 Shapes and Angles,$\triangle$ ABC,⠫⠞⠀⠠⠁⠠⠃⠠⠉,2
+Unit 14 Shapes and Angles,$\triangle ABC$,⠫⠞⠀⠠⠁⠠⠃⠠⠉,2
 Unit 14 Shapes and Angles,∠ d = ∠ e,⠫⠪⠀⠙⠀⠨⠅⠀⠫⠪⠀⠑,2
+Unit 14 Shapes and Angles,$\angle d = \angle e$,⠫⠪⠀⠙⠀⠨⠅⠀⠫⠪⠀⠑,2
 Unit 14 Shapes and Angles,∠ 30°-∠ 15°,⠫⠪⠀⠼⠒⠴⠘⠨⠡⠐⠤⠫⠪⠀⠼⠂⠢⠘⠨⠡,2
-Unit 14 Shapes and Angles,$\angle$ $30^\circ-\angle$ $15^\circ$,⠫⠪⠀⠼⠒⠴⠘⠨⠡⠐⠤⠫⠪⠀⠼⠂⠢⠘⠨⠡,2
+Unit 14 Shapes and Angles,$\angle 30^\circ-\angle$ $15^\circ$,⠫⠪⠀⠼⠒⠴⠘⠨⠡⠐⠤⠫⠪⠀⠼⠂⠢⠘⠨⠡,2
 Unit 14 Shapes and Angles,Measure ∠ q,⠠⠍⠂⠎⠥⠗⠑⠀⠸⠩⠀⠫⠪⠀⠟⠀⠸⠱,2
+Unit 14 Shapes and Angles,Measure $\angle q$,⠠⠍⠂⠎⠥⠗⠑⠀⠸⠩⠀⠫⠪⠀⠟⠀⠸⠱,2
 Unit 14 Shapes and Angles,Are ∠ M and ∠ N congruent?,⠠⠜⠑⠀⠸⠩⠀⠫⠪⠀⠠⠍⠀⠠⠄⠯⠀⠫⠪⠀⠠⠝⠀⠸⠱⠀⠤⠛⠗⠥⠢⠞⠦,2
+Unit 14 Shapes and Angles,Are $\angle M$ and $\angle N$ congruent?,⠠⠜⠑⠀⠸⠩⠀⠫⠪⠀⠠⠍⠀⠠⠄⠯⠀⠫⠪⠀⠠⠝⠀⠸⠱⠀⠤⠛⠗⠥⠢⠞⠦,2
 "Unit 15 Lines, Arrows, and Modifiers",←,⠫⠪⠒⠒,2
+"Unit 15 Lines, Arrows, and Modifiers",$\leftarrow$,⠫⠪⠒⠒,2
 "Unit 15 Lines, Arrows, and Modifiers",↔,⠫⠪⠒⠒⠕,2
+"Unit 15 Lines, Arrows, and Modifiers",$\leftrightarrow$,⠫⠪⠒⠒⠕,2
 "Unit 15 Lines, Arrows, and Modifiers",∥,⠫⠇,2
+"Unit 15 Lines, Arrows, and Modifiers",$\parallel$,⠫⠇,2
 "Unit 15 Lines, Arrows, and Modifiers",⟂,⠫⠏,2
+"Unit 15 Lines, Arrows, and Modifiers",$\perp$,⠫⠏,2
 "Unit 15 Lines, Arrows, and Modifiers",q → r,⠟⠀⠫⠕⠀⠗,2
 "Unit 15 Lines, Arrows, and Modifiers",$q \rightarrow r$,⠟⠀⠫⠕⠀⠗,2
 "Unit 15 Lines, Arrows, and Modifiers",a' ∥ b,⠁⠄⠀⠫⠇⠀⠃,2
 "Unit 15 Lines, Arrows, and Modifiers",s ↔ t,⠎⠀⠫⠪⠒⠒⠕⠀⠞,2
 "Unit 15 Lines, Arrows, and Modifiers",Is DE ∥ FG?,⠠⠊⠎⠀⠸⠩⠀⠠⠙⠠⠑⠀⠫⠇⠀⠠⠋⠠⠛⠀⠸⠱⠦,2
+"Unit 15 Lines, Arrows, and Modifiers",Is $DE \parallel FG$?,⠠⠊⠎⠀⠸⠩⠀⠠⠙⠠⠑⠀⠫⠇⠀⠠⠋⠠⠛⠀⠸⠱⠦,2
 "Unit 15 Lines, Arrows, and Modifiers",line ae ⟂ line bc,⠸⠩⠀⠇⠊⠝⠑⠀⠁⠑⠀⠫⠏⠀⠇⠊⠝⠑⠀⠃⠉⠀⠸⠱,2
 "Unit 15 Lines, Arrows, and Modifiers",⌒,⠫⠁,2
 "Unit 15 Lines, Arrows, and Modifiers",˙,⠡,2
@@ -8327,35 +8431,49 @@ Unit 14 Shapes and Angles,Are ∠ M and ∠ N congruent?,⠠⠜⠑⠀⠸⠩⠀�
 "Unit 15 Lines, Arrows, and Modifiers",$\overline{x + y}$,⠐⠭⠬⠽⠣⠱⠻,2
 "Unit 15 Lines, Arrows, and Modifiers",ṃ,⠐⠍⠩⠡⠻,2
 More Signs of Comparison,≤,⠐⠅⠱,2
+More Signs of Comparison,$\leq$,⠐⠅⠱,2
 More Signs of Comparison,≥,⠨⠂⠱,2
+More Signs of Comparison,$\geq$,⠨⠂⠱,2
 More Signs of Comparison,∼,⠈⠱,2
 More Signs of Comparison,≈,⠈⠱⠈⠱,2
+More Signs of Comparison,$\approx$,⠈⠱⠈⠱,2
 More Signs of Comparison,≅,⠈⠱⠨⠅,2
+More Signs of Comparison,$\cong$,⠈⠱⠨⠅,2
 More Signs of Comparison,∶,⠐⠂,2
 More Signs of Comparison,∷,⠰⠆,2
 More Signs of Comparison,∴,⠠⠡,2
+More Signs of Comparison,$\therefore$,⠠⠡,2
 More Signs of Comparison,q ≥ 25,⠟⠀⠨⠂⠱⠀⠼⠆⠢,2
 More Signs of Comparison,$q \geq 25$,⠟⠀⠨⠂⠱⠀⠼⠆⠢,2
 More Signs of Comparison,π ≈ 3.14,⠨⠏⠀⠈⠱⠈⠱⠀⠼⠒⠨⠂⠲,2
 More Signs of Comparison,$\pi \approx 3.14$,⠨⠏⠀⠈⠱⠈⠱⠀⠼⠒⠨⠂⠲,2
 More Signs of Comparison,1 in. ≈ 2.5 cm.,⠼⠂⠀⠊⠝⠲⠀⠈⠱⠈⠱⠀⠼⠆⠨⠢⠀⠉⠍⠲,2
 More Signs of Comparison,E = F ∴ F = E,⠠⠑⠀⠨⠅⠀⠠⠋⠀⠠⠡⠀⠠⠋⠀⠨⠅⠀⠠⠑,2
+More Signs of Comparison,$E = F \therefore F = E$,⠠⠑⠀⠨⠅⠀⠠⠋⠀⠠⠡⠀⠠⠋⠀⠨⠅⠀⠠⠑,2
 More Signs of Comparison,≠,⠌⠨⠅,2
+More Signs of Comparison,$\neq$,⠌⠨⠅,2
 More Signs of Comparison,≯,⠌⠨⠂,2
+More Signs of Comparison,$\ngtr$,⠌⠨⠂,2
 More Signs of Comparison,≮,⠌⠐⠅,2
+More Signs of Comparison,$\nless$,⠌⠐⠅,2
 More Signs of Comparison,∦,⠌⠫⠇,2
+More Signs of Comparison,$\nparallel$,⠌⠫⠇,2
 More Signs of Comparison,30\%≠\frac{1}{3},⠼⠒⠴⠈⠴⠀⠌⠨⠅⠀⠹⠂⠌⠒⠼,2
 More Signs of Comparison,$30\%\neq \frac{1}{3}$,⠼⠒⠴⠈⠴⠀⠌⠨⠅⠀⠹⠂⠌⠒⠼,2
 More Signs of Comparison,EF ∦ GH,⠠⠑⠠⠋⠀⠌⠫⠇⠀⠠⠛⠠⠓,2
+More Signs of Comparison,$EF \nparallel GH$,⠠⠑⠠⠋⠀⠌⠫⠇⠀⠠⠛⠠⠓,2
 More Signs of Comparison,5x ≯ 10,⠼⠢⠭⠀⠌⠨⠂⠀⠼⠂⠴,2
 More Signs of Comparison,Triangle abc ≇ Triangle def,⠸⠩⠀⠠⠞⠗⠊⠁⠝⠛⠇⠑⠀⠁⠃⠉⠀⠌⠈⠱⠨⠅⠀⠠⠞⠗⠊⠁⠝⠛⠇⠑⠀⠙⠑⠋⠀⠸⠱,2
 More Signs of Comparison,"Evaluate; p = q, but q ≠ r.",⠠⠑⠧⠁⠇⠥⠁⠞⠑⠆⠀⠸⠩⠀⠏⠀⠨⠅⠀⠟⠠⠀⠠⠄⠃⠥⠞⠀⠟⠀⠌⠨⠅⠀⠗⠀⠸⠱⠲,2
 More Signs of Comparison,"Evaluate; $p = q$, but $q \neq r$.",⠠⠑⠧⠁⠇⠥⠁⠞⠑⠆⠀⠸⠩⠀⠏⠀⠨⠅⠀⠟⠠⠀⠠⠄⠃⠥⠞⠀⠟⠀⠌⠨⠅⠀⠗⠀⠸⠱⠲,2
 More Signs of Comparison,±,⠬⠤,2
+More Signs of Comparison,$\pm$,⠬⠤,2
 More Signs of Comparison,∓,⠤⠬,2
+More Signs of Comparison,$\mp$,⠤⠬,2
 More Signs of Comparison,x±5,⠭⠬⠤⠢,2
 More Signs of Comparison,$x\pm5$,⠭⠬⠤⠢,2
 More Signs of Comparison,5∓4 = y,⠼⠢⠤⠬⠲⠀⠨⠅⠀⠽,2
+More Signs of Comparison,$5\mp4 = y$,⠼⠢⠤⠬⠲⠀⠨⠅⠀⠽,2
 More Signs of Comparison,\sqrt{225}=±15,⠜⠆⠆⠢⠻⠀⠨⠅⠀⠬⠤⠼⠂⠢,2
 More Signs of Comparison,$\sqrt{225}=\pm 15$,⠜⠆⠆⠢⠻⠀⠨⠅⠀⠬⠤⠼⠂⠢,2
 More Signs of Comparison,3 ft = ±1 m,⠼⠒⠀⠋⠞⠀⠨⠅⠀⠬⠤⠼⠂⠀⠰⠍,2
@@ -8369,6 +8487,7 @@ More Signs of Comparison,&,⠸⠯,2
 More Signs of Comparison,A&B,⠠⠁⠸⠯⠠⠃,2
 More Signs of Comparison,x#y,⠭⠨⠼⠽,2
 More Signs of Comparison,D∗E,⠠⠙⠈⠼⠠⠑,2
+More Signs of Comparison,$D\ast E$,⠠⠙⠈⠼⠠⠑,2
 More Signs of Comparison,Z* = conjugate of Z.,⠸⠩⠀⠠⠵⠈⠼⠀⠨⠅⠀⠸⠱⠀⠒⠚⠥⠛⠁⠞⠑⠀⠷⠀⠰⠠⠵⠲,2
 More Signs of Comparison,*See note A,⠈⠼⠠⠎⠑⠑⠀⠝⠕⠞⠑⠀⠰⠠⠁,2
 More Signs of Comparison,*274*,⠈⠼⠼⠆⠶⠲⠈⠼,2
@@ -8381,30 +8500,43 @@ More Signs of Comparison,15# (@ $10),⠼⠂⠢⠨⠼⠀⠷⠈⠁⠀⠈⠎⠂⠴�
 "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",x ≤ 15 or x ≥ 20,⠭⠀⠐⠅⠱⠀⠼⠂⠢⠀⠕⠗⠀⠭⠀⠨⠂⠱⠀⠼⠆⠴,2
 "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",$x \leq 15$ or $x \geq 20$,⠭⠀⠐⠅⠱⠀⠼⠂⠢⠀⠕⠗⠀⠭⠀⠨⠂⠱⠀⠼⠆⠴,2
 "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",AB ∦ CD,⠠⠁⠠⠃⠀⠌⠫⠇⠀⠠⠉⠠⠙,2
+"Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",$AB \nparallel CD$,⠠⠁⠠⠃⠀⠌⠫⠇⠀⠠⠉⠠⠙,2
 "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",1 yd ≯ 1 m,⠼⠂⠀⠽⠙⠀⠌⠨⠂⠀⠼⠂⠀⠰⠍,2
 "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",\frac{3}{4}≠\frac{2}{3},⠹⠒⠌⠲⠼⠀⠌⠨⠅⠀⠹⠆⠌⠒⠼,2
 "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",$\frac{3}{4}\neq \frac{2}{3}$,⠹⠒⠌⠲⠼⠀⠌⠨⠅⠀⠹⠆⠌⠒⠼,2
 "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",\sqrt{x²}=±\sqrt{4},⠜⠭⠘⠆⠐⠻⠀⠨⠅⠀⠬⠤⠜⠲⠻,2
 "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",$\sqrt{{x}^{2}}=\pm \sqrt{4}$,⠜⠭⠘⠆⠐⠻⠀⠨⠅⠀⠬⠤⠜⠲⠻,2
 "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",-5- -6 = 1,⠤⠼⠢⠤⠐⠤⠖⠀⠨⠅⠀⠼⠂,2
+"Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice",-5- $-6 = 1$,⠤⠼⠢⠤⠐⠤⠖⠀⠨⠅⠀⠼⠂,2
 Unit 18 Set Notation,"Set A = {1, 2, 3, 4}",⠠⠎⠑⠞⠀⠠⠁⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠨⠾,2
 Unit 18 Set Notation,"Set B = {3, 4, 5}",⠠⠎⠑⠞⠀⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠠⠀⠢⠨⠾,2
 Unit 18 Set Notation,∩,⠨⠩,2
+Unit 18 Set Notation,$\cap$,⠨⠩,2
 Unit 18 Set Notation,∪,⠨⠬,2
+Unit 18 Set Notation,$\cup$,⠨⠬,2
 Unit 18 Set Notation,"A ∩ B = {3, 4}",⠠⠁⠨⠩⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠨⠾,2
 Unit 18 Set Notation,"A ∪ B = {1, 2, 3, 4, 5}",⠠⠁⠨⠬⠠⠃⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠠⠀⠢⠨⠾,2
 Unit 18 Set Notation,⊂,⠸⠐⠅,2
+Unit 18 Set Notation,$\subset$,⠸⠐⠅,2
 Unit 18 Set Notation,⊃,⠸⠨⠂,2
+Unit 18 Set Notation,$\supset$,⠸⠨⠂,2
 Unit 18 Set Notation,∈,⠈⠑,2
+Unit 18 Set Notation,$\in$,⠈⠑,2
 Unit 18 Set Notation,∴,⠠⠡,2
+Unit 18 Set Notation,$\therefore$,⠠⠡,2
 Unit 18 Set Notation,5 ∈ B,⠼⠢⠀⠈⠑⠀⠠⠃,2
+Unit 18 Set Notation,$5 \in B$,⠼⠢⠀⠈⠑⠀⠠⠃,2
 Unit 18 Set Notation,C ⊂ B,⠠⠉⠀⠸⠐⠅⠀⠠⠃,2
+Unit 18 Set Notation,$C \subset B$,⠠⠉⠀⠸⠐⠅⠀⠠⠃,2
 Unit 18 Set Notation,A ⊃ C,⠠⠁⠀⠸⠨⠂⠀⠠⠉,2
+Unit 18 Set Notation,$A \supset C$,⠠⠁⠀⠸⠨⠂⠀⠠⠉,2
 Unit 18 Set Notation,{x | x<5},⠨⠷⠭⠀⠳⠀⠭⠀⠐⠅⠀⠢⠨⠾,2
 Unit 18 Set Notation,{x | $x<5}$,⠨⠷⠭⠀⠳⠀⠭⠀⠐⠅⠀⠢⠨⠾,2
 Unit 18 Set Notation,a = b ∴ b = a,⠁⠀⠨⠅⠀⠃⠀⠠⠡⠀⠃⠀⠨⠅⠀⠁,2
+Unit 18 Set Notation,$a = b \therefore b = a$,⠁⠀⠨⠅⠀⠃⠀⠠⠡⠀⠃⠀⠨⠅⠀⠁,2
 Unit 18 Set Notation,"Find x if; x = {red, blue, pink}",⠠⠋⠔⠙⠀⠰⠭⠀⠊⠋⠆⠀⠸⠩⠀⠭⠀⠨⠅⠀⠨⠷⠗⠑⠙⠠⠀⠃⠇⠥⠑⠠⠀⠏⠊⠝⠅⠨⠾⠀⠸⠱,2
 Unit 18 Set Notation,4 ∉ A,⠼⠲⠀⠌⠈⠑⠀⠠⠁,2
+Unit 18 Set Notation,$4 \notin A$,⠼⠲⠀⠌⠈⠑⠀⠠⠁,2
 Unit 18 Set Notation,X ⊄ Y,⠠⠭⠀⠌⠸⠐⠅⠀⠠⠽,2
 Unit 18 Set Notation,"A = {2, 4, 6, …, 10}",⠠⠁⠀⠨⠅⠀⠨⠷⠆⠠⠀⠲⠠⠀⠖⠠⠀⠄⠄⠄⠠⠀⠂⠴⠨⠾,2
 Unit 18 Set Notation,"{2+2, 2+3, 2+4}",⠨⠷⠆⠬⠆⠠⠀⠆⠬⠒⠠⠀⠆⠬⠲⠨⠾,2
@@ -8414,7 +8546,9 @@ Unit 18 Set Notation,"[.011, .11, 1.1, 11]",⠈⠷⠨⠴⠂⠂⠠⠀⠨⠂⠂⠠
 Unit 18 Set Notation,"{i, ii, iii, iv, v}",⠨⠷⠊⠠⠀⠊⠊⠠⠀⠊⠊⠊⠠⠀⠊⠧⠠⠀⠧⠨⠾,2
 Unit 18 Set Notation,"{∠ d, ∠ e, ∠ f}",⠨⠷⠫⠪⠀⠙⠠⠀⠫⠪⠀⠑⠠⠀⠫⠪⠀⠋⠨⠾,2
 Unit 18 – Set Notation and Enclosed List Practice,23 ∉ E,⠼⠆⠒⠀⠌⠈⠑⠀⠠⠑,2
+Unit 18 – Set Notation and Enclosed List Practice,$23 \notin E$,⠼⠆⠒⠀⠌⠈⠑⠀⠠⠑,2
 Unit 18 – Set Notation and Enclosed List Practice,A ⊃ Z,⠠⠁⠀⠸⠨⠂⠀⠠⠵,2
+Unit 18 – Set Notation and Enclosed List Practice,$A \supset Z$,⠠⠁⠀⠸⠨⠂⠀⠠⠵,2
 Unit 18 – Set Notation and Enclosed List Practice,"M ∩ N = {2, 3, 4}",⠠⠍⠨⠩⠠⠝⠀⠨⠅⠀⠨⠷⠆⠠⠀⠒⠠⠀⠲⠨⠾,2
 Unit 18 – Set Notation and Enclosed List Practice,"{1,4} ⊂ Y",⠨⠷⠂⠠⠲⠨⠾⠀⠸⠐⠅⠀⠠⠽,2
 Unit 19 More Functions,tan 61° = 1.804,⠞⠁⠝⠀⠼⠖⠂⠘⠨⠡⠀⠨⠅⠀⠼⠂⠨⠦⠴⠲,2
@@ -8451,9 +8585,7 @@ Unit 19 – More Functions Practice,$|-ab|=|ab|$,⠳⠤⠁⠃⠳⠀⠨⠅⠀⠳�
 Unit 19 – More Functions Practice,{\log }₃81=4,⠇⠕⠛⠒⠀⠼⠦⠂⠀⠨⠅⠀⠼⠲,2
 Unit 19 – More Functions Practice,${\log }_{3}81=4$,⠇⠕⠛⠒⠀⠼⠦⠂⠀⠨⠅⠀⠼⠲,2
 Unit 19 – More Functions Practice,Tangent identity is \tan θ=\frac{\sin θ}{\cos θ}.,⠠⠞⠁⠝⠛⠢⠞⠀⠊⠙⠢⠞⠰⠽⠀⠊⠎⠸⠩⠀⠞⠁⠝⠀⠨⠹⠀⠨⠅⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼⠀⠸⠱⠲,2
-Unit 19 – More Functions Practice,Tangent identity is \tan θ=\frac{\sin θ}{\cos θ}.,⠠⠞⠁⠝⠛⠑⠝⠞⠀⠊⠙⠑⠝⠞⠊⠞⠽⠀⠊⠎⠸⠩⠀⠞⠁⠝⠀⠨⠹⠀⠨⠅⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼⠀⠸⠱⠲,1
 Unit 19 – More Functions Practice,Tangent identity is $\tan \theta =\frac{\sin \theta }{\cos \theta }$.,⠠⠞⠁⠝⠛⠢⠞⠀⠊⠙⠢⠞⠰⠽⠀⠊⠎⠸⠩⠀⠞⠁⠝⠀⠨⠹⠀⠨⠅⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼⠀⠸⠱⠲,2
-Unit 19 – More Functions Practice,Tangent identity is $\tan \theta =\frac{\sin \theta }{\cos \theta }$.,⠠⠞⠁⠝⠛⠑⠝⠞⠀⠊⠙⠑⠝⠞⠊⠞⠽⠀⠊⠎⠸⠩⠀⠞⠁⠝⠀⠨⠹⠀⠨⠅⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼⠀⠸⠱⠲,1
 Unit 19 – More Functions Practice,{\log }_{a}B,⠇⠕⠛⠰⠁⠀⠠⠃,2
 Unit 19 – More Functions Practice,${\log }_{a}B$,⠇⠕⠛⠰⠁⠀⠠⠃,2
 Unit 19 – More Functions Practice,\cos θ=\frac{A}{H},⠉⠕⠎⠀⠨⠹⠀⠨⠅⠀⠹⠠⠁⠌⠠⠓⠼,2
@@ -8467,14 +8599,10 @@ Unit 20 Chemistry,$NaHCO^{3}$,⠠⠝⠁⠠⠓⠠⠉⠠⠕⠒,2
 Unit 20 Chemistry,Two hydrogens and one oxygen make water.,⠠⠞⠺⠕⠀⠓⠽⠙⠗⠕⠛⠢⠎⠀⠯⠀⠐⠕⠀⠕⠭⠽⠛⠢⠀⠍⠁⠅⠑⠀⠺⠁⠞⠻⠲,2
 Unit 20 Chemistry,Skin cream often contains AHA or BHA.,⠠⠎⠅⠔⠀⠉⠗⠂⠍⠀⠷⠞⠢⠀⠒⠞⠁⠔⠎⠀⠠⠠⠁⠓⠁⠀⠕⠗⠀⠠⠠⠃⠓⠁⠲,2
 Unit 20 Chemistry,Two hydrogens and one oxygen make H₂O.,⠠⠞⠺⠕⠀⠓⠽⠙⠗⠕⠛⠢⠎⠀⠯⠀⠐⠕⠀⠕⠭⠽⠛⠢⠀⠍⠁⠅⠑⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱⠲,2
-Unit 20 Chemistry,Two hydrogens and one oxygen make H₂O.,⠠⠞⠺⠕⠀⠓⠽⠙⠗⠕⠛⠑⠝⠎⠀⠁⠝⠙⠀⠕⠝⠑⠀⠕⠭⠽⠛⠑⠝⠀⠍⠁⠅⠑⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱⠲,1
 Unit 20 Chemistry,Two hydrogens and one oxygen make $H_{2}O$.,⠠⠞⠺⠕⠀⠓⠽⠙⠗⠕⠛⠢⠎⠀⠯⠀⠐⠕⠀⠕⠭⠽⠛⠢⠀⠍⠁⠅⠑⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱⠲,2
-Unit 20 Chemistry,Two hydrogens and one oxygen make $H_{2}O$.,⠠⠞⠺⠕⠀⠓⠽⠙⠗⠕⠛⠑⠝⠎⠀⠁⠝⠙⠀⠕⠝⠑⠀⠕⠭⠽⠛⠑⠝⠀⠍⠁⠅⠑⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱⠲,1
 Unit 20 Chemistry,H+H+O = H₂0,⠸⠩⠀⠠⠓⠬⠠⠓⠬⠠⠕⠀⠨⠅⠀⠠⠓⠆⠠⠕⠀⠸⠱,2
 Unit 20 Chemistry,Water: H₂0,⠠⠺⠁⠞⠻⠒⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱,2
-Unit 20 Chemistry,Water: H₂0,⠠⠺⠁⠞⠑⠗⠒⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱,1
 Unit 20 Chemistry,Water: $H_{2}0$,⠠⠺⠁⠞⠻⠒⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱,2
-Unit 20 Chemistry,Water: $H_{2}0$,⠠⠺⠁⠞⠑⠗⠒⠀⠸⠩⠀⠠⠓⠆⠠⠕⠀⠸⠱,1
 Unit 20 Chemistry,Sugar: C₆H₁₂O₆,⠠⠎⠥⠛⠜⠒⠀⠸⠩⠀⠠⠉⠖⠠⠓⠂⠆⠠⠕⠖,2
 Unit 20 Chemistry,Sugar: $C_{6}H_{12}O_{6}$,⠠⠎⠥⠛⠜⠒⠀⠸⠩⠀⠠⠉⠖⠠⠓⠂⠆⠠⠕⠖,2
 Unit 20 Chemistry,Fe²⁺+e¹⁻,⠠⠋⠑⠘⠆⠬⠐⠬⠑⠘⠤,2
@@ -8486,20 +8614,14 @@ Unit 20 Chemistry,Iron(II) also written as $Fe^{2+}$,⠠⠊⠗⠕⠝⠷⠠⠠⠊
 Unit 20 Chemistry,Lead(IV) also Pb⁴⁺,⠠⠇⠂⠙⠷⠠⠠⠊⠧⠾⠀⠁⠇⠀⠸⠩⠀⠠⠏⠃⠘⠲⠬⠀⠸⠱,2
 Unit 20 Chemistry,Lead(IV) also $Pb^{4+}$,⠠⠇⠂⠙⠷⠠⠠⠊⠧⠾⠀⠁⠇⠀⠸⠩⠀⠠⠏⠃⠘⠲⠬⠀⠸⠱,2
 Unit 20 Chemistry,Carbon-14: ¹⁴₆C,⠠⠉⠜⠃⠕⠝⠤⠼⠁⠙⠒⠀⠸⠩⠀⠰⠖⠘⠂⠲⠐⠠⠉⠀⠸⠱,2
-Unit 20 Chemistry,Carbon-14: ¹⁴₆C,⠠⠉⠁⠗⠃⠕⠝⠤⠼⠁⠙⠒⠀⠸⠩⠀⠰⠖⠘⠂⠲⠐⠠⠉⠀⠸⠱,1
 Unit 20 Chemistry,Carbon-14: $^{14}_{6}C$,⠠⠉⠜⠃⠕⠝⠤⠼⠁⠙⠒⠀⠸⠩⠀⠰⠖⠘⠂⠲⠐⠠⠉⠀⠸⠱,2
-Unit 20 Chemistry,Carbon-14: $^{14}_{6}C$,⠠⠉⠁⠗⠃⠕⠝⠤⠼⠁⠙⠒⠀⠸⠩⠀⠰⠖⠘⠂⠲⠐⠠⠉⠀⠸⠱,1
 Unit 20 Chemistry,Synthetic Uranium: ²³²₉₂U,⠠⠎⠽⠝⠮⠞⠊⠉⠀⠠⠥⠗⠁⠝⠊⠥⠍⠒⠀⠸⠩⠀⠰⠔⠆⠘⠆⠒⠆⠐⠠⠥⠀⠸⠱,2
-Unit 20 Chemistry,Synthetic Uranium: ²³²₉₂U,⠠⠎⠽⠝⠞⠓⠑⠞⠊⠉⠀⠠⠥⠗⠁⠝⠊⠥⠍⠒⠀⠸⠩⠀⠰⠔⠆⠘⠆⠒⠆⠐⠠⠥⠀⠸⠱,1
 Unit 20 Chemistry,Synthetic Uranium: $^{232}_{92}U$,⠠⠎⠽⠝⠮⠞⠊⠉⠀⠠⠥⠗⠁⠝⠊⠥⠍⠒⠀⠸⠩⠀⠰⠔⠆⠘⠆⠒⠆⠐⠠⠥⠀⠸⠱,2
-Unit 20 Chemistry,Synthetic Uranium: $^{232}_{92}U$,⠠⠎⠽⠝⠞⠓⠑⠞⠊⠉⠀⠠⠥⠗⠁⠝⠊⠥⠍⠒⠀⠸⠩⠀⠰⠔⠆⠘⠆⠒⠆⠐⠠⠥⠀⠸⠱,1
 Unit 20 Chemistry,<b>E</b> = mc²,⠸⠰⠠⠑⠀⠨⠅⠀⠍⠉⠘⠆,2
 Unit 20 Chemistry,<b>E</b> = $mc^{2}$,⠸⠰⠠⠑⠀⠨⠅⠀⠍⠉⠘⠆,2
 Unit 20 Chemistry,<b>C</b> = λν,⠸⠰⠠⠉⠀⠨⠅⠀⠨⠇⠨⠝,2
 Unit 20 – Chemistry Practice,Hydrogen peroxide is H₂O₂.,⠠⠓⠽⠙⠗⠕⠛⠢⠀⠏⠻⠕⠭⠊⠙⠑⠀⠊⠎⠀⠸⠩⠀⠠⠓⠆⠠⠕⠆⠀⠸⠱⠲,2
-Unit 20 – Chemistry Practice,Hydrogen peroxide is H₂O₂.,⠠⠓⠽⠙⠗⠕⠛⠑⠝⠀⠏⠑⠗⠕⠭⠊⠙⠑⠀⠊⠎⠀⠸⠩⠀⠠⠓⠆⠠⠕⠆⠀⠸⠱⠲,1
 Unit 20 – Chemistry Practice,Hydrogen peroxide is $H_{2}O_{2}$.,⠠⠓⠽⠙⠗⠕⠛⠢⠀⠏⠻⠕⠭⠊⠙⠑⠀⠊⠎⠀⠸⠩⠀⠠⠓⠆⠠⠕⠆⠀⠸⠱⠲,2
-Unit 20 – Chemistry Practice,Hydrogen peroxide is $H_{2}O_{2}$.,⠠⠓⠽⠙⠗⠕⠛⠑⠝⠀⠏⠑⠗⠕⠭⠊⠙⠑⠀⠊⠎⠀⠸⠩⠀⠠⠓⠆⠠⠕⠆⠀⠸⠱⠲,1
 Unit 20 – Chemistry Practice,C₃₊,⠠⠉⠘⠒⠬,2
 Unit 20 – Chemistry Practice,$C_{3+}$,⠠⠉⠘⠒⠬,2
 Unit 20 – Chemistry Practice,Potassium manganate(VII),⠠⠏⠕⠞⠁⠎⠎⠊⠥⠍⠀⠍⠁⠝⠛⠁⠝⠁⠞⠑⠷⠠⠠⠧⠊⠊⠾,2

@@ -1,27 +1,41 @@
 ﻿Section	Print	Braille	Grade
 Unit 2 Signs of Operation and Comparison	+	⠬	2
-Unit 2 Signs of Operation and Comparison	-	⠤	2
+Unit 2 Signs of Operation and Comparison	−	⠤	2
+Unit 2 Signs of Operation and Comparison	$-$	⠤	2
 Unit 2 Signs of Operation and Comparison	∙	⠡	2
+Unit 2 Signs of Operation and Comparison	$\cdot$	⠡	2
+Unit 2 Signs of Operation and Comparison	×	⠈⠡	2
+Unit 2 Signs of Operation and Comparison	$\times$	⠈⠡	2
 Unit 2 Signs of Operation and Comparison	3+3+3+3	⠼⠒⠬⠒⠬⠒⠬⠒	2
 Unit 2 Signs of Operation and Comparison	$3+3+3+3$	⠼⠒⠬⠒⠬⠒⠬⠒	2
 Unit 2 Signs of Operation and Comparison	12-7	⠼⠂⠆⠤⠶	2
 Unit 2 Signs of Operation and Comparison	2∙8	⠼⠆⠡⠦	2
+Unit 2 Signs of Operation and Comparison	$2\cdot8$	⠼⠆⠡⠦	2
 Unit 2 Signs of Operation and Comparison	8x2	⠼⠦⠈⠡⠆	2
 Unit 2 Signs of Operation and Comparison	54÷6-4	⠼⠢⠲⠨⠌⠖⠤⠲	2
 Unit 2 Signs of Operation and Comparison	$54\div6-4$	⠼⠢⠲⠨⠌⠖⠤⠲	2
 Unit 2 Signs of Operation and Comparison	2∙3+5∙6	⠼⠆⠡⠒⠬⠢⠡⠖	2
+Unit 2 Signs of Operation and Comparison	$2\cdot3+5\cdot6$	⠼⠆⠡⠒⠬⠢⠡⠖	2
 Unit 2 Signs of Operation and Comparison	=	⠨⠅	2
+Unit 2 Signs of Operation and Comparison	$=$	⠨⠅	2
 Unit 2 Signs of Operation and Comparison	<	⠐⠅	2
+Unit 2 Signs of Operation and Comparison	$<$	⠐⠅	2
 Unit 2 Signs of Operation and Comparison	>	⠨⠂	2
+Unit 2 Signs of Operation and Comparison	$>$	⠨⠂	2
 Unit 2 Signs of Operation and Comparison	3x4 = 12	⠼⠒⠈⠡⠲⠀⠨⠅⠀⠼⠂⠆	2
 Unit 2 Signs of Operation and Comparison	$3x4 = 12$	⠼⠒⠈⠡⠲⠀⠨⠅⠀⠼⠂⠆	2
 Unit 2 Signs of Operation and Comparison	6+5∙2 > 15	⠼⠖⠬⠢⠡⠆⠀⠨⠂⠀⠼⠂⠢	2
+Unit 2 Signs of Operation and Comparison	$6+5\cdot2 > 15$	⠼⠖⠬⠢⠡⠆⠀⠨⠂⠀⠼⠂⠢	2
 Unit 2 Signs of Operation and Comparison	72 < 9x9	⠼⠶⠆⠀⠐⠅⠀⠼⠔⠈⠡⠔	2
 Unit 2 Signs of Operation and Comparison	$72 < 9x9$	⠼⠶⠆⠀⠐⠅⠀⠼⠔⠈⠡⠔	2
 Unit 2 Signs of Operation and Comparison	27 = 3∙9 = 3∙3∙3	⠼⠆⠶⠀⠨⠅⠀⠼⠒⠡⠔⠀⠨⠅⠀⠼⠒⠡⠒⠡⠒	2
+Unit 2 Signs of Operation and Comparison	$27 = 3\cdot9 = 3\cdot3\cdot3$	⠼⠆⠶⠀⠨⠅⠀⠼⠒⠡⠔⠀⠨⠅⠀⠼⠒⠡⠒⠡⠒	2
 Unit 2 Signs of Operation and Comparison	4-8 = -4	⠼⠲⠤⠦⠀⠨⠅⠀⠤⠼⠲	2
+Unit 2 Signs of Operation and Comparison	$4-8 = -4$	⠼⠲⠤⠦⠀⠨⠅⠀⠤⠼⠲	2
 Unit 2 Signs of Operation and Comparison	-5-5 = -10	⠤⠼⠢⠤⠢⠀⠨⠅⠀⠤⠼⠂⠴	2
+Unit 2 Signs of Operation and Comparison	$-5-5 = -10$	⠤⠼⠢⠤⠢⠀⠨⠅⠀⠤⠼⠂⠴	2
 Unit 2 Signs of Operation and Comparison	-13+10 = -3	⠤⠼⠂⠒⠬⠂⠴⠀⠨⠅⠀⠤⠼⠒	2
+Unit 2 Signs of Operation and Comparison	$-13+10 = -3$	⠤⠼⠂⠒⠬⠂⠴⠀⠨⠅⠀⠤⠼⠒	2
 Unit 2 – Signs of Operations and Comparisons Practice	3+3+3 < 10	⠼⠒⠬⠒⠬⠒⠀⠐⠅⠀⠼⠂⠴	2
 Unit 2 – Signs of Operations and Comparisons Practice	$3+3+3 < 10$	⠼⠒⠬⠒⠬⠒⠀⠐⠅⠀⠼⠂⠴	2
 Unit 2 – Signs of Operations and Comparisons Practice	4,000+500 = 4,500	⠼⠲⠠⠴⠴⠴⠬⠢⠴⠴⠀⠨⠅⠀⠼⠲⠠⠢⠴⠴	2
@@ -33,15 +47,20 @@ Unit 2 – Signs of Operations and Comparisons Practice	$152-37 < 125$	⠼⠂⠢
 Unit 2 – Signs of Operations and Comparisons Practice	65>8x8	⠼⠖⠢⠀⠨⠂⠀⠼⠦⠈⠡⠦	2
 Unit 2 – Signs of Operations and Comparisons Practice	$65>8x8$	⠼⠖⠢⠀⠨⠂⠀⠼⠦⠈⠡⠦	2
 Unit 2 – Signs of Operations and Comparisons Practice	11∙11 = 121	⠼⠂⠂⠡⠂⠂⠀⠨⠅⠀⠼⠂⠆⠂	2
+Unit 2 – Signs of Operations and Comparisons Practice	$11\cdot11 = 121$	⠼⠂⠂⠡⠂⠂⠀⠨⠅⠀⠼⠂⠆⠂	2
 Unit 2 – Signs of Operations and Comparisons Practice	-52÷8 = -6.5	⠤⠼⠢⠆⠨⠌⠦⠀⠨⠅⠀⠤⠼⠖⠨⠢	2
+Unit 2 – Signs of Operations and Comparisons Practice	$-52\div8 = -6.5$	⠤⠼⠢⠆⠨⠌⠦⠀⠨⠅⠀⠤⠼⠖⠨⠢	2
 Unit 2 – Signs of Operations and Comparisons Practice	55-50+5 = 10	⠼⠢⠢⠤⠢⠴⠬⠢⠀⠨⠅⠀⠼⠂⠴	2
 Unit 2 – Signs of Operations and Comparisons Practice	$55-50+5 = 10$	⠼⠢⠢⠤⠢⠴⠬⠢⠀⠨⠅⠀⠼⠂⠴	2
 Unit 2 Signs of Omission	6x? = 24	⠼⠖⠈⠡⠿⠀⠨⠅⠀⠼⠆⠲	2
 Unit 2 Signs of Omission	45÷9 = ?	⠼⠲⠢⠨⠌⠔⠀⠨⠅⠀⠿	2
+Unit 2 Signs of Omission	$45\div9 = ?$	⠼⠲⠢⠨⠌⠔⠀⠨⠅⠀⠿	2
 Unit 2 Signs of Omission	32 < 6?6	⠼⠒⠆⠀⠐⠅⠀⠼⠖⠿⠖	2
 Unit 2 Signs of Omission	9+____ = 87	⠼⠔⠬⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠦⠶	2
+Unit 2 Signs of Omission	$9+\_\_\_\_ = 87$	⠼⠔⠬⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠦⠶	2
 Unit 2 Signs of Omission	5 ____ 7	⠼⠢⠀⠤⠤⠤⠤⠀⠼⠶	2
 Unit 2 Signs of Omission	____ ÷ 3 = 8	⠤⠤⠤⠤⠀⠨⠌⠒⠀⠨⠅⠀⠼⠦	2
+Unit 2 Signs of Omission	$\_\_\_\_ \div 3 = 8$	⠤⠤⠤⠤⠀⠨⠌⠒⠀⠨⠅⠀⠼⠦	2
 Unit 2 Signs of Omission	21, 22, ____, 24, 25	⠼⠆⠂⠠⠀⠼⠆⠆⠠⠀⠤⠤⠤⠤⠠⠀⠼⠆⠲⠠⠀⠼⠆⠢	2
 Unit 2 Signs of Omission	5, 10, 15, …, 100	⠼⠢⠠⠀⠼⠂⠴⠠⠀⠼⠂⠢⠠⠀⠄⠄⠄⠠⠀⠼⠂⠴⠴	2
 Unit 2 Signs of Omission	150¢ = $____	⠼⠂⠢⠴⠈⠉⠀⠨⠅⠀⠈⠎⠤⠤⠤⠤	2
@@ -49,8 +68,9 @@ Unit 2 Signs of Omission	100÷2 = …%	⠼⠂⠴⠴⠨⠌⠆⠀⠨⠅⠀⠄⠄�
 Unit 2 Signs of Omission	2.5 - 0.3 = 2.____	⠼⠆⠨⠢⠤⠴⠨⠒⠀⠨⠅⠀⠼⠆⠨⠤⠤⠤⠤	2
 Unit 2 – Signs of Omission Practice	8?3 = 6x4	⠼⠦⠿⠒⠀⠨⠅⠀⠼⠖⠈⠡⠲	2
 Unit 2 – Signs of Omission Practice	45-29 = ?	⠼⠲⠢⠤⠆⠔⠀⠨⠅⠀⠿	2
+Unit 2 – Signs of Omission Practice	$45-29 = ?$	⠼⠲⠢⠤⠆⠔⠀⠨⠅⠀⠿	2
 Unit 2 – Signs of Omission Practice	27÷ ____ = 9	⠼⠆⠶⠨⠌⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠔	2
-Unit 2 – Signs of Omission Practice	$27\div$ ____ = 9	⠼⠆⠶⠨⠌⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠔	2
+Unit 2 – Signs of Omission Practice	$27\div \_\_\_\_ = 9$	⠼⠆⠶⠨⠌⠀⠤⠤⠤⠤⠀⠨⠅⠀⠼⠔	2
 Unit 2 – Signs of Omission Practice	5∙1, 5∙2, 5∙3, …	⠼⠢⠡⠂⠠⠀⠼⠢⠡⠆⠠⠀⠼⠢⠡⠒⠠⠀⠄⠄⠄	2
 Unit 2 – Signs of Omission Practice	11, 12, __, 14, 15	⠼⠂⠂⠠⠀⠼⠂⠆⠠⠀⠤⠤⠤⠤⠠⠀⠼⠂⠲⠠⠀⠼⠂⠢	2
 Unit 2 – Signs of Omission Practice	9?9 = 81	⠼⠔⠿⠔⠀⠨⠅⠀⠼⠦⠂	2

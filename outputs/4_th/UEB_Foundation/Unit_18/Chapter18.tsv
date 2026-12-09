@@ -1,35 +1,48 @@
 ﻿Section	Print	Braille	Grade
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	±	⠸⠖	1
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	±	⠸⠖	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$\pm$	⠸⠖	2
 Unit 18 Less Common Math Symbols [UEB Appendix 3]	:	⠒	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	x = ±8	⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	$x = \pm8$	⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓	1
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	x = ±8	⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$x = \pm8$	⠰⠭⠀⠐⠶⠀⠸⠖⠼⠓	2
 Unit 18 Less Common Math Symbols [UEB Appendix 3]	x:y	⠭⠰⠒⠽	2
 Unit 18 Less Common Math Symbols [UEB Appendix 3]	x:y	⠭⠒⠽	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	≠	⠐⠶⠈⠱	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	≤	⠸⠈⠣	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	≥	⠸⠈⠜	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	⊥	⠼⠤	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	∥	⠼⠇	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	≅	⠐⠸⠔	1
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	≠	⠐⠶⠈⠱	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$\neq$	⠐⠶⠈⠱	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	≤	⠸⠈⠣	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$\leq$	⠸⠈⠣	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	≥	⠸⠈⠜	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$\geq$	⠸⠈⠜	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	⊥	⠼⠤	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$\perp$	⠼⠤	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	∥	⠼⠇	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$\parallel$	⠼⠇	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	≅	⠐⠸⠔	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$\cong$	⠐⠸⠔	2
 Unit 18 Less Common Math Symbols [UEB Appendix 3]	::	⠒⠒	1
 Unit 18 Less Common Math Symbols [UEB Appendix 3]	a ≠ b	⠁⠀⠐⠶⠈⠱⠀⠰⠃	2
 Unit 18 Less Common Math Symbols [UEB Appendix 3]	$a \neq b$	⠁⠀⠐⠶⠈⠱⠀⠰⠃	2
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	x ≤ 10	⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	$x \leq 10$	⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	x ≥ 2	⠰⠭⠀⠸⠈⠜⠀⠼⠃	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	$x \geq 2$	⠰⠭⠀⠸⠈⠜⠀⠼⠃	1
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	x ≤ 10	⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$x \leq 10$	⠰⠭⠀⠸⠈⠣⠀⠼⠁⠚	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	x ≥ 2	⠰⠭⠀⠸⠈⠜⠀⠼⠃	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$x \geq 2$	⠰⠭⠀⠸⠈⠜⠀⠼⠃	2
 Unit 18 Less Common Math Symbols [UEB Appendix 3]	line m ∥ line n	⠇⠔⠑⠀⠰⠍⠀⠼⠇⠀⠇⠔⠑⠀⠰⠝	2
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	EF ⊥ EG	⠠⠠⠑⠋⠀⠼⠤⠀⠠⠠⠑⠛	1
-Unit 18 Less Common Math Symbols [UEB Appendix 3]	∠L ≅ ∠M	⠸⠪⠠⠇⠀⠐⠸⠔⠀⠸⠪⠠⠍	1
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	EF ⊥ EG	⠠⠠⠑⠋⠀⠼⠤⠀⠠⠠⠑⠛	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$EF \perp EG$	⠠⠠⠑⠋⠀⠼⠤⠀⠠⠠⠑⠛	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	∠L ≅ ∠M	⠸⠪⠠⠇⠀⠐⠸⠔⠀⠸⠪⠠⠍	2
+Unit 18 Less Common Math Symbols [UEB Appendix 3]	$\angle L \cong \angle M$	⠸⠪⠠⠇⠀⠐⠸⠔⠀⠸⠪⠠⠍	2
 Unit 18 Less Common Math Symbols Practice	x+1 = ±5	⠭⠐⠖⠼⠁⠀⠐⠶⠀⠸⠖⠼⠑	2
 Unit 18 Less Common Math Symbols Practice	$x+1 = \pm5$	⠭⠐⠖⠼⠁⠀⠐⠶⠀⠸⠖⠼⠑	2
 Unit 18 Less Common Math Symbols Practice	-7 ≥ -8	⠐⠤⠼⠛⠀⠸⠈⠜⠀⠐⠤⠼⠓	2
+Unit 18 Less Common Math Symbols Practice	$-7 \geq -8$	⠐⠤⠼⠛⠀⠸⠈⠜⠀⠐⠤⠼⠓	2
 Unit 18 Less Common Math Symbols Practice	- 5 ≤ 5	⠐⠤⠼⠑⠀⠸⠈⠣⠀⠼⠑	2
 Unit 18 Less Common Math Symbols Practice	x:y	⠭⠰⠒⠽	2
 Unit 18 Less Common Math Symbols Practice	x:y	⠭⠒⠽	1
-Unit 18 Less Common Math Symbols Practice	HI ∥ JK	⠠⠠⠓⠊⠀⠼⠇⠀⠠⠠⠚⠅	1
+Unit 18 Less Common Math Symbols Practice	HI ∥ JK	⠠⠠⠓⠊⠀⠼⠇⠀⠠⠠⠚⠅	2
+Unit 18 Less Common Math Symbols Practice	$HI \parallel JK$	⠠⠠⠓⠊⠀⠼⠇⠀⠠⠠⠚⠅	2
 Unit 18 Less Common Math Symbols Practice	Line Q ⊥ R	⠠⠇⠔⠑⠀⠰⠠⠟⠀⠼⠤⠀⠰⠠⠗	2
+Unit 18 Less Common Math Symbols Practice	Line $Q \perp R$	⠠⠇⠔⠑⠀⠰⠠⠟⠀⠼⠤⠀⠰⠠⠗	2
 Unit 18 Less Common Math Symbols Practice	if 3:8 :: 12:r	⠊⠋⠀⠼⠉⠒⠼⠓⠀⠒⠒⠀⠼⠁⠃⠒⠗	1
-Unit 18 Less Common Math Symbols Practice	∠AXD ≅ ∠DXB	⠸⠪⠠⠠⠁⠭⠙⠀⠐⠸⠔⠀⠸⠪⠠⠠⠙⠭⠃	1
-Unit 18 Less Common Math Symbols Practice	3²≠6	⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋	1
-Unit 18 Less Common Math Symbols Practice	${3}^{2}\neq 6$	⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋	1
+Unit 18 Less Common Math Symbols Practice	∠AXD ≅ ∠DXB	⠸⠪⠠⠠⠁⠭⠙⠀⠐⠸⠔⠀⠸⠪⠠⠠⠙⠭⠃	2
+Unit 18 Less Common Math Symbols Practice	$\angle AXD \cong \angle DXB$	⠸⠪⠠⠠⠁⠭⠙⠀⠐⠸⠔⠀⠸⠪⠠⠠⠙⠭⠃	2
+Unit 18 Less Common Math Symbols Practice	3²≠6	⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋	2
+Unit 18 Less Common Math Symbols Practice	${3}^{2}\neq 6$	⠼⠉⠔⠼⠃⠀⠐⠶⠈⠱⠀⠼⠋	2

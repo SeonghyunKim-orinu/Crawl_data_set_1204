@@ -19,27 +19,27 @@ Unit 9 Functions	\tanθ= \ \frac{\sinθ}{\cosθ}	⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰�
 Unit 9 Functions	$\tan\theta = \ \frac{\sin\theta}{\cos\theta}$	⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠷⠎⠔⠨⠹⠨⠌⠉⠕⠎⠨⠹⠰⠾	2
 Unit 9 Functions	\lim_{θ\ → 0}{\cosθ}	⠰⠰⠇⠊⠍⠨⠢⠣⠨⠹⠳⠕⠼⠚⠜⠉⠕⠎⠨⠹	2
 Unit 9 Functions	$\lim_{\theta\ \rightarrow 0}{\cos\theta}$	⠰⠰⠇⠊⠍⠨⠢⠣⠨⠹⠳⠕⠼⠚⠜⠉⠕⠎⠨⠹	2
-Unit 9 Functions	\log₂(50)	⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜	1
-Unit 9 Functions	$\log_{2}(50)$	⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜	1
-Unit 9 Functions	\log₇36	⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋	1
-Unit 9 Functions	$\log_{7}36$	⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋	1
+Unit 9 Functions	\log₂(50)	⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜	2
+Unit 9 Functions	$\log_{2}(50)$	⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜	2
+Unit 9 Functions	\log₇36	⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋	2
+Unit 9 Functions	$\log_{7}36$	⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋	2
 Unit 9 Functions	\log x	⠇⠕⠛⠀⠰⠭	2
 Unit 9 Functions	$\log x$	⠇⠕⠛⠀⠰⠭	2
 Unit 9 Functions	{5\log}_{x}	⠼⠑⠇⠕⠛⠢⠭	2
 Unit 9 Functions	${5\log}_{x}$	⠼⠑⠇⠕⠛⠢⠭	2
 Unit 9 Functions	x\ \log	⠰⠭⠀⠇⠕⠛	2
 Unit 9 Functions	$x\ \log$	⠰⠭⠀⠇⠕⠛	2
-Unit 9 Functions	\log_{e}	⠇⠕⠛⠰⠢⠑	1
-Unit 9 Functions	$\log_{e}$	⠇⠕⠛⠰⠢⠑	1
-Unit 9 Functions	\log_{e}16 = \ln 16	⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋	1
-Unit 9 Functions	$\log_{e}16 = \ln 16$	⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋	1
-Unit 9 Functions	3! = 1*2*3 = 6	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋	1
-Unit 9 Functions	$3! = 1*2*3 = 6$	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋	1
+Unit 9 Functions	\log_{e}	⠇⠕⠛⠰⠢⠑	2
+Unit 9 Functions	$\log_{e}$	⠇⠕⠛⠰⠢⠑	2
+Unit 9 Functions	\log_{e}16 = \ln 16	⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋	2
+Unit 9 Functions	$\log_{e}16 = \ln 16$	⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋	2
+Unit 9 Functions	3! = 1*2*3 = 6	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋	2
+Unit 9 Functions	$3! = 1*2*3 = 6$	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋	2
 Unit 9 Functions	n! = n(n - 1)	⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜	2
 Unit 9 Functions	$n! = n(n - 1)$	⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜	2
 Unit 9 Functions	|	⠸⠳	1
-Unit 9 Functions	|25|	⠸⠳⠼⠃⠑⠸⠳	1
-Unit 9 Functions	$|25|$	⠸⠳⠼⠃⠑⠸⠳	1
+Unit 9 Functions	|25|	⠸⠳⠼⠃⠑⠸⠳	2
+Unit 9 Functions	$|25|$	⠸⠳⠼⠃⠑⠸⠳	2
 Unit 9 Functions	|x| = | - x|	⠸⠳⠭⠸⠳⠀⠐⠶⠀⠸⠳⠐⠤⠭⠸⠳	2
 Unit 9 Functions	$|x| = | - x|$	⠸⠳⠭⠸⠳⠀⠐⠶⠀⠸⠳⠐⠤⠭⠸⠳	2
 Unit 9 Functions	|\overrightarrow{xy}|	⠰⠰⠸⠳⠣⠭⠽⠜⠘⠱⠸⠳	2
@@ -61,8 +61,8 @@ Unit 9 Functions	\int_{a}^{b}{f(x)dx}	⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙
 Unit 9 Functions	$\int_{a}^{b}{f(x)dx}$	⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙⠭	2
 Unit 9 Practice: Functions	{\log }₂16	⠇⠕⠛⠰⠢⠼⠃⠼⠁⠋	2
 Unit 9 Practice: Functions	${\log }_{2}16$	⠇⠕⠛⠰⠢⠼⠃⠼⠁⠋	2
-Unit 9 Practice: Functions	|4|=4	⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙	1
-Unit 9 Practice: Functions	$|4|=4$	⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙	1
+Unit 9 Practice: Functions	|4|=4	⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙	2
+Unit 9 Practice: Functions	$|4|=4$	⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙	2
 Unit 9 Practice: Functions	{\log }_{b}a	⠇⠕⠛⠰⠢⠃⠁	2
 Unit 9 Practice: Functions	${\log }_{b}a$	⠇⠕⠛⠰⠢⠃⠁	2
 Unit 9 Practice: Functions	5!=120	⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚	2

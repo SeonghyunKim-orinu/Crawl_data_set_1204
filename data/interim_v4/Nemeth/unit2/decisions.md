@@ -6,3 +6,6 @@
 
 ## 2026-12-08 (v4 적용)
 - 위 결정의 기록대로 항목 단위 제외(M18, `--exclude`)가 생겼으므로 unit2b 페이지 전체 skip 대신 그 쌍만 뺀다: `--exclude /nemeth/unit2b ⠼⠂⠄⠀⠨⠅⠀⠤⠤⠤⠤⠄⠄⠻⠃⠗`. unit2b 나머지 11쌍은 수집.
+
+## 2026-12-09 연산 기호 이름표 (사용자 결정, Foundation 4와 같은 규칙)
+- `/nemeth/unit2a` 표의 `Minus (-)` ↔ `⠤`, `Multiplication (x)` ↔ `⠈⠡`(Nemeth 기호)를 `−`·`×`로 적어 수집한다(pages.OPERATION_NAMES).

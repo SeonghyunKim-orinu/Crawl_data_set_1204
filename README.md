@@ -14,18 +14,18 @@
 | v1 (1차 수집) | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV를 합친 것. 수정 전 규칙 |
 | v2 (재수집) | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
 | v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고친 것 |
-| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,532** | `Grade` 열 추가(grade 2 4,879 / grade 1 3,653), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
+| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,654** | `Grade` 열 추가(grade 2 5,200 / grade 1 3,454), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
 
 Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개). 영문·점자 쌍이 없는 Unit은 파일이 없습니다.
 
 | 과정 | v3 | v4 | v4 grade 2 | v4 grade 1 |
 |---|---|---|---|---|
-| UEB_Foundation | 561 | 1,323 | 646 | 677 |
+| UEB_Foundation | 561 | 1,357 | 755 | 602 |
 | UEB_Foundation_Assessments | 1,361 | 6,051 | 3,239 | 2,812 |
-| UEB_Advanced | 194 | 507 | 359 | 148 |
-| Nemeth | 310 | 651 | 635 | 16 |
+| UEB_Advanced | 194 | 531 | 491 | 40 |
+| Nemeth | 310 | 715 | 715 | 0 |
 
-표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,503, 수식 기호 표기 597, LaTeX 표기 431.
+표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,499, 수식 기호 표기 601, LaTeX 표기 554.
 
 **v3 → v4** (사용자 결정 2026-12-07):
 - `Grade` 열: 사이트 점자의 grade를 항목마다 판별합니다(축약이 있으면 grade 2, UEB Section 10). grade 2 항목에는 규칙으로 만든 비축약 grade 1 행을 엔진과 완전히 같을 때만 덧붙입니다.
@@ -40,6 +40,10 @@ Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개
 - **wordsign 단어 표**: Foundation 2 #0(`Word` ↔ `Braille` 열), 3a #0(`and for of the with`). `--word-table`로 지정합니다.
 - **기호 이름표**: 이름을 문자 하나로 확정할 수 있는 칸만 그 문자로 적습니다(`Period` → `.`, `Question Mark` → `?`, `Exclamation Point` → `!`, `Angle ∠`, 연산 기호 `Minus (-)` → `−`·`Multiplication (x)` → `×`, UEB 3.17). `Capital Letter`, `Capital Word`, indicator 같은 이름은 문자로 적을 수 없어 뺍니다.
 - **칸 이름 문장 설명 표**: Foundation 3b Example(`HEY! Can you wait?`, `My feet hurt.`)의 설명 칸 표를 앞 영문 문단과 짝지어, 사이트 칸을 칸 이름대로 이어 한 문장으로 수집합니다.
+- **수식은 grade 2로 통일**: 수식 항목(수식 표기가 있거나 Nemeth 전환이 든 항목)은 사이트 점자 grade 2 행만 둡니다(규칙 grade 1 없음).
+- **LaTeX 표기 확대**: 관계·집합·기하 기호, 그리스 문자, 근호(`\sqrt{}`), 빈칸 `?`·`_`, 사이트 점자가 빼기 `⠐⠤`·곱하기 `⠐⠦`로 확인한 `-`·`x`(`10-2`, `100x52`)도 `$…$` LaTeX 행을 만듭니다(LaTeX 행 431 → 554).
+- **기호 이름표 추가**: `Minus` → `−`, `Multiplication` → `×`(UEB 3.17), 여닫는 따옴표 `“ ” ‘ ’`(UEB 7.6), `Ellipsis (3 periods)` → `...`(UEB 7.3).
+- **엔진 불일치 기록**: 엔진 결과가 기준 점자와 다른 항목을 [`outputs/4_th/reports/제외_내역_엔진_불일치.md`](outputs/4_th/reports/제외_내역_엔진_불일치.md)에 항목마다 이유와 함께 적었습니다(엔진 개선 자료).
 - 아직 수집하지 않은 데이터와 그 이유: [`outputs/4_th/reports/제외_내역_UEB_Foundation.md`](outputs/4_th/reports/제외_내역_UEB_Foundation.md)의 "2026-12-09 갱신" 절.
 
 **쓸 때 확인할 것**:
@@ -97,7 +101,7 @@ git clone https://github.com/orinu-ai/ueb_nameth_rbmt.git   # 엔진 ueb-braille
 cd Crawl_data_set_1204
 uv sync                                 # Python과 의존 패키지 설치(엔진은 ../ueb_nameth_rbmt를 editable로 연결)
 uv run playwright install chromium      # 수집(crawl.py)에만 필요
-uv run pytest -q                        # 243개 통과해야 한다(네트워크 없음)
+uv run pytest -q                        # 252개 통과해야 한다(네트워크 없음)
 ```
 
 - [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지는 사용자 승인 후 `uv add`로만 추가합니다.

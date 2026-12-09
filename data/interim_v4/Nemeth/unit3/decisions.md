@@ -6,3 +6,6 @@
   - `/nemeth/practice/3b` 정답 보기 `[3 + (6-3)]` ↔ `⠈⠷⠀⠒⠬⠷⠖⠤⠒⠾⠈⠾`
 - 근거: Nemeth 2022 §3.3.1 "The numeric indicator is used … after a space." 빈칸 뒤 숫자에 `⠼`가 없어 규정과 분명히 어긋나고, 영문에 없는 공백이 점자에 있다(CLAUDE.md 0장).
 - 판단: 사이트 점자를 고치지 않고 2장 "사용자 결정 반영" 3번으로 두 쌍만 뺀다(재시도 1회째).
+
+## 2026-12-09 따옴표 기호 이름표 (사용자 결정, Foundation 5와 같은 규칙)
+- `/nemeth/unit3a`의 `Opening/Closing Quotation Marks` ↔ `⠦`·`⠴`를 `“` `”`로 적어 수집한다(pages.PUNCT_NAMES).

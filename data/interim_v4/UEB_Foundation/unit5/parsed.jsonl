@@ -1,8 +1,11 @@
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": ",", "braille": "⠂", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "'", "braille": "⠄", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "“", "braille": "⠦", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "”", "braille": "⠴", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": ";", "braille": "⠆", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": ":", "braille": "⠒", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "-", "braille": "⠤", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "...", "braille": "⠲⠲⠲", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "The mural is crimson, beige, and blue.", "braille": "⠠⠮⠀⠍⠥⠗⠁⠇⠀⠊⠎⠀⠉⠗⠊⠍⠎⠕⠝⠂⠀⠃⠑⠊⠛⠑⠂⠀⠯⠀⠃⠇⠥⠑⠲", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "I've got Mimi's cold.", "braille": "⠠⠊⠄⠧⠑⠀⠛⠕⠞⠀⠠⠍⠊⠍⠊⠄⠎⠀⠉⠕⠇⠙⠲", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "\"Hey, that is not fair!\" he yelled.", "braille": "⠦⠠⠓⠑⠽⠂⠀⠞⠀⠊⠎⠀⠝⠀⠋⠁⠊⠗⠖⠴⠀⠓⠑⠀⠽⠑⠇⠇⠫⠲", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
@@ -15,6 +18,8 @@
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "I can't eat it all.", "braille": "⠠⠊⠀⠉⠄⠞⠀⠑⠁⠞⠀⠭⠀⠁⠇⠇⠲", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "It's a very nice hat.", "braille": "⠠⠭⠄⠎⠀⠁⠀⠧⠀⠝⠊⠉⠑⠀⠓⠁⠞⠲", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "That'll do it!", "braille": "⠠⠞⠄⠇⠇⠀⠙⠀⠭⠖", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "‘", "braille": "⠠⠦", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "’", "braille": "⠠⠴", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single-Cell Punctuation [UEB § 7.4]", "print": "\"If I say 'go,' we run for it!\"", "braille": "⠦⠠⠊⠋⠀⠠⠊⠀⠎⠁⠽⠀⠠⠦⠛⠂⠠⠴⠀⠺⠑⠀⠗⠥⠝⠀⠿⠀⠭⠖⠴", "source_url": "/uebliterary/unit5a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 5 More Single Cell Punctuation Practice", "print": "\"It's not my fault!\"", "braille": "⠦⠠⠭⠄⠎⠀⠝⠀⠍⠽⠀⠋⠁⠥⠇⠞⠖⠴", "source_url": "/uebliterary/practice/5a", "type": "practice", "site_grade": 2}
 {"section": "Unit 5 More Single Cell Punctuation Practice", "print": "It is Andy's turn to bat.", "braille": "⠠⠭⠀⠊⠎⠀⠠⠯⠽⠄⠎⠀⠞⠥⠗⠝⠀⠞⠕⠀⠃⠁⠞⠲", "source_url": "/uebliterary/practice/5a", "type": "practice", "site_grade": 2}

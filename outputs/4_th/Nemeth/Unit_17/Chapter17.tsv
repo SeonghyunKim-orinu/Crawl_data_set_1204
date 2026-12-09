@@ -1,34 +1,48 @@
 ﻿Section	Print	Braille	Grade
 More Signs of Comparison	≤	⠐⠅⠱	2
+More Signs of Comparison	$\leq$	⠐⠅⠱	2
 More Signs of Comparison	≥	⠨⠂⠱	2
+More Signs of Comparison	$\geq$	⠨⠂⠱	2
 More Signs of Comparison	∼	⠈⠱	2
 More Signs of Comparison	≈	⠈⠱⠈⠱	2
+More Signs of Comparison	$\approx$	⠈⠱⠈⠱	2
 More Signs of Comparison	≅	⠈⠱⠨⠅	2
+More Signs of Comparison	$\cong$	⠈⠱⠨⠅	2
 More Signs of Comparison	∶	⠐⠂	2
 More Signs of Comparison	∷	⠰⠆	2
 More Signs of Comparison	∴	⠠⠡	2
+More Signs of Comparison	$\therefore$	⠠⠡	2
 More Signs of Comparison	q ≥ 25	⠟⠀⠨⠂⠱⠀⠼⠆⠢	2
 More Signs of Comparison	$q \geq 25$	⠟⠀⠨⠂⠱⠀⠼⠆⠢	2
 More Signs of Comparison	π ≈ 3.14	⠨⠏⠀⠈⠱⠈⠱⠀⠼⠒⠨⠂⠲	2
 More Signs of Comparison	$\pi \approx 3.14$	⠨⠏⠀⠈⠱⠈⠱⠀⠼⠒⠨⠂⠲	2
 More Signs of Comparison	1 in. ≈ 2.5 cm.	⠼⠂⠀⠊⠝⠲⠀⠈⠱⠈⠱⠀⠼⠆⠨⠢⠀⠉⠍⠲	2
 More Signs of Comparison	E = F ∴ F = E	⠠⠑⠀⠨⠅⠀⠠⠋⠀⠠⠡⠀⠠⠋⠀⠨⠅⠀⠠⠑	2
+More Signs of Comparison	$E = F \therefore F = E$	⠠⠑⠀⠨⠅⠀⠠⠋⠀⠠⠡⠀⠠⠋⠀⠨⠅⠀⠠⠑	2
 More Signs of Comparison	≠	⠌⠨⠅	2
+More Signs of Comparison	$\neq$	⠌⠨⠅	2
 More Signs of Comparison	≯	⠌⠨⠂	2
+More Signs of Comparison	$\ngtr$	⠌⠨⠂	2
 More Signs of Comparison	≮	⠌⠐⠅	2
+More Signs of Comparison	$\nless$	⠌⠐⠅	2
 More Signs of Comparison	∦	⠌⠫⠇	2
+More Signs of Comparison	$\nparallel$	⠌⠫⠇	2
 More Signs of Comparison	30\%≠\frac{1}{3}	⠼⠒⠴⠈⠴⠀⠌⠨⠅⠀⠹⠂⠌⠒⠼	2
 More Signs of Comparison	$30\%\neq \frac{1}{3}$	⠼⠒⠴⠈⠴⠀⠌⠨⠅⠀⠹⠂⠌⠒⠼	2
 More Signs of Comparison	EF ∦ GH	⠠⠑⠠⠋⠀⠌⠫⠇⠀⠠⠛⠠⠓	2
+More Signs of Comparison	$EF \nparallel GH$	⠠⠑⠠⠋⠀⠌⠫⠇⠀⠠⠛⠠⠓	2
 More Signs of Comparison	5x ≯ 10	⠼⠢⠭⠀⠌⠨⠂⠀⠼⠂⠴	2
 More Signs of Comparison	Triangle abc ≇ Triangle def	⠸⠩⠀⠠⠞⠗⠊⠁⠝⠛⠇⠑⠀⠁⠃⠉⠀⠌⠈⠱⠨⠅⠀⠠⠞⠗⠊⠁⠝⠛⠇⠑⠀⠙⠑⠋⠀⠸⠱	2
 More Signs of Comparison	Evaluate; p = q, but q ≠ r.	⠠⠑⠧⠁⠇⠥⠁⠞⠑⠆⠀⠸⠩⠀⠏⠀⠨⠅⠀⠟⠠⠀⠠⠄⠃⠥⠞⠀⠟⠀⠌⠨⠅⠀⠗⠀⠸⠱⠲	2
 More Signs of Comparison	Evaluate; $p = q$, but $q \neq r$.	⠠⠑⠧⠁⠇⠥⠁⠞⠑⠆⠀⠸⠩⠀⠏⠀⠨⠅⠀⠟⠠⠀⠠⠄⠃⠥⠞⠀⠟⠀⠌⠨⠅⠀⠗⠀⠸⠱⠲	2
 More Signs of Comparison	±	⠬⠤	2
+More Signs of Comparison	$\pm$	⠬⠤	2
 More Signs of Comparison	∓	⠤⠬	2
+More Signs of Comparison	$\mp$	⠤⠬	2
 More Signs of Comparison	x±5	⠭⠬⠤⠢	2
 More Signs of Comparison	$x\pm5$	⠭⠬⠤⠢	2
 More Signs of Comparison	5∓4 = y	⠼⠢⠤⠬⠲⠀⠨⠅⠀⠽	2
+More Signs of Comparison	$5\mp4 = y$	⠼⠢⠤⠬⠲⠀⠨⠅⠀⠽	2
 More Signs of Comparison	\sqrt{225}=±15	⠜⠆⠆⠢⠻⠀⠨⠅⠀⠬⠤⠼⠂⠢	2
 More Signs of Comparison	$\sqrt{225}=\pm 15$	⠜⠆⠆⠢⠻⠀⠨⠅⠀⠬⠤⠼⠂⠢	2
 More Signs of Comparison	3 ft = ±1 m	⠼⠒⠀⠋⠞⠀⠨⠅⠀⠬⠤⠼⠂⠀⠰⠍	2
@@ -42,6 +56,7 @@ More Signs of Comparison	&	⠸⠯	2
 More Signs of Comparison	A&B	⠠⠁⠸⠯⠠⠃	2
 More Signs of Comparison	x#y	⠭⠨⠼⠽	2
 More Signs of Comparison	D∗E	⠠⠙⠈⠼⠠⠑	2
+More Signs of Comparison	$D\ast E$	⠠⠙⠈⠼⠠⠑	2
 More Signs of Comparison	Z* = conjugate of Z.	⠸⠩⠀⠠⠵⠈⠼⠀⠨⠅⠀⠸⠱⠀⠒⠚⠥⠛⠁⠞⠑⠀⠷⠀⠰⠠⠵⠲	2
 More Signs of Comparison	*See note A	⠈⠼⠠⠎⠑⠑⠀⠝⠕⠞⠑⠀⠰⠠⠁	2
 More Signs of Comparison	*274*	⠈⠼⠼⠆⠶⠲⠈⠼	2
@@ -54,9 +69,11 @@ More Signs of Comparison	15# (@ $10)	⠼⠂⠢⠨⠼⠀⠷⠈⠁⠀⠈⠎⠂⠴�
 Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	x ≤ 15 or x ≥ 20	⠭⠀⠐⠅⠱⠀⠼⠂⠢⠀⠕⠗⠀⠭⠀⠨⠂⠱⠀⠼⠆⠴	2
 Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	$x \leq 15$ or $x \geq 20$	⠭⠀⠐⠅⠱⠀⠼⠂⠢⠀⠕⠗⠀⠭⠀⠨⠂⠱⠀⠼⠆⠴	2
 Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	AB ∦ CD	⠠⠁⠠⠃⠀⠌⠫⠇⠀⠠⠉⠠⠙	2
+Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	$AB \nparallel CD$	⠠⠁⠠⠃⠀⠌⠫⠇⠀⠠⠉⠠⠙	2
 Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	1 yd ≯ 1 m	⠼⠂⠀⠽⠙⠀⠌⠨⠂⠀⠼⠂⠀⠰⠍	2
 Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	\frac{3}{4}≠\frac{2}{3}	⠹⠒⠌⠲⠼⠀⠌⠨⠅⠀⠹⠆⠌⠒⠼	2
 Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	$\frac{3}{4}\neq \frac{2}{3}$	⠹⠒⠌⠲⠼⠀⠌⠨⠅⠀⠹⠆⠌⠒⠼	2
 Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	\sqrt{x²}=±\sqrt{4}	⠜⠭⠘⠆⠐⠻⠀⠨⠅⠀⠬⠤⠜⠲⠻	2
 Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	$\sqrt{{x}^{2}}=\pm \sqrt{4}$	⠜⠭⠘⠆⠐⠻⠀⠨⠅⠀⠬⠤⠜⠲⠻	2
 Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	-5- -6 = 1	⠤⠼⠢⠤⠐⠤⠖⠀⠨⠅⠀⠼⠂	2
+Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice	-5- $-6 = 1$	⠤⠼⠢⠤⠐⠤⠖⠀⠨⠅⠀⠼⠂	2
