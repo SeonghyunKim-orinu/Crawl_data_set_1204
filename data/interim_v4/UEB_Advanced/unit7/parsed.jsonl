@@ -13,6 +13,7 @@
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\mp$", "braille": "⠸⠤", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\pm$", "braille": "⠸⠖", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$a\\circ b$", "braille": "⠁⠐⠴⠃", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$a⨯b$", "braille": "⠁⠐⠦⠃", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$a*b$", "braille": "⠁⠐⠔⠃", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\propto$", "braille": "⠸⠐⠶", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "≈", "braille": "⠘⠔", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
@@ -32,6 +33,7 @@
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "${\\log }_{e}10=0.434$", "braille": "⠇⠕⠛⠰⠢⠑⠼⠁⠚⠀⠐⠶⠀⠼⠚⠲⠙⠉⠙", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$S=(n-2)\\pi$", "braille": "⠰⠠⠎⠀⠐⠶⠀⠐⠣⠝⠐⠤⠼⠃⠐⠜⠨⠏", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$P\\cong {P}^{'}$", "braille": "⠰⠠⠏⠀⠐⠸⠔⠀⠰⠰⠠⠏⠶", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\measuredangle PQR≉\\measuredangle OPQ$", "braille": "⠨⠸⠪⠀⠠⠠⠏⠟⠗⠀⠘⠔⠈⠱⠀⠨⠸⠪⠀⠠⠠⠕⠏⠟", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Practice: Constants and Less Common Math Symbols", "print": "$BC\\perp FG$", "braille": "⠠⠠⠃⠉⠀⠼⠤⠀⠠⠠⠋⠛", "source_url": "/uebadvanced/practice/7a", "type": "practice", "site_grade": 2}
 {"section": "Unit 7 Practice: Constants and Less Common Math Symbols", "print": "$ef\\nparallel gh$", "braille": "⠑⠋⠀⠼⠇⠈⠱⠀⠛⠓", "source_url": "/uebadvanced/practice/7a", "type": "practice", "site_grade": 2}
 {"section": "Unit 7 Practice: Constants and Less Common Math Symbols", "print": "$\\pi {r}^{2}$", "braille": "⠨⠏⠗⠰⠔⠼⠃", "source_url": "/uebadvanced/practice/7a", "type": "practice", "site_grade": 2}

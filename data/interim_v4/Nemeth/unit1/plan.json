@@ -9,7 +9,7 @@
       "type": "lesson",
       "section": "Unit 1 Intro to Nemeth Code",
       "site_grade": 2,
-      "expected_count": 34,
+      "expected_count": 33,
       "word_tables": [
         1
       ],
@@ -22,8 +22,11 @@
           "auto_sentence": false
         }
       ],
+      "exclude": [
+        "⠨"
+      ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=17, uncontracted표시=True",
-      "notes": ""
+      "notes": "사용자 결정으로 제외: ⠨"
     },
     {
       "order": 2,

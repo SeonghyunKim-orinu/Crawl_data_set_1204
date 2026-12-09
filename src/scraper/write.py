@@ -80,7 +80,7 @@ TEX_CHARS = {
     r"\zeta": "ζ", r"\eta": "η", r"\iota": "ι", r"\kappa": "κ", r"\nu": "ν", r"\xi": "ξ", r"\tau": "τ", r"\upsilon": "υ", r"\chi": "χ", r"\psi": "ψ",
     # 2026-12-09 추가(MathML 대응표 보강과 짝, pages.MO_TEX)
     r"\measuredangle": "∡", r"\propto": "∝", r"\equiv": "≡", r"\forall": "∀", r"\exists": "∃",
-    r"\longleftrightarrow": "⟷", r"\rho": "ρ", r"\vartriangle": "▵", r"\rightharpoonup": "⇀", r"\surd": "√", r"\sim": "∼",
+    r"\longleftrightarrow": "⟷", r"\rho": "ρ", r"\vartriangle": "▵", r"\rightharpoonup": "⇀", r"\surd": "√", r"\sim": "∼", r"\backslash": "\\",
 }
 _TEX_CMD = re.compile(r"\\not\\subset(?![A-Za-z]) ?|(\\[A-Za-z]+)(?![A-Za-z]) ?")
 # {^\circ}를 먼저 본다. 뒤의 ^{?\circ}?가 {^\circ}의 닫는 }까지 지우면 중괄호가 깨진다(M38: 30{^\circ} → 30{°)
@@ -310,7 +310,7 @@ SUB_REV = {v: k for k, v in SUB.items() if k != "−"}
 MATH_CHARS = set(LATEX_REV) | set(FRACTION_CHARS) | set(SUP_REV) | set(SUB_REV) | {"√"}
 # 수식 기호인데 역대응표에 없는 것: 있으면 LaTeX 행을 만들지 않는다(latex_unsupported). [ ] …는 평문에서도 쓰므로 뺀다.
 # ¢는 통화 기호라 수식이 아니다(2026-12-09)
-UNSUPPORTED_MATH = set(TEX_CHARS.values()) - MATH_CHARS - {"[", "]", "…"}
+UNSUPPORTED_MATH = set(TEX_CHARS.values()) - MATH_CHARS - {"[", "]", "…", chr(92)}  # 백슬래시는 통화 표지 \$의 일부이기도 하다
 OPERATORS = set("+-=<>") | {"−", "×", "÷", "·", "±", "≤", "≥", "≠", "≈", "→", "∪", "∩",
                              # 2026-12-09: 관계·집합 기호도 양쪽 피연산자를 한 수식으로 잇는다(∠L ≅ ∠M, Q ⊥ R)
                              "∙", "∓", "∗", "≯", "≮", "≅", "≇", "⊥", "⟂", "∥", "∦", "∈", "∉", "⊂", "⊃", "⊆", "⊇",
@@ -448,6 +448,8 @@ AUTHOR_TEX_EXTRA = {"ʺ": "''", "″": "''", "′": "'", "⃑": r"\rightharpoonu
 def author_tex_ascii(tex: str) -> str | None:
     """원저자 TeX(MathML 주석)에 든 유니코드 기호를 LaTeX 명령으로 바꾼다(◯ → \\bigcirc, fʺ → f'').
     바꿀 표준 명령이 없는 문자가 있으면 None."""
+    if "~" in tex:
+        return None  # ASCII ~는 LaTeX에서 공백이다. 사이트 기호 ~는 LaTeX 행을 만들지 않는다(⑦, 사용자 결정 2026-12-09)
     out = []
     for i, c in enumerate(tex):
         if ord(c) < 128:

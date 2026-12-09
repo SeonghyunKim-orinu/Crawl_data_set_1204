@@ -7,3 +7,6 @@
 ## 2026-12-09 숫자 표 수집(--word-table)
 - 사용자 요청: 로마 숫자 표와 Nemeth 숫자 표도 수집한다.
 - analyze 옵션: `--word-table /nemeth/unit1a#1`
+
+## 2026-12-09 Decimal Point 제외(⑥, 사용자 결정: "이상이 있으면 제외")
+- /nemeth/unit1a 기호 표 `Decimal Point (.)` ↔ `⠨`: Nemeth에서 `⠨`는 숫자 안의 소수점일 때만 `.`이고, 따로 쓴 마침표는 `⠸⠲`다. 단독 `.`은 뜻이 하나로 정해지지 않으므로 `--exclude /nemeth/unit1a ⠨`로 뺀다.

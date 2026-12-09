@@ -28,6 +28,7 @@
 {"section": "Unit 10 Set Notation", "print": "$4\\notin A$", "braille": "⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "$C\\neq 4$", "braille": "⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "\\", "braille": "⠸⠡", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$A\\backslash B=\\{a\\in A|a\\notin B\\}$", "braille": "⠠⠁⠸⠡⠠⠃⠀⠐⠶⠀⠸⠣⠁⠀⠘⠑⠀⠠⠁⠀⠸⠳⠀⠁⠀⠘⠑⠈⠱⠀⠰⠠⠃⠸⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "$\\frac{2}{5}\\mathbb{\\ \\notin \\ Z}$", "braille": "⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "$(a,\\ b)$", "braille": "⠐⠣⠁⠂⠀⠰⠃⠐⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "$\\lbrack 5,\\ \\infty)$", "braille": "⠨⠣⠼⠑⠂⠀⠼⠿⠐⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}

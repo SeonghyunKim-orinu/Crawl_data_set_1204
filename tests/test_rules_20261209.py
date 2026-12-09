@@ -234,3 +234,13 @@ def test_angle_bracket_items_have_no_latex_20261209():
     items = [{"print": p} for p in ["(", ")", "[", "]", "{", "}", "<", ">"]]
     assert write._angle_bracket_item(items, 6) and write._angle_bracket_item(items, 7)
     assert not write._angle_bracket_item([{"print": "<"}, {"print": ">"}], 0)  # Foundation 4 비교 기호
+
+
+def test_unicode_as_is_symbols_20261209():
+    # ⑦ 표준 LaTeX 명령이 없는 MathML 기호는 유니코드 문자 그대로 기호 표기 행만(사용자 결정 2026-12-09)
+    from scraper import write
+    got = _lesson("/nemeth/unit14a")
+    assert ("$☆+☆$", "⠫⠎⠬⠫⠎") in got
+    assert write.plain_math("$☆+☆$") == "☆+☆" and write.latex_lines("$☆+☆$", "")[1] == "latex_unsupported"
+    assert write.latex_lines("$a ~ b$", "")[1] == "latex_unsupported"  # ~는 LaTeX에서 공백
+    assert write.plain_math(r"$A\backslash B$") == "A\B"

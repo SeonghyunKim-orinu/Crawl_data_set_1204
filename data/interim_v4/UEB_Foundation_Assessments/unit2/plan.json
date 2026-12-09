@@ -165,12 +165,15 @@
       "type": "reading",
       "section": "iPad Apps (ATOS 2.6)",
       "site_grade": 2,
-      "expected_count": 2,
+      "expected_count": 1,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
+      "exclude": [
+        "⠠⠠⠊⠏⠠⠄⠁⠙⠀⠠⠁⠏⠏⠎"
+      ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
-      "notes": ""
+      "notes": "사용자 결정으로 제외: ⠠⠠⠊⠏⠠⠄⠁⠙⠀⠠⠁⠏⠏⠎"
     },
     {
       "order": 14,

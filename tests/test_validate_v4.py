@@ -266,3 +266,15 @@ def test_user_excluded_sentence_quotes_counted(tmp_path, monkeypatch):
     lines = tsv.read_bytes().split(b"\r\n")
     tsv.write_bytes(b"\r\n".join(l for l in lines if "He sat.".encode() not in l))
     assert failed(validate_csv.check("C", "1")[0]) == []
+
+
+def test_merged_grade2_not_shorter_fails(tmp_path, monkeypatch):
+    # 사용자 규칙(2026-12-09): grade 2는 축약을 쓰므로 같은 항목의 grade 1보다 짧아야 한다(D10)
+    vm, merged = merged_setup(tmp_path, monkeypatch)
+    ec = tmp_path / "interim" / "C" / "unit1" / "engine_check.jsonl"
+    recs = [json.loads(l) for l in ec.read_text(encoding="utf-8").splitlines()]
+    for r in recs[:2]:
+        r["item"] = 1  # floor 18: grade 2와 grade 1 점자가 같다
+    ec.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs), encoding="utf-8")
+    results, _ = vm.check(merged, tmp_path)
+    assert [n[:3] for n, ok, _ in results if not ok] == ["D10"]

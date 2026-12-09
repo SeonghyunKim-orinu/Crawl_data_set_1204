@@ -206,6 +206,14 @@ def check(merged: Path, src: Path) -> tuple[list[tuple[str, bool, str]], list[st
            if (r[3] == "1" and (e.get("status") not in GRADE1_STATUS or (e.get("status") == "kept" and not kept_ok(e, r[2]))))
            or (r[3] == "2" and e.get("status") != "site") or str(e.get("grade")) != r[3] or e.get("braille") != r[2]]
     add("D9 grade 1 행은 kept(엔진 완전 일치)·kept_from_symbol·site만, grade 2 행은 사이트 점자(site)", bad, f"행={bad[:5]}")
+    # 사용자 규칙(2026-12-09): grade 2는 축약을 쓰므로(UEB Section 10) 같은 항목의 grade 1보다 항상 짧다(칸 수, ⠀·줄바꿈 제외).
+    # 같은 항목의 묶음은 grade 2 행 바로 다음 grade 1 행이다(1장 "행 순서")
+    def n_cells(b):
+        return len(b.replace(BRAILLE_SPACE, "").replace("\n", ""))
+    bad = [i for i, (prev, r, (_, ep), (_, e)) in enumerate(zip(data, data[1:], meta, meta[1:]), 3)
+           if prev[3] == "2" and r[3] == "1" and prev[1] == r[1] and ep.get("item") is not None and ep.get("item") == e.get("item")
+           and n_cells(prev[2]) >= n_cells(r[2])]
+    add("D10 grade 2 행은 같은 항목의 grade 1 행보다 짧음(축약, 사용자 규칙 2026-12-09)", bad, f"행={bad[:5]}")
 
     # E. 참고(FAIL 아님)
     dup = [k for k, n in Counter((r[1], r[2]) for r in data).items() if n > 1]

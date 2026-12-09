@@ -115,6 +115,11 @@ MO_TEX = {"+": "+", "-": "-", "−": "-", "=": "=", "<": "<", ">": ">", "(": "("
           "⊄": r"\not\subset", "tan": r"\tan", "lim": r"\lim", "∑": r"\sum", "#": r"\#", "″": "''",
           "▵": r"\vartriangle", ":": ":", "∼": r"\sim",
           "⁡": "", "⁢": "", "⁣": "", "⁤": ""}  # 보이지 않는 함수 적용·곱셈·구분·덧셈(대분수 1⁤½) 기호는 출력하지 않는다
+# ⑦ 사용자 결정 2026-12-09("있는 기호 그대로 유니코드상에 있으면 수집"): 표준 LaTeX 명령이 하나로 정해지지 않는 MathML 기호는
+# 그 유니코드 문자 그대로 영문(기호 표기)에 쓴다. LaTeX 표기 행은 만들지 않는다(write.author_tex_ascii가 None, CLAUDE.md "$…$ 안은 표준 LaTeX만")
+AS_IS_SYMBOLS = set("⬜⬡⬢⬠⬚▭◺☆⦝⦦⦜⨯≉℉║") | {"🔲", "🟦"}
+# TeX에서 뜻이 있는 ASCII 기호: ~(LaTeX에서 공백이라 LaTeX 행을 막는다), \(집합 차, \backslash), $(통화, latex_currency_conflict)
+ASCII_AS_IS = {"~": "~", "\\": r"\backslash ", "$": r"\$"}
 MI_TEX = {"α": r"\alpha", "β": r"\beta", "γ": r"\gamma", "δ": r"\delta", "θ": r"\theta", "λ": r"\lambda",
           "μ": r"\mu", "π": r"\pi", "σ": r"\sigma", "φ": r"\phi", "ω": r"\omega", "Δ": r"\Delta", "Σ": r"\Sigma",
           "Ω": r"\Omega", "sin": r"\sin", "cos": r"\cos", "tan": r"\tan", "log": r"\log", "ln": r"\ln",
@@ -138,6 +143,10 @@ def _mml(node) -> str:
     name, t = node.name, node.get_text().strip()
     if name in ("math", "mrow", "mstyle", "semantics"):
         return "".join(_mml(k) for k in kids)
+    if name in ("mi", "mo") and t in AS_IS_SYMBOLS:
+        return t  # 표준 LaTeX 명령이 없는 기호는 유니코드 문자 그대로(⑦, 기호 표기 행만)
+    if name in ("mi", "mo") and t in ASCII_AS_IS:
+        return ASCII_AS_IS[t]
     if name == "mi" and t in MI_TEX:
         return MI_TEX[t] + " "
     if name == "mi" and t in MI_SYMBOLS:

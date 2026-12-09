@@ -56,6 +56,8 @@ Unit 10 Set Notation	$4\notin A$	⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁	2
 Unit 10 Set Notation	C≠4	⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙	2
 Unit 10 Set Notation	$C\neq 4$	⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙	2
 Unit 10 Set Notation	\	⠸⠡	1
+Unit 10 Set Notation	A\B=\{a∈A|a∉B\}	⠠⠁⠸⠡⠠⠃⠀⠐⠶⠀⠸⠣⠁⠀⠘⠑⠀⠠⠁⠀⠸⠳⠀⠁⠀⠘⠑⠈⠱⠀⠰⠠⠃⠸⠜	2
+Unit 10 Set Notation	$A\backslash B=\{a\in A|a\notin B\}$	⠠⠁⠸⠡⠠⠃⠀⠐⠶⠀⠸⠣⠁⠀⠘⠑⠀⠠⠁⠀⠸⠳⠀⠁⠀⠘⠑⠈⠱⠀⠰⠠⠃⠸⠜	2
 Unit 10 Set Notation	\frac{2}{5}\mathbb{\ ∉ \ Z}	⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵	2
 Unit 10 Set Notation	$\frac{2}{5}\mathbb{\ \notin \ Z}$	⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵	2
 Unit 10 Set Notation	(a,\ b)	⠐⠣⠁⠂⠀⠰⠃⠐⠜	2
