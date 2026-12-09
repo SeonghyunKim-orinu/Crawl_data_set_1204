@@ -72,6 +72,7 @@
   - `rule_g1`: 엔진 결과와는 다르지만 규칙의 비축약 점자와 같음 → grade 1 행만 둔다. 예: 단독 글자 `b` ↔ `⠃`(grade 2라면 `⠰`가 필요하다 UEB 5.7.1, 비축약에는 없어도 된다 UEB 2.5.5).
   - `undetermined`: 어느 쪽과도 다름 → grade 2 행으로 두고(사이트 점자가 정답) 판별 불가로 기록만 한다. 그 뒤 규칙 grade 1 행은 선별 기준대로.
   - `site_page`: 페이지가 비축약으로 표시됨(아래 `site_grade: 1`) → grade 1 행만.
+  - `math_g2`: **수식 항목은 grade 2로 통일한다**(사용자 결정 2026-12-09). 수식 항목은 수식 표기가 있는 항목(`latex_status`가 `no_math`가 아님)이거나 Nemeth 전환 `⠸⠩`가 든 항목이다(`write.is_math_item`). 사이트 점자 grade 2 행만 두고(기호 표기·LaTeX 표기), 규칙 grade 1은 만들지 않는다(`g1_unsupported`). 위 판별보다 먼저 본다(`site_page`만 예외). 수식만 있는 항목은 축약이 생길 수 없어 점자가 grade 1과 같아도 grade 2로 적는다.
   - Nemeth 항목은 문장 부분(`⠸⠩ … ⠸⠱` 바깥)만으로 판별한다. 문장 부분이 없으면 `undetermined`.
 - 그래서 **항목에 따라 grade 2 행이 없을 수 있다.** grade 2로 판별된 항목은 **grade 2 행 다음에 grade 1 행**이 오고, grade 1이 선별 기준(아래)을 통과하지 못하면 grade 2 행만 남는다. 수식이 든 항목은 이 묶음이 기호 표기, LaTeX 표기 순서로 두 번 나온다(아래 "수식 표기").
 - 사이트 점자를 grade 1로 판별한 항목의 grade 1 행은 사이트 점자 그대로이고 `status: site`다(규칙 결과를 쓰지 않는다).
@@ -120,12 +121,12 @@ Unit 3 Practice	Can you call me?	⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍�
 Unit 3 Practice	I will wait for you.	⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲	2
 Unit 3 Practice	I will wait for you.	⠠⠊⠀⠺⠊⠇⠇⠀⠺⠁⠊⠞⠀⠋⠕⠗⠀⠽⠕⠥⠲	1
 Unit 5 More Single-Cell Punctuation [UEB § 7.4]	"Hey, that is not fair!" he yelled.	⠦⠠⠓⠑⠽⠂⠀⠞⠀⠊⠎⠀⠝⠀⠋⠁⠊⠗⠖⠴⠀⠓⠑⠀⠽⠑⠇⠇⠫⠲	2
-Unit 4 Signs of Operation and Comparison Practice	9÷3 = 3	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	1
-Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	1
+Unit 4 Signs of Operation and Comparison Practice	9÷3 = 3	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	2
+Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	2
 ```
-- `welcome`·`floor 18`·`9÷3 = 3`은 사이트 점자가 엔진 grade 1과 같아(`engine_g1`, 1장 "Grade 행 규칙") grade 2 행 없이 사이트 점자 grade 1 행만 있다. `Can you call me?`·`I will wait for you.`(사이트에서는 한 항목이고 문장마다 행을 나눴다)와 `"Hey…"`는 축약이 있어(`engine_g2`) grade 2 행이 먼저 온다.
+- `welcome`·`floor 18`은 사이트 점자가 엔진 grade 1과 같아(`engine_g1`, 1장 "Grade 행 규칙") grade 2 행 없이 사이트 점자 grade 1 행만 있다. `Can you call me?`·`I will wait for you.`(사이트에서는 한 항목이고 문장마다 행을 나눴다)와 `"Hey…"`는 축약이 있어(`engine_g2`) grade 2 행이 먼저 온다.
 - 규칙으로 만든 grade 1 행의 점자는 **형태를 보여 주는 예**다. 실제 값은 `grade1.py`가 만들고 엔진과 같을 때만 들어간다. `"Hey…"` 예처럼 grade 1이 기준을 통과하지 못한 항목은 grade 2 행만 있다.
-- 마지막 두 행은 수식 항목이다(v3 Foundation Unit 4 실제 행). 같은 사이트 점자에 기호 표기 행과 LaTeX 표기 행이 둘 다 있다(LaTeX 표기 grade 1은 `kept_from_symbol`). grade 2로 판별된 수식 항목은 기호 표기 grade 2 → grade 1 → LaTeX 표기 grade 2 → grade 1 순서다.
+- 마지막 두 행은 수식 항목이다(v3 Foundation Unit 4 실제 행). 같은 사이트 점자에 기호 표기 행과 LaTeX 표기 행이 둘 다 있다. 수식 항목은 grade 2로 통일하므로(`math_g2`, 사용자 결정 2026-12-09) 기호 표기 grade 2 → LaTeX 표기 grade 2 두 행이다.
 - 한 행은 문장 하나다(한 단어짜리 문장은 이웃 문장에 붙인다). Section은 그 항목이 나온 페이지의 제목이다.
 - 행 순서는 사이트에 나오는 순서 그대로다(Unit 안에서 페이지를 따라간 순서).
 - 아래 두 항목은 나누지 않고 한 줄 그대로 둔다: `Hey! The score is a tie!`(한 단어 감탄사), `Mr. Goodman paid your bill.`(약어).
@@ -169,10 +170,12 @@ Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼�
   - MathML(원저자 TeX 주석 있음): 원저자 TeX를 기호로 바꾸기 **전** 값 그대로 쓴다(연속 공백 접기, 맨 앞·맨 끝 `\ ` 지우기만 한다). parsed.jsonl의 내부 수식 표지 `$…$` 안의 값이 이것이다.
   - MathML(주석 없음): 3장 `mathml_to_tex` 결과 그대로.
   - HTML 첨자: 첨자가 붙은 낱말 전체를 수식 부분으로 본다(3장). `9<sup>2</sup>` → `$9^{2}$`, `H<sub>2</sub>O` → `$H_{2}O$`.
-  - 평문 수식: 사이트 글자에 **LaTeX 역대응표**를 적용한다. 역대응표는 기호 하나에 명령 하나만 둔다(`write.py`의 `TEX_CHARS`는 여러 명령이 한 기호로 모이므로 그대로 뒤집을 수 없다): `÷ \div`, `× \times`, `· \cdot`, `± \pm`, `≤ \leq`, `≥ \geq`, `≠ \neq`, `≈ \approx`, `∞ \infty`, `π \pi`, `° ^\circ`, `∠ \angle`, `△ \triangle`, `◯ \bigcirc`, `∪ \cup`, `∩ \cap`, `→ \rightarrow`, `− -`, 첨자 문자(`²` → `^{2}`, `₂` → `_{2}`), 분수 문자(`¼` → `\frac{1}{4}`, `½`, `¾`). `[` `…`처럼 평문에서도 쓰는 글자는 바꾸지 않는다. 수식 부분에 역대응표에 없는 기호가 있으면(`∙` `√` `⟂` `¢` 등) LaTeX 행을 만들지 않는다(`latex_unsupported`).
+  - 평문 수식: 사이트 글자에 **LaTeX 역대응표**를 적용한다. 역대응표는 기호 하나에 명령 하나만 둔다(`write.py`의 `TEX_CHARS`는 여러 명령이 한 기호로 모이므로 그대로 뒤집을 수 없다): `÷ \div`, `× \times`, `· \cdot`, `± \pm`, `≤ \leq`, `≥ \geq`, `≠ \neq`, `≈ \approx`, `∞ \infty`, `π \pi`, `° ^\circ`, `∠ \angle`, `△ \triangle`, `◯ \bigcirc`, `∪ \cup`, `∩ \cap`, `→ \rightarrow`, `− -`, 첨자 문자(`²` → `^{2}`, `₂` → `_{2}`), 분수 문자(`¼` → `\frac{1}{4}`, `½`, `¾`). `[` `…`처럼 평문에서도 쓰는 글자는 바꾸지 않는다. 수식 부분에 역대응표에 없는 기호가 있으면 LaTeX 행을 만들지 않는다(`latex_unsupported`).
+  - **역대응표 추가**(사용자 요청 2026-12-09, 수식인데 LaTeX 행이 없던 항목): 관계·집합·기하 기호와 그리스 문자에 표준 LaTeX 명령 하나씩(`∙ \cdot`, `∓ \mp`, `≅ \cong`, `∥ \parallel`, `⊥`·`⟂ \perp`, `∈ \in`, `∉ \notin`, `⊂ \subset`, `∴ \therefore`, `← \leftarrow`, `↔ \leftrightarrow`, `□ \square`, `α \alpha` 등, `write.LATEX_REV`). 근호 `√`는 뒤 숫자·글자 묶음을 `\sqrt{…}`로(`√144` → `\sqrt{144}`), 혼자면 `\surd`. 수식 안 줄임표 `…`는 `\ldots`, 빈칸 `_`는 `\_`. 관계 기호도 양쪽 피연산자를 한 수식으로 잇고(`∠L ≅ ∠M` → `$\angle L \cong \angle M$`), `∠ M`처럼 띄어 쓴 앞 기호는 뒤 낱말까지 수식이다. 기호 하나뿐인 항목(`=`, `∥`, `α`)도 `$…$`로 쓴다. `¢`는 통화라 수식이 아니다.
+  - **사이트 점자가 확인한 연산 기호**(UEB 3.17): 점자에 `⠐⠤`(minus)가 있으면 숫자 사이 `-`를, `⠐⠦`(multiplication)가 있으면 숫자 사이 `x`를 연산 기호로 본다(`10-2` → `$10-2$`, `100x52` → `$100\times 52$`). 점자가 확인하지 않으면 붙임표·글자다(`Pages 12-15`).
 - **수식 부분의 범위**: MathML은 그 요소 하나, HTML 첨자는 첨자가 붙은 낱말 전체다. 평문은 **수식 기호**(대응표의 기호, 첨자 문자, 분수 문자, 숫자·글자 사이의 `+ = < >`)가 든 낱말과 그 사이를 잇는 숫자·변수·연산자 낱말을 하나로 묶는다. 끝에 붙은 문장부호(`.` `,` `?`)는 `$` 밖에 둔다.
 - **LaTeX 행이 없는 항목**:
-  - 수식 기호가 없는 항목: `floor 18`, `Pages 12-15`, `100x52`(`x`가 곱셈인지 확정할 수 없다).
+  - 수식 기호가 없는 항목: `floor 18`, `Pages 12-15`(점자가 붙임표 `⠤`), 점자가 곱하기 `⠐⠦`로 확인하지 않은 `x`.
   - 수식과 통화 `$`가 함께 든 항목(`$5.00 × 3`): `$` 구분자와 헷갈린다(`latex_currency_conflict`). 수식 없이 통화만 있는 항목(`$500 prize`)은 수식 기호가 없는 항목이므로 `no_math`다.
   - 범위를 확실히 정할 수 없는 항목. 추측하지 않는다.
 - **행 순서**: 기호 표기 grade 2 → 기호 표기 grade 1 → LaTeX 표기 grade 2 → LaTeX 표기 grade 1. grade 1은 기호 표기로 만들고 선별하며, LaTeX 표기 grade 1 행은 기호 표기 grade 1이 선별되었을 때만 같은 점자로 둔다(`status: kept_from_symbol`, 엔진 비교 수치는 기록만 한다).
@@ -346,7 +349,7 @@ analyst는 **페이지의 모든 표를 하나씩 이어 읽고** 판단해 plan
 - **예시 단어 표**: 축약이 든 실제 단어를 보여 주는 표. analyst가 `--word-table URL#번호`로 지정하면 칸마다 한 행으로 수집하고, 1장 "단어 하나짜리 항목"의 2칸 규칙을 적용한다. 예: Foundation 3a #3(`hand form off then…`), 6a #1, 7a #1, 15a #3, 17a #1, 17b #1.
 - **수집하지 않는 표**: 글자 묶음 축약 표(`ch sh th wh ou st`, `in en`, `ance`), 축약 위치 괄호 표(`(ch)ur(ch)`), 문자로 적을 수 없는 이름표(`Capital Letter`, `Bold Italic Underline Script`, `Square Circle Triangle`, 각종 indicator), 로마 숫자표. 지정하지 않으면 수집하지 않는다.
 - **wordsign 단어 표**(사용자 결정 2026-12-09): 머리 행에 `Word`와 `Braille` 열이 있는 표(Foundation 2 #0 `Braille | Print | Word`)는 `Word` 칸 ↔ `Braille` 칸이 쌍이다(`Print`·`Shortform` 열은 영문이 아니라 쓰지 않는다). 머리 행이 없는 wordsign 표(3a #0 `and for of the with`)와 함께 `--word-table`로 지정한 표만 수집한다.
-- **기호 이름표**(사용자 결정 2026-12-09, 자동): `이름 | 점자` 표와 `이름: 점자` 문단(Foundation 3b `Period: ⠲`)에서 이름을 **문자 하나로 확정할 수 있는 것만** 그 문자로 적어 수집한다(`pages.symbol_name_pairs`·`symbol_name_paragraph`). ① 이름 칸에 사이트가 문자를 함께 보여 준 것(`Period (.)`, `Angle ∠`, `Right pointing arrow $\rightarrow$`), ② 이름만 있으면 고정표 `SYMBOL_NAMES`(Comma `,` Period `.` Question Mark `?` Exclamation Point `!` Semicolon `;` Colon `:` Apostrophe `'` Hyphen `-` Ampersand `&` Asterisk `*` Hashtag `#` Percent `%` Forward Slash `/` Cent `¢`), ③ 그리스 문자 칸 그 자체(`α`), ④ 연산 기호 이름 `Minus (-)` → `−`, `Multiplication (x)` → `×`(사용자 결정 2026-12-09, UEB 3.17: `⠐⠤` minus sign, `⠐⠦` multiplication sign. 사이트가 괄호에 적은 `-`·`x`는 붙임표·글자와 같은 ASCII 대용 글자라 뜻이 달라진다). 문자로 적을 수 없는 것(`Capital Letter`, `Capital Word`, indicator·terminator·prefix), 글자로 보이는 기호(`Numeric Indicator (#)`의 `#`은 ASCII 점자 표기), 문자가 여럿으로 갈리는 이름(Dash, Ellipsis, Bullet, Ditto), 통화 기호 `$`(LaTeX 표기의 수식 구분자 `$`와 글자가 같다), 여러 글자·공백이 든 것(`Tally Mark ( ||||| )`, `( )`)은 버린다. 한 표 안에서 같은 문자가 다른 점자로 나오면(Opening/Closing Quotation Marks `"`) 모두 버린다. 점자는 표의 칸 그대로다.
+- **기호 이름표**(사용자 결정 2026-12-09, 자동): `이름 | 점자` 표와 `이름: 점자` 문단(Foundation 3b `Period: ⠲`)에서 이름을 **문자 하나로 확정할 수 있는 것만** 그 문자로 적어 수집한다(`pages.symbol_name_pairs`·`symbol_name_paragraph`). ① 이름 칸에 사이트가 문자를 함께 보여 준 것(`Period (.)`, `Angle ∠`, `Right pointing arrow $\rightarrow$`), ② 이름만 있으면 고정표 `SYMBOL_NAMES`(Comma `,` Period `.` Question Mark `?` Exclamation Point `!` Semicolon `;` Colon `:` Apostrophe `'` Hyphen `-` Ampersand `&` Asterisk `*` Hashtag `#` Percent `%` Forward Slash `/` Cent `¢`), ③ 그리스 문자 칸 그 자체(`α`), ④ 연산 기호 이름 `Minus (-)` → `−`, `Multiplication (x)` → `×`(사용자 결정 2026-12-09, UEB 3.17: `⠐⠤` minus sign, `⠐⠦` multiplication sign. 사이트가 괄호에 적은 `-`·`x`는 붙임표·글자와 같은 ASCII 대용 글자라 뜻이 달라진다). 문자로 적을 수 없는 것(`Capital Letter`, `Capital Word`, indicator·terminator·prefix), 글자로 보이는 기호(`Numeric Indicator (#)`의 `#`은 ASCII 점자 표기), 문자가 여럿으로 갈리는 이름(Dash, 그냥 Ellipsis, Bullet, Ditto), 통화 기호 `$`(LaTeX 표기의 수식 구분자 `$`와 글자가 같다), 여러 글자·공백이 든 것(`Tally Mark ( ||||| )`, `( )`)은 버린다. ⑤ 방향 있는 따옴표·줄임표(사용자 결정 2026-12-09): `Opening/Closing Quotation Marks (")` → `“` `”`, `Opening/Closing Single Quotation Mark (')` → `‘` `’`(UEB 7.6, 사이트가 괄호에 보인 `"` `'`는 여닫음을 구분하지 못한다), `Ellipsis (3 periods)` → `...`(UEB 7.3, 사이트가 세 마침표라고 밝힌 것만). 한 표 안에서 같은 문자가 다른 점자로 나오면 모두 버린다. 점자는 표의 칸 그대로다.
 - **칸 이름 문장 설명 표**(사용자 결정 2026-12-09, 자동): 설명 행(`cap. word | hey | excl. pt. | | cap. | can | …`)과 점자 행이 번갈아 있고 표 바로 앞에 영문 문단이 행 쌍 수만큼 있으면(Foundation 3b Example `HEY! Can you wait?`, `My feet hurt.`) 차례로 짝짓는다. 점자는 사이트 칸을 칸 이름대로 잇기만 한다: 대문자 기호 칸(`cap.`, `cap. word`)은 다음 칸 앞에 붙이고(UEB Section 8), 문장부호 칸(`excl. pt.`, `?`, `.`)은 앞 칸 뒤에 붙이고(UEB Section 7), 단어 사이는 `⠀`. 표의 단어 칸이 영문 문단의 단어와 순서대로 모두 같을 때만 쓴다(`pages.annotated_sentence_pairs`).
 - Foundation Unit 1(알파벳·숫자 표)은 모든 표를 칸마다 수집한다.
 
