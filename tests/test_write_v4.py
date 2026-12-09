@@ -135,3 +135,15 @@ def test_math_item_grade2_only():
 ])
 def test_latex_added_20261209(marked, braille, latex):
     assert to_latex(marked, braille) == (latex, "ok")
+
+
+@pytest.mark.parametrize("marked, latex, status", [
+    # LaTeX 규격 검증(2026-12-09): $ 안에 유니코드 문자를 남기지 않고, 집합 중괄호는 \{ \}
+    ("{x | x<5}", "", "latex_unsupported"),
+    (r"$52\ ◯\ 7 \times 8$", r"$52\ \bigcirc\ 7 \times 8$", "ok"),
+    ("$fʺ(x) = 3x - 4$", "$f''(x) = 3x - 4$", "ok"),
+    ("$\\overset{⃑}{a}$", r"$\overset{\rightharpoonup}{a}$", "ok"),
+    ("$ṃ$", "", "latex_unsupported"),
+])
+def test_latex_standard_only(marked, latex, status):
+    assert to_latex(marked) == (latex, status)

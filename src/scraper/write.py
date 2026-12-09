@@ -333,6 +333,10 @@ def plain_to_latex(math: str) -> str | None:
             out.append(r"\times ")  # 사이트 점자가 곱하기(⠐⠦)로 확인한 x(UEB 3.17)
             i += 1
             continue
+        if c in "{}":
+            out.append("\\" + c)  # 평문의 중괄호는 집합 기호다. LaTeX에서 { }는 묶음이라 \{ \}로 적는다
+            i += 1
+            continue
         if c in "︎️":
             i += 1  # 글꼴 모양 선택 문자(↔︎ 뒤 U+FE0E). 보이지 않고 뜻이 없어 LaTeX 명령에 붙이지 않는다
             continue
@@ -345,12 +349,34 @@ def plain_to_latex(math: str) -> str | None:
             i += 1
             continue
         cmd = LATEX_REV.get(c) or FRACTION_CHARS.get(c)
+        if cmd is None and ord(c) > 127:
+            return None  # 표준 LaTeX 명령을 정할 수 없는 문자는 $ 안에 넣지 않는다(검증 2026-12-09)
         if cmd is None:
             out.append(c)
         else:
             nxt = math[i + 1] if i + 1 < len(math) else ""
             out.append(cmd + (" " if re.search(r"\\[A-Za-z]+$", cmd) and nxt.isalpha() else ""))
         i += 1
+    return "".join(out)
+
+
+# 원저자 TeX 안에 남은 유니코드 문자 → 표준 LaTeX(검증 2026-12-09). 역대응표 기호 외에 이 셋만 더한다
+AUTHOR_TEX_EXTRA = {"ʺ": "''", "″": "''", "′": "'", "⃑": r"\rightharpoonup"}
+
+
+def author_tex_ascii(tex: str) -> str | None:
+    """원저자 TeX(MathML 주석)에 든 유니코드 기호를 LaTeX 명령으로 바꾼다(◯ → \\bigcirc, fʺ → f'').
+    바꿀 표준 명령이 없는 문자가 있으면 None."""
+    out = []
+    for i, c in enumerate(tex):
+        if ord(c) < 128:
+            out.append(c)
+            continue
+        cmd = LATEX_REV.get(c) or AUTHOR_TEX_EXTRA.get(c)
+        if cmd is None:
+            return None
+        nxt = tex[i + 1] if i + 1 < len(tex) else ""
+        out.append(cmd + (" " if re.search(r"\\[A-Za-z]+$", cmd) and nxt.isalpha() else ""))
     return "".join(out)
 
 
@@ -369,7 +395,10 @@ def to_latex(marked: str, braille: str = "") -> tuple[str, str]:
     out, has_math = [], has_marker
     for k, piece in enumerate(pieces):
         if k % 2:
-            out.append("$" + re.sub(r"\s+", " ", piece).strip() + "$")
+            tex = author_tex_ascii(re.sub(r"\s+", " ", piece).strip())
+            if tex is None:
+                return "", "latex_unsupported"  # 표준 LaTeX 명령이 없는 문자(ṃ)
+            out.append("$" + tex + "$")
             continue
         tokens = piece.split(" ")
         ranges = _plain_ranges([t for t in tokens]) if piece.strip() else []
@@ -389,7 +418,8 @@ def to_latex(marked: str, braille: str = "") -> tuple[str, str]:
             text = " ".join(tokens[a:b + 1])
             core = text if _bare(tokens[b]) == "?" else text.rstrip(TRAIL)  # 끝의 빈칸 자리 ?는 수식 안이다
             tail = text[len(core):]
-            if core.count("(") != core.count(")") or re.match(r"[\"'“‘]", core):
+            if (core.count("(") != core.count(")") or core.count("{") != core.count("}")
+                    or re.match(r"[\"'“‘]", core)):
                 return "", "latex_unsupported"  # 범위를 확실히 정할 수 없다
             latex = plain_to_latex(core)
             if latex is None:
