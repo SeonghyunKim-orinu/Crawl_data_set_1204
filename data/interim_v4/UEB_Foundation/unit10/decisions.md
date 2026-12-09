@@ -12,3 +12,7 @@
 - 메인 조치: pages.py `_choice_question`에서 "Is this … brailled/transcribed correctly for: 영문" 형태면 "for:" 뒤만 영문으로 쓰도록 고침(테스트 추가, 197 통과). 다른 Unit(1~9) practice 기대 수 변화 없음. 고친 뒤 기대 수: practice/10a 7→9, practice/10b 6→7.
 - 이 Unit은 재시도 한도(2회)를 1단계에서 다 써서 analyst 재실행은 사용자 확인이 필요하다.
 - 결정(2026-12-08 사용자): **재실행 1회 허용**. 고친 도구로 analyst부터 다시 실행해 3쌍을 넣는다(재시도 한도 예외 1회).
+
+## 2026-12-09 괄호 표 수집(사용자 요청: "이 괄호들 기호가 빠졌어. Unit 10에 맞게 찾아서 넣어줘")
+- /uebliterary/unit10b 표 #2 `| Left or open | Right or close` / `Parentheses ( ) | ⠐⠣ | ⠐⠜` / `Square bracket [ ]` / `Curly bracket { }` / `Angle bracket ‹ ›`: 이름 칸의 두 문자를 여는·닫는 점자와 짝지어 8쌍을 넣는다(UEB 7.1). 세 칸 표라 기존 기호 이름표 읽기(`이름 | 점자`)에 걸리지 않아 빠져 있었다(pages.symbol_name_pairs 보강).
+- 꺾쇠괄호: 사이트 표의 글자 `‹ ›`(U+2039/203A)를 그대로 쓴다. UEB 7.1 목록과 같은 페이지 본문 예시(`<frown>` ↔ `⠈⠣⠋⠗⠪⠝⠈⠜`)는 `< >`를 쓰므로, 사용자가 `< >`로 바꾸거나 빼라고 하면 따른다.

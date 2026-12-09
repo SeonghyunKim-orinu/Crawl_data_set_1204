@@ -1009,6 +1009,15 @@ def symbol_name_pairs(table: Tag) -> list[tuple[str, str]]:
     except ValueError:
         return []
     pairs = []
+    head = [h.lower() for h in rows[0]] if rows else []
+    if len(head) == 3 and "open" in head[1] and "close" in head[2]:
+        # 여닫는 괄호 표 `이름 문자 문자 | 여는 점자 | 닫는 점자`(Foundation 10b `Parentheses ( ) | ⠐⠣ | ⠐⠜`, UEB 7.1).
+        # 이름 칸에 사이트가 보여 준 두 문자를 차례로 여는·닫는 점자와 짝짓는다(사용자 요청 2026-12-09)
+        for row in rows[1:]:
+            m = re.fullmatch(rf"{_NAME}\s+(\S)\s+(\S)", row[0].strip()) if len(row) == 3 else None
+            if m and not m.group(1).isalnum() and not m.group(2).isalnum() and all(_is_braille_cell(b) for b in row[1:]):
+                pairs += [(m.group(1), row[1].strip("⠀ ")), (m.group(2), row[2].strip("⠀ "))]
+        return pairs
     for row in rows:
         for a, b in zip(row, row[1:]):
             if a and b and not _is_braille_cell(a) and _is_braille_cell(b):

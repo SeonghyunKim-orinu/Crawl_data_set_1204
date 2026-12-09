@@ -179,3 +179,11 @@ def test_grade1_indicator_items_have_no_rule_grade1_20261209():
     assert write.grade1_indicators("⠠⠁⠀⠇⠰⠛⠀⠋⠰⠑⠀⠉⠰⠽⠲") == 0  # 단어 끝 groupsign(UEB 10.8)
     assert write.grade1_for("a. b. c.", "a. b. c.", "⠁⠲⠀⠰⠃⠲⠀⠰⠉⠲", "UEB_Foundation", 2) == ("", "g1_unsupported")
     assert write.grade1_for("Room 24a", "Room 24a", "⠠⠗⠕⠕⠍⠀⠼⠃⠙⠰⠁", "UEB_Advanced", 2)[1] == "candidate"  # UEB 6.5
+
+
+def test_open_close_bracket_table_20261209():
+    # Foundation 10b `이름 ( ) | 여는 점자 | 닫는 점자` 표(UEB 7.1, 사용자 요청 2026-12-09)
+    content = BeautifulSoup(paths.load("/uebliterary/unit10b"), "lxml").select_one("#content")
+    got = pages.extract_lesson(content)
+    for pair in [("(", "⠐⠣"), (")", "⠐⠜"), ("[", "⠨⠣"), ("]", "⠨⠜"), ("{", "⠸⠣"), ("}", "⠸⠜"), ("‹", "⠈⠣"), ("›", "⠈⠜")]:
+        assert pair in got
