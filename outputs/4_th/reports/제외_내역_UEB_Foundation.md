@@ -1187,10 +1187,11 @@
 - 영문 단어 하나 ↔ 점자 1칸(정책 제외 `excluded_single_cell_word` 폐지, grade 2 행).
 - 단어 표 11개(사용자 요청 2026-12-09, `--word-table`): shortform 표 5b(First Two Letters)·6b·7b·11b·14b·15b, 초성 축약 표 9a·12a·12b, wordsign 표 6a #3·14a #0. 120단어, grade 2 행 + 엔진과 같은 규칙 grade 1 행.
 - 축약 위치 괄호 단어 표 6a #2(`(ch)ur(ch)` → `church`)·7a #2(`p(ar)k(ed)` → `parked`), 11단어(사용자 요청 2026-12-09, 괄호는 writer가 지운다).
+- 로마 숫자 표 Foundation 19b #0~#2(12개)·Nemeth 9a #0~#2(24개), Nemeth 숫자 표 1a #1(10개)(사용자 요청 2026-12-09).
 
 아래는 이 기준으로 **아직 TSV에 들어가지 않은 것**이다. 캐시 `data/raw_v4/`와 현재 plan을 `pages.py` 판정 함수로 다시 확인했다(데이터·코드는 바꾸지 않았다).
 
-### 1. 수집하지 않은 표 (25개)
+### 1. 수집하지 않은 표 (18개)
 
 | 과정 | Unit | 페이지 | 표 # | 표 내용(앞부분) | 사유 |
 |---|---|---|---:|---|---|
@@ -1210,13 +1211,6 @@
 | UEB_Foundation | 16 | `/uebliterary/unit16a` | 1 | Square Circle Triangle ⠼⠙ ⠿ ⠼⠉ | 서체·도형·기호 이름표(문자로 적을 수 없음) |
 | UEB_Foundation | 17 | `/uebliterary/unit17a` | 0 | ance ⠨⠑ (dots 4-6) e ound ⠨⠙ (dots 4-6) d less ⠨⠎ … | 가로 배치 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
 | UEB_Foundation | 17 | `/uebliterary/unit17b` | 0 | ence ⠰⠑ (dots 5-6) e ong ⠰⠛ (dots 5-6) g ful ⠰⠇ (d… | 가로 배치 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
-| UEB_Foundation | 19 | `/uebliterary/unit19b` | 0 | iv ⠊⠧ x ⠰⠭ | 가로 배치 로마 숫자 표(CLAUDE.md 3장 "수집하지 않는 표") |
-| UEB_Foundation | 19 | `/uebliterary/unit19b` | 1 | I II III IV V ⠠⠊ ⠠⠠⠊⠊ ⠠⠠⠊⠊⠊ ⠠⠠⠊⠧ ⠰⠠⠧ | 로마 숫자 표(CLAUDE.md 3장 "수집하지 않는 표") |
-| UEB_Foundation | 19 | `/uebliterary/unit19b` | 2 | VI VII VIII IX X ⠠⠠⠧⠊ ⠠⠠⠧⠊⠊ ⠠⠠⠧⠊⠊⠊ ⠠⠠⠊⠭ ⠰⠠⠭ | 로마 숫자 표(CLAUDE.md 3장 "수집하지 않는 표") |
-| Nemeth | 1 | `/nemeth/unit1a` | 1 | ⠼⠂ ⠼⠆ ⠼⠒ ⠼⠲ ⠼⠢ ⠼⠖ ⠼⠶ ⠼⠦ ⠼⠔ ⠼⠴ 1 2 3 4 5 6 7 8 9 0 | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
-| Nemeth | 9 | `/nemeth/unit9a` | 0 | ⠰⠊ ⠰⠊⠊ ⠰⠊⠊⠊ ⠰⠊⠧ ⠰⠧ ⠰⠧⠊ ⠰⠧⠊⠊ ⠰⠧⠊⠊⠊ ⠰⠊⠭ ⠰⠭ i ii iii … | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
-| Nemeth | 9 | `/nemeth/unit9a` | 1 | ⠰⠠⠊ ⠰⠠⠧ ⠰⠠⠭ ⠰⠠⠇ ⠰⠠⠉ ⠰⠠⠙ ⠰⠠⠍ I V X L C D M | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
-| Nemeth | 9 | `/nemeth/unit9a` | 2 | ⠠⠠⠊⠊ ⠠⠠⠊⠊⠊ ⠠⠠⠊⠧ ⠠⠠⠧⠊ ⠠⠠⠧⠊⠊ ⠠⠠⠧⠊⠊⠊ ⠠⠠⠊⠭ II III IV V… | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
 | Nemeth | 15 | `/nemeth/unit15a` | 2 | Multipurpose Indicator Expression to be modified D… | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
 | Nemeth | 15 | `/nemeth/unit15a` | 3 | 1 2 3 4 5 ⠐ ⠠⠑⠠⠋ ⠣ ⠫⠕ ⠻ | 번호를 붙인 설명 표(영문 원문 아님) |
 

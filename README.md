@@ -14,18 +14,18 @@
 | v1 (1차 수집) | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV를 합친 것. 수정 전 규칙 |
 | v2 (재수집) | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
 | v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고친 것 |
-| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,923** | `Grade` 열 추가(grade 2 5,324 / grade 1 3,599), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
+| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,969** | `Grade` 열 추가(grade 2 5,361 / grade 1 3,608), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
 
 Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개). 영문·점자 쌍이 없는 Unit은 파일이 없습니다.
 
 | 과정 | v3 | v4 | v4 grade 2 | v4 grade 1 |
 |---|---|---|---|---|
-| UEB_Foundation | 561 | 1,620 | 885 | 735 |
+| UEB_Foundation | 561 | 1,632 | 888 | 744 |
 | UEB_Foundation_Assessments | 1,361 | 6,059 | 3,239 | 2,820 |
 | UEB_Advanced | 194 | 530 | 486 | 44 |
-| Nemeth | 310 | 714 | 714 | 0 |
+| Nemeth | 310 | 748 | 748 | 0 |
 
-표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,770, 수식 기호 표기 601, LaTeX 표기 552.
+표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,816, 수식 기호 표기 601, LaTeX 표기 552.
 
 **v3 → v4** (사용자 결정 2026-12-07):
 - `Grade` 열: 사이트 점자의 grade를 항목마다 판별합니다(축약이 있으면 grade 2, UEB Section 10). grade 2 항목에는 규칙으로 만든 비축약 grade 1 행을 엔진과 완전히 같을 때만 덧붙입니다.
@@ -38,6 +38,7 @@ Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개
 - **점자 → 영문 객관식**: 점자 legend와 영문 보기 문항에서, 보기별 제출로 정답이 정확히 하나 확인된 48문항. 보기 글자가 겹치거나 문법 지식을 묻는 문항은 뺍니다.
 - **단어 하나짜리 항목**: 점자 1칸 단어(`you` ↔ `⠽`, `but` ↔ `⠃`)도 수집합니다. 단독 wordsign이라 grade 2 행이 됩니다(UEB 10.1~10.3). 57행.
 - **wordsign·shortform 단어 표**: Foundation 2 #0(`Word` ↔ `Braille` 열), 3a #0(`and for of the with`), shortform 표 5b(First Two Letters)·6b·7b·11b·14b·15b, 초성 축약 표 9a·12a·12b(`day` ↔ `⠐⠙`, 점 번호 설명 칸은 쓰지 않음), wordsign 표 6a #3·14a #0, 축약 위치 괄호 단어 표 6a #2·7a #2(`(ch)ur(ch)` → `church`, 괄호는 지움). `--word-table`로 지정합니다(단어 표 13개 131단어는 2026-12-09 추가).
+- **로마 숫자·숫자 표**: Foundation 19b 로마 숫자 표 3개(`IV` ↔ `⠠⠠⠊⠧`), Nemeth 9a 로마 숫자 표 3개(`ii` ↔ `⠰⠊⠊`), Nemeth 1a 숫자 표(`1` ↔ `⠼⠂`)를 칸마다 수집합니다(46개).
 - **기호 이름표**: 이름을 문자 하나로 확정할 수 있는 칸만 그 문자로 적습니다(`Period` → `.`, `Question Mark` → `?`, `Exclamation Point` → `!`, `Angle ∠`, 연산 기호 `Minus (-)` → `−`·`Multiplication (x)` → `×`, UEB 3.17). `Capital Letter`, `Capital Word`, indicator 같은 이름은 문자로 적을 수 없어 뺍니다.
 - **칸 이름 문장 설명 표**: Foundation 3b Example(`HEY! Can you wait?`, `My feet hurt.`)의 설명 칸 표를 앞 영문 문단과 짝지어, 사이트 칸을 칸 이름대로 이어 한 문장으로 수집합니다.
 - **수식은 grade 2로 통일**: 수식 항목(수식 표기가 있거나 Nemeth 전환이 든 항목)은 사이트 점자 grade 2 행만 둡니다(규칙 grade 1 없음).

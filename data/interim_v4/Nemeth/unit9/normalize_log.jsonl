@@ -1,1 +1,1 @@
-{"line": 35, "field": "print", "before": "$m = \\frac{\\mathrm{\\Delta}y}{\\mathrm{\\Delta}x}$", "after": "m = \\frac{\\mathrm{Δ}y}{\\mathrm{Δ}x}", "reason": "math_marks_removed"}
+{"line": 59, "field": "print", "before": "$m = \\frac{\\mathrm{\\Delta}y}{\\mathrm{\\Delta}x}$", "after": "m = \\frac{\\mathrm{Δ}y}{\\mathrm{Δ}x}", "reason": "math_marks_removed"}

@@ -22,10 +22,20 @@
       "type": "lesson",
       "section": "Unit 19 Roman Numerals [UEB § 9.6.1]",
       "site_grade": 2,
-      "expected_count": 4,
-      "word_tables": [],
+      "expected_count": 16,
+      "word_tables": [
+        0,
+        1,
+        2
+      ],
       "sentence_tables": [],
       "tables": [
+        {
+          "index": 0,
+          "text": "iv x",
+          "cells": 2,
+          "auto_sentence": false
+        },
         {
           "index": 1,
           "text": "I II III IV V",

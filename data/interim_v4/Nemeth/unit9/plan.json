@@ -9,10 +9,33 @@
       "type": "lesson",
       "section": "Unit 9 Roman Numerals in Nemeth Code",
       "site_grade": 2,
-      "expected_count": 15,
-      "word_tables": [],
+      "expected_count": 39,
+      "word_tables": [
+        0,
+        1,
+        2
+      ],
       "sentence_tables": [],
-      "tables": [],
+      "tables": [
+        {
+          "index": 0,
+          "text": "i ii iii iv v vi vii viii ix x",
+          "cells": 10,
+          "auto_sentence": false
+        },
+        {
+          "index": 1,
+          "text": "I V X L C D M",
+          "cells": 7,
+          "auto_sentence": false
+        },
+        {
+          "index": 2,
+          "text": "II III IV VI VII VIII IX",
+          "cells": 7,
+          "auto_sentence": false
+        }
+      ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=22, uncontracted표시=False",
       "notes": ""
     },

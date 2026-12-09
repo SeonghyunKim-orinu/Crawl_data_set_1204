@@ -1581,6 +1581,18 @@ Unit 18 Less Common Math Symbols Practice,${3}^{2}\neq 6$,⠼⠉⠔⠼⠃⠀⠐�
 "Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]",1. electric company,⠼⠁⠲⠀⠑⠇⠑⠉⠞⠗⠊⠉⠀⠉⠕⠍⠏⠁⠝⠽,1
 "Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]","2. phone """,⠼⠃⠲⠀⠏⠓⠐⠕⠀⠀⠀⠀⠀⠐⠂,2
 "Unit 19 Less Common Punctuation Symbols [UEB §§ 3.8, 3.20, 3.25, 4.2]","3. water """,⠼⠉⠲⠀⠺⠁⠞⠻⠀⠀⠀⠀⠀⠐⠂,2
+Unit 19 Roman Numerals [UEB § 9.6.1],iv,⠊⠧,1
+Unit 19 Roman Numerals [UEB § 9.6.1],x,⠰⠭,2
+Unit 19 Roman Numerals [UEB § 9.6.1],I,⠠⠊,1
+Unit 19 Roman Numerals [UEB § 9.6.1],II,⠠⠠⠊⠊,1
+Unit 19 Roman Numerals [UEB § 9.6.1],III,⠠⠠⠊⠊⠊,1
+Unit 19 Roman Numerals [UEB § 9.6.1],IV,⠠⠠⠊⠧,1
+Unit 19 Roman Numerals [UEB § 9.6.1],V,⠰⠠⠧,2
+Unit 19 Roman Numerals [UEB § 9.6.1],VI,⠠⠠⠧⠊,1
+Unit 19 Roman Numerals [UEB § 9.6.1],VII,⠠⠠⠧⠊⠊,1
+Unit 19 Roman Numerals [UEB § 9.6.1],VIII,⠠⠠⠧⠊⠊⠊,1
+Unit 19 Roman Numerals [UEB § 9.6.1],IX,⠠⠠⠊⠭,1
+Unit 19 Roman Numerals [UEB § 9.6.1],X,⠰⠠⠭,2
 Unit 19 Roman Numerals [UEB § 9.6.1],pages vi-x,⠏⠁⠛⠑⠎⠀⠧⠊⠤⠰⠭,2
 Unit 19 Roman Numerals [UEB § 9.6.1],pages vi-x,⠏⠁⠛⠑⠎⠀⠧⠊⠤⠭,1
 Unit 19 Roman Numerals [UEB § 9.6.1],Super Bowl LV,⠠⠎⠥⠏⠻⠀⠠⠃⠪⠇⠀⠠⠠⠇⠧,2
@@ -8208,6 +8220,16 @@ Unit 13 Common Formulas and Equations,x\ = \ \ \frac{- b ± \sqrt{b² - 4ac}}{2a
 Unit 13 Common Formulas and Equations,$x\ = \ \ \frac{- b \pm \sqrt{b^{2} - 4ac}}{2a}$,⠰⠭⠀⠐⠶⠀⠰⠰⠷⠐⠤⠃⠸⠖⠩⠃⠔⠼⠃⠐⠤⠼⠙⠰⠁⠉⠬⠨⠌⠼⠃⠰⠁⠾,2
 Unit 13 Common Formulas and Equations,\tanθ\ = \ \ \frac{\sinθ}{\cosθ},⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠰⠷⠎⠊⠝⠨⠹⠨⠌⠉⠕⠎⠨⠹⠾,2
 Unit 13 Common Formulas and Equations,$\tan\theta\ = \ \ \frac{\sin\theta}{\cos\theta}$,⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠰⠷⠎⠊⠝⠨⠹⠨⠌⠉⠕⠎⠨⠹⠾,2
+Unit 1 Intro to Nemeth Code,1,⠼⠂,2
+Unit 1 Intro to Nemeth Code,2,⠼⠆,2
+Unit 1 Intro to Nemeth Code,3,⠼⠒,2
+Unit 1 Intro to Nemeth Code,4,⠼⠲,2
+Unit 1 Intro to Nemeth Code,5,⠼⠢,2
+Unit 1 Intro to Nemeth Code,6,⠼⠖,2
+Unit 1 Intro to Nemeth Code,7,⠼⠶,2
+Unit 1 Intro to Nemeth Code,8,⠼⠦,2
+Unit 1 Intro to Nemeth Code,9,⠼⠔,2
+Unit 1 Intro to Nemeth Code,0,⠼⠴,2
 Unit 1 Intro to Nemeth Code,107,⠼⠂⠴⠶,2
 Unit 1 Intro to Nemeth Code,56,⠼⠢⠖,2
 Unit 1 Intro to Nemeth Code,2890,⠼⠆⠦⠔⠴,2
@@ -8487,6 +8509,30 @@ Unit 8 – Letters in Math (Abbreviations) Practice,Hydrogen-3 = H-3,⠸⠩⠀�
 Unit 8 – Letters in Math (Abbreviations) Practice,8C.=\frac{1}{2}Gal.,⠼⠦⠀⠠⠉⠲⠀⠨⠅⠀⠹⠂⠌⠆⠼⠀⠠⠛⠁⠇⠲,2
 Unit 8 – Letters in Math (Abbreviations) Practice,$8C.=\frac{1}{2}Gal.$,⠼⠦⠀⠠⠉⠲⠀⠨⠅⠀⠹⠂⠌⠆⠼⠀⠠⠛⠁⠇⠲,2
 Unit 8 – Letters in Math (Abbreviations) Practice,-272.15 deg. C = 1 K,⠤⠼⠆⠶⠆⠨⠂⠢⠀⠙⠑⠛⠲⠀⠰⠠⠉⠀⠨⠅⠀⠼⠂⠀⠰⠠⠅,2
+Unit 9 Roman Numerals in Nemeth Code,i,⠰⠊,2
+Unit 9 Roman Numerals in Nemeth Code,ii,⠰⠊⠊,2
+Unit 9 Roman Numerals in Nemeth Code,iii,⠰⠊⠊⠊,2
+Unit 9 Roman Numerals in Nemeth Code,iv,⠰⠊⠧,2
+Unit 9 Roman Numerals in Nemeth Code,v,⠰⠧,2
+Unit 9 Roman Numerals in Nemeth Code,vi,⠰⠧⠊,2
+Unit 9 Roman Numerals in Nemeth Code,vii,⠰⠧⠊⠊,2
+Unit 9 Roman Numerals in Nemeth Code,viii,⠰⠧⠊⠊⠊,2
+Unit 9 Roman Numerals in Nemeth Code,ix,⠰⠊⠭,2
+Unit 9 Roman Numerals in Nemeth Code,x,⠰⠭,2
+Unit 9 Roman Numerals in Nemeth Code,I,⠰⠠⠊,2
+Unit 9 Roman Numerals in Nemeth Code,V,⠰⠠⠧,2
+Unit 9 Roman Numerals in Nemeth Code,X,⠰⠠⠭,2
+Unit 9 Roman Numerals in Nemeth Code,L,⠰⠠⠇,2
+Unit 9 Roman Numerals in Nemeth Code,C,⠰⠠⠉,2
+Unit 9 Roman Numerals in Nemeth Code,D,⠰⠠⠙,2
+Unit 9 Roman Numerals in Nemeth Code,M,⠰⠠⠍,2
+Unit 9 Roman Numerals in Nemeth Code,II,⠠⠠⠊⠊,2
+Unit 9 Roman Numerals in Nemeth Code,III,⠠⠠⠊⠊⠊,2
+Unit 9 Roman Numerals in Nemeth Code,IV,⠠⠠⠊⠧,2
+Unit 9 Roman Numerals in Nemeth Code,VI,⠠⠠⠧⠊,2
+Unit 9 Roman Numerals in Nemeth Code,VII,⠠⠠⠧⠊⠊,2
+Unit 9 Roman Numerals in Nemeth Code,VIII,⠠⠠⠧⠊⠊⠊,2
+Unit 9 Roman Numerals in Nemeth Code,IX,⠠⠠⠊⠭,2
 Unit 9 Roman Numerals in Nemeth Code,(iii),⠷⠊⠊⠊⠾,2
 Unit 9 Roman Numerals in Nemeth Code,(X),⠷⠠⠭⠾,2
 Unit 9 Roman Numerals in Nemeth Code,X < C,⠠⠭⠀⠐⠅⠀⠠⠉,2
