@@ -19,7 +19,7 @@
 {"section": "Unit 10 Set Notation", "print": "$C\\subset B$", "braille": "⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "$A\\supset C$", "braille": "⠠⠁⠀⠘⠜⠀⠰⠠⠉", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "$5\\in B$", "braille": "⠼⠑⠀⠘⠑⠀⠰⠠⠃", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
-{"section": "Unit 10 Set Notation", "print": "$4\\in {A}^{'}\\cap {B}^{'}$", "braille": "⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
+{"section": "Unit 10 Set Notation", "print": "$4\\in A^{'}\\cap B^{'}$", "braille": "⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "$\\{x|x<5\\}$", "braille": "⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "$a=b\\therefore b=a$", "braille": "⠰⠰⠰⠁⠀⠐⠶⠀⠃⠀⠠⠡⠀⠃⠀⠐⠶⠀⠁⠰⠄", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}
 {"section": "Unit 10 Set Notation", "print": "$\\Rightarrow a=c$ $(\\because a=b)$", "braille": "⠰⠰⠰⠳⠶⠶⠕⠀⠁⠀⠐⠶⠀⠉⠀⠐⠣⠈⠌⠀⠁⠀⠐⠶⠀⠃⠐⠜⠰⠄", "source_url": "/uebadvanced/unit10", "type": "lesson", "site_grade": 2}

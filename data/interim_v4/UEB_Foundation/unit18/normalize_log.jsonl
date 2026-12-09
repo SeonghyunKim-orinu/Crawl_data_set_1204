@@ -1,1 +1,1 @@
-{"line": 26, "field": "print", "before": "${3}^{2}\\neq 6$", "after": "3²≠6", "reason": "math_marks_removed"}
+{"line": 26, "field": "print", "before": "$3^{2}\\neq 6$", "after": "3²≠6", "reason": "math_marks_removed"}

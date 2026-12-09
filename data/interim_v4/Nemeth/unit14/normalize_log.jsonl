@@ -4,12 +4,12 @@
 {"line": 7, "field": "print", "before": "$🔲🔲=⬡$", "after": "🔲🔲=⬡", "reason": "math_marks_removed"}
 {"line": 10, "field": "print", "before": "$3\\bigcirc 5=$", "after": "3◯5=", "reason": "math_marks_removed"}
 {"line": 11, "field": "print", "before": "$27\\times 3=⬜$", "after": "27×3=⬜", "reason": "math_marks_removed"}
-{"line": 12, "field": "print", "before": "${a}^{⬜}$", "after": "{a}^{⬜}", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$a^{⬜}$", "after": "a^{⬜}", "reason": "math_marks_removed"}
 {"line": 13, "field": "print", "before": "$\\sqrt{⬜}=7$", "after": "\\sqrt{⬜}=7", "reason": "math_marks_removed"}
 {"line": 14, "field": "print", "before": "$\\blacktriangle$", "after": "▲", "reason": "math_marks_removed"}
 {"line": 15, "field": "print", "before": "$🟦$", "after": "🟦", "reason": "math_marks_removed"}
 {"line": 16, "field": "print", "before": "$3\\frac{\\blacktriangle }{4}$", "after": "3\\frac{▲}{4}", "reason": "math_marks_removed"}
-{"line": 17, "field": "print", "before": "${6}^{5}=🟦$", "after": "6⁵=🟦", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$6^{5}=🟦$", "after": "6⁵=🟦", "reason": "math_marks_removed"}
 {"line": 18, "field": "print", "before": "Count the $\\triangle$ 's", "after": "Count the △ 's", "reason": "math_marks_removed"}
 {"line": 19, "field": "print", "before": "The perimeter of a $🔲=4s$", "after": "The perimeter of a 🔲=4s", "reason": "math_marks_removed"}
 {"line": 25, "field": "print", "before": "$◺=$ one ${90}^\\circ$ angle", "after": "◺= one 90° angle", "reason": "math_marks_removed"}

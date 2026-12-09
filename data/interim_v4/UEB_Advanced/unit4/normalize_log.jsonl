@@ -17,4 +17,4 @@
 {"line": 19, "field": "print", "before": "$\\sqrt{x+y}$", "after": "\\sqrt{x+y}", "reason": "math_marks_removed"}
 {"line": 20, "field": "print", "before": "$\\frac{\\sqrt{a}}{\\sqrt[3]{b}}$", "after": "\\frac{\\sqrt{a}}{\\sqrt[3]{b}}", "reason": "math_marks_removed"}
 {"line": 21, "field": "print", "before": "$\\surd 225=15$", "after": "√225=15", "reason": "math_marks_removed"}
-{"line": 22, "field": "print", "before": "$\\sqrt{(y-{x}^{2})}$", "after": "\\sqrt{(y-x²)}", "reason": "math_marks_removed"}
+{"line": 22, "field": "print", "before": "$\\sqrt{(y-x^{2})}$", "after": "\\sqrt{(y-x²)}", "reason": "math_marks_removed"}

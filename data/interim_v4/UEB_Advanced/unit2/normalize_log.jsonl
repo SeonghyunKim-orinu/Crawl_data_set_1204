@@ -10,5 +10,5 @@
 {"line": 10, "field": "print", "before": "$x_{y_{z}}$", "after": "x_{y_{z}}", "reason": "math_marks_removed"}
 {"line": 11, "field": "print", "before": "$5^{y^{z}}$", "after": "5^{y^{z}}", "reason": "math_marks_removed"}
 {"line": 13, "field": "print", "before": "$x_{z}^{y}$", "after": "x_{z}^{y}", "reason": "math_marks_removed"}
-{"line": 14, "field": "print", "before": "${x}^{a+2}$", "after": "{x}^{a+2}", "reason": "math_marks_removed"}
-{"line": 15, "field": "print", "before": "${x}^{{y}^{z}}$", "after": "{x}^{{y}^{z}}", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "$x^{a+2}$", "after": "x^{a+2}", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$x^{y^{z}}$", "after": "x^{y^{z}}", "reason": "math_marks_removed"}

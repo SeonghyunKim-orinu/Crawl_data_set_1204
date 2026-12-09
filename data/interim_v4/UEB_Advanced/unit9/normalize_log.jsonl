@@ -33,5 +33,5 @@
 {"line": 40, "field": "print", "before": "$\\cos {31}^\\circ$", "after": "\\cos 31°", "reason": "math_marks_removed"}
 {"line": 41, "field": "print", "before": "${\\log }_{b}a$", "after": "{\\log }_{b}a", "reason": "math_marks_removed"}
 {"line": 42, "field": "print", "before": "$5!=120$", "after": "5!=120", "reason": "math_marks_removed"}
-{"line": 43, "field": "print", "before": "${f}^{'}(x)$", "after": "{f}^{'}(x)", "reason": "math_marks_removed"}
+{"line": 43, "field": "print", "before": "$f^{'}(x)$", "after": "f^{'}(x)", "reason": "math_marks_removed"}
 {"line": 44, "field": "print", "before": "$\\frac{\\sin \\alpha }{\\sin \\beta }$", "after": "\\frac{\\sin α}{\\sin β}", "reason": "math_marks_removed"}

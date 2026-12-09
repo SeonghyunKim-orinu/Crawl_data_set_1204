@@ -155,7 +155,7 @@ def test_mathml_table_extension_20261209():
     assert tex("<mroot><mn>27</mn><mn>3</mn></mroot>") == r"$\sqrt[3]{27}$"
     assert tex('<mfenced open="|" close="|"><mi>x</mi></mfenced>') == r"$\left| x \right|$"
     assert tex('<mover accent="true"><mi>x</mi><mo>_</mo></mover>') == r"$\overline{x}$"
-    assert tex("<mi>V</mi><mo>∝</mo><msup><mi>r</mi><mn>3</mn></msup>") == r"$V\propto {r}^{3}$"
+    assert tex("<mi>V</mi><mo>∝</mo><msup><mi>r</mi><mn>3</mn></msup>") == r"$V\propto r^{3}$"
     for layout in ('<munder accentunder="true"><mrow><mo>+</mo><mn>26</mn></mrow><mo>_</mo></munder>',
                    '<menclose notation="longdiv"><mn>25</mn></menclose>', "<mphantom><mn>0</mn></mphantom>"):
         try:
@@ -244,3 +244,12 @@ def test_unicode_as_is_symbols_20261209():
     assert write.plain_math("$☆+☆$") == "☆+☆" and write.latex_lines("$☆+☆$", "")[1] == "latex_unsupported"
     assert write.latex_lines("$a ~ b$", "")[1] == "latex_unsupported"  # ~는 LaTeX에서 공백
     assert write.plain_math(r"$A\backslash B$") == "A\B"
+
+
+def test_msup_single_char_base_no_braces_20261209():
+    # 괄호 위첨자 (a+b)^{2}: 밑이 한 글자면 중괄호를 두지 않는다(사용자 지적 2026-12-09, Foundation practice/16b)
+    from scraper import write
+    p = BeautifulSoup('<math><mrow><mo>(</mo><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow>'
+                      '<msup><mo>)</mo><mn>2</mn></msup></mrow></math>', "html.parser").math
+    assert pages.text(p) == "$(a+b)^{2}$"
+    assert write.plain_math("$(a+b)^{2}$") == "(a+b)²"

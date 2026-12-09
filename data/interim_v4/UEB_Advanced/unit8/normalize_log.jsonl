@@ -13,4 +13,4 @@
 {"line": 14, "field": "print", "before": "$\\overset{⃑}{a}\\ \\ \\perp \\ \\ \\overset{⃑}{b}$", "after": "\\overset{⃑}{a}\\ \\ ⊥ \\ \\ \\overset{⃑}{b}", "reason": "math_marks_removed"}
 {"line": 15, "field": "print", "before": "$\\lim_{x\\rightarrow 0} f(x)$", "after": "\\lim_{x→0} f(x)", "reason": "math_marks_removed"}
 {"line": 16, "field": "print", "before": "$\\overset{\\mathrm{\\Delta}}{\\rightarrow}$", "after": "\\overset{\\mathrm{Δ}}{→}", "reason": "math_marks_removed"}
-{"line": 17, "field": "print", "before": "$\\sum_{i=1}^{n} {x}_{1}$", "after": "\\sum_i=1ⁿ x₁", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$\\sum_{i=1}^{n} x_{1}$", "after": "\\sum_i=1ⁿ x₁", "reason": "math_marks_removed"}

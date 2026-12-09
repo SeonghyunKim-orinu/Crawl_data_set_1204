@@ -6,15 +6,15 @@
 
 | course | grade | notation | rows | exact | mean_sim | median_sim |
 |---|---|---|---|---|---|---|
-| Nemeth | 2 | latex | 316 | 66.1% | 0.908 | 1.0 |
-| Nemeth | 2 | symbol | 379 | 60.4% | 0.89 | 1.0 |
+| Nemeth | 2 | latex | 316 | 67.7% | 0.918 | 1.0 |
+| Nemeth | 2 | symbol | 379 | 61.7% | 0.9 | 1.0 |
 | Nemeth | 2 | text | 264 | 49.6% | 0.787 | 0.956 |
 | UEB_Advanced | 1 | text | 41 | 90.2% | 0.991 | 1.0 |
-| UEB_Advanced | 2 | latex | 275 | 33.1% | 0.782 | 0.848 |
-| UEB_Advanced | 2 | symbol | 283 | 34.3% | 0.759 | 0.816 |
+| UEB_Advanced | 2 | latex | 275 | 35.3% | 0.796 | 0.868 |
+| UEB_Advanced | 2 | symbol | 283 | 35.0% | 0.764 | 0.818 |
 | UEB_Advanced | 2 | text | 18 | 50.0% | 0.603 | 0.885 |
 | UEB_Foundation | 1 | text | 741 | 96.8% | 0.984 | 1.0 |
-| UEB_Foundation | 2 | latex | 90 | 58.9% | 0.868 | 1.0 |
+| UEB_Foundation | 2 | latex | 90 | 61.1% | 0.883 | 1.0 |
 | UEB_Foundation | 2 | symbol | 96 | 72.9% | 0.967 | 1.0 |
 | UEB_Foundation | 2 | text | 710 | 95.5% | 0.985 | 1.0 |
 | UEB_Foundation_Assessments | 1 | text | 2808 | 100.0% | 1.0 | 1.0 |

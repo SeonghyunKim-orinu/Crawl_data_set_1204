@@ -8,6 +8,6 @@
 {"line": 10, "field": "print", "before": "$\\frac{2,500mL}{500L} = 1,250mL$", "after": "\\frac{2,500mL}{500L} = 1,250mL", "reason": "math_marks_removed"}
 {"line": 11, "field": "print", "before": "$\\frac{distance}{rate} = time$", "after": "\\frac{distance}{rate} = time", "reason": "math_marks_removed"}
 {"line": 12, "field": "print", "before": "$\\frac{x}{y+z}$", "after": "\\frac{x}{y+z}", "reason": "math_marks_removed"}
-{"line": 13, "field": "print", "before": "$5\\frac{{m}^{2}}{n}$", "after": "5\\frac{m²}{n}", "reason": "math_marks_removed"}
-{"line": 14, "field": "print", "before": "$\\frac{{2}^{a}}{\\frac{a}{b}+\\frac{c}{d}}$", "after": "\\frac{{2}^{a}}{\\frac{a}{b}+\\frac{c}{d}}", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$5\\frac{m^{2}}{n}$", "after": "5\\frac{m²}{n}", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "$\\frac{2^{a}}{\\frac{a}{b}+\\frac{c}{d}}$", "after": "\\frac{2^{a}}{\\frac{a}{b}+\\frac{c}{d}}", "reason": "math_marks_removed"}
 {"line": 15, "field": "print", "before": "$\\frac{x\\frac{1}{2}}{y}$", "after": "\\frac{x\\frac{1}{2}}{y}", "reason": "math_marks_removed"}

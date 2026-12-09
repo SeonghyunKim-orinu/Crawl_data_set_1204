@@ -14,17 +14,17 @@
 {"line": 15, "field": "print", "before": "$X^{2}$ + $Y^{2}$ =", "after": "X² + Y² =", "reason": "math_marks_removed"}
 {"line": 16, "field": "print", "before": "(5 x $4^{2}$)", "after": "(5 x 4²)", "reason": "math_marks_removed"}
 {"line": 17, "field": "print", "before": "$a^{2}b$", "after": "a²b", "reason": "math_marks_removed"}
-{"line": 18, "field": "print", "before": "$\\frac{{x}^{2}}{{y}^{2}}$", "after": "\\frac{x²}{y²}", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$\\frac{x^{2}}{y^{2}}$", "after": "\\frac{x²}{y²}", "reason": "math_marks_removed"}
 {"line": 23, "field": "print", "before": "$^{+}5$", "after": "⁺5", "reason": "math_marks_removed"}
 {"line": 24, "field": "print", "before": "$^{-}20°$ F", "after": "⁻20° F", "reason": "math_marks_removed"}
 {"line": 25, "field": "print", "before": "Solve 24 + $^{-}17$ =", "after": "Solve 24 + ⁻17 =", "reason": "math_marks_removed"}
 {"line": 26, "field": "print", "before": "10 - $^{-}6$ =", "after": "10 - ⁻6 =", "reason": "math_marks_removed"}
 {"line": 30, "field": "print", "before": "${144}_{b}$", "after": "{144}_{b}", "reason": "math_marks_removed"}
 {"line": 31, "field": "print", "before": "A right angle $=90^\\circ$", "after": "A right angle =90°", "reason": "math_marks_removed"}
-{"line": 32, "field": "print", "before": "${12}^{2}+{6}^{2}=?$", "after": "12²+6²=?", "reason": "math_marks_removed"}
-{"line": 33, "field": "print", "before": "$\\frac{{a}^{2}}{b}$", "after": "\\frac{a²}{b}", "reason": "math_marks_removed"}
-{"line": 34, "field": "print", "before": "${6}^{3}=6\\times 6\\times 6$", "after": "6³=6×6×6", "reason": "math_marks_removed"}
-{"line": 35, "field": "print", "before": "${y}^{2}{z}^{2}$", "after": "y²z²", "reason": "math_marks_removed"}
+{"line": 32, "field": "print", "before": "${12}^{2}+6^{2}=?$", "after": "12²+6²=?", "reason": "math_marks_removed"}
+{"line": 33, "field": "print", "before": "$\\frac{a^{2}}{b}$", "after": "\\frac{a²}{b}", "reason": "math_marks_removed"}
+{"line": 34, "field": "print", "before": "$6^{3}=6\\times 6\\times 6$", "after": "6³=6×6×6", "reason": "math_marks_removed"}
+{"line": 35, "field": "print", "before": "$y^{2}z^{2}$", "after": "y²z²", "reason": "math_marks_removed"}
 {"line": 36, "field": "print", "before": "water freezes at $32℉$", "after": "water freezes at 32℉", "reason": "math_marks_removed"}
 {"line": 37, "field": "print", "before": "$M13=6\\times {10}^{5}$", "after": "M13=6×10⁵", "reason": "math_marks_removed"}
 {"line": 38, "field": "print", "before": "${\\log }_{2}y$", "after": "{\\log }₂y", "reason": "math_marks_removed"}

@@ -178,9 +178,12 @@ def _mml(node) -> str:
         return r"\sqrt{" + "".join(_mml(k) for k in kids) + "}"
     if name in ("msup", "msub") and len(kids) == 2:
         base, script = _mml(kids[0]), _mml(kids[1]).strip()
+        # 밑이 한 글자(a, 6, 괄호 `)` 등)면 중괄호 없이 쓴다: (a+b)^{2}, {)}^{2} 꼴 방지(사용자 지적 2026-12-09, Foundation practice/16b)
+        b = base.strip()
+        base = b if len(b) == 1 else "{" + base + "}"
         if name == "msup" and script.startswith("^"):  # 위첨자 자리의 °는 이미 ^\circ다({360}^{^\circ} 방지)
-            return "{" + base + "}" + script
-        return "{" + base + "}" + ("^" if name == "msup" else "_") + "{" + script + "}"
+            return base + script
+        return base + ("^" if name == "msup" else "_") + "{" + script + "}"
     # ---- 2026-12-09 추가(사용자 결정: 대응표 부족으로 빠진 MathML 쌍 수집) ----
     if node.find(LAYOUT_TAGS):
         raise ValueError("공간 배치(자리 맞춤·취소선·세로셈)가 든 MathML")

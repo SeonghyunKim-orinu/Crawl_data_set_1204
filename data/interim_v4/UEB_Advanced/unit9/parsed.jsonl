@@ -40,5 +40,5 @@
 {"section": "Unit 9 Practice: Functions", "print": "$\\cos {31}^\\circ$", "braille": "⠉⠕⠎⠼⠉⠁⠘⠚", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
 {"section": "Unit 9 Practice: Functions", "print": "${\\log }_{b}a$", "braille": "⠇⠕⠛⠰⠢⠃⠁", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
 {"section": "Unit 9 Practice: Functions", "print": "$5!=120$", "braille": "⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
-{"section": "Unit 9 Practice: Functions", "print": "${f}^{'}(x)$", "braille": "⠰⠰⠋⠶⠐⠣⠭⠐⠜", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
+{"section": "Unit 9 Practice: Functions", "print": "$f^{'}(x)$", "braille": "⠰⠰⠋⠶⠐⠣⠭⠐⠜", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
 {"section": "Unit 9 Practice: Functions", "print": "$\\frac{\\sin \\alpha }{\\sin \\beta }$", "braille": "⠰⠷⠎⠔⠨⠁⠨⠌⠎⠔⠨⠃⠰⠾", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}

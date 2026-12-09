@@ -8,6 +8,6 @@
 {"line": 25, "field": "print", "before": "$H_{2}O$", "after": "H₂O", "reason": "math_marks_removed"}
 {"line": 26, "field": "print", "before": "A = $\\pi r^{2}$", "after": "A = πr²", "reason": "math_marks_removed"}
 {"line": 31, "field": "print", "before": "Vitamin $B_{12}$ is a supplement.", "after": "Vitamin B₁₂ is a supplement.", "reason": "math_marks_removed"}
-{"line": 33, "field": "print", "before": "${2}^{2}$", "after": "2²", "reason": "math_marks_removed"}
-{"line": 34, "field": "print", "before": "${a}^{2}+{b}^{2}$", "after": "a²+b²", "reason": "math_marks_removed"}
-{"line": 37, "field": "print", "before": "$(a+b{)}^{2}$", "after": "(a+b)²", "reason": "math_marks_removed"}
+{"line": 33, "field": "print", "before": "$2^{2}$", "after": "2²", "reason": "math_marks_removed"}
+{"line": 34, "field": "print", "before": "$a^{2}+b^{2}$", "after": "a²+b²", "reason": "math_marks_removed"}
+{"line": 37, "field": "print", "before": "$(a+b)^{2}$", "after": "(a+b)²", "reason": "math_marks_removed"}
