@@ -9,8 +9,10 @@
       "type": "lesson",
       "section": "Unit 14 Lower Wordsigns (his, was, were, be, in, enough) [UEB §§ 10.5, 10.5.1-10.5.3]",
       "site_grade": 2,
-      "expected_count": 9,
-      "word_tables": [],
+      "expected_count": 15,
+      "word_tables": [
+        0
+      ],
       "sentence_tables": [],
       "tables": [
         {
@@ -42,10 +44,19 @@
       "type": "lesson",
       "section": "Unit 14 Shortform Words (Low B/Letter T) [UEB § 10.9]",
       "site_grade": 2,
-      "expected_count": 6,
-      "word_tables": [],
+      "expected_count": 17,
+      "word_tables": [
+        0
+      ],
       "sentence_tables": [],
-      "tables": [],
+      "tables": [
+        {
+          "index": 0,
+          "text": "because today before tomorrow behind tonight below beneath beside between beyond",
+          "cells": 11,
+          "auto_sentence": false
+        }
+      ],
       "exclude": [
         "⠠⠁⠯⠗⠁⠀⠴⠀⠆⠓⠀⠕⠝⠀⠮⠀⠏⠁⠏⠻⠀⠞⠀⠴⠀⠙⠥⠑⠀⠞⠙⠲",
         "⠠⠜⠑⠝⠄⠞⠀⠆⠇⠀⠯⠀⠆⠝⠀⠮⠀⠎⠁⠍⠑⠀⠹⠬⠦"

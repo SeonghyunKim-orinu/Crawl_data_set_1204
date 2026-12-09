@@ -35,12 +35,21 @@
       "type": "lesson",
       "section": "Unit 5 Shortform Words (First Two Letters) [UEB § 10.9]",
       "site_grade": 2,
-      "expected_count": 4,
-      "word_tables": [],
+      "expected_count": 13,
+      "word_tables": [
+        0
+      ],
       "sentence_tables": [],
-      "tables": [],
+      "tables": [
+        {
+          "index": 0,
+          "text": "about blind according either after friend again little also",
+          "cells": 9,
+          "auto_sentence": false
+        }
+      ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=4, uncontracted표시=False",
-      "notes": "단어 수가 맞지 않아 제외 1건: 표(이름표로 판단): about, blind, according, either"
+      "notes": ""
     },
     {
       "order": 4,

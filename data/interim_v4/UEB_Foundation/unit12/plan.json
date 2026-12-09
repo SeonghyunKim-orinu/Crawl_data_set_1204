@@ -9,14 +9,22 @@
       "type": "lesson",
       "section": "Unit 12 More Initial-Letter Contractions: Dots 4-5 Indicator [UEB §§ 10.7, 10.7.2]",
       "site_grade": 2,
-      "expected_count": 6,
-      "word_tables": [],
+      "expected_count": 11,
+      "word_tables": [
+        0
+      ],
       "sentence_tables": [
         1,
         2,
         3
       ],
       "tables": [
+        {
+          "index": 0,
+          "text": "upon word these those whose",
+          "cells": 5,
+          "auto_sentence": false
+        },
         {
           "index": 1,
           "text": "Whose shoes are these ?",
@@ -37,7 +45,7 @@
         }
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=3, uncontracted표시=False",
-      "notes": "표 #0 축약어 이름표('upon ⠘⠥ (dots 4-5) u') 미수집; #1~#3 문장 표(Whose shoes are these? / I can't spell those words. / Once upon a time…) 수집; 문단 쌍 3; site_grade 2(비축약 표시 없음). 규정: UEB 10.7(첫글자 축약)"
+      "notes": ""
     },
     {
       "order": 2,
@@ -45,14 +53,22 @@
       "type": "lesson",
       "section": "Unit 12 More Initial-Letter Contractions: Dots 4-5-6 Indicator [UEB §§ 10.7, 10.7.3]",
       "site_grade": 2,
-      "expected_count": 6,
-      "word_tables": [],
+      "expected_count": 12,
+      "word_tables": [
+        0
+      ],
       "sentence_tables": [
         1,
         2,
         3
       ],
       "tables": [
+        {
+          "index": 0,
+          "text": "cannot had many spirit world their",
+          "cells": 6,
+          "auto_sentence": false
+        },
         {
           "index": 1,
           "text": "I cannot eat that many apples !",
@@ -73,7 +89,7 @@
         }
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=3, uncontracted표시=False",
-      "notes": "표 #0 축약어 이름표 미수집; #1~#3 문장 표(I cannot eat that many apples! / Their child is full of spirit. / He had worldly knowledge.) 수집; 문단 쌍 3; site_grade 2. 규정: UEB 10.7"
+      "notes": ""
     },
     {
       "order": 3,
@@ -86,7 +102,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=29, label.braille=14, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "채점 확인(보기별 화면 choice0·choice1·answers_): 옮겨 쓰기 Q1 'Whose socks are these?', Q6 'Upon my word!' 2문항; 영문→점자 3지선다 Q3(보기0), Q7(보기2), Q8(보기0), Q10(보기0) 4문항 정답 확인(각 한 보기만 Correct, 체크 일치); Yes/No Q2·Q9는 정답이 No라 제외; Q4·Q5 짝짓기 제외; 기대 6=2+4"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 6문항 중 정답 확인된 쌍 포함"
     },
     {
       "order": 4,
@@ -99,7 +115,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "지문 1쌍(점자 문단 1개 + 영문 Answers 문단)"
+      "notes": ""
     },
     {
       "order": 5,

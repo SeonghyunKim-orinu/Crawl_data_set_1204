@@ -6,3 +6,8 @@
 
 ## 2026-12-08 사이트 오류 쌍 제외 (규정 근거, 기존 사용자 결정과 같은 처리)
 - /uebliterary/unit11a `jojo@hemail.cam` ↔ `⠚⠕⠚⠕⠈⠁⠓⠑⠍⠁⠊⠇⠠⠉⠁⠍`: 영문 `.`(dot)이 점자에서 대문자 기호 ⠠로 적혀 있다. UEB 7.1(full stop (period, dot) = ⠲)·10.12.3(이메일 주소)에 따르면 ⠲여야 하므로 사이트 오류(CLAUDE.md 0장 "영문과 점자의 내용이 다른 사이트 오류"는 버린다). 사용자 지시(2026-12-08: 규정집으로 정해지면 묻지 않고 진행)와 앞선 사이트 오류 결정(Unit 8·9·18 모두 제외)에 따라 `--exclude /uebliterary/unit11a ⠚⠕⠚⠕⠈⠁⠓⠑⠍⠁⠊⠇⠠⠉⠁⠍`로 analyst를 다시 실행(다시 실행 1회째).
+
+## 2026-12-09 단어 표 추가 수집(--word-table)
+- 사용자 요청: Foundation 5b First Two Letters 표가 수집되지 않았으니 추가하고, 같은 유형의 빠진 표도 확인해 수집한다.
+- analyze 옵션 추가: `--word-table /uebliterary/unit11b#0` (기존 옵션 `--sentence-table`·`--exclude`·`--word-table`은 plan.json 그대로 유지)
+- 근거: 표가 실제 단어와 사이트 점자를 직접 짝지어 보여 준다(0장). shortform UEB 10.9, 초성 축약 UEB 10.5, wordsign UEB 10.1~10.3.

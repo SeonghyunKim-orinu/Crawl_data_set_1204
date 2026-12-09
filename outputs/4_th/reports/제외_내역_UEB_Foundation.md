@@ -1185,26 +1185,19 @@
 - Foundation 2 wordsign 표 #0(`but`↔`⠃` 23행), Foundation 3a #0(`and for of the with`), Foundation 3b Example 두 문장과 `Period: ⠲` 문단.
 - 기호 이름표에서 이름을 문자 하나로 확정할 수 있는 칸(`Period (.)`, `Angle ∠`, 그리스 문자 등), 점자→영문 3지선다(보기별 채점으로 정답 1개 확인).
 - 영문 단어 하나 ↔ 점자 1칸(정책 제외 `excluded_single_cell_word` 폐지, grade 2 행).
+- 단어 표 11개(사용자 요청 2026-12-09, `--word-table`): shortform 표 5b(First Two Letters)·6b·7b·11b·14b·15b, 초성 축약 표 9a·12a·12b, wordsign 표 6a #3·14a #0. 120단어, grade 2 행 + 엔진과 같은 규칙 grade 1 행.
 
 아래는 이 기준으로 **아직 TSV에 들어가지 않은 것**이다. 캐시 `data/raw_v4/`와 현재 plan을 `pages.py` 판정 함수로 다시 확인했다(데이터·코드는 바꾸지 않았다).
 
-### 1. 수집하지 않은 표 (38개)
+### 1. 수집하지 않은 표 (27개)
 
 | 과정 | Unit | 페이지 | 표 # | 표 내용(앞부분) | 사유 |
 |---|---|---|---:|---|---|
-| UEB_Foundation | 5 | `/uebliterary/unit5b` | 0 | Word Shortform Braille Word Shortform Braille abou… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
 | UEB_Foundation | 6 | `/uebliterary/unit6a` | 0 | ch sh th wh ou st ⠡ ⠩ ⠹ ⠱ ⠳ ⠌ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
 | UEB_Foundation | 6 | `/uebliterary/unit6a` | 2 | (ch)ur(ch) (sh)(ou)t (th)ra(sh) (wh)ite (ou)(ch) (… | 축약 위치 괄호 표(`(ch)ur(ch)`, CLAUDE.md 3장 "수집하지 않는 표") |
-| UEB_Foundation | 6 | `/uebliterary/unit6a` | 3 | child shall this which out still ⠡ ⠩ ⠹ ⠱ ⠳ ⠌ | wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
-| UEB_Foundation | 6 | `/uebliterary/unit6b` | 0 | Word Short Form Braille Word Short Form Braille ch… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
 | UEB_Foundation | 7 | `/uebliterary/unit7a` | 0 | ar ed er gh ow ing ⠜ ⠫ ⠻ ⠣ ⠪ ⠬ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
 | UEB_Foundation | 7 | `/uebliterary/unit7a` | 2 | p(ar)k(ed) m(ow)(ed) c(ar)v(er) hi(gh)(er) sn(ow)(… | 축약 위치 괄호 표(`(ch)ur(ch)`, CLAUDE.md 3장 "수집하지 않는 표") |
-| UEB_Foundation | 7 | `/uebliterary/unit7b` | 0 | Word Short Form Braille Word Short Form Braille ab… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
 | UEB_Foundation | 8 | `/uebliterary/unit8a` | 0 | ⠁ a ⠠ ⠁ A ⠼ ⠁ 1 | 영문↔점자 칸 쌍이 없는 표(배치·설명용) |
-| UEB_Foundation | 9 | `/uebliterary/unit9a` | 0 | day ⠐⠙ (dot 5) d right ⠐⠗ (dot 5) r ever ⠐⠑ (dot 5… | 가로 배치 wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
-| UEB_Foundation | 11 | `/uebliterary/unit11b` | 0 | Word Short Form Braille Word Short Form Braille it… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
-| UEB_Foundation | 12 | `/uebliterary/unit12a` | 0 | upon ⠘⠥ (dots 4-5) u word ⠘⠺ (dots 4-5) w these ⠘⠮… | 가로 배치 wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
-| UEB_Foundation | 12 | `/uebliterary/unit12b` | 0 | cannot ⠸⠉ (dots 4-5-6) c had ⠸⠓ (dots 4-5-6) h man… | 가로 배치 wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
 | UEB_Foundation | 13 | `/uebliterary/unit13a` | 0 | Bold Italic Underline Script ⠘ ⠨ ⠸ ⠈ | 서체·도형·기호 이름표(문자로 적을 수 없음) |
 | UEB_Foundation | 13 | `/uebliterary/unit13a` | 3 | Typeform Extent Letter/Symbol Bold Indicator + Sym… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
 | UEB_Foundation | 13 | `/uebliterary/unit13a` | 4 | Typeform Extent Letter/Symbol(s) Underline Indicat… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
@@ -1212,12 +1205,9 @@
 | UEB_Foundation | 13 | `/uebliterary/unit13a` | 6 | Letter/Symbol(s) Typeform Extent Last Symbol Itali… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
 | UEB_Foundation | 13 | `/uebliterary/unit13b` | 0 | Letter/Symbol(s) Mode Extent Last Symbol Capital +… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
 | UEB_Foundation | 13 | `/uebliterary/unit13b` | 1 | Letter/Symbol(s) Mode Extent Last Symbol Grade 1 +… | 기호 조합 설명 표(`⠨ + ⠆` 형태, 영문 원문 없음) |
-| UEB_Foundation | 14 | `/uebliterary/unit14a` | 0 | his was were be in enough ⠦ ⠴ ⠶ ⠆ ⠔ ⠢ | wordsign·단어 표(`--word-table` 미지정, 결정 대기) |
-| UEB_Foundation | 14 | `/uebliterary/unit14b` | 0 | Word Shortform Braille Word Shortform Braille beca… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
 | UEB_Foundation | 15 | `/uebliterary/unit15a` | 0 | in en ⠔ ⠢ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
 | UEB_Foundation | 15 | `/uebliterary/unit15a` | 1 | be con dis ⠆ ⠒ ⠲ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
 | UEB_Foundation | 15 | `/uebliterary/unit15a` | 2 | ea bb cc ff gg ⠂ ⠆ ⠒ ⠖ ⠶ | 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
-| UEB_Foundation | 15 | `/uebliterary/unit15b` | 0 | Word Shortform Braille Word Shortform Braille decl… | shortform 단어 표(`--word-table` 미지정, 결정 대기) |
 | UEB_Foundation | 16 | `/uebliterary/unit16a` | 1 | Square Circle Triangle ⠼⠙ ⠿ ⠼⠉ | 서체·도형·기호 이름표(문자로 적을 수 없음) |
 | UEB_Foundation | 17 | `/uebliterary/unit17a` | 0 | ance ⠨⠑ (dots 4-6) e ound ⠨⠙ (dots 4-6) d less ⠨⠎ … | 가로 배치 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
 | UEB_Foundation | 17 | `/uebliterary/unit17b` | 0 | ence ⠰⠑ (dots 5-6) e ong ⠰⠛ (dots 5-6) g ful ⠰⠇ (d… | 가로 배치 축약 글자 묶음 표(단어 아님, CLAUDE.md 1장 "축약 글자 묶음") |
@@ -1556,7 +1546,7 @@
 - Foundation 11 `/uebliterary/unit11a`, Nemeth 1 `/nemeth/unit1a`의 `Dollar` ↔ `⠈⠎`: 통화 `$` 한 글자는 LaTeX 표기의 수식 구분자 `$`와 글자가 같아 기호 이름표에서 쓰지 않는다(2026-12-09, 병합본 검증 A6-3).
 - Nemeth 4 `/nemeth/practice/4` `Complete the sequence. 10+1, 10+2, 10+?`: 영문은 두 문장인데 점자 문장 경계(`⠲` 뒤가 `⠸⠩`)를 정할 수 없어 사용자 결정으로 제외(2026-12-09, `decisions.md`).
 - **결정 대기** Nemeth 1 `/nemeth/unit1a` `Decimal Point (.)` ↔ `⠨`: 현재 수집됨(grade 2). UEB 마침표 `.` ↔ `⠲`와 영문이 같아 학습 데이터에서 같은 영문이 다른 점자로 나온다. 뺄지 사용자 확인 필요.
-- **결정 대기** 수집하지 않은 단어 표(1절의 shortform·단어 표): Unit 2 wordsign 표와 같은 방식으로 `--word-table`로 넣을 수 있다. 사용자 확인 필요.
+- ~~결정 대기~~ 단어 표 11개: 사용자 요청(2026-12-09)으로 `--word-table` 지정해 수집했다(위 목록).
 
 ## 2026-12-09 엔진 불일치 기록
 엔진 결과와 다른 항목(최신 개수는 그 문서 요약 표)은 [제외_내역_엔진_불일치.md](제외_내역_엔진_불일치.md)에 항목마다 `---`로 나눠 이유와 함께 적었다(엔진 개선 자료).

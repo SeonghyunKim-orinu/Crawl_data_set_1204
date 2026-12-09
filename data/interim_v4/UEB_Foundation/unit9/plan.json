@@ -9,14 +9,22 @@
       "type": "lesson",
       "section": "Unit 9 Initial-Letter Contractions: Dot 5 Indicator [UEB § 10.7.1]",
       "site_grade": 2,
-      "expected_count": 8,
-      "word_tables": [],
+      "expected_count": 30,
+      "word_tables": [
+        0
+      ],
       "sentence_tables": [
         1,
         2,
         3
       ],
       "tables": [
+        {
+          "index": 0,
+          "text": "day right ever some father time here under know work lord young mother there name character one through part where question ought",
+          "cells": 22,
+          "auto_sentence": false
+        },
         {
           "index": 1,
           "text": "Where did Mother and Father go all day ?",
