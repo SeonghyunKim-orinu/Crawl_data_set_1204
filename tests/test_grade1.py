@@ -53,3 +53,11 @@ def test_nemeth_split_text_and_math():
 ])
 def test_nemeth_unsplittable(marked, braille):
     assert nemeth_to_grade1(marked, braille) == (None, "g1_unsplittable")
+
+
+def test_single_quotes_20261209():
+    # 여는 ‘ ⠠⠦, 닫는 ’ ⠠⠴(UEB 7.6). 단어 안 ’는 아포스트로피 ⠄
+    assert to_grade1("‘") == "⠠⠦"
+    assert to_grade1("’") == "⠠⠴"
+    assert to_grade1("‘go,’") == "⠠⠦⠛⠕⠂⠠⠴"
+    assert to_grade1("don’t") == "⠙⠕⠝⠄⠞"

@@ -46,6 +46,7 @@ PUNCT = {
 }
 APOSTROPHE = "⠄"  # apostrophe, UEB 7.6
 DQ_OPEN, DQ_CLOSE = "⠦", "⠴"  # 곧은 큰따옴표 "는 단어 앞이면 여는, 뒤면 닫는 따옴표로 쓴다(UEB 7.6)
+SQ_OPEN, SQ_CLOSE = "⠠⠦", "⠠⠴"  # 여는 ‘·닫는 ’ 작은따옴표, UEB 7.6 (사이트 Foundation 5 기호표)
 
 
 def _word(word: str) -> str | None:
@@ -98,7 +99,15 @@ def _word(word: str) -> str | None:
             if prev.isalpha() and nxt.isalpha():
                 out.append(APOSTROPHE)
                 continue
-            return None  # 단어 앞뒤의 '는 작은따옴표인지 아포스트로피인지 확정할 수 없다
+            if c == "’" and all(not ch.isalnum() for ch in word[i + 1:]):
+                out.append(SQ_CLOSE)  # 닫는 작은따옴표(writer가 자리로 확정한 것, UEB 7.6)
+                continue
+            return None  # 단어 앞뒤의 곧은 '는 작은따옴표인지 아포스트로피인지 확정할 수 없다
+        if c == "‘":
+            if all(not ch.isalnum() for ch in word[:i]):
+                out.append(SQ_OPEN)  # 여는 작은따옴표, UEB 7.6
+                continue
+            return None
         if c == '"':
             if i == 0 or all(not ch.isalnum() for ch in word[:i]):
                 out.append(DQ_OPEN)

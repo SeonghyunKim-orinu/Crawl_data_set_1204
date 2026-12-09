@@ -147,3 +147,28 @@ def test_latex_added_20261209(marked, braille, latex):
 ])
 def test_latex_standard_only(marked, latex, status):
     assert to_latex(marked) == (latex, status)
+
+
+@pytest.mark.parametrize("print_, braille, want", [
+    # 곧은 큰따옴표 → 여는 “·닫는 ”(사용자 결정 2026-12-09, UEB 7.6.7 자리 기준)
+    ('"Hey, that is not fair!" he yelled.', "⠦⠴", "“Hey, that is not fair!” he yelled."),
+    ('"2, 4, 6, 8, 10"', "⠦⠴", "“2, 4, 6, 8, 10”"),
+    ("I would like the 6\" sub please.", "⠶⠶", "I would like the 6\" sub please."),  # 인치 표시
+    ('2. phone "', "⠐⠂", '2. phone "'),  # 반복 기호(ditto, UEB 3.12)
+    ('He said, "Wait', "⠦", 'He said, "Wait'),  # 닫히지 않음
+])
+def test_directional_quotes(print_, braille, want):
+    from scraper.write import directional_quotes
+    assert directional_quotes(print_, braille) == want
+
+
+@pytest.mark.parametrize("print_, braille, want", [
+    # 곧은 작은따옴표 → 여는 ‘·닫는 ’(사용자 결정 2026-12-09, UEB 7.6). 점자 ⠠⠦·⠠⠴ 수와 맞아야 한다
+    ("his team 'The Wiz Kids' was", "⠊⠎⠀⠞⠑⠁⠍⠀⠠⠦⠠⠮⠀⠠⠺⠊⠵⠀⠠⠅⠊⠙⠎⠠⠴⠀⠴", "his team ‘The Wiz Kids’ was"),
+    ("Frost's poetry", "⠠⠋⠗⠕⠌⠄⠎⠀⠏⠕⠑⠞⠗⠽", "Frost's poetry"),        # 단어 안 아포스트로피
+    ("in his parents' car", "⠔⠀⠦⠀⠏⠜⠢⠞⠎⠄⠀⠉⠜", "in his parents' car"),  # 복수 소유격
+    ("say 'go' now", "⠎⠁⠽⠀⠛⠕⠀⠝⠪", "say 'go' now"),                  # 점자에 작은따옴표 없음
+])
+def test_directional_single_quotes(print_, braille, want):
+    from scraper.write import directional_quotes, directional_single_quotes
+    assert directional_single_quotes(directional_quotes(print_, braille), braille) == want

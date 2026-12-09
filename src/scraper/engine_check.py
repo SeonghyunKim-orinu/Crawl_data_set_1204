@@ -106,7 +106,8 @@ def classify(eng: "Engine", item: dict, parts, nemeth: bool) -> str:
     - site_page: 페이지가 비축약으로 표시됨(plan site_grade 1)
     - engine_g1: 사이트 점자 = 엔진 grade 1 → grade 1만
     - engine_g2: 사이트 점자 = 엔진 grade 2 → grade 2 + 규칙 grade 1
-    - rule_g1: 엔진 어느 쪽과도 다르지만 규칙 비축약 점자와 같음(예: 단독 b ↔ ⠃. grade 2라면 ⠰가 필요하다
+    - rule_g1: 엔진 grade 1과는 다르지만 규칙 비축약 점자와 같음. 엔진 grade 2와 같아도 축약이 없으므로 grade 1이다
+      (사용자 결정 2026-12-09, 예: ‘ ↔ ⠠⠦, 엔진 grade 1은 ⠰⠠⠦)(예: 단독 b ↔ ⠃. grade 2라면 ⠰가 필요하다
       UEB 5.7.1, 비축약은 없어도 된다 UEB 2.5.5) → grade 1만
     - undetermined: 어느 쪽과도 다름 → 사이트 점자를 grade 2로 둔다(기존 결정 유지, 기록만)
     Nemeth는 문장 부분(⠸⠩ … ⠸⠱ 바깥)만으로 판별하고, 문장 부분이 없으면 undetermined.
@@ -126,19 +127,21 @@ def classify(eng: "Engine", item: dict, parts, nemeth: bool) -> str:
             rules = [grade1.to_grade1(p) for p, _ in texts]
             if [eng.ueb_text(p, 1) for p, _ in texts] == sites and all(r is None or r == bb for r, bb in zip(rules, sites)):
                 return "engine_g1"
-            if [eng.ueb_text(p, 2) for p, _ in texts] == sites:
-                return "engine_g2"
             if rules == sites:
                 return "rule_g1"
+            if [eng.ueb_text(p, 2) for p, _ in texts] == sites:
+                return "engine_g2"
             return "undetermined"
         rule_ok = item["grade1_status"] != "candidate" or item["grade1"] == b
         if eng.ueb_text(item["print"], 1) == b and rule_ok:
             return "engine_g1"
+        if item["grade1_status"] == "candidate" and item["grade1"] == b:
+            return "rule_g1"  # 규칙 비축약과 같으면 축약이 없다 → engine_g2보다 먼저 본다(사용자 결정 2026-12-09)
         if eng.ueb_text(item["print"], 2) == b:
             return "engine_g2"
     except Exception:
-        return "undetermined"
-    if item["grade1_status"] == "candidate" and item["grade1"] == b:
+        pass
+    if not nemeth and item["grade1_status"] == "candidate" and item["grade1"] == b:
         return "rule_g1"
     return "undetermined"
 

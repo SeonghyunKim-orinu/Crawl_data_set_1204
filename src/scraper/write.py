@@ -170,6 +170,74 @@ def normalize(item: dict, nemeth: bool = False) -> tuple[str, str, list[str]] | 
     return plain, b, reasons
 
 
+_OPEN_BEFORE = set(" ([{—–-‘'/")       # 여는 따옴표 앞에 올 수 있는 것(줄 처음 포함)
+_CLOSE_AFTER = set(" .,;:!?)]}—–-’'/")  # 닫는 따옴표 뒤에 올 수 있는 것(줄 끝 포함)
+
+
+def directional_quotes(p: str, braille: str) -> str:
+    """사이트의 곧은 큰따옴표 "를 여는 “(U+201C)·닫는 ”(U+201D)로 바꾼다(사용자 결정 2026-12-09).
+    방향은 UEB 7.6.7처럼 자리로 정한다: 단어 처음이면 여는, 단어 끝이면 닫는 따옴표. 점자도 여는 ⠦·닫는 ⠴로 구분한다.
+    바꾸지 않는 경우(원문 " 그대로): 숫자 뒤 인치 표시(5' 6"), 점자에 반복 기호 ⠐⠂(UEB 3.12)나 방향 없는
+    따옴표 ⠠⠶가 있는 항목, 자리로 방향을 정할 수 없거나 여닫음이 번갈아 나오지 않는 항목."""
+    if '"' not in p or "⠐⠂" in braille or "⠠⠶" in braille:
+        return p
+    out, expect_open = [], True
+    for i, c in enumerate(p):
+        if c != '"':
+            out.append(c)
+            continue
+        prev, nxt = p[i - 1] if i else " ", p[i + 1] if i + 1 < len(p) else " "
+        if prev.isdigit() and expect_open:
+            return p  # 열린 따옴표 없이 숫자 뒤에 온 "는 인치 표시다(6" sub). 이런 항목은 바꾸지 않는다
+        opening = prev in _OPEN_BEFORE and nxt not in " "
+        closing = nxt in _CLOSE_AFTER and prev not in " "
+        if opening == closing or opening != expect_open:
+            return p  # 방향을 정할 수 없거나 여닫음 순서가 맞지 않는다
+        out.append("“" if opening else "”")
+        expect_open = not expect_open
+    return "".join(out) if expect_open else p  # 여는 따옴표가 닫히지 않으면 바꾸지 않는다
+
+
+_SQ_OPEN_BEFORE = set(" ([{—–-“\"/")
+_SQ_CLOSE_AFTER = set(" .,;:!?)]}—–-”\"/")
+# 점자의 작은따옴표(UEB 7.6): 여는 ⠠⠦는 뒤에 같은 단어가 이어지고, 닫는 ⠠⠴는 앞에 같은 단어가 있다.
+# 혼자 쓴 ⠠⠦(His)·⠠⠴(Was)와 구분한다. 문장부호가 붙은 His, ⠠⠦⠂ 같은 것은 여는 따옴표로 세지 않는다
+_BR_SQ_OPEN = re.compile("⠠⠦(?=[^⠀\n⠂⠲⠖⠒⠆⠴])")
+_BR_SQ_CLOSE = re.compile("(?<=[^⠀\n⠦⠣])⠠⠴")
+
+
+def directional_single_quotes(p: str, braille: str) -> str:
+    """사이트의 곧은 작은따옴표 '를 여는 ‘(U+2018)·닫는 ’(U+2019)로 바꾼다(사용자 결정 2026-12-09, UEB 7.6).
+    단어 안의 '(Frost's, don't)는 아포스트로피라 그대로 둔다. 단어 앞뒤의 '는 자리로 방향을 정하고, 여닫음이
+    번갈아 짝이 모두 맞고 그 수가 점자의 여는 ⠠⠦·닫는 ⠠⠴ 수와 같을 때만 바꾼다. 그 밖(복수 소유격 parents',
+    생략 'em, 피트 표시 5' 6")은 원문 ' 그대로 둔다."""
+    if "'" not in p:
+        return p
+    marks = []
+    for i, c in enumerate(p):
+        if c != "'":
+            continue
+        prev, nxt = p[i - 1] if i else " ", p[i + 1] if i + 1 < len(p) else " "
+        if prev.isalnum() and nxt.isalnum():
+            continue  # 단어 안의 아포스트로피(UEB 7.6 apostrophe ⠄)
+        if prev.isdigit():
+            return p  # 피트 표시(5' 6")
+        opening = prev in _SQ_OPEN_BEFORE and nxt != " "
+        closing = nxt in _SQ_CLOSE_AFTER and prev != " "
+        if opening == closing:
+            return p
+        marks.append((i, opening))
+    if not marks or [o for _, o in marks] != [k % 2 == 0 for k in range(len(marks))] or len(marks) % 2:
+        return p  # 여닫음이 번갈아 짝이 맞지 않는다(복수 소유격 parents', 생략 'em 등)
+    pairs = len(marks) // 2
+    if len(_BR_SQ_OPEN.findall(braille)) != pairs or len(_BR_SQ_CLOSE.findall(braille)) != pairs:
+        return p  # 점자의 작은따옴표 수와 다르다
+    out = list(p)
+    for i, opening in marks:
+        out[i] = "‘" if opening else "’"
+    return "".join(out)
+
+
 def clean(item: dict, nemeth: bool = False) -> tuple[str, str, list[str]] | None:
     """정제(1장 "데이터 정제 규칙", "영문은 실제 영어만")만 한 (내부 수식 표지가 남은 print, braille, 이유들).
     문장 분리와 수식 표기는 하지 않는다. 받아쓰기 괄호를 판단할 수 없으면 None(사용자 확인)."""
@@ -196,6 +264,10 @@ def clean(item: dict, nemeth: bool = False) -> tuple[str, str, list[str]] | None
     if unmarked != p:  # 영문은 실제 영단어만 남긴다(사용자 결정 2026-12-04)
         p = unmarked
         reasons.append("contraction_marks_removed")
+    directed = directional_single_quotes(directional_quotes(p, b), b)
+    if directed != p:
+        p = directed
+        reasons.append("directional_quotes")
     if "\t" in b or " " in b:
         # 점자 공백 바로 옆의 일반 공백은 HTML 줄바꿈이 접힌 것이라 지운다(⠀ + 줄바꿈 → ⠀⠀ 방지). 나머지는 ⠀로 바꾼다
         b = re.sub(r"[ \t]+(?=\u2800)|(?<=\u2800)[ \t]+", "", b)
