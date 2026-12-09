@@ -1,3 +1,4 @@
+{"section": "Unit 9 Functions", "print": "$\\tan {61}^\\circ=1.804$", "braille": "⠞⠁⠝⠼⠋⠁⠘⠚⠀⠐⠶⠀⠼⠁⠲⠓⠚⠙", "source_url": "/uebadvanced/unit9", "type": "lesson", "site_grade": 2}
 {"section": "Unit 9 Functions", "print": "$\\sin 39$", "braille": "⠎⠔⠼⠉⠊", "source_url": "/uebadvanced/unit9", "type": "lesson", "site_grade": 2}
 {"section": "Unit 9 Functions", "print": "$\\sin x + 2$", "braille": "⠎⠔⠀⠭⠐⠖⠼⠃", "source_url": "/uebadvanced/unit9", "type": "lesson", "site_grade": 2}
 {"section": "Unit 9 Functions", "print": "$3\\sin x$", "braille": "⠼⠉⠎⠊⠝⠀⠰⠭", "source_url": "/uebadvanced/unit9", "type": "lesson", "site_grade": 2}
@@ -31,6 +32,7 @@
 {"section": "Unit 9 Functions", "print": "$\\int_{a}^{b}{f(x)dx}$", "braille": "⠰⠰⠮⠢⠁⠔⠃⠋⠐⠣⠭⠐⠜⠙⠭", "source_url": "/uebadvanced/unit9", "type": "lesson", "site_grade": 2}
 {"section": "Unit 9 Practice: Functions", "print": "${\\log }_{2}16$", "braille": "⠇⠕⠛⠰⠢⠼⠃⠼⠁⠋", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
 {"section": "Unit 9 Practice: Functions", "print": "$|4|=4$", "braille": "⠸⠳⠼⠙⠸⠳⠀⠐⠶⠀⠼⠙", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
+{"section": "Unit 9 Practice: Functions", "print": "$\\cos {31}^\\circ$", "braille": "⠉⠕⠎⠼⠉⠁⠘⠚", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
 {"section": "Unit 9 Practice: Functions", "print": "${\\log }_{b}a$", "braille": "⠇⠕⠛⠰⠢⠃⠁", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
 {"section": "Unit 9 Practice: Functions", "print": "$5!=120$", "braille": "⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}
 {"section": "Unit 9 Practice: Functions", "print": "${f}^{'}(x)$", "braille": "⠰⠰⠋⠶⠐⠣⠭⠐⠜", "source_url": "/uebadvanced/practice/9a", "type": "practice", "site_grade": 2}

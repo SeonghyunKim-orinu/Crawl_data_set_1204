@@ -11,7 +11,10 @@
 {"line": 11, "field": "print", "before": "$\\frac{4}{\\sqrt{32x}}$", "after": "\\frac{4}{\\sqrt{32x}}", "reason": "math_marks_removed"}
 {"line": 12, "field": "print", "before": "$\\frac{\\sqrt{x}}{\\sqrt{y}}\\ = \\ \\sqrt{\\frac{x}{y}}$", "after": "\\frac{\\sqrt{x}}{\\sqrt{y}}\\ = \\ \\sqrt{\\frac{x}{y}}", "reason": "math_marks_removed"}
 {"line": 13, "field": "print", "before": "$\\sqrt{\\sqrt[4]{81} + 19}$", "after": "\\sqrt{\\sqrt[4]{81} + 19}", "reason": "math_marks_removed"}
-{"line": 16, "field": "print", "before": "$\\frac{1}{\\sqrt{3.4}}$", "after": "\\frac{1}{\\sqrt{3.4}}", "reason": "math_marks_removed"}
-{"line": 17, "field": "print", "before": "$\\sqrt{\\frac{1}{2}}$", "after": "\\sqrt{\\frac{1}{2}}", "reason": "math_marks_removed"}
-{"line": 18, "field": "print", "before": "$\\sqrt{x+y}$", "after": "\\sqrt{x+y}", "reason": "math_marks_removed"}
-{"line": 19, "field": "print", "before": "$\\sqrt{(y-{x}^{2})}$", "after": "\\sqrt{(y-x²)}", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "$\\sqrt{a}+b$", "after": "\\sqrt{a}+b", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$\\frac{1}{\\sqrt{3.4}}$", "after": "\\frac{1}{\\sqrt{3.4}}", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$\\sqrt{\\frac{1}{2}}$", "after": "\\sqrt{\\frac{1}{2}}", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$\\sqrt{x+y}$", "after": "\\sqrt{x+y}", "reason": "math_marks_removed"}
+{"line": 20, "field": "print", "before": "$\\frac{\\sqrt{a}}{\\sqrt[3]{b}}$", "after": "\\frac{\\sqrt{a}}{\\sqrt[3]{b}}", "reason": "math_marks_removed"}
+{"line": 21, "field": "print", "before": "$\\surd 225=15$", "after": "√225=15", "reason": "math_marks_removed"}
+{"line": 22, "field": "print", "before": "$\\sqrt{(y-{x}^{2})}$", "after": "\\sqrt{(y-x²)}", "reason": "math_marks_removed"}

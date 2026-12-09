@@ -7,6 +7,9 @@ Unit 18 Set Notation	∪	⠨⠬	2
 Unit 18 Set Notation	$\cup$	⠨⠬	2
 Unit 18 Set Notation	A ∩ B = {3, 4}	⠠⠁⠨⠩⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠨⠾	2
 Unit 18 Set Notation	A ∪ B = {1, 2, 3, 4, 5}	⠠⠁⠨⠬⠠⠃⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠠⠀⠢⠨⠾	2
+Unit 18 Set Notation	B ∪ D = { }	⠠⠃⠨⠬⠠⠙⠀⠨⠅⠀⠨⠷⠀⠨⠾	2
+Unit 18 Set Notation	B ∪ D = ∅	⠠⠃⠨⠬⠠⠙⠀⠨⠅⠀⠸⠴	2
+Unit 18 Set Notation	$B \cup D = \emptyset$	⠠⠃⠨⠬⠠⠙⠀⠨⠅⠀⠸⠴	2
 Unit 18 Set Notation	⊂	⠸⠐⠅	2
 Unit 18 Set Notation	$\subset$	⠸⠐⠅	2
 Unit 18 Set Notation	⊃	⠸⠨⠂	2
@@ -37,7 +40,9 @@ Unit 18 Set Notation	{i, ii, iii, iv, v}	⠨⠷⠊⠠⠀⠊⠊⠠⠀⠊⠊⠊⠠
 Unit 18 Set Notation	{∠ d, ∠ e, ∠ f}	⠨⠷⠫⠪⠀⠙⠠⠀⠫⠪⠀⠑⠠⠀⠫⠪⠀⠋⠨⠾	2
 Unit 18 – Set Notation and Enclosed List Practice	23 ∉ E	⠼⠆⠒⠀⠌⠈⠑⠀⠠⠑	2
 Unit 18 – Set Notation and Enclosed List Practice	$23 \notin E$	⠼⠆⠒⠀⠌⠈⠑⠀⠠⠑	2
+Unit 18 – Set Notation and Enclosed List Practice	C ∪ D = { }	⠠⠉⠨⠬⠠⠙⠀⠨⠅⠀⠨⠷⠀⠨⠾	2
 Unit 18 – Set Notation and Enclosed List Practice	A ⊃ Z	⠠⠁⠀⠸⠨⠂⠀⠠⠵	2
 Unit 18 – Set Notation and Enclosed List Practice	$A \supset Z$	⠠⠁⠀⠸⠨⠂⠀⠠⠵	2
 Unit 18 – Set Notation and Enclosed List Practice	M ∩ N = {2, 3, 4}	⠠⠍⠨⠩⠠⠝⠀⠨⠅⠀⠨⠷⠆⠠⠀⠒⠠⠀⠲⠨⠾	2
+Unit 18 – Set Notation and Enclosed List Practice	Q ∩ R = {a, c}	⠠⠟⠨⠩⠠⠗⠀⠨⠅⠀⠨⠷⠁⠠⠀⠉⠨⠾	2
 Unit 18 – Set Notation and Enclosed List Practice	{1,4} ⊂ Y	⠨⠷⠂⠠⠲⠨⠾⠀⠸⠐⠅⠀⠠⠽	2

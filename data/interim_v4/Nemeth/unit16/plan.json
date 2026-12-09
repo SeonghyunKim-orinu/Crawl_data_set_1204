@@ -14,7 +14,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=29, uncontracted표시=False",
-      "notes": "점자는 있지만 1:1 쌍이 없는 페이지(공간 배치·점자 서식 등)라 수집하지 않음(수집 원칙)."
+      "notes": "사용자 지시로 제외"
     },
     {
       "order": 2,
@@ -27,7 +27,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=65, uncontracted표시=False",
-      "notes": "점자는 있지만 1:1 쌍이 없는 페이지(공간 배치·점자 서식 등)라 수집하지 않음(수집 원칙)."
+      "notes": "사용자 지시로 제외"
     },
     {
       "order": 3,
@@ -40,7 +40,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=20, label.braille=18, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+      "notes": "사용자 지시로 제외"
     }
   ],
   "source": "targets.csv",

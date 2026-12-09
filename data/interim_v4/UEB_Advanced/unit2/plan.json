@@ -34,6 +34,6 @@
     }
   ],
   "source": "targets.csv",
-  "notes": "v3 대비: lesson 13개로 동일(Carbon-14 단일 수식 쌍은 점자 여러 단어라 제외, $^{-}5+^{-}3$ 쌍 포함), practice/2a는 v3 skip(객관식만) -> v4 기대 2(옮겨 쓰기 Q2 x^{a+2}, Q4 x^{y^z}). 사이트 점자 grade: 'uncontracted'는 설명문(level change 해설)에만 나오고 페이지 비축약 표시가 아니므로 grade 2. practice/2a 제외 1건: 영문 legend x_{y^z}와 점자 위첨자 ⠼⠃(2)가 달라 영문·점자 내용 불일치(0장, decisions.md 기록).",
+  "notes": "",
   "issues": []
 }

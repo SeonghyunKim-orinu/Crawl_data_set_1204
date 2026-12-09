@@ -6,18 +6,18 @@
 
 | course | grade | notation | rows | exact | mean_sim | median_sim |
 |---|---|---|---|---|---|---|
-| Nemeth | 2 | latex | 228 | 68.0% | 0.914 | 1.0 |
-| Nemeth | 2 | symbol | 269 | 62.5% | 0.903 | 1.0 |
-| Nemeth | 2 | text | 251 | 48.6% | 0.785 | 0.929 |
-| UEB_Advanced | 1 | text | 44 | 90.9% | 0.992 | 1.0 |
-| UEB_Advanced | 2 | latex | 235 | 35.3% | 0.798 | 0.867 |
-| UEB_Advanced | 2 | symbol | 237 | 35.4% | 0.765 | 0.818 |
-| UEB_Advanced | 2 | text | 14 | 50.0% | 0.63 | 0.885 |
-| UEB_Foundation | 1 | text | 745 | 96.8% | 0.984 | 1.0 |
+| Nemeth | 2 | latex | 278 | 62.9% | 0.9 | 1.0 |
+| Nemeth | 2 | symbol | 323 | 59.1% | 0.893 | 1.0 |
+| Nemeth | 2 | text | 253 | 47.8% | 0.781 | 0.917 |
+| UEB_Advanced | 1 | text | 34 | 88.2% | 0.99 | 1.0 |
+| UEB_Advanced | 2 | latex | 271 | 32.8% | 0.782 | 0.848 |
+| UEB_Advanced | 2 | symbol | 274 | 34.7% | 0.764 | 0.82 |
+| UEB_Advanced | 2 | text | 15 | 53.3% | 0.655 | 1.0 |
+| UEB_Foundation | 1 | text | 729 | 96.7% | 0.984 | 1.0 |
 | UEB_Foundation | 2 | latex | 87 | 60.9% | 0.881 | 1.0 |
 | UEB_Foundation | 2 | symbol | 93 | 72.0% | 0.966 | 1.0 |
 | UEB_Foundation | 2 | text | 709 | 95.6% | 0.986 | 1.0 |
-| UEB_Foundation_Assessments | 1 | text | 2820 | 100.0% | 1.0 | 1.0 |
+| UEB_Foundation_Assessments | 1 | text | 2813 | 100.0% | 1.0 | 1.0 |
 | UEB_Foundation_Assessments | 2 | latex | 2 | 0.0% | 0.952 | 0.952 |
 | UEB_Foundation_Assessments | 2 | symbol | 2 | 0.0% | 0.913 | 0.913 |
 | UEB_Foundation_Assessments | 2 | text | 3235 | 96.0% | 0.998 | 1.0 |
@@ -26,10 +26,10 @@
 
 | course | g1_engine_mismatch | g1_unsplittable | g1_unsupported | kept | site |
 |---|---|---|---|---|---|
-| Nemeth | 0 | 210 | 310 | 0 | 0 |
-| UEB_Advanced | 3 | 0 | 244 | 4 | 40 |
-| UEB_Foundation | 61 | 0 | 147 | 594 | 151 |
-| UEB_Foundation_Assessments | 628 | 0 | 63 | 2546 | 274 |
+| Nemeth | 0 | 210 | 366 | 0 | 0 |
+| UEB_Advanced | 1 | 0 | 287 | 1 | 33 |
+| UEB_Foundation | 57 | 0 | 167 | 578 | 151 |
+| UEB_Foundation_Assessments | 617 | 0 | 81 | 2539 | 274 |
 
 ## 서체 태그 행
 

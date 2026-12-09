@@ -1,18 +1,22 @@
 {"line": 5, "field": "print", "before": "$\\angle 5$", "after": "∠5", "reason": "math_marks_removed"}
 {"line": 6, "field": "print", "before": "Measure $\\angle CDE$.", "after": "Measure ∠CDE.", "reason": "math_marks_removed"}
-{"line": 7, "field": "print", "before": "$\\angle A=\\angle B$", "after": "∠A=∠B", "reason": "math_marks_removed"}
-{"line": 8, "field": "print", "before": "$\\bigodot ={360}^\\circ$", "after": "⨀=360°", "reason": "math_marks_removed"}
-{"line": 9, "field": "print", "before": "$\\bigodot P<\\bigodot Q$", "after": "⨀P<⨀Q", "reason": "math_marks_removed"}
-{"line": 10, "field": "print", "before": "$\\angle B$ & $\\angle D$ are corresponding angles", "after": "∠B & ∠D are corresponding angles", "reason": "math_marks_removed"}
-{"line": 11, "field": "print", "before": "$\\rightarrow$", "after": "→", "reason": "math_marks_removed"}
-{"line": 12, "field": "print", "before": "$\\leftarrow$", "after": "←", "reason": "math_marks_removed"}
-{"line": 13, "field": "print", "before": "$\\leftrightarrow$", "after": "↔", "reason": "math_marks_removed"}
-{"line": 15, "field": "print", "before": "$A\\rightarrow B$", "after": "A→B", "reason": "math_marks_removed"}
-{"line": 16, "field": "print", "before": "$a\\rightarrow b\\leftrightarrow c\\leftarrow d$", "after": "a→b↔c←d", "reason": "math_marks_removed"}
-{"line": 17, "field": "print", "before": "$({x}^{2}-1)\\leftrightarrow (x+1)(x+1)$", "after": "(x²-1)↔(x+1)(x+1)", "reason": "math_marks_removed"}
-{"line": 50, "field": "print", "before": "$\\pi rad={180}^\\circ$", "after": "πrad=180°", "reason": "math_marks_removed"}
-{"line": 51, "field": "print", "before": "$r=\\sqrt{\\frac{a}{\\pi }}$", "after": "r=\\sqrt{\\frac{a}{π}}", "reason": "math_marks_removed"}
-{"line": 52, "field": "print", "before": "$A=\\pi {r}^{2}$", "after": "A=πr²", "reason": "math_marks_removed"}
-{"line": 53, "field": "print", "before": "$\\phi =\\frac{1+\\sqrt{5}}{2}$", "after": "φ=\\frac{1+\\sqrt{5}}{2}", "reason": "math_marks_removed"}
-{"line": 54, "field": "print", "before": "$m=\\frac{\\Delta y}{\\Delta x}$", "after": "m=\\frac{Δy}{Δx}", "reason": "math_marks_removed"}
-{"line": 56, "field": "print", "before": "$\\angle \\alpha \\geq \\angle \\beta$", "after": "∠α≥∠β", "reason": "math_marks_removed"}
+{"line": 7, "field": "print", "before": "$\\measuredangle A={60}^\\circ$", "after": "∡A=60°", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$\\angle A=\\angle B$", "after": "∠A=∠B", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$\\bigodot ={360}^\\circ$", "after": "⨀=360°", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$\\bigodot P<\\bigodot Q$", "after": "⨀P<⨀Q", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$\\angle B$ & $\\angle D$ are corresponding angles", "after": "∠B & ∠D are corresponding angles", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$\\rightarrow$", "after": "→", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$\\leftarrow$", "after": "←", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "$\\leftrightarrow$", "after": "↔", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "$A\\rightarrow B$", "after": "A→B", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$\\rightharpoonup x$", "after": "⇀x", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$a\\rightarrow b\\leftrightarrow c\\leftarrow d$", "after": "a→b↔c←d", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$({x}^{2}-1)\\leftrightarrow (x+1)(x+1)$", "after": "(x²-1)↔(x+1)(x+1)", "reason": "math_marks_removed"}
+{"line": 52, "field": "print", "before": "$\\pi rad={180}^\\circ$", "after": "πrad=180°", "reason": "math_marks_removed"}
+{"line": 53, "field": "print", "before": "$r=\\sqrt{\\frac{a}{\\pi }}$", "after": "r=\\sqrt{\\frac{a}{π}}", "reason": "math_marks_removed"}
+{"line": 54, "field": "print", "before": "$A=\\pi {r}^{2}$", "after": "A=πr²", "reason": "math_marks_removed"}
+{"line": 55, "field": "print", "before": "$\\phi =\\frac{1+\\sqrt{5}}{2}$", "after": "φ=\\frac{1+\\sqrt{5}}{2}", "reason": "math_marks_removed"}
+{"line": 56, "field": "print", "before": "$m=\\frac{\\Delta y}{\\Delta x}$", "after": "m=\\frac{Δy}{Δx}", "reason": "math_marks_removed"}
+{"line": 57, "field": "print", "before": "$y\\rightarrow \\rho$", "after": "y→ρ", "reason": "math_marks_removed"}
+{"line": 59, "field": "print", "before": "$\\measuredangle \\alpha ={60}^\\circ$", "after": "∡α=60°", "reason": "math_marks_removed"}
+{"line": 60, "field": "print", "before": "$\\angle \\alpha \\geq \\angle \\beta$", "after": "∠α≥∠β", "reason": "math_marks_removed"}

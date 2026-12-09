@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "Unit 18 Set Notation",
       "site_grade": 2,
-      "expected_count": 25,
+      "expected_count": 27,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=21, uncontracted표시=False",
-      "notes": "단어 수가 맞지 않아 제외 2건: 'B ∪ D = { }'↔⠠⠃⠨⠬⠠⠙⠀⠨⠅⠀⠨⠷⠀⠨⠾ / 'B ∪ D = ∅'↔⠠⠃⠨⠬⠠⠙⠀⠨⠅⠀⠸⠴"
+      "notes": ""
     },
     {
       "order": 2,
@@ -22,7 +22,7 @@
       "type": "practice",
       "section": "Unit 18 – Set Notation and Enclosed List Practice",
       "site_grade": 2,
-      "expected_count": 4,
+      "expected_count": 6,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],

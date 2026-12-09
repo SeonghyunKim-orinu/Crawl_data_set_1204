@@ -13,8 +13,11 @@
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
+      "exclude": [
+        "⠼⠁⠌⠙⠤⠼⠁⠌⠃"
+      ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=14, uncontracted표시=True",
-      "notes": "단어 수가 맞지 않아 제외 1건: '¼ ̵ ½'↔⠼⠁⠌⠙⠤⠼⠁⠌⠃"
+      "notes": "사용자 결정으로 제외: ⠼⠁⠌⠙⠤⠼⠁⠌⠃"
     },
     {
       "order": 2,

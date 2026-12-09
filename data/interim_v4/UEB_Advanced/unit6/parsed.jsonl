@@ -4,6 +4,7 @@
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "°", "braille": "⠘⠚", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\angle 5$", "braille": "⠸⠪⠀⠼⠑", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "Measure $\\angle CDE$.", "braille": "⠠⠍⠂⠎⠥⠗⠑⠀⠸⠪⠠⠠⠉⠙⠑⠲", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\measuredangle A={60}^\\circ$", "braille": "⠨⠸⠪⠀⠠⠁⠀⠐⠶⠀⠼⠋⠚⠘⠚", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\angle A=\\angle B$", "braille": "⠸⠪⠠⠁⠀⠐⠶⠀⠸⠪⠠⠃", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\bigodot ={360}^\\circ$", "braille": "⠰⠫⠿⠀⠐⠶⠀⠼⠉⠋⠚⠘⠚", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\bigodot P<\\bigodot Q$", "braille": "⠰⠫⠿⠱⠠⠏⠀⠈⠣⠀⠰⠫⠿⠱⠠⠟", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
@@ -13,6 +14,7 @@
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\leftrightarrow$", "braille": "⠳⠺⠗⠕", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "⇀", "braille": "⠳⠈⠗⠕", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$A\\rightarrow B$", "braille": "⠠⠁⠀⠰⠳⠕⠀⠰⠠⠃", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\rightharpoonup x$", "braille": "⠰⠳⠈⠗⠕⠀⠰⠭", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$a\\rightarrow b\\leftrightarrow c\\leftarrow d$", "braille": "⠰⠰⠰⠁⠀⠳⠕⠀⠃⠀⠳⠺⠗⠕⠀⠉⠀⠳⠪⠀⠙⠰⠄", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$({x}^{2}-1)\\leftrightarrow (x+1)(x+1)$", "braille": "⠐⠣⠭⠰⠔⠼⠃⠐⠤⠼⠁⠐⠜⠀⠰⠳⠺⠗⠕⠀⠐⠣⠭⠐⠖⠼⠁⠐⠜⠐⠣⠭⠐⠖⠼⠁⠐⠜", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "⇢", "braille": "⠰⠳⠂⠂⠕", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
@@ -52,5 +54,7 @@
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$A=\\pi {r}^{2}$", "braille": "⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$\\phi =\\frac{1+\\sqrt{5}}{2}$", "braille": "⠨⠋⠀⠐⠶⠀⠰⠷⠼⠁⠐⠖⠩⠼⠑⠬⠨⠌⠼⠃⠾", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Angles and Arrows and Greek Letters", "print": "$m=\\frac{\\Delta y}{\\Delta x}$", "braille": "⠰⠍⠀⠐⠶⠀⠰⠷⠠⠨⠙⠽⠨⠌⠠⠨⠙⠭⠰⠾", "source_url": "/uebadvanced/unit6", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Practice: Angles and Arrows and Greek Letters", "print": "$y\\rightarrow \\rho$", "braille": "⠨⠛⠀⠰⠳⠕⠀⠨⠗", "source_url": "/uebadvanced/practice/6a", "type": "practice", "site_grade": 2}
 {"section": "Unit 6 Practice: Angles and Arrows and Greek Letters", "print": "⇢⇠", "braille": "⠰⠳⠂⠕⠳⠂⠪", "source_url": "/uebadvanced/practice/6a", "type": "practice", "site_grade": 2}
+{"section": "Unit 6 Practice: Angles and Arrows and Greek Letters", "print": "$\\measuredangle \\alpha ={60}^\\circ$", "braille": "⠨⠸⠪⠨⠁⠀⠐⠶⠀⠼⠋⠚⠘⠚", "source_url": "/uebadvanced/practice/6a", "type": "practice", "site_grade": 2}
 {"section": "Unit 6 Practice: Angles and Arrows and Greek Letters", "print": "$\\angle \\alpha \\geq \\angle \\beta$", "braille": "⠸⠪⠨⠁⠀⠸⠈⠜⠀⠸⠪⠨⠃", "source_url": "/uebadvanced/practice/6a", "type": "practice", "site_grade": 2}

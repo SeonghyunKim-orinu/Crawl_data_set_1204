@@ -25,5 +25,9 @@ Unit 8 Directly Under/Directly Over	line\ \ \overset{\overleftrightarrow{}}{FG}\
 Unit 8 Directly Under/Directly Over	$line\ \ \overset{\overleftrightarrow{}}{FG}\ is\ the\ diameter\ of\ \bigcirc A$	⠇⠔⠑⠀⠰⠰⠣⠠⠠⠋⠛⠜⠨⠔⠳⠺⠗⠕⠀⠊⠎⠀⠮⠀⠙⠊⠁⠍⠑⠞⠻⠀⠷⠀⠰⠫⠿⠀⠠⠁	2
 Unit 8 Directly Under/Directly Over	\overset{⃑}{a}\ \ ⊥ \ \ \overset{⃑}{b}	⠁⠨⠔⠰⠳⠈⠗⠕⠀⠼⠤⠀⠰⠃⠨⠔⠰⠳⠈⠗⠕⠃⠗	2
 Unit 8 Directly Under/Directly Over	$\overset{\rightharpoonup}{a}\ \ \perp \ \ \overset{\rightharpoonup}{b}$	⠁⠨⠔⠰⠳⠈⠗⠕⠀⠼⠤⠀⠰⠃⠨⠔⠰⠳⠈⠗⠕⠃⠗	2
+Unit 8 Directly Under/Directly Over	\lim_{x→0} f(x)	⠰⠰⠇⠊⠍⠨⠢⠣⠭⠳⠕⠼⠚⠜⠀⠋⠐⠣⠭⠐⠜	2
+Unit 8 Directly Under/Directly Over	$\lim_{x\rightarrow 0} f(x)$	⠰⠰⠇⠊⠍⠨⠢⠣⠭⠳⠕⠼⠚⠜⠀⠋⠐⠣⠭⠐⠜	2
 Unit 8 Directly Under/Directly Over	\overset{\mathrm{Δ}}{→}	⠰⠰⠳⠺⠗⠕⠨⠔⠠⠨⠙	2
 Unit 8 Directly Under/Directly Over	$\overset{\mathrm{\Delta}}{\rightarrow}$	⠰⠰⠳⠺⠗⠕⠨⠔⠠⠨⠙	2
+Unit 8 Directly Under/Directly Over	\sum_i=1ⁿ x₁	⠰⠰⠠⠨⠎⠨⠢⠣⠊⠐⠶⠼⠁⠜⠨⠔⠝⠭⠢⠼⠁	2
+Unit 8 Directly Under/Directly Over	$\sum_{i=1}^{n} {x}_{1}$	⠰⠰⠠⠨⠎⠨⠢⠣⠊⠐⠶⠼⠁⠜⠨⠔⠝⠭⠢⠼⠁	2

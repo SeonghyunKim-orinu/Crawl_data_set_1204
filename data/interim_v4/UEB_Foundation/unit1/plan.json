@@ -27,7 +27,7 @@
         }
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=7, uncontracted표시=False",
-      "notes": "문단 쌍 7(welcome / we hope to help a lot / my cat wants to run away to hide / floor 18 / 5 apples / room 34 or 35 / 1000 balloons) + 표 #0 알파벳 26칸 + 표 #1 숫자 10칸 = 43. 3장 'Foundation Unit 1은 모든 표를 칸마다 수집'. 표 판단: 문장 표 0, 예시 단어 표 0, 축약어·이름표 0(알파벳·숫자 대응표로 전부 수집). 'The letter \"a\" is made... ⠁' 문단은 영문이 설명문이라 단어 수 검사로 제외(기호 이름 쌍). 점자 문단 일부에 일반 공백이 섞임(`⠋⠇⠕⠕⠗⠀ ⠼⠁⠓`)은 writer 정제 대상(1장). 비축약 표시 없음(UEB 2.5.5 기준 표시 문구 없음) -> site_grade 2."
+      "notes": ""
     },
     {
       "order": 2,
@@ -40,7 +40,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=10, label.braille=10, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 10문항, 객관식 0(Question 입력 10 = label.braille 10). 정답은 answers_ 캐시의  'The correct answer is:' 10개 확인(a duck says quack ... a bird sang). 객관식 정답 확인 수 0/0. 비축약 표시 없음 -> site_grade 2."
+      "notes": ""
     },
     {
       "order": 3,
@@ -53,7 +53,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=10, label.braille=10, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 10문항, 객관식 0. 'The correct answer is:' 10개 확인(we saw 12 cats ... 198073). 객관식 정답 확인 수 0/0. site_grade 2."
+      "notes": ""
     },
     {
       "order": 4,
@@ -66,10 +66,10 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=7, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "점자 div.braille 7 / 숨겨진 Answers 7줄(happy is a dragonfly ... 100 small ants walk quietly by) 단어 수 맞춤 1순위로 7쌍. 제목은 h1(Unit 1 Reading Workout)이며 영문 문단과 겹치지 않음. site_grade 2."
+      "notes": ""
     }
   ],
   "source": "targets.csv",
-  "notes": "v3와 비교: 페이지 4개, 유형(lesson/practice/practice/reading)·기대 수(43/10/10/7)·Section 모두 동일(v3 Section의 '§'는 콘솔 깨짐일 뿐 데이터는 같음). 4개 페이지 모두 비축약 표시(uncontracted/grade 1 문구)가 없어 --site-grade1 미사용. 단원 주제는 알파벳·숫자 기호 소개이며 학습용 표시 괄호·서체 표시 없음.",
+  "notes": "",
   "issues": []
 }

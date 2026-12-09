@@ -1,10 +1,15 @@
 ﻿Section	Print	Braille	Grade
 Unit 19 More Functions	tan 61° = 1.804	⠞⠁⠝⠀⠼⠖⠂⠘⠨⠡⠀⠨⠅⠀⠼⠂⠨⠦⠴⠲	2
 Unit 19 More Functions	tan $61^\circ = 1.804$	⠞⠁⠝⠀⠼⠖⠂⠘⠨⠡⠀⠨⠅⠀⠼⠂⠨⠦⠴⠲	2
+Unit 19 More Functions	sin 30° cos 45°	⠎⠊⠝⠀⠼⠒⠴⠘⠨⠡⠉⠕⠎⠀⠼⠲⠢⠘⠨⠡	2
+Unit 19 More Functions	sin $30^\circ$ cos $45^\circ$	⠎⠊⠝⠀⠼⠒⠴⠘⠨⠡⠉⠕⠎⠀⠼⠲⠢⠘⠨⠡	2
 Unit 19 More Functions	y = 3\cos 2x	⠽⠀⠨⠅⠀⠼⠒⠉⠕⠎⠀⠼⠆⠭	2
 Unit 19 More Functions	$y = 3\cos 2x$	⠽⠀⠨⠅⠀⠼⠒⠉⠕⠎⠀⠼⠆⠭	2
+Unit 19 More Functions	sin(𝛼 + 𝛽) + sin(𝛼 − 𝛽)	⠎⠊⠝⠀⠷⠨⠁⠬⠨⠃⠾⠬⠎⠊⠝⠀⠷⠨⠁⠤⠨⠃⠾	2
 Unit 19 More Functions	sin x	⠎⠊⠝⠀⠭	2
 Unit 19 More Functions	sin C	⠎⠊⠝⠀⠠⠉	2
+Unit 19 More Functions	Find the value of cos(60°).	⠠⠋⠔⠙⠀⠮⠀⠧⠁⠇⠥⠑⠀⠷⠀⠸⠩⠀⠉⠕⠎⠀⠷⠖⠴⠘⠨⠡⠐⠾⠀⠸⠱⠲	2
+Unit 19 More Functions	Find the value of $cos(60^\circ)$.	⠠⠋⠔⠙⠀⠮⠀⠧⠁⠇⠥⠑⠀⠷⠀⠸⠩⠀⠉⠕⠎⠀⠷⠖⠴⠘⠨⠡⠐⠾⠀⠸⠱⠲	2
 Unit 19 More Functions	θ\, = \, 30°\,∴\,\sinθ\, = \,\frac{1}{2}	⠨⠹⠀⠨⠅⠀⠼⠒⠴⠘⠨⠡⠀⠠⠡⠀⠎⠊⠝⠀⠨⠹⠀⠨⠅⠀⠹⠂⠌⠆⠼	2
 Unit 19 More Functions	$\theta\, = \, 30{^\circ}\,\therefore\,\sin\theta\, = \,\frac{1}{2}$	⠨⠹⠀⠨⠅⠀⠼⠒⠴⠘⠨⠡⠀⠠⠡⠀⠎⠊⠝⠀⠨⠹⠀⠨⠅⠀⠹⠂⠌⠆⠼	2
 Unit 19 More Functions	\frac{1}{cos}	⠹⠂⠌⠉⠕⠎⠼	2
@@ -15,6 +20,8 @@ Unit 19 More Functions	4! = 1*2*3*4 = 24	⠼⠲⠯⠀⠨⠅⠀⠼⠂⠈⠼⠼⠆
 Unit 19 More Functions	6! = 720	⠼⠖⠯⠀⠨⠅⠀⠼⠶⠆⠴	2
 Unit 19 More Functions	|27|	⠳⠆⠶⠳	2
 Unit 19 More Functions	|-3| = 3	⠳⠤⠒⠳⠀⠨⠅⠀⠼⠒	2
+Unit 19 More Functions	\left| x \right|=\left| -x \right|	⠸⠩⠀⠳⠭⠳⠀⠨⠅⠀⠳⠤⠭⠳⠀⠸⠱	2
+Unit 19 More Functions	$\left| x \right|=\left| -x \right|$	⠸⠩⠀⠳⠭⠳⠀⠨⠅⠀⠳⠤⠭⠳⠀⠸⠱	2
 Unit 19 More Functions	Is it true that: -|-5| = -(5) = -5?	⠠⠊⠎⠀⠭⠀⠞⠗⠥⠑⠀⠞⠒⠀⠸⠩⠀⠤⠳⠤⠢⠳⠀⠨⠅⠀⠤⠷⠢⠾⠀⠨⠅⠀⠤⠼⠢⠀⠸⠱⠦	2
 Unit 19 More Functions	π	⠨⠏	2
 Unit 19 More Functions	$\pi$	⠨⠏	2
@@ -30,6 +37,10 @@ Unit 19 More Functions	$\infty+\infty = \infty$	⠠⠿⠬⠠⠿⠀⠨⠅⠀⠠�
 Unit 19 – More Functions Practice	Notice that |-3| = 3	⠠⠝⠕⠞⠊⠉⠑⠀⠞⠀⠸⠩⠀⠳⠤⠒⠳⠀⠨⠅⠀⠼⠒⠀⠸⠱	2
 Unit 19 – More Functions Practice	|-ab|=|ab|	⠳⠤⠁⠃⠳⠀⠨⠅⠀⠳⠁⠃⠳	2
 Unit 19 – More Functions Practice	$|-ab|=|ab|$	⠳⠤⠁⠃⠳⠀⠨⠅⠀⠳⠁⠃⠳	2
+Unit 19 – More Functions Practice	n=5;5!=120	⠝⠀⠨⠅⠀⠼⠢⠸⠆⠀⠼⠢⠯⠀⠨⠅⠀⠼⠂⠆⠴	2
+Unit 19 – More Functions Practice	$n=5;5!=120$	⠝⠀⠨⠅⠀⠼⠢⠸⠆⠀⠼⠢⠯⠀⠨⠅⠀⠼⠂⠆⠴	2
+Unit 19 – More Functions Practice	\tan □=\frac{1}{2}	⠞⠁⠝⠀⠫⠲⠀⠨⠅⠀⠹⠂⠌⠆⠼	2
+Unit 19 – More Functions Practice	$\tan \square =\frac{1}{2}$	⠞⠁⠝⠀⠫⠲⠀⠨⠅⠀⠹⠂⠌⠆⠼	2
 Unit 19 – More Functions Practice	{\log }₃81=4	⠇⠕⠛⠒⠀⠼⠦⠂⠀⠨⠅⠀⠼⠲	2
 Unit 19 – More Functions Practice	${\log }_{3}81=4$	⠇⠕⠛⠒⠀⠼⠦⠂⠀⠨⠅⠀⠼⠲	2
 Unit 19 – More Functions Practice	Tangent identity is \tan θ=\frac{\sin θ}{\cos θ}.	⠠⠞⠁⠝⠛⠢⠞⠀⠊⠙⠢⠞⠰⠽⠀⠊⠎⠸⠩⠀⠞⠁⠝⠀⠨⠹⠀⠨⠅⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼⠀⠸⠱⠲	2
@@ -38,3 +49,5 @@ Unit 19 – More Functions Practice	{\log }_{a}B	⠇⠕⠛⠰⠁⠀⠠⠃	2
 Unit 19 – More Functions Practice	${\log }_{a}B$	⠇⠕⠛⠰⠁⠀⠠⠃	2
 Unit 19 – More Functions Practice	\cos θ=\frac{A}{H}	⠉⠕⠎⠀⠨⠹⠀⠨⠅⠀⠹⠠⠁⠌⠠⠓⠼	2
 Unit 19 – More Functions Practice	$\cos \theta =\frac{A}{H}$	⠉⠕⠎⠀⠨⠹⠀⠨⠅⠀⠹⠠⠁⠌⠠⠓⠼	2
+Unit 19 – More Functions Practice	{\sin }²90°	⠎⠊⠝⠘⠆⠀⠼⠔⠴⠘⠨⠡	2
+Unit 19 – More Functions Practice	${\sin }^{2}90^\circ$	⠎⠊⠝⠘⠆⠀⠼⠔⠴⠘⠨⠡	2

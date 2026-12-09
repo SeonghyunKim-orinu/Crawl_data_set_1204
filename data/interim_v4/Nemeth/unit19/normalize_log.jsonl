@@ -1,10 +1,14 @@
-{"line": 2, "field": "print", "before": "$y = 3\\cos 2x$", "after": "y = 3\\cos 2x", "reason": "math_marks_removed"}
-{"line": 5, "field": "print", "before": "$\\theta\\, = \\, 30{^\\circ}\\,\\therefore\\,\\sin\\theta\\, = \\,\\frac{1}{2}$", "after": "θ\\, = \\, 30°\\,∴\\,\\sinθ\\, = \\,\\frac{1}{2}", "reason": "math_marks_removed"}
-{"line": 6, "field": "print", "before": "$\\frac{1}{cos}$", "after": "\\frac{1}{cos}", "reason": "math_marks_removed"}
-{"line": 7, "field": "print", "before": "$Log_{2}$ 16 = 4", "after": "Log₂ 16 = 4", "reason": "math_marks_removed"}
-{"line": 17, "field": "print", "before": "$i\\, = \\sqrt{- 1}$", "after": "i\\, = \\sqrt{- 1}", "reason": "math_marks_removed"}
-{"line": 20, "field": "print", "before": "$|-ab|=|ab|$", "after": "|-ab|=|ab|", "reason": "math_marks_removed"}
-{"line": 21, "field": "print", "before": "${\\log }_{3}81=4$", "after": "{\\log }₃81=4", "reason": "math_marks_removed"}
-{"line": 22, "field": "print", "before": "Tangent identity is $\\tan \\theta =\\frac{\\sin \\theta }{\\cos \\theta }$.", "after": "Tangent identity is \\tan θ=\\frac{\\sin θ}{\\cos θ}.", "reason": "math_marks_removed"}
-{"line": 23, "field": "print", "before": "${\\log }_{a}B$", "after": "{\\log }_{a}B", "reason": "math_marks_removed"}
-{"line": 24, "field": "print", "before": "$\\cos \\theta =\\frac{A}{H}$", "after": "\\cos θ=\\frac{A}{H}", "reason": "math_marks_removed"}
+{"line": 3, "field": "print", "before": "$y = 3\\cos 2x$", "after": "y = 3\\cos 2x", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$\\theta\\, = \\, 30{^\\circ}\\,\\therefore\\,\\sin\\theta\\, = \\,\\frac{1}{2}$", "after": "θ\\, = \\, 30°\\,∴\\,\\sinθ\\, = \\,\\frac{1}{2}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$\\frac{1}{cos}$", "after": "\\frac{1}{cos}", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$Log_{2}$ 16 = 4", "after": "Log₂ 16 = 4", "reason": "math_marks_removed"}
+{"line": 15, "field": "print", "before": "$\\left| x \\right|=\\left| -x \\right|$", "after": "\\left| x \\right|=\\left| -x \\right|", "reason": "math_marks_removed"}
+{"line": 21, "field": "print", "before": "$i\\, = \\sqrt{- 1}$", "after": "i\\, = \\sqrt{- 1}", "reason": "math_marks_removed"}
+{"line": 24, "field": "print", "before": "$|-ab|=|ab|$", "after": "|-ab|=|ab|", "reason": "math_marks_removed"}
+{"line": 25, "field": "print", "before": "$n=5;5!=120$", "after": "n=5;5!=120", "reason": "math_marks_removed"}
+{"line": 26, "field": "print", "before": "$\\tan \\square =\\frac{1}{2}$", "after": "\\tan □=\\frac{1}{2}", "reason": "math_marks_removed"}
+{"line": 27, "field": "print", "before": "${\\log }_{3}81=4$", "after": "{\\log }₃81=4", "reason": "math_marks_removed"}
+{"line": 28, "field": "print", "before": "Tangent identity is $\\tan \\theta =\\frac{\\sin \\theta }{\\cos \\theta }$.", "after": "Tangent identity is \\tan θ=\\frac{\\sin θ}{\\cos θ}.", "reason": "math_marks_removed"}
+{"line": 29, "field": "print", "before": "${\\log }_{a}B$", "after": "{\\log }_{a}B", "reason": "math_marks_removed"}
+{"line": 30, "field": "print", "before": "$\\cos \\theta =\\frac{A}{H}$", "after": "\\cos θ=\\frac{A}{H}", "reason": "math_marks_removed"}
+{"line": 31, "field": "print", "before": "${\\sin }^{2}90^\\circ$", "after": "{\\sin }²90°", "reason": "math_marks_removed"}

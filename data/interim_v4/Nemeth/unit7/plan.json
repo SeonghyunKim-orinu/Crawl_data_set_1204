@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "Unit 7 Letters in Math: English Letter Indicator",
       "site_grade": 2,
-      "expected_count": 32,
+      "expected_count": 33,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=35, uncontracted표시=True",
-      "notes": "단어 수가 맞지 않아 제외 1건: 'x – 2'↔⠭⠤⠆; 표 없음; #24 `$\frac{1}{x} = \frac{1}{y} + \frac{1}{z}$`↔`Solve … for z`는 추출에 이미 없음(pages.py `_braille_has_extra_words`: 수식 영문에 없는 대문자 단어 ⠠⠎⠕⠇⠧⠑)이라 --exclude 불필요; site_grade 2 유지: 페이지의 'uncontracted braille is used where needed'는 Nemeth Code 안에서 글자를 비축약으로 쓴다는 설명이지 UEB grade 1 표시가 아님(Nemeth 2022 Rule 4 전환 기호 `⠸⠩ ⠸⠱`는 항목마다 있음/없음, 엔진 판별은 문장 부분으로)"
+      "notes": "단어 수가 맞지 않아 제외 1건: 'x – 2'↔⠭⠤⠆"
     },
     {
       "order": 2,
@@ -27,10 +27,10 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=22, label.braille=14, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 6문항 중 정답 확인된 쌍 포함; 객관식 정답 확인: 영문→점자 3지선다 4문항(Q1,Q3,Q6,Q7)과 Yes/No 2문항(Q8,Q9) 모두 보기별 화면에서 한 보기만 Correct·체크 확인(6/6); Q8 'line GD'는 정답 No라 제외, Q9 '(b)'는 Yes라 수집; 옮겨 쓰기 2문항(h < 2.75, angle afw) → 7쌍"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 6문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",
-  "notes": "v3 대비: unit7a lesson 32쌍 동일; practice/7 기대 2(옮겨 쓰기만) -> 7(객관식 정답 확인 5쌍 추가)",
+  "notes": "",
   "issues": []
 }

@@ -1,15 +1,22 @@
 {"section": "Unit 13 Radicals", "print": "√", "braille": "⠜", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 13 Radicals", "print": "$\\sqrt{49}=7$", "braille": "⠜⠲⠔⠻⠀⠨⠅⠀⠼⠶", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 13 Radicals", "print": "$\\sqrt{3}+\\sqrt{5}=$", "braille": "⠜⠒⠻⠬⠜⠢⠻⠀⠨⠅", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 13 Radicals", "print": "$\\sqrt[5]{x}$", "braille": "⠣⠢⠜⠭⠻", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 13 Radicals", "print": "$\\sqrt[3]{15y}$", "braille": "⠣⠒⠜⠂⠢⠻⠽", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 13 Radicals", "print": "${\\sqrt{x}}^{2}$", "braille": "⠜⠭⠻⠘⠆", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 13 Radicals", "print": "√144", "braille": "⠜⠂⠲⠲", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 13 Radicals", "print": "√64 = 8", "braille": "⠜⠖⠲⠀⠨⠅⠀⠼⠦", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 13 Radicals", "print": "$\\sqrt{{x}^{2}+{y}^{2}}$", "braille": "⠜⠭⠘⠆⠐⠬⠽⠘⠆⠐⠻", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 13 Radicals", "print": "$\\sqrt{\\frac{x}{y}}$", "braille": "⠜⠹⠭⠌⠽⠼⠻", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 13 Radicals", "print": "√(a-b) + √(a+b)", "braille": "⠜⠷⠁⠤⠃⠾⠬⠜⠷⠁⠬⠃⠾", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 13 Radicals", "print": "$\\frac{\\sqrt[3]{125}}{5}$", "braille": "⠹⠣⠒⠜⠂⠆⠢⠻⠌⠢⠼", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 13 Radicals", "print": "$\\sqrt{a+\\sqrt{b}}$", "braille": "⠜⠁⠬⠨⠜⠃⠨⠻⠻", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 13 Radicals", "print": "$\\sqrt{\\sqrt[3]{1728}}$", "braille": "⠜⠣⠒⠨⠜⠂⠶⠆⠦⠨⠻⠻", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 13 Radicals", "print": "$\\sqrt[4]{12+\\sqrt{{x}^{2}}}$", "braille": "⠣⠲⠜⠂⠆⠬⠨⠜⠭⠘⠆⠐⠨⠻⠻", "source_url": "/nemeth/unit13a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 13 – Radicals Practice", "print": "$\\sqrt{10}+\\sqrt{12}=$", "braille": "⠜⠂⠴⠻⠬⠜⠂⠆⠻⠀⠨⠅", "source_url": "/nemeth/practice/13", "type": "practice", "site_grade": 2}
 {"section": "Unit 13 – Radicals Practice", "print": "$\\sqrt{\\frac{a}{b}}$", "braille": "⠜⠹⠁⠌⠃⠼⠻", "source_url": "/nemeth/practice/13", "type": "practice", "site_grade": 2}
 {"section": "Unit 13 – Radicals Practice", "print": "$\\sqrt{}576$", "braille": "⠜⠢⠶⠖", "source_url": "/nemeth/practice/13", "type": "practice", "site_grade": 2}
 {"section": "Unit 13 – Radicals Practice", "print": "$\\sqrt{{x}^{2}-{y}^{2}}$", "braille": "⠜⠭⠘⠆⠐⠤⠽⠘⠆⠐⠻", "source_url": "/nemeth/practice/13", "type": "practice", "site_grade": 2}
+{"section": "Unit 13 – Radicals Practice", "print": "$\\sqrt[4]{x}=6$", "braille": "⠣⠲⠜⠭⠻⠀⠨⠅⠀⠼⠖", "source_url": "/nemeth/practice/13", "type": "practice", "site_grade": 2}
 {"section": "Unit 13 – Radicals Practice", "print": "${\\sqrt{d}}^{3}$", "braille": "⠜⠙⠻⠘⠒", "source_url": "/nemeth/practice/13", "type": "practice", "site_grade": 2}
 {"section": "Unit 13 – Radicals Practice", "print": "$\\sqrt{81}={3}^{2}$", "braille": "⠜⠦⠂⠻⠀⠨⠅⠀⠼⠒⠘⠆", "source_url": "/nemeth/practice/13", "type": "practice", "site_grade": 2}

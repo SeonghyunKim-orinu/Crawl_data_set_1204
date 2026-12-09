@@ -1,0 +1,4 @@
+{"line": 3, "field": "print", "before": "$3\\bigcirc 5=$", "after": "3◯5=", "reason": "math_marks_removed"}
+{"line": 4, "field": "print", "before": "$\\blacktriangle$", "after": "▲", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$3\\frac{\\blacktriangle }{4}$", "after": "3\\frac{▲}{4}", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "Count the $\\triangle$ 's", "after": "Count the △ 's", "reason": "math_marks_removed"}

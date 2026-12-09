@@ -14,7 +14,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=16, uncontracted표시=True",
-      "notes": "단어 수가 맞지 않아 제외 1건: 표(이름표로 판단): Opening radical Indicator, Expression, Closing radical indicator; site_grade 2: 비축약 표시 문구는 있으나(signals uncontracted=True) 페이지 점자는 축약 점자 설명용이며 페이지 자체를 grade 1로 표시한 것이 아님, 확실한 비축약 표시 없음이라 기본 2; 표 1개(Opening radical Indicator / Expression / Closing radical indicator)는 이름표 표로 수집하지 않음(0장, 3장 '표')"
+      "notes": "단어 수가 맞지 않아 제외 1건: 표(이름표로 판단): Opening radical Indicator, Expression, Closing radical indicator"
     },
     {
       "order": 2,
@@ -22,15 +22,15 @@
       "type": "practice",
       "section": "Unit 4 Practice: Roots and Radicals",
       "site_grade": 2,
-      "expected_count": 4,
+      "expected_count": 7,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=29, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함; 객관식 정답 확인 4/4: Q5 Yes/No(Yes=Correct, 체크 확인, 영문 Print=$\frac{1}{\\sqrt{3.4}}$ 문구 제외 확인), Q6·Q7·Q10 3지선다(보기0 Correct, 정확히 한 보기만 Correct, 체크 일치); Q7 점자 ⠰⠩⠰⠭⠐⠖⠰⠽⠰⠬는 기술 지침 2014 1.7.7(기호·단어 grade 1 기호 선택 허용)에 따라 사이트 오류 아님; site_grade 2"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 8문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",
-  "notes": "v3 대비: lesson 15 동일, practice/4a는 v3 skip(0) -> v4 practice 4(객관식 정답 확인 4건 추가). Section 변화 없음.",
+  "notes": "",
   "issues": []
 }

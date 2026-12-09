@@ -1,3 +1,10 @@
 {"line": 2, "field": "print", "before": "↔︎", "after": "↔", "reason": "math_marks_removed"}
 {"line": 7, "field": "print", "before": "s ↔︎ t", "after": "s ↔ t", "reason": "math_marks_removed"}
-{"line": 17, "field": "print", "before": "$\\overline{x + y}$", "after": "\\overline{x + y}", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$\\overleftarrow{n}$", "after": "\\overleftarrow{n}", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$\\overline{x + y}$", "after": "\\overline{x + y}", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$\\overset{\\frown}{XY}$", "after": "\\overset{\\frown}{XY}", "reason": "math_marks_removed"}
+{"line": 20, "field": "print", "before": "$\\hat{y}=d$", "after": "\\hat{y}=d", "reason": "math_marks_removed"}
+{"line": 22, "field": "print", "before": "$\\overline{x}$", "after": "\\overline{x}", "reason": "math_marks_removed"}
+{"line": 23, "field": "print", "before": "$\\overline{x}y$", "after": "\\overline{x}y", "reason": "math_marks_removed"}
+{"line": 24, "field": "print", "before": "$e\\overline{f}g$", "after": "e\\overline{f}g", "reason": "math_marks_removed"}
+{"line": 25, "field": "print", "before": "$\\overline{x}+\\overline{y}$", "after": "\\overline{x}+\\overline{y}", "reason": "math_marks_removed"}

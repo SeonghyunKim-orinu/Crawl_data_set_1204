@@ -16,6 +16,12 @@
       "sentence_tables": [],
       "tables": [
         {
+          "index": 0,
+          "text": "ance ound less sion ount",
+          "cells": 5,
+          "auto_sentence": false
+        },
+        {
           "index": 1,
           "text": "chance cancel finance advance balance founder around surround rebound confound bless endless unless careless hopeless envisioning version occasional session missions amount county country recount foun",
           "cells": 25,
@@ -23,7 +29,7 @@
         }
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=3, uncontracted표시=False",
-      "notes": "표 #0(ance ound less sion ount + 점자 + 설명, 5행)=축약어·이름표(수집 안 함, UEB 10.8 최종글자 군기호 이름표). 표 #1(25칸 5x5)=예시 단어 표(--word-table 지정 확인): 칸마다 1행, 점자 모두 2칸 이상이라 1칸 단어 규칙 해당 0개. 문장 쌍 3(He blesses the occasion. 등; 영문 <strong> 강조는 brlemphasis 학습용 표시, 점자에 서체 기호 없음, 태그 없음). 28=25+3. 점자 서체 기호 없음, 사이트 점자 grade 2(축약 군기호 사용, 비축약 표시 없음)."
+      "notes": ""
     },
     {
       "order": 2,
@@ -38,6 +44,12 @@
       "sentence_tables": [],
       "tables": [
         {
+          "index": 0,
+          "text": "ence ong ful tion ness ment ity",
+          "cells": 7,
+          "auto_sentence": false
+        },
+        {
           "index": 1,
           "text": "hence sentence silence absence science among songs strong wrong longer useful awfully harmful carefully wasteful action motion optional fraction nation kindness fitness oneness sadness illnesses momen",
           "cells": 35,
@@ -45,7 +57,7 @@
         }
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=3, uncontracted표시=False",
-      "notes": "표 #0(ence ong ful tion ness ment ity, 7행)=축약어·이름표(수집 안 함). 표 #1(35칸 7x5)=예시 단어 표(--word-table 지정 확인): 1칸 단어 해당 0개. 문장 쌍 3(A long fence encloses the city. 등, 강조는 학습용 표시라 태그 없음). 38=35+3. site_grade 2."
+      "notes": ""
     },
     {
       "order": 3,
@@ -58,7 +70,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=31, label.braille=15, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함; 문항 11개: Q1·Q4 True/False(영문↔점자 아님, 제외), Q2·Q3 짝짓기(제외), Q6~8 점자→영문 옮겨 쓰기 3개(answers_ 화면의 correct answer), 영문→점자 객관식 4개(Q5 carelessness, Q9, Q10, Q11) 정답 확인 4/4: Q5=보기0 ⠉⠜⠑⠨⠎⠰⠎, Q9=보기2, Q10=보기0, Q11=보기2(보기별 화면 choice0·choice1·answers_ 3장에서 각 문항 정확히 한 보기만 Correct이고 체크됨). Yes/No 문항 없음. 3+4=7. 점자 서체 기호 없음(스크립트 기호 ⠈⠆ ⠈⠂ ⠈⠶ 포함 0건)."
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 4문항 중 정답 확인된 쌍 포함"
     },
     {
       "order": 4,
@@ -71,7 +83,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=1, .colcontent=1, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "지문 1쌍(영문 한 문단 100단어, 점자 한 덩어리; 점자 안에 일반 공백이 있어 단어 수 비교는 parser 쪽 정제 대상). 서체 기호 없음."
+      "notes": ""
     },
     {
       "order": 5,
@@ -84,10 +96,10 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=True",
-      "notes": "Writing Workout: 사이트에 점자 정답이 없어 수집하지 않음(사용자 결정 2026-12-04); h1이 비어 있어 목차 제목을 Section으로 사용"
+      "notes": "사용자 지시로 제외; h1이 비어 있어 목차 제목을 Section으로 사용"
     }
   ],
   "source": "targets.csv",
-  "notes": "유형별 페이지 수가 Unit 16과 다름: {'lesson': 2, 'practice': 2} -> {'lesson': 2, 'practice': 1, 'reading': 1, 'skip': 1} | v3 비교: 17a 28, 17b 38, reading 1, writing 0 동일. practice/17만 3→7: v3는 객관식을 쓰지 않았고(옮겨 쓰기 3개만), v4는 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식 4개를 추가.",
+  "notes": "유형별 페이지 수가 Unit 16과 다름: {'lesson': 2, 'practice': 2} -> {'lesson': 2, 'practice': 1, 'reading': 1, 'skip': 1}",
   "issues": []
 }

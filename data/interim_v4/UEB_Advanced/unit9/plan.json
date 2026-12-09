@@ -9,7 +9,7 @@
       "type": "lesson",
       "section": "Unit 9 Functions",
       "site_grade": 2,
-      "expected_count": 31,
+      "expected_count": 32,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
@@ -22,12 +22,12 @@
       "type": "practice",
       "section": "Unit 9 Practice: Functions",
       "site_grade": 2,
-      "expected_count": 6,
+      "expected_count": 7,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=28, label.braille=15, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 7문항 중 정답 확인된 쌍 포함"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 8문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",

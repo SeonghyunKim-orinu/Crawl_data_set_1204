@@ -146,3 +146,36 @@ def test_abbreviation_line_with_page_shortform_20261209():
     assert pages.shortform_map(content).get("xs") == "its"
     assert ("The puppy wags its tail so much.", "⠠⠮⠀⠏⠥⠏⠏⠽⠀⠺⠁⠛⠎⠀⠭⠎⠀⠞⠁⠊⠇⠀⠎⠀⠍⠡⠲") in pages.extract_lesson(content)
     assert not pages.is_abbreviation_of("The puppy wags xs tail.", "The puppy wags its tail.")  # 표 없이는 확정 불가
+
+
+def test_mathml_table_extension_20261209():
+    # MathML 대응표 보강(사용자 결정 2026-12-09): mroot·mfenced·mover·lim·∑, 새 기호. 공간 배치는 계속 거부한다
+    def tex(xml):
+        return pages.mathml_to_tex(BeautifulSoup(f"<math>{xml}</math>", "lxml").math)
+    assert tex("<mroot><mn>27</mn><mn>3</mn></mroot>") == r"$\sqrt[3]{27}$"
+    assert tex('<mfenced open="|" close="|"><mi>x</mi></mfenced>') == r"$\left| x \right|$"
+    assert tex('<mover accent="true"><mi>x</mi><mo>_</mo></mover>') == r"$\overline{x}$"
+    assert tex("<mi>V</mi><mo>∝</mo><msup><mi>r</mi><mn>3</mn></msup>") == r"$V\propto {r}^{3}$"
+    for layout in ('<munder accentunder="true"><mrow><mo>+</mo><mn>26</mn></mrow><mo>_</mo></munder>',
+                   '<menclose notation="longdiv"><mn>25</mn></menclose>', "<mphantom><mn>0</mn></mphantom>"):
+        try:
+            tex(layout)
+        except ValueError:
+            continue
+        raise AssertionError(layout)
+
+
+def test_math_print_skips_word_count_20261209():
+    # 숫자 없는 수식·비도 수식이라 단어 수를 검사하지 않는다(3장 "본문 쌍 규칙", 사용자 결정 2026-12-09)
+    assert pages.same_word_count("B ∪ D = ∅", "⠠⠃⠨⠬⠠⠙⠀⠨⠅⠀⠸⠴")
+    assert pages.same_word_count("Ratio 5:4", "⠠⠗⠁⠞⠊⠕⠀⠼⠢⠀⠐⠂⠀⠼⠲")
+    assert not pages.same_word_count("Capital Letter", "⠠")
+
+
+def test_grade1_indicator_items_have_no_rule_grade1_20261209():
+    # 사이트가 grade 1 기호(UEB 5.2~5.5)로 글자를 표시한 항목은 규칙 grade 1을 만들지 않는다(사용자 결정 2026-12-09)
+    from scraper import write
+    assert write.grade1_indicators("⠁⠲⠀⠰⠃⠲⠀⠰⠉⠲") == 2
+    assert write.grade1_indicators("⠠⠁⠀⠇⠰⠛⠀⠋⠰⠑⠀⠉⠰⠽⠲") == 0  # 단어 끝 groupsign(UEB 10.8)
+    assert write.grade1_for("a. b. c.", "a. b. c.", "⠁⠲⠀⠰⠃⠲⠀⠰⠉⠲", "UEB_Foundation", 2) == ("", "g1_unsupported")
+    assert write.grade1_for("Room 24a", "Room 24a", "⠠⠗⠕⠕⠍⠀⠼⠃⠙⠰⠁", "UEB_Advanced", 2)[1] == "candidate"  # UEB 6.5

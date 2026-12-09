@@ -76,6 +76,9 @@ TEX_CHARS = {
     r"\Longrightarrow": "⟹", r"\longrightarrow": "⟶", r"\dashrightarrow": "⇢",
     r"\alpha": "α", r"\beta": "β", r"\gamma": "γ", r"\delta": "δ", r"\theta": "θ", r"\lambda": "λ",
     r"\mu": "μ", r"\pi": "π", r"\sigma": "σ", r"\phi": "φ", r"\omega": "ω", r"\Delta": "Δ", r"\Sigma": "Σ",
+    # 2026-12-09 추가(MathML 대응표 보강과 짝, pages.MO_TEX)
+    r"\measuredangle": "∡", r"\propto": "∝", r"\equiv": "≡", r"\forall": "∀", r"\exists": "∃",
+    r"\longleftrightarrow": "⟷", r"\rho": "ρ", r"\vartriangle": "▵", r"\rightharpoonup": "⇀", r"\surd": "√", r"\sim": "∼",
 }
 _TEX_CMD = re.compile(r"\\not\\subset(?![A-Za-z]) ?|(\\[A-Za-z]+)(?![A-Za-z]) ?")
 # {^\circ}를 먼저 본다. 뒤의 ^{?\circ}?가 {^\circ}의 닫는 }까지 지우면 중괄호가 깨진다(M38: 30{^\circ} → 30{°)
@@ -294,6 +297,9 @@ LATEX_REV = {
     "□": r"\square", "■": r"\blacksquare", "▲": r"\blacktriangle", "⨀": r"\bigodot",
     "α": r"\alpha", "β": r"\beta", "γ": r"\gamma", "δ": r"\delta", "θ": r"\theta", "λ": r"\lambda",
     "μ": r"\mu", "σ": r"\sigma", "φ": r"\phi", "ω": r"\omega", "Δ": r"\Delta", "Σ": r"\Sigma",
+    # 2026-12-09 추가(MathML 대응표 보강과 짝, TEX_CHARS)
+    "∡": r"\measuredangle", "∝": r"\propto", "≡": r"\equiv", "∀": r"\forall", "∃": r"\exists",
+    "⟷": r"\longleftrightarrow", "ρ": r"\rho", "▵": r"\vartriangle", "⇀": r"\rightharpoonup", "∼": r"\sim",
 }
 FRACTION_CHARS = {"¼": r"\frac{1}{4}", "½": r"\frac{1}{2}", "¾": r"\frac{3}{4}"}
 SUP_REV = {v: k for k, v in SUP.items() if k != "−"}
@@ -539,6 +545,12 @@ def grade1_for(marked: str, symbol: str, braille: str, course: str, site_grade) 
         # 사이트가 확인한 뜻과 어긋나므로 만들지 않는다(사용자 결정 2026-12-08)
         # 반복 기호 ⠐⠂(UEB 3.12)도 같다: 사이트가 `"`를 반복 기호로 적었는데 후보가 따옴표 ⠦로 옮기면 뜻이 다르다
         g = None
+    if g is not None and grade1_indicators(braille) != grade1_indicators(g):
+        # 사이트가 grade 1 기호(UEB 5.2 글자·5.3 단어·5.4 구절, 5.5 종료)로 글자·글자열을 글자로 읽으라고 표시한 항목
+        # (a. b. c. ↔ ⠁⠲⠀⠰⠃⠲⠀⠰⠉⠲, I spell it C-h-a-r-l-i-e ↔ ⠰⠰⠠⠉⠤…, X marks the spot. ↔ ⠰⠠⠭…, UEB 5.7.1·5.7.2)은
+        # 그 표시가 항목의 뜻이다. 비축약 후보는 기호를 쓰지 않아(UEB 2.5.5) 표시가 사라지므로 만들지 않는다(사용자 결정 2026-12-09).
+        # 숫자 뒤 a~j 앞의 ⠰(UEB 6.5)는 후보에도 있으므로 개수가 같다(Room 24a)
+        g = None
     return (g, "candidate") if g is not None else ("", "g1_unsupported")
 
 
@@ -550,6 +562,36 @@ def is_math_item(latex_status: str, braille: str) -> bool:
 
 # UEB 3.17 연산·비교 기호: + − × ÷ = < >, UEB 3.12 반복 기호(ditto) ⠐⠂
 OPERATION_SIGNS = ("⠐⠖", "⠐⠤", "⠐⠦", "⠐⠌", "⠐⠶", "⠈⠣", "⠈⠜", "⠐⠂")
+
+# 단어 끝 groupsign(UEB 10.8: ⠰⠑ ence, ⠰⠛ ong, ⠰⠇ ful, ⠰⠝ tion, ⠰⠎ ness, ⠰⠞ ment, ⠰⠽ ity)의 둘째 칸
+_FINAL_GROUPSIGN = set("⠑⠛⠇⠝⠎⠞⠽")
+_NUMERIC = set("⠁⠃⠉⠙⠑⠋⠛⠓⠊⠚⠂⠲⠐")
+
+
+def grade1_indicators(braille: str) -> int:
+    """점자에 든 grade 1 기호 수(UEB 5.2 글자 ⠰, 5.3 단어 ⠰⠰, 5.4 구절 ⠰⠰⠰, 5.5 종료 ⠰⠄. 이어진 ⠰는 하나로 센다).
+    단어 안에서 글자 뒤에 온 ⠰⠑ ⠰⠛ 등은 단어 끝 groupsign(UEB 10.8)이라 세지 않는다. 숫자 바로 뒤의 ⠰(UEB 6.5)는 센다."""
+    n, i, numeric = 0, 0, False
+    while i < len(braille):
+        c = braille[i]
+        if c == "⠼":
+            numeric = True
+        elif c != "⠰":
+            numeric = numeric and c in _NUMERIC
+        if c != "⠰":
+            i += 1
+            continue
+        j = i
+        while j < len(braille) and braille[j] == "⠰":
+            j += 1
+        nxt = braille[j] if j < len(braille) else ""
+        prev = braille[i - 1] if i else ""
+        word_start = prev in ("", "⠀", "⠤", "⠦", "\n") or braille[max(0, i - 2):i] == "⠐⠣"
+        if j - i > 1 or nxt == "⠄" or numeric or word_start or nxt not in _FINAL_GROUPSIGN:
+            n += 1
+        numeric = False
+        i = j
+    return n
 
 
 def build_rows(item: dict, marked: str, braille: str, course: str) -> list[dict]:

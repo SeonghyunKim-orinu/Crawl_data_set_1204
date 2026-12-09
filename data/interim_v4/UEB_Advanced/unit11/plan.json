@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "Unit 11 Chemistry",
       "site_grade": 2,
-      "expected_count": 19,
+      "expected_count": 20,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=29, uncontracted표시=True",
-      "notes": "단어 수가 맞지 않아 제외 1건: 'Na + O + H = NaOH'↔⠠⠝⠁⠐⠖⠠⠕⠐⠖⠠⠓⠀⠐⠶⠀⠠⠝⠁⠠⠕"
+      "notes": ""
     },
     {
       "order": 2,

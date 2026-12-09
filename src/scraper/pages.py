@@ -93,10 +93,26 @@ MO_TEX = {"+": "+", "-": "-", "−": "-", "=": "=", "<": "<", ">": ">", "(": "("
           "⊃": r"\supset", "⊇": r"\supseteq", "∅": r"\emptyset", "∠": r"\angle", "△": r"\triangle", "◯": r"\bigcirc", "▲": r"\blacktriangle",
           "⊥": r"\perp", "∓": r"\mp", "∥": r"\parallel", "→": r"\rightarrow", "←": r"\leftarrow", "↔": r"\leftrightarrow",
           "⇒": r"\Rightarrow", "⊙": r"\odot", "⨀": r"\bigodot", "∘": r"\circ",
-          "⁡": "", "⁢": "", "⁣": ""}  # 보이지 않는 함수 적용·곱셈·구분 기호는 출력하지 않는다
+          # 2026-12-09 추가(사용자 결정: 대응표 부족으로 빠진 MathML 쌍 수집). 기호 하나에 표준 LaTeX 명령 하나.
+          # 모양만 비슷한 다른 문자(⨯ 벡터곱, ~, 도형 ⬜ ☆ ⬡)는 명령이 갈려 넣지 않는다
+          "⋅": r"\cdot", "∡": r"\measuredangle", "√": r"\surd", "…": r"\ldots", "≅": r"\cong", "*": "*",
+          "∝": r"\propto", "∴": r"\therefore", "∵": r"\because", ";": ";", "⇀": r"\rightharpoonup",
+          "≡": r"\equiv", "∦": r"\nparallel", "⟷": r"\longleftrightarrow", "∀": r"\forall", "∃": r"\exists",
+          "⊄": r"\not\subset", "tan": r"\tan", "lim": r"\lim", "∑": r"\sum", "#": r"\#", "″": "''",
+          "▵": r"\vartriangle", ":": ":", "∼": r"\sim",
+          "⁡": "", "⁢": "", "⁣": "", "⁤": ""}  # 보이지 않는 함수 적용·곱셈·구분·덧셈(대분수 1⁤½) 기호는 출력하지 않는다
 MI_TEX = {"α": r"\alpha", "β": r"\beta", "γ": r"\gamma", "δ": r"\delta", "θ": r"\theta", "λ": r"\lambda",
           "μ": r"\mu", "π": r"\pi", "σ": r"\sigma", "φ": r"\phi", "ω": r"\omega", "Δ": r"\Delta", "Σ": r"\Sigma",
-          "Ω": r"\Omega", "sin": r"\sin", "cos": r"\cos", "tan": r"\tan", "log": r"\log", "ln": r"\ln"}
+          "Ω": r"\Omega", "sin": r"\sin", "cos": r"\cos", "tan": r"\tan", "log": r"\log", "ln": r"\ln",
+          "ρ": r"\rho"}
+# 2026-12-09: 기호가 <mi>로 적힌 경우(<mi>∠</mi>, <msup><mn>30</mn><mi>°</mi></msup>)는 <mo>와 같은 표로 바꾼다
+MI_SYMBOLS = set(MO_TEX) - set("+-−=<>()[],./|{}!") - {"⁡", "⁢", "⁣", "⁤", "tan", "lim"}
+
+# <mover>·<munder>의 표시 → LaTeX(2026-12-09). 원저자 TeX가 쓴 명령(\overrightarrow, \overline, \overset{⃑})과 같은 꼴
+OVER_ACCENTS = {"_": r"\overline", "‾": r"\overline", "¯": r"\overline", "—": r"\overline",
+                "→": r"\overrightarrow", "←": r"\overleftarrow", "↔": r"\overleftrightarrow", "⟷": r"\overleftrightarrow",
+                "^": r"\hat", "⇀": r"\overset{\rightharpoonup}", "⌒": r"\overset{\frown}"}
+LAYOUT_TAGS = ("mphantom", "mpadded", "menclose", "mtable")  # 세로셈·자리 맞춤·취소선(공간 배치, 1:1 쌍이 아니다)
 
 
 def _mml(node) -> str:
@@ -110,6 +126,9 @@ def _mml(node) -> str:
         return "".join(_mml(k) for k in kids)
     if name == "mi" and t in MI_TEX:
         return MI_TEX[t] + " "
+    if name == "mi" and t in MI_SYMBOLS:
+        cmd = MO_TEX[t]
+        return cmd + " " if cmd.startswith("\\") and cmd[1:].isalpha() else cmd
     if name in ("mn", "mi"):
         if not re.fullmatch(r"[A-Za-z0-9.,]+", t):
             raise ValueError(f"MathML <{name}>의 알 수 없는 값: {t!r}")
@@ -139,6 +158,55 @@ def _mml(node) -> str:
         if name == "msup" and script.startswith("^"):  # 위첨자 자리의 °는 이미 ^\circ다({360}^{^\circ} 방지)
             return "{" + base + "}" + script
         return "{" + base + "}" + ("^" if name == "msup" else "_") + "{" + script + "}"
+    # ---- 2026-12-09 추가(사용자 결정: 대응표 부족으로 빠진 MathML 쌍 수집) ----
+    if node.find(LAYOUT_TAGS):
+        raise ValueError("공간 배치(자리 맞춤·취소선·세로셈)가 든 MathML")
+    if name == "mroot" and len(kids) == 2:
+        return r"\sqrt[" + _mml(kids[1]).strip() + "]{" + _mml(kids[0]).strip() + "}"
+    if name == "mfenced":
+        open_, close = node.get("open", "("), node.get("close", ")")
+        seps = re.sub(r"\s", "", node.get("separators", ","))
+        fence = {"(": "(", ")": ")", "[": "[", "]": "]", "{": r"\{", "}": r"\}", "|": "|"}
+        if open_ not in fence or close not in fence or (len(kids) > 1 and not seps):
+            raise ValueError(f"MathML <mfenced>의 알 수 없는 괄호: {open_!r} {close!r}")
+        body = ""
+        for i, k in enumerate(kids):
+            if i:
+                body += seps[min(i - 1, len(seps) - 1)] + " "
+            body += _mml(k).strip()
+        return r"\left" + fence[open_] + " " + body + r" \right" + fence[close]
+    if name == "mover" and len(kids) == 2:
+        mark = kids[1].get_text().strip()
+        base = _mml(kids[0]).strip()
+        if kids[1].name not in ("mo", "mi") or mark not in OVER_ACCENTS or re.search(r"[|$]|^[-+]", base):
+            raise ValueError(f"MathML <mover>의 알 수 없는 표시: {mark!r}")
+        cmd = OVER_ACCENTS[mark]
+        if cmd == r"\hat" and len(kids[0].get_text().strip()) > 1:
+            cmd = r"\widehat"
+        return cmd + "{" + base + "}"
+    if name in ("munder", "munderover") and len(kids) == (2 if name == "munder" else 3):
+        base = _mml(kids[0]).strip()
+        if base in (r"\lim", r"\sum"):  # 아래(위) 첨자 자리의 범위(\lim_{x \to 0}, \sum_{i=1}^{n})
+            out = base + "_{" + _mml(kids[1]).strip() + "}"
+            return out + ("^{" + _mml(kids[2]).strip() + "}" if name == "munderover" else "") + " "
+        mark = kids[1].get_text().strip()
+        if name == "munder" and kids[1].name == "mo" and mark in ("_", "‾") and not re.search(r"[|$]|^[-+×÷]|^\\(?:times|div)", base):
+            return r"\underline{" + base + "}"  # 연산 기호로 시작하는 밑줄(+26 위 가로줄)은 세로셈이다
+        raise ValueError(f"MathML <{name}>의 알 수 없는 표시: {mark!r}")
+    if name == "mmultiscripts":
+        # 동위원소 표기(²³₁₁Na⁺): 밑글자, 뒤 아래·위 첨자, <mprescripts/>, 앞 아래·위 첨자 순서(MathML 3.4.7)
+        names = [k.name for k in kids]
+        if names.count("mprescripts") != 1:
+            raise ValueError("MathML <mmultiscripts>에 mprescripts가 없음")
+        cut = names.index("mprescripts")
+        post, pre = kids[1:cut], kids[cut + 1:]
+        if len(post) not in (0, 2) or len(pre) != 2:
+            raise ValueError("MathML <mmultiscripts>의 첨자 수가 맞지 않음")
+        tex = "{}^{" + _mml(pre[1]).strip() + "}_{" + _mml(pre[0]).strip() + "}" + _mml(kids[0]).strip()
+        if post:
+            sub, sup = _mml(post[0]).strip(), _mml(post[1]).strip()
+            tex += ("_{" + sub + "}" if sub else "") + ("^{" + sup + "}" if sup else "")
+        return tex
     raise ValueError(f"LaTeX로 바꾸는 규칙이 없는 MathML 요소: <{name}>")  # mtable(세로셈) 등
 
 
@@ -524,7 +592,7 @@ def _single_math_mismatch(print_text: str, braille: str) -> bool:
 def _braille_has_extra_words(print_text: str, braille: str) -> bool:
     """단어 수 검사를 건너뛰는 쌍(수식·숫자 영문)에서 점자에 영문에 없는 대문자 단어가 있으면 True(M27 보강).
     예: `\frac{1}{x} = …` ↔ `⠠⠎⠕⠇⠧⠑ …`(Solve). 영문에 대문자가 없을 때만 본다(검사용, 데이터는 만들지 않는다)."""
-    skipped = "$" in print_text or (re.search(r"\d", print_text) and re.search(r"[=+×÷<>≤≥≠∙·−]", print_text))
+    skipped = "$" in print_text or bool(re.search(r"\d", print_text) and re.search(r"[=+×÷<>≤≥≠∙·−]", print_text))
     # 수식 안의 대문자도 영문 대문자로 센다(TeX 명령 이름만 뺀다). 빼고 보면 Set A, H₂O의 대문자를 놓친다(M35)
     if not skipped or re.search(r"[A-Z]", re.sub(r"\\[A-Za-z]+", "", print_text)):
         return False
@@ -610,11 +678,28 @@ def same_word_count(print_text: str, braille: str) -> bool:
     Nemeth 코드 전환 기호(⠸⠩ 열기, ⠸⠱ 닫기)는 영문에 대응하는 글자가 없으므로 세지 않는다.
     """
     braille_words = [w for w in words(braille) if not _is_nemeth_switch(w)]
-    if "$" in print_text or (re.search(r"\d", print_text) and re.search(r"[=+×÷<>≤≥≠∙·−]", print_text)):
+    if is_math_print(print_text):
         return True  # 수식은 영문과 점자의 띄어쓰기 규칙이 달라(9=5+4 ↔ ⠼⠊⠀⠐⠶⠀…) 단어 수를 비교하지 않는다
     # 숫자 공백(UEB 6.6): 한 수 안의 공백은 ⠐+숫자로 적어 점자 단어가 나뉘지 않는다(432 567 4000 ↔ ⠼⠙⠉⠃⠐⠑⠋⠛⠐⠙⠚⠚⠚)
     numeric_spaces = sum(len(NUMERIC_SPACE.findall(m.group(0))) for m in NUMBER_WITH_SPACES.finditer(braille))
     return len(words(print_text)) == len(braille_words) + numeric_spaces
+
+
+# 수식 기호(write.LATEX_REV·MATH_CHARS의 기호, 첨자·분수 문자). 2026-12-09 사용자 결정: 숫자가 없는 수식(B ∪ D = ∅)이나
+# 숫자 없는 + = (Na + O + H = NaOH), 비(Ratio 5:4), 도(sin 30°)도 수식이다. 띄어쓰기는 수식 규칙을 따르므로(UEB 11.2.2,
+# Nemeth: 연산 기호는 붙이고 비교 기호는 띄운다) 영문 단어 수와 맞지 않는다
+MATH_SIGNS = set("×÷·±≤≥≠≈∞π°∠△◯∪∩→←↔−∙∓≅≇⊥⟂∥∦∈∉⊂⊃⊆⊇∅∴∵□■▲⨀∡∝≡∀∃⟷▵⇀∼√¼½¾"
+                 "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱ₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎")
+_ASCII_MATH = re.compile(r"[A-Za-z0-9)] ?[=+<>] ?[A-Za-z0-9(]|\d:\d")
+
+
+def is_math_print(print_text: str) -> bool:
+    """영문에 수식이 있는지(단어 수 검사를 건너뛴다, 3장 "본문 쌍 규칙")."""
+    if "$" in print_text or any(c in MATH_SIGNS for c in print_text):
+        return True
+    if re.search(r"\d", print_text) and re.search(r"[=+×÷<>≤≥≠∙·−]", print_text):
+        return True  # 숫자와 연산 기호(9+____ = 87). 2026-12-09 이전 기준
+    return bool(_ASCII_MATH.search(print_text))
 
 
 _DIGIT = "⠁⠃⠉⠙⠑⠋⠛⠓⠊⠚"

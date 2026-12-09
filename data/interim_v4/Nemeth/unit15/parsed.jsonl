@@ -7,6 +7,7 @@
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "s ↔︎ t", "braille": "⠎⠀⠫⠪⠒⠒⠕⠀⠞", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "Is DE ∥ FG?", "braille": "⠠⠊⠎⠀⠸⠩⠀⠠⠙⠠⠑⠀⠫⠇⠀⠠⠋⠠⠛⠀⠸⠱⠦", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "line ae ⟂ line bc", "braille": "⠸⠩⠀⠇⠊⠝⠑⠀⠁⠑⠀⠫⠏⠀⠇⠊⠝⠑⠀⠃⠉⠀⠸⠱", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "$\\overleftarrow{n}$", "braille": "⠐⠝⠣⠫⠪⠒⠒⠻", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "⌒", "braille": "⠫⠁", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "˙", "braille": "⠡", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "˚", "braille": "⠨⠡", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
@@ -15,4 +16,10 @@
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "^", "braille": "⠸⠣", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "ẋ(t)", "braille": "⠐⠭⠣⠡⠻⠷⠞⠾", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "$\\overline{x + y}$", "braille": "⠐⠭⠬⠽⠣⠱⠻", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "$\\overset{\\frown}{XY}$", "braille": "⠐⠠⠭⠠⠽⠣⠫⠁⠻", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "$\\hat{y}=d$", "braille": "⠐⠽⠣⠸⠣⠻⠀⠨⠅⠀⠙", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "ṃ", "braille": "⠐⠍⠩⠡⠻", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "$\\overline{x}$", "braille": "⠭⠱", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "$\\overline{x}y$", "braille": "⠭⠱⠽", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "$e\\overline{f}g$", "braille": "⠑⠋⠱⠛", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 15 Lines, Arrows, and Modifiers", "print": "$\\overline{x}+\\overline{y}$", "braille": "⠭⠱⠬⠽⠱", "source_url": "/nemeth/unit15a", "type": "lesson", "site_grade": 2}

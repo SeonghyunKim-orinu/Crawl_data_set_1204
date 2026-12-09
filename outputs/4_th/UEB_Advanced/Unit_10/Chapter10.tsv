@@ -26,8 +26,10 @@ Unit 10 Set Notation	∴	⠠⠡	2
 Unit 10 Set Notation	$\therefore$	⠠⠡	2
 Unit 10 Set Notation	∵	⠈⠌	2
 Unit 10 Set Notation	$\because$	⠈⠌	2
-Unit 10 Set Notation	∀	⠘⠁	1
-Unit 10 Set Notation	∃	⠘⠢	1
+Unit 10 Set Notation	∀	⠘⠁	2
+Unit 10 Set Notation	$\forall$	⠘⠁	2
+Unit 10 Set Notation	∃	⠘⠢	2
+Unit 10 Set Notation	$\exists$	⠘⠢	2
 Unit 10 Set Notation	C⊂B	⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃	2
 Unit 10 Set Notation	$C\subset B$	⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃	2
 Unit 10 Set Notation	A⊃C	⠠⠁⠀⠘⠜⠀⠰⠠⠉	2
@@ -38,6 +40,14 @@ Unit 10 Set Notation	4∈{A}^{'}∩{B}^{'}	⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨�
 Unit 10 Set Notation	$4\in {A}^{'}\cap {B}^{'}$	⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶	2
 Unit 10 Set Notation	\{x|x<5\}	⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜	2
 Unit 10 Set Notation	$\{x|x<5\}$	⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜	2
+Unit 10 Set Notation	a=b∴b=a	⠰⠰⠰⠁⠀⠐⠶⠀⠃⠀⠠⠡⠀⠃⠀⠐⠶⠀⠁⠰⠄	2
+Unit 10 Set Notation	$a=b\therefore b=a$	⠰⠰⠰⠁⠀⠐⠶⠀⠃⠀⠠⠡⠀⠃⠀⠐⠶⠀⠁⠰⠄	2
+Unit 10 Set Notation	\Rightarrow a=c (∵a=b)	⠰⠰⠰⠳⠶⠶⠕⠀⠁⠀⠐⠶⠀⠉⠀⠐⠣⠈⠌⠀⠁⠀⠐⠶⠀⠃⠐⠜⠰⠄	2
+Unit 10 Set Notation	$\Rightarrow a=c$ $(\because a=b)$	⠰⠰⠰⠳⠶⠶⠕⠀⠁⠀⠐⠶⠀⠉⠀⠐⠣⠈⠌⠀⠁⠀⠐⠶⠀⠃⠐⠜⠰⠄	2
+Unit 10 Set Notation	∀y∈Y	⠘⠁⠽⠀⠘⠑⠀⠰⠠⠽	2
+Unit 10 Set Notation	$\forall y\in Y$	⠘⠁⠽⠀⠘⠑⠀⠰⠠⠽	2
+Unit 10 Set Notation	∃x:P(x)	⠘⠢⠭⠰⠒⠠⠏⠐⠣⠭⠐⠜	2
+Unit 10 Set Notation	$\exists x:P(x)$	⠘⠢⠭⠰⠒⠠⠏⠐⠣⠭⠐⠜	2
 Unit 10 Set Notation	4∉A	⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁	2
 Unit 10 Set Notation	$4\notin A$	⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁	2
 Unit 10 Set Notation	C≠4	⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙	2
@@ -60,4 +70,6 @@ Unit 10 Practice: Set Notation	12∉A	⠼⠁⠃⠀⠘⠑⠈⠱⠀⠠⠁	2
 Unit 10 Practice: Set Notation	$12\notin A$	⠼⠁⠃⠀⠘⠑⠈⠱⠀⠠⠁	2
 Unit 10 Practice: Set Notation	X∩Y=∅	⠠⠭⠨⠦⠠⠽⠀⠐⠶⠀⠈⠚	2
 Unit 10 Practice: Set Notation	$X\cap Y=\emptyset$	⠠⠭⠨⠦⠠⠽⠀⠐⠶⠀⠈⠚	2
+Unit 10 Practice: Set Notation	x=y∴y=x	⠰⠰⠰⠭⠀⠐⠶⠀⠽⠀⠠⠡⠀⠽⠀⠐⠶⠀⠭⠰⠄	2
+Unit 10 Practice: Set Notation	$x=y\therefore y=x$	⠰⠰⠰⠭⠀⠐⠶⠀⠽⠀⠠⠡⠀⠽⠀⠐⠶⠀⠭⠰⠄	2
 Unit 10 Practice: Set Notation	P\Q	⠠⠏⠸⠡⠠⠟	1

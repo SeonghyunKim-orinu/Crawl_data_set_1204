@@ -1,7 +1,13 @@
 {"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "$\\frac{2}{3}<\\frac{3}{4}$", "braille": "⠹⠆⠌⠒⠼⠀⠐⠅⠀⠹⠒⠌⠲⠼", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "$\\frac{a+b}{c}$", "braille": "⠹⠁⠬⠃⠌⠉⠼", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "$\\frac{1}{2}\\cdot \\frac{2}{3}=\\frac{1\\cdot 2}{2\\cdot 3}=\\frac{2}{6}=\\frac{1}{3}$", "braille": "⠹⠂⠌⠆⠼⠡⠹⠆⠌⠒⠼⠀⠨⠅⠀⠹⠂⠡⠆⠌⠆⠡⠒⠼⠀⠨⠅⠀⠹⠆⠌⠖⠼⠀⠨⠅⠀⠹⠂⠌⠒⠼", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "$\\left( \\frac{a}{b} \\right)\\left( \\frac{a}{b} \\right)$", "braille": "⠷⠹⠁⠌⠃⠼⠾⠷⠹⠁⠌⠃⠼⠾", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "We ate $\\frac{1}{2}$ of the pie already!", "braille": "⠠⠺⠑⠀⠁⠞⠑⠀⠸⠩⠀⠹⠂⠌⠆⠼⠀⠸⠱⠀⠷⠀⠮⠀⠏⠊⠑⠀⠁⠇⠗⠖", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "$\\frac{2x}{y}$", "braille": "⠹⠆⠭⠸⠌⠽⠼", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "What is $\\frac{1}{3}$ of $100$?", "braille": "⠠⠱⠁⠞⠀⠊⠎⠀⠸⠩⠀⠹⠂⠸⠌⠒⠼⠀⠠⠄⠷⠀⠼⠂⠴⠴⠀⠸⠱⠦", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "$5+1\\frac{3}{4}=$?", "braille": "⠼⠢⠬⠂⠸⠹⠂⠸⠌⠆⠸⠼⠀⠨⠅⠀⠿", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "$6\\frac{p}{7}$", "braille": "⠼⠖⠸⠹⠏⠌⠶⠸⠼", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "$\\left\\{ 0, \\frac{1}{2}, 1, 1\\frac{1}{2}, 2 \\right\\}$", "braille": "⠨⠷⠴⠠⠀⠹⠂⠌⠆⠼⠠⠀⠂⠠⠀⠂⠸⠹⠂⠌⠆⠸⠼⠠⠀⠆⠨⠾", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 6 Simple Fractions and Mixed Numbers", "print": "I ran $2\\frac{1}{4}$ laps around the track today.", "braille": "⠠⠊⠀⠗⠁⠝⠀⠸⠩⠀⠼⠆⠸⠹⠂⠸⠌⠲⠸⠼⠀⠸⠱⠀⠇⠁⠏⠎⠀⠜⠨⠙⠀⠮⠀⠞⠗⠁⠉⠅⠀⠞⠙⠲", "source_url": "/nemeth/unit6a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 6 – Simple Fractions and Mixed Numbers Practice", "print": "$\\frac{a}{b}$", "braille": "⠹⠁⠸⠌⠃⠼", "source_url": "/nemeth/practice/6", "type": "practice", "site_grade": 2}
 {"section": "Unit 6 – Simple Fractions and Mixed Numbers Practice", "print": "$\\frac{27}{53}$", "braille": "⠹⠆⠶⠸⠌⠢⠒⠼", "source_url": "/nemeth/practice/6", "type": "practice", "site_grade": 2}

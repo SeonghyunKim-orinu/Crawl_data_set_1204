@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "Unit 13 Radicals",
       "site_grade": 2,
-      "expected_count": 9,
+      "expected_count": 15,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=16, uncontracted표시=False",
-      "notes": "단어 수가 맞지 않아 제외 3건: '√(a-b) + √(a+b)'↔⠜⠷⠁⠤⠃⠾⠬⠜⠷⠁⠬⠃⠾ / 표(이름표로 판단): Radical Sign, Term, Termination Ind. / 표(이름표로 판단): Index Indicator, Index of Radical, Radical sign, Term"
+      "notes": "단어 수가 맞지 않아 제외 2건: 표(이름표로 판단): Radical Sign, Term, Termination Ind. / 표(이름표로 판단): Index Indicator, Index of Radical, Radical sign, Term"
     },
     {
       "order": 2,
@@ -22,12 +22,12 @@
       "type": "practice",
       "section": "Unit 13 – Radicals Practice",
       "site_grade": 2,
-      "expected_count": 6,
+      "expected_count": 7,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=30, label.braille=12, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 6문항 중 정답 확인된 쌍 포함"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 7문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",

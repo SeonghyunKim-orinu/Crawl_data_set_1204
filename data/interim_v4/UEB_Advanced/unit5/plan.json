@@ -14,7 +14,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=15, uncontracted표시=True",
-      "notes": "단어 수가 맞지 않아 제외 2건: 'Note: The grade 1 indicator is needed be'↔⠼⠙⠐⠖⠼⠙⠀⠐⠶⠀⠰⠫⠼⠙ / 단일 수식 쌍 제외(점자가 여러 단어): '$◯.$'↔⠠⠥⠎⠑⠀⠮⠀⠈⠫⠏⠑⠝⠉⠊⠇⠀⠞⠕⠀⠋⠊⠇⠇⠀⠔⠀⠮⠀⠰⠫ | 검토: 표 없음(tables 0). 단원 주제=도형 표시 점자(기술 지침 2014 14.1.2 shape indicator ⠫, terminator ⠱). 영문 도형 기호는 점자 ⠫/⠼⠙ 등에 대응하는 내용이라 학습용 표시 아님. 점자에 ⠰(grade 1 기호)가 쓰이므로 축약 모드 점자 → site_grade 2(기술 지침 14.1.2: 비축약 모드가 아니면 ⠰ 필요). 제외 2건은 설명문(영문≠점자)과 단일 수식(점자 여러 단어, 3장 버리는 쌍)으로 정상. v3와 동일(lesson 10)."
+      "notes": "단어 수가 맞지 않아 제외 2건: 'Note: The grade 1 indicator is needed be'↔⠼⠙⠐⠖⠼⠙⠀⠐⠶⠀⠰⠫⠼⠙ / 단일 수식 쌍 제외(점자가 여러 단어): '$◯.$'↔⠠⠥⠎⠑⠀⠮⠀⠈⠫⠏⠑⠝⠉⠊⠇⠀⠞⠕⠀⠋⠊⠇⠇⠀⠔⠀⠮⠀⠰⠫"
     },
     {
       "order": 2,
@@ -27,7 +27,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=30, label.braille=15, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 5문항 중 정답 확인된 쌍 포함 | 검토: 객관식 정답 확인 — Q7(△ XYZ, choice0 Correct, 정확히 1개, 체크 확인)·Q10($45\bigcirc 9=5$, choice0 Correct) 2건 확인·포함. Q3 정답 No(Yes=Incorrect)라 제외, Q5 정답 Yes지만 영문 '⬣ X' 2단어 ↔ 점자 1단어(⠸⠫⠼⠓⠱⠭, 종결기호로 붙음)라 단어 수 검사로 제외, Q2(MathML에 빈 칸 ⬚ 포함, 규칙 밖 수식)·Q9(점자 4단어 ⠬ 포함 ↔ 영문 3단어)·Q8(영문 없음)·Q1·Q4(짝짓기)·Q6(점자 문항 아님) 제외. Q3·Q5는 추출되지 않으므로 질문 문구가 영문에 들어가지 않음(_yesno_print 확인: 추출 결과 2쌍에 문구 없음). 옮겨 쓰기 문항 0. v3는 이 페이지를 skip(0)으로 둠 → v4는 객관식 2건 추가."
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 5문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",

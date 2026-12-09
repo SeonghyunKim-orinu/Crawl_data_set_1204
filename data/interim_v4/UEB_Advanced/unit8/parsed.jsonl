@@ -12,4 +12,6 @@
 {"section": "Unit 8 Directly Under/Directly Over", "print": "$\\frac{1}{3} = 0.\\overline{3}$", "braille": "⠼⠁⠌⠉⠀⠐⠶⠀⠼⠚⠲⠣⠼⠉⠜⠱", "source_url": "/uebadvanced/unit8", "type": "lesson", "site_grade": 2}
 {"section": "Unit 8 Directly Under/Directly Over", "print": "$line\\ \\ \\overset{\\overleftrightarrow{}}{FG}\\ is\\ the\\ diameter\\ of\\ ◯A$", "braille": "⠇⠔⠑⠀⠰⠰⠣⠠⠠⠋⠛⠜⠨⠔⠳⠺⠗⠕⠀⠊⠎⠀⠮⠀⠙⠊⠁⠍⠑⠞⠻⠀⠷⠀⠰⠫⠿⠀⠠⠁", "source_url": "/uebadvanced/unit8", "type": "lesson", "site_grade": 2}
 {"section": "Unit 8 Directly Under/Directly Over", "print": "$\\overset{⃑}{a}\\ \\ \\perp \\ \\ \\overset{⃑}{b}$", "braille": "⠁⠨⠔⠰⠳⠈⠗⠕⠀⠼⠤⠀⠰⠃⠨⠔⠰⠳⠈⠗⠕⠃⠗", "source_url": "/uebadvanced/unit8", "type": "lesson", "site_grade": 2}
+{"section": "Unit 8 Directly Under/Directly Over", "print": "$\\lim_{x\\rightarrow 0} f(x)$", "braille": "⠰⠰⠇⠊⠍⠨⠢⠣⠭⠳⠕⠼⠚⠜⠀⠋⠐⠣⠭⠐⠜", "source_url": "/uebadvanced/unit8", "type": "lesson", "site_grade": 2}
 {"section": "Unit 8 Directly Under/Directly Over", "print": "$\\overset{\\mathrm{\\Delta}}{\\rightarrow}$", "braille": "⠰⠰⠳⠺⠗⠕⠨⠔⠠⠨⠙", "source_url": "/uebadvanced/unit8", "type": "lesson", "site_grade": 2}
+{"section": "Unit 8 Directly Under/Directly Over", "print": "$\\sum_{i=1}^{n} {x}_{1}$", "braille": "⠰⠰⠠⠨⠎⠨⠢⠣⠊⠐⠶⠼⠁⠜⠨⠔⠝⠭⠢⠼⠁", "source_url": "/uebadvanced/unit8", "type": "lesson", "site_grade": 2}

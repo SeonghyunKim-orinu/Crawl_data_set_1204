@@ -1,12 +1,12 @@
-{"line": 10, "field": "print", "before": "Water: $H_{2}O$", "after": "Water: H₂O", "reason": "math_marks_removed"}
-{"line": 11, "field": "print", "before": "Sugar: $C_{6}H_{12}O_{6}$", "after": "Sugar: C₆H₁₂O₆", "reason": "math_marks_removed"}
-{"line": 12, "field": "print", "before": "$Fe^{2+}+e^{1-}$", "after": "Fe²⁺+e¹⁻", "reason": "math_marks_removed"}
-{"line": 13, "field": "print", "before": "$Fe^{2+}$ = iron(II)", "after": "Fe²⁺ = iron(II)", "reason": "math_marks_removed"}
-{"line": 15, "field": "print", "before": "$_{1}^{1}H$", "after": "₁¹H", "reason": "math_marks_removed"}
-{"line": 16, "field": "print", "before": "$_{13}^{27}{Al}^{3 +}$", "after": "₁₃²⁷Al³⁺", "reason": "math_marks_removed"}
-{"line": 17, "field": "print", "before": "$R \\rightarrow P$", "after": "R → P", "reason": "math_marks_removed"}
-{"line": 18, "field": "print", "before": "$R \\nrightarrow P$", "after": "R ↛ P", "reason": "math_marks_removed"}
-{"line": 19, "field": "print", "before": "$A + B\\ \\leftrightarrow C$", "after": "A + B\\ ↔ C", "reason": "math_marks_removed"}
-{"line": 23, "field": "print", "before": "$A\\rightarrow B$", "after": "A→B", "reason": "math_marks_removed"}
-{"line": 24, "field": "print", "before": "Glucose = $C_{6}H_{12}O_{6}$", "after": "Glucose = C₆H₁₂O₆", "reason": "math_marks_removed"}
-{"line": 25, "field": "print", "before": "$CO+{O}_{2}\\rightarrow {CO}_{2}$", "after": "CO+O₂→CO₂", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "Water: $H_{2}O$", "after": "Water: H₂O", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "Sugar: $C_{6}H_{12}O_{6}$", "after": "Sugar: C₆H₁₂O₆", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$Fe^{2+}+e^{1-}$", "after": "Fe²⁺+e¹⁻", "reason": "math_marks_removed"}
+{"line": 14, "field": "print", "before": "$Fe^{2+}$ = iron(II)", "after": "Fe²⁺ = iron(II)", "reason": "math_marks_removed"}
+{"line": 16, "field": "print", "before": "$_{1}^{1}H$", "after": "₁¹H", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$_{13}^{27}{Al}^{3 +}$", "after": "₁₃²⁷Al³⁺", "reason": "math_marks_removed"}
+{"line": 18, "field": "print", "before": "$R \\rightarrow P$", "after": "R → P", "reason": "math_marks_removed"}
+{"line": 19, "field": "print", "before": "$R \\nrightarrow P$", "after": "R ↛ P", "reason": "math_marks_removed"}
+{"line": 20, "field": "print", "before": "$A + B\\ \\leftrightarrow C$", "after": "A + B\\ ↔ C", "reason": "math_marks_removed"}
+{"line": 24, "field": "print", "before": "$A\\rightarrow B$", "after": "A→B", "reason": "math_marks_removed"}
+{"line": 25, "field": "print", "before": "Glucose = $C_{6}H_{12}O_{6}$", "after": "Glucose = C₆H₁₂O₆", "reason": "math_marks_removed"}
+{"line": 26, "field": "print", "before": "$CO+{O}_{2}\\rightarrow {CO}_{2}$", "after": "CO+O₂→CO₂", "reason": "math_marks_removed"}

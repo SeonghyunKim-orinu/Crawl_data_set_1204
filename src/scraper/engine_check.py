@@ -133,6 +133,10 @@ def classify(eng: "Engine", item: dict, parts, nemeth: bool) -> str:
                 return "engine_g2"
             return "undetermined"
         rule_ok = item["grade1_status"] != "candidate" or item["grade1"] == b
+        # 비축약 규칙이 넣지 않는 grade 1 기호(UEB 5.2~5.5)가 사이트 점자에 있으면 축약 점자 안에서 글자를 표시한 것이다
+        # (UEB 5.1.1·5.7.1: 축약으로 잘못 읽히지 않게 한다). grade 1로 판별하지 않는다(사용자 결정 2026-12-09, m-CPBA ↔ ⠰⠍⠤…)
+        if write.grade1_indicators(b) > write.grade1_indicators(grade1.to_grade1(item["print"]) or ""):
+            rule_ok = False
         if eng.ueb_text(item["print"], 1) == b and rule_ok:
             return "engine_g1"
         if item["grade1_status"] == "candidate" and item["grade1"] == b:

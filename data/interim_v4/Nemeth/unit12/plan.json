@@ -27,7 +27,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=7, uncontracted표시=False",
-      "notes": "점자는 있지만 1:1 쌍이 없는 페이지(공간 배치·점자 서식 등)라 수집하지 않음(수집 원칙). 제외 내역: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '(2+2)\\x032\\x04' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '(2+2)\\x032\\x04'"
+      "notes": "사용자 지시로 제외"
     },
     {
       "order": 3,
@@ -40,7 +40,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=23, label.braille=9, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 2문항 중 정답 확인된 쌍 포함"
+      "notes": "옮겨 쓰기 문항 + 보기별 채점 화면으로 정답이 확인된 영문→점자 객관식만 추출(3장 \"객관식\"), 그 밖의 객관식은 제외; 객관식·Yes/No 5문항 중 정답 확인된 쌍 포함"
     }
   ],
   "source": "targets.csv",

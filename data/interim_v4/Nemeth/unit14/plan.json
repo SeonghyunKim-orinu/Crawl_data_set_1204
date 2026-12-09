@@ -9,7 +9,7 @@
       "type": "lesson",
       "section": "Unit 14 Shapes and Angles",
       "site_grade": 2,
-      "expected_count": 6,
+      "expected_count": 10,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
@@ -27,7 +27,7 @@
       "sentence_tables": [],
       "tables": [],
       "signals": "form=True, Question입력=31, label.braille=18, div.braille=0, .colcontent=0, 점자전용<p>=0, uncontracted표시=False",
-      "notes": "객관식만 있는 페이지: 영문-점자 쌍이 공개되지 않아 수집하지 않음(사용자 원칙 2026-12-04)"
+      "notes": "사용자 지시로 제외"
     }
   ],
   "source": "targets.csv",
