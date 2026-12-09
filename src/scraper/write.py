@@ -81,6 +81,7 @@ TEX_CHARS = {
     # 2026-12-09 추가(MathML 대응표 보강과 짝, pages.MO_TEX)
     r"\measuredangle": "∡", r"\propto": "∝", r"\equiv": "≡", r"\forall": "∀", r"\exists": "∃",
     r"\longleftrightarrow": "⟷", r"\rho": "ρ", r"\vartriangle": "▵", r"\rightharpoonup": "⇀", r"\surd": "√", r"\sim": "∼", r"\backslash": "\\",
+    r"\Rightarrow": "⇒",  # 2026-12-09 기호 표기 정리(pages.MO_TEX와 짝)
 }
 _TEX_CMD = re.compile(r"\\not\\subset(?![A-Za-z]) ?|(\\[A-Za-z]+)(?![A-Za-z]) ?")
 # {^\circ}를 먼저 본다. 뒤의 ^{?\circ}?가 {^\circ}의 닫는 }까지 지우면 중괄호가 깨진다(M38: 30{^\circ} → 30{°)
@@ -109,8 +110,26 @@ def plain_math(print_text: str) -> str:
     MathML·HTML 첨자에서 온 수식(pages.text가 $…$로 표시)은 기호를 문자로 바꾼 TeX 본문만 남긴다(\frac{1}{2}, 9^{2}).
     원문의 달러 기호(pages.text가 \$로 표시)는 $로 되돌린다."""
     s = tex_symbols_to_chars(print_text.replace("︎", "").replace("️", ""))  # 보이지 않는 표시 선택 문자(M10)
-    s = re.sub(r"(?<!\\)\$(.+?)(?<!\\)\$", lambda m: scripts_to_chars(m.group(1)), s)
+    s = re.sub(r"(?<!\\)\$(.+?)(?<!\\)\$", lambda m: scripts_to_chars(tidy_symbol_tex(m.group(1))), s)
     return s.replace(r"\$", "$")
+
+
+# 기호 표기에서 화면에 보이지 않는 TeX 표시를 걷어 낸다(사용자 요청 2026-12-09 "영문에서 부자연스러운 문장").
+# 렌더링 결과와 뜻이 같은 것만 바꾼다: 공백 명령 `\ `은 공백, `\left( … \right)`는 괄호, `\mathrm{Δ}`는 글자,
+# 함수 이름 명령 `\log` `\sin`은 화면에 보이는 이름 그대로. 분수·근호 같은 구조(`\frac` `\sqrt`)는 그대로 둔다.
+_FUNC_NAMES = ("log", "ln", "sin", "cos", "tan", "sec", "csc", "cot", "lim", "max", "min", "exp")
+
+
+def tidy_symbol_tex(tex: str) -> str:
+    s = re.sub(r"\\left\s*([(\[|])\s*", r"\1", tex)
+    s = re.sub(r"\s*\\right\s*([)\]|])", r"\1", s)
+    s = re.sub(r"\\mathrm\{([^{}\\]*)\}", r"\1", s)
+    s = re.sub(r"\\(" + "|".join(_FUNC_NAMES) + r")(?![A-Za-z])", r"\1", s)
+    s = re.sub(r"\\[ ,;:]|\\quad(?![A-Za-z])", " ", s)  # 공백 명령(\ , 얇은 공백 \, 등)은 띄어쓰기
+    s = re.sub(r" {2,}", " ", s).strip()
+    if not re.search(r"\\[A-Za-z]{2,}", s):  # 다른 TeX 구조(\frac \sqrt …)가 없으면(차집합 기호 `A\B`의 \는 글자다) 집합 중괄호 \{ \}는 글자 { }로(`{1, 2, 3, 4}`, 빈 집합 `{ }`)
+        s = re.sub(r"\\\{ *(.*?) *\\\}", lambda m: "{" + (m.group(1) or " ") + "}", s)
+    return s
 
 
 # 유니코드 첨자 문자가 있는 글자(U14). 하나라도 없으면 그 첨자는 TeX 그대로 둔다(x^{2+y}의 y)
@@ -128,7 +147,11 @@ def scripts_to_chars(tex: str) -> str:
         body = body.replace(" ", "")
         return "".join(table[c] for c in body) if body and all(c in table for c in body) else m.group()
     out = _SCRIPT.sub(one, tex)
-    return re.sub(r"\{([^{}\\]+)\}(?=[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱ₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎°])", r"\1", out)
+    def group(m: re.Match) -> str:
+        # 첨자 앞 묶음 중괄호(`{log }₂`, `{(aⁿ)}^{m}`)는 보이지 않는다. 명령·첨자의 인자(`\frac{a}{b}²`, `^{2}`)는 그대로 둔다
+        before = m.string[:m.start()]
+        return m.group() if re.search(r"(\\[A-Za-z]+|[}^_])$", before) else m.group(1)
+    return re.sub(r"\{\s*([^{}\\]+?)\s*\}(?=[\^_⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱ₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎°])", group, out)
 
 
 SINGLE_WORD = re.compile(r"[\"'“‘(]*[A-Za-z(][A-Za-z()'’-]*[.!?,:;\"'”’)]*")
@@ -445,6 +468,23 @@ def plain_to_latex(math: str) -> str | None:
 AUTHOR_TEX_EXTRA = {"ʺ": "''", "″": "''", "′": "'", "⃑": r"\rightharpoonup"}
 
 
+def tidy_latex_space(tex: str) -> str:
+    r"""LaTeX 표기의 띄어쓰기를 원문 띄어쓰기로 맞춘다(사용자 요청 2026-12-09, UEB 11.2.2). 원저자가 넣은 공백 명령 묶음
+    `\ \ `은 공백 하나로, `\left( x \right)`의 괄호 안쪽 공백(수식 모드에서 보이지 않는다)은 지운다. 기호 표기와 같은 띄어쓰기다."""
+    def space(m: re.Match) -> str:
+        # 글자·숫자 사이(Set\ A)의 공백 명령은 수식 모드에서도 보이는 띄어쓰기라 하나 남긴다. 관계·연산 기호 옆은 TeX가 띄운다
+        a, b = m.string[:m.start()].rstrip()[-1:], m.string[m.end():].lstrip()[:1]
+        empty_set = m.string[:m.start()].rstrip().endswith("\\{") and m.string[m.end():].lstrip().startswith("\\}")
+        return "\\ " if (a.isalnum() and b.isalnum()) or empty_set else " "  # 빈 집합 { }의 보이는 공백도 둔다
+    s = re.sub(r"(?<!\\)(?:\\ +)+", space, tex)
+    s = re.sub(r"(\\left\s*[(\[|])\s+", r"\1", s)
+    s = re.sub(r"\s+(\\right\s*[)\]|])", r"\1", s)
+    s = re.sub(r"(?<!\\)\{ +", "{", s)  # 묶음 중괄호 안쪽 공백(`{ c}^{2}`)은 보이지 않는다
+    s = re.sub(r" +\}", "}", s)
+    s = re.sub(r"\\\{ +", r"\\{", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
 def author_tex_ascii(tex: str) -> str | None:
     """원저자 TeX(MathML 주석)에 든 유니코드 기호를 LaTeX 명령으로 바꾼다(◯ → \\bigcirc, fʺ → f'').
     바꿀 표준 명령이 없는 문자가 있으면 None."""
@@ -478,7 +518,7 @@ def to_latex(marked: str, braille: str = "") -> tuple[str, str]:
     out, has_math = [], has_marker
     for k, piece in enumerate(pieces):
         if k % 2:
-            tex = author_tex_ascii(re.sub(r"\s+", " ", piece).strip())
+            tex = author_tex_ascii(tidy_latex_space(piece))
             if tex is None:
                 return "", "latex_unsupported"  # 표준 LaTeX 명령이 없는 문자(ṃ)
             out.append("$" + tex + "$")

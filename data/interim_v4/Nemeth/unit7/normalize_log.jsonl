@@ -1,5 +1,5 @@
 {"line": 11, "field": "print", "before": "$\\frac{x}{y}$", "after": "\\frac{x}{y}", "reason": "math_marks_removed"}
-{"line": 17, "field": "print", "before": "$r\\, = \\,\\frac{d}{t}$", "after": "r\\, = \\,\\frac{d}{t}", "reason": "math_marks_removed"}
+{"line": 17, "field": "print", "before": "$r\\, = \\,\\frac{d}{t}$", "after": "r = \\frac{d}{t}", "reason": "math_marks_removed"}
 {"line": 29, "field": "print", "before": "Solve \"b\" if 2(b+12) = 72", "after": "Solve “b” if 2(b+12) = 72", "reason": "directional_quotes"}
 {"line": 30, "field": "print", "before": "$\\frac{y}{z}=x;x=$", "after": "\\frac{y}{z}=x;x=", "reason": "math_marks_removed"}
 {"line": 34, "field": "print", "before": "$\\frac{q}{r}$", "after": "\\frac{q}{r}", "reason": "math_marks_removed"}

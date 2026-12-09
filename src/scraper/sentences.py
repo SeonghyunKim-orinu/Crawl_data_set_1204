@@ -13,7 +13,9 @@ ABBREVIATIONS = {"mr.", "mrs.", "ms.", "dr.", "st.", "jr.", "sr.", "prof.", "vs.
 PRINT_END = re.compile(r"[.!?][\"'”’)]*$")
 BRAILLE_END = {"⠲": ".", "⠖": "!", "⠦": "?"}
 BRAILLE_CLOSERS = "⠠⠰⠄⠴"  # 문장부호 뒤에 붙을 수 있는 종료 기호·닫는 따옴표
-BRAILLE_START = re.compile(r"^(?:⠦|⠘⠦|⠐⠣|⠨⠣|⠸⠣|⠰)*[⠠⠼]")  # 여는 따옴표·괄호 뒤 대문자 또는 숫자
+# 여는 따옴표·괄호 뒤 대문자 또는 숫자. ⠠⠤(dash, UEB 7.2)의 ⠠는 대문자 기호가 아니다(2026-12-09, Assessments 9 `boy. – she`)
+# 아포스트로피 ⠄로 시작하는 단어('Twas ⠄⠠⠞⠺⠁⠎, UEB 7.5)도 영문처럼 새 문장이다(2026-12-09)
+BRAILLE_START = re.compile(r"^(?:⠦|⠘⠦|⠐⠣|⠨⠣|⠸⠣|⠰|⠄)*(?:⠠(?!⠤)|⠼)")
 
 
 def print_words(s: str) -> list[str]:
@@ -31,7 +33,9 @@ def _print_end(word: str, nxt: str) -> str | None:
 
 def _braille_end(word: str, nxt: str) -> str | None:
     core = word.rstrip(BRAILLE_CLOSERS)
-    if len(core) < 2 and core != "⠲":  # 혼자 떨어진 ⠦는 물음표가 아니라 여는 따옴표다
+    if len(core.lstrip("⠠⠰")) < 2 and core != "⠲":  # 혼자 떨어진 ⠦는 물음표가 아니라 여는 따옴표, ⠠⠦는 wordsign His(UEB 10.1)
+        return None
+    if core[-2:] in ("⠐⠖", "⠐⠦"):  # 더하기·곱하기 기호(UEB 3.17, CD4+ ⠼⠙⠐⠖)는 느낌표·물음표가 아니다
         return None
     return BRAILLE_END.get(core[-1:]) if core and BRAILLE_START.match(nxt) else None
 
@@ -71,8 +75,8 @@ def split_lines(print_text: str, braille: str) -> tuple[list[str], list[str]] | 
     if bounds is None:
         return None
     cuts = [(p + 1, b + 1) for p, b in bounds if not is_abbreviation(pw[p])]
-    if cuts and not PRINT_END.search(pw[-1]):
-        cuts.pop()  # 예: "Refer to doc. A §2"
+    if cuts and not PRINT_END.search(pw[-1]) and not re.search(r"[:;,—–-]$", pw[-1]):
+        cuts.pop()  # 예: "Refer to doc. A §2". 쌍점·쉼표·대시로 끝나 다음 줄로 이어지는 조각(…directions:)은 그대로 나눈다(2026-12-09)
     cuts = drop_one_word_cuts(cuts, len(pw), key=lambda c: c[0])
     pb = [(0, 0), *cuts, (len(pw), len(bw))]
     return ([" ".join(pw[a[0]:b[0]]) for a, b in zip(pb, pb[1:])],

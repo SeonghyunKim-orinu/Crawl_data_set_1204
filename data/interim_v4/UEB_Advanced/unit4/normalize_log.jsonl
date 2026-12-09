@@ -9,7 +9,7 @@
 {"line": 9, "field": "print", "before": "$\\sqrt{a^{2} + b^{2}}$", "after": "\\sqrt{a² + b²}", "reason": "math_marks_removed"}
 {"line": 10, "field": "print", "before": "$\\sqrt{\\frac{4}{5}}$", "after": "\\sqrt{\\frac{4}{5}}", "reason": "math_marks_removed"}
 {"line": 11, "field": "print", "before": "$\\frac{4}{\\sqrt{32x}}$", "after": "\\frac{4}{\\sqrt{32x}}", "reason": "math_marks_removed"}
-{"line": 12, "field": "print", "before": "$\\frac{\\sqrt{x}}{\\sqrt{y}}\\ = \\ \\sqrt{\\frac{x}{y}}$", "after": "\\frac{\\sqrt{x}}{\\sqrt{y}}\\ = \\ \\sqrt{\\frac{x}{y}}", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$\\frac{\\sqrt{x}}{\\sqrt{y}}\\ = \\ \\sqrt{\\frac{x}{y}}$", "after": "\\frac{\\sqrt{x}}{\\sqrt{y}} = \\sqrt{\\frac{x}{y}}", "reason": "math_marks_removed"}
 {"line": 13, "field": "print", "before": "$\\sqrt{\\sqrt[4]{81} + 19}$", "after": "\\sqrt{\\sqrt[4]{81} + 19}", "reason": "math_marks_removed"}
 {"line": 16, "field": "print", "before": "$\\sqrt{a}+b$", "after": "\\sqrt{a}+b", "reason": "math_marks_removed"}
 {"line": 17, "field": "print", "before": "$\\frac{1}{\\sqrt{3.4}}$", "after": "\\frac{1}{\\sqrt{3.4}}", "reason": "math_marks_removed"}

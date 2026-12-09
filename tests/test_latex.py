@@ -57,8 +57,13 @@ def test_html5_entity_names_are_decoded():
 @pytest.mark.parametrize("src, expected", [
     # MathML 원저자 TeX: 기호 명령은 문자로, 구조는 TeX 그대로, $ 표지는 없앤다(U6·U11)
     (r"$\angle Q\neq \angle R$", "∠Q≠∠R"),
-    (r"$x\ = \ \frac{- b \pm \sqrt{b^{2} - 4ac}}{2a}$", r"x\ = \ \frac{- b ± \sqrt{b² - 4ac}}{2a}"),
-    (r"$\left(x\right) \infty$", r"\left(x\right) ∞"),
+    (r"$x\ = \ \frac{- b \pm \sqrt{b^{2} - 4ac}}{2a}$", r"x = \frac{- b ± \sqrt{b² - 4ac}}{2a}"),
+    (r"$\left(x\right) \infty$", r"(x) ∞"),
+    # 2026-12-09 기호 표기에서 보이지 않는 TeX 표시를 걷어 낸다(공백 명령, \left \right, \mathrm, 함수 이름)
+    (r"${\log }_{2}16$", "log₂16"), (r"$a^{2} + b^{2}\ = {\ c}^{2}$", "a² + b² = c²"),
+    (r"$m\ = \ \ \frac{\mathrm{Δ}y}{\mathrm{Δ}x}$", r"m = \frac{Δy}{Δx}"), (r"$[5,\ \infty)$", "[5, ∞)"),
+    (r"${\sin }^{2}90^\circ$", "sin²90°"), (r"${\left( ab \right)}^{n}=a^{n}b^{n}$", "(ab)ⁿ=aⁿbⁿ"),
+    (r"$\Rightarrow a=c$", "⇒a=c"),
     (r"$\pi r^{2}$", "πr²"),
     (r"${360}^{\circ}$", "360°"),
     (r"$\frac{1}{2}$ sandwich", r"\frac{1}{2} sandwich"),

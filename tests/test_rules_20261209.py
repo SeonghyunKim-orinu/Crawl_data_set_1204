@@ -263,3 +263,44 @@ def test_primes_unicode_20261209():
     assert write.primes("a' ∥ b", "⠁⠄⠀⠫⠇⠀⠃") == "a′ ∥ b"
     assert write.primes("5' 6\"", "⠼⠑⠶⠀⠼⠋⠶⠶") == "5' 6\""  # 숫자 뒤 피트 표시는 그대로
     assert write.latex_primes("$B^{'}\cong B^{''}$") == "$B'\cong B''$"
+
+
+def test_latex_space_tidy():
+    r"""LaTeX 표기도 공백 명령 묶음은 공백 하나, \left( … \right) 안쪽 공백은 지운다(사용자 요청 2026-12-09, UEB 11.2.2)."""
+    from scraper.write import tidy_latex_space
+    assert tidy_latex_space(r"A\ = \ \ \frac{1}{2}bh") == r"A = \frac{1}{2}bh"
+    assert tidy_latex_space(r"\left( \frac{a}{b} \right)\left| x \right|") == r"\left(\frac{a}{b}\right)\left|x\right|"
+    # 글자 사이·빈 집합의 공백 명령은 보이는 띄어쓰기라 남긴다
+    assert tidy_latex_space(r"Set\ A = \{ 1,\ 2\}") == r"Set\ A = \{1, 2\}"
+    assert tidy_latex_space(r"B \cup D = \{\ \}") == r"B \cup D = \{\ \}"
+    assert tidy_latex_space(r"a^{2}\ = {\ c}^{2}") == r"a^{2} = {c}^{2}"
+
+
+def test_symbol_set_braces():
+    """기호 표기: 다른 TeX 구조가 없으면 집합 중괄호 \\{ \\}는 글자 { }로 쓴다."""
+    from scraper.write import plain_math
+    assert plain_math(r"$Set\ A = \{ 1,\ 2,\ 3,\ 4\}$") == "Set A = {1, 2, 3, 4}"
+    assert plain_math(r"$B \cup D = \{\ \}$") == "B ∪ D = { }"
+    assert plain_math(r"$F = \{ y^{2}:1\ \leq y\ \geq 10\}$") == "F = {y²:1 ≤ y ≥ 10}"
+    # 얇은 공백 \, 은 띄어쓰기, 첨자 앞 묶음 중괄호는 지우고 명령 인자는 둔다
+    assert plain_math(r"$\theta\, = \, 30^\circ\,\therefore\,\sin\theta$") == "θ = 30° ∴ sinθ"
+    assert plain_math(r"${\log }_{a}B$") == "log_{a}B"
+    assert plain_math(r"$\frac{a}{b}^{2}$") == r"\frac{a}{b}²"
+    assert plain_math(r"${(a^{n})}^{m}$") == "(aⁿ)^{m}"
+
+
+def test_braille_dash_is_not_sentence_start():
+    """점자 ⠠⠤(dash, UEB 7.2)로 시작하는 단어는 새 문장이 아니다(영문 `boy. – she`와 같게)."""
+    from scraper.sentences import BRAILLE_START
+    assert not BRAILLE_START.match("⠠⠤")
+    assert BRAILLE_START.match("⠠⠞⠕") and BRAILLE_START.match("⠦⠠⠊⠋") and BRAILLE_START.match("⠼⠁")
+
+
+def test_braille_sentence_end_fixes():
+    """점자 문장 끝: 'Twas(⠄⠠) 시작, 더하기 ⠐⠖는 느낌표 아님, ⠠⠦(His)는 물음표 아님, 쌍점으로 끝나는 마지막 조각도 나눈다."""
+    from scraper.sentences import split_lines, _braille_end
+    assert _braille_end("⠇⠊⠣⠞⠲", "⠄⠠⠞⠺⠁⠎") == "."
+    assert _braille_end("⠠⠠⠉⠙⠼⠙⠐⠖", "⠰⠠⠞") is None
+    assert _braille_end("⠠⠦", "⠠⠝⠁⠊⠁⠙") is None
+    got = split_lines("They use it in a recipe. To make it follow these:", "⠠⠮⠽⠀⠥⠎⠑⠀⠭⠀⠔⠀⠁⠀⠗⠑⠉⠊⠏⠑⠲⠀⠠⠞⠕⠀⠍⠁⠅⠑⠀⠭⠀⠋⠕⠇⠇⠪⠀⠘⠮⠎⠒")
+    assert got[0] == ["They use it in a recipe.", "To make it follow these:"]

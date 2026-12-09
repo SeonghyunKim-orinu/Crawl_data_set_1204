@@ -1,8 +1,8 @@
-{"line": 1, "field": "print", "before": "$52\\ ◯\\ 7 \\times 8$", "after": "52\\ ◯\\ 7 × 8", "reason": "math_marks_removed"}
+{"line": 1, "field": "print", "before": "$52\\ ◯\\ 7 \\times 8$", "after": "52 ◯ 7 × 8", "reason": "math_marks_removed"}
 {"line": 2, "field": "print", "before": "$\\bigtriangleup xyz$", "after": "△xyz", "reason": "math_marks_removed"}
 {"line": 3, "field": "print", "before": "$4\\bigcirc 4=8$", "after": "4◯4=8", "reason": "math_marks_removed"}
 {"line": 4, "field": "print", "before": "$⬡=6$", "after": "⬡=6", "reason": "math_marks_removed"}
-{"line": 8, "field": "print", "before": "$4 + \\ \\ \\ \\ \\ \\ = \\ \\square$", "after": "4 + \\ \\ \\ \\ \\ \\ = \\ □", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$4 + \\ \\ \\ \\ \\ \\ = \\ \\square$", "after": "4 + = □", "reason": "math_marks_removed"}
 {"line": 9, "field": "print", "before": "$3\\frac{}{5}$", "after": "3\\frac{}{5}", "reason": "math_marks_removed"}
 {"line": 10, "field": "print", "before": "$3\\sqrt{}$", "after": "3\\sqrt{}", "reason": "math_marks_removed"}
 {"line": 12, "field": "print", "before": "$5\\frac{⬚}{2}=5.5$", "after": "5\\frac{⬚}{2}=5.5", "reason": "math_marks_removed"}

@@ -10,17 +10,17 @@
 | Nemeth | 2 | symbol | 379 | 61.7% | 0.9 | 1.0 |
 | Nemeth | 2 | text | 264 | 49.6% | 0.787 | 0.956 |
 | UEB_Advanced | 1 | text | 41 | 90.2% | 0.991 | 1.0 |
-| UEB_Advanced | 2 | latex | 275 | 35.3% | 0.797 | 0.868 |
-| UEB_Advanced | 2 | symbol | 283 | 35.0% | 0.765 | 0.818 |
+| UEB_Advanced | 2 | latex | 275 | 36.7% | 0.799 | 0.868 |
+| UEB_Advanced | 2 | symbol | 283 | 39.9% | 0.802 | 0.867 |
 | UEB_Advanced | 2 | text | 18 | 50.0% | 0.603 | 0.885 |
-| UEB_Foundation | 1 | text | 741 | 96.8% | 0.984 | 1.0 |
+| UEB_Foundation | 1 | text | 740 | 96.8% | 0.984 | 1.0 |
 | UEB_Foundation | 2 | latex | 90 | 61.1% | 0.883 | 1.0 |
 | UEB_Foundation | 2 | symbol | 96 | 72.9% | 0.967 | 1.0 |
-| UEB_Foundation | 2 | text | 710 | 95.5% | 0.985 | 1.0 |
-| UEB_Foundation_Assessments | 1 | text | 2808 | 100.0% | 1.0 | 1.0 |
+| UEB_Foundation | 2 | text | 709 | 95.5% | 0.985 | 1.0 |
+| UEB_Foundation_Assessments | 1 | text | 2858 | 100.0% | 1.0 | 1.0 |
 | UEB_Foundation_Assessments | 2 | latex | 2 | 0.0% | 0.952 | 0.952 |
 | UEB_Foundation_Assessments | 2 | symbol | 2 | 0.0% | 0.913 | 0.913 |
-| UEB_Foundation_Assessments | 2 | text | 3227 | 96.1% | 0.998 | 1.0 |
+| UEB_Foundation_Assessments | 2 | text | 3298 | 96.3% | 0.998 | 1.0 |
 
 ## grade 1 선별(기호 표기, 항목 수)
 
@@ -28,8 +28,8 @@
 |---|---|---|---|---|---|
 | Nemeth | 0 | 221 | 422 | 0 | 0 |
 | UEB_Advanced | 1 | 0 | 298 | 2 | 39 |
-| UEB_Foundation | 57 | 0 | 171 | 578 | 163 |
-| UEB_Foundation_Assessments | 614 | 0 | 81 | 2534 | 274 |
+| UEB_Foundation | 57 | 0 | 171 | 577 | 163 |
+| UEB_Foundation_Assessments | 630 | 0 | 86 | 2584 | 274 |
 
 ## 서체 태그 행
 

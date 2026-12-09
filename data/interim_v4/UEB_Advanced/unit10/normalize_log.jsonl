@@ -1,29 +1,29 @@
-{"line": 1, "field": "print", "before": "$Set\\ A = \\{ 1,\\ 2,\\ 3,\\ 4\\}$", "after": "Set\\ A = \\{ 1,\\ 2,\\ 3,\\ 4\\}", "reason": "math_marks_removed"}
-{"line": 2, "field": "print", "before": "$Set\\ B = \\{ 3,\\ 4,\\ 5\\}$", "after": "Set\\ B = \\{ 3,\\ 4,\\ 5\\}", "reason": "math_marks_removed"}
-{"line": 5, "field": "print", "before": "$A\\cap B=\\{3,4\\}$", "after": "A∩B=\\{3,4\\}", "reason": "math_marks_removed"}
-{"line": 6, "field": "print", "before": "$A\\cup B=\\{1,2,3,4,5\\}$", "after": "A∪B=\\{1,2,3,4,5\\}", "reason": "math_marks_removed"}
-{"line": 8, "field": "print", "before": "$B \\cup D = \\{\\ \\}$", "after": "B ∪ D = \\{\\ \\}", "reason": "math_marks_removed"}
-{"line": 9, "field": "print", "before": "$B \\cup D = \\ \\varnothing$", "after": "B ∪ D = \\ ∅", "reason": "math_marks_removed"}
+{"line": 1, "field": "print", "before": "$Set\\ A = \\{ 1,\\ 2,\\ 3,\\ 4\\}$", "after": "Set A = {1, 2, 3, 4}", "reason": "math_marks_removed"}
+{"line": 2, "field": "print", "before": "$Set\\ B = \\{ 3,\\ 4,\\ 5\\}$", "after": "Set B = {3, 4, 5}", "reason": "math_marks_removed"}
+{"line": 5, "field": "print", "before": "$A\\cap B=\\{3,4\\}$", "after": "A∩B={3,4}", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "$A\\cup B=\\{1,2,3,4,5\\}$", "after": "A∪B={1,2,3,4,5}", "reason": "math_marks_removed"}
+{"line": 8, "field": "print", "before": "$B \\cup D = \\{\\ \\}$", "after": "B ∪ D = { }", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$B \\cup D = \\ \\varnothing$", "after": "B ∪ D = ∅", "reason": "math_marks_removed"}
 {"line": 15, "field": "print", "before": "$\\because$", "after": "∵", "reason": "math_marks_removed"}
 {"line": 19, "field": "print", "before": "$C\\subset B$", "after": "C⊂B", "reason": "math_marks_removed"}
 {"line": 20, "field": "print", "before": "$A\\supset C$", "after": "A⊃C", "reason": "math_marks_removed"}
 {"line": 21, "field": "print", "before": "$5\\in B$", "after": "5∈B", "reason": "math_marks_removed"}
 {"line": 22, "field": "print", "before": "$4\\in A^{'}\\cap B^{'}$", "after": "4∈A′∩B′", "reason": "math_marks_removed"}
-{"line": 23, "field": "print", "before": "$\\{x|x<5\\}$", "after": "\\{x|x<5\\}", "reason": "math_marks_removed"}
+{"line": 23, "field": "print", "before": "$\\{x|x<5\\}$", "after": "{x|x<5}", "reason": "math_marks_removed"}
 {"line": 24, "field": "print", "before": "$a=b\\therefore b=a$", "after": "a=b∴b=a", "reason": "math_marks_removed"}
-{"line": 25, "field": "print", "before": "$\\Rightarrow a=c$ $(\\because a=b)$", "after": "\\Rightarrow a=c (∵a=b)", "reason": "math_marks_removed"}
+{"line": 25, "field": "print", "before": "$\\Rightarrow a=c$ $(\\because a=b)$", "after": "⇒a=c (∵a=b)", "reason": "math_marks_removed"}
 {"line": 26, "field": "print", "before": "$\\forall y\\in Y$", "after": "∀y∈Y", "reason": "math_marks_removed"}
 {"line": 27, "field": "print", "before": "$\\exists x:P(x)$", "after": "∃x:P(x)", "reason": "math_marks_removed"}
 {"line": 28, "field": "print", "before": "$4\\notin A$", "after": "4∉A", "reason": "math_marks_removed"}
 {"line": 29, "field": "print", "before": "$C\\neq 4$", "after": "C≠4", "reason": "math_marks_removed"}
-{"line": 31, "field": "print", "before": "$A\\backslash B=\\{a\\in A|a\\notin B\\}$", "after": "A\\B=\\{a∈A|a∉B\\}", "reason": "math_marks_removed"}
-{"line": 32, "field": "print", "before": "$\\frac{2}{5}\\mathbb{\\ \\notin \\ Z}$", "after": "\\frac{2}{5}\\mathbb{\\ ∉ \\ Z}", "reason": "math_marks_removed"}
-{"line": 33, "field": "print", "before": "$(a,\\ b)$", "after": "(a,\\ b)", "reason": "math_marks_removed"}
-{"line": 34, "field": "print", "before": "$\\lbrack 5,\\ \\infty)$", "after": "[5,\\ ∞)", "reason": "math_marks_removed"}
-{"line": 35, "field": "print", "before": "$( - \\infty,\\ a\\rbrack$", "after": "( - ∞,\\ a]", "reason": "math_marks_removed"}
-{"line": 36, "field": "print", "before": "$F = \\{ y^{2}:1\\ \\leq y\\ \\geq 10\\}$", "after": "F = \\{ y²:1\\ ≤ y\\ ≥ 10\\}", "reason": "math_marks_removed"}
+{"line": 31, "field": "print", "before": "$A\\backslash B=\\{a\\in A|a\\notin B\\}$", "after": "A\\B={a∈A|a∉B}", "reason": "math_marks_removed"}
+{"line": 32, "field": "print", "before": "$\\frac{2}{5}\\mathbb{\\ \\notin \\ Z}$", "after": "\\frac{2}{5}\\mathbb{ ∉ Z}", "reason": "math_marks_removed"}
+{"line": 33, "field": "print", "before": "$(a,\\ b)$", "after": "(a, b)", "reason": "math_marks_removed"}
+{"line": 34, "field": "print", "before": "$\\lbrack 5,\\ \\infty)$", "after": "[5, ∞)", "reason": "math_marks_removed"}
+{"line": 35, "field": "print", "before": "$( - \\infty,\\ a\\rbrack$", "after": "( - ∞, a]", "reason": "math_marks_removed"}
+{"line": 36, "field": "print", "before": "$F = \\{ y^{2}:1\\ \\leq y\\ \\geq 10\\}$", "after": "F = {y²:1 ≤ y ≥ 10}", "reason": "math_marks_removed"}
 {"line": 37, "field": "print", "before": "$7\\in D$", "after": "7∈D", "reason": "math_marks_removed"}
-{"line": 38, "field": "print", "before": "$\\{x|x>2\\}$", "after": "\\{x|x>2\\}", "reason": "math_marks_removed"}
+{"line": 38, "field": "print", "before": "$\\{x|x>2\\}$", "after": "{x|x>2}", "reason": "math_marks_removed"}
 {"line": 39, "field": "print", "before": "$12\\notin A$", "after": "12∉A", "reason": "math_marks_removed"}
 {"line": 40, "field": "print", "before": "$X\\cap Y=\\emptyset$", "after": "X∩Y=∅", "reason": "math_marks_removed"}
 {"line": 41, "field": "print", "before": "$x=y\\therefore y=x$", "after": "x=y∴y=x", "reason": "math_marks_removed"}

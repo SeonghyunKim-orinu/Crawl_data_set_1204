@@ -17,3 +17,7 @@
 - 소제목 `Cent ¢ ⠈⠉`, `At Sign @ ⠈⠁`, `Ampersand & ⠈⠯`, `Asterisk ⠐⠔`는 같은 페이지 표에서 이미 모은 쌍이라 다시 넣지 않는다.
 - `Dollar $ ⠈⠎`는 넣지 않는다: 통화 `$`는 LaTeX 표기의 수식 구분자와 글자가 같다(CLAUDE.md 3장 기호 이름표).
 - UEB 3.3의 dagger `†`·double dagger `‡`는 사이트 어디에도 없다.
+
+## 2026-12-09 지문 문장 제외(사용자 지시 "조금이라도 문제가 있으면 빼줘", 영문 부자연스러운 문장 검출)
+- /uebliterary/unit11reading 문장 `"We can buy ourselves two slices of pizza.` ↔ `⠦⠠⠺⠑⠀⠉⠀⠃⠥⠽⠀⠳⠗⠧⠎⠀⠞⠺⠕⠀⠎⠇⠊⠉⠑⠎⠀⠷⠀⠏⠊⠵⠵⠁⠲`을 뺀다(`--exclude`, 문장 하나만 `exclude_sentences`).
+- 근거: 여는 따옴표(영문 `"`, 점자 `⠦` UEB 7.6)만 있고 닫는 따옴표가 영문·점자 모두 없다. 다음 문장 `The cashier gave them back…`은 인용이 아니므로 인용이 이어지는 것도 아니다. 사이트 원문 오류라 고치지 않고 뺀다.
