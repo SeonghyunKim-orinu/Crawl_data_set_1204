@@ -11,6 +11,8 @@ Unit 10 Set Notation	A∩B=\{3,4\}	⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂
 Unit 10 Set Notation	$A\cap B=\{3,4\}$	⠠⠁⠨⠦⠠⠃⠀⠐⠶⠀⠸⠣⠼⠉⠂⠀⠼⠙⠸⠜	2
 Unit 10 Set Notation	A∪B=\{1,2,3,4,5\}	⠠⠁⠨⠖⠠⠃⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜	2
 Unit 10 Set Notation	$A\cup B=\{1,2,3,4,5\}$	⠠⠁⠨⠖⠠⠃⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠂⠀⠼⠑⠸⠜	2
+Unit 10 Set Notation	∅	⠈⠚	2
+Unit 10 Set Notation	$\emptyset$	⠈⠚	2
 Unit 10 Set Notation	B ∪ D = \{\ \}	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸⠜	2
 Unit 10 Set Notation	$B \cup D = \{\ \}$	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠸⠣⠬⠸⠜	2
 Unit 10 Set Notation	B ∪ D = \ ∅	⠠⠃⠨⠖⠠⠙⠀⠐⠶⠀⠈⠚	2
@@ -30,6 +32,7 @@ Unit 10 Set Notation	∀	⠘⠁	2
 Unit 10 Set Notation	$\forall$	⠘⠁	2
 Unit 10 Set Notation	∃	⠘⠢	2
 Unit 10 Set Notation	$\exists$	⠘⠢	2
+Unit 10 Set Notation	\	⠸⠡	1
 Unit 10 Set Notation	C⊂B	⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃	2
 Unit 10 Set Notation	$C\subset B$	⠰⠠⠉⠀⠘⠣⠀⠀⠰⠠⠃	2
 Unit 10 Set Notation	A⊃C	⠠⠁⠀⠘⠜⠀⠰⠠⠉	2
@@ -52,6 +55,7 @@ Unit 10 Set Notation	4∉A	⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁	2
 Unit 10 Set Notation	$4\notin A$	⠼⠙⠀⠘⠑⠈⠱⠀⠠⠁	2
 Unit 10 Set Notation	C≠4	⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙	2
 Unit 10 Set Notation	$C\neq 4$	⠰⠠⠉⠀⠐⠶⠈⠱⠀⠼⠙	2
+Unit 10 Set Notation	\	⠸⠡	1
 Unit 10 Set Notation	\frac{2}{5}\mathbb{\ ∉ \ Z}	⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵	2
 Unit 10 Set Notation	$\frac{2}{5}\mathbb{\ \notin \ Z}$	⠼⠃⠌⠑⠀⠘⠑⠈⠱⠀⠈⠆⠰⠠⠵	2
 Unit 10 Set Notation	(a,\ b)	⠐⠣⠁⠂⠀⠰⠃⠐⠜	2

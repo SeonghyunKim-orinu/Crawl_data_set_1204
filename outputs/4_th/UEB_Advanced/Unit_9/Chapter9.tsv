@@ -1,4 +1,8 @@
 ﻿Section	Print	Braille	Grade
+Unit 9 Functions	sin	⠎⠔	2
+Unit 9 Functions	sin	⠎⠊⠝	1
+Unit 9 Functions	cos	⠉⠕⠎	1
+Unit 9 Functions	tan	⠞⠁⠝	1
 Unit 9 Functions	\tan 61°=1.804	⠞⠁⠝⠼⠋⠁⠘⠚⠀⠐⠶⠀⠼⠁⠲⠓⠚⠙	2
 Unit 9 Functions	$\tan {61}^\circ=1.804$	⠞⠁⠝⠼⠋⠁⠘⠚⠀⠐⠶⠀⠼⠁⠲⠓⠚⠙	2
 Unit 9 Functions	\sin 39	⠎⠔⠼⠉⠊	2
@@ -21,6 +25,7 @@ Unit 9 Functions	\tanθ= \ \frac{\sinθ}{\cosθ}	⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰�
 Unit 9 Functions	$\tan\theta = \ \frac{\sin\theta}{\cos\theta}$	⠞⠁⠝⠨⠹⠀⠐⠶⠀⠰⠷⠎⠔⠨⠹⠨⠌⠉⠕⠎⠨⠹⠰⠾	2
 Unit 9 Functions	\lim_{θ\ → 0}{\cosθ}	⠰⠰⠇⠊⠍⠨⠢⠣⠨⠹⠳⠕⠼⠚⠜⠉⠕⠎⠨⠹	2
 Unit 9 Functions	$\lim_{\theta\ \rightarrow 0}{\cos\theta}$	⠰⠰⠇⠊⠍⠨⠢⠣⠨⠹⠳⠕⠼⠚⠜⠉⠕⠎⠨⠹	2
+Unit 9 Functions	log	⠇⠕⠛	1
 Unit 9 Functions	\log₂(50)	⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜	2
 Unit 9 Functions	$\log_{2}(50)$	⠇⠕⠛⠰⠢⠼⠃⠐⠣⠼⠑⠚⠐⠜	2
 Unit 9 Functions	\log₇36	⠇⠕⠛⠰⠢⠼⠛⠼⠉⠋	2
@@ -35,6 +40,7 @@ Unit 9 Functions	\log_{e}	⠇⠕⠛⠰⠢⠑	2
 Unit 9 Functions	$\log_{e}$	⠇⠕⠛⠰⠢⠑	2
 Unit 9 Functions	\log_{e}16 = \ln 16	⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋	2
 Unit 9 Functions	$\log_{e}16 = \ln 16$	⠇⠕⠛⠰⠢⠑⠼⠁⠋⠀⠐⠶⠀⠇⠝⠼⠁⠋	2
+Unit 9 Functions	!	⠖	1
 Unit 9 Functions	3! = 1*2*3 = 6	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋	2
 Unit 9 Functions	$3! = 1*2*3 = 6$	⠼⠉⠖⠀⠐⠶⠀⠼⠁⠐⠔⠼⠃⠐⠔⠼⠉⠀⠐⠶⠀⠼⠋	2
 Unit 9 Functions	n! = n(n - 1)	⠰⠝⠖⠀⠐⠶⠀⠝⠐⠣⠝⠐⠤⠼⠁⠐⠜	2

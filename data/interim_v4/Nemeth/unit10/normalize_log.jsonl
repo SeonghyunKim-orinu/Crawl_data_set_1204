@@ -1,1 +1,2 @@
-{"line": 10, "field": "braille", "before": "⠠⠉⠕⠍⠏⠜⠑⠀⠸⠩⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠋⠀⠠⠄⠞⠕⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠛ ⠸⠱⠲", "after": "⠠⠉⠕⠍⠏⠜⠑⠀⠸⠩⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠋⠀⠠⠄⠞⠕⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠛⠀⠸⠱⠲", "reason": "ascii_space_to_braille_space"}
+{"line": 11, "field": "braille", "before": "⠠⠉⠕⠍⠏⠜⠑⠀⠸⠩⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠋⠀⠠⠄⠞⠕⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠛ ⠸⠱⠲", "after": "⠠⠉⠕⠍⠏⠜⠑⠀⠸⠩⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠋⠀⠠⠄⠞⠕⠀⠇⠊⠝⠑⠀⠠⠑⠸⠰⠠⠛⠀⠸⠱⠲", "reason": "ascii_space_to_braille_space"}
+{"line": 12, "field": "print", "before": "$4x^{2}+5x^{2}$ are combined because the $x^{2}$'s = <b>like terms</b>", "after": "4x²+5x² are combined because the x²'s = <b>like terms</b>", "reason": "math_marks_removed"}

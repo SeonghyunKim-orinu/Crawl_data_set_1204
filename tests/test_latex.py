@@ -91,7 +91,9 @@ def test_html_scripts(html, expected):
 
 def test_html_script_rejects_other_chars():
     # 첨자 단어 안에 글자·숫자·π·첨자 말고 다른 것이 있으면 그 쌍은 쓰지 않는다(CLAUDE.md 3장 "HTML 첨자")
-    for html in ("<p>x-y<sup>2</sup></p>", "<p>Al(OH)<sub>3</sub></p>"):
+    # 괄호·연산 기호가 든 화학식·식은 받는다(③ A안, 사용자 결정 2026-12-09): Al(OH)₃
+    assert text(p_of("<p>Al(OH)<sub>3</sub></p>")) == "$Al(OH)_{3}$"
+    for html in ("<p>a/b<sup>2</sup></p>", "<p>x%y<sup>2</sup></p>"):
         with pytest.raises(ValueError):
             text(p_of(html))
 

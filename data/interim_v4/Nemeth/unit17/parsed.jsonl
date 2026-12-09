@@ -6,6 +6,7 @@
 {"section": "More Signs of Comparison", "print": "∶", "braille": "⠐⠂", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "∷", "braille": "⠰⠆", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "∴", "braille": "⠠⠡", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
+{"section": "More Signs of Comparison", "print": "35 __ $3^{3}$ (≤ or ≥)", "braille": "⠼⠒⠢⠀⠤⠤⠤⠤⠀⠼⠒⠘⠒⠀⠷⠐⠅⠱⠀⠕⠗⠀⠨⠂⠱⠾", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "q ≥ 25", "braille": "⠟⠀⠨⠂⠱⠀⠼⠆⠢", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "x∼y", "braille": "⠭⠀⠈⠱⠀⠽", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "$\\vartriangle DEF\\sim \\triangle MNO$", "braille": "⠫⠞⠀⠠⠙⠠⠑⠠⠋⠀⠈⠱⠀⠫⠞⠀⠠⠍⠠⠝⠠⠕", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
@@ -15,6 +16,7 @@
 {"section": "More Signs of Comparison", "print": "Ratio 5:4", "braille": "⠠⠗⠁⠞⠊⠕⠀⠼⠢⠀⠐⠂⠀⠼⠲", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "Ratio of dogs/cats is 3:2", "braille": "⠠⠗⠁⠞⠊⠕⠀⠷⠀⠙⠕⠛⠎⠸⠌⠉⠁⠞⠎⠀⠊⠎⠀⠸⠩⠀⠼⠒⠀⠐⠂⠀⠼⠆⠀⠸⠱", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "Mixture: 0.5:4 :: 3:?", "braille": "⠠⠍⠊⠭⠞⠥⠗⠑⠒⠀⠸⠩⠀⠼⠴⠨⠢⠀⠐⠂⠀⠼⠲⠀⠰⠆⠀⠼⠒⠀⠐⠂⠀⠿⠀⠸⠱", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
+{"section": "More Signs of Comparison", "print": "a=b ∴ $a^{2}=b^{2}$", "braille": "⠁⠀⠨⠅⠀⠃⠀⠠⠡⠀⠁⠘⠆⠀⠨⠅⠀⠃⠘⠆", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "E = F ∴ F = E", "braille": "⠠⠑⠀⠨⠅⠀⠠⠋⠀⠠⠡⠀⠠⠋⠀⠨⠅⠀⠠⠑", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "≠", "braille": "⠌⠨⠅", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "≯", "braille": "⠌⠨⠂", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
@@ -48,6 +50,7 @@
 {"section": "More Signs of Comparison", "print": "Five #10 bags = \\$25.", "braille": "⠠⠋⠊⠧⠑⠀⠸⠩⠀⠨⠼⠼⠂⠴⠀⠠⠄⠃⠁⠛⠎⠀⠨⠅⠀⠈⠎⠆⠢⠀⠸⠱⠲", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "Size of set; #{4,6,8} = 3", "braille": "⠠⠎⠊⠵⠑⠀⠷⠀⠎⠑⠞⠆⠀⠸⠩⠀⠨⠼⠨⠷⠲⠠⠀⠖⠠⠀⠦⠨⠾⠀⠨⠅⠀⠼⠒⠀⠸⠱", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "Calculate 2*2*2 = ?", "braille": "⠠⠉⠁⠇⠉⠥⠇⠁⠞⠑⠀⠸⠩⠀⠼⠆⠈⠼⠼⠆⠈⠼⠼⠆⠀⠨⠅⠀⠿⠀⠸⠱", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
+{"section": "More Signs of Comparison", "print": "@", "braille": "⠈⠁", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "4 boxes @ 27¢ = \\$1.08.", "braille": "⠼⠲⠀⠃⠕⠭⠑⠎⠀⠈⠁⠀⠼⠆⠶⠈⠉⠀⠨⠅⠀⠈⠎⠂⠨⠴⠦⠸⠲", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "More Signs of Comparison", "print": "15# (@ \\$10)", "braille": "⠼⠂⠢⠨⠼⠀⠷⠈⠁⠀⠈⠎⠂⠴⠾", "source_url": "/nemeth/unit17a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 17 – More Signs of Comparison and Operation, and Other Special Symbols Practice", "print": "x ≤ 15 or x ≥ 20", "braille": "⠭⠀⠐⠅⠱⠀⠼⠂⠢⠀⠕⠗⠀⠭⠀⠨⠂⠱⠀⠼⠆⠴", "source_url": "/nemeth/practice/17", "type": "practice", "site_grade": 2}

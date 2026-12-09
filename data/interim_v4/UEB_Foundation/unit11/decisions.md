@@ -11,3 +11,9 @@
 - 사용자 요청: Foundation 5b First Two Letters 표가 수집되지 않았으니 추가하고, 같은 유형의 빠진 표도 확인해 수집한다.
 - analyze 옵션 추가: `--word-table /uebliterary/unit11b#0` (기존 옵션 `--sentence-table`·`--exclude`·`--word-table`은 plan.json 그대로 유지)
 - 근거: 표가 실제 단어와 사이트 점자를 직접 짝지어 보여 준다(0장). shortform UEB 10.9, 초성 축약 UEB 10.5, wordsign UEB 10.1~10.3.
+
+## 2026-12-09 기호 소제목 수집(사용자 요청: "Unit 11과 UEB 규정 3.1-3.3을 확인해서 누락된 기호가 있으면 이를 같이 수집해줘")
+- /uebliterary/unit11a 소제목 `Dash – ⠠⠤`, `Bullet ⠸⠲`을 쌍으로 더한다(UEB 7.2 dash, 3.x bullet). Bullet은 같은 페이지 예시 `• first` ↔ `⠸⠲⠀⠋⠌`가 `•`임을 보여 준다.
+- 소제목 `Cent ¢ ⠈⠉`, `At Sign @ ⠈⠁`, `Ampersand & ⠈⠯`, `Asterisk ⠐⠔`는 같은 페이지 표에서 이미 모은 쌍이라 다시 넣지 않는다.
+- `Dollar $ ⠈⠎`는 넣지 않는다: 통화 `$`는 LaTeX 표기의 수식 구분자와 글자가 같다(CLAUDE.md 3장 기호 이름표).
+- UEB 3.3의 dagger `†`·double dagger `‡`는 사이트 어디에도 없다.

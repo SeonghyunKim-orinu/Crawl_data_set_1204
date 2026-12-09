@@ -30,14 +30,27 @@ def content_of(html: str) -> Tag:
 SCRIPT_WORD = re.compile(r"(?:[A-Za-z0-9π+]|\x01[A-Za-z0-9π+\-−]+\x02|\x03[A-Za-z0-9π+\-−]+\x04)+")
 
 
+# 2026-12-09 사용자 결정(③ A안): 첨자 단어 안의 괄호·연산 기호·화살표도 수식으로 받는다(Al(OH)₃, 2H₂+O₂→, a²=b²)
+SCRIPT_WORD_WIDE = re.compile(r"(?:[A-Za-z0-9π+\-−=()→°]|\x01[A-Za-z0-9π+\-−()]+\x02|\x03[A-Za-z0-9π+\-−()]+\x04)+")
+
+
 def _script_word(word: str) -> str:
-    """첨자 표지가 든 단어 하나를 $…$ 하나로 바꾼다. 끝 문장부호는 수식 밖에 둔다."""
+    """첨자 표지가 든 단어 하나를 $…$ 하나로 바꾼다. 끝 문장부호·소유격 's, 짝 없는 바깥 괄호는 수식 밖에 둔다."""
     core = word.rstrip(".,;:!?")
-    if not SCRIPT_WORD.fullmatch(core):
+    suffix = word[len(core):]
+    m = re.search(r"['’]s$", core)
+    if m:
+        core, suffix = core[:m.start()], core[m.start():] + suffix  # x²'s(문장 속 복수) → $x^{2}$'s
+    prefix = ""
+    while core.startswith("(") and core.count("(") > core.count(")"):
+        prefix, core = prefix + "(", core[1:]       # (5 x 4²) 의 여는 괄호는 앞 낱말 몫이다
+    while core.endswith(")") and core.count(")") > core.count("("):
+        core, suffix = core[:-1], ")" + suffix      # 4²) 의 닫는 괄호
+    if not SCRIPT_WORD_WIDE.fullmatch(core):
         raise ValueError(f"첨자 단어에 다른 문자가 있음: {word!r}")
     tex = re.sub(r"\x01(.*?)\x02", r"_{\1}", core)
-    tex = re.sub(r"\x03(.*?)\x04", r"^{\1}", tex).replace("π", r"\pi ")
-    return f"${tex.strip()}$" + word[len(core):]
+    tex = re.sub(r"\x03(.*?)\x04", r"^{\1}", tex).replace("π", r"\pi ").replace("→", r"\rightarrow ").replace("−", "-")
+    return prefix + f"${tex.strip()}$" + suffix
 
 
 def text(el: Tag) -> str:
@@ -64,7 +77,8 @@ def text(el: Tag) -> str:
             t.replace_with(s)  # 첨자 안이 기호뿐(®, ™)이면 마찬가지로 평문으로 합친다
         else:
             a, b = ("\x01", "\x02") if t.name == "sub" else ("\x03", "\x04")
-            t.replace_with(f"{a}{s}{b}")
+            # 첨자 안 끝의 공백(H<sup>+ </sup>→)은 화면에서 첨자 뒤 띄어쓰기다. 지우면 다음 글자와 붙는다
+            t.replace_with(f"{a}{s}{b}" + (" " if t.get_text()[-1:].isspace() else ""))
     return " ".join(_script_word(w) if re.search("[\x01\x03]", w) else w for w in _text(el).split(" "))
 
 
@@ -302,6 +316,7 @@ def expected_count(content: Tag, page_type: str, word_tables=False, sentence_tab
         n += sum(len(_extra_table_rows(t)) for t in content.select("table.brailletable") if not _table_pairs(t))
         para = _paragraph_pairs(content)
         n += sum(1 for p in content.find_all("p") if id(p) not in para and symbol_name_paragraph(p))
+        n += len(_heading_pairs(content))
         return n
     if page_type == "practice":
         return len(_translate_labels(content))
@@ -468,12 +483,45 @@ def _paragraph_pairs(content: Tag) -> dict[int, tuple[str, str]]:
             eng = pages_text_safe(prev) if prev is not None and prev.name == "p" and not prev.select(".braille") else ""
             if len(run) > 3 or not re.search(r"[a-z]{2,}", re.sub(r"(?<!\\)\$.*?(?<!\\)\$", "", eng)):
                 continue
+            if (split := _passage_split(prev, run)) is not None:
+                pairs.update(split)  # 서체 구절 + 나머지 글(Foundation 13a 인용문 + 저자 이름)
+                continue
             # 줄 끝에 이미 점자 공백이 있으면 이음 공백과 겹쳐 ⠀⠀가 된다(7b `⠕⠗⠀` + `⠏⠻⠓`). 줄 사이는 공백 하나다
             braille = "⠀".join(text(x).strip("⠀") for x in run)
         print_text = _check_pair(prev, braille)
         if print_text:
             pairs[id(p)] = (print_text, braille)
     return pairs
+
+
+PASSAGE_TAGS = {"em": "⠨", "i": "⠨", "strong": "⠘", "b": "⠘", "u": "⠸"}
+
+
+def _passage_split(prev, run: list) -> dict[int, tuple[str, str]] | None:
+    """영문 <p>가 '서체 태그 하나 + 나머지 글'이고 점자가 두 줄이며 첫 줄이 그 서체의 구절 전체
+    (구절 기호 `⠨⠶` … 종료 기호 `⠨⠄`, UEB 9.4)이면 서체 부분 ↔ 첫 줄, 나머지 글 ↔ 둘째 줄의 두 쌍(사용자 결정 2026-12-09,
+    Foundation 13a `<em>Love the life you live. …</em> Bob Marley`). 두 쌍 모두 본문 쌍 규칙을 통과할 때만 쓴다."""
+    if len(run) != 2 or prev is None or prev.name != "p" or prev.select(".braille"):
+        return None
+    kids = [k for k in prev.children if not (isinstance(k, str) and not k.strip())]
+    if len(kids) != 2 or not isinstance(kids[0], Tag) or kids[0].name not in PASSAGE_TAGS or isinstance(kids[1], Tag):
+        return None
+    first, second = text(run[0]).strip("⠀"), text(run[1]).strip("⠀")
+    mark = PASSAGE_TAGS[kids[0].name]
+    if not (first.startswith(mark + "⠶") and first.endswith(mark + "⠄")):
+        return None
+    holders = []
+    for part in (kids[0], kids[1]):
+        h = BeautifulSoup("<p></p>", "lxml").p
+        h.append(copy.copy(part))
+        holders.append(h)
+    out = {}
+    for h, el, b in zip(holders, run, (first, second)):
+        print_text = _check_pair(h, b)
+        if not print_text:
+            return None
+        out[id(el)] = (print_text, b)
+    return out
 
 
 def _check_pair(prev, braille: str) -> str | None:
@@ -586,7 +634,8 @@ TEX_RELATIONS = re.compile(r"[=<>\s]|\\ |\\(?:leq?|geq?|neq?|approx|equiv|cong|s
 def _single_math_mismatch(print_text: str, braille: str) -> bool:
     """영문이 `$…$` 수식 하나뿐이고 TeX에 공백·관계 기호가 없는데 점자가 두 단어 이상이면 True(M27, x̄ ↔ x̄ is the mean of x)."""
     m = re.fullmatch(r"\$([^$]+)\$", print_text.strip())
-    return bool(m) and not TEX_RELATIONS.search(m.group(1)) and len(words(braille)) != 1
+    # Nemeth 전환 기호(⠸⠩ … ⠸⠱)는 영문에 대응하는 글자가 없으므로 세지 않는다(Nemeth 20 Al(OH)₃ ↔ ⠸⠩⠀⠠⠁⠇⠷…⠀⠸⠱)
+    return bool(m) and not TEX_RELATIONS.search(m.group(1)) and len([w for w in words(braille) if not _is_nemeth_switch(w)]) != 1
 
 
 def _braille_has_extra_words(print_text: str, braille: str) -> bool:
@@ -596,7 +645,9 @@ def _braille_has_extra_words(print_text: str, braille: str) -> bool:
     # 수식 안의 대문자도 영문 대문자로 센다(TeX 명령 이름만 뺀다). 빼고 보면 Set A, H₂O의 대문자를 놓친다(M35)
     if not skipped or re.search(r"[A-Z]", re.sub(r"\\[A-Za-z]+", "", print_text)):
         return False
-    return any(re.fullmatch(r"⠠[⠁-⠿]{2,}[⠲⠂⠆⠒⠖⠦]?", w) and not w.startswith("⠠⠠") for w in words(braille))
+    # ⠠⠄⠸·⠠⠄⠨는 두 단어 이상의 Nemeth 굵게·기울임 여는 기호다(Nemeth 2022 2장 표 "Typeform Indicators for Words"). 대문자 단어가 아니다
+    return any(re.fullmatch(r"⠠[⠁-⠿]{2,}[⠲⠂⠆⠒⠖⠦]?", w) and not w.startswith("⠠⠠") and not w.startswith("⠠⠄")
+               for w in words(braille))
 
 
 CONJUNCTIONS = {"or": "⠕⠗", "and": "⠯"}
@@ -627,10 +678,11 @@ def _untagged_before_math(el: Tag) -> bool:
 
 # 서체 기호(UEB 굵게 ⠘, 기울임 ⠨, 밑줄 ⠸ + 글자 ⠆/단어 ⠂/구절 ⠶). 영문 표시 <b> <i> <u>(U13)
 # Nemeth 서체 기호: 굵게 ⠸⠰(글자)·⠸⠼(숫자), 기울임 ⠨⠰·⠨⠼(M36)
-TYPEFORM = re.compile("[⠘⠨⠸][⠆⠂⠶]|[⠸⠨][⠰⠼]")
+TYPEFORM = re.compile("[⠘⠨⠸][⠆⠂⠶]|[⠸⠨][⠰⠼]|⠠⠄[⠸⠨]")
 NEMETH_TYPEFORM = re.compile("[⠸⠨][⠰⠼]")
-TYPEFORM_TAGS = {"strong": ("b", "⠘[⠆⠂⠶]|⠸[⠰⠼]"), "b": ("b", "⠘[⠆⠂⠶]|⠸[⠰⠼]"),
-                 "em": ("i", "⠨[⠆⠂⠶⠰⠼]"), "i": ("i", "⠨[⠆⠂⠶⠰⠼]"), "u": ("u", "⠸[⠆⠂⠶]")}
+# Nemeth 두 단어 이상 굵게 ⠠⠄⠸ … ⠸⠠⠄, 기울임 ⠠⠄⠨ … ⠨⠠⠄(Nemeth 2022 2장, 2026-12-09 Nemeth 10 `<b>like terms</b>`)
+TYPEFORM_TAGS = {"strong": ("b", "⠘[⠆⠂⠶]|⠸[⠰⠼]|⠠⠄⠸"), "b": ("b", "⠘[⠆⠂⠶]|⠸[⠰⠼]|⠠⠄⠸"),
+                 "em": ("i", "⠨[⠆⠂⠶⠰⠼]|⠠⠄⠨"), "i": ("i", "⠨[⠆⠂⠶⠰⠼]|⠠⠄⠨"), "u": ("u", "⠸[⠆⠂⠶]")}
 
 
 def _lost_underline(el: Tag, braille: str) -> bool:
@@ -973,9 +1025,52 @@ def _is_greek(ch: str) -> bool:
     return len(ch) == 1 and "Ͱ" <= ch <= "Ͽ"
 
 
-def _symbol_of(cell: str) -> str | None:
+# ---- 2026-12-09 사용자 결정(⑤ A안): 기호 이름표에서 빠졌던 칸 ----
+# ⑤-1 함수 이름 칸 `sine, sin`: 사이트가 칸에 적은 약어(UEB 11 기술 지침·Nemeth 함수 이름은 약어 그대로 적는다)
+FUNCTION_ABBRS = {"sin", "cos", "tan", "log", "ln", "sec", "csc", "cot"}
+# ⑤-2 그리스 문자 이름(Nemeth 9b). 점자가 소문자(⠨⠁, 대문자는 ⠠⠨⠁)이므로 소문자 문자로 적는다
+GREEK_NAMES = dict(zip(
+    "alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon phi chi psi omega".split(),
+    "αβγδεζηθικλμνξοπρστυφχψω"))
+# ⑤-4 도형 이름: 표준 문자와 표준 LaTeX 명령이 모두 있는 것만. 점자가 도형 기호 ⠫로 시작하는 완전한 기호일 때만 쓴다
+SHAPE_NAMES = {"square": "□", "circle": "◯", "triangle": "△", "angle": "∠"}
+# ⑤-3 사이트가 이름과 함께 문자를 보여 준 칸 중 기존 형태(`Period (.)`)에 맞지 않는 것
+SHOWN_SYMBOL = [
+    re.compile(r".*\bEmpty Set\s+(∅|\{ \})"),                     # Null - Empty Set ∅, No elements - Empty Set { }
+    re.compile(r"(?:@ symbol|\"?At sign\"?\s*(@))"),               # @ symbol, "At sign" @
+    re.compile(r"[A-Za-z' ]+\s+([\U0001D400-\U0001D7FF])"),       # Euler's Number 𝑒, Imaginary Number 𝒾(수학 글자 그대로)
+    re.compile(r"[A-Za-z]+\s+([!])\s+\([a-z ]+\)"),               # Factorial ! (product of integers)
+    re.compile(r"[A-Za-z]+\s+\([a-z ]+\)\s*\$([*])\$"),          # Asterisk (star product) $*$
+    re.compile(r"Absolute Value\s+(\|[a-z]\|)"),                  # Absolute Value |x|
+    re.compile(r"(?:[A-Za-z]+\s+\()?backslash\)?\s*(\\)?", re.I),  # Drop (backslash) \, Backslash
+    re.compile(r"Division; Divide-by \((÷)\)"),                   # Division; Divide-by (÷)
+]
+
+
+def _shown_symbol(c: str) -> str | None:
+    for pat in SHOWN_SYMBOL:
+        m = pat.fullmatch(c)
+        if m:
+            got = next((g for g in m.groups() if g), None)
+            if got is None:
+                got = "@" if "@" in c else "\\" if "backslash" in c.lower() else None
+            return got
+    return None
+
+
+def _symbol_of(cell: str, braille: str = "") -> str | None:
     """기호 이름표의 이름 칸 → 영문 문자. 정할 수 없으면 None."""
     c = cell.strip()
+    fn = re.fullmatch(r"[A-Za-z]+,\s*([a-z]{2,3})", c)
+    if fn and fn.group(1) in FUNCTION_ABBRS:
+        return fn.group(1)
+    if c.lower() in GREEK_NAMES and braille.startswith("⠨"):
+        return GREEK_NAMES[c.lower()]
+    if c.lower() in SHAPE_NAMES and braille.startswith("⠫"):
+        return SHAPE_NAMES[c.lower()]
+    shown = _shown_symbol(c)
+    if shown:
+        return shown
     if _is_greek(c):
         return c  # 그리스 문자 칸은 그 자체가 영문(인쇄) 글자다(UEB_Advanced 6 α ↔ ⠨⠁)
     if _NOT_SYMBOL_NAME.search(c):
@@ -1021,7 +1116,7 @@ def symbol_name_pairs(table: Tag) -> list[tuple[str, str]]:
     for row in rows:
         for a, b in zip(row, row[1:]):
             if a and b and not _is_braille_cell(a) and _is_braille_cell(b):
-                sym = _symbol_of(a)
+                sym = _symbol_of(a, b)
                 if sym:
                     pairs.append((sym, b.strip("⠀ ")))
     if _header_word_pairs(rows) is not None:
@@ -1031,7 +1126,7 @@ def symbol_name_pairs(table: Tag) -> list[tuple[str, str]]:
     except ValueError:
         vertical = []
     for a, b in vertical:
-        sym = _symbol_of(a)
+        sym = _symbol_of(a, b)
         if sym:
             pairs.append((sym, b.strip("⠀ ")))
     seen = {}
@@ -1057,6 +1152,30 @@ def symbol_name_paragraph(p: Tag) -> tuple[str, str] | None:
 
 
 # 설명 표의 칸 이름(Foundation 3b Example): 앞에 붙는 지시자 칸과 뒤에 붙는 문장부호 칸
+SYMBOL_HEADING = re.compile(r"(.+?)\s+([⠀-⣿]+)")
+
+
+def _heading_pairs(content: Tag) -> dict[int, tuple[str, str]]:
+    """'이름 문자 점자' 소제목(Foundation 11a `Dash – ⠠⠤`, UEB 3.1~3.3·7.2, 사용자 요청 2026-12-09)의 (문자, 점자).
+    같은 페이지 표에서 이미 모은 쌍(¢ & @ *)은 다시 넣지 않는다. 이름만 있는 `Bullet ⠸⠲`은 같은 페이지 예시가
+    `• first` ↔ `⠸⠲⠀⠋⠌`처럼 그 점자를 • 로 보여 줄 때만 • 로 적는다."""
+    table_pairs = {pr for t in content.select("table.brailletable") for pr in _extra_table_rows(t)}
+    para = list(_paragraph_pairs(content).values())
+    out = {}
+    for h in content.find_all(["h2", "h3", "h4"]):
+        m = SYMBOL_HEADING.fullmatch(pages_text_safe(h))
+        if not m:
+            continue
+        name, braille = m.group(1).strip(), m.group(2)
+        sym = _symbol_of(name, braille)
+        if sym is None and name.lower() == "bullet" and any(
+                pt.startswith("• ") and bt.startswith(braille + "⠀") for pt, bt in para):
+            sym = "•"
+        if sym and (sym, braille) not in table_pairs:
+            out[id(h)] = (sym, braille)
+    return out
+
+
 ANNOTATION_PREFIX = {"cap.", "cap. word"}                 # 대문자 기호는 다음 글자 앞에 띄지 않고 붙는다(UEB Section 8)
 ANNOTATION_SUFFIX = {"excl. pt.", "?", ".", "!", ","}     # 문장부호는 앞 단어에 붙는다(UEB Section 7)
 
@@ -1149,7 +1268,11 @@ def extract_lesson(content: Tag, word_tables=False, sentence_tables: tuple = ())
     para = _paragraph_pairs(content)
     rows = []
     tables = content.select("table.brailletable")
-    for el in content.find_all(["p", "table"]):
+    heads = _heading_pairs(content)
+    for el in content.find_all(["p", "table", "h2", "h3", "h4"]):
+        if id(el) in heads:
+            rows.append(heads[id(el)])  # 기호 소제목(사용자 요청 2026-12-09)
+            continue
         if el.name == "table" and "brailletable" in el.get("class", []):
             cells = _table_pairs(el)
             if not cells:

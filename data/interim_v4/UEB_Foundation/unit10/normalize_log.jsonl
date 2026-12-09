@@ -1,5 +1,5 @@
-{"line": 8, "field": "print", "before": "$5=\\frac{X}{2}$", "after": "5=\\frac{X}{2}", "reason": "math_marks_removed"}
-{"line": 9, "field": "print", "before": "$\\frac{a+b}{c}$", "after": "\\frac{a+b}{c}", "reason": "math_marks_removed"}
-{"line": 10, "field": "print", "before": "$\\sqrt{16}$", "after": "\\sqrt{16}", "reason": "math_marks_removed"}
-{"line": 11, "field": "print", "before": "$-\\sqrt{25}$", "after": "-\\sqrt{25}", "reason": "math_marks_removed"}
-{"line": 12, "field": "print", "before": "$2\\sqrt{25}$", "after": "2\\sqrt{25}", "reason": "math_marks_removed"}
+{"line": 9, "field": "print", "before": "$5=\\frac{X}{2}$", "after": "5=\\frac{X}{2}", "reason": "math_marks_removed"}
+{"line": 10, "field": "print", "before": "$\\frac{a+b}{c}$", "after": "\\frac{a+b}{c}", "reason": "math_marks_removed"}
+{"line": 11, "field": "print", "before": "$\\sqrt{16}$", "after": "\\sqrt{16}", "reason": "math_marks_removed"}
+{"line": 12, "field": "print", "before": "$-\\sqrt{25}$", "after": "-\\sqrt{25}", "reason": "math_marks_removed"}
+{"line": 13, "field": "print", "before": "$2\\sqrt{25}$", "after": "2\\sqrt{25}", "reason": "math_marks_removed"}

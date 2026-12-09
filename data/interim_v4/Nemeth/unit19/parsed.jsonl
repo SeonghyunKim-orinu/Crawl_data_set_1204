@@ -1,3 +1,6 @@
+{"section": "Unit 19 More Functions", "print": "sin", "braille": "⠎⠊⠝", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "cos", "braille": "⠉⠕⠎", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "tan", "braille": "⠞⠁⠝", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "tan 61° = 1.804", "braille": "⠞⠁⠝⠀⠼⠖⠂⠘⠨⠡⠀⠨⠅⠀⠼⠂⠨⠦⠴⠲", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "sin 30° cos 45°", "braille": "⠎⠊⠝⠀⠼⠒⠴⠘⠨⠡⠉⠕⠎⠀⠼⠲⠢⠘⠨⠡", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "$y = 3\\cos 2x$", "braille": "⠽⠀⠨⠅⠀⠼⠒⠉⠕⠎⠀⠼⠆⠭", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
@@ -7,6 +10,10 @@
 {"section": "Unit 19 More Functions", "print": "Find the value of cos(60°).", "braille": "⠠⠋⠔⠙⠀⠮⠀⠧⠁⠇⠥⠑⠀⠷⠀⠸⠩⠀⠉⠕⠎⠀⠷⠖⠴⠘⠨⠡⠐⠾⠀⠸⠱⠲", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "$\\theta\\, = \\, 30{^\\circ}\\,\\therefore\\,\\sin\\theta\\, = \\,\\frac{1}{2}$", "braille": "⠨⠹⠀⠨⠅⠀⠼⠒⠴⠘⠨⠡⠀⠠⠡⠀⠎⠊⠝⠀⠨⠹⠀⠨⠅⠀⠹⠂⠌⠆⠼", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "$\\frac{1}{cos}$", "braille": "⠹⠂⠌⠉⠕⠎⠼", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "log", "braille": "⠇⠕⠛", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "!", "braille": "⠯", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "|x|", "braille": "⠳⠭⠳", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "$2^{4}$ = 16", "braille": "⠼⠆⠘⠲⠀⠨⠅⠀⠼⠂⠖", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "$Log_{2}$ 16 = 4", "braille": "⠇⠕⠛⠆⠀⠼⠂⠖⠀⠨⠅⠀⠼⠲", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "4! = 1*2*3*4 = 24", "braille": "⠼⠲⠯⠀⠨⠅⠀⠼⠂⠈⠼⠼⠆⠈⠼⠼⠒⠈⠼⠼⠲⠀⠨⠅⠀⠼⠆⠲", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "6! = 720", "braille": "⠼⠖⠯⠀⠨⠅⠀⠼⠶⠆⠴", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
@@ -15,6 +22,8 @@
 {"section": "Unit 19 More Functions", "print": "$\\left| x \\right|=\\left| -x \\right|$", "braille": "⠸⠩⠀⠳⠭⠳⠀⠨⠅⠀⠳⠤⠭⠳⠀⠸⠱", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "Is it true that: -|-5| = -(5) = -5?", "braille": "⠠⠊⠎⠀⠭⠀⠞⠗⠥⠑⠀⠞⠒⠀⠸⠩⠀⠤⠳⠤⠢⠳⠀⠨⠅⠀⠤⠷⠢⠾⠀⠨⠅⠀⠤⠼⠢⠀⠸⠱⠦", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "π", "braille": "⠨⠏", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "𝑒", "braille": "⠈⠑", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 19 More Functions", "print": "𝒾", "braille": "⠊", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "∞", "braille": "⠠⠿", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "π = 3.14159265 …", "braille": "⠨⠏⠀⠨⠅⠀⠼⠒⠨⠂⠲⠂⠢⠔⠆⠖⠢⠀⠄⠄⠄", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 19 More Functions", "print": "𝑒 = 2.7182 …", "braille": "⠈⠑⠀⠨⠅⠀⠼⠆⠨⠶⠂⠦⠆⠀⠄⠄⠄", "source_url": "/nemeth/unit19a", "type": "lesson", "site_grade": 2}

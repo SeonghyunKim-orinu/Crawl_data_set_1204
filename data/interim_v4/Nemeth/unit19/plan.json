@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "Unit 19 More Functions",
       "site_grade": 2,
-      "expected_count": 22,
+      "expected_count": 31,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=22, uncontracted표시=False",
-      "notes": "단어 수가 맞지 않아 제외 3건: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '2\\x034\\x04=' / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '2\\x034\\x04=' / 단일 수식 쌍 제외(점자가 여러 단어): '$\\\\frac{\\\\sin\\\\theta}{\\\\cos\\\\theta}$'↔⠠⠉⠁⠇⠉⠥⠇⠁⠞⠑⠀⠸⠩⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼⠀"
+      "notes": "단어 수가 맞지 않아 제외 1건: 단일 수식 쌍 제외(점자가 여러 단어): '$\\\\frac{\\\\sin\\\\theta}{\\\\cos\\\\theta}$'↔⠠⠉⠁⠇⠉⠥⠇⠁⠞⠑⠀⠸⠩⠀⠹⠎⠊⠝⠀⠨⠹⠌⠉⠕⠎⠀⠨⠹⠼⠀"
     },
     {
       "order": 2,

@@ -187,3 +187,42 @@ def test_open_close_bracket_table_20261209():
     got = pages.extract_lesson(content)
     for pair in [("(", "⠐⠣"), (")", "⠐⠜"), ("[", "⠨⠣"), ("]", "⠨⠜"), ("{", "⠸⠣"), ("}", "⠸⠜"), ("‹", "⠈⠣"), ("›", "⠈⠜")]:
         assert pair in got
+
+
+def _lesson(url):
+    return pages.extract_lesson(BeautifulSoup(paths.load(url), "lxml").select_one("#content"))
+
+
+def test_symbol_names_function_greek_shape_20261209():
+    # ⑤ 기호 이름표: 함수 약어, 그리스 문자 이름, 도형 이름, 사이트가 보여 준 문자(사용자 결정 2026-12-09)
+    got = _lesson("/uebadvanced/unit9")
+    assert ("sin", "⠎⠔") in got and ("log", "⠇⠕⠛") in got
+    got = _lesson("/nemeth/unit9b")
+    assert ("λ", "⠨⠇") in got and ("ψ", "⠨⠽") in got
+    got = _lesson("/nemeth/unit14a")
+    assert ("◯", "⠫⠉") in got and ("∠", "⠫⠪") in got
+    got = _lesson("/uebliterary/unit16a")
+    assert ("△", "⠫⠼⠉") in got
+    assert ("@", "⠈⠁") in _lesson("/nemeth/unit17a")
+
+
+def test_symbol_headings_unit11_20261209():
+    # Foundation 11a 기호 소제목(UEB 3.1~3.3, 7.2): 표에 없는 Dash·Bullet만 더한다(사용자 요청 2026-12-09)
+    got = _lesson("/uebliterary/unit11a")
+    assert ("–", "⠠⠤") in got and ("•", "⠸⠲") in got
+    assert got.count(("¢", "⠈⠉")) == 1  # 표와 겹치는 소제목은 다시 넣지 않는다
+    assert not any(p.startswith("$") for p, b in got if b == "⠈⠎")  # 통화 $ 제외(LaTeX 구분자와 충돌)
+
+
+def test_html_superscript_keeps_space_20261209():
+    # ③ HTML 첨자 낱말: 화면 띄어쓰기 그대로(`X<sup>2 </sup>+ Y`)
+    got = _lesson("/nemeth/unit11a")
+    assert any(p.startswith("$X^{2}$ + $Y^{2}$") for p, b in got)
+
+
+def test_typeform_passage_split_from_author_20261209():
+    # Foundation 13a: 서체 구절(⠨⠶ … ⠨⠄, UEB 9.4) 줄과 저자 줄을 따로 짝짓는다(사용자 결정 2026-12-09)
+    got = _lesson("/uebliterary/unit13a")
+    assert ("<i>Love the life you live. Live the life you love.</i>",
+            "⠨⠶⠠⠇⠕⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠊⠧⠑⠲⠀⠠⠇⠊⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠕⠧⠑⠲⠨⠄") in got
+    assert ("Bob Marley", "⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽") in got  # 사이트 오류(UEB 8.3.1)라 plan의 --exclude로 뺀다

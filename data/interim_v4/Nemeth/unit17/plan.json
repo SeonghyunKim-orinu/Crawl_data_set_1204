@@ -9,12 +9,12 @@
       "type": "lesson",
       "section": "More Signs of Comparison",
       "site_grade": 2,
-      "expected_count": 52,
+      "expected_count": 55,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=37, uncontracted표시=False",
-      "notes": "단어 수가 맞지 않아 제외 4건: 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: '3\\x033\\x04(≤' / 'a:b :: c:d'↔⠁⠀⠐⠂⠀⠃⠀⠰⠆⠀⠉⠀⠐⠂⠀⠙ / 규칙 밖 수식: 첨자 단어에 다른 문자가 있음: 'a\\x032\\x04=b\\x032\\x04' / '3 - -4'↔⠼⠒⠤⠐⠤⠲; h1이 비어 있어 목차 제목을 Section으로 사용"
+      "notes": "단어 수가 맞지 않아 제외 2건: 'a:b :: c:d'↔⠁⠀⠐⠂⠀⠃⠀⠰⠆⠀⠉⠀⠐⠂⠀⠙ / '3 - -4'↔⠼⠒⠤⠐⠤⠲; h1이 비어 있어 목차 제목을 Section으로 사용"
     },
     {
       "order": 2,

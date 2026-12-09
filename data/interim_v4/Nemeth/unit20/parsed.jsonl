@@ -11,12 +11,18 @@
 {"section": "Unit 20 Chemistry", "print": "Sugar: $C_{6}H_{12}O_{6}$", "braille": "⠠⠎⠥⠛⠜⠒⠀⠸⠩⠀⠠⠉⠖⠠⠓⠂⠆⠠⠕⠖", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 20 Chemistry", "print": "$Fe^{2+}+e^{1-}$", "braille": "⠠⠋⠑⠘⠆⠬⠐⠬⠑⠘⠤", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 20 Chemistry", "print": "$Zn^{2+}+H_{2}$", "braille": "⠠⠵⠝⠘⠆⠬⠐⠬⠠⠓⠆", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 20 Chemistry", "print": "$Al(OH)_{3}$", "braille": "⠸⠩⠀⠠⠁⠇⠷⠠⠕⠠⠓⠾⠰⠒⠀⠸⠱", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 20 Chemistry", "print": "$Ni(NO_{3})_{2}$", "braille": "⠸⠩⠀⠠⠝⠊⠷⠠⠝⠠⠕⠒⠾⠰⠆⠀⠸⠱", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 20 Chemistry", "print": "Iron(II) also written as $Fe^{2+}$", "braille": "⠠⠊⠗⠕⠝⠷⠠⠠⠊⠊⠾⠀⠁⠇⠀⠺⠗⠊⠞⠞⠢⠀⠵⠀⠸⠩⠀⠠⠋⠑⠘⠆⠬⠀⠸⠱", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 20 Chemistry", "print": "Lead(IV) also $Pb^{4+}$", "braille": "⠠⠇⠂⠙⠷⠠⠠⠊⠧⠾⠀⠁⠇⠀⠸⠩⠀⠠⠏⠃⠘⠲⠬⠀⠸⠱", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 20 Chemistry", "print": "Carbon-14: $^{14}_{6}C$", "braille": "⠠⠉⠜⠃⠕⠝⠤⠼⠁⠙⠒⠀⠸⠩⠀⠰⠖⠘⠂⠲⠐⠠⠉⠀⠸⠱", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 20 Chemistry", "print": "Synthetic Uranium: $^{232}_{92}U$", "braille": "⠠⠎⠽⠝⠮⠞⠊⠉⠀⠠⠥⠗⠁⠝⠊⠥⠍⠒⠀⠸⠩⠀⠰⠔⠆⠘⠆⠒⠆⠐⠠⠥⠀⠸⠱", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 20 Chemistry", "print": "<b>E</b> = $mc^{2}$", "braille": "⠸⠰⠠⠑⠀⠨⠅⠀⠍⠉⠘⠆", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 20 Chemistry", "print": "<b>C</b> = λν", "braille": "⠸⠰⠠⠉⠀⠨⠅⠀⠨⠇⠨⠝", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 20 Chemistry", "print": "$2H_{2}+O_{2}\\rightarrow$ $2H_{2}O$", "braille": "⠼⠆⠠⠓⠆⠬⠠⠕⠆⠀⠫⠕⠀⠼⠆⠠⠓⠆⠠⠕", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 20 Chemistry", "print": "$Zn+H^{+}$ → $Zn^{2+}+H_{2}$", "braille": "⠠⠵⠝⠬⠠⠓⠘⠬⠀⠫⠕⠀⠠⠵⠝⠘⠆⠬⠐⠬⠠⠓⠆", "source_url": "/nemeth/unit20a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 20 – Chemistry Practice", "print": "Hydrogen peroxide is $H_{2}O_{2}$.", "braille": "⠠⠓⠽⠙⠗⠕⠛⠢⠀⠏⠻⠕⠭⠊⠙⠑⠀⠊⠎⠀⠸⠩⠀⠠⠓⠆⠠⠕⠆⠀⠸⠱⠲", "source_url": "/nemeth/practice/20", "type": "practice", "site_grade": 2}
 {"section": "Unit 20 – Chemistry Practice", "print": "$C_{3+}$", "braille": "⠠⠉⠘⠒⠬", "source_url": "/nemeth/practice/20", "type": "practice", "site_grade": 2}
+{"section": "Unit 20 – Chemistry Practice", "print": "$(C_{2}H_{5})_{2}O$", "braille": "⠷⠠⠉⠆⠠⠓⠢⠾⠰⠆⠐⠠⠕", "source_url": "/nemeth/practice/20", "type": "practice", "site_grade": 2}
+{"section": "Unit 20 – Chemistry Practice", "print": "$Hg(NO_{3})^{2}$", "braille": "⠠⠓⠛⠷⠠⠝⠠⠕⠒⠾⠘⠆", "source_url": "/nemeth/practice/20", "type": "practice", "site_grade": 2}
 {"section": "Unit 20 – Chemistry Practice", "print": "Potassium manganate(VII)", "braille": "⠠⠏⠕⠞⠁⠎⠎⠊⠥⠍⠀⠍⠁⠝⠛⠁⠝⠁⠞⠑⠷⠠⠠⠧⠊⠊⠾", "source_url": "/nemeth/practice/20", "type": "practice", "site_grade": 2}

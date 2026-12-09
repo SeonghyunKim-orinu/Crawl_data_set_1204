@@ -1,1 +1,1 @@
-{"line": 37, "field": "print", "before": "150¢ = \\$____", "after": "150¢ = $____", "reason": "math_marks_removed"}
+{"line": 38, "field": "print", "before": "150¢ = \\$____", "after": "150¢ = $____", "reason": "math_marks_removed"}

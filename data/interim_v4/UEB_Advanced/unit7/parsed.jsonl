@@ -1,4 +1,6 @@
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\pi$", "braille": "⠨⠏", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "𝑒", "braille": "⠰⠑", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "𝒾", "braille": "⠰⠊", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "∞", "braille": "⠼⠿", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\pi =3.14159\\ldots$", "braille": "⠨⠏⠀⠐⠶⠀⠼⠉⠲⠁⠙⠁⠑⠊⠀⠲⠲⠲", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$e=2.7182\\ldots$", "braille": "⠰⠑⠀⠐⠶⠀⠼⠃⠲⠛⠁⠓⠃⠀⠲⠲⠲", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
@@ -7,6 +9,7 @@
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$x\\rightarrow \\infty$", "braille": "⠰⠭⠀⠰⠳⠕⠀⠼⠿", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\circ$", "braille": "⠐⠴", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\times$", "braille": "⠐⠦", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
+{"section": "Unit 7 Constants and Other Common Math Symbols", "print": "*", "braille": "⠐⠔", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\mp$", "braille": "⠸⠤", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$\\pm$", "braille": "⠸⠖", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}
 {"section": "Unit 7 Constants and Other Common Math Symbols", "print": "$a\\circ b$", "braille": "⠁⠐⠴⠃", "source_url": "/uebadvanced/unit7", "type": "lesson", "site_grade": 2}

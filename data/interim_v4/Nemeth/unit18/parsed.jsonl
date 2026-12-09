@@ -4,6 +4,8 @@
 {"section": "Unit 18 Set Notation", "print": "∪", "braille": "⠨⠬", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 18 Set Notation", "print": "A ∩ B = {3, 4}", "braille": "⠠⠁⠨⠩⠠⠃⠀⠨⠅⠀⠨⠷⠒⠠⠀⠲⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 18 Set Notation", "print": "A ∪ B = {1, 2, 3, 4, 5}", "braille": "⠠⠁⠨⠬⠠⠃⠀⠨⠅⠀⠨⠷⠂⠠⠀⠆⠠⠀⠒⠠⠀⠲⠠⠀⠢⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "{ }", "braille": "⠨⠷⠀⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
+{"section": "Unit 18 Set Notation", "print": "∅", "braille": "⠸⠴", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 18 Set Notation", "print": "B ∪ D = { }", "braille": "⠠⠃⠨⠬⠠⠙⠀⠨⠅⠀⠨⠷⠀⠨⠾", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 18 Set Notation", "print": "B ∪ D = ∅", "braille": "⠠⠃⠨⠬⠠⠙⠀⠨⠅⠀⠸⠴", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}
 {"section": "Unit 18 Set Notation", "print": "⊂", "braille": "⠸⠐⠅", "source_url": "/nemeth/unit18a", "type": "lesson", "site_grade": 2}

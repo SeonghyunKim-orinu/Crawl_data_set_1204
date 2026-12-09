@@ -18,3 +18,8 @@
 
 ## 2026-12-08 사이트 오류 쌍 제외 (사용자 결정, 다시 실행 1회 추가 허용)
 - /uebliterary/unit13a `<i>Love the life you live. Live the life you love.</i> Bob Marley` ↔ `…⠨⠄⠀⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽`: `Marley`의 대문자 기호 ⠠가 없다(UEB Section 8). 사이트 오류(CLAUDE.md 0장)라 `--exclude /uebliterary/unit13a ⠨⠶⠠⠇⠕⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠊⠧⠑⠲⠀⠠⠇⠊⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠕⠧⠑⠲⠨⠄⠀⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽`로 analyst를 다시 실행(사용자가 한도 밖 1회 허용).
+
+## 2026-12-09 인용문만 수집(사용자 결정: "Quote only")
+- /uebliterary/unit13a `<em>Love the life you live. Live the life you love.</em> Bob Marley`: 점자가 두 줄(서체 구절 `⠨⠶ … ⠨⠄` UEB 9.4 / `⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽`)이므로 서체 부분 ↔ 첫 줄, 나머지 글 ↔ 둘째 줄로 나눠 짝짓는다(`pages._passage_split`).
+- 인용문 `<i>Love the life you live. Live the life you love.</i>` ↔ `⠨⠶…⠨⠄`은 수집한다.
+- `Bob Marley` ↔ `⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽`은 `Marley`의 대문자 기호 `⠠`가 없어(UEB 8.3.1) 사이트 오류로 계속 뺀다: 위 `--exclude`를 `--exclude /uebliterary/unit13a ⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽`로 바꾼다.

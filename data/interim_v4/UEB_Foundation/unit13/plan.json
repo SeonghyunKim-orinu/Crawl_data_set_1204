@@ -9,7 +9,7 @@
       "type": "lesson",
       "section": "Unit 13 Typeform Modes [UEB § 9.1.2]",
       "site_grade": 2,
-      "expected_count": 9,
+      "expected_count": 10,
       "word_tables": [],
       "sentence_tables": [],
       "tables": [
@@ -21,10 +21,10 @@
         }
       ],
       "exclude": [
-        "⠨⠶⠠⠇⠕⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠊⠧⠑⠲⠀⠠⠇⠊⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠕⠧⠑⠲⠨⠄⠀⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽"
+        "⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽"
       ],
       "signals": "form=False, Question입력=0, label.braille=0, div.braille=0, .colcontent=0, 점자전용<p>=12, uncontracted표시=False",
-      "notes": "사용자 결정으로 제외: ⠨⠶⠠⠇⠕⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠊⠧⠑⠲⠀⠠⠇⠊⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠕⠧⠑⠲⠨⠄⠀⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽"
+      "notes": "사용자 결정으로 제외: ⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽"
     },
     {
       "order": 2,

@@ -1,4 +1,7 @@
 ﻿Section	Print	Braille	Grade
+Unit 19 More Functions	sin	⠎⠊⠝	2
+Unit 19 More Functions	cos	⠉⠕⠎	2
+Unit 19 More Functions	tan	⠞⠁⠝	2
 Unit 19 More Functions	tan 61° = 1.804	⠞⠁⠝⠀⠼⠖⠂⠘⠨⠡⠀⠨⠅⠀⠼⠂⠨⠦⠴⠲	2
 Unit 19 More Functions	tan $61^\circ = 1.804$	⠞⠁⠝⠀⠼⠖⠂⠘⠨⠡⠀⠨⠅⠀⠼⠂⠨⠦⠴⠲	2
 Unit 19 More Functions	sin 30° cos 45°	⠎⠊⠝⠀⠼⠒⠴⠘⠨⠡⠉⠕⠎⠀⠼⠲⠢⠘⠨⠡	2
@@ -14,6 +17,11 @@ Unit 19 More Functions	θ\, = \, 30°\,∴\,\sinθ\, = \,\frac{1}{2}	⠨⠹⠀�
 Unit 19 More Functions	$\theta\, = \, 30{^\circ}\,\therefore\,\sin\theta\, = \,\frac{1}{2}$	⠨⠹⠀⠨⠅⠀⠼⠒⠴⠘⠨⠡⠀⠠⠡⠀⠎⠊⠝⠀⠨⠹⠀⠨⠅⠀⠹⠂⠌⠆⠼	2
 Unit 19 More Functions	\frac{1}{cos}	⠹⠂⠌⠉⠕⠎⠼	2
 Unit 19 More Functions	$\frac{1}{cos}$	⠹⠂⠌⠉⠕⠎⠼	2
+Unit 19 More Functions	log	⠇⠕⠛	2
+Unit 19 More Functions	!	⠯	2
+Unit 19 More Functions	|x|	⠳⠭⠳	2
+Unit 19 More Functions	2⁴ = 16	⠼⠆⠘⠲⠀⠨⠅⠀⠼⠂⠖	2
+Unit 19 More Functions	$2^{4}$ = 16	⠼⠆⠘⠲⠀⠨⠅⠀⠼⠂⠖	2
 Unit 19 More Functions	Log₂ 16 = 4	⠇⠕⠛⠆⠀⠼⠂⠖⠀⠨⠅⠀⠼⠲	2
 Unit 19 More Functions	$Log_{2}$ $16 = 4$	⠇⠕⠛⠆⠀⠼⠂⠖⠀⠨⠅⠀⠼⠲	2
 Unit 19 More Functions	4! = 1*2*3*4 = 24	⠼⠲⠯⠀⠨⠅⠀⠼⠂⠈⠼⠼⠆⠈⠼⠼⠒⠈⠼⠼⠲⠀⠨⠅⠀⠼⠆⠲	2
@@ -25,6 +33,8 @@ Unit 19 More Functions	$\left| x \right|=\left| -x \right|$	⠸⠩⠀⠳⠭⠳�
 Unit 19 More Functions	Is it true that: -|-5| = -(5) = -5?	⠠⠊⠎⠀⠭⠀⠞⠗⠥⠑⠀⠞⠒⠀⠸⠩⠀⠤⠳⠤⠢⠳⠀⠨⠅⠀⠤⠷⠢⠾⠀⠨⠅⠀⠤⠼⠢⠀⠸⠱⠦	2
 Unit 19 More Functions	π	⠨⠏	2
 Unit 19 More Functions	$\pi$	⠨⠏	2
+Unit 19 More Functions	𝑒	⠈⠑	2
+Unit 19 More Functions	𝒾	⠊	2
 Unit 19 More Functions	∞	⠠⠿	2
 Unit 19 More Functions	$\infty$	⠠⠿	2
 Unit 19 More Functions	π = 3.14159265 …	⠨⠏⠀⠨⠅⠀⠼⠒⠨⠂⠲⠂⠢⠔⠆⠖⠢⠀⠄⠄⠄	2

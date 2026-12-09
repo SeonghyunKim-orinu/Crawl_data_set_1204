@@ -76,6 +76,8 @@ TEX_CHARS = {
     r"\Longrightarrow": "⟹", r"\longrightarrow": "⟶", r"\dashrightarrow": "⇢",
     r"\alpha": "α", r"\beta": "β", r"\gamma": "γ", r"\delta": "δ", r"\theta": "θ", r"\lambda": "λ",
     r"\mu": "μ", r"\pi": "π", r"\sigma": "σ", r"\phi": "φ", r"\omega": "ω", r"\Delta": "Δ", r"\Sigma": "Σ",
+    # 2026-12-09 그리스 문자 보강(Nemeth 9b 그리스 문자 표). ε(\epsilon ϵ·\varepsilon ε)·ο(명령 없음)는 하나로 정해지지 않아 넣지 않는다
+    r"\zeta": "ζ", r"\eta": "η", r"\iota": "ι", r"\kappa": "κ", r"\nu": "ν", r"\xi": "ξ", r"\tau": "τ", r"\upsilon": "υ", r"\chi": "χ", r"\psi": "ψ",
     # 2026-12-09 추가(MathML 대응표 보강과 짝, pages.MO_TEX)
     r"\measuredangle": "∡", r"\propto": "∝", r"\equiv": "≡", r"\forall": "∀", r"\exists": "∃",
     r"\longleftrightarrow": "⟷", r"\rho": "ρ", r"\vartriangle": "▵", r"\rightharpoonup": "⇀", r"\surd": "√", r"\sim": "∼",
@@ -297,6 +299,7 @@ LATEX_REV = {
     "□": r"\square", "■": r"\blacksquare", "▲": r"\blacktriangle", "⨀": r"\bigodot",
     "α": r"\alpha", "β": r"\beta", "γ": r"\gamma", "δ": r"\delta", "θ": r"\theta", "λ": r"\lambda",
     "μ": r"\mu", "σ": r"\sigma", "φ": r"\phi", "ω": r"\omega", "Δ": r"\Delta", "Σ": r"\Sigma",
+    "ζ": r"\zeta", "η": r"\eta", "ι": r"\iota", "κ": r"\kappa", "ν": r"\nu", "ξ": r"\xi", "τ": r"\tau", "υ": r"\upsilon", "χ": r"\chi", "ψ": r"\psi",
     # 2026-12-09 추가(MathML 대응표 보강과 짝, TEX_CHARS)
     "∡": r"\measuredangle", "∝": r"\propto", "≡": r"\equiv", "∀": r"\forall", "∃": r"\exists",
     "⟷": r"\longleftrightarrow", "ρ": r"\rho", "▵": r"\vartriangle", "⇀": r"\rightharpoonup", "∼": r"\sim",
