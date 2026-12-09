@@ -185,7 +185,7 @@ def test_open_close_bracket_table_20261209():
     # Foundation 10b `이름 ( ) | 여는 점자 | 닫는 점자` 표(UEB 7.1, 사용자 요청 2026-12-09)
     content = BeautifulSoup(paths.load("/uebliterary/unit10b"), "lxml").select_one("#content")
     got = pages.extract_lesson(content)
-    for pair in [("(", "⠐⠣"), (")", "⠐⠜"), ("[", "⠨⠣"), ("]", "⠨⠜"), ("{", "⠸⠣"), ("}", "⠸⠜"), ("‹", "⠈⠣"), ("›", "⠈⠜")]:
+    for pair in [("(", "⠐⠣"), (")", "⠐⠜"), ("[", "⠨⠣"), ("]", "⠨⠜"), ("{", "⠸⠣"), ("}", "⠸⠜"), ("<", "⠈⠣"), (">", "⠈⠜")]:
         assert pair in got
 
 
@@ -226,3 +226,11 @@ def test_typeform_passage_split_from_author_20261209():
     assert ("<i>Love the life you live. Live the life you love.</i>",
             "⠨⠶⠠⠇⠕⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠊⠧⠑⠲⠀⠠⠇⠊⠧⠑⠀⠮⠀⠇⠊⠋⠑⠀⠽⠀⠇⠕⠧⠑⠲⠨⠄") in got
     assert ("Bob Marley", "⠠⠃⠕⠃⠀⠍⠜⠇⠑⠽") in got  # 사이트 오류(UEB 8.3.1)라 plan의 --exclude로 뺀다
+
+
+def test_angle_bracket_items_have_no_latex_20261209():
+    # 괄호 표의 꺾쇠괄호 < >는 비교 기호가 아니므로 LaTeX `$<$` 행을 만들지 않는다(사용자 결정 2026-12-09)
+    from scraper import write
+    items = [{"print": p} for p in ["(", ")", "[", "]", "{", "}", "<", ">"]]
+    assert write._angle_bracket_item(items, 6) and write._angle_bracket_item(items, 7)
+    assert not write._angle_bracket_item([{"print": "<"}, {"print": ">"}], 0)  # Foundation 4 비교 기호

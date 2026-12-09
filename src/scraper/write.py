@@ -597,6 +597,16 @@ def grade1_indicators(braille: str) -> int:
     return n
 
 
+def _angle_bracket_item(items: list[dict], i: int) -> bool:
+    """items[i]가 괄호 표(Foundation 10b `( ) [ ] { } < >`)의 꺾쇠괄호 `<`·`>`인지: 바로 앞에 `{ }`, 짝 꺾쇠가 붙어 있다.
+    같은 점자 ⠈⠣·⠈⠜가 비교 기호(less than·greater than, UEB 3.17·기술 지침 2.10)이기도 해서 차례로만 구분한다."""
+    prints = [it.get("print") for it in items]
+    for start in (i - 2, i - 3):
+        if start >= 0 and prints[start:start + 4] == ["{", "}", "<", ">"]:
+            return True
+    return False
+
+
 def build_rows(item: dict, marked: str, braille: str, course: str) -> list[dict]:
     """항목 하나의 processed 행들(지문이 나뉘면 여러 개). 반환 행에는 아직 split_from이 없다."""
     def row(m, b, split):
@@ -662,6 +672,9 @@ def main() -> int:
             continue
         marked, braille, reasons = cleaned
         new = build_rows(item, marked, braille, args.course)
+        if new and _angle_bracket_item(items, line_no - 1):
+            # 괄호 표의 꺾쇠괄호 < >(UEB 7.1)는 비교 기호가 아니다. `$<$`는 '작다'라서 LaTeX 행을 만들지 않는다(사용자 결정 2026-12-09)
+            new[0]["print_latex"], new[0]["latex_status"] = "", "no_math"
         if new is None:
             needs_user.append(f"parsed {line_no}: 문장 분리 위치를 점자와 맞출 수 없음 - {item['print']!r} / {item['braille']}")
             continue

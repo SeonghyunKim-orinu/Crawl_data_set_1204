@@ -494,6 +494,7 @@ def _paragraph_pairs(content: Tag) -> dict[int, tuple[str, str]]:
     return pairs
 
 
+ANGLE_BRACKETS = {"‹": "<", "›": ">"}
 PASSAGE_TAGS = {"em": "⠨", "i": "⠨", "strong": "⠘", "b": "⠘", "u": "⠸"}
 
 
@@ -1111,7 +1112,9 @@ def symbol_name_pairs(table: Tag) -> list[tuple[str, str]]:
         for row in rows[1:]:
             m = re.fullmatch(rf"{_NAME}\s+(\S)\s+(\S)", row[0].strip()) if len(row) == 3 else None
             if m and not m.group(1).isalnum() and not m.group(2).isalnum() and all(_is_braille_cell(b) for b in row[1:]):
-                pairs += [(m.group(1), row[1].strip("⠀ ")), (m.group(2), row[2].strip("⠀ "))]
+                # 꺾쇠괄호는 사이트 표의 ‹ ›(U+2039/203A) 대신 < >로 적는다(사용자 결정 2026-12-09, UEB 7.1 목록·같은 페이지 본문 `<frown>`)
+                o, c = (ANGLE_BRACKETS.get(x, x) for x in m.groups())
+                pairs += [(o, row[1].strip("⠀ ")), (c, row[2].strip("⠀ "))]
         return pairs
     for row in rows:
         for a, b in zip(row, row[1:]):

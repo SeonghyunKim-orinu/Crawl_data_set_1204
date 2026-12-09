@@ -13,10 +13,10 @@
 | UEB_Advanced | 2 | latex | 274 | 33.2% | 0.783 | 0.853 |
 | UEB_Advanced | 2 | symbol | 277 | 35.0% | 0.766 | 0.821 |
 | UEB_Advanced | 2 | text | 18 | 50.0% | 0.603 | 0.885 |
-| UEB_Foundation | 1 | text | 739 | 96.8% | 0.984 | 1.0 |
+| UEB_Foundation | 1 | text | 741 | 96.8% | 0.984 | 1.0 |
 | UEB_Foundation | 2 | latex | 90 | 58.9% | 0.868 | 1.0 |
 | UEB_Foundation | 2 | symbol | 96 | 72.9% | 0.967 | 1.0 |
-| UEB_Foundation | 2 | text | 712 | 95.2% | 0.983 | 1.0 |
+| UEB_Foundation | 2 | text | 710 | 95.5% | 0.985 | 1.0 |
 | UEB_Foundation_Assessments | 1 | text | 2813 | 100.0% | 1.0 | 1.0 |
 | UEB_Foundation_Assessments | 2 | latex | 2 | 0.0% | 0.952 | 0.952 |
 | UEB_Foundation_Assessments | 2 | symbol | 2 | 0.0% | 0.913 | 0.913 |
@@ -28,7 +28,7 @@
 |---|---|---|---|---|---|
 | Nemeth | 0 | 222 | 408 | 0 | 0 |
 | UEB_Advanced | 1 | 0 | 292 | 2 | 39 |
-| UEB_Foundation | 57 | 0 | 173 | 578 | 161 |
+| UEB_Foundation | 57 | 0 | 171 | 578 | 163 |
 | UEB_Foundation_Assessments | 617 | 0 | 81 | 2539 | 274 |
 
 ## 서체 태그 행
