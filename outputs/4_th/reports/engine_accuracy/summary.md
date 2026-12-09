@@ -6,11 +6,11 @@
 
 | course | grade | notation | rows | exact | mean_sim | median_sim |
 |---|---|---|---|---|---|---|
-| Nemeth | 2 | latex | 229 | 67.7% | 0.915 | 1.0 |
+| Nemeth | 2 | latex | 228 | 68.0% | 0.915 | 1.0 |
 | Nemeth | 2 | symbol | 269 | 62.5% | 0.904 | 1.0 |
 | Nemeth | 2 | text | 217 | 48.8% | 0.78 | 0.933 |
 | UEB_Advanced | 1 | text | 40 | 100.0% | 1.0 | 1.0 |
-| UEB_Advanced | 2 | latex | 236 | 35.2% | 0.794 | 0.868 |
+| UEB_Advanced | 2 | latex | 235 | 35.3% | 0.798 | 0.867 |
 | UEB_Advanced | 2 | symbol | 237 | 35.4% | 0.765 | 0.818 |
 | UEB_Advanced | 2 | text | 18 | 61.1% | 0.712 | 1.0 |
 | UEB_Foundation | 1 | text | 602 | 96.2% | 0.981 | 1.0 |
