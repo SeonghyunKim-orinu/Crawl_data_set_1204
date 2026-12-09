@@ -253,3 +253,13 @@ def test_msup_single_char_base_no_braces_20261209():
                       '<msup><mo>)</mo><mn>2</mn></msup></mrow></math>', "html.parser").math
     assert pages.text(p) == "$(a+b)^{2}$"
     assert write.plain_math("$(a+b)^{2}$") == "(a+b)²"
+
+
+def test_primes_unicode_20261209():
+    # 프라임은 기호 표기에서 ′ ″, LaTeX 표기는 표준 꼴 A'(사용자 결정 2026-12-09, UEB 3.15 ⠶ / Nemeth ⠄)
+    from scraper import write
+    assert write.primes("B^{'}≅B^{''}", "⠠⠃⠰⠶⠀⠐⠸⠔⠀⠠⠃⠰⠶⠶") == "B′≅B″"
+    assert write.primes("fʺ(x) = 3x - 4", "⠰⠰⠋⠶⠶") == "f″(x) = 3x - 4"
+    assert write.primes("a' ∥ b", "⠁⠄⠀⠫⠇⠀⠃") == "a′ ∥ b"
+    assert write.primes("5' 6\"", "⠼⠑⠶⠀⠼⠋⠶⠶") == "5' 6\""  # 숫자 뒤 피트 표시는 그대로
+    assert write.latex_primes("$B^{'}\cong B^{''}$") == "$B'\cong B''$"

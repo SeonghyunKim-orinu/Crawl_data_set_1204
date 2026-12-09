@@ -609,12 +609,34 @@ def _angle_bracket_item(items: list[dict], i: int) -> bool:
     return False
 
 
+PRIME_CHARS = {1: "′", 2: "″", 3: "‴"}
+
+
+def primes(symbol: str, braille: str) -> str:
+    """수식 항목의 기호 표기에서 프라임을 유니코드 ′ ″ ‴로 쓴다(사용자 결정 2026-12-09).
+    MathML의 `A^{'}`·`B^{''}`, 원저자 TeX의 `fʺ`, 그리고 글자 바로 뒤의 ASCII `'`(`a' ∥ b`)가 대상이다.
+    ASCII `'`는 점자에 프라임(UEB ⠶, UEB 3.15 / Nemeth ⠄)이 있을 때만 바꾼다. 소유격·피트 표시(`5' 6"`)는 수식 항목이 아니거나
+    숫자 뒤라 바뀌지 않는다."""
+    s = re.sub(r"\^\{('{1,3})\}", lambda m: PRIME_CHARS[len(m.group(1))], symbol)
+    s = s.replace("ʺ", "″")
+    if "⠶" in braille or "⠄" in braille:
+        s = re.sub(r"(?<=[A-Za-z])('{1,3})(?=[\s(=,)]|$)", lambda m: PRIME_CHARS[len(m.group(1))], s)
+    return s
+
+
+def latex_primes(latex: str) -> str:
+    """LaTeX 표기의 `A^{'}`는 위첨자 안에 또 위첨자가 생기므로 표준 꼴 `A'`로 쓴다(사용자 결정 2026-12-09)."""
+    return re.sub(r"\^\{('{1,3})\}", r"\1", latex)
+
+
 def build_rows(item: dict, marked: str, braille: str, course: str) -> list[dict]:
     """항목 하나의 processed 행들(지문이 나뉘면 여러 개). 반환 행에는 아직 split_from이 없다."""
     def row(m, b, split):
         symbol = plain_math(m)
         latex, lstatus = latex_lines(m, b)
         g1, gstatus = grade1_for(m, symbol, b, course, item.get("site_grade", 2))
+        if is_math_item(lstatus, b):
+            symbol, latex = primes(symbol, b), latex_primes(latex)
         if is_math_item(lstatus, b) and gstatus != "site":
             # 수식 항목은 grade 2로 통일한다(사용자 결정 2026-12-09): 사이트 점자 grade 2 행만 두고 규칙 grade 1은 만들지 않는다
             g1, gstatus = "", "g1_unsupported"

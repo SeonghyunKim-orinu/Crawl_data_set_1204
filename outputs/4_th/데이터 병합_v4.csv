@@ -7976,8 +7976,8 @@ Unit 7 Constants and Other Common Math Symbols,∥,⠼⠇,2
 Unit 7 Constants and Other Common Math Symbols,$\parallel$,⠼⠇,2
 Unit 7 Constants and Other Common Math Symbols,⊥,⠼⠤,2
 Unit 7 Constants and Other Common Math Symbols,$\perp$,⠼⠤,2
-Unit 7 Constants and Other Common Math Symbols,B^{'}≅B^{''},⠠⠃⠰⠶⠀⠐⠸⠔⠀⠠⠃⠰⠶⠶,2
-Unit 7 Constants and Other Common Math Symbols,$B^{'}\cong B^{''}$,⠠⠃⠰⠶⠀⠐⠸⠔⠀⠠⠃⠰⠶⠶,2
+Unit 7 Constants and Other Common Math Symbols,B′≅B″,⠠⠃⠰⠶⠀⠐⠸⠔⠀⠠⠃⠰⠶⠶,2
+Unit 7 Constants and Other Common Math Symbols,$B'\cong B''$,⠠⠃⠰⠶⠀⠐⠸⠔⠀⠠⠃⠰⠶⠶,2
 Unit 7 Constants and Other Common Math Symbols,V∝r³,⠰⠠⠧⠀⠸⠐⠶⠀⠗⠰⠔⠼⠉,2
 Unit 7 Constants and Other Common Math Symbols,$V\propto r^{3}$,⠰⠠⠧⠀⠸⠐⠶⠀⠗⠰⠔⠼⠉,2
 Unit 7 Constants and Other Common Math Symbols,△α≡△β,⠰⠫⠼⠉⠀⠨⠁⠀⠸⠿⠀⠰⠫⠼⠉⠀⠨⠃,2
@@ -7996,8 +7996,8 @@ Unit 7 Constants and Other Common Math Symbols,{\log }_{e}10=0.434,⠇⠕⠛⠰�
 Unit 7 Constants and Other Common Math Symbols,${\log }_{e}10=0.434$,⠇⠕⠛⠰⠢⠑⠼⠁⠚⠀⠐⠶⠀⠼⠚⠲⠙⠉⠙,2
 Unit 7 Constants and Other Common Math Symbols,S=(n-2)π,⠰⠠⠎⠀⠐⠶⠀⠐⠣⠝⠐⠤⠼⠃⠐⠜⠨⠏,2
 Unit 7 Constants and Other Common Math Symbols,$S=(n-2)\pi$,⠰⠠⠎⠀⠐⠶⠀⠐⠣⠝⠐⠤⠼⠃⠐⠜⠨⠏,2
-Unit 7 Constants and Other Common Math Symbols,P≅P^{'},⠰⠠⠏⠀⠐⠸⠔⠀⠰⠰⠠⠏⠶,2
-Unit 7 Constants and Other Common Math Symbols,$P\cong P^{'}$,⠰⠠⠏⠀⠐⠸⠔⠀⠰⠰⠠⠏⠶,2
+Unit 7 Constants and Other Common Math Symbols,P≅P′,⠰⠠⠏⠀⠐⠸⠔⠀⠰⠰⠠⠏⠶,2
+Unit 7 Constants and Other Common Math Symbols,$P\cong P'$,⠰⠠⠏⠀⠐⠸⠔⠀⠰⠰⠠⠏⠶,2
 Unit 7 Constants and Other Common Math Symbols,∡PQR≉∡OPQ,⠨⠸⠪⠀⠠⠠⠏⠟⠗⠀⠘⠔⠈⠱⠀⠨⠸⠪⠀⠠⠠⠕⠏⠟,2
 Unit 7 Practice: Constants and Less Common Math Symbols,BC⊥FG,⠠⠠⠃⠉⠀⠼⠤⠀⠠⠠⠋⠛,2
 Unit 7 Practice: Constants and Less Common Math Symbols,$BC\perp FG$,⠠⠠⠃⠉⠀⠼⠤⠀⠠⠠⠋⠛,2
@@ -8011,8 +8011,8 @@ Unit 7 Practice: Constants and Less Common Math Symbols,\sqrt{16}=±4,⠰⠩⠼�
 Unit 7 Practice: Constants and Less Common Math Symbols,$\sqrt{16}=\pm 4$,⠰⠩⠼⠁⠋⠬⠀⠐⠶⠀⠸⠖⠀⠼⠙,2
 Unit 7 Practice: Constants and Less Common Math Symbols,2a∘b,⠼⠃⠰⠁⠐⠴⠃,2
 Unit 7 Practice: Constants and Less Common Math Symbols,$2a\circ b$,⠼⠃⠰⠁⠐⠴⠃,2
-Unit 7 Practice: Constants and Less Common Math Symbols,B^{'}≡B^{''},⠠⠃⠰⠶⠀⠸⠿⠀⠠⠃⠰⠶⠶,2
-Unit 7 Practice: Constants and Less Common Math Symbols,$B^{'}\equiv B^{''}$,⠠⠃⠰⠶⠀⠸⠿⠀⠠⠃⠰⠶⠶,2
+Unit 7 Practice: Constants and Less Common Math Symbols,B′≡B″,⠠⠃⠰⠶⠀⠸⠿⠀⠠⠃⠰⠶⠶,2
+Unit 7 Practice: Constants and Less Common Math Symbols,$B'\equiv B''$,⠠⠃⠰⠶⠀⠸⠿⠀⠠⠃⠰⠶⠶,2
 Unit 8 Directly Under/Directly Over,\overrightarrow{x},⠭⠘⠱,2
 Unit 8 Directly Under/Directly Over,$\overrightarrow{x}$,⠭⠘⠱,2
 Unit 8 Directly Under/Directly Over,\widetilde{x},⠭⠸⠱,2
@@ -8106,7 +8106,7 @@ Unit 9 Functions,d[f(x)],⠙⠨⠣⠋⠐⠣⠭⠐⠜⠨⠜,2
 Unit 9 Functions,$d\lbrack f(x)\rbrack$,⠙⠨⠣⠋⠐⠣⠭⠐⠜⠨⠜,2
 Unit 9 Functions,\frac{dy}{dx},⠰⠷⠙⠽⠨⠌⠙⠭⠰⠾,2
 Unit 9 Functions,$\frac{dy}{dx}$,⠰⠷⠙⠽⠨⠌⠙⠭⠰⠾,2
-Unit 9 Functions,fʺ(x) = 3x - 4,⠰⠰⠋⠶⠶⠐⠣⠭⠐⠜⠀⠐⠶⠀⠼⠉⠭⠐⠤⠼⠙,2
+Unit 9 Functions,f″(x) = 3x - 4,⠰⠰⠋⠶⠶⠐⠣⠭⠐⠜⠀⠐⠶⠀⠼⠉⠭⠐⠤⠼⠙,2
 Unit 9 Functions,$f''(x) = 3x - 4$,⠰⠰⠋⠶⠶⠐⠣⠭⠐⠜⠀⠐⠶⠀⠼⠉⠭⠐⠤⠼⠙,2
 Unit 9 Functions,∫,⠮,1
 Unit 9 Functions,\int_{}^{}{2(x)dx},⠰⠮⠼⠃⠐⠣⠭⠐⠜⠙⠭,2
@@ -8123,8 +8123,8 @@ Unit 9 Practice: Functions,{\log }_{b}a,⠇⠕⠛⠰⠢⠃⠁,2
 Unit 9 Practice: Functions,${\log }_{b}a$,⠇⠕⠛⠰⠢⠃⠁,2
 Unit 9 Practice: Functions,5!=120,⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚,2
 Unit 9 Practice: Functions,$5!=120$,⠼⠑⠖⠀⠐⠶⠀⠼⠁⠃⠚,2
-Unit 9 Practice: Functions,f^{'}(x),⠰⠰⠋⠶⠐⠣⠭⠐⠜,2
-Unit 9 Practice: Functions,$f^{'}(x)$,⠰⠰⠋⠶⠐⠣⠭⠐⠜,2
+Unit 9 Practice: Functions,f′(x),⠰⠰⠋⠶⠐⠣⠭⠐⠜,2
+Unit 9 Practice: Functions,$f'(x)$,⠰⠰⠋⠶⠐⠣⠭⠐⠜,2
 Unit 9 Practice: Functions,\frac{\sin α}{\sin β},⠰⠷⠎⠔⠨⠁⠨⠌⠎⠔⠨⠃⠰⠾,2
 Unit 9 Practice: Functions,$\frac{\sin \alpha }{\sin \beta }$,⠰⠷⠎⠔⠨⠁⠨⠌⠎⠔⠨⠃⠰⠾,2
 Unit 10 Set Notation,"Set\ A = \{ 1,\ 2,\ 3,\ 4\}",⠠⠎⠑⠞⠀⠠⠁⠀⠐⠶⠀⠸⠣⠼⠁⠂⠀⠼⠃⠂⠀⠼⠉⠂⠀⠼⠙⠸⠜,2
@@ -8167,8 +8167,8 @@ Unit 10 Set Notation,A⊃C,⠠⠁⠀⠘⠜⠀⠰⠠⠉,2
 Unit 10 Set Notation,$A\supset C$,⠠⠁⠀⠘⠜⠀⠰⠠⠉,2
 Unit 10 Set Notation,5∈B,⠼⠑⠀⠘⠑⠀⠰⠠⠃,2
 Unit 10 Set Notation,$5\in B$,⠼⠑⠀⠘⠑⠀⠰⠠⠃,2
-Unit 10 Set Notation,4∈A^{'}∩B^{'},⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶,2
-Unit 10 Set Notation,$4\in A^{'}\cap B^{'}$,⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶,2
+Unit 10 Set Notation,4∈A′∩B′,⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶,2
+Unit 10 Set Notation,$4\in A'\cap B'$,⠼⠙⠀⠘⠑⠀⠰⠰⠠⠁⠶⠨⠦⠠⠃⠶,2
 Unit 10 Set Notation,\{x|x<5\},⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜,2
 Unit 10 Set Notation,$\{x|x<5\}$,⠸⠣⠰⠭⠀⠸⠳⠀⠰⠭⠀⠈⠣⠀⠼⠑⠸⠜,2
 Unit 10 Set Notation,a=b∴b=a,⠰⠰⠰⠁⠀⠐⠶⠀⠃⠀⠠⠡⠀⠃⠀⠐⠶⠀⠁⠰⠄,2
@@ -8921,7 +8921,7 @@ Unit 14 Shapes and Angles,⦜=90°,⠫⠪⠨⠗⠻⠀⠨⠅⠀⠼⠔⠴⠘⠨⠡
 "Unit 15 Lines, Arrows, and Modifiers",$\perp$,⠫⠏,2
 "Unit 15 Lines, Arrows, and Modifiers",q → r,⠟⠀⠫⠕⠀⠗,2
 "Unit 15 Lines, Arrows, and Modifiers",$q \rightarrow r$,⠟⠀⠫⠕⠀⠗,2
-"Unit 15 Lines, Arrows, and Modifiers",a' ∥ b,⠁⠄⠀⠫⠇⠀⠃,2
+"Unit 15 Lines, Arrows, and Modifiers",a′ ∥ b,⠁⠄⠀⠫⠇⠀⠃,2
 "Unit 15 Lines, Arrows, and Modifiers",s ↔ t,⠎⠀⠫⠪⠒⠒⠕⠀⠞,2
 "Unit 15 Lines, Arrows, and Modifiers",Is DE ∥ FG?,⠠⠊⠎⠀⠸⠩⠀⠠⠙⠠⠑⠀⠫⠇⠀⠠⠋⠠⠛⠀⠸⠱⠦,2
 "Unit 15 Lines, Arrows, and Modifiers",Is $DE \parallel FG$?,⠠⠊⠎⠀⠸⠩⠀⠠⠙⠠⠑⠀⠫⠇⠀⠠⠋⠠⠛⠀⠸⠱⠦,2

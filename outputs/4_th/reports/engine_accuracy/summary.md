@@ -10,8 +10,8 @@
 | Nemeth | 2 | symbol | 379 | 61.7% | 0.9 | 1.0 |
 | Nemeth | 2 | text | 264 | 49.6% | 0.787 | 0.956 |
 | UEB_Advanced | 1 | text | 41 | 90.2% | 0.991 | 1.0 |
-| UEB_Advanced | 2 | latex | 275 | 35.3% | 0.796 | 0.868 |
-| UEB_Advanced | 2 | symbol | 283 | 35.0% | 0.764 | 0.818 |
+| UEB_Advanced | 2 | latex | 275 | 35.3% | 0.797 | 0.868 |
+| UEB_Advanced | 2 | symbol | 283 | 35.0% | 0.765 | 0.818 |
 | UEB_Advanced | 2 | text | 18 | 50.0% | 0.603 | 0.885 |
 | UEB_Foundation | 1 | text | 741 | 96.8% | 0.984 | 1.0 |
 | UEB_Foundation | 2 | latex | 90 | 61.1% | 0.883 | 1.0 |

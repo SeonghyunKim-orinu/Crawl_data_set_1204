@@ -8,7 +8,7 @@
 {"line": 19, "field": "print", "before": "$C\\subset B$", "after": "C⊂B", "reason": "math_marks_removed"}
 {"line": 20, "field": "print", "before": "$A\\supset C$", "after": "A⊃C", "reason": "math_marks_removed"}
 {"line": 21, "field": "print", "before": "$5\\in B$", "after": "5∈B", "reason": "math_marks_removed"}
-{"line": 22, "field": "print", "before": "$4\\in A^{'}\\cap B^{'}$", "after": "4∈A^{'}∩B^{'}", "reason": "math_marks_removed"}
+{"line": 22, "field": "print", "before": "$4\\in A^{'}\\cap B^{'}$", "after": "4∈A′∩B′", "reason": "math_marks_removed"}
 {"line": 23, "field": "print", "before": "$\\{x|x<5\\}$", "after": "\\{x|x<5\\}", "reason": "math_marks_removed"}
 {"line": 24, "field": "print", "before": "$a=b\\therefore b=a$", "after": "a=b∴b=a", "reason": "math_marks_removed"}
 {"line": 25, "field": "print", "before": "$\\Rightarrow a=c$ $(\\because a=b)$", "after": "\\Rightarrow a=c (∵a=b)", "reason": "math_marks_removed"}

@@ -1,4 +1,5 @@
 {"line": 2, "field": "print", "before": "↔︎", "after": "↔", "reason": "math_marks_removed"}
+{"line": 6, "field": "print", "before": "a' ∥ b", "after": "a′ ∥ b", "reason": "normalized"}
 {"line": 7, "field": "print", "before": "s ↔︎ t", "after": "s ↔ t", "reason": "math_marks_removed"}
 {"line": 10, "field": "print", "before": "$\\overleftarrow{n}$", "after": "\\overleftarrow{n}", "reason": "math_marks_removed"}
 {"line": 18, "field": "print", "before": "$\\overline{x + y}$", "after": "\\overline{x + y}", "reason": "math_marks_removed"}
