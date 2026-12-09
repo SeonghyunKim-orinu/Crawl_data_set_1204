@@ -6,30 +6,30 @@
 
 | course | grade | notation | rows | exact | mean_sim | median_sim |
 |---|---|---|---|---|---|---|
-| Nemeth | 2 | latex | 228 | 68.0% | 0.915 | 1.0 |
-| Nemeth | 2 | symbol | 269 | 62.5% | 0.904 | 1.0 |
-| Nemeth | 2 | text | 217 | 48.8% | 0.78 | 0.933 |
-| UEB_Advanced | 1 | text | 40 | 100.0% | 1.0 | 1.0 |
+| Nemeth | 2 | latex | 228 | 68.0% | 0.914 | 1.0 |
+| Nemeth | 2 | symbol | 269 | 62.5% | 0.903 | 1.0 |
+| Nemeth | 2 | text | 217 | 48.4% | 0.778 | 0.929 |
+| UEB_Advanced | 1 | text | 44 | 90.9% | 0.992 | 1.0 |
 | UEB_Advanced | 2 | latex | 235 | 35.3% | 0.798 | 0.867 |
 | UEB_Advanced | 2 | symbol | 237 | 35.4% | 0.765 | 0.818 |
-| UEB_Advanced | 2 | text | 18 | 61.1% | 0.712 | 1.0 |
-| UEB_Foundation | 1 | text | 602 | 96.2% | 0.981 | 1.0 |
+| UEB_Advanced | 2 | text | 14 | 50.0% | 0.63 | 0.885 |
+| UEB_Foundation | 1 | text | 604 | 96.0% | 0.98 | 1.0 |
 | UEB_Foundation | 2 | latex | 87 | 60.9% | 0.881 | 1.0 |
 | UEB_Foundation | 2 | symbol | 93 | 72.0% | 0.966 | 1.0 |
-| UEB_Foundation | 2 | text | 575 | 94.6% | 0.982 | 1.0 |
-| UEB_Foundation_Assessments | 1 | text | 2812 | 100.0% | 1.0 | 1.0 |
+| UEB_Foundation | 2 | text | 574 | 94.6% | 0.982 | 1.0 |
+| UEB_Foundation_Assessments | 1 | text | 2820 | 100.0% | 1.0 | 1.0 |
 | UEB_Foundation_Assessments | 2 | latex | 2 | 0.0% | 0.952 | 0.952 |
 | UEB_Foundation_Assessments | 2 | symbol | 2 | 0.0% | 0.913 | 0.913 |
-| UEB_Foundation_Assessments | 2 | text | 3235 | 95.9% | 0.998 | 1.0 |
+| UEB_Foundation_Assessments | 2 | text | 3235 | 96.0% | 0.998 | 1.0 |
 
 ## grade 1 선별(기호 표기, 항목 수)
 
 | course | g1_engine_mismatch | g1_unsplittable | g1_unsupported | kept | site |
 |---|---|---|---|---|---|
 | Nemeth | 0 | 176 | 310 | 0 | 0 |
-| UEB_Advanced | 7 | 0 | 244 | 4 | 36 |
-| UEB_Foundation | 58 | 0 | 149 | 461 | 141 |
-| UEB_Foundation_Assessments | 626 | 0 | 73 | 2538 | 274 |
+| UEB_Advanced | 3 | 0 | 244 | 4 | 40 |
+| UEB_Foundation | 58 | 0 | 147 | 462 | 142 |
+| UEB_Foundation_Assessments | 628 | 0 | 63 | 2546 | 274 |
 
 ## 서체 태그 행
 

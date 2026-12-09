@@ -16,3 +16,7 @@
 ## 2026-12-09 따옴표·줄임표 기호 이름표 (사용자 결정)
 - `/uebliterary/unit5a` 표의 `Opening/Closing Quotation Marks (")` ↔ `⠦`·`⠴`는 영문이 둘 다 `"`라 같은 문자-다른 점자로 버려졌고, `Ellipsis (3 periods)` ↔ `⠲⠲⠲`은 Ellipsis가 문자로 갈리는 이름이라 버려졌다.
 - 사용자 요청으로 방향 있는 따옴표 `“` `”`(UEB 7.6), 사이트가 세 마침표라 밝힌 줄임표 `...`(UEB 7.3)로 적어 수집한다. 같은 규칙으로 `Opening/Closing Single Quotation Mark (')` ↔ `⠠⠦`·`⠠⠴`도 `‘` `’`로 수집한다(pages.PUNCT_NAMES).
+
+## 2026-12-09 따옴표 방향·작은따옴표 grade
+- 사용자 결정: 영문의 곧은 따옴표를 여는 “ ‘ · 닫는 ” ’로 구분해 적는다(UEB 7.6). 방향을 확정할 수 없는 항목은 원문 그대로.
+- 사용자 결정: 기호표의 ‘ ↔ ⠠⠦(engine_g2)와 ’ ↔ ⠠⠴(engine_g1)가 grade 2·1로 갈린 것을 통일한다. 축약이 없으므로 grade 1(규칙 비축약 일치 rule_g1을 engine_g2보다 먼저 판별, UEB Section 10, 2.5.5).

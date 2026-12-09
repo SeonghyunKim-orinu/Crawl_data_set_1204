@@ -14,18 +14,18 @@
 | v1 (1차 수집) | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV를 합친 것. 수정 전 규칙 |
 | v2 (재수집) | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
 | v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고친 것 |
-| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,652** | `Grade` 열 추가(grade 2 5,198 / grade 1 3,454), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
+| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **8,661** | `Grade` 열 추가(grade 2 5,193 / grade 1 3,468), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
 
 Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개). 영문·점자 쌍이 없는 Unit은 파일이 없습니다.
 
 | 과정 | v3 | v4 | v4 grade 2 | v4 grade 1 |
 |---|---|---|---|---|
-| UEB_Foundation | 561 | 1,357 | 755 | 602 |
-| UEB_Foundation_Assessments | 1,361 | 6,051 | 3,239 | 2,812 |
-| UEB_Advanced | 194 | 530 | 490 | 40 |
+| UEB_Foundation | 561 | 1,358 | 754 | 604 |
+| UEB_Foundation_Assessments | 1,361 | 6,059 | 3,239 | 2,820 |
+| UEB_Advanced | 194 | 530 | 486 | 44 |
 | Nemeth | 310 | 714 | 714 | 0 |
 
-표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,499, 수식 기호 표기 601, LaTeX 표기 552.
+표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,508, 수식 기호 표기 601, LaTeX 표기 552.
 
 **v3 → v4** (사용자 결정 2026-12-07):
 - `Grade` 열: 사이트 점자의 grade를 항목마다 판별합니다(축약이 있으면 grade 2, UEB Section 10). grade 2 항목에는 규칙으로 만든 비축약 grade 1 행을 엔진과 완전히 같을 때만 덧붙입니다.
@@ -43,6 +43,8 @@ Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개
 - **수식은 grade 2로 통일**: 수식 항목(수식 표기가 있거나 Nemeth 전환이 든 항목)은 사이트 점자 grade 2 행만 둡니다(규칙 grade 1 없음).
 - **LaTeX 표기 확대**: 관계·집합·기하 기호, 그리스 문자, 근호(`\sqrt{}`), 빈칸 `?`·`_`, 사이트 점자가 빼기 `⠐⠤`·곱하기 `⠐⠦`로 확인한 `-`·`x`(`10-2`, `100x52`)도 `$…$` LaTeX 행을 만듭니다(LaTeX 행 431 → 552, `$…$` 안은 표준 LaTeX 명령만).
 - **기호 이름표 추가**: `Minus` → `−`, `Multiplication` → `×`(UEB 3.17), 여닫는 따옴표 `“ ” ‘ ’`(UEB 7.6), `Ellipsis (3 periods)` → `...`(UEB 7.3).
+- **여닫는 따옴표 구분**: 영문의 곧은 `"`·`'`를 자리에 따라 `“ ”`·`‘ ’`로 적습니다(UEB 7.6). 단어 안의 아포스트로피(`Frost's`), 복수 소유격(`parents'`), 인치·피트 표시(`6'4"`), 반복 기호 `⠐⠂` 항목처럼 방향을 확정할 수 없으면 원문 그대로 둡니다. 점자는 사이트 값 그대로입니다.
+- **축약 없는 점자는 grade 1**: 사이트 점자가 규칙 비축약 점자와 같으면 엔진 grade 2와 같아도 grade 1로 판별합니다(`‘` ↔ `⠠⠦`, `Room 24a`, `LHMDS`).
 - **엔진 불일치 기록**: 엔진 결과가 기준 점자와 다른 항목을 [`outputs/4_th/reports/제외_내역_엔진_불일치.md`](outputs/4_th/reports/제외_내역_엔진_불일치.md)에 항목마다 이유와 함께 적었습니다(엔진 개선 자료).
 - 아직 수집하지 않은 데이터와 그 이유: [`outputs/4_th/reports/제외_내역_UEB_Foundation.md`](outputs/4_th/reports/제외_내역_UEB_Foundation.md)의 "2026-12-09 갱신" 절.
 

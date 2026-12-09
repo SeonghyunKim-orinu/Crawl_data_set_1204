@@ -63,7 +63,7 @@ The Parking Lot ATOS 1.0	Mom looks for a spot.	⠠⠍⠕⠍⠀⠇⠕⠕⠅⠎⠀
 The Parking Lot ATOS 1.0	I look for a spot.	⠠⠊⠀⠇⠕⠕⠅⠀⠿⠀⠁⠀⠎⠏⠕⠞⠲	2
 The Parking Lot ATOS 1.0	I look for a spot.	⠠⠊⠀⠇⠕⠕⠅⠀⠋⠕⠗⠀⠁⠀⠎⠏⠕⠞⠲	1
 The Parking Lot ATOS 1.0	There must be one.	⠠⠐⠮⠀⠍⠌⠀⠆⠀⠐⠕⠲	2
-The Parking Lot ATOS 1.0	I say, "There is a spot over there!"	⠠⠊⠀⠎⠁⠽⠂⠀⠦⠠⠐⠮⠀⠊⠎⠀⠁⠀⠎⠏⠕⠞⠀⠕⠧⠻⠀⠐⠮⠖⠴	2
+The Parking Lot ATOS 1.0	I say, “There is a spot over there!”	⠠⠊⠀⠎⠁⠽⠂⠀⠦⠠⠐⠮⠀⠊⠎⠀⠁⠀⠎⠏⠕⠞⠀⠕⠧⠻⠀⠐⠮⠖⠴	2
 The Parking Lot ATOS 1.0	We see Dad.	⠠⠺⠑⠀⠎⠑⠑⠀⠠⠙⠁⠙⠲	1
 The Parking Lot ATOS 1.0	He waves to us.	⠠⠓⠑⠀⠺⠁⠧⠑⠎⠀⠞⠕⠀⠥⠲	2
 The Parking Lot ATOS 1.0	He waves to us.	⠠⠓⠑⠀⠺⠁⠧⠑⠎⠀⠞⠕⠀⠥⠎⠲	1
@@ -71,9 +71,9 @@ The Parking Lot ATOS 1.0	We are not too late.	⠠⠺⠑⠀⠜⠑⠀⠝⠀⠞⠕�
 The Parking Lot ATOS 1.0	We are not too late.	⠠⠺⠑⠀⠁⠗⠑⠀⠝⠕⠞⠀⠞⠕⠕⠀⠇⠁⠞⠑⠲	1
 The Parking Lot ATOS 1.0	The movie has not started.	⠠⠮⠀⠍⠕⠧⠊⠑⠀⠓⠁⠎⠀⠝⠀⠌⠜⠞⠫⠲	2
 The Parking Lot ATOS 1.0	The movie has not started.	⠠⠞⠓⠑⠀⠍⠕⠧⠊⠑⠀⠓⠁⠎⠀⠝⠕⠞⠀⠎⠞⠁⠗⠞⠑⠙⠲	1
-The Parking Lot ATOS 1.0	Dad says, "Come on.	⠠⠙⠁⠙⠀⠎⠁⠽⠎⠂⠀⠦⠠⠉⠕⠍⠑⠀⠕⠝⠲	1
-The Parking Lot ATOS 1.0	You don't want to miss the show."	⠠⠽⠀⠙⠕⠝⠄⠞⠀⠺⠁⠝⠞⠀⠞⠕⠀⠍⠊⠎⠎⠀⠮⠀⠩⠪⠲⠴	2
-The Parking Lot ATOS 1.0	You don't want to miss the show."	⠠⠽⠕⠥⠀⠙⠕⠝⠄⠞⠀⠺⠁⠝⠞⠀⠞⠕⠀⠍⠊⠎⠎⠀⠞⠓⠑⠀⠎⠓⠕⠺⠲⠴	1
+The Parking Lot ATOS 1.0	Dad says, “Come on.	⠠⠙⠁⠙⠀⠎⠁⠽⠎⠂⠀⠦⠠⠉⠕⠍⠑⠀⠕⠝⠲	1
+The Parking Lot ATOS 1.0	You don't want to miss the show.”	⠠⠽⠀⠙⠕⠝⠄⠞⠀⠺⠁⠝⠞⠀⠞⠕⠀⠍⠊⠎⠎⠀⠮⠀⠩⠪⠲⠴	2
+The Parking Lot ATOS 1.0	You don't want to miss the show.”	⠠⠽⠕⠥⠀⠙⠕⠝⠄⠞⠀⠺⠁⠝⠞⠀⠞⠕⠀⠍⠊⠎⠎⠀⠞⠓⠑⠀⠎⠓⠕⠺⠲⠴	1
 Animal Homes ATOS 1.2	Animal Homes	⠠⠁⠝⠊⠍⠁⠇⠀⠠⠓⠕⠍⠑⠎	1
 Animal Homes ATOS 1.2	Who is in that tree?	⠠⠱⠕⠀⠊⠎⠀⠔⠀⠞⠀⠞⠗⠑⠑⠦	2
 Animal Homes ATOS 1.2	Who is in that tree?	⠠⠺⠓⠕⠀⠊⠎⠀⠊⠝⠀⠞⠓⠁⠞⠀⠞⠗⠑⠑⠦	1
@@ -137,10 +137,10 @@ Your Turn ATOS 1.5	Your Turn	⠠⠽⠗⠀⠠⠞⠥⠗⠝	2
 Your Turn ATOS 1.5	Your Turn	⠠⠽⠕⠥⠗⠀⠠⠞⠥⠗⠝	1
 Your Turn ATOS 1.5	I do not like to play games with my sister.	⠠⠊⠀⠙⠀⠝⠀⠇⠀⠞⠕⠀⠏⠇⠁⠽⠀⠛⠁⠍⠑⠎⠀⠾⠀⠍⠽⠀⠎⠊⠌⠻⠲	2
 Your Turn ATOS 1.5	I do not like to play games with my sister.	⠠⠊⠀⠙⠕⠀⠝⠕⠞⠀⠇⠊⠅⠑⠀⠞⠕⠀⠏⠇⠁⠽⠀⠛⠁⠍⠑⠎⠀⠺⠊⠞⠓⠀⠍⠽⠀⠎⠊⠎⠞⠑⠗⠲	1
-Your Turn ATOS 1.5	I say, "It is your turn.	⠠⠊⠀⠎⠁⠽⠂⠀⠦⠠⠭⠀⠊⠎⠀⠽⠗⠀⠞⠥⠗⠝⠲	2
-Your Turn ATOS 1.5	I say, "It is your turn.	⠠⠊⠀⠎⠁⠽⠂⠀⠦⠠⠊⠞⠀⠊⠎⠀⠽⠕⠥⠗⠀⠞⠥⠗⠝⠲	1
-Your Turn ATOS 1.5	Roll the dice."	⠠⠗⠕⠇⠇⠀⠮⠀⠙⠊⠉⠑⠲⠴	2
-Your Turn ATOS 1.5	Roll the dice."	⠠⠗⠕⠇⠇⠀⠞⠓⠑⠀⠙⠊⠉⠑⠲⠴	1
+Your Turn ATOS 1.5	I say, “It is your turn.	⠠⠊⠀⠎⠁⠽⠂⠀⠦⠠⠭⠀⠊⠎⠀⠽⠗⠀⠞⠥⠗⠝⠲	2
+Your Turn ATOS 1.5	I say, “It is your turn.	⠠⠊⠀⠎⠁⠽⠂⠀⠦⠠⠊⠞⠀⠊⠎⠀⠽⠕⠥⠗⠀⠞⠥⠗⠝⠲	1
+Your Turn ATOS 1.5	Roll the dice.”	⠠⠗⠕⠇⠇⠀⠮⠀⠙⠊⠉⠑⠲⠴	2
+Your Turn ATOS 1.5	Roll the dice.”	⠠⠗⠕⠇⠇⠀⠞⠓⠑⠀⠙⠊⠉⠑⠲⠴	1
 Your Turn ATOS 1.5	My sister does not hurry.	⠠⠍⠽⠀⠎⠊⠌⠻⠀⠙⠕⠑⠎⠀⠝⠀⠓⠥⠗⠗⠽⠲	2
 Your Turn ATOS 1.5	My sister does not hurry.	⠠⠍⠽⠀⠎⠊⠎⠞⠑⠗⠀⠙⠕⠑⠎⠀⠝⠕⠞⠀⠓⠥⠗⠗⠽⠲	1
 Your Turn ATOS 1.5	She takes her time.	⠠⠩⠑⠀⠞⠁⠅⠑⠎⠀⠓⠻⠀⠐⠞⠲	2
@@ -153,9 +153,9 @@ Your Turn ATOS 1.5	She shakes to the right and to the left.	⠠⠩⠑⠀⠩⠁�
 Your Turn ATOS 1.5	She shakes to the right and to the left.	⠠⠎⠓⠑⠀⠎⠓⠁⠅⠑⠎⠀⠞⠕⠀⠞⠓⠑⠀⠗⠊⠛⠓⠞⠀⠁⠝⠙⠀⠞⠕⠀⠞⠓⠑⠀⠇⠑⠋⠞⠲	1
 Your Turn ATOS 1.5	But she will not throw the dice!	⠠⠃⠀⠩⠑⠀⠺⠀⠝⠀⠹⠗⠪⠀⠮⠀⠙⠊⠉⠑⠖	2
 Your Turn ATOS 1.5	But she will not throw the dice!	⠠⠃⠥⠞⠀⠎⠓⠑⠀⠺⠊⠇⠇⠀⠝⠕⠞⠀⠞⠓⠗⠕⠺⠀⠞⠓⠑⠀⠙⠊⠉⠑⠖	1
-Your Turn ATOS 1.5	I say, "Hurry up.	⠠⠊⠀⠎⠁⠽⠂⠀⠦⠠⠓⠥⠗⠗⠽⠀⠥⠏⠲	1
-Your Turn ATOS 1.5	It is your turn!"	⠠⠭⠀⠊⠎⠀⠽⠗⠀⠞⠥⠗⠝⠖⠴	2
-Your Turn ATOS 1.5	It is your turn!"	⠠⠊⠞⠀⠊⠎⠀⠽⠕⠥⠗⠀⠞⠥⠗⠝⠖⠴	1
+Your Turn ATOS 1.5	I say, “Hurry up.	⠠⠊⠀⠎⠁⠽⠂⠀⠦⠠⠓⠥⠗⠗⠽⠀⠥⠏⠲	1
+Your Turn ATOS 1.5	It is your turn!”	⠠⠭⠀⠊⠎⠀⠽⠗⠀⠞⠥⠗⠝⠖⠴	2
+Your Turn ATOS 1.5	It is your turn!”	⠠⠊⠞⠀⠊⠎⠀⠽⠕⠥⠗⠀⠞⠥⠗⠝⠖⠴	1
 Your Turn ATOS 1.5	My sister smiles and starts again.	⠠⠍⠽⠀⠎⠊⠌⠻⠀⠎⠍⠊⠇⠑⠎⠀⠯⠀⠌⠜⠞⠎⠀⠁⠛⠲	2
 Your Turn ATOS 1.5	My sister smiles and starts again.	⠠⠍⠽⠀⠎⠊⠎⠞⠑⠗⠀⠎⠍⠊⠇⠑⠎⠀⠁⠝⠙⠀⠎⠞⠁⠗⠞⠎⠀⠁⠛⠁⠊⠝⠲	1
 Your Turn ATOS 1.5	She is never going to roll the dice!	⠠⠩⠑⠀⠊⠎⠀⠝⠐⠑⠀⠛⠕⠬⠀⠞⠕⠀⠗⠕⠇⠇⠀⠮⠀⠙⠊⠉⠑⠖	2
@@ -270,8 +270,8 @@ Fall Art ATOS 1.8	Mia poured the leaves on top of her picture.	⠠⠍⠊⠁⠀�
 Fall Art ATOS 1.8	Mia poured the leaves on top of her picture.	⠠⠍⠊⠁⠀⠏⠕⠥⠗⠑⠙⠀⠞⠓⠑⠀⠇⠑⠁⠧⠑⠎⠀⠕⠝⠀⠞⠕⠏⠀⠕⠋⠀⠓⠑⠗⠀⠏⠊⠉⠞⠥⠗⠑⠲	1
 Fall Art ATOS 1.8	She patted them down.	⠠⠩⠑⠀⠏⠁⠞⠞⠫⠀⠮⠍⠀⠙⠪⠝⠲	2
 Fall Art ATOS 1.8	She patted them down.	⠠⠎⠓⠑⠀⠏⠁⠞⠞⠑⠙⠀⠞⠓⠑⠍⠀⠙⠕⠺⠝⠲	1
-Fall Art ATOS 1.8	"I want to make another picture," she said.	⠦⠠⠊⠀⠺⠁⠝⠞⠀⠞⠕⠀⠍⠁⠅⠑⠀⠁⠝⠕⠮⠗⠀⠏⠊⠉⠞⠥⠗⠑⠂⠴⠀⠩⠑⠀⠎⠙⠲	2
-Fall Art ATOS 1.8	"I want to make another picture," she said.	⠦⠠⠊⠀⠺⠁⠝⠞⠀⠞⠕⠀⠍⠁⠅⠑⠀⠁⠝⠕⠞⠓⠑⠗⠀⠏⠊⠉⠞⠥⠗⠑⠂⠴⠀⠎⠓⠑⠀⠎⠁⠊⠙⠲	1
+Fall Art ATOS 1.8	“I want to make another picture,” she said.	⠦⠠⠊⠀⠺⠁⠝⠞⠀⠞⠕⠀⠍⠁⠅⠑⠀⠁⠝⠕⠮⠗⠀⠏⠊⠉⠞⠥⠗⠑⠂⠴⠀⠩⠑⠀⠎⠙⠲	2
+Fall Art ATOS 1.8	“I want to make another picture,” she said.	⠦⠠⠊⠀⠺⠁⠝⠞⠀⠞⠕⠀⠍⠁⠅⠑⠀⠁⠝⠕⠞⠓⠑⠗⠀⠏⠊⠉⠞⠥⠗⠑⠂⠴⠀⠎⠓⠑⠀⠎⠁⠊⠙⠲	1
 Moving in The Grass (ATOS 1.0)	Moving in The Grass	⠠⠍⠕⠧⠬⠀⠔⠀⠠⠮⠀⠠⠛⠗⠁⠎⠎	2
 Moving in The Grass (ATOS 1.0)	Moving in The Grass	⠠⠍⠕⠧⠊⠝⠛⠀⠊⠝⠀⠠⠞⠓⠑⠀⠠⠛⠗⠁⠎⠎	1
 Moving in The Grass (ATOS 1.0)	Emilio found something moving in the grass.	⠠⠑⠍⠊⠇⠊⠕⠀⠋⠨⠙⠀⠐⠎⠹⠬⠀⠍⠕⠧⠬⠀⠔⠀⠮⠀⠛⠗⠁⠎⠎⠲	2
@@ -289,8 +289,8 @@ Moving in The Grass (ATOS 1.0)	He knew this wasn't a rock.	⠠⠓⠑⠀⠅⠝⠑
 Moving in The Grass (ATOS 1.0)	It was an animal!	⠠⠭⠀⠴⠀⠁⠝⠀⠁⠝⠊⠍⠁⠇⠖	2
 Moving in The Grass (ATOS 1.0)	It was an animal!	⠠⠊⠞⠀⠺⠁⠎⠀⠁⠝⠀⠁⠝⠊⠍⠁⠇⠖	1
 Lap Cat (ATOS 1.0)	Lap Cat	⠠⠇⠁⠏⠀⠠⠉⠁⠞	1
-Lap Cat (ATOS 1.0)	"Meow" said the cat.	⠦⠠⠍⠑⠪⠴⠀⠎⠙⠀⠮⠀⠉⠁⠞⠲	2
-Lap Cat (ATOS 1.0)	"Meow" said the cat.	⠦⠠⠍⠑⠕⠺⠴⠀⠎⠁⠊⠙⠀⠞⠓⠑⠀⠉⠁⠞⠲	1
+Lap Cat (ATOS 1.0)	“Meow” said the cat.	⠦⠠⠍⠑⠪⠴⠀⠎⠙⠀⠮⠀⠉⠁⠞⠲	2
+Lap Cat (ATOS 1.0)	“Meow” said the cat.	⠦⠠⠍⠑⠕⠺⠴⠀⠎⠁⠊⠙⠀⠞⠓⠑⠀⠉⠁⠞⠲	1
 Lap Cat (ATOS 1.0)	The cat jumped into a boy's lap.	⠠⠮⠀⠉⠁⠞⠀⠚⠥⠍⠏⠫⠀⠔⠞⠕⠀⠁⠀⠃⠕⠽⠄⠎⠀⠇⠁⠏⠲	2
 Lap Cat (ATOS 1.0)	The cat jumped into a boy's lap.	⠠⠞⠓⠑⠀⠉⠁⠞⠀⠚⠥⠍⠏⠑⠙⠀⠊⠝⠞⠕⠀⠁⠀⠃⠕⠽⠄⠎⠀⠇⠁⠏⠲	1
 Lap Cat (ATOS 1.0)	The boy pet the cat.	⠠⠮⠀⠃⠕⠽⠀⠏⠑⠞⠀⠮⠀⠉⠁⠞⠲	2
@@ -332,10 +332,10 @@ Lexi's Big Winter Coat (ATOS 1.8)	The coat is black with silver buttons.	⠠⠮�
 Lexi's Big Winter Coat (ATOS 1.8)	The coat is black with silver buttons.	⠠⠞⠓⠑⠀⠉⠕⠁⠞⠀⠊⠎⠀⠃⠇⠁⠉⠅⠀⠺⠊⠞⠓⠀⠎⠊⠇⠧⠑⠗⠀⠃⠥⠞⠞⠕⠝⠎⠲	1
 Lexi's Big Winter Coat (ATOS 1.8)	She can wear it when it snows.	⠠⠩⠑⠀⠉⠀⠺⠑⠜⠀⠭⠀⠱⠢⠀⠭⠀⠎⠝⠪⠎⠲	2
 Lexi's Big Winter Coat (ATOS 1.8)	She can wear it when it snows.	⠠⠎⠓⠑⠀⠉⠁⠝⠀⠺⠑⠁⠗⠀⠊⠞⠀⠺⠓⠑⠝⠀⠊⠞⠀⠎⠝⠕⠺⠎⠲	1
-Lexi's Big Winter Coat (ATOS 1.8)	Today, Lexie looked out the window and said, "Great!	⠠⠞⠙⠂⠀⠠⠇⠑⠭⠊⠑⠀⠇⠕⠕⠅⠫⠀⠳⠀⠮⠀⠺⠔⠙⠪⠀⠯⠀⠎⠙⠂⠀⠦⠠⠛⠗⠞⠖	2
-Lexi's Big Winter Coat (ATOS 1.8)	Today, Lexie looked out the window and said, "Great!	⠠⠞⠕⠙⠁⠽⠂⠀⠠⠇⠑⠭⠊⠑⠀⠇⠕⠕⠅⠑⠙⠀⠕⠥⠞⠀⠞⠓⠑⠀⠺⠊⠝⠙⠕⠺⠀⠁⠝⠙⠀⠎⠁⠊⠙⠂⠀⠦⠠⠛⠗⠑⠁⠞⠖	1
-Lexi's Big Winter Coat (ATOS 1.8)	I get to wear my coat!"	⠠⠊⠀⠛⠑⠞⠀⠞⠕⠀⠺⠑⠜⠀⠍⠽⠀⠉⠕⠁⠞⠖⠴	2
-Lexi's Big Winter Coat (ATOS 1.8)	I get to wear my coat!"	⠠⠊⠀⠛⠑⠞⠀⠞⠕⠀⠺⠑⠁⠗⠀⠍⠽⠀⠉⠕⠁⠞⠖⠴	1
+Lexi's Big Winter Coat (ATOS 1.8)	Today, Lexie looked out the window and said, “Great!	⠠⠞⠙⠂⠀⠠⠇⠑⠭⠊⠑⠀⠇⠕⠕⠅⠫⠀⠳⠀⠮⠀⠺⠔⠙⠪⠀⠯⠀⠎⠙⠂⠀⠦⠠⠛⠗⠞⠖	2
+Lexi's Big Winter Coat (ATOS 1.8)	Today, Lexie looked out the window and said, “Great!	⠠⠞⠕⠙⠁⠽⠂⠀⠠⠇⠑⠭⠊⠑⠀⠇⠕⠕⠅⠑⠙⠀⠕⠥⠞⠀⠞⠓⠑⠀⠺⠊⠝⠙⠕⠺⠀⠁⠝⠙⠀⠎⠁⠊⠙⠂⠀⠦⠠⠛⠗⠑⠁⠞⠖	1
+Lexi's Big Winter Coat (ATOS 1.8)	I get to wear my coat!”	⠠⠊⠀⠛⠑⠞⠀⠞⠕⠀⠺⠑⠜⠀⠍⠽⠀⠉⠕⠁⠞⠖⠴	2
+Lexi's Big Winter Coat (ATOS 1.8)	I get to wear my coat!”	⠠⠊⠀⠛⠑⠞⠀⠞⠕⠀⠺⠑⠁⠗⠀⠍⠽⠀⠉⠕⠁⠞⠖⠴	1
 Froggy Facts (ATOS 1.9)	Froggy Facts	⠠⠋⠗⠕⠶⠽⠀⠠⠋⠁⠉⠞⠎	2
 Froggy Facts (ATOS 1.9)	Froggy Facts	⠠⠋⠗⠕⠛⠛⠽⠀⠠⠋⠁⠉⠞⠎	1
 Froggy Facts (ATOS 1.9)	Riiiibbit! Frogs live almost everywhere on earth.	⠠⠗⠊⠊⠊⠊⠆⠊⠞⠖⠀⠠⠋⠗⠕⠛⠎⠀⠇⠊⠧⠑⠀⠁⠇⠍⠀⠐⠑⠽⠐⠱⠀⠕⠝⠀⠑⠜⠹⠲	2
