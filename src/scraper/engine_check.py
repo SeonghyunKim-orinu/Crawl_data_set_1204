@@ -115,6 +115,8 @@ def classify(eng: "Engine", item: dict, parts, nemeth: bool) -> str:
     b = item["braille"]
     if item["grade1_status"] == "site":
         return "site_page"
+    if write.is_math_item(item.get("latex_status", "no_math"), b):
+        return "math_g2"  # 수식 항목은 grade 2로 통일(사용자 결정 2026-12-09)
     try:
         if nemeth:
             texts = [(p.strip().replace(r"\$", "$"), bb.strip(BSP)) for kind, p, bb in parts if kind == "text"]

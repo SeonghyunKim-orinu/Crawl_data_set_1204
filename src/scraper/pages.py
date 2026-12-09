@@ -791,6 +791,13 @@ _NAME_WORD = r"\(?[A-Za-z]+(?:[-'’/][A-Za-z]+)*\)?,?"
 _NAME = rf"{_NAME_WORD}(?:\s+{_NAME_WORD})*"
 _SYM = r"(?:\$\\[A-Za-z]+\$|[^\sA-Za-z0-9()$\\]{1,2})"  # 통화 $(내부 표지 \$)는 수식 구분자 $와 헷갈려 쓰지 않는다
 OPERATION_NAMES = {"minus": "−", "multiplication": "×"}
+PUNCT_NAMES = [
+    (r"opening (?:double )?quotation marks?\s*(?:\(\s*\"\s*\))?", "“"),   # UEB 7.6 ⠦
+    (r"closing (?:double )?quotation marks?\s*(?:\(\s*\"\s*\))?", "”"),   # UEB 7.6 ⠴
+    (r"opening single quotation marks?\s*(?:\(\s*'\s*\))?", "‘"),         # UEB 7.6 ⠠⠦
+    (r"closing single quotation marks?\s*(?:\(\s*'\s*\))?", "’"),         # UEB 7.6 ⠠⠴
+    (r"ellipsis\s*\(\s*3 periods\s*\)", "..."),                           # UEB 7.3 ⠲⠲⠲
+]
 _NOT_SYMBOL_NAME = re.compile(r"indicator|terminator|prefix|capital", re.I)
 
 
@@ -805,6 +812,11 @@ def _symbol_of(cell: str) -> str | None:
         return c  # 그리스 문자 칸은 그 자체가 영문(인쇄) 글자다(UEB_Advanced 6 α ↔ ⠨⠁)
     if _NOT_SYMBOL_NAME.search(c):
         return None
+    for pat, ch in PUNCT_NAMES:
+        if re.fullmatch(pat, c, re.I):
+            # 방향이 있는 따옴표·줄임표(UEB 7.6, 7.3, 사용자 결정 2026-12-09). 사이트가 괄호에 보인 " ' 는 여닫음을
+            # 구분하지 못하므로 이름이 가리키는 문자로 적는다. 줄임표는 사이트가 "3 periods"라고 밝힌 것만
+            return ch
     op = re.fullmatch(r"(minus|multiplication)\s*(?:\(\s*[-x]\s*\))?", c, re.I)
     if op:
         # 연산 기호 이름(UEB 3.17: ⠐⠤ minus sign −, ⠐⠦ multiplication sign ×). 사이트가 괄호에 적은 ASCII 대용 글자

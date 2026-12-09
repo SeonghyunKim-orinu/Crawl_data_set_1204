@@ -25,7 +25,7 @@ def test_latex_ok(marked, latex):
 
 @pytest.mark.parametrize("marked, status", [
     ("floor 18", "no_math"), ("Pages 12-15", "no_math"), ("100x52", "no_math"), ("10-2", "no_math"), (r"\$500 prize", "no_math"),
-    (r"\$5.00 × 3", "latex_currency_conflict"), ("7∙8", "latex_unsupported"), ("√196", "latex_unsupported"),
+    (r"\$5.00 × 3", "latex_currency_conflict"), 
     ("A ∪ B = {1, 2}", "latex_unsupported"),
     # 서체 태그는 수식이 아니다(Foundation 13a): <i>Love의 i>L을 비교식으로 보지 않는다
     ("<i>Love the life you live.</i>", "no_math"), ("I will <b>not</b> go", "no_math"),  # 범위 끝에 연산자가 걸려 범위를 확정할 수 없다
@@ -117,3 +117,21 @@ def test_print_and_braille_in_one_paragraph():
 def test_yesno_print(prompt, want):
     from scraper.pages import _yesno_print
     assert _yesno_print(prompt) == want
+
+
+def test_math_item_grade2_only():
+    # 수식 항목은 grade 2로 통일(사용자 결정 2026-12-09): 규칙 grade 1 후보를 만들지 않는다
+    rows = build_rows({**ITEM, "type": "lesson"}, "5+6", "⠼⠑⠐⠖⠼⠋", "UEB_Foundation")
+    assert rows[0]["latex_status"] == "ok" and rows[0]["grade1"] == "" and rows[0]["grade1_status"] == "g1_unsupported"
+    rows = build_rows({**ITEM, "type": "lesson"}, "floor 18", "⠋⠇⠕⠕⠗⠀⠼⠁⠓", "UEB_Foundation")
+    assert rows[0]["latex_status"] == "no_math" and rows[0]["grade1_status"] == "candidate"
+
+
+@pytest.mark.parametrize("marked, braille, latex", [
+    # 2026-12-09 사용자 요청: 수식인데 LaTeX 표기가 없던 항목
+    ("7∙8", "", r"$7\cdot8$"), ("√196", "", r"$\sqrt{196}$"), ("√", "", r"$\surd$"),
+    ("10-2", "⠼⠁⠚⠐⠤⠼⠃", r"$10-2$"), ("100x52", "⠼⠁⠚⠚⠐⠦⠼⠑⠃", r"$100\times 52$"), ("=", "⠐⠶", r"$=$"),
+    ("4-8 = -4", "", r"$4-8 = -4$"), ("45÷9 = ?", "", r"$45\div9 = ?$"),
+])
+def test_latex_added_20261209(marked, braille, latex):
+    assert to_latex(marked, braille) == (latex, "ok")

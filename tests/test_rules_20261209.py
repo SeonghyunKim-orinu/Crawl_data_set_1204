@@ -46,10 +46,19 @@ def test_symbol_name_to_character(cell, expected):
 
 
 def test_symbol_table_drops_same_character_with_different_braille():
-    t = table('<table class="brailletable"><tr><td>Opening Quotation Marks (")</td><td><span class="braille">⠦</span></td></tr>'
-              '<tr><td>Closing Quotation Marks (")</td><td><span class="braille">⠴</span></td></tr>'
+    # 같은 문자가 다른 점자로 나오면 모두 버린다(Dot (.) ↔ ⠲, Decimal (.) ↔ ⠨)
+    t = table('<table class="brailletable"><tr><td>Period (.)</td><td><span class="braille">⠲</span></td></tr>'
+              '<tr><td>Decimal Point (.)</td><td><span class="braille">⠨</span></td></tr>'
               '<tr><td>Comma (,)</td><td><span class="braille">⠂</span></td></tr></table>')
     assert pages.symbol_name_pairs(t) == [(",", "⠂")]
+
+
+def test_quotation_marks_and_ellipsis_20261209():
+    # 여닫는 따옴표는 방향 있는 문자로(UEB 7.6), 줄임표는 사이트가 3 periods라 밝힌 것만 ...(UEB 7.3)
+    rows = pages.extract_lesson(cached("/uebliterary/unit5a"))
+    for pair in [("“", "⠦"), ("”", "⠴"), ("...", "⠲⠲⠲"), ("‘", "⠠⠦"), ("’", "⠠⠴")]:
+        assert pair in rows
+    assert pages._symbol_of("Ellipsis") is None
 
 
 def test_unit3b_symbols_and_annotated_example():

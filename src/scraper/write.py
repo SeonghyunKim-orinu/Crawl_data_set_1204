@@ -213,15 +213,30 @@ LATEX_REV = {
     "÷": r"\div", "×": r"\times", "·": r"\cdot", "±": r"\pm", "≤": r"\leq", "≥": r"\geq", "≠": r"\neq",
     "≈": r"\approx", "∞": r"\infty", "π": r"\pi", "°": r"^\circ", "∠": r"\angle", "△": r"\triangle",
     "◯": r"\bigcirc", "∪": r"\cup", "∩": r"\cap", "→": r"\rightarrow", "−": "-",
+    # 2026-12-09 추가(사용자 요청: 수식인데 LaTeX 표기가 없던 항목). 기호 하나에 표준 LaTeX 명령 하나
+    "∙": r"\cdot", "∓": r"\mp", "≯": r"\ngtr", "≮": r"\nless", "∗": r"\ast", "≅": r"\cong", "≇": r"\ncong",
+    "⊥": r"\perp", "⟂": r"\perp", "∥": r"\parallel", "∦": r"\nparallel", "∈": r"\in", "∉": r"\notin",
+    "⊂": r"\subset", "⊃": r"\supset", "⊆": r"\subseteq", "⊇": r"\supseteq", "∅": r"\emptyset",
+    "∴": r"\therefore", "∵": r"\because", "←": r"\leftarrow", "↔": r"\leftrightarrow", "↛": r"\nrightarrow",
+    "⟹": r"\Longrightarrow", "⟶": r"\longrightarrow", "⇢": r"\dashrightarrow", "⇠": r"\dashleftarrow",
+    "□": r"\square", "■": r"\blacksquare", "▲": r"\blacktriangle", "⨀": r"\bigodot",
+    "α": r"\alpha", "β": r"\beta", "γ": r"\gamma", "δ": r"\delta", "θ": r"\theta", "λ": r"\lambda",
+    "μ": r"\mu", "σ": r"\sigma", "φ": r"\phi", "ω": r"\omega", "Δ": r"\Delta", "Σ": r"\Sigma",
 }
 FRACTION_CHARS = {"¼": r"\frac{1}{4}", "½": r"\frac{1}{2}", "¾": r"\frac{3}{4}"}
 SUP_REV = {v: k for k, v in SUP.items() if k != "−"}
 SUB_REV = {v: k for k, v in SUB.items() if k != "−"}
-MATH_CHARS = set(LATEX_REV) | set(FRACTION_CHARS) | set(SUP_REV) | set(SUB_REV)
-# 수식 기호인데 역대응표에 없는 것: 있으면 LaTeX 행을 만들지 않는다(latex_unsupported). [ ] …는 평문에서도 쓰므로 뺀다
-UNSUPPORTED_MATH = (set(TEX_CHARS.values()) - MATH_CHARS - {"[", "]", "…"}) | {"∙", "√", "⟂", "¢"}
-OPERATORS = set("+-=<>") | {"−", "×", "÷", "·", "±", "≤", "≥", "≠", "≈", "→", "∪", "∩"}
+MATH_CHARS = set(LATEX_REV) | set(FRACTION_CHARS) | set(SUP_REV) | set(SUB_REV) | {"√"}
+# 수식 기호인데 역대응표에 없는 것: 있으면 LaTeX 행을 만들지 않는다(latex_unsupported). [ ] …는 평문에서도 쓰므로 뺀다.
+# ¢는 통화 기호라 수식이 아니다(2026-12-09)
+UNSUPPORTED_MATH = set(TEX_CHARS.values()) - MATH_CHARS - {"[", "]", "…"}
+OPERATORS = set("+-=<>") | {"−", "×", "÷", "·", "±", "≤", "≥", "≠", "≈", "→", "∪", "∩",
+                             # 2026-12-09: 관계·집합 기호도 양쪽 피연산자를 한 수식으로 잇는다(∠L ≅ ∠M, Q ⊥ R)
+                             "∙", "∓", "∗", "≯", "≮", "≅", "≇", "⊥", "⟂", "∥", "∦", "∈", "∉", "⊂", "⊃", "⊆", "⊇",
+                             "∴", "←", "↔", "⟹", "⟶"}
 TRAIL = ".,?!;:"
+# 뒤 낱말 하나에 붙는 기호(∠ M = angle M, △ ABC). 띄어 썼어도 뒤 피연산자까지 수식 부분이다
+PREFIX_SIGNS = {"∠", "△", "▲", "◯", "√"}
 _MARK = re.compile(r"(?<!\\)\$(.+?)(?<!\\)\$")
 
 
@@ -230,17 +245,22 @@ TYPEFORM_TAG = re.compile(r"</?[biu]>")
 
 
 def _bare(tok: str) -> str:
-    return TYPEFORM_TAG.sub("", tok).rstrip(TRAIL)
+    t = TYPEFORM_TAG.sub("", tok)
+    return t if t == "?" else t.rstrip(TRAIL)  # ? 하나뿐인 낱말은 빈칸 자리(45÷9 = ?)라 문장부호가 아니다
 
 
 def _is_op(tok: str) -> bool:
     return tok in OPERATORS
 
 
-_PART = r"(?:\d[\d.,]*|[A-Za-z])"
+_PART = r"(?:\d[\d.,]*…?|[A-Z]{2,3}|[A-Za-z])"  # 3.14… 처럼 숫자 뒤 줄임표, 선분·점 이름(EF, GH)
 # 숫자·변수 하나, 또는 연산자(- + − × ÷ ·, 숫자 사이의 x)로 이은 숫자·변수(27-15, 8x4). CLAUDE.md 1장 "수식 부분의 범위":
 # 수식 기호가 든 낱말과 "그 사이를 잇는 숫자·변수·연산자 낱말"을 묶는다. 이 낱말만으로는 수식이 아니다(Pages 12-15, 100x52).
-_OPERAND = re.compile(rf"\(?{_PART}(?:(?:[-+−×÷·]|(?<=\d)x(?=\d)){_PART})*\)?")
+_OPERAND = re.compile(rf"\(?[-−]?{_PART}(?:(?:[-+−×÷·∙]|(?<=\d)x(?=\d)){_PART})*\)?|\?|_+")
+# 앞에 붙은 음수 기호(-4), 빈칸 자리(? ____)도 피연산자다(4-8 = -4, 45÷9 = ?).
+# 사이트 점자가 확인한 연산 기호(UEB 3.17): 점자에 ⠐⠤(minus)가 있으면 숫자 사이 -를, ⠐⠦(multiplication)가 있으면
+# 숫자 사이 x를 연산 기호로 본다(10-2, 100x52). 점자가 확인하지 않으면 붙임표·글자다(Pages 12-15). to_latex가 정한다
+_CONFIRMED = {"-": False, "x": False}
 
 
 def _is_operand(tok: str) -> bool:
@@ -251,7 +271,9 @@ def _is_mathy(tok: str) -> bool:
     """수식 기호(역대응표 기호·첨자·분수 문자, 숫자·글자 사이의 + = < >)가 든 낱말."""
     t = _bare(tok)
     return any(c in MATH_CHARS or c in UNSUPPORTED_MATH for c in t) or bool(
-        re.search(r"[0-9A-Za-z)][+=<>][0-9A-Za-z(]", t))
+        re.search(r"[0-9A-Za-z)_][+=<>][0-9A-Za-z(_?]", t)) or (
+        _CONFIRMED["-"] and bool(re.search(r"[0-9)]-[0-9(]", t))) or (
+        _CONFIRMED["x"] and bool(re.search(r"\dx\d", t)))
 
 
 def _plain_ranges(tokens: list[str]) -> list[tuple[int, int]]:
@@ -264,7 +286,7 @@ def _plain_ranges(tokens: list[str]) -> list[tuple[int, int]]:
         a = b = i
         while b + 1 < n and _bare(tokens[b]) == tokens[b]:
             cur, nxt = tokens[b], tokens[b + 1]
-            if (_is_op(nxt) and b + 2 < n and (_is_operand(tokens[b + 2]) or _is_mathy(tokens[b + 2]))) or ((_is_op(cur) or cur[-1:] in OPERATORS) and (_is_operand(nxt) or _is_mathy(nxt))):
+            if (_is_op(nxt) and b + 2 < n and (_is_operand(tokens[b + 2]) or _is_mathy(tokens[b + 2]))) or ((_is_op(cur) or cur[-1:] in OPERATORS or cur in PREFIX_SIGNS) and (_is_operand(nxt) or _is_mathy(nxt))):
                 b += 1
             else:
                 break
@@ -301,6 +323,27 @@ def plain_to_latex(math: str) -> str | None:
             out.append(mark + "{" + "".join(table[x] for x in math[i:j]) + "}")
             i = j
             continue
+        if c == "√":
+            # 근호: 바로 뒤의 숫자·글자 묶음이 근호 안이다(√144 → \sqrt{144}). 뒤에 없으면 기호 자체(\surd)
+            m = re.match(r"[0-9A-Za-z.]+", math[i + 1:])
+            out.append(r"\sqrt{" + m.group() + "}" if m else r"\surd")
+            i += 1 + (len(m.group()) if m else 0)
+            continue
+        if c == "x" and _CONFIRMED["x"] and 0 < i < len(math) - 1 and math[i - 1].isdigit() and math[i + 1].isdigit():
+            out.append(r"\times ")  # 사이트 점자가 곱하기(⠐⠦)로 확인한 x(UEB 3.17)
+            i += 1
+            continue
+        if c in "︎️":
+            i += 1  # 글꼴 모양 선택 문자(↔︎ 뒤 U+FE0E). 보이지 않고 뜻이 없어 LaTeX 명령에 붙이지 않는다
+            continue
+        if c == "…":
+            out.append(r"\ldots")  # 수식 안의 줄임표(π = 3.14…)
+            i += 1
+            continue
+        if c == "_":
+            out.append(r"\_")  # 빈칸 자리. 수식 안의 _는 아래첨자 명령이라 글자로 적는다
+            i += 1
+            continue
         cmd = LATEX_REV.get(c) or FRACTION_CHARS.get(c)
         if cmd is None:
             out.append(c)
@@ -311,9 +354,13 @@ def plain_to_latex(math: str) -> str | None:
     return "".join(out)
 
 
-def to_latex(marked: str) -> tuple[str, str]:
-    """(LaTeX 표기, latex_status). 내부 표지가 든 정제된 print 한 줄을 받는다.
+def to_latex(marked: str, braille: str = "") -> tuple[str, str]:
+    """(LaTeX 표기, latex_status). 내부 표지가 든 정제된 print 한 줄과 그 사이트 점자를 받는다.
     상태: ok / no_math / latex_unsupported / latex_currency_conflict."""
+    _CONFIRMED["-"], _CONFIRMED["x"] = "⠐⠤" in braille, "⠐⠦" in braille
+    one = marked.strip()
+    if len(one) == 1 and (one in "=<>" or one in LATEX_REV or one == "√"):
+        return f"${plain_to_latex(one)}$", "ok"  # 기호 하나뿐인 항목(기호 이름표: =, ∥, ≅, α …)
     pieces = _MARK.split(marked)  # 짝수: 평문, 홀수: MathML·HTML 첨자의 원저자 TeX
     has_marker = len(pieces) > 1
     plain_tokens = " ".join(pieces[0::2]).split()
@@ -340,7 +387,7 @@ def to_latex(marked: str) -> tuple[str, str]:
                 return "", "latex_unsupported"
             built += tokens[pos:a]
             text = " ".join(tokens[a:b + 1])
-            core = text.rstrip(TRAIL)
+            core = text if _bare(tokens[b]) == "?" else text.rstrip(TRAIL)  # 끝의 빈칸 자리 ?는 수식 안이다
             tail = text[len(core):]
             if core.count("(") != core.count(")") or re.match(r"[\"'“‘]", core):
                 return "", "latex_unsupported"  # 범위를 확실히 정할 수 없다
@@ -360,9 +407,9 @@ def to_latex(marked: str) -> tuple[str, str]:
     return "".join(out), "ok"
 
 
-def latex_lines(marked: str) -> tuple[str, str]:
+def latex_lines(marked: str, braille: str = "") -> tuple[str, str]:
     """셀 안 줄바꿈이 있으면 줄마다 바꾼다. 수식이 한 줄에도 없으면 no_math."""
-    results = [to_latex(l) for l in marked.split("\n")]
+    results = [to_latex(l, braille) for l in marked.split("\n")]
     statuses = {s for _, s in results}
     for bad in ("latex_currency_conflict", "latex_unsupported"):
         if bad in statuses:
@@ -393,6 +440,12 @@ def grade1_for(marked: str, symbol: str, braille: str, course: str, site_grade) 
     return (g, "candidate") if g is not None else ("", "g1_unsupported")
 
 
+def is_math_item(latex_status: str, braille: str) -> bool:
+    """수식 항목: 수식 표기가 있는 항목(latex_status가 no_math가 아님)이거나 Nemeth 전환(⠸⠩)이 든 항목.
+    수식 항목은 grade 2로 통일한다(사용자 결정 2026-12-09)."""
+    return latex_status != "no_math" or "⠸⠩" in braille
+
+
 # UEB 3.17 연산·비교 기호: + − × ÷ = < >, UEB 3.12 반복 기호(ditto) ⠐⠂
 OPERATION_SIGNS = ("⠐⠖", "⠐⠤", "⠐⠦", "⠐⠌", "⠐⠶", "⠈⠣", "⠈⠜", "⠐⠂")
 
@@ -401,8 +454,11 @@ def build_rows(item: dict, marked: str, braille: str, course: str) -> list[dict]
     """항목 하나의 processed 행들(지문이 나뉘면 여러 개). 반환 행에는 아직 split_from이 없다."""
     def row(m, b, split):
         symbol = plain_math(m)
-        latex, lstatus = latex_lines(m)
+        latex, lstatus = latex_lines(m, b)
         g1, gstatus = grade1_for(m, symbol, b, course, item.get("site_grade", 2))
+        if is_math_item(lstatus, b) and gstatus != "site":
+            # 수식 항목은 grade 2로 통일한다(사용자 결정 2026-12-09): 사이트 점자 grade 2 행만 두고 규칙 grade 1은 만들지 않는다
+            g1, gstatus = "", "g1_unsupported"
         return {"section": item["section"], "print": symbol, "print_latex": latex, "latex_status": lstatus,
                 "braille": b, "grade1": g1, "grade1_status": gstatus, "source_url": item.get("source_url", ""),
                 "type": item.get("type", ""), "site_grade": item.get("site_grade", 2), "split": split}
