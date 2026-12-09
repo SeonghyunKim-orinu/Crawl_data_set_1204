@@ -69,7 +69,7 @@
 - **사이트 점자의 grade를 항목마다 판별한다**(사용자 결정 2026-12-08). 축약이 있으면 grade 2다(UEB Section 10). engine-checker가 `engine_check.py`의 `classify`로 판별하고 근거를 `grade_basis`에 남긴다.
   - `engine_g1`: 사이트 점자 = 엔진 grade 1 결과 → **grade 1 행만** 둔다(사이트 점자, grade 2 행 없음). 예: `floor 18`. 단 규칙 grade 1 후보(`candidate`)가 있으면 그 후보도 사이트 점자와 같아야 한다(엔진 grade 1의 축약 오류 `They` → `⠠⠹⠑⠽` 대비, 사용자 결정 2026-12-08). 후보를 못 만드는 항목(수식 등)은 엔진 grade 1 일치만 본다.
   - `engine_g2`: 사이트 점자 = 엔진 grade 2 결과 → grade 2 행(사이트 점자) + 규칙으로 만든 grade 1 행(선별 기준 통과 시).
-  - `rule_g1`: 엔진 결과와는 다르지만 규칙의 비축약 점자와 같음 → grade 1 행만 둔다. 예: 단독 글자 `b` ↔ `⠃`(grade 2라면 `⠰`가 필요하다 UEB 5.7.1, 비축약에는 없어도 된다 UEB 2.5.5).
+  - `rule_g1`: 엔진 grade 1과는 다르지만 규칙의 비축약 점자와 같음 → grade 1 행만 둔다. 예: 단독 글자 `b` ↔ `⠃`(grade 2라면 `⠰`가 필요하다 UEB 5.7.1, 비축약에는 없어도 된다 UEB 2.5.5). **엔진 grade 2와 같아도 `engine_g2`보다 먼저 본다**(사용자 결정 2026-12-09): 규칙 비축약과 같으면 축약이 없기 때문이다. 예: `‘` ↔ `⠠⠦`(엔진 grade 1은 `⠰⠠⠦`), `Room 24a`, `LHMDS`.
   - `undetermined`: 어느 쪽과도 다름 → grade 2 행으로 두고(사이트 점자가 정답) 판별 불가로 기록만 한다. 그 뒤 규칙 grade 1 행은 선별 기준대로.
   - `site_page`: 페이지가 비축약으로 표시됨(아래 `site_grade: 1`) → grade 1 행만.
   - `math_g2`: **수식 항목은 grade 2로 통일한다**(사용자 결정 2026-12-09). 수식 항목은 수식 표기가 있는 항목(`latex_status`가 `no_math`가 아님)이거나 Nemeth 전환 `⠸⠩`가 든 항목이다(`write.is_math_item`). 사이트 점자 grade 2 행만 두고(기호 표기·LaTeX 표기), 규칙 grade 1은 만들지 않는다(`g1_unsupported`). 위 판별보다 먼저 본다(`site_page`만 예외). 수식만 있는 항목은 축약이 생길 수 없어 점자가 grade 1과 같아도 grade 2로 적는다.
@@ -108,6 +108,8 @@
   - 나누는 위치는 영문과 점자의 문장 끝(UEB Section 7의 `⠲ ⠖ ⠦`) 개수와 종류가 순서대로 모두 같을 때만 정한다(1순위). 2순위(단어 위치)는 지문에 쓰지 않는다.
   - 1순위가 안 되는 문단은 **나누지 않고 문단 전체를 한 행**으로 둔다(사용자 위임 결정 2026-12-08). 셀 안 `\n`도 넣지 않는다. 쌍 자체는 사이트가 확인한 것이므로 맞고, 잘못 나눈 문장 쌍이 생기지 않는다. `sentence_check.jsonl`에 `split: "unsplit"`으로 남겨 보고서 2에서 따로 센다(v3 기준 1,320문단 중 8개).
   - 나눈 문장과 나누지 않은 문단 모두 엔진 비교 수치를 남긴다(5장 보고서 2).
+- **여닫는 큰따옴표를 구분한다**(사용자 결정 2026-12-09, UEB 7.6): 영문의 곧은 따옴표 `"`를 자리에 따라 여는 `“`(U+201C)·닫는 `”`(U+201D)로 적는다(`write.directional_quotes`, 정제 사유 `directional_quotes`). 여는 따옴표는 공백·여는 괄호·대시 뒤에서 글자 앞, 닫는 따옴표는 글자 뒤에서 공백·문장부호 앞이고, 여닫음이 차례로 번갈아 짝이 모두 맞을 때만 바꾼다. 점자는 바꾸지 않는다(사이트 점자 `⠦ ⠴`가 이미 여닫음을 구분한다). 그대로 `"`로 두는 것: 인치 표시(`6'4"`), 반복 기호 `⠐⠂` 항목(UEB 3.12), 방향 없는 따옴표 `⠠⠶` 항목, 짝이 맞지 않거나 자리로 정할 수 없는 항목(추측하지 않는다).
+  - **작은따옴표도 같다**(사용자 결정 2026-12-09, UEB 7.6): 곧은 `'`를 여는 `‘`(U+2018)·닫는 `’`(U+2019)로 적는다(`write.directional_single_quotes`). 단어 안의 `'`(`Frost's`, `don't`)는 아포스트로피(`⠄`)라 그대로 둔다. 단어 앞뒤의 `'`는 자리로 방향을 정하고, 여닫음이 번갈아 짝이 모두 맞고 그 수가 점자의 여는 `⠠⠦`(뒤에 같은 단어가 이어짐)·닫는 `⠠⠴`(앞에 같은 단어가 있음) 수와 같을 때만 바꾼다(혼자 쓴 `⠠⠦` His·`⠠⠴` Was와 구분). 복수 소유격(`parents'`), 생략(`'em`), 피트 표시(`5' 6"`)는 `'` 그대로다. grade 1 대응표: `‘` → `⠠⠦`, 단어 끝 `’` → `⠠⠴`.
 - 중복 행은 임의로 삭제하지 않는다. 발견하면 보고만 한다.
 
 ### 정답 예시 (few-shot) — 산출물은 반드시 이 형태로만 만든다
@@ -120,12 +122,12 @@ Unit 3 Practice	Can you call me?	⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦	2
 Unit 3 Practice	Can you call me?	⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦	1
 Unit 3 Practice	I will wait for you.	⠠⠊⠀⠺⠀⠺⠁⠊⠞⠀⠿⠀⠽⠲	2
 Unit 3 Practice	I will wait for you.	⠠⠊⠀⠺⠊⠇⠇⠀⠺⠁⠊⠞⠀⠋⠕⠗⠀⠽⠕⠥⠲	1
-Unit 5 More Single-Cell Punctuation [UEB § 7.4]	"Hey, that is not fair!" he yelled.	⠦⠠⠓⠑⠽⠂⠀⠞⠀⠊⠎⠀⠝⠀⠋⠁⠊⠗⠖⠴⠀⠓⠑⠀⠽⠑⠇⠇⠫⠲	2
+Unit 5 More Single-Cell Punctuation [UEB § 7.4]	“Hey, that is not fair!” he yelled.	⠦⠠⠓⠑⠽⠂⠀⠞⠀⠊⠎⠀⠝⠀⠋⠁⠊⠗⠖⠴⠀⠓⠑⠀⠽⠑⠇⠇⠫⠲	2
 Unit 4 Signs of Operation and Comparison Practice	9÷3 = 3	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	2
 Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉	2
 ```
-- `welcome`·`floor 18`은 사이트 점자가 엔진 grade 1과 같아(`engine_g1`, 1장 "Grade 행 규칙") grade 2 행 없이 사이트 점자 grade 1 행만 있다. `Can you call me?`·`I will wait for you.`(사이트에서는 한 항목이고 문장마다 행을 나눴다)와 `"Hey…"`는 축약이 있어(`engine_g2`) grade 2 행이 먼저 온다.
-- 규칙으로 만든 grade 1 행의 점자는 **형태를 보여 주는 예**다. 실제 값은 `grade1.py`가 만들고 엔진과 같을 때만 들어간다. `"Hey…"` 예처럼 grade 1이 기준을 통과하지 못한 항목은 grade 2 행만 있다.
+- `welcome`·`floor 18`은 사이트 점자가 엔진 grade 1과 같아(`engine_g1`, 1장 "Grade 행 규칙") grade 2 행 없이 사이트 점자 grade 1 행만 있다. `Can you call me?`·`I will wait for you.`(사이트에서는 한 항목이고 문장마다 행을 나눴다)와 `“Hey…”`는 축약이 있어(`engine_g2`) grade 2 행이 먼저 온다.
+- 규칙으로 만든 grade 1 행의 점자는 **형태를 보여 주는 예**다. 실제 값은 `grade1.py`가 만들고 엔진과 같을 때만 들어간다. `“Hey…”` 예처럼 grade 1이 기준을 통과하지 못한 항목은 grade 2 행만 있다.
 - 마지막 두 행은 수식 항목이다(v3 Foundation Unit 4 실제 행). 같은 사이트 점자에 기호 표기 행과 LaTeX 표기 행이 둘 다 있다. 수식 항목은 grade 2로 통일하므로(`math_g2`, 사용자 결정 2026-12-09) 기호 표기 grade 2 → LaTeX 표기 grade 2 두 행이다.
 - 한 행은 문장 하나다(한 단어짜리 문장은 이웃 문장에 붙인다). Section은 그 항목이 나온 페이지의 제목이다.
 - 행 순서는 사이트에 나오는 순서 그대로다(Unit 안에서 페이지를 따라간 순서).
