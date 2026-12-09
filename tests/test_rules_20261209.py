@@ -127,3 +127,14 @@ def test_dots_word_table_20261209():
     # 글자 묶음 표(17a ance ⠨⠑ (dots 4-6) e)도 형태는 같지만 --word-table로 지정하지 않으면 수집하지 않는다
     content = BeautifulSoup(paths.load("/uebliterary/unit17a"), "lxml").select_one("#content")
     assert not any(p == "ance" for p, _ in pages.extract_lesson(content))
+
+
+def test_roman_and_digit_tables_20261209():
+    # Foundation 19b #0 가로 `iv | ⠊⠧`, Nemeth 9a·1a 점자 행이 위인 2행 표(사용자 요청 2026-12-09)
+    assert pages._table_pairs(_first_table("/uebliterary/unit19b")) == [("iv", "⠊⠧"), ("x", "⠰⠭")]
+    ts = BeautifulSoup(paths.load("/nemeth/unit9a"), "lxml").select_one("#content").select("table.brailletable")
+    assert pages._table_pairs(ts[2])[0] == ("II", "⠠⠠⠊⠊")
+    ts = BeautifulSoup(paths.load("/nemeth/unit1a"), "lxml").select_one("#content").select("table.brailletable")
+    assert pages._table_pairs(ts[1])[0] == ("1", "⠼⠂") and len(pages._table_pairs(ts[1])) == 10
+    # 같은 모양의 기호 이름표(Numeric Indicator (#) | ⠼)는 로마 숫자 표로 읽지 않는다
+    assert pages._roman_row_pairs([["Comma", "⠂"]]) is None

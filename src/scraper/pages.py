@@ -731,6 +731,9 @@ def _table_cells(table: Tag) -> list[tuple[str, str]]:
     dots_pairs = _dots_word_pairs(rows)
     if dots_pairs is not None:
         return dots_pairs
+    roman_pairs = _roman_row_pairs(rows)
+    if roman_pairs is not None:
+        return roman_pairs
     pairs, vertical = [], False
     for upper, lower in zip(rows, rows[1:]):
         is_print_row = any(c and not _is_braille_cell(c) for c in upper)
@@ -746,7 +749,7 @@ def _table_cells(table: Tag) -> list[tuple[str, str]]:
             if p:
                 pairs.append((p, b))
     if not vertical:
-        return []
+        return _braille_above_pairs(rows)
     braille_cells = sum(1 for row in rows for c in row if c and _is_braille_cell(c))
     if braille_cells != len(pairs):
         raise ValueError(f"표의 점자 칸 {braille_cells}개 중 {len(pairs)}개만 영문 칸과 맞물림")
@@ -783,6 +786,28 @@ def _header_word_pairs(rows: list[list[str]]) -> list[tuple[str, str]] | None:
                 word = re.sub(r"\s*\*+$", "", word)  # 각주 표시(5b `little *` ↔ ⠇⠇): 점자에 별표 ⠐⠔(UEB 3.3)가 없으면 학습용 표시
             pairs.append((word, braille))
     return pairs
+
+
+def _braille_above_pairs(rows: list[list[str]]) -> list[tuple[str, str]]:
+    """점자 행 하나 바로 아래 영문 행 하나가 칸마다 맞물린 2행 표(사용자 요청 2026-12-09, Nemeth 1a 숫자 표 `⠼⠂ | 1`,
+    9a 로마 숫자 표 `⠰⠊ | i`). 영문 행이 위인 표가 하나도 아닐 때만 본다(영문·점자 행이 번갈아 있는 표와 섞지 않는다)."""
+    if len(rows) != 2:
+        return []
+    upper, lower = rows
+    if len(upper) != len(lower) or not all(c and _is_braille_cell(c) for c in upper) or             not all(c and not _is_braille_cell(c) for c in lower):
+        return []
+    return list(zip(lower, upper))
+
+
+_ROMAN = re.compile(r"[ivxlcdm]+|[IVXLCDM]+")
+
+
+def _roman_row_pairs(rows: list[list[str]]) -> list[tuple[str, str]] | None:
+    """'iv | ⠊⠧' 처럼 행마다 로마 숫자 칸 하나와 점자 칸 하나인 표(사용자 요청 2026-12-09, Foundation 19b #0).
+    같은 모양의 기호 이름표(Comma | ⠂)와 구분하려고 왼쪽 칸이 모두 로마 숫자일 때만 쓴다. 아니면 None."""
+    if not rows or any(len(r) != 2 or not _ROMAN.fullmatch(r[0]) or not _is_braille_cell(r[1]) for r in rows):
+        return None
+    return [(r[0], r[1]) for r in rows]
 
 
 _DOTS_NOTE = re.compile(r"\(dots? [1-6](?:-[1-6])*\) ?\(?[a-z]+\)?")
