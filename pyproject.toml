@@ -25,4 +25,4 @@ dev = [
 ]
 
 [tool.uv.sources]
-ueb-braille = { path = "../ueb_nameth_rbmt", editable = true }
+ueb-braille = { path = "../../01_공유 자료/ueb_nameth_rbmt", editable = true }

@@ -98,17 +98,25 @@ requirements.txt         # uv 없이 pip로 설치할 때
 
 ## 준비
 
+폴더 구조(엔진은 `pyproject.toml`의 상대 경로 `../../01_공유 자료/ueb_nameth_rbmt`로 연결된다):
+
+```
+private/
+├── 01_공유 자료/ueb_nameth_rbmt/          # 엔진
+└── 02_적응 과제/01_점자 언어의 특수성에 대하여/   # 이 프로젝트
+```
+
 ```bash
-git clone https://github.com/SeonghyunKim-orinu/Crawl_data_set_1204.git
-git clone https://github.com/orinu-ai/ueb_nameth_rbmt.git   # 엔진 ueb-braille v5.10.1-beta, 프로젝트 옆 폴더에 둔다
-cd Crawl_data_set_1204
-uv sync                                 # Python과 의존 패키지 설치(엔진은 ../ueb_nameth_rbmt를 editable로 연결)
+git clone https://github.com/orinu-ai/ueb_nameth_rbmt.git "01_공유 자료/ueb_nameth_rbmt"   # 엔진 ueb-braille v5.10.1-beta
+git clone https://github.com/SeonghyunKim-orinu/Crawl_data_set_1204.git "02_적응 과제/01_점자 언어의 특수성에 대하여"
+cd "02_적응 과제/01_점자 언어의 특수성에 대하여"
+uv sync                                 # Python과 의존 패키지 설치(엔진은 ../../01_공유 자료/ueb_nameth_rbmt를 editable로 연결)
 uv run playwright install chromium      # 수집(crawl.py)에만 필요
 uv run pytest -q                        # 252개 통과해야 한다(네트워크 없음)
 ```
 
 - [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지는 사용자 승인 후 `uv add`로만 추가합니다.
-- uv를 쓸 수 없으면 `pip install -r requirements.txt`, `pip install -e ../ueb_nameth_rbmt`, `export PYTHONPATH=src` 뒤에 `uv run python …` 대신 `python …`으로 실행합니다.
+- uv를 쓸 수 없으면 `pip install -r requirements.txt`, `pip install -e "../../01_공유 자료/ueb_nameth_rbmt"`, `export PYTHONPATH=src` 뒤에 `uv run python …` 대신 `python …`으로 실행합니다.
 - 멀티 에이전트로 실행하려면 [Claude Code](https://claude.com/claude-code)가 필요합니다.
 
 | 패키지 | 용도 |

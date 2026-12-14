@@ -1751,7 +1751,7 @@ requires-dist = [
     { name = "scrapy", specifier = ">=2.20.0" },
     { name = "scrapy-playwright", specifier = ">=0.0.48" },
     { name = "seaborn", specifier = ">=0.13.2" },
-    { name = "ueb-braille", editable = "../ueb_nameth_rbmt" },
+    { name = "ueb-braille", editable = "../../01_공유 자료/ueb_nameth_rbmt" },
 ]
 
 [package.metadata.requires-dev]
@@ -1895,7 +1895,7 @@ wheels = [
 [[package]]
 name = "ueb-braille"
 version = "5.10.1b0"
-source = { editable = "../ueb_nameth_rbmt" }
+source = { editable = "../../01_공유 자료/ueb_nameth_rbmt" }
 dependencies = [
     { name = "wordfreq" },
 ]

@@ -422,7 +422,7 @@ analyst는 **페이지의 모든 표를 하나씩 이어 읽고** 판단해 plan
 - 캐시가 있으면 요청하지 않는다. 캐시를 지우고 새로 받는 것은 **사용자가 승인했을 때만** 한다.
 
 ### 엔진 (`ueb-braille`)
-- https://github.com/orinu-ai/ueb_nameth_rbmt v5.10.1-beta. 프로젝트 **옆 폴더** `../ueb_nameth_rbmt`에 클론하고 `pyproject.toml`의 `[tool.uv.sources]`로 연결되어 있다(editable). pip 환경은 `pip install -e ../ueb_nameth_rbmt`.
+- https://github.com/orinu-ai/ueb_nameth_rbmt v5.10.1-beta. `01_공유 자료/ueb_nameth_rbmt`에 클론하고(프로젝트 기준 상대 경로 `../../01_공유 자료/ueb_nameth_rbmt`, 폴더 이동 2026-12-14) `pyproject.toml`의 `[tool.uv.sources]`로 연결되어 있다(editable). pip 환경은 `pip install -e "../../01_공유 자료/ueb_nameth_rbmt"`.
 - 쓰는 API: `UEBConverter().text_to_braille(text, grade=1|2)`, `NemethConverter().convert(tex)`. 엔진은 단어 사이를 일반 공백으로 내므로 비교 전에 `⠀`로 바꾼다.
 - 엔진 출력은 **비교에만** 쓴다. TSV에 엔진 출력을 넣지 않는다. 엔진 코드는 이 프로젝트에서 고치지 않는다(문제는 보고만 한다).
 - 엔진을 불러올 수 없으면(폴더 없음, 버전 다름) engine-checker는 멈추고 보고한다.
