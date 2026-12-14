@@ -3,6 +3,7 @@
 uv run python -m scraper.clean [--merged "outputs/4_th/데이터 병합_v4.csv"] [--out outputs/5_th/braillebrain_clean_data.csv]
 
 근거는 규정집이 아니라 피드백 문서 braillebrain_clean_changes.md다(사용자 결정 2026-12-14).
+정제 전에 검증 수정(correct, 사용자 결정 2026-12-14)을 적용한다.
 처리 순서(바꾸면 수치가 달라진다): block·code → 중복 삭제(원래 Grade 기준) → Grade NA → 점자 연속 공백 정리
 → notation → id. 입력 병합본은 고치지 않는다.
 """
@@ -74,6 +75,108 @@ def notation_of(print_: str) -> str:
     if LATEX_SYNTAX.search(print_):
         return "latex_bare"
     return "plain"
+
+
+# ── 검증 수정(사용자 결정 2026-12-14) ─────────────────────────────────────────────
+# v5 검증에서 찾은 영문↔점자 불일치를 정제 전에 고친다. 병합본은 그대로 두고 여기서만 고친다.
+# 고칠 행은 Print·Grade로 정확히 가리키고, 가리킨 행이 병합본에 없으면 오류로 멈춘다(조용히 넘어가지 않는다).
+
+# ① 점자에만 있는 출처 줄: 지문 첫 문장 점자 앞에 `Source: Wikipedia`가 붙어 있고 영문에는 없다.
+SOURCE_PREFIX = "⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁⠀"
+
+# ② 영문은 큰따옴표(사이트 원문 `&quot;`)인데 점자가 작은따옴표 `⠠⠦ … ⠠⠴`(UEB 7.6)인 행. 영문 기준으로
+#    점자를 큰따옴표 `⠦ … ⠴`로 바꾼다(grade 2 사이트 점자, grade 1 행은 이미 `⠦ ⠴`).
+QUOTE_FIX = [
+    "Some slogans read “Oregon or Bust.”",
+    "Every squeak seemed to say “Go home while you can!”",
+    "The toy debuted in 1945, James called it the “slinky”.",
+    "Cherry tree in Japanese is “sakura.”",
+    "Mike's nickname was “the brain” because there wasn't anything that he didn't know.",
+    "Nico and his team of three friends had 60 seconds to act out “The Three Little Pigs.”",
+]
+
+# ③ 사이트 원문 오류: 점자는 ∠CDE인데 영문이 CED(Foundation 16b). 같은 점자의 바른 예(Advanced 6
+#    `Measure ∠CDE.`)를 그대로 따른다.
+# ⑤ 고유명사가 아닌 오탈자(영문·사이트 점자 모두). (Print, Grade) → (새 Print, 새 Braille 또는 None=점자 그대로)
+EXPLICIT_FIX = {
+    ("Measure ∠CED.", "2"): ("Measure ∠CDE.", None),
+    ("Measure $\\angle CED$.", "2"): ("Measure $\\angle CDE$.", None),
+    ("The cell then divides incytokinesis, to produce two daughter cells.", "2"): (
+        "The cell then divides in cytokinesis, to produce two daughter cells.",
+        "⠠⠮⠀⠉⠑⠇⠇⠀⠮⠝⠀⠙⠊⠧⠊⠙⠑⠎⠀⠔⠀⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎⠂⠀⠞⠕⠀⠏⠗⠕⠙⠥⠉⠑⠀⠞⠺⠕⠀⠙⠁⠥⠣⠞⠻⠀⠉⠑⠇⠇⠎⠲"),
+    ("The cell then divides incytokinesis, to produce two daughter cells.", "1"): (
+        "The cell then divides in cytokinesis, to produce two daughter cells.",
+        "⠠⠞⠓⠑⠀⠉⠑⠇⠇⠀⠞⠓⠑⠝⠀⠙⠊⠧⠊⠙⠑⠎⠀⠊⠝⠀⠉⠽⠞⠕⠅⠊⠝⠑⠎⠊⠎⠂⠀⠞⠕⠀⠏⠗⠕⠙⠥⠉⠑⠀⠞⠺⠕⠀⠙⠁⠥⠛⠓⠞⠑⠗⠀⠉⠑⠇⠇⠎⠲"),
+}
+# ⑤ 단어 하나만 고치는 오탈자: (Print 안의 틀린 글, 바른 글, 점자 안의 틀린 글, 바른 글)
+TYPO_FIX = [
+    ("blood vesils under", "blood vessels under", "⠃⠇⠕⠕⠙⠀⠧⠑⠎⠊⠇⠎⠀", "⠃⠇⠕⠕⠙⠀⠧⠑⠎⠎⠑⠇⠎⠀"),
+    ("“Great Pestilence”' or", "“Great Pestilence” or", "⠠⠏⠑⠌⠊⠇⠰⠑⠴⠄⠀", "⠠⠏⠑⠌⠊⠇⠰⠑⠴⠀"),
+    ("India—\" the roof of the world,\" as", "India—“the roof of the world,” as", None, None),
+]
+ELLIPSIS = re.compile(r"\.(?: \.)+")  # ⑦ 띄어 쓴 줄임표 `. . .`(UEB 7.3은 `...` 한 덩어리)
+G1_ELLIPSIS = re.compile("⠲(?:⠀⠲)+")
+
+
+def _attach_spacing(rows: list[list[str]], blocks_: list[str]) -> dict[int, str]:
+    """⑥ 같은 점자·code에 띄어쓰기만 다른 영문이 여럿이면 공백이 가장 적은(붙인) 영문으로 모은다.
+    LaTeX 명령 뒤 공백(`\\pi r`)이 깨지지 않도록 공백을 지우지 않고 이미 있는 붙인 표기를 고른다."""
+    groups: dict[tuple[str, str, str], dict[str, int]] = {}
+    for (section, print_, braille, grade), block in zip(rows, blocks_):
+        variants = groups.setdefault((braille, code_of(block, braille), print_.replace(" ", "")), {})
+        variants.setdefault(print_, print_.count(" "))
+    target = {}
+    for variants in groups.values():
+        if len(variants) > 1:
+            best = min(variants, key=lambda p: (variants[p], p))
+            target.update({p: best for p in variants if p != best})
+    return target
+
+
+def correct(rows: list[list[str]]) -> tuple[list[list[str]], list[tuple[int, str, str, str]]]:
+    """검증 수정을 적용한 행과 기록 [(원본 행 번호, 사유, 바꾸기 전, 바꾼 뒤)]. 행 수와 순서는 그대로다."""
+    blocks_ = blocks(rows)
+    spacing = _attach_spacing(rows, blocks_)
+    out, log = [], []
+    used = Counter()
+    for n, (section, print_, braille, grade) in enumerate(rows, 1):
+        p, b = print_, braille
+        if b.startswith(SOURCE_PREFIX) and not p.startswith("Source"):
+            b = b[len(SOURCE_PREFIX):]
+            used["source"] += 1
+        if grade == "2" and p in QUOTE_FIX:
+            if b.count("⠠⠦") != 1 or b.count("⠠⠴") != 1:
+                raise ValueError(f"{n}행: 따옴표 수정 대상의 점자 작은따옴표가 한 쌍이 아님")
+            b = b.replace("⠠⠦", "⠦").replace("⠠⠴", "⠴")
+            used[f"quote:{p}"] += 1
+        if (p, grade) in EXPLICIT_FIX:
+            used[f"explicit:{p}:{grade}"] += 1
+            p, new_b = EXPLICIT_FIX[(p, grade)]
+            b = new_b or b
+        for bad_p, good_p, bad_b, good_b in TYPO_FIX:
+            if bad_p in p:
+                p = p.replace(bad_p, good_p)
+                if bad_b is not None:
+                    if b.count(bad_b) != 1:
+                        raise ValueError(f"{n}행: 오탈자 수정 대상 점자를 찾지 못함({bad_b})")
+                    b = b.replace(bad_b, good_b)
+                used[f"typo:{bad_p}"] += 1
+        p = spacing.get(p, p)
+        if ELLIPSIS.search(p):
+            p = ELLIPSIS.sub(lambda m: m.group().replace(" ", ""), p)
+            if grade == "1":  # 규칙 grade 1의 `⠲⠀⠲⠀⠲`도 같은 뜻으로 붙인다. grade 2는 사이트 점자 그대로
+                b = G1_ELLIPSIS.sub(lambda m: m.group().replace("⠀", ""), b)
+        if p != print_:
+            log.append((n, "print", print_, p))
+        if b != braille:
+            log.append((n, "braille", braille, b))
+        out.append([section, p, b, grade])
+    missing = [f"quote:{p}" for p in QUOTE_FIX if not used[f"quote:{p}"]]
+    missing += [f"explicit:{p}:{g}" for p, g in EXPLICIT_FIX if not used[f"explicit:{p}:{g}"]]
+    missing += [f"typo:{t[0]}" for t in TYPO_FIX if not used[f"typo:{t[0]}"]]
+    if missing:
+        raise ValueError(f"검증 수정 대상이 병합본에 없음: {missing}")
+    return out, log
 
 
 def clean(rows: list[list[str]]) -> tuple[list[list[str]], list[int]]:
@@ -173,9 +276,11 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--merged", default="outputs/4_th/데이터 병합_v4.csv", help="입력 병합본(프로젝트 루트 기준)")
     ap.add_argument("--out", default="outputs/5_th/braillebrain_clean_data.csv", help="정제 파일(프로젝트 루트 기준)")
+    ap.add_argument("--no-corrections", action="store_true", help="검증 수정 없이 피드백 규칙만 적용(data/answer 재현용)")
     args = ap.parse_args()
     try:
-        src = read_merged(ROOT / args.merged)
+        merged = read_merged(ROOT / args.merged)
+        src, log = (merged, []) if args.no_corrections else correct(merged)
         out, origin = clean(src)
     except (OSError, ValueError) as e:
         print(f"ERROR {e}")
@@ -188,6 +293,9 @@ def main() -> int:
         return 1
     dest = ROOT / args.out
     write(dest, out)
+    rows_fixed = sorted({n for n, *_ in log})
+    print(f"검증 수정: 원본 {len(rows_fixed)}행(Print {sum(f == 'print' for _, f, *_ in log)}칸, "
+          f"Braille {sum(f == 'braille' for _, f, *_ in log)}칸)")
     for line in report(src, out, origin):
         print(line)
     print(f"OK {len(out):,}행 -> {dest.relative_to(ROOT)}")

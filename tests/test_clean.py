@@ -96,10 +96,67 @@ MERGED_V4 = ROOT / "outputs" / "4_th" / "데이터 병합_v4.csv"
 
 @pytest.mark.skipif(not (ANSWER.exists() and MERGED_V4.exists()), reason="정답 파일 또는 v4 병합본 없음")
 def test_v4_merged_reproduces_feedback_answer_bytes(tmp_path):
-    """피드백 최종 데이터셋(data/answer)과 바이트 단위로 같아야 한다(사용자 결정 2026-12-14)."""
+    """검증 수정 없이 정제하면 피드백 최종 데이터셋(data/answer)과 바이트 단위로 같다(사용자 결정 2026-12-14).
+
+    예외는 하나다: 줄 끝 붙임표 잇기(pages._join_hyphen_lines, 사용자 결정 2026-12-14)로 병합본이 바뀐
+    To Build a Fire 문장(r04645)의 점자 `⠑⠜⠹⠤⠀⠃⠁⠝⠅` → `⠑⠜⠹⠤⠃⠁⠝⠅` 한 곳."""
     src = C.read_merged(MERGED_V4)
     out, origin = C.clean(src)
     assert C.check(src, out, origin) == []
     dest = tmp_path / "clean.csv"
     C.write(dest, out)
-    assert dest.read_bytes() == ANSWER.read_bytes()
+    got = dest.read_bytes().decode("utf-8-sig")
+    want = ANSWER.read_bytes().decode("utf-8-sig")
+    assert got.replace("⠑⠜⠹⠤⠃⠁⠝⠅", "⠑⠜⠹⠤⠀⠃⠁⠝⠅") == want
+    assert got.count("⠑⠜⠹⠤⠃⠁⠝⠅") == 1
+
+
+@pytest.mark.skipif(not MERGED_V4.exists(), reason="v4 병합본 없음")
+def test_corrected_v5_rows_and_counts():
+    """검증 수정을 거친 v5(outputs/5_th)와 같은 결과를 만든다."""
+    fixed, log = C.correct(C.read_merged(MERGED_V4))
+    out, origin = C.clean(fixed)
+    assert C.check(fixed, out, origin) == []
+    assert len({n for n, *_ in log}) == 85 and len(out) == 9144
+
+
+# ── 검증 수정(사용자 결정 2026-12-14) ──
+def all_targets():
+    """correct()는 지정한 수정 대상이 모두 있어야 동작한다."""
+    extra = [[READ, p, "⠠⠦⠁⠠⠴", "2"] for p in C.QUOTE_FIX]
+    extra += [[MATH, p, "⠁", g] for (p, g) in C.EXPLICIT_FIX]
+    extra += [[READ, "blood vesils under x", "⠃⠇⠕⠕⠙⠀⠧⠑⠎⠊⠇⠎⠀⠭", "2"],
+              [READ, "the “Great Pestilence”' or", "⠠⠏⠑⠌⠊⠇⠰⠑⠴⠄⠀⠕⠗", "2"],
+              [READ, "India—\" the roof of the world,\" as", "⠁", "2"]]
+    return extra
+
+
+def test_correct_source_prefix_quotes_and_typos():
+    src = rows(*all_targets(), [READ, "The dog.", C.SOURCE_PREFIX + "⠠⠮⠀⠙⠕⠛⠲", "2"],
+               [READ, "Source: Wikipedia", C.SOURCE_PREFIX.rstrip("⠀"), "2"])
+    fixed, log = C.correct(src)
+    assert fixed[-2][2] == "⠠⠮⠀⠙⠕⠛⠲"                     # 영문에 없는 출처 줄을 뗀다
+    assert fixed[-1][2] == C.SOURCE_PREFIX.rstrip("⠀")    # 영문에도 있으면 그대로
+    assert fixed[4][2] == "⠦⠁⠴"                            # 작은따옴표 → 큰따옴표(영문 기준)
+    got = {r[1]: r[2] for r in fixed}
+    assert got["blood vessels under x"] == "⠃⠇⠕⠕⠙⠀⠧⠑⠎⠎⠑⠇⠎⠀⠭"
+    assert got["the “Great Pestilence” or"] == "⠠⠏⠑⠌⠊⠇⠰⠑⠴⠀⠕⠗"
+    assert "India—“the roof of the world,” as" in got
+    assert "Measure ∠CDE." in got and log
+
+
+def test_correct_missing_target_is_error():
+    with pytest.raises(ValueError):
+        C.correct(rows())
+
+
+def test_correct_attaches_spacing_and_ellipsis():
+    src = rows(*all_targets(),
+               [MATH, "A = πr²", "⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃", "2"], [MATH, "A=πr²", "⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃", "2"],
+               [MATH, "$A = \\pi r^{2}$", "⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃", "2"], [MATH, "$A=\\pi r^{2}$", "⠠⠁⠀⠐⠶⠀⠨⠏⠗⠰⠔⠼⠃", "2"],
+               [READ, "North and South. . .", "⠠⠝⠕⠗⠹⠀⠯⠀⠠⠎⠳⠹⠀⠲⠲⠲", "2"],
+               [READ, "North and South. . .", "⠠⠝⠕⠗⠞⠓⠀⠁⠝⠙⠀⠠⠎⠕⠥⠞⠓⠲⠀⠲⠀⠲", "1"])
+    fixed, _ = C.correct(src)
+    assert [r[1] for r in fixed[-6:-2]] == ["A=πr²", "A=πr²", "$A=\\pi r^{2}$", "$A=\\pi r^{2}$"]  # \pi r는 그대로
+    assert fixed[-2][1:3] == ["North and South...", "⠠⠝⠕⠗⠹⠀⠯⠀⠠⠎⠳⠹⠀⠲⠲⠲"]       # grade 2 사이트 점자 그대로
+    assert fixed[-1][1:3] == ["North and South...", "⠠⠝⠕⠗⠞⠓⠀⠁⠝⠙⠀⠠⠎⠕⠥⠞⠓⠲⠲⠲"]

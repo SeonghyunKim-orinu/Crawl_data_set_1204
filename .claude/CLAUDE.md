@@ -6,7 +6,7 @@
 - 사이트 점자(grade 2)와 규칙으로 만든 grade 1을 `Grade` 열로 구분해 담는다(1장).
 - 모든 행을 엔진 `ueb-braille`과 비교해 정확도를 기록한다(5장).
 - 작업은 **수집 → 가공 → 엔진 비교 → 합치기** 순서다. 앞 단계가 모든 대상 Unit에서 끝나야 다음 단계로 간다(2장).
-- 합친 병합본은 **학습 데이터셋 정제**를 거쳐 최종 학습 파일 `outputs/5_th/braillebrain_clean_data.csv`(8열)가 된다(6장, 피드백 문서 `braillebrain_clean_changes.md` 기준, 사용자 결정 2026-12-14). 피드백이 준 최종 데이터셋 `data/answer/braillebrain_clean_data.csv`가 정답이고, 정제 결과는 이 파일과 바이트 단위로 같아야 한다.
+- 합친 병합본은 **학습 데이터셋 정제**를 거쳐 최종 학습 파일 `outputs/5_th/braillebrain_clean_data.csv`(8열)가 된다(6장, 피드백 문서 `braillebrain_clean_changes.md` 기준, 사용자 결정 2026-12-14). 피드백이 준 최종 데이터셋 `data/answer/braillebrain_clean_data.csv`가 정답이고, 검증 수정(6장, 사용자 결정 2026-12-14) 없이 정제한 결과는 이 파일과 줄 끝 붙임표 잇기 한 곳(r04645)만 빼고 바이트 단위로 같아야 한다. 최종 v5는 검증 수정을 더한 9,144행이다.
 
 ## 0. 수집 원칙 (최우선, 다른 모든 규칙보다 앞선다)
 이 데이터는 **언어 모델 학습용 골든 데이터셋**이다. 양보다 정확성이 우선이다.
@@ -385,6 +385,7 @@ analyst는 **페이지의 모든 표를 하나씩 이어 읽고** 판단해 plan
 4. **문장 끝 맞춤**: 앞쪽의 문장부호 없는 문단(제목, 저자)은 점자 덩어리 하나와 단어 수가 같으면 쌍, 아니면 점자에 없는 줄로 보고 건너뛴다. 나머지를 문장 끝으로 맞춘다. 단 건너뛴 줄의 단어 수만큼 점자 첫 문단이 길면 그 줄이 점자에 있는 것이므로(점자에만 제목이 붙은 쌍) 실패로 본다(Assessments 7 `short07F`, 12 `the_scarlet_letter`).
 5. 그래도 안 되면, 제목을 빼고 영문이 **한 문단뿐인** 지문에 한해 그 문단과 남은 점자 전체를 쌍으로 삼는다. 점자가 제목과 본문이 한 덩어리라 제목을 떼어 낼 수 없으면 실패다.
 - 모두 실패하면 `unknown`이다(영문과 점자의 내용 자체가 다른 경우).
+- **줄 끝 붙임표 잇기**(사용자 결정 2026-12-14, `pages._join_hyphen_lines`): 점자 줄(`div.braille`)이 글자에 붙은 붙임표 `⠤`(UEB 7.2 hyphen)로 끝나면 화면 폭으로 단어가 나뉜 것이라 다음 줄과 공백 없이 잇는다(맞춤 전에 한다). 대시 `⠠⠤`(UEB 7.2)·빼기 `⠐⠤`(UEB 3.17)로 끝난 줄은 잇지 않는다. 예: Assessments 7 To Build a Fire `⠑⠜⠹⠤` / `⠃⠁⠝⠅` → `⠑⠜⠹⠤⠃⠁⠝⠅`(earth-bank).
 - 맞춘 문단 쌍은 writer가 문장 하나 한 행으로 나눈다(1장 "지문은 문장 하나를 한 행으로"). parser는 문단 단위 그대로 둔다.
 
 #### 수식 관련 추가 규칙
@@ -449,7 +450,7 @@ v4 도구는 모두 구현되어 있다(2026-12-08). 도구를 고친 뒤에는 
 | `src/scraper/write.py` | `uv run python -m scraper.write --course C --unit N` | writer | 정제, 문장 분리(지문은 행 분리), 수식 표기, grade 1 후보, `processed.jsonl`·`normalize_log.jsonl` 생성. 0=성공, 1=입력 없음·쓸 수 없는 셀, 2=사용자 확인 필요 |
 | `src/scraper/engine_check.py` | `uv run python -m scraper.engine_check --course C --unit N` | engine-checker | 엔진 비교, grade 1 선별, `engine_check.jsonl`·`sentence_check.jsonl`·TSV 생성. 0=성공, 1=입력 없음·엔진 없음 |
 | `src/scraper/merge.py` | `uv run python -m scraper.merge --src outputs/4_th --out "outputs/4_th/데이터 병합_v4.csv"` | 메인 | Unit별 TSV를 `targets.csv` 순서로 하나의 CSV로 합친다. 행을 고치거나 빼지 않는다(v4는 4열) |
-| `src/scraper/clean.py` | `uv run python -m scraper.clean --merged "outputs/4_th/데이터 병합_v4.csv" --out outputs/5_th/braillebrain_clean_data.csv` | 메인 | v5 학습 데이터셋 정제(6장): block·code → 중복 삭제 → Grade `NA` → 점자 연속 공백 정리 → notation·id → 8열 쓰기. 6장 검증 항목을 모두 통과해야 파일을 쓰고 수치를 출력한다. 0=성공, 1=입력 오류·검증 실패. `tests/test_clean.py`가 정답 `data/answer/braillebrain_clean_data.csv`와 바이트 비교한다 |
+| `src/scraper/clean.py` | `uv run python -m scraper.clean --merged "outputs/4_th/데이터 병합_v4.csv" --out outputs/5_th/braillebrain_clean_data.csv` | 메인 | v5 학습 데이터셋 정제(6장): block·code → 중복 삭제 → Grade `NA` → 점자 연속 공백 정리 → notation·id → 8열 쓰기. 6장 검증 항목을 모두 통과해야 파일을 쓰고 수치를 출력한다. 0=성공, 1=입력 오류·검증 실패. 검증 수정(6장)을 정제 전에 적용한다(`--no-corrections`로 끌 수 있다). `tests/test_clean.py`가 검증 수정 없는 결과를 정답 `data/answer/braillebrain_clean_data.csv`와 바이트 비교한다 |
 | `scripts/plot_accuracy.py` | `uv run python scripts/plot_accuracy.py --interim data/interim_v4 --out outputs/4_th/reports` | 메인 | 보고서 1·2 그래프와 요약(5장) |
 | `scripts/validate_merged.py` | `uv run python scripts/validate_merged.py --merged "outputs/4_th/데이터 병합_v4.csv" --src outputs/4_th` | 메인 | 병합본 검증: 형식, Unit별 파일과 같은지, 원본(`data/raw_v4`) 대조, 규칙 준수, grade 1 행 선별 상태. 행의 표기·grade는 Unit별 `engine_check.jsonl`로 정한다. 0=PASS, 1=FAIL, 2=검사 불가 |
 | `scripts/validate_csv.py` | `uv run python scripts/validate_csv.py --course C --unit N` | validator | v4 검사 A·B(processed 항목마다 행 묶음을 다시 만들어 TSV와 맞춘다)와 참고 `NOTE`(`COUNT` 행 수, 엔진 유사도 하위 행, 의심 줄). 0=PASS, 1=FAIL, 2=검사 불가(입력 파일 없음). 출처 대조·누락(C)은 validator가 표본으로 직접 한다 |
@@ -510,7 +511,7 @@ v4 도구는 모두 구현되어 있다(2026-12-08). 도구를 고친 뒤에는 
 
 ## 6. 학습 데이터셋 정제 (피드백 반영, 사용자 결정 2026-12-14)
 
-근거 문서는 저장소 루트의 `braillebrain_clean_changes.md`(피드백)이고, **이 문서를 그대로 따른다**. 병합본 `outputs/4_th/데이터 병합_v4.csv`(원본, 피드백의 `__v4.csv`)를 정제해 학습용 묵자-점자 병렬 코퍼스 `outputs/5_th/braillebrain_clean_data.csv`(v5)를 만든다(`scraper.clean`). Unit별 TSV와 병합본은 바꾸지 않는다. 아래 규칙을 v4 병합본(9,371행)에 적용하면 피드백 문서의 수치가 모두 재현되고, 결과 파일이 피드백 최종 데이터셋 `data/answer/braillebrain_clean_data.csv`와 바이트 단위로 같다(2026-12-14 확인). `data/answer/`는 정답이므로 읽기만 한다.
+근거 문서는 저장소 루트의 `braillebrain_clean_changes.md`(피드백)이고, **이 문서를 그대로 따른다**. 병합본 `outputs/4_th/데이터 병합_v4.csv`(원본, 피드백의 `__v4.csv`)를 정제해 학습용 묵자-점자 병렬 코퍼스 `outputs/5_th/braillebrain_clean_data.csv`(v5)를 만든다(`scraper.clean`). Unit별 TSV와 병합본은 바꾸지 않는다. 아래 규칙을 v4 병합본(9,371행)에 적용하면 피드백 문서의 수치가 모두 재현되고, 결과 파일이 피드백 최종 데이터셋 `data/answer/braillebrain_clean_data.csv`와 바이트 단위로 같았다(2026-12-14 확인). 그 뒤 줄 끝 붙임표 잇기로 병합본 한 행이 바뀌어 지금은 r04645 한 곳만 다르고, 최종 v5에는 아래 "검증 수정"을 더한다. `data/answer/`는 정답이므로 읽기만 한다.
 
 ### 파일 형식
 | 항목 | 값 |
@@ -518,6 +519,17 @@ v4 도구는 모두 구현되어 있다(2026-12-08). 도구를 고친 뒤에는 
 | 형식 | CSV(병합본과 같은 쉼표 구분, 필요한 셀만 따옴표) |
 | 인코딩·줄바꿈 | `utf-8-sig`, 행 끝 CRLF |
 | 열(8개, 순서 고정) | `id`, `block`, `code`, `Section`, `Print`, `Braille`, `Grade`, `notation` |
+
+### 검증 수정 (사용자 결정 2026-12-14, `clean.correct`)
+v5 검증에서 찾은 영문↔점자 불일치를 정제(처리 순서 1) **전에** 고친다. 병합본과 Unit TSV는 그대로 두고 정제 단계에서만 고친다. 고칠 행은 Print·Grade로 정확히 가리키고, 가리킨 행이 병합본에 없으면 오류로 멈춘다. 0장의 "점자를 만들지 않는다"·"Print를 고치지 않는다"보다 앞서는 사용자 지시다.
+1. **점자에만 있는 출처 줄**: Braille이 `⠠⠎⠳⠗⠉⠑⠒⠀⠠⠺⠊⠅⠊⠏⠫⠊⠁⠀`(Source: Wikipedia)로 시작하고 Print가 `Source`로 시작하지 않으면 그 앞부분을 뗀다(6행).
+2. **따옴표**: Print는 큰따옴표(사이트 원문 `&quot;`)인데 사이트 점자가 작은따옴표 `⠠⠦ … ⠠⠴`인 grade 2 6행(`clean.QUOTE_FIX`)은 영문 기준으로 `⠦ … ⠴`(UEB 7.6)로 바꾼다.
+3. **사이트 원문 오류**: Foundation 16b `Measure ∠CED.`(점자는 ∠CDE)와 LaTeX 쌍을 같은 점자의 바른 예(Advanced 6 `Measure ∠CDE.`)대로 `CDE`로 고친다.
+4. **오탈자**(고유명사·옛 철자·방언·인용 원문은 그대로): `incytokinesis` → `in cytokinesis`(grade 2 `⠔⠀⠉⠽⠞⠕⠅⠔⠑⠎⠊⠎`, grade 1 `⠊⠝⠀⠉⠽⠞⠕⠅⠊⠝⠑⠎⠊⠎`), `vesils` → `vessels`(`⠧⠑⠎⠎⠑⠇⠎`), `“Great Pestilence”'` → `“Great Pestilence”`(점자 `⠴⠄` → `⠴`), `India—" the roof of the world,"` → `India—“the roof of the world,”`(점자 그대로). 고친 점자는 엔진 grade 1·2 결과와 같다.
+5. **띄어쓰기만 다른 같은 수식**: 같은 Braille·code에 공백만 다른 Print가 여럿이면 공백이 가장 적은(붙인) 표기로 모은다(`A = π r²`·`A = πr²` → `A=πr²`, `$C = 2\pi r$` → `$C=2\pi r$`). 공백을 지우지 않고 이미 있는 붙인 표기를 골라 LaTeX 명령 뒤 공백(`\pi r`)을 지킨다.
+6. **띄어 쓴 줄임표**: Print의 `. . .` → `...`(UEB 7.3). 규칙 grade 1 점자 `⠲⠀⠲⠀⠲` → `⠲⠲⠲`. grade 2 사이트 점자는 그대로다.
+- 그대로 두는 것: 글자와 wordsign이 같은 점자(Grade로 구분), 기호의 문자 코드 차이(`Δ`/`∆`, `-`/`−` 등), 사이트 점자가 규정과 어긋나 보이는 것(Nemeth `Sugar: C₆H₁₂O₆`의 terminator `⠸⠱` 없음, Nemeth 2022 Rule 4.2)은 보고만 한다.
+- 검증 수정 뒤에 중복 삭제를 하므로 수정으로 같아진 행(위 3·5)은 처음 나온 행만 남는다.
 
 ### 처리 순서 (순서를 바꾸면 수치가 달라진다)
 1. **블록·code 정하기**(원본 행마다)
@@ -545,11 +557,11 @@ v4 도구는 모두 구현되어 있다(2026-12-08). 도구를 고친 뒤에는 
 
 ### 검증 (정제 후 모두 맞아야 한다)
 - 정제 파일의 각 행이 원본 행에 하나씩 대응하고, 대응하는 원본 행 번호가 처음부터 끝까지 증가한다(원본의 부분열).
-- `Print`, `Section`은 대응 원본 행과 바이트 단위로 같다. `Braille`은 연속 공백을 줄인 행만 다르고, 다른 점은 공백 길이뿐이다.
+- `Print`, `Section`은 대응 원본 행(검증 수정을 적용한 행)과 바이트 단위로 같다. `Braille`은 연속 공백을 줄인 행만 다르고, 다른 점은 공백 길이뿐이다.
 - 중복(`Print`·`Braille`·`Grade`·`code` 기준) 0, Braille 연속 공백 0, Braille 앞뒤 공백 0, 연속 공백 정리로 새로 생긴 중복 0.
 - Braille은 U+2800~U+28FF 문자만 쓴다. Grade는 `1`·`2`·`NA`만 쓴다.
 - 수치를 보고한다: 행 수와 삭제 행 수(블록별, 같은 Section 안·다른 Section), Grade 변경 수(블록·변경별), 블록·code·notation 분포, 공백 정리 행의 `id`.
-- v4 병합본 기준 기대값(피드백 문서): 9,371 → 9,152행(−219), Grade `1` 3,529 / `2` 4,253 / `NA` 1,370(Nemeth 2→NA 932, UEB-Math 2→NA 420, 1→NA 18), block UEB-Literary 1,602 / Reading 6,038 / UEB-Math 580 / Nemeth 932, code UEB 8,220 / Nemeth 802 / UEB+Nemeth 130, notation plain 8,306 / latex 575 / latex_inline 82 / latex_bare 189, 공백 정리 18행. 병합본이 바뀌면 수치도 바뀌므로 바뀐 이유를 보고한다.
+- v4 병합본 기준 기대값(피드백 문서): 9,371 → 9,152행(−219), Grade `1` 3,529 / `2` 4,253 / `NA` 1,370(Nemeth 2→NA 932, UEB-Math 2→NA 420, 1→NA 18), block UEB-Literary 1,602 / Reading 6,038 / UEB-Math 580 / Nemeth 932, code UEB 8,220 / Nemeth 802 / UEB+Nemeth 130, notation plain 8,306 / latex 575 / latex_inline 82 / latex_bare 189, 공백 정리 18행. 병합본이 바뀌면 수치도 바뀌므로 바뀐 이유를 보고한다. 위 값은 검증 수정 없는 값이다. 검증 수정을 더한 최종 v5(2026-12-14): 원본 85행 수정(Print 73칸, Braille 42칸), 9,371 → 9,144행(−227), Grade `1` 3,529 / `2` 4,251 / `NA` 1,364, block UEB-Literary 1,602 / Reading 6,038 / UEB-Math 575 / Nemeth 929, code UEB 8,215 / Nemeth 799 / UEB+Nemeth 130, notation plain 8,302 / latex 573 / latex_inline 81 / latex_bare 188, 공백 정리 18행.
 
 ### 일부러 손대지 않는 것 (학습 데이터 사용 시 주의)
 - `$` 쌍둥이(같은 점자에 기호 표기·LaTeX 표기 행)는 지우지 않는다. 하나만 쓰려면 `notation`으로 거른다.

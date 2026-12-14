@@ -10,7 +10,7 @@ Can you call me?   →  ⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦
 
 | 최종 데이터셋 (v5) | 행 | 출처 교재 | 점자 체계 |
 |---|---|---|---|
-| [`outputs/5_th/braillebrain_clean_data.csv`](outputs/5_th/braillebrain_clean_data.csv) | **9,152** | UEB 기초 · 읽기 평가 · UEB 수학 · Nemeth | UEB, Nemeth |
+| [`outputs/5_th/braillebrain_clean_data.csv`](outputs/5_th/braillebrain_clean_data.csv) | **9,144** | UEB 기초 · 읽기 평가 · UEB 수학 · Nemeth | UEB, Nemeth |
 
 ---
 
@@ -64,7 +64,7 @@ Can you call me?   →  ⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦
 | r00314 | UEB-Literary | UEB | 2 | latex | `$9\div3 = 3$` | ⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉ |
 | r01605 | Reading | UEB | 2 | plain | My good friend, Randy, and I were partners. | ⠠⠍⠽⠀⠛⠙⠀⠋⠗⠂⠀⠠⠗⠯⠽⠂⠀⠯⠀⠠⠊⠀⠶⠀⠐⠏⠝⠻⠎⠲ |
 | r07649 | UEB-Math | UEB | NA | latex | `$5c = c \times 5$` | ⠼⠑⠰⠉⠀⠐⠶⠀⠉⠐⠦⠼⠑ |
-| r08390 | Nemeth | UEB+Nemeth | NA | plain | Find the sum of 56+32. | ⠠⠋⠔⠙⠀⠮⠀⠎⠥⠍⠀⠷⠀⠸⠩⠀⠼⠢⠖⠬⠒⠆⠀⠸⠱⠲ |
+| r08385 | Nemeth | UEB+Nemeth | NA | plain | Find the sum of 56+32. | ⠠⠋⠔⠙⠀⠮⠀⠎⠥⠍⠀⠷⠀⠸⠩⠀⠼⠢⠖⠬⠒⠆⠀⠸⠱⠲ |
 
 **읽는 포인트**
 - **서체**: 점자에 굵게 기호(`⠘`)가 있으면 영문에도 `<b>` 태그로 남깁니다.
@@ -76,13 +76,13 @@ Can you call me?   →  ⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦
 | 열 | 값 | 의미 |
 |---|---|---|
 | `id` | `r00001`… | 행 번호 |
-| `block` | UEB-Literary 1,602 · Reading 6,038 · UEB-Math 580 · Nemeth 932 | 출처 교재 묶음 |
-| `code` | UEB 8,220 · Nemeth 802 · UEB+Nemeth 130 | 점자 체계 |
+| `block` | UEB-Literary 1,602 · Reading 6,038 · UEB-Math 575 · Nemeth 929 | 출처 교재 묶음 |
+| `code` | UEB 8,215 · Nemeth 799 · UEB+Nemeth 130 | 점자 체계 |
 | `Section` | 예: `Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]` | 사이트의 단원 제목 |
 | `Print` | 영문 원문 | 대소문자·구두점·특수문자를 그대로 둡니다 |
 | `Braille` | 유니코드 점자(U+2800~U+28FF) | 띄어쓰기는 점자 공백 `⠀` |
-| `Grade` | `2` 4,253 · `1` 3,529 · `NA` 1,370 | 축약 여부. 수학 코드(Nemeth)와 단어 없는 순수 수식은 `NA` |
-| `notation` | plain 8,306 · latex 575 · latex_inline 82 · latex_bare 189 | 영문 표기 방식 |
+| `Grade` | `2` 4,251 · `1` 3,529 · `NA` 1,364 | 축약 여부. 수학 코드(Nemeth)와 단어 없는 순수 수식은 `NA` |
+| `notation` | plain 8,302 · latex 573 · latex_inline 81 · latex_bare 188 | 영문 표기 방식 |
 
 > **학습/평가 세트를 나눌 때**: Grade 1/2 쌍, 수식 두 표기, 여러 단원에 나오는 같은 점자가 함께 있습니다. 행을 무작위로 나누지 말고 같은 Print·Braille 묶음이 한쪽 세트에만 들어가도록 나누세요.
 
@@ -105,7 +105,7 @@ flowchart LR
         E[engine-checker<br/>엔진과 비교<br/>grade 1 선별] --> V[validator<br/>검증 PASS/FAIL]
     end
     subgraph P4[4. 합치기 · v5 정제]
-        M[병합본<br/>9,371행] --> CL[clean<br/>중복·Grade·공백 정리] --> O[(학습 데이터셋<br/>9,152행)]
+        M[병합본<br/>9,371행] --> CL[clean<br/>검증 수정·중복·Grade·공백 정리] --> O[(학습 데이터셋<br/>9,144행)]
     end
     C --> A
     W --> E
@@ -168,7 +168,7 @@ timeline
     v2 재수집 : 2,412행 · 수정사항 반영
     v3 : 2,426행 · 문제 Unit 9개 수정
     v4 동적 수집 : 9,371행 · Grade 열 · 엔진 비교 · 4개 과정
-    v5 학습 데이터셋 : 9,152행 · 피드백 기준 정제 · 8열
+    v5 학습 데이터셋 : 9,144행 · 피드백 기준 정제 · 검증 수정 · 8열
 ```
 
 | 버전 | 파일 | 행 | 핵심 변화 |
@@ -177,7 +177,7 @@ timeline
 | v2 | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
 | v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고침 |
 | v4 | `outputs/4_th/데이터 병합_v4.csv` | 9,371 | `Grade` 열, Playwright 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 4개 과정 전체 |
-| **v5** | **`outputs/5_th/braillebrain_clean_data.csv`** | **9,152** | v4를 학습용으로 정제(중복 219행 삭제, Grade `NA` 1,370행, 열 4개 추가, 점자 연속 공백 18행 정리). 피드백 최종 데이터셋 `data/answer/`와 바이트 단위로 같습니다 |
+| **v5** | **`outputs/5_th/braillebrain_clean_data.csv`** | **9,144** | v4를 학습용으로 정제(중복 227행 삭제, Grade `NA` 1,364행, 열 4개 추가, 점자 연속 공백 18행 정리)하고, 검증에서 찾은 영문↔점자 불일치를 고쳤습니다(원본 85행). 검증 수정을 빼면 피드백 최종 데이터셋 `data/answer/`와 한 곳만 다릅니다(줄 끝 붙임표 잇기) |
 
 v5 정제 규칙의 근거는 피드백 문서 [`braillebrain_clean_changes.md`](braillebrain_clean_changes.md)이고, 규칙 전문은 [`.claude/CLAUDE.md`](.claude/CLAUDE.md) 6장에 있습니다.
 
@@ -299,9 +299,11 @@ v4 표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7
 <details>
 <summary><b>v4 → v5 변경 (피드백 반영, 2026-12-14)</b></summary>
 
-- 중복 219행 삭제: `Print`·`Braille`·`Grade`·`code`가 모두 같으면 처음 나온 행만 남깁니다. 행 순서는 v4 그대로입니다.
-- `Grade`를 `NA`로 바꾼 1,370행: Nemeth 블록 전체 932행, UEB-Math 블록에서 두 글자 이상 영어 단어가 없는 순수 수식 438행. 분포는 `1` 3,529 / `2` 4,253 / `NA` 1,370입니다.
-- 메타데이터 열 추가: `id`(r00001…), `block`(UEB-Literary 1,602 / Reading 6,038 / UEB-Math 580 / Nemeth 932), `code`(UEB 8,220 / Nemeth 802 / UEB+Nemeth 130), `notation`(plain 8,306 / latex 575 / latex_inline 82 / latex_bare 189).
+- 검증 수정(원본 85행, 사용자 결정 2026-12-14): 점자에만 있던 `Source: Wikipedia` 6행, 영문과 다른 작은따옴표 점자 6행, 사이트 원문 오류 `∠CED` → `∠CDE`, 오탈자 4건(`incytokinesis`, `vesils`, `”'`, `" the roof`), 띄어쓰기만 다른 같은 수식을 붙인 표기로(`A = π r²` → `A=πr²`), 띄어 쓴 줄임표 `. . .` → `...`. 규칙은 `.claude/CLAUDE.md` 6장 "검증 수정".
+- 수집 단계 수정: 지문 점자 줄이 붙임표 `⠤`로 끝나면 다음 줄과 공백 없이 잇습니다(`earth-bank`, Assessments 7 To Build a Fire).
+- 중복 227행 삭제(검증 수정으로 같아진 8행 포함): `Print`·`Braille`·`Grade`·`code`가 모두 같으면 처음 나온 행만 남깁니다. 행 순서는 v4 그대로입니다.
+- `Grade`를 `NA`로 바꾼 1,364행: Nemeth 블록 전체 929행, UEB-Math 블록에서 두 글자 이상 영어 단어가 없는 순수 수식 435행. 분포는 `1` 3,529 / `2` 4,251 / `NA` 1,364입니다.
+- 메타데이터 열 추가: `id`(r00001…), `block`(UEB-Literary 1,602 / Reading 6,038 / UEB-Math 575 / Nemeth 929), `code`(UEB 8,215 / Nemeth 799 / UEB+Nemeth 130), `notation`(plain 8,302 / latex 573 / latex_inline 81 / latex_bare 188).
 - 점자 연속 공백 18행을 한 칸으로 줄였습니다(점자 셀과 순서는 그대로).
 - 학습/평가 세트는 묶음 단위로 나눕니다. Grade 1/2 쌍, `$` 쌍둥이, 여러 Section에 나오는 같은 점자가 남아 있기 때문입니다.
 

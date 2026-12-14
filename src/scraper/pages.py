@@ -367,6 +367,26 @@ def _passage_pairs(content: Tag) -> list[tuple[str, str]] | None:
     return (_passage_pairs_with(content, without) if without != prints else None) or _passage_pairs_with(content, prints)
 
 
+def _join_hyphen_lines(brailles: list[str]) -> list[str]:
+    """줄 끝 붙임표로 나뉜 단어를 다시 잇는다(사용자 결정 2026-12-14, Assessments 7 To Build a Fire `⠑⠜⠹⠤` / `⠃⠁⠝⠅`).
+
+    점자 줄이 글자에 붙은 붙임표 `⠤`(UEB 7.2 hyphen)로 끝나면 화면 폭 때문에 단어가 다음 줄로 넘어간 것이다.
+    공백 없이 다음 줄에 붙인다. 대시 `⠠⠤`(UEB 7.2)와 빼기 `⠐⠤`(UEB 3.17)는 붙임표가 아니라 그대로 둔다.
+    점자 셀은 바꾸지 않고 줄 사이 공백만 넣지 않는다."""
+    out: list[str] = []
+    glue = False
+    for b in brailles:
+        if glue and out:
+            out[-1] = out[-1] + b.lstrip("⠀")
+        else:
+            out.append(b)
+        t = out[-1].rstrip("⠀")
+        glue = len(t) > 1 and t.endswith("⠤") and t[-2] not in "⠠⠐⠀"
+        if glue:
+            out[-1] = t
+    return out
+
+
 def _passage_pairs_with(content: Tag, prints: list[str]) -> list[tuple[str, str]] | None:
     """Answers 문단과 점자 덩어리(div.braille)를 단어 수로 맞춘다.
 
@@ -374,7 +394,7 @@ def _passage_pairs_with(content: Tag, prints: list[str]) -> list[tuple[str, str]
     점자 덩어리를 차례로 묶고, 모든 점자를 남김없이 썼을 때만 성공이다.
     점자에 없는 제목 줄(h1과 같은 첫 문단)은 한 번만 건너뛸 수 있다. 맞출 수 없으면 None.
     """
-    brailles = [text(d) for d in content.select("div.braille")]
+    brailles = _join_hyphen_lines([text(d) for d in content.select("div.braille")])
     if not brailles or not prints:
         return None
     bw = [len(words(b)) for b in brailles]

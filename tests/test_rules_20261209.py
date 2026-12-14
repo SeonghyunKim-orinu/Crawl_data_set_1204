@@ -315,3 +315,15 @@ def test_requote_after_excluded_sentence():
     assert [r["print"] for r in rows] == ["“Look, here is a bill,” they said.", "He said, “Thank you.”"]
     bad = [{"print": '"Open only.', "braille": "", "print_latex": ""}]
     assert not requote(bad) and bad[0]["print"] == '"Open only.'
+
+
+def test_hyphen_line_break_is_joined_without_space():
+    """줄 끝 붙임표로 나뉜 단어는 공백 없이 잇는다(사용자 결정 2026-12-14, Assessments 7 To Build a Fire)."""
+    assert pages._join_hyphen_lines(["⠮⠀⠑⠜⠹⠤⠀", "⠃⠁⠝⠅⠂⠀⠐⠱"]) == ["⠮⠀⠑⠜⠹⠤⠃⠁⠝⠅⠂⠀⠐⠱"]
+    # 대시(⠠⠤)·빼기(⠐⠤)로 끝난 줄은 잇지 않는다
+    assert pages._join_hyphen_lines(["⠁⠠⠤", "⠃"]) == ["⠁⠠⠤", "⠃"]
+    assert pages._join_hyphen_lines(["⠼⠁⠐⠤", "⠼⠃"]) == ["⠼⠁⠐⠤", "⠼⠃"]
+    c = cached("/uebfa/practice/07_lp_assessment_c_to_build_a_fire", "reveal")
+    pairs = pages._passage_pairs(c)
+    assert pairs and any("⠑⠜⠹⠤⠃⠁⠝⠅" in b for _, b in pairs)
+    assert not any("⠑⠜⠹⠤⠀⠃" in b for _, b in pairs)

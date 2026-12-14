@@ -20,7 +20,7 @@
 | UEB_Foundation_Assessments | 1 | text | 2858 | 100.0% | 1.0 | 1.0 |
 | UEB_Foundation_Assessments | 2 | latex | 2 | 0.0% | 0.952 | 0.952 |
 | UEB_Foundation_Assessments | 2 | symbol | 2 | 0.0% | 0.913 | 0.913 |
-| UEB_Foundation_Assessments | 2 | text | 3298 | 96.3% | 0.998 | 1.0 |
+| UEB_Foundation_Assessments | 2 | text | 3298 | 96.4% | 0.998 | 1.0 |
 
 ## grade 1 선별(기호 표기, 항목 수)
 
