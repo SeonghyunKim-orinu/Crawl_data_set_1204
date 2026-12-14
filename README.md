@@ -1,22 +1,253 @@
-# Crawl_data_set_1204
+# Crawl_data_set_1204 · 영문 ↔ 점자 병렬 코퍼스
 
-[braillebrain.aphtech.org](https://braillebrain.aphtech.org)에서 **영문(Print) ↔ 점자(Braille) 쌍**을 수집해 언어 모델 학습용 골든 데이터셋을 만드는 프로젝트입니다. 지금 차수는 **v5**입니다. v5는 v4 병합본을 피드백 기준으로 정제한 학습 데이터셋이고, 수집·가공·엔진 비교는 v4 그대로입니다. 페이지는 Scrapy + Playwright로 렌더링해 받고 BeautifulSoup4로 파싱하며, 모든 행을 점자 엔진 `ueb-braille`과 비교해 정확도를 기록합니다. Claude Code 멀티 에이전트 6개(collector → analyst → parser → writer → engine-checker → validator)가 Unit 단위로 처리합니다.
+> 점자 학습 사이트 [braillebrain.aphtech.org](https://braillebrain.aphtech.org)에서 **영문(Print)과 점자(Braille)가 1:1로 확인되는 쌍**만 모아, 언어 모델 학습용 골든 데이터셋을 만드는 프로젝트입니다.
 
-- 수집 원칙: 사이트에서 1:1로 확인되는 쌍만 모읍니다. 점자를 만들거나 번역하지 않습니다. 유일한 예외는 규칙으로 만든 grade 1 행이며, 엔진 grade 1 결과와 글자 하나까지 같을 때만 넣습니다.
-- 애매한 규칙은 `docs/Rule/`의 규정집(UEB 2024, 기술 지침 2014·2023, Nemeth 2022) 조항으로 정합니다.
-- 규칙 전체: [`.claude/CLAUDE.md`](.claude/CLAUDE.md)
-- v4 요구사항: [`docs/개선사항.md`](docs/개선사항.md). 수집 중 찾은 문제와 사용자 결정: [`docs/수정사항.md`](docs/수정사항.md)
-- v5 요구사항(피드백): [`braillebrain_clean_changes.md`](braillebrain_clean_changes.md). 규칙: CLAUDE.md 6장
+```
+welcome            →  ⠺⠑⠇⠉⠕⠍⠑
+Can you call me?   →  ⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦
+9÷3 = 3            →  ⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉
+```
 
-## 현재 데이터
-
-| 버전 | 파일 | 행 | 내용 |
+| 최종 데이터셋 (v5) | 행 | 출처 교재 | 점자 체계 |
 |---|---|---|---|
-| v1 (1차 수집) | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV를 합친 것. 수정 전 규칙 |
-| v2 (재수집) | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
-| v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고친 것 |
-| v4 | `outputs/4_th/데이터 병합_v4.csv` | 9,371 | `Grade` 열 추가(grade 2 5,732 / grade 1 3,639), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
-| **v5 (최신)** | **`outputs/5_th/braillebrain_clean_data.csv`** | **9,152** | v4 병합본을 피드백 기준으로 정제한 학습 데이터셋(8열). 피드백 최종 데이터셋 `data/answer/braillebrain_clean_data.csv`와 바이트 단위로 같다 |
+| [`outputs/5_th/braillebrain_clean_data.csv`](outputs/5_th/braillebrain_clean_data.csv) | **9,152** | UEB 기초 · 읽기 평가 · UEB 수학 · Nemeth | UEB, Nemeth |
+
+---
+
+## 목차
+1. [이 데이터는 무엇인가](#1-이-데이터는-무엇인가)
+2. [데이터 미리 보기](#2-데이터-미리-보기)
+3. [어떻게 만들었나](#3-어떻게-만들었나)
+4. [품질은 어떻게 확인했나](#4-품질은-어떻게-확인했나)
+5. [버전 이력](#5-버전-이력)
+6. [직접 실행하기](#6-직접-실행하기)
+7. [폴더 구조](#7-폴더-구조)
+8. [상세 기록](#8-상세-기록)
+
+---
+
+## 1. 이 데이터는 무엇인가
+
+### 영문 한 문장 ↔ 점자 한 문장
+점자는 6개의 점(⠿)으로 한 칸을 만들고, 칸을 이어 글을 씁니다. 이 데이터셋의 한 행은 **사이트가 직접 보여 준 영문과 그 점자**입니다. 점자를 번역기나 추측으로 만들지 않았습니다.
+
+### Grade 2(축약)와 Grade 1(비축약)
+영어 점자(UEB)는 자주 쓰는 단어와 글자 묶음을 짧게 줄여 씁니다(축약). 같은 문장이라도 두 가지 형태가 있습니다.
+
+| | 영문 | 점자 | 칸 수 |
+|---|---|---|---|
+| **Grade 2** (축약, 사이트 점자) | Can you call me? | `⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦` | 10 |
+| **Grade 1** (비축약, 한 글자씩) | Can you call me? | `⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦` | 14 |
+
+칸 수는 띄어쓰기(`⠀`)를 뺀 값입니다.
+
+`can` → `⠉`, `you` → `⠽`처럼 단어 하나가 한 칸이 됩니다. 데이터는 두 형태를 `Grade` 열로 구분합니다. Grade 1 행은 고정 규칙으로 만들고, 점자 엔진의 결과와 **글자 하나까지 같을 때만** 넣었습니다.
+
+### 원칙
+- **확인된 쌍만**: 영문 바로 뒤의 점자, 채점 화면에 공개된 정답, Answers 버튼의 정답처럼 사이트가 짝을 보여 준 것만 모읍니다.
+- **애매하면 버린다**: 의심스러운 쌍 하나가 빠진 쌍 하나보다 해롭다고 봅니다.
+- **규정집 근거**: 판단이 필요하면 `docs/Rule/`의 공식 규정집(UEB 2024, 기술 지침, Nemeth 2022) 조항으로 정합니다.
+
+---
+
+## 2. 데이터 미리 보기
+
+`outputs/5_th/braillebrain_clean_data.csv`의 실제 행입니다.
+
+| id | block | code | Grade | notation | Print | Braille |
+|---|---|---|---|---|---|---|
+| r00027 | UEB-Literary | UEB | 1 | plain | welcome | ⠺⠑⠇⠉⠕⠍⠑ |
+| r00236 | UEB-Literary | UEB | 2 | plain | Can you call me? | ⠠⠉⠀⠽⠀⠉⠁⠇⠇⠀⠍⠑⠦ |
+| r00237 | UEB-Literary | UEB | 1 | plain | Can you call me? | ⠠⠉⠁⠝⠀⠽⠕⠥⠀⠉⠁⠇⠇⠀⠍⠑⠦ |
+| r01007 | UEB-Literary | UEB | 2 | plain | `<b>W</b>ee <b>W</b>illy <b>W</b>ilson` | ⠘⠆⠠⠺⠑⠑⠀⠘⠆⠠⠺⠊⠇⠇⠽⠀⠘⠆⠠⠺⠊⠇⠎⠕⠝ |
+| r00313 | UEB-Literary | UEB | 2 | plain | 9÷3 = 3 | ⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉ |
+| r00314 | UEB-Literary | UEB | 2 | latex | `$9\div3 = 3$` | ⠼⠊⠐⠌⠼⠉⠀⠐⠶⠀⠼⠉ |
+| r01605 | Reading | UEB | 2 | plain | My good friend, Randy, and I were partners. | ⠠⠍⠽⠀⠛⠙⠀⠋⠗⠂⠀⠠⠗⠯⠽⠂⠀⠯⠀⠠⠊⠀⠶⠀⠐⠏⠝⠻⠎⠲ |
+| r07649 | UEB-Math | UEB | NA | latex | `$5c = c \times 5$` | ⠼⠑⠰⠉⠀⠐⠶⠀⠉⠐⠦⠼⠑ |
+| r08390 | Nemeth | UEB+Nemeth | NA | plain | Find the sum of 56+32. | ⠠⠋⠔⠙⠀⠮⠀⠎⠥⠍⠀⠷⠀⠸⠩⠀⠼⠢⠖⠬⠒⠆⠀⠸⠱⠲ |
+
+**읽는 포인트**
+- **서체**: 점자에 굵게 기호(`⠘`)가 있으면 영문에도 `<b>` 태그로 남깁니다.
+- **수식 두 표기**: 같은 점자에 기호 표기(`9÷3 = 3`)와 LaTeX 표기(`$9\div3 = 3$`) 행이 함께 있습니다.
+- **Nemeth 전환**: 문장 부분은 UEB, `⠸⠩ … ⠸⠱` 사이의 수식은 Nemeth 코드입니다.
+
+### 열 설명
+
+| 열 | 값 | 의미 |
+|---|---|---|
+| `id` | `r00001`… | 행 번호 |
+| `block` | UEB-Literary 1,602 · Reading 6,038 · UEB-Math 580 · Nemeth 932 | 출처 교재 묶음 |
+| `code` | UEB 8,220 · Nemeth 802 · UEB+Nemeth 130 | 점자 체계 |
+| `Section` | 예: `Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]` | 사이트의 단원 제목 |
+| `Print` | 영문 원문 | 대소문자·구두점·특수문자를 그대로 둡니다 |
+| `Braille` | 유니코드 점자(U+2800~U+28FF) | 띄어쓰기는 점자 공백 `⠀` |
+| `Grade` | `2` 4,253 · `1` 3,529 · `NA` 1,370 | 축약 여부. 수학 코드(Nemeth)와 단어 없는 순수 수식은 `NA` |
+| `notation` | plain 8,306 · latex 575 · latex_inline 82 · latex_bare 189 | 영문 표기 방식 |
+
+> **학습/평가 세트를 나눌 때**: Grade 1/2 쌍, 수식 두 표기, 여러 단원에 나오는 같은 점자가 함께 있습니다. 행을 무작위로 나누지 말고 같은 Print·Braille 묶음이 한쪽 세트에만 들어가도록 나누세요.
+
+---
+
+## 3. 어떻게 만들었나
+
+Claude Code 하위 에이전트 6개가 Unit(단원)마다 차례로 일하고, 마지막에 하나로 합쳐 정제합니다.
+
+```mermaid
+flowchart LR
+    S[(braillebrain<br/>사이트)] --> C
+    subgraph P1[1. 수집]
+        C[collector<br/>Scrapy + Playwright<br/>페이지 렌더링·채점 제출]
+    end
+    subgraph P2[2. 가공]
+        A[analyst<br/>페이지 유형 분류] --> R[parser<br/>영문·점자 추출] --> W[writer<br/>정제·문장 분리<br/>grade 1 후보]
+    end
+    subgraph P3[3. 엔진 비교]
+        E[engine-checker<br/>엔진과 비교<br/>grade 1 선별] --> V[validator<br/>검증 PASS/FAIL]
+    end
+    subgraph P4[4. 합치기 · v5 정제]
+        M[병합본<br/>9,371행] --> CL[clean<br/>중복·Grade·공백 정리] --> O[(학습 데이터셋<br/>9,152행)]
+    end
+    C --> A
+    W --> E
+    V --> M
+```
+
+| 단계 | 하는 일 | 결과 |
+|---|---|---|
+| 1. 수집 | 사이트를 브라우저로 열어 저장합니다. 객관식은 보기마다 실제로 클릭·제출해 정답을 확인합니다. 차단되지 않게 요청 간격 2~3.5초, 한 번에 하나만 보냅니다 | `data/raw_v4/` HTML 캐시 |
+| 2. 가공 | 페이지 유형(본문, 연습 문제, 지문, 받아쓰기…)을 나눠 영문·점자 쌍을 꺼내고, 문장마다 한 행으로 나눕니다 | `data/interim_v4/` 중간 파일 |
+| 3. 엔진 비교 | 모든 행을 점자 엔진 `ueb-braille`과 비교해 수치를 남기고, grade 1 후보를 엔진과 같을 때만 고릅니다 | Unit별 TSV 67개 |
+| 4. 합치기·정제 | Unit 파일을 합친 뒤, 피드백 기준으로 중복 삭제·Grade 정리·메타데이터 열 추가를 합니다 | 학습 데이터셋 CSV |
+
+**사이트의 어떤 화면에서 쌍을 찾나**
+
+| 화면 | 예 | 영문 | 점자 |
+|---|---|---|---|
+| 본문 | `/uebliterary/unit1` | 점자 문단 바로 앞 문단 | 점자 문단 |
+| 연습 문제 | `/uebliterary/practice/1a` | 채점 결과의 `The correct answer is: …` | 문항 점자 |
+| 객관식 | 같은 페이지 | 문항의 영문 | 보기별 제출에서 정답 하나만 `Correct`인 보기 |
+| 읽기 지문 | `/uebliterary/unit1reading` | Answers 버튼 안 영문 | 지문 점자 |
+| 받아쓰기 | `/uebfa/audio/Dict_01_A` | Text Version 버튼 안 영문 | 채점 화면의 정답 점자 |
+
+---
+
+## 4. 품질은 어떻게 확인했나
+
+모든 행을 점자 엔진 [`ueb-braille`](https://github.com/orinu-ai/ueb_nameth_rbmt) v5.10.1-beta와 비교했습니다. 엔진은 **확인용**이고, 데이터에는 항상 사이트 점자가 들어갑니다. 엔진과 달라도 사이트 점자를 고치지 않습니다.
+
+**엔진과 얼마나 같은가**: 대부분의 행이 유사도 1.0(완전 일치)에 몰려 있습니다.
+
+<img src="outputs/4_th/reports/engine_accuracy/similarity_hist.png" width="600" alt="엔진 유사도 분포">
+
+| 과정 | Grade 2 문장 완전 일치율 | Grade 1 문장 완전 일치율 |
+|---|---|---|
+| UEB 기초(Foundation) | 95.5% | 96.8% |
+| 읽기 평가(Assessments) | 96.3% | 100.0% |
+| UEB 수학(Advanced) | 50.0% | 90.2% |
+| Nemeth | 49.6% | — |
+
+수식과 Nemeth의 일치율이 낮은 것은 엔진이 기술 점자를 다 다루지 못하기 때문입니다. 엔진과 다른 항목은 [`제외_내역_엔진_불일치.md`](outputs/4_th/reports/제외_내역_엔진_불일치.md)에 엔진 개선 자료로 정리했습니다.
+
+**Grade 1 행은 어떻게 골랐나**: 규칙으로 만든 grade 1이 엔진과 같을 때만 넣었습니다(`kept`). 수식처럼 규칙으로 만들 수 없는 항목은 넣지 않았습니다(`g1_unsupported`).
+
+<img src="outputs/4_th/reports/engine_accuracy/grade1_selection.png" width="600" alt="grade 1 선별 결과">
+
+**지문 문장 나누기는 맞았나**: 지문 문단을 문장 단위로 나눴을 때, 영문·점자·엔진 결과의 문장 수가 같은 비율입니다.
+
+<img src="outputs/4_th/reports/sentence_split/sentence_count_match.png" width="600" alt="문장 수 일치율">
+
+검증 단계도 따로 있습니다. Unit마다 validator가 규격·출처·선별 기준을 확인하고(`scripts/validate_csv.py`), 병합본은 원본 HTML과 다시 대조합니다(`scripts/validate_merged.py`). 전체 수치는 [`engine_accuracy/summary.md`](outputs/4_th/reports/engine_accuracy/summary.md)와 [`sentence_split/summary.md`](outputs/4_th/reports/sentence_split/summary.md)에 있습니다.
+
+---
+
+## 5. 버전 이력
+
+```mermaid
+timeline
+    v1 1차 수집 : 2,579행 · Unit별 CSV
+    v2 재수집 : 2,412행 · 수정사항 반영
+    v3 : 2,426행 · 문제 Unit 9개 수정
+    v4 동적 수집 : 9,371행 · Grade 열 · 엔진 비교 · 4개 과정
+    v5 학습 데이터셋 : 9,152행 · 피드백 기준 정제 · 8열
+```
+
+| 버전 | 파일 | 행 | 핵심 변화 |
+|---|---|---|---|
+| v1 | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV를 합친 첫 수집 |
+| v2 | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
+| v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고침 |
+| v4 | `outputs/4_th/데이터 병합_v4.csv` | 9,371 | `Grade` 열, Playwright 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 4개 과정 전체 |
+| **v5** | **`outputs/5_th/braillebrain_clean_data.csv`** | **9,152** | v4를 학습용으로 정제(중복 219행 삭제, Grade `NA` 1,370행, 열 4개 추가, 점자 연속 공백 18행 정리). 피드백 최종 데이터셋 `data/answer/`와 바이트 단위로 같습니다 |
+
+v5 정제 규칙의 근거는 피드백 문서 [`braillebrain_clean_changes.md`](braillebrain_clean_changes.md)이고, 규칙 전문은 [`.claude/CLAUDE.md`](.claude/CLAUDE.md) 6장에 있습니다.
+
+---
+
+## 6. 직접 실행하기
+
+**설치**: 엔진 저장소와 이 프로젝트를 아래 구조로 받습니다. 엔진은 `pyproject.toml`에서 상대 경로로 연결됩니다.
+
+```
+private/
+├── 01_공유 자료/ueb_nameth_rbmt/                 # 엔진
+└── 02_적응 과제/01_점자 언어의 특수성에 대하여/   # 이 프로젝트
+```
+
+```bash
+git clone https://github.com/orinu-ai/ueb_nameth_rbmt.git "01_공유 자료/ueb_nameth_rbmt"
+git clone https://github.com/SeonghyunKim-orinu/Crawl_data_set_1204.git "02_적응 과제/01_점자 언어의 특수성에 대하여"
+cd "02_적응 과제/01_점자 언어의 특수성에 대하여"
+uv sync                                 # Python과 의존 패키지 설치
+uv run playwright install chromium      # 수집할 때만 필요
+uv run pytest -q                        # 306개 통과(네트워크 없음)
+```
+
+**v5 데이터셋 다시 만들기** (네트워크 없이 몇 초)
+
+```bash
+uv run python -m scraper.clean --merged "outputs/4_th/데이터 병합_v4.csv" --out outputs/5_th/braillebrain_clean_data.csv
+```
+
+**파이썬에서 읽기**
+
+```python
+import csv
+
+with open("outputs/5_th/braillebrain_clean_data.csv", encoding="utf-8-sig", newline="") as f:
+    rows = list(csv.DictReader(f))
+
+pairs = [(r["Print"], r["Braille"]) for r in rows if r["Grade"] == "2" and r["notation"] == "plain"]
+print(pairs[0])
+```
+
+수집부터 다시 하는 방법(멀티 에이전트, 명령 하나씩)은 [8. 상세 기록](#8-상세-기록)에 있습니다.
+
+---
+
+## 7. 폴더 구조
+
+```
+.claude/CLAUDE.md, agents/    # 수집 규칙과 하위 에이전트 6개 정의
+src/scraper/                  # 수집·가공·엔진 비교·병합·정제 코드
+scripts/                      # 검증, 보고서 그래프, 규정집 검색
+tests/                        # 네트워크 없이 도는 테스트
+docs/                         # 수집 대상 목록, 규정집 PDF, 요구사항·수정 이력
+data/raw_v4/                  # 사이트 HTML 캐시
+data/interim_v4/              # Unit별 중간 파일과 사용자 결정 기록
+data/answer/                  # 피드백 최종 데이터셋(v5 정답)
+outputs/4_th/                 # v4 Unit별 TSV, 병합본, 정확도 보고서
+outputs/5_th/                 # v5 학습 데이터셋
+dashboard/                    # 병합본을 영문·점자 묶음으로 보는 HTML
+```
+
+---
+
+## 8. 상세 기록
+
+아래는 작업 기록입니다. 규칙 전체는 [`.claude/CLAUDE.md`](.claude/CLAUDE.md), v4 요구사항은 [`docs/개선사항.md`](docs/개선사항.md), 수집 중 찾은 문제와 사용자 결정은 [`docs/수정사항.md`](docs/수정사항.md)에 있습니다.
+
+<details>
+<summary><b>v4 과정별 행 수와 표기별 행 수</b></summary>
 
 v4 Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개). 영문·점자 쌍이 없는 Unit은 파일이 없습니다.
 
@@ -29,20 +260,21 @@ v4 Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67
 
 v4 표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,928, 수식 기호 표기 760, LaTeX 표기 683.
 
-**v4 → v5** (피드백 반영, 사용자 결정 2026-12-14, CLAUDE.md 6장):
-- 중복 219행 삭제: `Print`·`Braille`·`Grade`·`code`가 모두 같으면 처음 나온 행만 남깁니다. 행 순서는 v4 그대로입니다.
-- `Grade`를 `NA`로 바꾼 1,370행: Nemeth 블록 전체 932행, UEB-Math 블록에서 두 글자 이상 영어 단어가 없는 순수 수식 438행. 분포는 `1` 3,529 / `2` 4,253 / `NA` 1,370입니다.
-- 메타데이터 열 추가: `id`(r00001…), `block`(UEB-Literary 1,602 / Reading 6,038 / UEB-Math 580 / Nemeth 932), `code`(UEB 8,220 / Nemeth 802 / UEB+Nemeth 130), `notation`(plain 8,306 / latex 575 / latex_inline 82 / latex_bare 189).
-- 점자 연속 공백 18행을 한 칸으로 줄였습니다(점자 셀과 순서는 그대로).
-- 학습/평가 세트는 묶음 단위로 나눕니다. Grade 1/2 쌍, `$` 쌍둥이, 여러 Section에 나오는 같은 점자가 남아 있기 때문입니다.
+</details>
 
-**v3 → v4** (사용자 결정 2026-12-07):
+<details>
+<summary><b>v3 → v4 변경 (2026-12-07)</b></summary>
+
 - `Grade` 열: 사이트 점자의 grade를 항목마다 판별합니다(축약이 있으면 grade 2, UEB Section 10). grade 2 항목에는 규칙으로 만든 비축약 grade 1 행을 엔진과 완전히 같을 때만 덧붙입니다.
 - 지문(`reading`, `assessment`)은 문장 하나를 한 행으로 나눕니다. 영문과 점자의 문장 끝이 순서대로 같을 때만 나누고, 아니면 문단 전체를 한 행으로 둡니다.
 - 수식 항목은 기호 표기(`9÷3 = 3`)와 LaTeX 표기(`$9\div3 = 3$`)를 모두 담습니다. 점자는 같은 사이트 점자입니다.
 - 객관식은 보기마다 실제로 클릭·제출한 채점 화면으로 정답을 확인합니다(Playwright).
 
-**2026-12-09 추가 수집** (사용자 결정, 34개 Unit 재가공, 7,959 → 8,361행):
+</details>
+
+<details>
+<summary><b>2026-12-09 추가 수집 (34개 Unit 재가공, 7,959 → 8,361행)</b></summary>
+
 - **문장 하나 한 행**: 문장이 둘 이상인 항목(예: `Can you call me? I will wait for you.`)을 셀 안 줄바꿈 대신 문장마다 행으로 나눴습니다(13개 Unit, 8,361 → 8,531행). 나누는 위치는 영문·점자의 문장 끝(UEB Section 7)이 같은 곳이고, 점자는 사이트 점자를 그 자리에서 자르기만 합니다.
 - **점자 → 영문 객관식**: 점자 legend와 영문 보기 문항에서, 보기별 제출로 정답이 정확히 하나 확인된 48문항. 보기 글자가 겹치거나 문법 지식을 묻는 문항은 뺍니다.
 - **단어 하나짜리 항목**: 점자 1칸 단어(`you` ↔ `⠽`, `but` ↔ `⠃`)도 수집합니다. 단독 wordsign이라 grade 2 행이 됩니다(UEB 10.1~10.3). 57행.
@@ -62,7 +294,21 @@ v4 표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7
 - 사이트 자체 불일치가 의심되는 행은 `validate_merged.py`의 `NOTE`로 나옵니다.
 - 결정을 기다리는 항목이 있습니다. Nemeth `Decimal Point (.)` ↔ `⠨`, Nemeth practice/15. 목록은 위 제외 내역 문서 4절에 있습니다.
 
-## 폴더 구조
+</details>
+
+<details>
+<summary><b>v4 → v5 변경 (피드백 반영, 2026-12-14)</b></summary>
+
+- 중복 219행 삭제: `Print`·`Braille`·`Grade`·`code`가 모두 같으면 처음 나온 행만 남깁니다. 행 순서는 v4 그대로입니다.
+- `Grade`를 `NA`로 바꾼 1,370행: Nemeth 블록 전체 932행, UEB-Math 블록에서 두 글자 이상 영어 단어가 없는 순수 수식 438행. 분포는 `1` 3,529 / `2` 4,253 / `NA` 1,370입니다.
+- 메타데이터 열 추가: `id`(r00001…), `block`(UEB-Literary 1,602 / Reading 6,038 / UEB-Math 580 / Nemeth 932), `code`(UEB 8,220 / Nemeth 802 / UEB+Nemeth 130), `notation`(plain 8,306 / latex 575 / latex_inline 82 / latex_bare 189).
+- 점자 연속 공백 18행을 한 칸으로 줄였습니다(점자 셀과 순서는 그대로).
+- 학습/평가 세트는 묶음 단위로 나눕니다. Grade 1/2 쌍, `$` 쌍둥이, 여러 Section에 나오는 같은 점자가 남아 있기 때문입니다.
+
+</details>
+
+<details>
+<summary><b>코드 파일 목록</b></summary>
 
 ```
 .claude/
@@ -109,29 +355,6 @@ pyproject.toml, uv.lock, .python-version  # uv 프로젝트 설정
 requirements.txt         # uv 없이 pip로 설치할 때
 ```
 
-## 준비
-
-폴더 구조(엔진은 `pyproject.toml`의 상대 경로 `../../01_공유 자료/ueb_nameth_rbmt`로 연결된다):
-
-```
-private/
-├── 01_공유 자료/ueb_nameth_rbmt/          # 엔진
-└── 02_적응 과제/01_점자 언어의 특수성에 대하여/   # 이 프로젝트
-```
-
-```bash
-git clone https://github.com/orinu-ai/ueb_nameth_rbmt.git "01_공유 자료/ueb_nameth_rbmt"   # 엔진 ueb-braille v5.10.1-beta
-git clone https://github.com/SeonghyunKim-orinu/Crawl_data_set_1204.git "02_적응 과제/01_점자 언어의 특수성에 대하여"
-cd "02_적응 과제/01_점자 언어의 특수성에 대하여"
-uv sync                                 # Python과 의존 패키지 설치(엔진은 ../../01_공유 자료/ueb_nameth_rbmt를 editable로 연결)
-uv run playwright install chromium      # 수집(crawl.py)에만 필요
-uv run pytest -q                        # 306개 통과해야 한다(네트워크 없음)
-```
-
-- [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지는 사용자 승인 후 `uv add`로만 추가합니다.
-- uv를 쓸 수 없으면 `pip install -r requirements.txt`, `pip install -e "../../01_공유 자료/ueb_nameth_rbmt"`, `export PYTHONPATH=src` 뒤에 `uv run python …` 대신 `python …`으로 실행합니다.
-- 멀티 에이전트로 실행하려면 [Claude Code](https://claude.com/claude-code)가 필요합니다.
-
 | 패키지 | 용도 |
 |---|---|
 | `scrapy` + `scrapy-playwright` + `playwright` | 동적 수집. 브라우저 페이지 하나, 동시 요청 1개, 버튼 클릭·채점 제출 |
@@ -140,12 +363,18 @@ uv run pytest -q                        # 306개 통과해야 한다(네트워�
 | `matplotlib`, `seaborn` | 정확도 보고서 그래프 |
 | `pytest` (dev) | 캐시만으로 도는 테스트 |
 
-## 실행 방법
+- [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지는 사용자 승인 후 `uv add`로만 추가합니다.
+- uv를 쓸 수 없으면 `pip install -r requirements.txt`, `pip install -e "../../01_공유 자료/ueb_nameth_rbmt"`, `export PYTHONPATH=src` 뒤에 `uv run python …` 대신 `python …`으로 실행합니다.
+- 멀티 에이전트로 실행하려면 [Claude Code](https://claude.com/claude-code)가 필요합니다.
+
+</details>
+
+<details>
+<summary><b>수집부터 다시 실행하기</b></summary>
 
 작업은 **수집 → 가공 → 엔진 비교 → 합치기** 순서이며, 앞 단계가 대상 Unit 모두에서 끝나야 다음 단계로 갑니다.
 
-### A. Claude Code 멀티 에이전트 (권장)
-프로젝트 루트에서 Claude Code 세션을 열고 범위를 지정해 요청합니다. 메인 세션이 `.claude/CLAUDE.md`를 읽고 하위 에이전트를 순서대로 호출합니다.
+**A. Claude Code 멀티 에이전트 (권장)**: 프로젝트 루트에서 Claude Code 세션을 열고 범위를 지정해 요청합니다. 메인 세션이 `.claude/CLAUDE.md`를 읽고 하위 에이전트를 순서대로 호출합니다.
 
 ```
 .claude/CLAUDE.md에 따라 UEB_Foundation Unit 1~21을 처리해 줘.
@@ -155,7 +384,7 @@ uv run pytest -q                        # 306개 통과해야 한다(네트워�
 
 - analyst가 `needs_review`를 내면 선택지가 나옵니다: 새 유형 추가 / 페이지 제외(`--skip`) / 항목 하나만 제외(`--exclude`) / 중단. 결정은 `decisions.md`에 기록됩니다.
 
-### B. 명령으로 직접 실행 (Unit 하나)
+**B. 명령으로 직접 실행 (Unit 하나)**
 
 ```bash
 C=UEB_Foundation; N=2
@@ -174,6 +403,7 @@ uv run python scripts/validate_csv.py --course $C --unit $N
 | parse | 0 성공, 1 실패 |
 | write | 0 성공, 1 입력 없음·쓸 수 없는 셀, 2 사용자 확인 필요 |
 | engine_check | 0 성공, 1 입력 없음·엔진 없음 |
+| clean | 0 성공, 1 입력 오류·검증 실패 |
 | validate | 0 PASS, 1 FAIL, 2 검사 불가 |
 
 analyze 옵션:
@@ -184,7 +414,7 @@ analyze 옵션:
 
 어떤 표를 어떻게 수집하는지는 `.claude/CLAUDE.md` 3장 "표"에 정리되어 있습니다.
 
-## 병합, 검증, 보고서
+**병합, 검증, 보고서, 정제**
 
 ```bash
 # Unit별 TSV를 targets.csv 순서대로 CSV 하나로 (열 Section,Print,Braille,Grade, utf-8-sig)
@@ -203,7 +433,10 @@ uv run python dashboard/build.py
 uv run python -m scraper.clean --merged "outputs/4_th/데이터 병합_v4.csv" --out outputs/5_th/braillebrain_clean_data.csv
 ```
 
-## 산출물 형식
+</details>
+
+<details>
+<summary><b>산출물 형식</b></summary>
 
 v5 학습 데이터셋: `outputs/5_th/braillebrain_clean_data.csv`
 - 쉼표 구분 CSV, `utf-8-sig`, 행 끝 CRLF, 헤더 `id,block,code,Section,Print,Braille,Grade,notation`
@@ -218,7 +451,6 @@ v4 Unit별 파일: `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`
 - 수식 항목은 기호 표기 grade 2 → grade 1 → LaTeX 표기 grade 2 → grade 1 순서로 나옵니다. 서체는 `<b>` `<i>` `<u>` 태그입니다.
 - 엔진 수치는 TSV가 아니라 `data/interim_v4/{course}/unit{N}/engine_check.jsonl`·`sentence_check.jsonl`에 있습니다.
 
-읽는 예:
 ```python
 import csv
 from scraper.merge import decode_cell
@@ -229,10 +461,15 @@ with open("outputs/4_th/UEB_Foundation/Unit_2/Chapter2.tsv", encoding="utf-8-sig
 header, data = rows[0], rows[1:]
 ```
 
-## 주의 사항
+</details>
+
+<details>
+<summary><b>주의 사항</b></summary>
 
 - **사이트 요청 규칙**: 사이트는 Cloudflare 뒤에 있습니다. 요청은 한 번에 하나, 2~3.5초 간격, 실행당 최대 60회입니다. 429·403이나 챌린지 화면이 오면 즉시 멈춥니다(종료 코드 3). 간격을 줄이거나 헤더·IP를 바꿔 우회하지 않습니다. 캐시가 있으면 요청하지 않습니다.
 - **MathJax 차단**: 수집할 때 MathJax 스크립트를 막아 `<math>`와 원저자 TeX(`<annotation>`)를 그대로 저장합니다.
 - **줄바꿈 보존**: `.gitattributes`가 데이터 파일(`*.csv`, `*.tsv`, `*.json(l)`, `data/`, `sample/`)의 줄바꿈 변환을 막습니다. 이 설정을 지우지 마세요.
 - **Windows(Git Bash)**: 사이트 경로를 인자로 넘길 때 `MSYS_NO_PATHCONV=1`을, 점자를 콘솔에 출력할 때 `PYTHONIOENCODING=utf-8`을 붙입니다.
 - `sample/`과 이전 버전 폴더는 수정하지 않습니다. 코드를 고친 뒤에는 `uv run pytest -q`가 통과해야 합니다.
+
+</details>
