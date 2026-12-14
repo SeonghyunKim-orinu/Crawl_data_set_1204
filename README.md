@@ -1,11 +1,12 @@
 # Crawl_data_set_1204
 
-[braillebrain.aphtech.org](https://braillebrain.aphtech.org)에서 **영문(Print) ↔ 점자(Braille) 쌍**을 수집해 언어 모델 학습용 골든 데이터셋을 만드는 프로젝트입니다. 지금 차수는 **v4**입니다. 페이지는 Scrapy + Playwright로 렌더링해 받고 BeautifulSoup4로 파싱하며, 모든 행을 점자 엔진 `ueb-braille`과 비교해 정확도를 기록합니다. Claude Code 멀티 에이전트 6개(collector → analyst → parser → writer → engine-checker → validator)가 Unit 단위로 처리합니다.
+[braillebrain.aphtech.org](https://braillebrain.aphtech.org)에서 **영문(Print) ↔ 점자(Braille) 쌍**을 수집해 언어 모델 학습용 골든 데이터셋을 만드는 프로젝트입니다. 지금 차수는 **v5**입니다. v5는 v4 병합본을 피드백 기준으로 정제한 학습 데이터셋이고, 수집·가공·엔진 비교는 v4 그대로입니다. 페이지는 Scrapy + Playwright로 렌더링해 받고 BeautifulSoup4로 파싱하며, 모든 행을 점자 엔진 `ueb-braille`과 비교해 정확도를 기록합니다. Claude Code 멀티 에이전트 6개(collector → analyst → parser → writer → engine-checker → validator)가 Unit 단위로 처리합니다.
 
 - 수집 원칙: 사이트에서 1:1로 확인되는 쌍만 모읍니다. 점자를 만들거나 번역하지 않습니다. 유일한 예외는 규칙으로 만든 grade 1 행이며, 엔진 grade 1 결과와 글자 하나까지 같을 때만 넣습니다.
 - 애매한 규칙은 `docs/Rule/`의 규정집(UEB 2024, 기술 지침 2014·2023, Nemeth 2022) 조항으로 정합니다.
 - 규칙 전체: [`.claude/CLAUDE.md`](.claude/CLAUDE.md)
 - v4 요구사항: [`docs/개선사항.md`](docs/개선사항.md). 수집 중 찾은 문제와 사용자 결정: [`docs/수정사항.md`](docs/수정사항.md)
+- v5 요구사항(피드백): [`braillebrain_clean_changes.md`](braillebrain_clean_changes.md). 규칙: CLAUDE.md 6장
 
 ## 현재 데이터
 
@@ -14,18 +15,26 @@
 | v1 (1차 수집) | `outputs/1_st/데이터 병합_v1.csv` | 2,579 | Unit별 CSV를 합친 것. 수정 전 규칙 |
 | v2 (재수집) | `outputs/2_nd/데이터 병합_v2.csv` | 2,412 | 수정사항 U1~U14, M1~M34 반영 |
 | v3 | `outputs/3_rd/데이터 병합_v3.csv` | 2,426 | v2에서 문제가 된 9개 Unit만 고친 것 |
-| **v4 (최신)** | **`outputs/4_th/데이터 병합_v4.csv`** | **9,371** | `Grade` 열 추가(grade 2 5,732 / grade 1 3,639), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
+| v4 | `outputs/4_th/데이터 병합_v4.csv` | 9,371 | `Grade` 열 추가(grade 2 5,732 / grade 1 3,639), 동적 수집, 엔진 비교, 문장 하나 한 행, 수식 두 표기. 병합본 검증 PASS |
+| **v5 (최신)** | **`outputs/5_th/braillebrain_clean_data.csv`** | **9,152** | v4 병합본을 피드백 기준으로 정제한 학습 데이터셋(8열). 피드백 최종 데이터셋 `data/answer/braillebrain_clean_data.csv`와 바이트 단위로 같다 |
 
-Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개). 영문·점자 쌍이 없는 Unit은 파일이 없습니다.
+v4 Unit별 파일은 `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`입니다(67개). 영문·점자 쌍이 없는 Unit은 파일이 없습니다.
 
 | 과정 | v3 | v4 | v4 grade 2 | v4 grade 1 |
 |---|---|---|---|---|
-| UEB_Foundation | 561 | 1,634 | 889 | 745 |
-| UEB_Foundation_Assessments | 1,361 | 6,059 | 3,239 | 2,820 |
-| UEB_Advanced | 194 | 530 | 486 | 44 |
-| Nemeth | 310 | 748 | 748 | 0 |
+| UEB_Foundation | 561 | 1,635 | 895 | 740 |
+| UEB_Foundation_Assessments | 1,361 | 6,160 | 3,302 | 2,858 |
+| UEB_Advanced | 194 | 617 | 576 | 41 |
+| Nemeth | 310 | 959 | 959 | 0 |
 
-표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,818, 수식 기호 표기 601, LaTeX 표기 552.
+v4 표기별 행 수(`engine_check.jsonl`의 `notation`): 수식 없는 문장 7,928, 수식 기호 표기 760, LaTeX 표기 683.
+
+**v4 → v5** (피드백 반영, 사용자 결정 2026-12-14, CLAUDE.md 6장):
+- 중복 219행 삭제: `Print`·`Braille`·`Grade`·`code`가 모두 같으면 처음 나온 행만 남깁니다. 행 순서는 v4 그대로입니다.
+- `Grade`를 `NA`로 바꾼 1,370행: Nemeth 블록 전체 932행, UEB-Math 블록에서 두 글자 이상 영어 단어가 없는 순수 수식 438행. 분포는 `1` 3,529 / `2` 4,253 / `NA` 1,370입니다.
+- 메타데이터 열 추가: `id`(r00001…), `block`(UEB-Literary 1,602 / Reading 6,038 / UEB-Math 580 / Nemeth 932), `code`(UEB 8,220 / Nemeth 802 / UEB+Nemeth 130), `notation`(plain 8,306 / latex 575 / latex_inline 82 / latex_bare 189).
+- 점자 연속 공백 18행을 한 칸으로 줄였습니다(점자 셀과 순서는 그대로).
+- 학습/평가 세트는 묶음 단위로 나눕니다. Grade 1/2 쌍, `$` 쌍둥이, 여러 Section에 나오는 같은 점자가 남아 있기 때문입니다.
 
 **v3 → v4** (사용자 결정 2026-12-07):
 - `Grade` 열: 사이트 점자의 grade를 항목마다 판별합니다(축약이 있으면 grade 2, UEB Section 10). grade 2 항목에는 규칙으로 만든 비축약 grade 1 행을 엔진과 완전히 같을 때만 덧붙입니다.
@@ -70,6 +79,7 @@ src/scraper/
   grade1.py       # grade 1(비축약) 고정 대응표와 변환 규칙
   engine_check.py # ⑤ 엔진 비교, grade 판별, grade 1 선별, TSV 기록
   merge.py        # Unit별 TSV를 하나의 CSV로 병합
+  clean.py        # v5 학습 데이터셋 정제(중복 삭제, Grade NA, 연속 공백, 8열)
   paths.py        # 경로 규칙(v4: data/raw_v4, data/interim_v4, outputs/4_th)
   fetch.py        # v1~v3 전용 requests 수집(v4에서는 쓰지 않음)
 scripts/
@@ -85,12 +95,15 @@ docs/
   Rule/                  # 규정집 PDF (UEB 2024, 기술 지침 2014·2023, Nemeth 2022)
   개선사항.md            # v4 요구사항 원문
   수정사항.md            # 수집 중 찾은 문제, 사용자 결정, 버전별 반영 상태
-  인수인계_v4.md         # v4 작업 인수인계
+  인수인계_v4.md         # v4 작업 인수인계(2026-12-08 시점 기록)
+braillebrain_clean_changes.md  # v5 피드백 문서(정제 규칙의 근거)
 sample/                  # 정답 예시 (읽기 전용)
 data/raw/                # v1~v3 원본 HTML 캐시 (읽기 전용)
 data/raw_v4/             # v4 렌더링 HTML 캐시(채점 화면 answers_*, 펼친 화면 reveal_* 포함)
 data/interim_v4/         # v4 중간 파일: fetch_log, plan, parsed, processed, normalize_log, engine_check, sentence_check, decisions.md
+data/answer/             # 피드백 최종 데이터셋(v5 정답, 읽기 전용)
 outputs/4_th/            # v4 결과: Unit별 TSV, 병합본, reports/
+outputs/5_th/            # v5 결과: braillebrain_clean_data.csv
 data/interim*/, outputs/1_st~3_rd/  # 이전 버전 (보존용, 덮어쓰지 않는다)
 pyproject.toml, uv.lock, .python-version  # uv 프로젝트 설정
 requirements.txt         # uv 없이 pip로 설치할 때
@@ -112,7 +125,7 @@ git clone https://github.com/SeonghyunKim-orinu/Crawl_data_set_1204.git "02_적�
 cd "02_적응 과제/01_점자 언어의 특수성에 대하여"
 uv sync                                 # Python과 의존 패키지 설치(엔진은 ../../01_공유 자료/ueb_nameth_rbmt를 editable로 연결)
 uv run playwright install chromium      # 수집(crawl.py)에만 필요
-uv run pytest -q                        # 252개 통과해야 한다(네트워크 없음)
+uv run pytest -q                        # 306개 통과해야 한다(네트워크 없음)
 ```
 
 - [uv](https://docs.astral.sh/uv/)가 필요합니다. 패키지는 사용자 승인 후 `uv add`로만 추가합니다.
@@ -185,11 +198,20 @@ uv run python scripts/plot_accuracy.py --interim data/interim_v4 --out outputs/4
 
 # 병합본을 브라우저로 보기: dashboard/index.html
 uv run python dashboard/build.py
+
+# v5 학습 데이터셋: 병합본 정제, 검증을 통과해야 파일을 쓰고 수치를 출력한다
+uv run python -m scraper.clean --merged "outputs/4_th/데이터 병합_v4.csv" --out outputs/5_th/braillebrain_clean_data.csv
 ```
 
 ## 산출물 형식
 
-Unit별 파일: `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`
+v5 학습 데이터셋: `outputs/5_th/braillebrain_clean_data.csv`
+- 쉼표 구분 CSV, `utf-8-sig`, 행 끝 CRLF, 헤더 `id,block,code,Section,Print,Braille,Grade,notation`
+- `Grade`: `1`·`2`(v4 값), `NA`(Nemeth 블록, UEB-Math의 순수 수식)
+- `notation`: `plain`, `latex`(행 전체가 `$…$`), `latex_inline`(문장 안 `$…$`), `latex_bare`(`$` 없이 LaTeX 문법)
+- 같은 점자의 기호 표기·LaTeX 표기 행이 함께 있습니다. 하나만 쓰려면 `notation`으로 거릅니다.
+
+v4 Unit별 파일: `outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv`
 - 탭 구분, 따옴표 처리 없음(영문의 `"`가 원문 그대로), `utf-8-sig`, 행 끝 CRLF, 헤더 `Section	Print	Braille	Grade`
 - `Grade`: `2` = 사이트 점자(축약 있음), `1` = 비축약 점자(사이트 점자이거나, 규칙으로 만들어 엔진과 완전히 같은 것)
 - 한 행은 문장 하나입니다. 사이트의 한 항목에 문장이 여럿이면 문장마다 행을 나눕니다(한 단어짜리 문장 `Hey!`는 이웃 문장에 붙입니다). 셀 안 줄바꿈 표기(두 글자 `\n`)는 규격상 남아 있지만 지금 데이터에는 없습니다. 읽을 때는 `scraper.merge.decode_cell`을 씁니다.
