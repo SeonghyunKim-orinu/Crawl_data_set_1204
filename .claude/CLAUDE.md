@@ -1,11 +1,12 @@
 # 프로젝트 지침
 
 이 프로젝트는 웹사이트에서 **영문(Print)과 점자(Braille) 대응 데이터**를 수집해 TSV로 저장한다.
-지금 차수는 **v4**다(요구사항 원문: `docs/개선사항.md`, 사용자 결정 2026-12-07).
+지금 차수는 **v5**다(사용자 결정 2026-12-14). v5는 **정제 단계만** 새 차수다: 수집·가공·엔진 비교·병합(1~4단계)은 v4 결과(`data/raw_v4`, `data/interim_v4`, `outputs/4_th`)를 그대로 입력으로 쓰고, v5 산출물은 6장 학습 데이터셋 `outputs/5_th/braillebrain_clean_data.csv` 하나다. 1~5장의 v4 규칙과 경로는 그대로다(v4 요구사항 원문: `docs/개선사항.md`, 사용자 결정 2026-12-07).
 - 페이지는 Scrapy + Playwright로 렌더링해 받고(4장), 파싱은 BeautifulSoup4로 한다.
 - 사이트 점자(grade 2)와 규칙으로 만든 grade 1을 `Grade` 열로 구분해 담는다(1장).
 - 모든 행을 엔진 `ueb-braille`과 비교해 정확도를 기록한다(5장).
 - 작업은 **수집 → 가공 → 엔진 비교 → 합치기** 순서다. 앞 단계가 모든 대상 Unit에서 끝나야 다음 단계로 간다(2장).
+- 합친 병합본은 **학습 데이터셋 정제**를 거쳐 최종 학습 파일 `outputs/5_th/braillebrain_clean_data.csv`(8열)가 된다(6장, 피드백 문서 `braillebrain_clean_changes.md` 기준, 사용자 결정 2026-12-14). 피드백이 준 최종 데이터셋 `data/answer/braillebrain_clean_data.csv`가 정답이고, 정제 결과는 이 파일과 바이트 단위로 같아야 한다.
 
 ## 0. 수집 원칙 (최우선, 다른 모든 규칙보다 앞선다)
 이 데이터는 **언어 모델 학습용 골든 데이터셋**이다. 양보다 정확성이 우선이다.
@@ -15,6 +16,7 @@
   - Answers 버튼이나 Text Version 버튼에 정답이 들어 있다.
 - **점자를 만들거나 번역하지 않는다.** 영문을 점자로, 점자를 영문으로 옮긴 값은 단 한 건도 넣지 않는다(번역기, 자체 변환, 추측 모두 금지).
   - **유일한 예외: grade 1 행**(사용자 결정 2026-12-07). 1장 "grade 1 생성 규칙"의 고정 대응표로만 만들고, 엔진 grade 1 결과와 **글자 하나까지 같을 때만** 넣는다. 엔진 출력을 그대로 넣지 않는다(엔진은 확인용이다). grade 2 행은 지금처럼 사이트 점자만 쓴다.
+- **학습 데이터셋 정제(6장)는 피드백 문서를 따른다**(사용자 결정 2026-12-14). 6장의 중복 삭제, Grade `NA`, 메타데이터 열 추가, 점자 연속 공백 한 칸 정리는 규정집이 아니라 피드백 문서 `braillebrain_clean_changes.md`가 근거이며, 0~5장의 해당 금지 규칙보다 앞선다. 이 정제는 4단계 병합본 뒤에만 하고, Unit별 TSV와 병합본은 0~5장 규칙 그대로 둔다. 점자 셀(점 모양)과 순서는 정제에서도 바꾸지 않는다.
 - **사이트 원문을 정확하게 옮기고, 쌍이 되는 문장은 빠뜨리지 않는다**(사용자 결정 2026-12-07). 원문에 없는 글자(따옴표 등)를 넣지 않는다.
 - 쌍을 확인할 수 없는 항목은 버린다. 예: 정답이 공개되지 않는 객관식, 영문 없이 점자만 있는 배치, 영문과 점자의 내용이 다른 사이트 오류.
 - 쌍이 맞는지 애매하면 **수집하지 않고 멈춘다**(`needs_review`). 의심스러운 쌍 하나가 빠진 쌍 하나보다 해롭다.
@@ -114,7 +116,8 @@
   - 나눈 문장과 나누지 않은 문단 모두 엔진 비교 수치를 남긴다(5장 보고서 2).
 - **여닫는 큰따옴표를 구분한다**(사용자 결정 2026-12-09, UEB 7.6): 영문의 곧은 따옴표 `"`를 자리에 따라 여는 `“`(U+201C)·닫는 `”`(U+201D)로 적는다(`write.directional_quotes`, 정제 사유 `directional_quotes`). 여는 따옴표는 공백·여는 괄호·대시 뒤에서 글자 앞, 닫는 따옴표는 글자 뒤에서 공백·문장부호 앞이고, 여닫음이 차례로 번갈아 짝이 모두 맞을 때만 바꾼다. 점자는 바꾸지 않는다(사이트 점자 `⠦ ⠴`가 이미 여닫음을 구분한다). 그대로 `"`로 두는 것: 인치 표시(`6'4"`), 반복 기호 `⠐⠂` 항목(UEB 3.12), 방향 없는 따옴표 `⠠⠶` 항목, 짝이 맞지 않거나 자리로 정할 수 없는 항목(추측하지 않는다). 지문 문단에서 사이트 오류 문장을 뺀 경우(`exclude_sentences`)는 남은 문장들로 짝을 다시 센다(사용자 결정 2026-12-09, Foundation 11 `Shawna…`, `write.requote`).
   - **작은따옴표도 같다**(사용자 결정 2026-12-09, UEB 7.6): 곧은 `'`를 여는 `‘`(U+2018)·닫는 `’`(U+2019)로 적는다(`write.directional_single_quotes`). 단어 안의 `'`(`Frost's`, `don't`)는 아포스트로피(`⠄`)라 그대로 둔다. 단어 앞뒤의 `'`는 자리로 방향을 정하고, 여닫음이 번갈아 짝이 모두 맞고 그 수가 점자의 여는 `⠠⠦`(뒤에 같은 단어가 이어짐)·닫는 `⠠⠴`(앞에 같은 단어가 있음) 수와 같을 때만 바꾼다(혼자 쓴 `⠠⠦` His·`⠠⠴` Was와 구분). 복수 소유격(`parents'`), 생략(`'em`), 피트 표시(`5' 6"`)는 `'` 그대로다. grade 1 대응표: `‘` → `⠠⠦`, 단어 끝 `’` → `⠠⠴`.
-- 중복 행은 임의로 삭제하지 않는다. 발견하면 보고만 한다.
+- 중복 행은 임의로 삭제하지 않는다. 발견하면 보고만 한다(Unit TSV와 병합본까지. 학습 데이터셋 정제는 6장 기준으로 중복을 지운다).
+- 문장 안 연속 점자 공백은 Unit TSV와 병합본에서는 사이트 값 그대로이고, 학습 데이터셋 정제에서 한 칸으로 줄인다(6장).
 
 ### 정답 예시 (few-shot) — 산출물은 반드시 이 형태로만 만든다
 파일을 텍스트로 열었을 때 보이는 그대로다(칸 사이는 탭). **이 밖의 것은 추가하지 않는다.**
@@ -207,10 +210,10 @@ Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼�
 - **축약 글자 묶음은 수집하지 않는다**: 단어가 아닌 글자 묶음(`ch`, `ance`, `ound`)과 그 표는 수집하지 않는다(3장 "표"). 단독 단어로 쓰이는 wordsign·shortform 단어 표(Foundation 2 #0 `but`↔`⠃`, 3a #0 `and`↔`⠯`, 5b `about`↔`⠁⠃` 등 3장 "wordsign 단어 표")는 `--word-table`로 지정해 수집한다(사용자 결정 2026-12-09).
 
 ### 과잉 작업 금지 (요청받지 않은 것은 만들지 않는다)
-- 열, 메타데이터, 인덱스, 출처 URL 열을 추가하지 않는다. 열은 `Section`, `Print`, `Braille`, `Grade` 네 개뿐이다. 엔진 수치는 TSV가 아니라 `engine_check.jsonl`·`sentence_check.jsonl`에 둔다.
+- 열, 메타데이터, 인덱스, 출처 URL 열을 추가하지 않는다. 열은 `Section`, `Print`, `Braille`, `Grade` 네 개뿐이다. 엔진 수치는 TSV가 아니라 `engine_check.jsonl`·`sentence_check.jsonl`에 둔다. 예외: 학습 데이터셋(6장)은 피드백 문서가 정한 8열(`id`, `block`, `code`, `Section`, `Print`, `Braille`, `Grade`, `notation`)이다. 그 밖의 열(정제 중간 열 `grade_orig`, `group_id`, `n_occurrences`, `other_sections` 포함)은 넣지 않는다.
 - `outputs/4_th/{course}/Unit_{N}/`에는 `Chapter{N}.tsv` **하나만** 둔다. 요약 파일, README, JSON, 엑셀 같은 다른 형식은 만들지 않는다. 정확도 보고서는 `outputs/4_th/reports/` 아래 두 폴더에만 둔다(5장).
-- 행을 정렬, 중복 제거, 필터링, 병합하지 않는다(grade 1 선별 기준으로 grade 1 행을 넣지 않는 것만 허용).
-- 여러 Unit을 하나로 합칠 때는 `scraper.merge`만 쓴다(사용자 요청 2026-12-07). 병합 파일은 버전 폴더마다 하나다: `outputs/1_st/데이터 병합_v1.csv`, `outputs/2_nd/데이터 병합_v2.csv`, `outputs/3_rd/데이터 병합_v3.csv`, `outputs/4_th/데이터 병합_v4.csv`. 병합본은 `scripts/validate_merged.py`로 검증한다.
+- 행을 정렬, 중복 제거, 필터링, 병합하지 않는다(grade 1 선별 기준으로 grade 1 행을 넣지 않는 것만 허용). 예외: 학습 데이터셋 정제의 중복 삭제(6장). 정제에서도 정렬은 하지 않는다.
+- 여러 Unit을 하나로 합칠 때는 `scraper.merge`만 쓴다(사용자 요청 2026-12-07). 병합 파일은 버전 폴더마다 하나다: `outputs/1_st/데이터 병합_v1.csv`, `outputs/2_nd/데이터 병합_v2.csv`, `outputs/3_rd/데이터 병합_v3.csv`, `outputs/4_th/데이터 병합_v4.csv`. 병합본은 `scripts/validate_merged.py`로 검증한다. `outputs/5_th/`(v5)에는 병합본이 없고 6장 정제 파일 `braillebrain_clean_data.csv` 하나만 둔다.
 - 2장에 정의된 파일과 4장의 실행 도구 외에 새 파일, 폴더, 설정, 라이브러리를 만들지 않는다(예: 진행 기록 `run_log.md`를 만들지 않는다). 필요해 보이면 먼저 사용자에게 제안한다.
 - 코드는 지금 필요한 기능만큼만 작성한다.
 
@@ -232,6 +235,7 @@ Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼�
   [3. 엔진 비교] ⑤ braille-engine-checker : 엔진 비교·grade 1 선별·TSV → data/interim_v4/{course}/unit{N}/engine_check.jsonl, sentence_check.jsonl, outputs/4_th/{course}/Unit_{N}/Chapter{N}.tsv
                 ⑥ braille-validator      : 검증(읽기 전용)           → 메인에게 PASS/FAIL 보고서 반환
   [4. 합치기]   메인                     : 병합·검증·보고서 그래프    → outputs/4_th/데이터 병합_v4.csv, outputs/4_th/reports/
+  [v5 정제]     메인                     : 학습 데이터셋 정제·검증    → outputs/5_th/braillebrain_clean_data.csv (6장)
 ```
 
 하위 에이전트의 정의는 `.claude/agents/`에 있다. 하위 에이전트끼리는 대화 내용을 공유하지 않는다. **정보는 아래 파일과 메인의 호출 프롬프트로만 전달된다.**
@@ -247,7 +251,7 @@ Unit 4 Signs of Operation and Comparison Practice	$9\div3 = 3$	⠼⠊⠐⠌⠼�
 
 ### 메인 에이전트(이 세션)의 역할
 - **Unit 단위의 분석·수집·기록·검증을 직접 하지 않는다.** 각 단계는 해당 하위 에이전트에게 맡긴다. 관문 확인을 위해 산출 파일을 읽고 행 수를 세는 일은 메인이 직접 한다.
-- 예외: 4단계(합치기)의 병합(`merge.py`), 병합본 검증(`validate_merged.py`), 보고서 그래프(`plot_accuracy.py`)는 메인이 실행한다.
+- 예외: 4단계(합치기)의 병합(`merge.py`), 병합본 검증(`validate_merged.py`), 보고서 그래프(`plot_accuracy.py`), 학습 데이터셋 정제(6장)는 메인이 실행한다. 정제는 병합본 검증이 PASS일 때만 한다.
 - 도구 코드(`src/scraper/`, `scripts/`)의 구현과 수정은 사용자가 요청했을 때 메인이 한다. 고친 뒤에는 `uv run pytest -q`가 통과해야 한다. 규칙을 코드로 옮길 때는 규정 근거표의 조항을 코드 주석에 적는다.
 - 하위 에이전트를 호출할 때는 대상 Unit, 입력·출력 경로, 할 일과 하지 말 일, (다시 맡길 때) 이전 실패 내용과 바꿀 점을 프롬프트에 명시한다.
 - analyst 호출 프롬프트에는 그 Unit의 `decisions.md`에 적힌 결정(`--skip`, `--exclude`, `--sentence-table`, `--word-table`)을 넣는다.
@@ -445,6 +449,7 @@ v4 도구는 모두 구현되어 있다(2026-12-08). 도구를 고친 뒤에는 
 | `src/scraper/write.py` | `uv run python -m scraper.write --course C --unit N` | writer | 정제, 문장 분리(지문은 행 분리), 수식 표기, grade 1 후보, `processed.jsonl`·`normalize_log.jsonl` 생성. 0=성공, 1=입력 없음·쓸 수 없는 셀, 2=사용자 확인 필요 |
 | `src/scraper/engine_check.py` | `uv run python -m scraper.engine_check --course C --unit N` | engine-checker | 엔진 비교, grade 1 선별, `engine_check.jsonl`·`sentence_check.jsonl`·TSV 생성. 0=성공, 1=입력 없음·엔진 없음 |
 | `src/scraper/merge.py` | `uv run python -m scraper.merge --src outputs/4_th --out "outputs/4_th/데이터 병합_v4.csv"` | 메인 | Unit별 TSV를 `targets.csv` 순서로 하나의 CSV로 합친다. 행을 고치거나 빼지 않는다(v4는 4열) |
+| `src/scraper/clean.py` | `uv run python -m scraper.clean --merged "outputs/4_th/데이터 병합_v4.csv" --out outputs/5_th/braillebrain_clean_data.csv` | 메인 | v5 학습 데이터셋 정제(6장): block·code → 중복 삭제 → Grade `NA` → 점자 연속 공백 정리 → notation·id → 8열 쓰기. 6장 검증 항목을 모두 통과해야 파일을 쓰고 수치를 출력한다. 0=성공, 1=입력 오류·검증 실패. `tests/test_clean.py`가 정답 `data/answer/braillebrain_clean_data.csv`와 바이트 비교한다 |
 | `scripts/plot_accuracy.py` | `uv run python scripts/plot_accuracy.py --interim data/interim_v4 --out outputs/4_th/reports` | 메인 | 보고서 1·2 그래프와 요약(5장) |
 | `scripts/validate_merged.py` | `uv run python scripts/validate_merged.py --merged "outputs/4_th/데이터 병합_v4.csv" --src outputs/4_th` | 메인 | 병합본 검증: 형식, Unit별 파일과 같은지, 원본(`data/raw_v4`) 대조, 규칙 준수, grade 1 행 선별 상태. 행의 표기·grade는 Unit별 `engine_check.jsonl`로 정한다. 0=PASS, 1=FAIL, 2=검사 불가 |
 | `scripts/validate_csv.py` | `uv run python scripts/validate_csv.py --course C --unit N` | validator | v4 검사 A·B(processed 항목마다 행 묶음을 다시 만들어 TSV와 맞춘다)와 참고 `NOTE`(`COUNT` 행 수, 엔진 유사도 하위 행, 의심 줄). 0=PASS, 1=FAIL, 2=검사 불가(입력 파일 없음). 출처 대조·누락(C)은 validator가 표본으로 직접 한다 |
@@ -500,3 +505,54 @@ v4 도구는 모두 구현되어 있다(2026-12-08). 도구를 고친 뒤에는 
 ### 보고서 만드는 때
 - 4단계(합치기)에서 메인이 `scripts/plot_accuracy.py`로 만든다. Unit별 수치는 3단계에서 이미 쌓여 있으므로 엔진을 다시 돌리지 않는다.
 - 보고서를 본 뒤 기준값(R5 유사도, 엔진이 다루지 못하는 행 묶기)을 사용자와 정해 `docs/개선사항.md`에 기록한다.
+
+---
+
+## 6. 학습 데이터셋 정제 (피드백 반영, 사용자 결정 2026-12-14)
+
+근거 문서는 저장소 루트의 `braillebrain_clean_changes.md`(피드백)이고, **이 문서를 그대로 따른다**. 병합본 `outputs/4_th/데이터 병합_v4.csv`(원본, 피드백의 `__v4.csv`)를 정제해 학습용 묵자-점자 병렬 코퍼스 `outputs/5_th/braillebrain_clean_data.csv`(v5)를 만든다(`scraper.clean`). Unit별 TSV와 병합본은 바꾸지 않는다. 아래 규칙을 v4 병합본(9,371행)에 적용하면 피드백 문서의 수치가 모두 재현되고, 결과 파일이 피드백 최종 데이터셋 `data/answer/braillebrain_clean_data.csv`와 바이트 단위로 같다(2026-12-14 확인). `data/answer/`는 정답이므로 읽기만 한다.
+
+### 파일 형식
+| 항목 | 값 |
+|---|---|
+| 형식 | CSV(병합본과 같은 쉼표 구분, 필요한 셀만 따옴표) |
+| 인코딩·줄바꿈 | `utf-8-sig`, 행 끝 CRLF |
+| 열(8개, 순서 고정) | `id`, `block`, `code`, `Section`, `Print`, `Braille`, `Grade`, `notation` |
+
+### 처리 순서 (순서를 바꾸면 수치가 달라진다)
+1. **블록·code 정하기**(원본 행마다)
+   - `block`: 원본 행 순서를 따라가며, 아래 Section이 처음 나온 행부터 그 블록이다. 같은 단원 번호("Unit 1")가 여러 교재에 반복되므로 Section 이름만으로 정하지 않고 순서로 정한다.
+
+     | block | 시작 Section |
+     |---|---|
+     | `UEB-Literary` | `Unit 1 The Braille Alphabet and Numbers [UEB § 1.1]` |
+     | `Reading` | `Brain Boost Reading Workout 1` |
+     | `UEB-Math` | `Unit 1 UEB Mode Review` |
+     | `Nemeth` | `Unit 1 Intro to Nemeth Code` |
+
+   - `code`(점자 체계): `Nemeth` 블록에서 Braille에 전환 기호 `⠸⠩` 또는 `⠸⠱`가 있으면 `UEB+Nemeth`, 없으면 `Nemeth`. 그 밖의 블록은 `UEB`.
+2. **중복 삭제**: `Print`, `Braille`, `Grade`(원래 값), `code` 네 값이 모두 같은 행은 처음 나온 행 하나만 남긴다. Print·Braille이 같아도 Grade나 code가 다르면 다른 데이터로 남긴다. 남은 행의 순서는 원본 순서 그대로다(정렬·섞기 금지).
+3. **Grade `NA`**: 아래 행의 Grade를 `NA`로 바꾼다. 그 밖은 원래 값(`1`·`2`)을 유지한다.
+   - `Nemeth` 블록의 모든 행(축약 개념이 없는 수학 코드로 본다).
+   - `UEB-Math` 블록에서 **두 글자 이상의 영어 단어가 없는** 행(순수 수식, Grade 1과 2의 점자가 같아 라벨에 정보가 없다). 판정: Print에서 LaTeX 명령(`\` + 영문자들, 예: `\frac`)을 지운 뒤 영문자가 두 글자 이상 이어지는 부분이 없으면 단어 없음이다. 단어가 있는 행은 축약이 실제로 쓰이므로 원래 Grade를 둔다(예: `\frac{distance}{rate} = time`).
+4. **점자 연속 공백 정리**: Braille 안에 점자 공백 `⠀`(U+2800)가 두 칸 이상 이어진 곳을 한 칸으로 줄인다. 원인(줄 경계 들여쓰기, 수식 기호 뒤 이중 공백, 반복 기호 ditto 정렬 공백)과 관계없이 모두 줄인다. Print에는 정렬 정보가 없기 때문이다. 점자 셀과 단어 순서는 바꾸지 않는다. Print와 Section은 바꾸지 않는다(유니코드 정규화, `$` 제거 같은 변환도 하지 않는다).
+5. **`notation`**(Print 표기 방식, 위에서부터 처음 맞는 것)
+   - `latex`: Print 전체가 `$…$` 하나다(`$`로 시작하고 끝나며 `$`가 두 개뿐).
+   - `latex_inline`: 그 밖에 `$`가 두 개 이상이다(문장 안 `$…$`, `$a$ or $b$`처럼 수식 여러 개).
+   - `latex_bare`: `$` 구분자 없이 LaTeX 문법(`\` + 영문자, `^{`, `_{`)을 쓴다.
+   - `plain`: 나머지(통화 `$` 하나만 있는 행 포함).
+6. **`id`**: 정제 파일 안의 행 번호 `r00001`부터(다섯 자리).
+
+### 검증 (정제 후 모두 맞아야 한다)
+- 정제 파일의 각 행이 원본 행에 하나씩 대응하고, 대응하는 원본 행 번호가 처음부터 끝까지 증가한다(원본의 부분열).
+- `Print`, `Section`은 대응 원본 행과 바이트 단위로 같다. `Braille`은 연속 공백을 줄인 행만 다르고, 다른 점은 공백 길이뿐이다.
+- 중복(`Print`·`Braille`·`Grade`·`code` 기준) 0, Braille 연속 공백 0, Braille 앞뒤 공백 0, 연속 공백 정리로 새로 생긴 중복 0.
+- Braille은 U+2800~U+28FF 문자만 쓴다. Grade는 `1`·`2`·`NA`만 쓴다.
+- 수치를 보고한다: 행 수와 삭제 행 수(블록별, 같은 Section 안·다른 Section), Grade 변경 수(블록·변경별), 블록·code·notation 분포, 공백 정리 행의 `id`.
+- v4 병합본 기준 기대값(피드백 문서): 9,371 → 9,152행(−219), Grade `1` 3,529 / `2` 4,253 / `NA` 1,370(Nemeth 2→NA 932, UEB-Math 2→NA 420, 1→NA 18), block UEB-Literary 1,602 / Reading 6,038 / UEB-Math 580 / Nemeth 932, code UEB 8,220 / Nemeth 802 / UEB+Nemeth 130, notation plain 8,306 / latex 575 / latex_inline 82 / latex_bare 189, 공백 정리 18행. 병합본이 바뀌면 수치도 바뀌므로 바뀐 이유를 보고한다.
+
+### 일부러 손대지 않는 것 (학습 데이터 사용 시 주의)
+- `$` 쌍둥이(같은 점자에 기호 표기·LaTeX 표기 행)는 지우지 않는다. 하나만 쓰려면 `notation`으로 거른다.
+- Print·Braille은 같고 Grade나 code만 다른 행(v4 기준 57쌍, 예: `.` → `⠲`이 UEB Grade 1과 Nemeth 양쪽)은 남긴다.
+- 같은 code·Grade·Print인데 Braille이 다른 행(v4 기준 4건: `$\triangle XYZ$`, `$\tan\theta = …$`, Nemeth `7`, Nemeth `!`)은 남긴다.
+- Grade 1/2 쌍, `$` 쌍둥이, 여러 Section에 나오는 같은 Braille(v4 기준 82개)이 남아 있으므로, **학습/평가 세트는 무작위 행 단위가 아니라 묶음 단위로 나눈다**(같은 Print·Braille 묶음이 두 세트에 걸치지 않게).

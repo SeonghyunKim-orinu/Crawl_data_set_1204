@@ -8,6 +8,8 @@ TARGETS = ROOT / "docs" / "targets.csv"
 # 버전마다 새 폴더에 두고 이전 결과는 덮어쓰지 않는다(사용자 결정 2026-12-07).
 # 산출물: outputs/1_st(v1), 2_nd(v2), 3_rd(v3), 4_th(v4). 중간 파일: data/interim(v1)·interim_v2·interim_v3·interim_v4.
 # 캐시: data/raw(v1~v3, requests), data/raw_v4(v4, Scrapy + Playwright 렌더링). 이전 버전 폴더는 읽기만 한다.
+# v5(2026-12-14)는 정제 단계만 새 차수라 1~4단계 경로는 v4 그대로다. v5 산출물은 scraper.clean이 쓰는
+# outputs/5_th/braillebrain_clean_data.csv 하나다(CLAUDE.md 6장).
 OUTPUTS = ROOT / "outputs" / "4_th"
 INTERIM = ROOT / "data" / "interim_v4"
 RAW = ROOT / "data" / "raw_v4"
